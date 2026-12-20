@@ -232,6 +232,52 @@ public final class Extras extends JavaPlugin implements Listener {
         for (ItemStack it : e.getInventory().getContents()) if (isToken(it)) { e.setResult(null); return; }
     }
 
+    // EconomyCore gives every item a sell price, so tokens are kept out of sell commands and plugin menus.
+    private static final java.util.regex.Pattern SELL = java.util.regex.Pattern.compile("^/(economycore:)?(sell|sellall|sellhand|sellgui|sellmulti|multisell)( |$)", java.util.regex.Pattern.CASE_INSENSITIVE);
+
+    @EventHandler(priority = EventPriority.LOWEST, ignoreCancelled = true)
+    public void onSellCommand(org.bukkit.event.player.PlayerCommandPreprocessEvent e) {
+        if (!SELL.matcher(e.getMessage()).find()) return;
+        Player pl = e.getPlayer();
+        org.bukkit.inventory.PlayerInventory inv = pl.getInventory();
+        List<ItemStack> kept = new ArrayList<>();
+        for (int i = 0; i < inv.getSize(); i++) {
+            ItemStack it = inv.getItem(i);
+            if (isToken(it)) { kept.add(it.clone()); inv.setItem(i, null); }
+        }
+        if (kept.isEmpty()) return;
+        Runnable back = () -> kept.forEach(it -> pl.getInventory().addItem(it).values().forEach(r -> pl.getWorld().dropItemNaturally(pl.getLocation(), r)));
+        Bukkit.getScheduler().runTaskLater(this, back, 2L);
+        pl.sendMessage(c(p("prefix-token") + "&fYour &#FCE300Chicken Token &fwas not sold."));
+    }
+
+    @EventHandler(ignoreCancelled = true)
+    public void onMenuClick(org.bukkit.event.inventory.InventoryClickEvent e) {
+        org.bukkit.inventory.Inventory top = e.getView().getTopInventory();
+        if (storageAllowed(top)) return;
+        boolean moving = (e.getClickedInventory() == top && isToken(e.getCursor()))
+                || (e.isShiftClick() && e.getClickedInventory() != top && isToken(e.getCurrentItem()))
+                || (e.getClick() == org.bukkit.event.inventory.ClickType.NUMBER_KEY && e.getClickedInventory() == top && isToken(e.getWhoClicked().getInventory().getItem(e.getHotbarButton())));
+        if (moving) { e.setCancelled(true); e.getWhoClicked().sendMessage(c(p("prefix-token") + "&cYou can't put a Chicken Token in here.")); }
+    }
+
+    @EventHandler(ignoreCancelled = true)
+    public void onMenuDrag(org.bukkit.event.inventory.InventoryDragEvent e) {
+        org.bukkit.inventory.Inventory top = e.getView().getTopInventory();
+        if (storageAllowed(top) || !isToken(e.getOldCursor())) return;
+        int size = top.getSize();
+        for (int slot : e.getRawSlots()) if (slot < size) { e.setCancelled(true); return; }
+    }
+
+    // real storage blocks, the vanilla ender chest and our 54-slot ender chest are fine; plugin menus (sell, shop) are not
+    private boolean storageAllowed(org.bukkit.inventory.Inventory top) {
+        if (top == null) return true;
+        switch (top.getType()) { case PLAYER, CRAFTING, CREATIVE, ENDER_CHEST -> { return true; } default -> { } }
+        org.bukkit.inventory.InventoryHolder h = top.getHolder(false);
+        if (h instanceof org.bukkit.block.Container || h instanceof org.bukkit.block.DoubleChest || (h instanceof org.bukkit.entity.Entity && !(h instanceof org.bukkit.entity.HumanEntity))) return true;
+        return h != null && h.getClass().getName().toLowerCase(Locale.ROOT).contains("enderchest");
+    }
+
     // /chickentoken give <player> [amount] | chance
     private void tokenCmd(CommandSender s, String[] a) {
         String pre = p("prefix-token");
