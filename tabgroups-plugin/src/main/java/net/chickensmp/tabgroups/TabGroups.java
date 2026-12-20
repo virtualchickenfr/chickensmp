@@ -48,6 +48,7 @@ public final class TabGroups extends JavaPlugin implements Listener {
     private String format;
     private int latency, emptyLatency, slots, spacers;
     private boolean fill;
+    private boolean headers;
     private BukkitTask task;
     /** viewer -> (rank -> header text currently shown) */
     private final Map<UUID, Map<String, Fake>> shown = new HashMap<>();
@@ -84,6 +85,7 @@ public final class TabGroups extends JavaPlugin implements Listener {
         slots = Math.min(80, Math.max(0, getConfig().getInt("slots", 80)));
         spacers = Math.max(0, getConfig().getInt("spacer-lines", 2));
         fill = getConfig().getBoolean("fill-empty-slots", true);
+        headers = getConfig().getBoolean("headers", false);
         if (task != null) task.cancel();
         int ticks = Math.max(5, getConfig().getInt("refresh-ticks", 20));
         task = Bukkit.getScheduler().runTaskTimer(this, this::refresh, 20L, ticks);
@@ -148,6 +150,7 @@ public final class TabGroups extends JavaPlugin implements Listener {
                 visible++;
             }
             Map<String, Fake> want = new LinkedHashMap<>();
+            if (!headers) { apply(viewer, want); continue; } // normal tab list: only sorted by rank
             List<String> present = new ArrayList<>();
             for (String r : ranks) if (counts.containsKey(r)) present.add(r);
             for (int i = 0; i < present.size(); i++) {

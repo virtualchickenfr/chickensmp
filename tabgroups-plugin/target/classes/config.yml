@@ -1,5 +1,7 @@
-# Tab list categories. One header per rank, shown only while at least one
-# player of that rank is online (and visible to the viewer).
+# Tab list sorted by rank (highest LuckPerms weight first).
+# headers: true = one header line per rank (+ spacers / empty filler lines below),
+# false = normal tab list, only the players, sorted by rank.
+headers: false
 refresh-ticks: 20
 # Text of a header. %prefix% = the LuckPerms prefix of the group (or the text below), %count% = players.
 header-format: '%prefix%&7(%count%)'
@@ -36,4 +38,4 @@ slots: 80
 # Empty lines between two rank groups
 spacer-lines: 2
 # Ping bars of empty lines
-empty-latency: 0
+empty-latency: -1
