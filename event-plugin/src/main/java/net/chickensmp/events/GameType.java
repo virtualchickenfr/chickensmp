@@ -21,7 +21,16 @@ enum GameType {
         List.of("Blocks disappear a moment after you step on them.", "There are three floors - fall through all and you are out.", "Never stop running!")),
     PARKOUR("parkour", "Parkour Race", Material.FEATHER, Text.GREEN, false,
         List.of("Race over a fresh course.", "The first three at the finish win."),
-        List.of("Jump from block to block to the gold finish.", "Green platforms are checkpoints.", "Fell down? You go back to your checkpoint."));
+        List.of("Jump from block to block to the gold finish.", "Green platforms are checkpoints.", "Fell down? You go back to your checkpoint.")),
+    MACE("mace", "Mace Roulette", Material.MACE, Text.ORANGE, false,
+        List.of("One random player gets the mace.", "Smash someone before the timer runs out!"),
+        List.of("Only the player with the mace can knock others out.", "Jump with your wind charges and hit while falling.", "No kill in time? The mace goes to someone else.", "After two minutes the arena starts to shrink.")),
+    PILLARS("pillars", "Pillars of Fortune", Material.BEDROCK, Text.YELLOW, false,
+        List.of("Everyone stands on a tall pillar.", "Random items every few seconds - last one up wins."),
+        List.of("You get a random item every 5 seconds.", "Build bridges, fight, knock the others into the void.", "Later the items come faster.")),
+    MURDER("murder", "Murder Mystery", Material.IRON_SWORD, Text.RED, false,
+        List.of("One murderer, one detective, the rest innocent.", "Find the murderer before everyone is dead."),
+        List.of("Your role is shown when the game starts - keep it secret.", "The detective has a bow. Shooting an innocent kills you too.", "Collect gold: 10 gold = a bow.", "If the detective dies, anyone innocent can pick up the bow."));
 
     final String id;
     final String display;

@@ -204,6 +204,13 @@ final class Guard implements Listener {
         if (e.getEntity().getShooter() instanceof Player p && session(p) && playing(p) == null) e.setCancelled(true);
     }
 
+    @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
+    public void onArrowLaunch(org.bukkit.event.entity.ProjectileLaunchEvent e) {
+        if (!(e.getEntity() instanceof org.bukkit.entity.AbstractArrow a) || !eventWorld(a.getWorld())) return;
+        EventGame g = game();
+        if (g != null && g.mode instanceof MurderMode) a.setPickupStatus(org.bukkit.entity.AbstractArrow.PickupStatus.DISALLOWED);
+    }
+
     @EventHandler(priority = EventPriority.HIGHEST)
     public void onBow(org.bukkit.event.entity.EntityShootBowEvent e) {
         if (e.getEntity() instanceof Player p && session(p) && playing(p) == null) e.setCancelled(true);

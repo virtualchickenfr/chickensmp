@@ -706,6 +706,7 @@ final class EventGame {
             if (alive.isEmpty()) endRanking(mode.timeUp(), "");
             return;
         }
+        if (mode.decideEnd()) return;
         if (s.type == GameType.TEAMS) {
             Set<Integer> teams = new HashSet<>();
             for (Participant p : alive) teams.add(p.team);
@@ -723,6 +724,7 @@ final class EventGame {
     void timeUp() {
         if (state != State.RUNNING) return;
         toEvent(p -> p.showTitle(Title.title(Text.c(Text.YELLOW + "&lTIME UP"), Text.c(""))));
+        if (mode.timeUpEnd()) return;
         if (s.type == GameType.TEAMS) {
             endTeam(((FightMode) mode).bestTeam());
             return;
@@ -752,7 +754,7 @@ final class EventGame {
         finishGame(first, clean, headline);
     }
 
-    private void finishGame(List<Participant> win, List<Participant> ranking, String headline) {
+    void finishGame(List<Participant> win, List<Participant> ranking, String headline) {
         if (state != State.RUNNING) return;
         state = State.ENDING;
         paused = false;
@@ -948,6 +950,9 @@ final class EventGame {
             case SPLEEF -> BossBar.Color.BLUE;
             case SUMO -> BossBar.Color.PINK;
             case PARKOUR -> BossBar.Color.GREEN;
+            case MACE -> BossBar.Color.YELLOW;
+            case PILLARS -> BossBar.Color.WHITE;
+            case MURDER -> BossBar.Color.RED;
         };
     }
 

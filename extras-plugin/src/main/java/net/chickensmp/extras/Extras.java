@@ -51,7 +51,7 @@ public final class Extras extends JavaPlugin implements Listener {
         saveDefaultConfig();
         tokenKey = new NamespacedKey(this, "chicken_token");
         getServer().getPluginManager().registerEvents(this, this);
-        getLogger().info("ChickenSMPExtras ready (/support, key claim, Chicken Token).");
+        getLogger().info("ChickenSMPExtras ready (/support, /staffhelp, key claim, Chicken Token).");
     }
 
     private String p(String k) { return getConfig().getString(k, ""); }
@@ -62,8 +62,21 @@ public final class Extras extends JavaPlugin implements Listener {
             case "support" -> support(s, a);
             case "claimkeys" -> claimKeys(s, a);
             case "chickentoken" -> tokenCmd(s, a);
+            case "staffhelp" -> {
+                if (s instanceof Player pl) StaffHelp.show(pl, a);
+                else s.sendMessage(c(StaffHelp.PRE + "&cOnly players can do that."));
+            }
         }
         return true;
+    }
+
+    @Override public List<String> onTabComplete(CommandSender s, Command cmd, String label, String[] a) {
+        if (cmd.getName().equalsIgnoreCase("staffhelp") && a.length == 1) {
+            List<String> out = new ArrayList<>();
+            for (String k : StaffHelp.cats()) if (k.startsWith(a[0].toLowerCase(Locale.ROOT))) out.add(k);
+            return out;
+        }
+        return null;
     }
 
     // ------------------------------------------------------------------ /support

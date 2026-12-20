@@ -38,6 +38,9 @@ max-minutes:
   sumo: 25
   tntrun: 10
   parkour: 8
+  mace: 10
+  pillars: 10
+  murder: 6
 
 # Sumo: one round lasts at most this long, then the player closer to the middle wins.
 sumo-round-seconds: 60

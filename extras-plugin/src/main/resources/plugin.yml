@@ -3,13 +3,18 @@ version: "${project.version}"
 main: net.chickensmp.extras.Extras
 api-version: "1.21"
 author: ChickenSMP
-description: /support, key all claim with W, Chicken Token fishing drop
+description: /support, /staffhelp, key all claim with W, Chicken Token fishing drop
 softdepend: [LuckPerms, ChickenSMPKeyAll]
 commands:
   support:
     description: Call a staff member for help
     usage: /support <message>
     aliases: [helpme]
+  staffhelp:
+    description: Shows every staff command you can use
+    usage: /staffhelp [category]
+    permission: chickensmp.support.see
+    aliases: [staffcommands, staffcmds, sh]
   claimkeys:
     description: Open a key claim window (players type W in chat)
     permission: chickensmp.extras.admin

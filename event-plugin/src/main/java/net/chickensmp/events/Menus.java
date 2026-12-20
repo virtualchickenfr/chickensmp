@@ -40,7 +40,7 @@ final class Menus implements Listener {
     // ------------------------------------------------------------ host: pick a game
 
     private static final int[] PVP_SLOTS = {10, 11};
-    private static final int[] MINI_SLOTS = {13, 14, 15, 16};
+    private static final int[] MINI_SLOTS = {13, 14, 15, 16, 22, 23, 24};
 
     void host(Player p) {
         Gui gui = new Gui(5, "Event host");
@@ -54,9 +54,9 @@ final class Menus implements Listener {
         gui.bg();
         EventGame g = plugin.current;
         for (int i : new int[]{1, 2, 19, 20}) gui.label(i, Material.RED_STAINED_GLASS_PANE, Text.RED + "&l⚔ PVP BATTLES", "&7Fresh vanilla world every time,", "&7pick one of the tier kits.");
-        for (int i : new int[]{4, 5, 6, 7, 22, 23, 24, 25}) gui.label(i, Material.LIME_STAINED_GLASS_PANE, Text.GREEN + "&l✦ MINIGAMES", "&7Built arenas, no kit needed.");
+        for (int i : new int[]{4, 5, 6, 7, 21, 25}) gui.label(i, Material.LIME_STAINED_GLASS_PANE, Text.GREEN + "&l✦ MINIGAMES", "&7Built arenas, no kit needed.");
         GameType[] pvp = {GameType.TEAMS, GameType.FFA};
-        GameType[] mini = {GameType.SPLEEF, GameType.SUMO, GameType.TNTRUN, GameType.PARKOUR};
+        GameType[] mini = {GameType.SPLEEF, GameType.SUMO, GameType.TNTRUN, GameType.PARKOUR, GameType.MACE, GameType.PILLARS, GameType.MURDER};
         for (int i = 0; i < pvp.length; i++) gameCard(gui, p, PVP_SLOTS[i], pvp[i], g);
         for (int i = 0; i < mini.length; i++) gameCard(gui, p, MINI_SLOTS[i], mini[i], g);
 

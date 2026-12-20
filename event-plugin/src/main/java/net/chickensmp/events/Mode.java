@@ -29,6 +29,9 @@ abstract class Mode {
             case SUMO -> new SumoMode(g);
             case TNTRUN -> new TntRunMode(g);
             case PARKOUR -> new ParkourMode(g);
+            case MACE -> new MaceRouletteMode(g);
+            case PILLARS -> new PillarsMode(g);
+            case MURDER -> new MurderMode(g);
         };
     }
 
@@ -91,6 +94,16 @@ abstract class Mode {
 
     /** Called after a player is knocked out or leaves. */
     void out(Participant pa) {}
+
+    /** Modes with their own win rule (murder mystery). true = handled, don't use the last-one-standing rule. */
+    boolean decideEnd() {
+        return false;
+    }
+
+    /** Time ran out: true = the mode ended the game itself. */
+    boolean timeUpEnd() {
+        return false;
+    }
 
     /** Race modes (parkour) end by finishing, not by knocking out. */
     boolean race() {
