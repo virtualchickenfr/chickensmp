@@ -1,0 +1,29 @@
+# ChickenSMPExtras - colours follow the EconomyCore palette.
+prefix-support: "&#00A4FC&lSUPPORT &r&7» &f"
+prefix-keyall: "&#00A4FC&lKEYALL &r&7» &f"
+prefix-token: "&#00A4FC&lTOKEN &r&7» &f"
+
+support:
+  cooldown-seconds: 60
+  min-length: 3
+  max-length: 120
+  # Runs when a staff member clicks [TP]
+  tp-command: "tp {player}"
+  sound: "minecraft:block.note_block.pling"
+  no-staff: "&#FC0000No staff member is online right now. &fOpen a ticket on &#FCE300store.chickensmp.net&f."
+
+keyall-claim:
+  # Word players type in chat (case doesn't matter)
+  word: "w"
+  default-seconds: 60
+  give-command: "keymanager add {player} {key} {amount}"
+
+token:
+  # Chance per caught fish (0.003 = 0.3 %)
+  chance: 0.003
+  material: NETHER_STAR
+  # Run when a player redeems a token
+  redeem-commands:
+    - "lp user {player} parent addtemp token 7d accumulate"
+  rank-name: "&#FCE300&lTOKEN"
+  days: 7
