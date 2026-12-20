@@ -1,0 +1,94 @@
+{
+ "player_spawn": [
+  56.5,
+  13,
+  96.5,
+  180.0
+ ],
+ "npc": [
+  56.5,
+  15,
+  26.5,
+  0.0
+ ],
+ "return_portal": {
+  "min": [
+   55,
+   13,
+   100
+  ],
+  "max": [
+   58,
+   17,
+   101
+  ],
+  "axis": "x",
+  "facing": "north",
+  "style": "void"
+ },
+ "gates": {
+  "hollow_depths": {
+   "min": [
+    9,
+    13,
+    55
+   ],
+   "max": [
+    10,
+    17,
+    58
+   ],
+   "axis": "z",
+   "facing": "east",
+   "style": "fire"
+  },
+  "frostfang_caverns": {
+   "min": [
+    102,
+    13,
+    55
+   ],
+   "max": [
+    103,
+    17,
+    58
+   ],
+   "axis": "z",
+   "facing": "west",
+   "style": "ice"
+  }
+ },
+ "center": [
+  56.5,
+  13,
+  56.5
+ ],
+ "void_y": 6,
+ "labels": {
+  "return": [
+   56.5,
+   20.2,
+   100.5
+  ],
+  "hollow_depths": [
+   9.5,
+   20.2,
+   56.5
+  ],
+  "frostfang_caverns": [
+   102.5,
+   20.2,
+   56.5
+  ],
+  "npc": [
+   56.5,
+   17.35,
+   26.5
+  ],
+  "crystal": [
+   56.5,
+   16.0,
+   56.5
+  ]
+ }
+}

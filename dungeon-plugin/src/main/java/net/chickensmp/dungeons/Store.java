@@ -1,0 +1,119 @@
+package net.chickensmp.dungeons;
+
+import java.io.File;
+import java.io.IOException;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.UUID;
+import org.bukkit.Location;
+import org.bukkit.configuration.ConfigurationSection;
+import org.bukkit.configuration.file.YamlConfiguration;
+
+/** Stats, cooldowns and return points (crash safety) on disk. */
+final class Store {
+    private final File statsFile, returnsFile;
+    private final YamlConfiguration stats, returns;
+
+    Store(File dir) {
+        dir.mkdirs();
+        statsFile = new File(dir, "stats.yml");
+        returnsFile = new File(dir, "returns.yml");
+        stats = YamlConfiguration.loadConfiguration(statsFile);
+        returns = YamlConfiguration.loadConfiguration(returnsFile);
+    }
+
+    private void save(YamlConfiguration y, File f) {
+        try {
+            y.save(f);
+        } catch (IOException ignored) {
+        }
+    }
+
+    // ---- return points ----
+    void setReturn(UUID u, Location l) {
+        returns.set(u.toString(), l);
+        save(returns, returnsFile);
+    }
+
+    Location getReturn(UUID u) {
+        Object o = returns.get(u.toString());
+        return o instanceof Location l && l.getWorld() != null ? l : null;
+    }
+
+    boolean hasReturn(UUID u) {
+        return returns.contains(u.toString());
+    }
+
+    void clearReturn(UUID u) {
+        returns.set(u.toString(), null);
+        save(returns, returnsFile);
+    }
+
+    // ---- cooldowns ----
+    long cooldownUntil(UUID u, String dungeon, String diff) {
+        return stats.getLong(u + ".cooldown." + dungeon + "." + diff, 0);
+    }
+
+    void setCooldown(UUID u, String dungeon, String diff, long until) {
+        stats.set(u + ".cooldown." + dungeon + "." + diff, until);
+        save(stats, statsFile);
+    }
+
+    void resetCooldowns(UUID u) {
+        stats.set(u + ".cooldown", null);
+        save(stats, statsFile);
+    }
+
+    // ---- stats ----
+    void recordClear(UUID u, String name, String dungeon, String diff, long seconds) {
+        String b = u + ".";
+        stats.set(b + "name", name);
+        stats.set(b + "clears." + dungeon + "." + diff, stats.getInt(b + "clears." + dungeon + "." + diff) + 1);
+        stats.set(b + "clears-total", stats.getInt(b + "clears-total") + 1);
+        long best = stats.getLong(b + "best." + dungeon + "." + diff, Long.MAX_VALUE);
+        if (seconds < best) stats.set(b + "best." + dungeon + "." + diff, seconds);
+        save(stats, statsFile);
+    }
+
+    void recordRun(UUID u, String name) {
+        stats.set(u + ".name", name);
+        stats.set(u + ".runs", stats.getInt(u + ".runs") + 1);
+        save(stats, statsFile);
+    }
+
+    int clears(UUID u) {
+        return stats.getInt(u + ".clears-total");
+    }
+
+    int runs(UUID u) {
+        return stats.getInt(u + ".runs");
+    }
+
+    int clears(UUID u, String dungeon, String diff) {
+        return stats.getInt(u + ".clears." + dungeon + "." + diff);
+    }
+
+    long best(UUID u, String dungeon, String diff) {
+        return stats.getLong(u + ".best." + dungeon + "." + diff, -1);
+    }
+
+    record Entry(String name, String diff, long seconds) {}
+
+    /** Fastest clears of one dungeon (best per player and difficulty). */
+    List<Entry> top(String dungeon, List<String> diffs) {
+        List<Entry> out = new ArrayList<>();
+        for (String k : stats.getKeys(false)) {
+            ConfigurationSection s = stats.getConfigurationSection(k);
+            if (s == null) continue;
+            for (String d : diffs) {
+                long t = s.getLong("best." + dungeon + "." + d, -1);
+                if (t > 0) out.add(new Entry(s.getString("name", "?"), d, t));
+            }
+        }
+        out.sort((a, b) -> {
+            int c = Integer.compare(diffs.indexOf(b.diff), diffs.indexOf(a.diff));
+            return c != 0 ? c : Long.compare(a.seconds, b.seconds);
+        });
+        return out;
+    }
+}

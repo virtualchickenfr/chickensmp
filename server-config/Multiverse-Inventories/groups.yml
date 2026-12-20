@@ -1,0 +1,12 @@
+groups:
+  default:
+    worlds:
+    - world
+    - world_the_end
+    - world_nether
+    - spawn1
+    - afk
+    - event_lobby
+    - chickensmp_dungeons
+    shares:
+    - all

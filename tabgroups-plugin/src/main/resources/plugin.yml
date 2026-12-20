@@ -1,0 +1,14 @@
+name: ChickenSMPTabGroups
+version: ${project.version}
+main: net.chickensmp.tabgroups.TabGroups
+api-version: '1.21'
+depend: [LuckPerms, packetevents]
+softdepend: [TAB]
+description: Tab list categories per rank, only shown while someone of that rank is online.
+commands:
+  tabgroups:
+    description: Tab categories
+    permission: chickensmp.tabgroups.admin
+permissions:
+  chickensmp.tabgroups.admin:
+    default: op

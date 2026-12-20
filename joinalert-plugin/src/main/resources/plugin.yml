@@ -1,0 +1,10 @@
+name: ChickenSMPJoinAlert
+version: ${project.version}
+main: net.chickensmp.joinalert.JoinAlert
+api-version: '1.21'
+softdepend: [Maintenance]
+description: Tells staff in game when someone tries to join during maintenance.
+permissions:
+  chickensmp.joinalert.see:
+    description: See join attempts during maintenance
+    default: op

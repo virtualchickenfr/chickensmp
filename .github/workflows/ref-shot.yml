@@ -1,0 +1,37 @@
+name: Reference screenshots
+on:
+  workflow_dispatch:
+    inputs:
+      url: { description: 'Page to capture', required: true }
+permissions:
+  contents: write
+jobs:
+  shot:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir s && cd s && npm init -y >/dev/null && npm i playwright >/dev/null && npx playwright install --with-deps chromium >/dev/null
+          cat > s.mjs <<'JS'
+          import { chromium, devices } from 'playwright';
+          import fs from 'fs';
+          const url = process.env.URL; const b = await chromium.launch();
+          for (const [n, opt] of [['desk', { viewport: { width: 1440, height: 900 } }], ['mob', devices['Pixel 7']]]) {
+            const p = await b.newPage(opt);
+            await p.goto(url, { waitUntil: 'networkidle', timeout: 60000 }).catch(() => {});
+            await p.waitForTimeout(3000);
+            for (let y = 0; y < 8000; y += 600) { await p.evaluate(v => scrollTo(0, v), y); await p.waitForTimeout(250); }
+            await p.addStyleTag({ content: '[data-aos]{opacity:1!important;transform:none!important} *{animation-play-state:paused!important}' }).catch(() => {}); await p.evaluate(() => { document.querySelectorAll('[data-aos]').forEach(e => e.classList.add('aos-animate')); document.querySelectorAll('#wm-ipp-base,#wm-ipp-print').forEach(e => e.remove()); scrollTo(0, 0); }); await p.waitForTimeout(1500);
+            await p.screenshot({ path: `out/${n}-full.png`, fullPage: true });
+            await p.screenshot({ path: `out/${n}-top.png` });
+            if (n === 'desk') {
+              fs.writeFileSync('out/page.html', await p.content());
+              const css = await p.evaluate(() => { const o = {}; for (const s of ['body','h1','h2','nav','a','button']) { const e = document.querySelector(s); if (e) { const c = getComputedStyle(e); o[s] = { font: c.fontFamily, size: c.fontSize, weight: c.fontWeight, color: c.color, bg: c.backgroundColor, ls: c.letterSpacing, tt: c.textTransform, radius: c.borderRadius }; } } return o; });
+              fs.writeFileSync('out/styles.json', JSON.stringify(css, null, 1));
+            }
+          }
+          await b.close();
+          JS
+          mkdir out && URL="${{ inputs.url }}" node s.mjs
+      - run: |
+          cd s/out && git init -q && git checkout -q -b ref-shots && git add . && git -c user.name=bot -c user.email=bot@x commit -qm shots
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ref-shots

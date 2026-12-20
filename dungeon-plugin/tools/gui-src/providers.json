@@ -1,0 +1,56 @@
+[
+ {
+  "type": "bitmap",
+  "file": "minecraft:font/chickensmp_dungeons/main.png",
+  "height": 184,
+  "ascent": 29,
+  "chars": [
+   "\ueb80"
+  ]
+ },
+ {
+  "type": "bitmap",
+  "file": "minecraft:font/chickensmp_dungeons/diff_hollow.png",
+  "height": 184,
+  "ascent": 29,
+  "chars": [
+   "\ueb81"
+  ]
+ },
+ {
+  "type": "bitmap",
+  "file": "minecraft:font/chickensmp_dungeons/diff_frost.png",
+  "height": 184,
+  "ascent": 29,
+  "chars": [
+   "\ueb82"
+  ]
+ },
+ {
+  "type": "bitmap",
+  "file": "minecraft:font/chickensmp_dungeons/loot.png",
+  "height": 184,
+  "ascent": 29,
+  "chars": [
+   "\ueb83"
+  ]
+ },
+ {
+  "type": "bitmap",
+  "file": "minecraft:font/chickensmp_dungeons/secret.png",
+  "height": 184,
+  "ascent": 29,
+  "chars": [
+   "\ueb84"
+  ]
+ },
+ {
+  "type": "bitmap",
+  "file": "minecraft:font/chickensmp_dungeons/diff_void.png",
+  "height": 184,
+  "ascent": 29,
+  "chars": [
+   "\ueb85"
+  ]
+ }
+]

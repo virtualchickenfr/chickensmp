@@ -1,0 +1,20 @@
+name: ChickenSMPDungeons
+version: '${project.version}'
+main: net.chickensmp.dungeons.Dungeons
+api-version: '1.21'
+author: ChickenSMP
+description: Instanced cave dungeons with parties, mob waves, loot and bosses.
+commands:
+  dungeon:
+    description: Open the dungeon menu
+    aliases: [dg, dungeons]
+permissions:
+  chickensmp.dungeons.use:
+    default: true
+  chickensmp.dungeons.admin:
+    default: op
+  chickensmp.dungeons.build:
+    default: op
+  chickensmp.dungeons.bypass:
+    description: No dungeon cooldowns
+    default: op

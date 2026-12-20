@@ -1,0 +1,124 @@
+name: Web preview screenshots
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build web version
+        run: |
+          npx --yes create-expo-app@latest build --template blank --yes
+          cp -r App.js app.json src assets build/
+          cd build
+          npx expo install expo-updates react-native-android-widget expo-constants expo-clipboard expo-status-bar expo-font @expo/vector-icons @expo-google-fonts/poppins @react-native-async-storage/async-storage react-native-safe-area-context react-dom react-native-web @expo/metro-runtime
+          npx expo export --platform web --output-dir dist
+          node -e 'const fs=require("fs");const f="dist/index.html";fs.writeFileSync(f,fs.readFileSync(f,"utf8").replace("</head>",fs.readFileSync("../scripts/web-head.html","utf8")+"</head>"))'
+      - name: Screenshots
+        run: |
+          cd build
+          npm i --no-save playwright serve
+          npx playwright install --with-deps chromium
+          (npx serve -s dist -l 4000 >/dev/null 2>&1 &)
+          sleep 4
+          cat > shot.mjs <<'JS'
+          import { chromium, devices } from 'playwright';
+          const b = await chromium.launch();
+          const p = await b.newPage({ ...devices['Pixel 7'] });
+          const errs = [];
+          p.on('pageerror', e => errs.push(e.message));
+          p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+          await p.goto('http://localhost:4000');
+          await p.waitForTimeout(4000);
+          await p.screenshot({ path: '../shots/1-home.png', fullPage: true });
+          for (const [n, label] of [['2-join', 'Join'], ['3-store', 'Store'], ['4-community', 'Community'], ['5-profile', 'Profile']]) {
+            await p.getByText(label, { exact: true }).last().click();
+            await p.waitForTimeout(1500);
+            await p.screenshot({ path: `../shots/${n}.png`, fullPage: true });
+          }
+          await p.getByText('Community', { exact: true }).last().click();
+          await p.waitForTimeout(800);
+          await p.getByText('Open a ticket', { exact: true }).first().click();
+          await p.waitForTimeout(1500);
+          await p.screenshot({ path: '../shots/6-ticket.png', fullPage: true });
+          // logged-in views with mocked backend data
+          const ctx2 = await b.newContext({ ...devices['Pixel 7'] });
+          await ctx2.addInitScript(() => { localStorage.setItem('csmp-token', 'a'.repeat(64)); localStorage.setItem('csmp-lang', 'de'); });
+          await ctx2.route('**/api/app?action=*', (route) => {
+            const u = route.request().url();
+            const now = Date.now();
+            const me = { uuid: '069a79f4-44e9-4726-a5be-fca90e38aaf5', name: 'Fuzed_d', stats: { uuid: '069a79f4-44e9-4726-a5be-fca90e38aaf5', name: 'Fuzed_d', online: true, rank: 'Core', groups: ['core', 'builder'], prefix: 'CORE', playtime: 20 * 3600 * 37, deaths: 12, playerKills: 31, mobKills: 842, jumps: 15400, walkCm: 21300000, joins: 88, firstPlayed: now - 86400000 * 40, lastSeen: now } };
+            const lb = { players: 3, playtime: [{ name: 'Fuzed_d', uuid: me.uuid, value: 20 * 3600 * 37 }, { name: 'Carbon2834', uuid: '853c80ef-3c37-49fd-aa49-938b674adae6', value: 20 * 3600 * 21 }], playerKills: [], mobKills: [] };
+            let body = {};
+            if (u.includes('action=me')) body = me;
+            else if (u.includes('action=leaderboard')) body = lb;
+            else if (u.includes('action=online')) body = { names: ['Fuzed_d', 'Carbon2834', 'ItzPinguTime'] };
+            else if (u.includes('action=daily')) body = { rewards: [{ key: 'basic', amount: 1 }, { key: 'basic', amount: 2 }, { key: 'plus', amount: 1 }, { key: 'plus', amount: 2 }, { key: 'core', amount: 1 }, { key: 'core', amount: 2 }, { key: 'supreme', amount: 1 }], claimedToday: false, streak: 3, nextIndex: 3, total: 9, undelivered: 1 };
+            else if (u.includes('action=discord')) body = { members: 412, online: 57 };
+            else if (u.includes('action=tickets')) body = { tickets: [{ id: 'A1B2C3', category: 'bug', subject: 'Chest verschwindet', createdAt: now - 3600000, delivered: true }] };
+            route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(body) });
+          });
+          const p2 = await ctx2.newPage();
+          p2.on('pageerror', e => errs.push('LOGGED-IN: ' + e.message));
+          await p2.goto('http://localhost:4000');
+          await p2.waitForTimeout(3500);
+          await p2.screenshot({ path: '../shots/7-home-in.png', fullPage: true });
+          await p2.getByText('Profil', { exact: true }).last().click();
+          await p2.waitForTimeout(2500);
+          await p2.screenshot({ path: '../shots/8-profile-in.png', fullPage: true });
+          await p2.getByText('Meine Tickets / neues Ticket', { exact: true }).first().click();
+          await p2.waitForTimeout(2000);
+          await p2.screenshot({ path: '../shots/9-ticket-in.png', fullPage: true });
+          // scroll helper: RN web scrolls inside the biggest overflow container
+          const scrollTo = async (pg, y) => pg.evaluate((y) => {
+            const els = [...document.querySelectorAll('div')].filter((e) => { const st = getComputedStyle(e); return (st.overflowY === 'auto' || st.overflowY === 'scroll') && e.scrollHeight > e.clientHeight + 10; });
+            els.sort((a, b2) => b2.scrollHeight - a.scrollHeight);
+            if (els[0]) els[0].scrollTop = y;
+          }, y);
+          // mobile: intro frame + scrolled home
+          const m = await b.newPage({ ...devices['Pixel 7'] });
+          m.on('pageerror', e => errs.push('MOBILE: ' + e.message));
+          await m.goto('http://localhost:4000');
+          await m.waitForTimeout(900);
+          await m.screenshot({ path: '../shots/m0-intro.png' });
+          await m.waitForTimeout(3000);
+          for (const [i, y] of [[1, 0], [2, 650], [3, 1300], [4, 2000]]) { await scrollTo(m, y); await m.waitForTimeout(1500); await m.screenshot({ path: `../shots/m${i}-home.png` }); }
+          // desktop
+          const d = await b.newPage({ viewport: { width: 1440, height: 900 } });
+          d.on('pageerror', e => errs.push('DESK: ' + e.message));
+          await d.goto('http://localhost:4000');
+          await d.waitForTimeout(800);
+          await d.screenshot({ path: '../shots/d0-intro.png' });
+          await d.waitForTimeout(3600);
+          await d.screenshot({ path: '../shots/d1-home.png' });
+          for (const [i, y] of [[2, 760], [3, 1500], [4, 2300]]) { await scrollTo(d, y); await d.waitForTimeout(1700); await d.screenshot({ path: `../shots/d${i}-home.png` }); }
+          try { const rc = d.locator('[data-glow=supreme]').first(); await rc.scrollIntoViewIfNeeded(); await d.waitForTimeout(1400); const bb = await rc.boundingBox(); await d.mouse.move(bb.x + bb.width * 0.2, bb.y + bb.height * 0.3, { steps: 8 }); await d.waitForTimeout(700); await d.screenshot({ path: '../shots/d4h-hover.png' }); await d.mouse.move(5, 5); } catch (e) { errs.push('HOVER: ' + e.message); }
+          for (const [n, label] of [['d5-join', 'Join'], ['d6-store', 'Store'], ['d7-community', 'Community']]) {
+            await d.getByText(label, { exact: true }).first().click();
+            await d.waitForTimeout(2400);
+            await d.screenshot({ path: `../shots/${n}.png` });
+          }
+          const fs = await import('fs');
+          fs.writeFileSync('../shots/errors.txt', errs.join('\n') || 'no errors');
+          await b.close();
+          JS
+          mkdir -p ../shots && node shot.mjs
+      - name: Push screenshots to preview-shots branch
+        if: always()
+        run: |
+          cd shots
+          git init -q -b preview-shots
+          git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Preview ${{ github.sha }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" preview-shots

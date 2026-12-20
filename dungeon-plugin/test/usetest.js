@@ -1,0 +1,18 @@
+const mineflayer=require('mineflayer'),fs=require('fs');const sleep=ms=>new Promise(r=>setTimeout(r,ms));const cmd=c=>fs.appendFileSync('server.in',c+'\n');
+let f=0;const ok=(c,m)=>{console.log((c?'PASS ':'FAIL ')+m);if(!c)f++};
+(async()=>{const b=mineflayer.createBot({host:'127.0.0.1',port:25599,username:'Usey',auth:'offline',version:'1.21.11'});await new Promise(r=>b.once('spawn',r));await sleep(1500);
+cmd('deop Usey');cmd('dungeon admin cooldown Usey');await sleep(500);
+b.chat('/dungeon');await sleep(3000);
+const pearls=()=>Object.values(b.entities).filter(e=>e.name==='ender_pearl').length;
+const give=async it=>{cmd('clear Usey');cmd('give Usey '+it+' 16');await sleep(800);await b.equip(b.inventory.items()[0],'hand');};
+await give('ender_pearl');const p0=b.entity.position.clone();b.look(0,0);b.activateItem();await sleep(1500);
+ok(pearls()===0,'hall: pearl not thrown');ok(b.inventory.items()[0]?.count===16,'hall: pearl kept');
+await give('snowball');b.activateItem();await sleep(800);ok(b.inventory.items()[0]?.count===16,'hall: snowball not usable');
+cmd('dungeon admin start hollow_depths normal Usey');await sleep(9000);
+await give('ender_pearl');const p1=b.entity.position.clone();b.look(0,0.3);b.activateItem();await sleep(2500);
+ok(b.inventory.items()[0]?.count===16 && b.entity.position.distanceTo(p1)<2,'run: pearl blocked');
+await give('bread');cmd('effect give Usey hunger 5 255');await sleep(3000);b.activateItem();await sleep(2500);b.deactivateItem();
+ok((b.inventory.items()[0]?.count??0)<16,'run: eating still works');
+cmd('dungeon admin stop');await sleep(1000);
+const log=fs.readFileSync('server.log','utf8');ok(!/Exception/.test(log),'no exceptions');
+console.log(f?'FAILED':'ALL PASSED');process.exit(0)})();

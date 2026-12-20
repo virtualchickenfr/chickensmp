@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "chickensmp:frost"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "chickensmp:frost"
+   }
+  ]
+ }
+}

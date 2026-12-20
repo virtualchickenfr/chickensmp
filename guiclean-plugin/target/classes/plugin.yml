@@ -1,0 +1,15 @@
+name: ChickenSMPGuiClean
+version: 1.0.0
+main: net.chickensmp.guiclean.GuiClean
+api-version: '1.21'
+author: ChickenSMP
+description: Hides decorative glass panes in all chest menus (client side only).
+depend: [packetevents]
+commands:
+  guiclean:
+    description: Toggle / reload
+    usage: /guiclean <on|off|reload|status>
+    permission: chickensmp.guiclean.admin
+permissions:
+  chickensmp.guiclean.admin:
+    default: op
