@@ -51,6 +51,16 @@ public final class Extras extends JavaPlugin implements Listener {
         saveDefaultConfig();
         tokenKey = new NamespacedKey(this, "chicken_token");
         getServer().getPluginManager().registerEvents(this, this);
+        getServer().getPluginManager().registerEvents(new Listener() {
+            @EventHandler(priority = EventPriority.HIGHEST)
+            public void onClick(org.bukkit.event.inventory.InventoryClickEvent e) {
+                if (e.getView().getTopInventory().getHolder() instanceof StaffHelp.Menu m) StaffHelp.click(e, m, Extras.this);
+            }
+            @EventHandler(priority = EventPriority.HIGHEST)
+            public void onDrag(org.bukkit.event.inventory.InventoryDragEvent e) {
+                if (e.getView().getTopInventory().getHolder() instanceof StaffHelp.Menu) e.setCancelled(true);
+            }
+        }, this);
         getLogger().info("ChickenSMPExtras ready (/support, /staffhelp, key claim, Chicken Token).");
     }
 
@@ -63,7 +73,7 @@ public final class Extras extends JavaPlugin implements Listener {
             case "claimkeys" -> claimKeys(s, a);
             case "chickentoken" -> tokenCmd(s, a);
             case "staffhelp" -> {
-                if (s instanceof Player pl) StaffHelp.show(pl, a);
+                if (s instanceof Player pl) StaffHelp.open(pl, a);
                 else s.sendMessage(c(StaffHelp.PRE + "&cOnly players can do that."));
             }
         }
@@ -73,7 +83,9 @@ public final class Extras extends JavaPlugin implements Listener {
     @Override public List<String> onTabComplete(CommandSender s, Command cmd, String label, String[] a) {
         if (cmd.getName().equalsIgnoreCase("staffhelp") && a.length == 1) {
             List<String> out = new ArrayList<>();
-            for (String k : StaffHelp.cats()) if (k.startsWith(a[0].toLowerCase(Locale.ROOT))) out.add(k);
+            List<String> opts = new ArrayList<>(StaffHelp.cats());
+            opts.add("chat");
+            for (String k : opts) if (k.startsWith(a[0].toLowerCase(Locale.ROOT))) out.add(k);
             return out;
         }
         return null;

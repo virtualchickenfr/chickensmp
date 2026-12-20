@@ -1,0 +1,16 @@
+name: ChickenSMPFarms
+version: "${project.version}"
+main: net.chickensmp.farms.Farms
+api-version: "1.21"
+author: ChickenSMP
+description: Faster plant growth for farms (kelp, bamboo, sugar cane, crops ...)
+commands:
+  chickenfarms:
+    description: Farm growth admin
+    usage: /chickenfarms <stats|scan [radius]|reload>
+    permission: chickensmp.farms.admin
+    aliases: [cfarms]
+permissions:
+  chickensmp.farms.admin:
+    description: /chickenfarms
+    default: op
