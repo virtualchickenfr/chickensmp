@@ -183,7 +183,7 @@ public final class Extras extends JavaPlugin implements Listener {
         if (!claimOpen) return;
         String msg = PlainTextComponentSerializer.plainText().serialize(e.message()).trim();
         if (!msg.equalsIgnoreCase(getConfig().getString("keyall-claim.word", "w"))) return;
-        e.setCancelled(true);
+        if (getConfig().getBoolean("keyall-claim.hide-word", false)) e.setCancelled(true);
         Player pl = e.getPlayer();
         Bukkit.getScheduler().runTask(this, () -> {
             String pre = p("prefix-keyall");

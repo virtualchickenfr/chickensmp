@@ -16,6 +16,8 @@ support:
 keyall-claim:
   # Word players type in chat (case doesn't matter)
   word: "w"
+  # true = the W is not shown in chat
+  hide-word: false
   default-seconds: 60
   give-command: "keymanager add {player} {key} {amount}"
 

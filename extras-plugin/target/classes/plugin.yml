@@ -1,5 +1,5 @@
 name: ChickenSMPExtras
-version: "1.4.0"
+version: "1.4.1"
 main: net.chickensmp.extras.Extras
 api-version: "1.21"
 author: ChickenSMP
