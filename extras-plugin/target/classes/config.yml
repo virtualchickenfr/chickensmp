@@ -2,6 +2,7 @@
 prefix-support: "&#00A4FC&lSUPPORT &r&7» &f"
 prefix-keyall: "&#00A4FC&lKEYALL &r&7» &f"
 prefix-token: "&#00A4FC&lTOKEN &r&7» &f"
+prefix-shards: "&#A303F9&lSHARDS &r&7» &f"
 
 support:
   cooldown-seconds: 60
@@ -35,3 +36,20 @@ banned-items:
   materials: [ELYTRA]
   # empty = nobody keeps them (also not owners with *)
   bypass-permission: ""
+
+rewards:
+  shard-command: "shardmanager add {player} {amount}"
+  welcome:
+    # Everyone who says welcome within {seconds} after a player's FIRST join gets shards (once per new player)
+    enabled: true
+    shards: 100
+    seconds: 60
+    words: [welcome, wlc, willkommen, wb]
+    hint: "  &fType &#00FC00welcome &fin the next &#FCE300{seconds}s &fto get &#A303F9{amount} shards&f!"
+  kill:
+    enabled: true
+    shards: 75
+    # Same killer + same victim only pays once per this time; same IP never pays
+    same-victim-cooldown-seconds: 300
+    allow-same-ip: false
+    skip-worlds-starting-with: [chickensmp_event_, chickensmp_dungeons, event_lobby, afk]

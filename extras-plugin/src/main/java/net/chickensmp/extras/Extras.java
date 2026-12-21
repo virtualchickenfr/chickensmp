@@ -49,9 +49,13 @@ public final class Extras extends JavaPlugin implements Listener {
 
     @Override public void onEnable() {
         saveDefaultConfig();
+        try (java.io.Reader r = new java.io.InputStreamReader(getResource("config.yml"), java.nio.charset.StandardCharsets.UTF_8)) {
+            getConfig().setDefaults(org.bukkit.configuration.file.YamlConfiguration.loadConfiguration(r));
+        } catch (Exception ex) { getLogger().warning("No default config: " + ex); }
         tokenKey = new NamespacedKey(this, "chicken_token");
         getServer().getPluginManager().registerEvents(this, this);
         getServer().getPluginManager().registerEvents(new BannedItems(this), this);
+        getServer().getPluginManager().registerEvents(new Rewards(this), this);
         getServer().getPluginManager().registerEvents(new Listener() {
             @EventHandler(priority = EventPriority.HIGHEST)
             public void onClick(org.bukkit.event.inventory.InventoryClickEvent e) {
