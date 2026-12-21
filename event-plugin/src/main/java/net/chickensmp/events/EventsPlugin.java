@@ -41,6 +41,7 @@ public final class EventsPlugin extends JavaPlugin {
         int cleaned = Worlds.cleanup();
         if (cleaned > 0) getLogger().info("Deleted " + cleaned + " old event world(s) left over from a crash.");
         getServer().getPluginManager().registerEvents(new Guard(this), this);
+        getServer().getPluginManager().registerEvents(new PillarsItems(this), this);
         getServer().getPluginManager().registerEvents(menus, this);
         lobby = new Lobby(this);
         getServer().getPluginManager().registerEvents(lobby, this);

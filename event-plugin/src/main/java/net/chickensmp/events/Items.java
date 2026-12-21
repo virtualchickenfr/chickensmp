@@ -22,6 +22,7 @@ final class Items {
     static NamespacedKey KIT;
     static NamespacedKey TOOL;
     static NamespacedKey KSLOT;
+    static NamespacedKey PF;
 
     private Items() {}
 
@@ -29,6 +30,7 @@ final class Items {
         KIT = new NamespacedKey(plugin, "kit");
         TOOL = new NamespacedKey(plugin, "tool");
         KSLOT = new NamespacedKey(plugin, "kslot");
+        PF = new NamespacedKey(plugin, "pf");
     }
 
     static ItemStack icon(Material m, String name, List<String> lore) {
@@ -96,6 +98,25 @@ final class Items {
     static String toolId(ItemStack it) {
         if (it == null || !it.hasItemMeta()) return null;
         return it.getItemMeta().getPersistentDataContainer().get(TOOL, PersistentDataType.STRING);
+    }
+
+    /** A named Pillars of Fortune power item. */
+    static ItemStack power(Material m, int amount, String id, String name, String... lore) {
+        ItemStack it = kit(m, amount);
+        ItemMeta meta = it.getItemMeta();
+        meta.displayName(Text.c(name).decoration(net.kyori.adventure.text.format.TextDecoration.ITALIC, false));
+        List<net.kyori.adventure.text.Component> l = new ArrayList<>();
+        for (String s : lore) l.add(Text.c(s).decoration(net.kyori.adventure.text.format.TextDecoration.ITALIC, false));
+        meta.lore(l);
+        meta.setEnchantmentGlintOverride(true);
+        meta.getPersistentDataContainer().set(PF, PersistentDataType.STRING, id);
+        it.setItemMeta(meta);
+        return it;
+    }
+
+    static String powerId(ItemStack it) {
+        if (it == null || !it.hasItemMeta()) return null;
+        return it.getItemMeta().getPersistentDataContainer().get(PF, PersistentDataType.STRING);
     }
 
     static boolean isKit(ItemStack it) {

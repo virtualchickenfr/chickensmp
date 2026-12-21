@@ -79,7 +79,7 @@ final class PillarsMode extends Mode {
 
     @Override
     void tick() {
-        int every = fast ? 60 : 100;
+        int every = fast ? 50 : 80;
         if (!fast && g.runTicks > g.maxTicks / 2) {
             fast = true;
             g.toEvent(o -> o.sendMessage(Text.c(Text.YELLOW + "⚡ &fItems come faster now!")));
@@ -94,7 +94,7 @@ final class PillarsMode extends Mode {
                 Player p = pa.player();
                 if (p == null) continue;
                 ItemStack it = randomItem();
-                p.getInventory().addItem(it).values().forEach(rest -> { }); // full inventory: the item is lost
+                give(p, it);
                 p.playSound(p.getLocation(), Sound.ENTITY_ITEM_PICKUP, 0.6f, 1.4f);
             }
         }
@@ -108,53 +108,85 @@ final class PillarsMode extends Mode {
 
     private record Loot(int weight, java.util.function.Supplier<ItemStack> make) { }
 
+    private static Loot v(int w, Material m, int n, Object... ench) {
+        return new Loot(w, () -> Items.kit(m, n, ench));
+    }
+
+    private static final String Y = Text.YELLOW, G = "&7";
     private static final List<Loot> LOOT = List.of(
-        new Loot(12, () -> Items.kit(Material.OAK_PLANKS, 16)),
-        new Loot(10, () -> Items.kit(Material.WHITE_WOOL, 16)),
-        new Loot(8, () -> Items.kit(Material.COBBLESTONE, 16)),
-        new Loot(5, () -> Items.kit(Material.GLASS, 8)),
-        new Loot(4, () -> Items.kit(Material.LADDER, 8)),
-        new Loot(3, () -> Items.kit(Material.COBWEB, 2)),
-        new Loot(6, () -> Items.kit(Material.STONE_SWORD, 1)),
-        new Loot(3, () -> Items.kit(Material.IRON_SWORD, 1)),
-        new Loot(1, () -> Items.kit(Material.DIAMOND_SWORD, 1, Enchantment.SHARPNESS, 1)),
-        new Loot(3, () -> Items.kit(Material.STONE_AXE, 1)),
-        new Loot(3, () -> Items.kit(Material.BOW, 1)),
-        new Loot(5, () -> Items.kit(Material.ARROW, 6)),
-        new Loot(2, () -> Items.kit(Material.CROSSBOW, 1)),
-        new Loot(5, () -> Items.kit(Material.SNOWBALL, 8)),
-        new Loot(5, () -> Items.kit(Material.EGG, 8)),
-        new Loot(3, () -> Items.kit(Material.FISHING_ROD, 1)),
-        new Loot(3, () -> Items.kit(Material.ENDER_PEARL, 1)),
-        new Loot(3, () -> Items.kit(Material.WIND_CHARGE, 2)),
-        new Loot(2, () -> Items.kit(Material.STICK, 1, Enchantment.KNOCKBACK, 2)),
-        new Loot(2, () -> Items.kit(Material.TNT, 1)),
-        new Loot(2, () -> Items.kit(Material.FLINT_AND_STEEL, 1)),
-        new Loot(2, () -> Items.kit(Material.WATER_BUCKET, 1)),
-        new Loot(1, () -> Items.kit(Material.LAVA_BUCKET, 1)),
-        new Loot(3, () -> Items.kit(Material.SHIELD, 1)),
-        new Loot(3, () -> Items.kit(Material.IRON_HELMET, 1)),
-        new Loot(3, () -> Items.kit(Material.IRON_CHESTPLATE, 1)),
-        new Loot(3, () -> Items.kit(Material.IRON_LEGGINGS, 1)),
-        new Loot(3, () -> Items.kit(Material.IRON_BOOTS, 1)),
-        new Loot(4, () -> Items.kit(Material.GOLDEN_APPLE, 1)),
-        new Loot(4, () -> Items.kit(Material.COOKED_BEEF, 4)),
-        new Loot(1, () -> Items.kit(Material.TOTEM_OF_UNDYING, 1)),
-        new Loot(2, () -> potion(PotionType.SWIFTNESS)),
-        new Loot(2, () -> potion(PotionType.LEAPING)),
-        new Loot(1, () -> potion(PotionType.SLOW_FALLING))
+        // blocks
+        v(10, Material.OAK_PLANKS, 16), v(8, Material.WHITE_WOOL, 16), v(7, Material.COBBLESTONE, 16),
+        v(5, Material.SANDSTONE, 16), v(4, Material.END_STONE, 12), v(4, Material.OAK_LOG, 8),
+        v(4, Material.GLASS, 12), v(3, Material.TERRACOTTA, 16), v(3, Material.BLUE_CONCRETE, 16),
+        v(3, Material.SCAFFOLDING, 8), v(4, Material.LADDER, 8), v(2, Material.SLIME_BLOCK, 4),
+        v(2, Material.HONEY_BLOCK, 4), v(2, Material.OBSIDIAN, 4), v(2, Material.SAND, 8),
+        v(2, Material.MAGMA_BLOCK, 4), v(2, Material.COBWEB, 3), v(1, Material.ANVIL, 1),
+        v(2, Material.POINTED_DRIPSTONE, 4), v(2, Material.POWDER_SNOW_BUCKET, 1), v(2, Material.SOUL_SAND, 6),
+        // weapons + tools
+        v(5, Material.WOODEN_SWORD, 1), v(5, Material.STONE_SWORD, 1), v(3, Material.IRON_SWORD, 1),
+        v(1, Material.DIAMOND_SWORD, 1, Enchantment.SHARPNESS, 1), v(1, Material.NETHERITE_SWORD, 1),
+        v(3, Material.STONE_AXE, 1), v(2, Material.IRON_AXE, 1), v(1, Material.DIAMOND_AXE, 1),
+        v(3, Material.IRON_PICKAXE, 1, Enchantment.EFFICIENCY, 3), v(2, Material.SHEARS, 1),
+        v(2, Material.IRON_SPEAR, 1), v(1, Material.DIAMOND_SPEAR, 1),
+        v(1, Material.MACE, 1), v(1, Material.TRIDENT, 1, Enchantment.LOYALTY, 3),
+        v(1, Material.TRIDENT, 1, Enchantment.RIPTIDE, 2),
+        v(3, Material.BOW, 1), v(1, Material.BOW, 1, Enchantment.PUNCH, 2), v(1, Material.BOW, 1, Enchantment.POWER, 3),
+        v(5, Material.ARROW, 8), v(1, Material.SPECTRAL_ARROW, 6), v(2, Material.CROSSBOW, 1),
+        v(1, Material.CROSSBOW, 1, Enchantment.MULTISHOT, 1), v(1, Material.CROSSBOW, 1, Enchantment.QUICK_CHARGE, 3),
+        v(4, Material.SNOWBALL, 12), v(4, Material.EGG, 12), v(3, Material.FISHING_ROD, 1),
+        v(3, Material.ENDER_PEARL, 1), v(1, Material.ENDER_PEARL, 3), v(3, Material.WIND_CHARGE, 3),
+        v(2, Material.STICK, 1, Enchantment.KNOCKBACK, 2), v(2, Material.TNT, 2), v(2, Material.FLINT_AND_STEEL, 1),
+        v(2, Material.FIRE_CHARGE, 2), v(2, Material.WATER_BUCKET, 1), v(1, Material.LAVA_BUCKET, 1),
+        v(1, Material.END_CRYSTAL, 1), v(2, Material.CHORUS_FRUIT, 3),
+        // armour
+        v(3, Material.SHIELD, 1), v(3, Material.CHAINMAIL_HELMET, 1), v(3, Material.CHAINMAIL_CHESTPLATE, 1),
+        v(3, Material.CHAINMAIL_LEGGINGS, 1), v(3, Material.CHAINMAIL_BOOTS, 1),
+        v(2, Material.IRON_HELMET, 1), v(2, Material.IRON_CHESTPLATE, 1), v(2, Material.IRON_LEGGINGS, 1), v(2, Material.IRON_BOOTS, 1),
+        v(1, Material.DIAMOND_HELMET, 1), v(1, Material.DIAMOND_CHESTPLATE, 1), v(1, Material.DIAMOND_LEGGINGS, 1), v(1, Material.DIAMOND_BOOTS, 1),
+        v(1, Material.IRON_BOOTS, 1, Enchantment.FEATHER_FALLING, 4), v(1, Material.TURTLE_HELMET, 1),
+        // food + potions
+        v(3, Material.GOLDEN_APPLE, 1), v(1, Material.GOLDEN_APPLE, 3), new Loot(1, () -> Items.kit(Material.ENCHANTED_GOLDEN_APPLE, 1)),
+        v(3, Material.COOKED_BEEF, 6), v(2, Material.BREAD, 8), v(1, Material.TOTEM_OF_UNDYING, 1),
+        new Loot(2, () -> potion(Material.SPLASH_POTION, PotionType.SWIFTNESS)),
+        new Loot(2, () -> potion(Material.SPLASH_POTION, PotionType.LEAPING)),
+        new Loot(1, () -> potion(Material.SPLASH_POTION, PotionType.SLOW_FALLING)),
+        new Loot(2, () -> potion(Material.SPLASH_POTION, PotionType.HEALING)),
+        new Loot(2, () -> potion(Material.SPLASH_POTION, PotionType.HARMING)),
+        new Loot(2, () -> potion(Material.SPLASH_POTION, PotionType.POISON)),
+        new Loot(2, () -> potion(Material.SPLASH_POTION, PotionType.SLOWNESS)),
+        new Loot(1, () -> potion(Material.SPLASH_POTION, PotionType.WEAKNESS)),
+        new Loot(2, () -> potion(Material.POTION, PotionType.STRENGTH)),
+        new Loot(2, () -> potion(Material.POTION, PotionType.REGENERATION)),
+        new Loot(1, () -> potion(Material.POTION, PotionType.INVISIBILITY)),
+        new Loot(1, () -> potion(Material.POTION, PotionType.FIRE_RESISTANCE)),
+        new Loot(1, () -> potion(Material.LINGERING_POTION, PotionType.HARMING)),
+        // custom power items (see PillarsItems)
+        new Loot(3, () -> Items.power(Material.FEATHER, 2, "leap", Y + "&lLeap Feather", G + "Right-click to jump far forward.")),
+        new Loot(2, () -> Items.power(Material.HEART_OF_THE_SEA, 1, "swap", "&#A303F9&lSwap Orb", G + "Right-click to swap places", G + "with the nearest player.")),
+        new Loot(3, () -> Items.power(Material.BRICK, 1, "bridge", "&#F97603&lInstant Bridge", G + "Right-click to build a bridge", G + "in front of you.")),
+        new Loot(2, () -> Items.power(Material.NETHER_BRICK, 1, "wall", "&#F97603&lInstant Wall", G + "Right-click to build a wall", G + "in front of you.")),
+        new Loot(3, () -> Items.power(Material.PRISMARINE_SHARD, 1, "rescue", "&#00A4FC&lRescue Platform", G + "Right-click to make a platform", G + "under you - even while falling!")),
+        new Loot(2, () -> Items.power(Material.ECHO_SHARD, 1, "tower", "&#00FC99&lSky Tower", G + "Right-click to shoot up", G + "on a 6 block tower.")),
+        new Loot(2, () -> Items.power(Material.BLAZE_POWDER, 1, "shockwave", "&#FC0000&lShockwave", G + "Right-click to knock away", G + "everyone close to you.")),
+        new Loot(2, () -> Items.power(Material.FIREWORK_STAR, 1, "magnet", "&#FC00E3&lMagnet", G + "Right-click to pull nearby", G + "players to you.")),
+        new Loot(1, () -> Items.power(Material.BLAZE_ROD, 1, "thunder", Y + "&lThunder Staff", G + "Right-click to strike lightning", G + "where you look.")),
+        new Loot(2, () -> Items.power(Material.AMETHYST_SHARD, 1, "levitate", "&#A303F9&lLevitation Wand", G + "Right-click a player to make", G + "them float for a few seconds.")),
+        new Loot(2, () -> Items.power(Material.MAGMA_CREAM, 2, "fireball", "&#F97603&lFireball", G + "Right-click to shoot an", G + "exploding fireball.")),
+        new Loot(2, () -> Items.power(Material.SNOWBALL, 4, "frost", "&#00A4FC&lFrost Ball", G + "Freezes the player you hit.")),
+        new Loot(2, () -> { ItemStack f = Items.power(Material.COD, 1, "slapfish", "&#1EB8E9&lSlap Fish", G + "Knocks players flying."); f.addUnsafeEnchantment(Enchantment.KNOCKBACK, 4); return f; }),
+        new Loot(2, () -> Items.power(Material.NAUTILUS_SHELL, 1, "lucky", "&#00FC00&lLucky Shell", G + "Right-click for 3 random items."))
     );
     private static final int TOTAL = LOOT.stream().mapToInt(Loot::weight).sum();
 
-    private static ItemStack potion(PotionType t) {
-        ItemStack it = Items.kit(Material.SPLASH_POTION, 1);
-        PotionMeta m = (PotionMeta) it.getItemMeta();
-        m.setBasePotionType(t);
-        it.setItemMeta(m);
+    private static ItemStack potion(Material m, PotionType t) {
+        ItemStack it = Items.kit(m, 1);
+        PotionMeta pm = (PotionMeta) it.getItemMeta();
+        pm.setBasePotionType(t);
+        it.setItemMeta(pm);
         return it;
     }
 
-    private static ItemStack randomItem() {
+    static ItemStack randomItem() {
         int r = ThreadLocalRandom.current().nextInt(TOTAL);
         for (Loot l : LOOT) {
             r -= l.weight();
@@ -164,6 +196,16 @@ final class PillarsMode extends Mode {
     }
 
     // --------------------------------------------------------------- rules
+
+    /** Gives an item, drops it at the player's feet if the inventory is full. */
+    static void give(Player p, ItemStack it) {
+        for (ItemStack rest : p.getInventory().addItem(it).values()) p.getWorld().dropItem(p.getLocation(), rest);
+    }
+
+    @Override
+    boolean itemDrops() {
+        return true;
+    }
 
     @Override
     boolean damage(Participant victim, Participant attacker, EntityDamageEvent e) {

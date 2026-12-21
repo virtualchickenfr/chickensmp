@@ -269,11 +269,20 @@ final class Guard implements Listener {
 
     @EventHandler(priority = EventPriority.HIGHEST)
     public void onDrop(PlayerDropItemEvent e) {
+        Participant pd = playing(e.getPlayer());
+        if (pd != null && game().mode.itemDrops() && Items.toolId(e.getItemDrop().getItemStack()) == null) {
+            e.setCancelled(false);
+            return;
+        }
         if (session(e.getPlayer()) || eventWorld(e.getPlayer().getWorld())) e.setCancelled(true);
     }
 
     @EventHandler(priority = EventPriority.HIGHEST)
     public void onPickup(EntityPickupItemEvent e) {
+        if (e.getEntity() instanceof Player pl && playing(pl) != null && game().mode.itemDrops() && Items.isKit(e.getItem().getItemStack())) {
+            e.setCancelled(false);
+            return;
+        }
         if (eventWorld(e.getEntity().getWorld())) e.setCancelled(true);
     }
 

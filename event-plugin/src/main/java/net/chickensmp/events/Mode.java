@@ -70,6 +70,11 @@ abstract class Mode {
         return false;
     }
 
+    /** Players may drop and pick up event items while the game runs. */
+    boolean itemDrops() {
+        return false;
+    }
+
     /** Natural modes: find and load the arena, then run done (main thread). */
     void prepareTerrain(Runnable done) {
         done.run();

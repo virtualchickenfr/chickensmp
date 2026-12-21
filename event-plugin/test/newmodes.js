@@ -81,6 +81,22 @@ function back(b, item, n, label) { ok(count(b, item) === n && b.inventory.items(
     ok(under && under.name === 'bedrock', 'pillars: standing on a bedrock pillar (' + (under && under.name) + ')');
     ok(A.inventory.items().length >= 1 && B.inventory.items().length >= 1, 'pillars: got random items (' + A.inventory.items().map(i => i.name) + ')');
     ok(!has(A, 'diamond'), 'pillars: own items are stored away');
+    { const n0 = A.inventory.items().reduce((a, i) => a + i.count, 0); const first = A.inventory.items()[0];
+      await A.tossStack(first).catch(() => {}); await sleep(800);
+      const n1 = A.inventory.items().reduce((a, i) => a + i.count, 0);
+      ok(n1 < n0, `pillars: dropping an item works (${n0} -> ${n1})`); }
+    { con(`give ${A.username} nautilus_shell[custom_data={PublicBukkitValues:{"chickensmpevents:pf":"lucky","chickensmpevents:kit":1b}}] 1`); await sleep(800);
+      const sh = A.inventory.items().find((i) => i.name === 'nautilus_shell');
+      if (sh) { await A.equip(sh, 'hand'); const c0 = A.inventory.items().length; A.activateItem(); await sleep(800); A.deactivateItem();
+        ok(!has(A, 'nautilus_shell') && A.inventory.items().length >= c0, 'pillars: Lucky Shell gives items (' + c0 + ' -> ' + A.inventory.items().length + ')'); }
+      else ok(false, 'pillars: lucky shell given'); }
+    { con(`give ${A.username} feather[custom_data={PublicBukkitValues:{"chickensmpevents:pf":"leap","chickensmpevents:kit":1b}}] 1`); await sleep(800);
+      const f = A.inventory.items().find((i) => i.name === 'feather'); await A.equip(f, 'hand'); const y0 = A.entity.position.y;
+      let gotVel = null; A._client.on('entity_velocity', (pk) => { if (pk.entityId === A.entity.id && pk.velocity.y > 0.3) gotVel = pk.velocity; });
+      A.activateItem(); let maxY = y0; for (let i = 0; i < 10; i++) { await sleep(100); maxY = Math.max(maxY, A.entity.position.y); } A.deactivateItem();
+      setMark(); con('data get entity Alpha Pos'); await sleep(500); const mm = since().match(/Pos.*?\[([-0-9.]+)d, ([-0-9.]+)d, ([-0-9.]+)d\]/); console.log('server pos after leap', mm && mm[0], 'y0', y0);
+      if (mm) maxY = Math.max(maxY, +mm[2]);
+      ok(maxY > y0 + 1 || gotVel, 'pillars: Leap Feather launches (vel packet ' + JSON.stringify(gotVel) + ' ' + (maxY - y0).toFixed(2) + ' feather=' + has(A,'feather') + ' vel=' + JSON.stringify(A.entity.velocity) + ')'); await sleep(3000); }
     setMark(); con(`execute as ${C.username} at @s run tp @s ~ 20 ~`);
     ok(await waitLog(/Charlie is out/, 6000), 'pillars: falling into the void = out');
     setMark(); con('event stop');
