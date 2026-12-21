@@ -48,6 +48,15 @@ rewards:
     seconds: 60
     words: [welcome, wlc, willkommen, wb]
     hint: "  &fType &#00FC00welcome &fin the next &#FCE300{seconds}s &fto get &#A303F9{amount} shards&f!"
+  owner-join:
+    # When one of these players joins, everyone who types the claim word (W) within {seconds} gets the money (once per join)
+    enabled: true
+    owners: [Fuzed_d, CARBON2834, .Carbon2834, ChickenSMP_]
+    seconds: 60
+    command: "moneymanager add {player} 100000"
+    amount-text: "100,000$"
+    # Same owner rejoining within this time does not start a new claim
+    cooldown-minutes: 30
   kill:
     enabled: true
     shards: 75

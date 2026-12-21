@@ -21,6 +21,11 @@ final class Rewards implements Listener {
     private final Map<UUID, Long> fresh = new ConcurrentHashMap<>();
     private final Map<UUID, Set<UUID>> greeted = new ConcurrentHashMap<>();
     private final Map<String, Long> killPairs = new HashMap<>();
+    // owner join: type W for money
+    private volatile long ownerUntil;
+    private volatile String ownerName;
+    private final Set<UUID> ownerClaimed = ConcurrentHashMap.newKeySet();
+    private final Map<String, Long> ownerLastJoin = new ConcurrentHashMap<>();
 
     Rewards(Extras pl) { this.pl = pl; }
 
@@ -30,6 +35,53 @@ final class Rewards implements Listener {
         String cmd = pl.getConfig().getString("rewards.shard-command", "shardmanager add {player} {amount}")
                 .replace("{player}", p.getName()).replace("{amount}", String.valueOf(amount));
         Bukkit.dispatchCommand(Bukkit.getConsoleSender(), cmd);
+    }
+
+    @EventHandler(priority = EventPriority.MONITOR)
+    public void onOwnerJoin(PlayerJoinEvent e) {
+        if (!pl.getConfig().getBoolean("rewards.owner-join.enabled", true)) return;
+        Player p = e.getPlayer();
+        boolean owner = false;
+        for (String n : pl.getConfig().getStringList("rewards.owner-join.owners")) if (n.equalsIgnoreCase(p.getName())) owner = true;
+        if (!owner) return;
+        long now = System.currentTimeMillis();
+        long cd = pl.getConfig().getInt("rewards.owner-join.cooldown-minutes", 30) * 60000L;
+        Long last = ownerLastJoin.get(p.getName().toLowerCase(Locale.ROOT));
+        if (last != null && now - last < cd) return;
+        ownerLastJoin.put(p.getName().toLowerCase(Locale.ROOT), now);
+        int secs = pl.getConfig().getInt("rewards.owner-join.seconds", 60);
+        String amount = pl.getConfig().getString("rewards.owner-join.amount-text", "100,000$");
+        Bukkit.getScheduler().runTaskLater(pl, () -> {
+            if (!p.isOnline()) return;
+            ownerClaimed.clear();
+            ownerName = p.getName();
+            ownerUntil = System.currentTimeMillis() + secs * 1000L;
+            String word = pl.getConfig().getString("keyall-claim.word", "w").toUpperCase(Locale.ROOT);
+            for (String line : pl.getConfig().getStringList("rewards.owner-join.broadcast").isEmpty()
+                    ? List.of("", "  &#1EB8E9&l\u262C OWNER ONLINE \u262C", "  &#FCE300{owner} &fjust joined! Type &#00FC00&l{word} &fin the next &#FCE300{seconds}s &fto get &#00FC00{amount}&f!", "")
+                    : pl.getConfig().getStringList("rewards.owner-join.broadcast"))
+                Bukkit.broadcast(Extras.c(line.replace("{owner}", p.getName()).replace("{word}", word)
+                        .replace("{seconds}", String.valueOf(secs)).replace("{amount}", amount)));
+            for (Player o : Bukkit.getOnlinePlayers()) o.playSound(o.getLocation(), Sound.ENTITY_PLAYER_LEVELUP, 0.6f, 1.4f);
+        }, 40L);
+    }
+
+    @EventHandler(priority = EventPriority.MONITOR)
+    public void onOwnerW(AsyncChatEvent e) {
+        if (System.currentTimeMillis() > ownerUntil) return;
+        String msg = PlainTextComponentSerializer.plainText().serialize(e.message()).trim();
+        if (!msg.equalsIgnoreCase(pl.getConfig().getString("keyall-claim.word", "w"))) return;
+        Player p = e.getPlayer();
+        if (p.getName().equalsIgnoreCase(ownerName)) return;
+        if (!ownerClaimed.add(p.getUniqueId())) return;
+        String amount = pl.getConfig().getString("rewards.owner-join.amount-text", "100,000$");
+        String cmd = pl.getConfig().getString("rewards.owner-join.command", "moneymanager add {player} 100000").replace("{player}", p.getName());
+        Bukkit.getScheduler().runTask(pl, () -> {
+            if (!p.isOnline()) return;
+            Bukkit.dispatchCommand(Bukkit.getConsoleSender(), cmd);
+            p.sendMessage(Extras.c(pl.getConfig().getString("prefix-money", "&#00FC00&lMONEY &r&7\u00bb &f") + "You got &#00FC00" + amount + " &ffor welcoming &#FCE300" + ownerName + "&f!"));
+            p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.7f, 1.2f);
+        });
     }
 
     @EventHandler(priority = EventPriority.MONITOR)
