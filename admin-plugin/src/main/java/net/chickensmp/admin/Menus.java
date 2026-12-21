@@ -468,7 +468,7 @@ public final class Menus {
             info.add("Everyone online gets");
             info.add("&#FCE300" + amount + "x " + k[1] + "&f.");
             if (!k[3].isEmpty()) info.add("Random chance: &#FCE300" + k[3].replace(".0", "") + "%");
-            Material icon = k[0].equals("random") ? Material.ENDER_EYE : Material.TRIPWIRE_HOOK;
+            Material icon = k[0].equals("random") ? Material.ENDER_EYE : candle(k[0], k[2]);
             ItemStack it = Text.item(icon, Text.title(k[2], k[1]), Text.lore("Key All", k[2], info, Text.action(k[2], "CLICK", "to Start")));
             it.setAmount(Math.max(1, Math.min(64, amount)));
             m.set(slots[i] + 9, it, (q, c) -> {
@@ -493,5 +493,35 @@ public final class Menus {
         nav(m, (q, c) -> main(q));
         m.frame();
         m.open(p);
+    }
+
+    /** Key icon = candle in the key's colour. */
+    static Material candle(String id, String hex) {
+        switch (id.toLowerCase()) {
+            case "basic": return Material.LIME_CANDLE;
+            case "plus": return Material.LIGHT_BLUE_CANDLE;
+            case "core": case "elite": return Material.GREEN_CANDLE;
+            case "supreme": return Material.YELLOW_CANDLE;
+            case "crimson": return Material.RED_CANDLE;
+            case "cherry": return Material.PINK_CANDLE;
+            default: break;
+        }
+        try {
+            java.awt.Color c = java.awt.Color.decode("#" + hex.replace("#", ""));
+            float[] h = java.awt.Color.RGBtoHSB(c.getRed(), c.getGreen(), c.getBlue(), null);
+            if (h[1] < 0.2f) return h[2] > 0.6f ? Material.WHITE_CANDLE : Material.GRAY_CANDLE;
+            float d = h[0] * 360;
+            if (d < 15 || d >= 345) return Material.RED_CANDLE;
+            if (d < 40) return Material.ORANGE_CANDLE;
+            if (d < 70) return Material.YELLOW_CANDLE;
+            if (d < 100) return Material.LIME_CANDLE;
+            if (d < 160) return Material.GREEN_CANDLE;
+            if (d < 200) return Material.CYAN_CANDLE;
+            if (d < 230) return Material.LIGHT_BLUE_CANDLE;
+            if (d < 260) return Material.BLUE_CANDLE;
+            if (d < 290) return Material.PURPLE_CANDLE;
+            if (d < 320) return Material.MAGENTA_CANDLE;
+            return Material.PINK_CANDLE;
+        } catch (Exception e) { return Material.WHITE_CANDLE; }
     }
 }
