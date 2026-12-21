@@ -27,3 +27,11 @@ token:
     - "lp user {player} parent addtemp token 7d accumulate"
   rank-name: "&#FCE300&lTOKEN"
   days: 7
+
+banned-items:
+  # Removed from player inventories, ender chests, containers when opened, shulker boxes and bundles.
+  # Can't be picked up either.
+  enabled: true
+  materials: [ELYTRA]
+  # empty = nobody keeps them (also not owners with *)
+  bypass-permission: ""

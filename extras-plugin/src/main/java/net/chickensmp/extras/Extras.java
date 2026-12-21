@@ -51,6 +51,7 @@ public final class Extras extends JavaPlugin implements Listener {
         saveDefaultConfig();
         tokenKey = new NamespacedKey(this, "chicken_token");
         getServer().getPluginManager().registerEvents(this, this);
+        getServer().getPluginManager().registerEvents(new BannedItems(this), this);
         getServer().getPluginManager().registerEvents(new Listener() {
             @EventHandler(priority = EventPriority.HIGHEST)
             public void onClick(org.bukkit.event.inventory.InventoryClickEvent e) {

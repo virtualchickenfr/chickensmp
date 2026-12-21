@@ -1,0 +1,34 @@
+name: ChickenSMPExtras
+version: "1.3.0"
+main: net.chickensmp.extras.Extras
+api-version: "1.21"
+author: ChickenSMP
+description: /support, /staffhelp, key all claim with W, Chicken Token fishing drop
+softdepend: [LuckPerms, ChickenSMPKeyAll]
+commands:
+  support:
+    description: Call a staff member for help
+    usage: /support <message>
+    aliases: [helpme]
+  staffhelp:
+    description: Shows every staff command you can use
+    usage: /staffhelp [category]
+    permission: chickensmp.support.see
+    aliases: [staffcommands, staffcmds, sh]
+  claimkeys:
+    description: Open a key claim window (players type W in chat)
+    permission: chickensmp.extras.admin
+  chickentoken:
+    description: Chicken Token admin command
+    permission: chickensmp.extras.admin
+    aliases: [ctoken]
+permissions:
+  chickensmp.support.see:
+    description: Receives /support calls
+    default: op
+  chickensmp.support.bypass:
+    description: No /support cooldown
+    default: op
+  chickensmp.extras.admin:
+    description: /claimkeys and /chickentoken
+    default: op
