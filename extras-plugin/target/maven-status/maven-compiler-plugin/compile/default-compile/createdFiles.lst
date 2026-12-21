@@ -2,6 +2,7 @@ net/chickensmp/extras/StaffHelp.class
 net/chickensmp/extras/StaffHelp$Menu.class
 net/chickensmp/extras/StaffHelp$Entry.class
 net/chickensmp/extras/Rewards.class
+net/chickensmp/extras/VoiceMute.class
 net/chickensmp/extras/Extras$1.class
 net/chickensmp/extras/Extras.class
 net/chickensmp/extras/BannedItems.class

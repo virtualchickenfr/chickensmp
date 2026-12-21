@@ -56,6 +56,9 @@ public final class Extras extends JavaPlugin implements Listener {
         getServer().getPluginManager().registerEvents(this, this);
         getServer().getPluginManager().registerEvents(new BannedItems(this), this);
         getServer().getPluginManager().registerEvents(new Rewards(this), this);
+        if (getServer().getPluginManager().getPlugin("voicechat") != null) {
+            try { VoiceMute.register(this); } catch (Throwable t) { getLogger().warning("Voice mute failed: " + t); }
+        }
         getServer().getPluginManager().registerEvents(new Listener() {
             @EventHandler(priority = EventPriority.HIGHEST)
             public void onClick(org.bukkit.event.inventory.InventoryClickEvent e) {

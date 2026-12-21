@@ -64,3 +64,8 @@ rewards:
     same-victim-cooldown-seconds: 300
     allow-same-ip: false
     skip-worlds-starting-with: [chickensmp_event_, chickensmp_dungeons, event_lobby, afk]
+
+voice-mute:
+  # Players muted with /mute (ChickenSMPAC) can't talk in voice chat either
+  enabled: true
+  message: "&#FC0000You are muted &7- &fvoice chat is disabled."
