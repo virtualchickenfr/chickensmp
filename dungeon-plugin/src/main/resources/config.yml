@@ -6,7 +6,7 @@ prefix: "&#F97603&lDUNGEONS &r&7» &f"
 # Java players after join; players who don't load it (Bedrock, declined) see normal text menus.
 custom-screens: true
 gui-pack:
-  url: "https://raw.githubusercontent.com/virtualchickenfr/chickensmp/media/pack/dungeons-gui-c8cc6c49.zip"
+  url: "https://store.chickensmp.net/pack/dungeons-gui-c8cc6c49.zip"
   delay-ticks: 100
 
 # Dungeon lobby "The Delvers' Hall" (a big cave in the dungeon world): /dungeon teleports there,
