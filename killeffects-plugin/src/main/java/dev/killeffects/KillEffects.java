@@ -89,7 +89,7 @@ public final class KillEffects
 extends JavaPlugin
 implements Listener,
 TabExecutor {
-    static final String VERSION = "4.4.0";
+    static final String VERSION = "5.0.0";
     static final UUID PACK_ID = UUID.nameUUIDFromBytes("ChickenSMPKillEffects".getBytes(StandardCharsets.UTF_8));
     final SecureRandom random = new SecureRandom();
     private final Map<UUID, Store.Profile> profiles = new ConcurrentHashMap<UUID, Store.Profile>();
@@ -143,7 +143,7 @@ TabExecutor {
 
     void load() {
         this.reloadConfig();
-        Map<String, KillEffect> map = new LinkedHashMap<String, KillEffect>(Effects3.all());
+        Map<String, KillEffect> map = new LinkedHashMap<String, KillEffect>(Effects5.all());
         this.effects = new LinkedHashMap<String, KillEffect>();
         for (KillEffect killEffect : map.values()) {
             String string = "effects." + killEffect.id() + ".";
@@ -158,7 +158,7 @@ TabExecutor {
             this.byRarity.put(r, new ArrayList<KillEffect>());
         }
         for (KillEffect killEffect : this.effects.values()) {
-            if (Effects3.EXCLUSIVE.contains(killEffect.id())) continue;
+            if (Effects5.EXCLUSIVE.contains(killEffect.id())) continue;
             this.byRarity.get(killEffect.rarity()).add(killEffect);
         }
         this.crates.clear();
@@ -213,8 +213,8 @@ TabExecutor {
     private String migrated(String id) {
         String cur = id;
         for (int i = 0; i < 5 && cur != null && !this.effects.containsKey(cur); i++) {
-            String next = Effects3.MIGRATE.get(cur);
-            if (next == null) next = Effects3.LEGACY.get(cur);
+            String next = Effects5.MIGRATE.get(cur);
+            if (next == null) next = Effects5.LEGACY.get(cur);
             cur = next;
         }
         return cur != null && this.effects.containsKey(cur) ? cur : null;
@@ -260,7 +260,7 @@ TabExecutor {
         if (profile != null && profile.owned.contains(killEffect.id())) {
             return true;
         }
-        if (Effects3.EXCLUSIVE.contains(killEffect.id())) return false;
+        if (Effects5.EXCLUSIVE.contains(killEffect.id())) return false;
         return player.hasPermission(killEffect.permission()) || player.hasPermission("killeffects.rarity." + killEffect.rarity().key()) || player.hasPermission("killeffects.effect.*");
     }
 
@@ -710,7 +710,7 @@ TabExecutor {
     private List<KillEffect> resolve(String string) {
         if (string.equalsIgnoreCase("all") || string.equals("*")) {
             ArrayList<KillEffect> all = new ArrayList<KillEffect>(this.effects.values());
-            all.removeIf(e -> Effects3.EXCLUSIVE.contains(e.id()));
+            all.removeIf(e -> Effects5.EXCLUSIVE.contains(e.id()));
             return all;
         }
         Rarity rarity = Rarity.parse(string);
@@ -826,6 +826,15 @@ TabExecutor {
                 break;
             }
             case "play": {
+                if (stringArray.length == 8) { // tests: /ke play <effect> <victim> <x> <y> <z> <killer x> <killer z>
+                    KillEffect e = this.effects.get(stringArray[1].toLowerCase(Locale.ROOT));
+                    Player v = Bukkit.getPlayerExact(stringArray[2]);
+                    if (e == null || v == null) { commandSender.sendMessage("unknown effect or player"); return; }
+                    double[] n = new double[5];
+                    for (int i = 0; i < 5; i++) n[i] = Double.parseDouble(stringArray[3 + i]);
+                    this.play(e, new Location(v.getWorld(), n[0], n[1], n[2]), v, new Location(v.getWorld(), n[3], n[1], n[4]));
+                    return;
+                }
                 if (!(commandSender instanceof Player)) {
                     this.send(commandSender, "error.players-only", new Object[0]);
                     return;

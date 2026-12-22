@@ -47,7 +47,7 @@ final class MysteryRoll {
     static List<KillEffect> pool(KillEffects p, Player pl) {
         List<KillEffect> l = new ArrayList<>();
         for (KillEffect e : p.effects().values()) {
-            if (Effects3.EXCLUSIVE.contains(e.id()) || p.owns(pl, e)) continue;
+            if (Effects5.EXCLUSIVE.contains(e.id()) || p.owns(pl, e)) continue;
             l.add(e);
         }
         return l;
@@ -164,7 +164,7 @@ final class MysteryRoll {
         KillEffect first = won.get(0);
         int rgb = first.rarity().rgb;
         List<KillEffect> all = new ArrayList<>(p.effects().values());
-        all.removeIf(e -> Effects3.EXCLUSIVE.contains(e.id()));
+        all.removeIf(e -> Effects5.EXCLUSIVE.contains(e.id()));
 
         // opening
         fx.sound("minecraft:block.ender_chest.open", 1.2f, 0.6f);

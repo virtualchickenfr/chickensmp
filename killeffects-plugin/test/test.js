@@ -10,7 +10,7 @@ const check = (ok, what) => { console.log((ok ? 'PASS ' : 'FAIL ') + what); if (
 
 function bot(name) {
   return new Promise((res, rej) => {
-    const b = mineflayer.createBot({ host, port: 25565, username: name, version: '1.21.11' });
+    const b = mineflayer.createBot({ host, port: +(process.env.BOT_PORT || 25565), username: name, version: '1.21.11' });
     b.once('spawn', () => res(b));
     b.once('error', rej);
     b.once('kicked', r => rej(new Error('kicked ' + JSON.stringify(r))));
@@ -19,9 +19,9 @@ function bot(name) {
 
 async function count(type) {
   const mark = log().length;
-  const near = ['chicken', 'phantom'].includes(type) ? ',x=0,y=-60,z=0,distance=..40' : '';
+  const near = ',x=0,y=-60,z=0,distance=..60';
   cmd(`execute if entity @e[type=${type}${near}]`);
-  await sleep(600);
+  await sleep(350);
   const m = log().slice(mark).match(/Test passed\. Count: (\d+)|Test failed/i);
   return m && m[1] ? +m[1] : 0;
 }
@@ -30,13 +30,15 @@ async function count(type) {
   const startLen = log().length;
   const a = await bot('Killer');
   const v = await bot('Victim');
-  cmd('op Killer'); cmd('difficulty peaceful'); cmd('gamerule doMobSpawning false'); cmd('kill @e[type=chicken]');
+  cmd('op Killer'); cmd('gamerule spawn_mobs false'); cmd('kill @e[type=!player]');
   cmd('tp Killer 0 -60 0'); cmd('tp Victim 0 -60 4');
   await sleep(1500);
-  const all = process.argv.length > 2 ? process.argv.slice(2) : ['tombstone', 'anvil', 'bone_pile', 'ez', 'confetti_pop', 'ice_cube', 'tnt', 'ground_slam', 'rocket', 'vortex', 'balloon',
-    'explode', 'thunder_strike', 'phantom', 'meteor', 'dragon_breath', 'ascension', 'shattered', 'black_hole_x', 'judgement', 'chicken_god', 'banned'];
+  const src = fs.readFileSync(__dirname + '/../src/main/java/dev/killeffects/Effects5.java', 'utf8');
+  const all = process.argv.length > 2 ? process.argv.slice(2) : [...src.matchAll(/add\("([a-z_0-9]+)"/g)].map(m => m[1]);
   cmd('ke list');
   await sleep(800);
+  const everything = async () => { let n = 0; for (const t of ['mannequin', 'block_display', 'item_display', 'text_display', 'chicken', 'phantom', 'bee', 'spider', 'firework_rocket']) n += await count(t); return n; };
+  const base = await everything();   // other plugins (name tags)
   for (const id of all) {
     const before = log().length;
     a.chat('/ke play ' + id);
@@ -44,10 +46,13 @@ async function count(type) {
     const n = await count('mannequin') + await count('block_display') + await count('item_display') + await count('text_display') + await count('firework_rocket');
     const failed = / failed: |Exception/.test(log().slice(before));
     check(n > 0 && !failed, `play ${id}: ${n} displays`);
-    await sleep(4500);
+    await sleep(id === 'chicken_god' || id === 'supernova' ? 4500 : 3500);
+    // every effect cleans up after itself
+    const rest = await everything() - base;
+    check(rest === 0 && !/ failed: |Exception/.test(log().slice(before)), `clean after ${id} (${rest} left)`);
   }
   await sleep(6000);
-  const left = await count('block_display') + await count('item_display') + await count('mannequin') + await count('text_display') + await count('chicken') + await count('phantom') + await count('firework_rocket');
+  const left = await everything() - base;
   check(left === 0, 'everything removed afterwards (' + left + ')');
   // preview (only the viewer)
   a.chat('/ke preview judgement');

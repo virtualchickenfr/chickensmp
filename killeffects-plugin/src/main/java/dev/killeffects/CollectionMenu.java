@@ -73,7 +73,7 @@ implements Gui {
         ArrayList<KillEffect> arrayList = new ArrayList<KillEffect>();
         for (KillEffect killEffect3 : this.plugin.effects().values()) {
             if (this.filter != null && killEffect3.rarity() != this.filter) continue;
-            if (Effects3.EXCLUSIVE.contains(killEffect3.id()) && !this.plugin.owns(this.viewer, killEffect3)) continue;
+            if (Effects5.EXCLUSIVE.contains(killEffect3.id()) && !this.plugin.owns(this.viewer, killEffect3)) continue;
             arrayList.add(killEffect3);
         }
         arrayList.sort((killEffect, killEffect2) -> killEffect.rarity() != killEffect2.rarity() ? Integer.compare(killEffect.rarity().ordinal(), killEffect2.rarity().ordinal()) : 0);
@@ -131,7 +131,7 @@ implements Gui {
             this.inv.setItem(49, star);
         }
         n = this.plugin.ownedCount(this.viewer);
-        int n3 = (int) this.plugin.effects().values().stream().filter(e -> !Effects3.EXCLUSIVE.contains(e.id()) || this.plugin.owns(this.viewer, e)).count();
+        int n3 = (int) this.plugin.effects().values().stream().filter(e -> !Effects5.EXCLUSIVE.contains(e.id()) || this.plugin.owns(this.viewer, e)).count();
         this.inv.setItem(51, Gui.head(this.viewer.getUniqueId(), this.plugin.gui("collection.profile", "player", this.viewer.getName()), this.plugin.guiList("collection.profile-lore", "owned", n, "total", n3, "percent", n3 == 0 ? 0 : n * 100 / n3, "kills", KillEffects.num(profile.kills), "opened", KillEffects.num(profile.opened))));
     }
 

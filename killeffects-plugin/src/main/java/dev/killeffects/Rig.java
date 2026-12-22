@@ -111,7 +111,7 @@ final class Rig {
 
     private static void recolor(Model model, Material m) {
         for (Model.Part p : model.parts) {
-            if (p.d instanceof org.bukkit.entity.BlockDisplay bd && bd.isValid()) bd.setBlock(m.createBlockData());
+            if (p.d instanceof org.bukkit.entity.BlockDisplay bd) bd.setBlock(m.createBlockData());
         }
         for (Model k : model.kids) recolor(k, m);
     }

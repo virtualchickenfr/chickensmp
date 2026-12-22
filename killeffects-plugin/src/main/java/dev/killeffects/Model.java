@@ -31,7 +31,9 @@ final class Model {
     final Vector3f lpos;
     Quaternionf lrot = new Quaternionf();
     float scale = 1f;
-    private boolean shown;
+    /** squash and stretch of this model's own parts (props) */
+    final Vector3f stretch = new Vector3f(1f, 1f, 1f);
+    private boolean shown, gone;
 
     static final class Part {
         final Display d;
@@ -39,6 +41,10 @@ final class Model {
         final Vector3f size;
         final boolean centered;
         boolean free;
+        /** in the world? parts are created with the model and added with their first apply(), so nobody sees them in a wrong pose */
+        boolean added;
+        /** turn of the item itself (item displays show models from behind) */
+        Quaternionf pre = new Quaternionf();
 
         Part(Display d, Vector3f off, Vector3f size, boolean centered) {
             this.d = d;
@@ -71,11 +77,10 @@ final class Model {
     Model box(Object mat, double x, double y, double z, double sx, double sy, double sz) {
         if (fx.world == null) return this;
         BlockData data = mat instanceof Material m ? m.createBlockData() : Bukkit.createBlockData(String.valueOf(mat));
-        BlockDisplay bd = fx.world.spawn(spawnLoc(), BlockDisplay.class, e -> {
-            e.setBlock(data);
-            fx.prepareDisplay(e);
-            e.setTransformation(tiny());
-        });
+        BlockDisplay bd = fx.world.createEntity(spawnLoc(), BlockDisplay.class);
+        bd.setBlock(data);
+        fx.prepareDisplay(bd);
+        bd.setTransformation(tiny());
         fx.trackEntity(bd);
         parts.add(new Part(bd, new Vector3f((float) x, (float) y, (float) z), new Vector3f((float) sx, (float) sy, (float) sz), false));
         return this;
@@ -94,14 +99,23 @@ final class Model {
     /** An item (rendered flat or as a block item) centred on (cx,cy,cz). */
     Model item(ItemStack stack, double cx, double cy, double cz, double size) {
         if (fx.world == null) return this;
-        ItemDisplay id = fx.world.spawn(spawnLoc(), ItemDisplay.class, e -> {
-            e.setItemStack(stack);
-            e.setItemDisplayTransform(ItemDisplay.ItemDisplayTransform.FIXED);
-            fx.prepareDisplay(e);
-            e.setTransformation(tiny());
-        });
+        ItemDisplay id = fx.world.createEntity(spawnLoc(), ItemDisplay.class);
+        id.setItemStack(stack);
+        id.setItemDisplayTransform(ItemDisplay.ItemDisplayTransform.FIXED);
+        fx.prepareDisplay(id);
+        id.setTransformation(tiny());
         fx.trackEntity(id);
         parts.add(new Part(id, new Vector3f((float) cx, (float) cy, (float) cz), new Vector3f((float) size, (float) size, (float) size), true));
+        return this;
+    }
+
+    /** A model of our resource pack, front = +z. Pivot is the middle of its bottom (or its centre). */
+    Model pack(String model, boolean centre) {
+        ItemStack it = new ItemStack(Material.STICK);
+        it.setData(io.papermc.paper.datacomponent.DataComponentTypes.ITEM_MODEL, net.kyori.adventure.key.Key.key("chickensmp", model));
+        int n = parts.size();
+        item(it, 0, centre ? 0 : 1.5, 0, 1);
+        if (parts.size() > n) parts.get(n).pre = new Quaternionf().rotateY((float) Math.PI);
         return this;
     }
 
@@ -171,6 +185,12 @@ final class Model {
         return this;
     }
 
+    /** Squash and stretch: x/z and y factor. */
+    Model squash(double xz, double y) {
+        stretch.set((float) xz, (float) y, (float) xz);
+        return this;
+    }
+
     Vector3f effPos() {
         if (parent == null) return new Vector3f(lpos);
         Vector3f p = new Vector3f(lpos).mul(parent.effScale());
@@ -192,13 +212,17 @@ final class Model {
         Quaternionf rot = effRot();
         float s = effScale();
         for (Part p : parts) {
-            if (p.free || p.d == null || !p.d.isValid()) continue;
-            Vector3f t = new Vector3f(p.off).mul(s);
+            if (p.free || p.d == null || p.added && !p.d.isValid()) continue;
+            Vector3f t = new Vector3f(p.off).mul(s).mul(stretch);
             rot.transform(t);
             t.add(pos);
-            Vector3f sc = new Vector3f(p.size).mul(s);
+            Vector3f sc = new Vector3f(p.size).mul(s).mul(stretch);
             sc.set(Math.max(TINY, sc.x), Math.max(TINY, sc.y), Math.max(TINY, sc.z));
-            push(p.d, t, rot, sc, dur);
+            push(p.d, t, new Quaternionf(rot).mul(p.pre), sc, dur);
+            if (!p.added) {
+                p.added = true;
+                if (!gone) fx.world.addEntity(p.d);
+            }
         }
         for (Model k : kids) k.apply(dur);
         return this;
@@ -214,7 +238,7 @@ final class Model {
     Model show(int dur) {
         if (shown) return this;
         shown = true;
-        fx.later(2, () -> apply(dur));
+        apply(dur);
         for (Model k : kids) k.shown = true;
         return this;
     }
@@ -255,7 +279,7 @@ final class Model {
             if (dir.lengthSquared() < 0.0001f) dir.set((float) fx.rand(1), 0.5f, (float) fx.rand(1));
             dir.normalize().add((float) fx.rand(0.5), (float) (up + fx.rnd.nextDouble() * 0.5), (float) fx.rand(0.5));
             dir.normalize().mul((float) (power * (0.6 + fx.rnd.nextDouble() * 0.7)));
-            Quaternionf spin = new Quaternionf().rotateXYZ((float) fx.rand(3), (float) fx.rand(3), (float) fx.rand(3)).mul(rot);
+            Quaternionf spin = new Quaternionf().rotateXYZ((float) fx.rand(3), (float) fx.rand(3), (float) fx.rand(3)).mul(rot).mul(p.pre);
             Vector3f end = new Vector3f(t).add(dir);
             push(p.d, end, spin, new Vector3f(TINY, TINY, TINY), dur);
         }
@@ -263,6 +287,7 @@ final class Model {
     }
 
     void remove() {
+        gone = true;
         for (Part p : parts) {
             if (p.d != null && p.d.isValid()) p.d.remove();
         }
