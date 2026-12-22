@@ -1,23 +1,26 @@
-run 51182271169 – confirm last hero member
+run 51182574588 – last hero member
 
-[22:07:13] server state: running, ram 3.1 GB, disk 64.4 GB
-[22:07:15] > lp bulkupdate confirm 9086
-    lp bulkupdate confirm 9086
-    [23:07:13 INFO]: [LP] Operation with id 9086 does not exist or has expired.
-[22:07:18] not seen within 3s: ~never~
-[22:07:20] > lp sync
+[22:08:42] server state: running, ram 3.0 GB, disk 64.4 GB
+[22:08:44] > lp bulkupdate users delete "permission == group.hero"
+    lp bulkupdate users delete "permission == group.hero"
+    [23:08:42 INFO]: [LP] Bulk update operation was queued. (DELETE FROM users WHERE permission = group.hero)
+    [23:08:42 INFO]: [LP] Run /lp bulkupdate confirm 0686 to execute the update.
+[22:08:46] > lp bulkupdate confirm 0686
+    lp bulkupdate confirm 0686
+    [23:08:44 INFO]: [LP] Running bulk update.
+    [23:08:44 INFO]: [LP] Bulk update completed successfully.
+    [23:08:44 INFO]: [LP] Total affected nodes: 1
+    [23:08:44 INFO]: [LP] Total affected users: 1
+    [23:08:44 INFO]: [LP] Total affected groups: 0
+[22:08:50] not seen within 4s: ~never~
+[22:08:52] > lp sync
     lp sync
-    [23:07:18 INFO]: [LP] An update task has been requested, please wait.
-    [23:07:19 INFO]: [LP] Update task complete.
-[22:07:23] not seen within 3s: ~never~
-[22:07:25] > lp group hero listmembers
+    [23:08:50 INFO]: [LP] An update task has been requested, please wait.
+    [23:08:51 INFO]: [LP] Update task complete.
+[22:08:55] not seen within 3s: ~never~
+[22:08:56] > lp group hero listmembers
     lp group hero listmembers
-    [23:07:23 INFO]: [LP] Searching for users and groups who inherit from hero...
-    [23:07:23 INFO]: [LP] Found 2 entries from 1 users and 1 groups.
-    [23:07:23 INFO]: [LP] Showing user entries:    (page 1 of 1 - 1 entries)
-    [23:07:23 INFO]: > .hyperxd49 
-    [23:07:23 INFO]: [LP] Showing group entries:    (page 1 of 1 - 1 entries)
-    [23:07:23 INFO]: > elite 
-[22:07:27] > list
-    list
-    [23:07:25 INFO]: There are 1 of a max of 500 players online: CarbonCPVP
+    [23:08:55 INFO]: [LP] Searching for users and groups who inherit from hero...
+    [23:08:55 INFO]: [LP] Found 1 entries from 0 users and 1 groups.
+    [23:08:55 INFO]: [LP] Showing group entries:    (page 1 of 1 - 1 entries)
+    [23:08:55 INFO]: > elite 
