@@ -1,0 +1,6 @@
+run 51171587480 – access test
+
+[21:15:02] server state: running, ram 2.3 GB, disk 64.4 GB
+[21:15:04] > list
+    list
+    [22:15:02 INFO]: There are 1 of a max of 500 players online: CarbonCPVP
