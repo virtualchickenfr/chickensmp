@@ -70,7 +70,7 @@ public final class Cutscenes implements Listener, CommandExecutor, TabCompleter 
     }
 
     private boolean run(CommandSender s, String[] a) {
-        String P = "&#A303F9&lCUTSCENE &r&7» ";
+        String P = "&#00A4FC&lCUTSCENE &r&7» ";
         if (a.length == 0) {
             s.sendMessage(c(P + "&f/cutscene event [text] &7| &f/cutscene join [player] &7| &f/cutscene stop"));
             return true;
