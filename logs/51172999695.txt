@@ -1,0 +1,90 @@
+run 51172999695 – backup + small reads
+
+[21:21:34] server state: running, ram 2.3 GB, disk 64.4 GB
+[21:21:36] > list
+    list
+    [22:21:34 INFO]: There are 0 of a max of 500 players online: 
+[21:21:37] > save-all
+    save-all
+    [22:21:36 INFO]: Saving the game (this may take a moment!)
+    [22:21:36 INFO]: Saved the game
+[21:21:42] waited 5s
+[21:21:43] api POST /backups
+{"object":"backup","attributes":{"uuid":"df4e2d73-9d68-4f35-b635-273a0a88f6cc","is_successful":false,"is_locked":false,"name":"Before update 2026-12-22","ignored_files":[],"checksum":null,"bytes":0,"created_at":"2026-12-22T22:21:43+01:00","completed_at":null}}
+[21:21:43] read /plugins/Auction/gui/wipe_confirm.yml (1321 chars)
+-----8<-----
+gui:
+  # %player% is the target player being wiped.
+  title: "&f\uEAF0\uEA06\uF808\uF806\uF804\uF801&7%player%"
+  # Number of rows (1-6). Default 3.
+  rows: 3
+
+# Each element sets its own slot via SLOT (0-based, must fit inside rows*9).
+# Invalid/out-of-range SLOT falls back to the default and logs a warning.
+
+# The center warning block. Placeholders: %player% %listings%.
+item:
+  SLOT: 13
+  MATERIAL: INFESTED_DEEPSLATE
+  TITLE: "&#FC0000&lWIPE &#FC0000%player%"
+  LORE:
+    - "&7Danger Zone"
+    - ""
+    - "&#FC0000Information"
+    - "&fPermanently delete ALL"
+    - "&fauction data for this"
+    - "&fplayer, online or not."
+    - ""
+    - "&#FCE300⚑ &fListings: &#FCE300%listings%"
+    - "&#FCE300⚑ &fTransactions: &#FCE300all"
+    - ""
+    - "&#FC0000⚠ &#FC0000&lTHIS CANNOT BE UNDONE"
+
+cancel:
+  SLOT: 11
+  MATERIAL: INFESTED_STONE
+  TITLE: "&#FC0000&lCANCEL"
+  LORE:
+    - "&7Cancel Wipe"
+    - ""
+    - "&#FC0000Information"
+    - "&fCancel and keep all"
+    - "&fdata intact."
+    - ""
+    - "&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to Cancel"
+
+confirm:
+  SLOT: 15
+  MATERIAL: INFESTED_COBBLESTONE
+  TITLE: "&#00FC00&lCONFIRM"
+  LORE:
+    - "&7Confirm Wipe"
+    - ""
+    - "&#00FC00Information"
+    - "&fWipe all data for"
+    - "&f%player%&f."
+    - ""
+    - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Confirm"
+
+-----8<-----
+[21:21:43] read /plugins/ChickenSMPGuiClean/config.yml (310 chars)
+-----8<-----
+# Hides glass panes in every chest menu (only what players see - menus still work the same).
+enabled: true
+# Panes with a real name (buttons) are kept. Only unnamed / blank-named panes are hidden.
+keep-named: true
+# Menus whose title contains one of these (colour codes ignored) are left alone
+skip-titles: []
+
+-----8<-----
+[21:21:44] read /plugins/ChickenSMPDungeons/config.yml (241 chars, grep gui-pack|url|npc|lobby|portal)
+-----8<-----
+lobby:
+  npc: false
+  npc-skin: ChickenSMP_
+spawn-portal:
+gui-pack:
+  url: https://raw.githubusercontent.com/virtualchickenfr/Chickensmp-App/8f0cda197e7e9f3d2d9c5938ceefe85d5c811c05/pack/dungeons-gui-c8cc6c49.zip
+- event_lobby
+lobby-portals:
+-----8<-----
