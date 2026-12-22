@@ -13,7 +13,8 @@ import org.bukkit.inventory.ItemStack;
 
 /** A chest menu: every click is cancelled, slots can have an action. refresh() runs every second while open. */
 final class Gui implements InventoryHolder {
-    private final Inventory inv;
+    private Inventory inv;
+    private String plainTitle; // set when the title is a picture
     private final Map<Integer, Consumer<InventoryClickEvent>> actions = new HashMap<>();
     Runnable refresh;
 
@@ -29,6 +30,7 @@ final class Gui implements InventoryHolder {
     private Gui(int rows, char glyph, String title, boolean picture) {
         inv = Bukkit.createInventory(this, rows * 9, picture
             ? Text.c("&f\uEAF0" + glyph + "\uF808\uF806\uF804\uF801&8" + Text.caps(title)) : Text.c("&8" + Text.caps(title)));
+        if (picture) plainTitle = title;
     }
 
     @Override
@@ -95,6 +97,13 @@ final class Gui implements InventoryHolder {
     }
 
     void open(Player p) {
+        // Bedrock players (Floodgate UUID) don't have the resource pack: normal title
+        if (plainTitle != null && p.getUniqueId().getMostSignificantBits() == 0) {
+            Inventory plain = Bukkit.createInventory(this, inv.getSize(), Text.c("&8" + Text.caps(plainTitle)));
+            plain.setContents(inv.getContents());
+            inv = plain;
+            plainTitle = null;
+        }
         p.openInventory(inv);
     }
 

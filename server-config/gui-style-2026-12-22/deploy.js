@@ -1,6 +1,6 @@
 // Runs in the panel page (built-in browser tab "seed", https://panel.penguhost.com/). Paste, then: await D.check(); await D.write(); await D.jars(); await D.pack(); await D.verify()
 window.D=(()=>{
-const REF='ab26c39ced71bb977eb470b321aa10e75652fdc8',RAW='https://raw.githubusercontent.com/virtualchickenfr/chickensmp/'+REF+'/',DAY='2026-12-22';
+const REF='f2431525f1779b9924c56b1ba1d68c1cabb42376',RAW='https://raw.githubusercontent.com/virtualchickenfr/chickensmp/'+REF+'/',DAY='2026-12-22';
 const X=()=>decodeURIComponent((document.cookie.match(/XSRF-TOKEN=([^;]+)/)||[])[1]||'');
 const SV=window.S||'/api/client/servers/b11147a6';
 const call=async(p,o={})=>{const r=await fetch(SV+p,{...o,headers:{Accept:'application/json','X-XSRF-TOKEN':X(),...(o.headers||{})}});if(!r.ok)throw new Error(r.status+' '+p+' '+(await r.text()).slice(0,200));return r;};
@@ -26,5 +26,13 @@ return{
  async pack(){const d='/plugins/ChickenSMPPackHost';await js('/files/rename','PUT',{root:d,files:[{from:'pack.zip',to:'pack.zip.bak-'+DAY+'-style'}]});
   await js('/files/pull','POST',{url:RAW+'pack-2026-12-22c.zip',directory:d,filename:'pack.zip',foreground:true});
   const l=await(await call('/files/list?directory='+encodeURIComponent(d))).json();return l.data.map(x=>x.attributes.name+' '+x.attributes.size).join('\n');},
+ // Bedrock (Geyser) and cracked players back on (owner 2026-12-22 20:05); shows what was changed
+ async open(){const out=[];const l=(await(await call('/files/list?directory=%2Fplugins')).json()).data.map(x=>x.attributes.name);
+  const g=l.filter(n=>/geyser|floodgate|ChickenSMPAuth/i.test(n));out.push(g.join(', '));
+  if(!l.includes('Geyser-Spigot.jar')&&l.includes('Geyser-Spigot.jar.disabled')){await js('/files/rename','PUT',{root:'/plugins',files:[{from:'Geyser-Spigot.jar.disabled',to:'Geyser-Spigot.jar'}]});out.push('Geyser on');}
+  const sp=await get('/server.properties');let n=sp.replace(/^online-mode=.*$/m,'online-mode=false').replace(/^enforce-secure-profile=.*$/m,'enforce-secure-profile=false').replace(/^white-list=.*$/m,m=>m);
+  out.push(sp.split('\n').filter(x=>/^(online-mode|enforce-secure-profile|white-list|enforce-whitelist|spawn-protection)=/.test(x)).join(' '));
+  if(n!==sp){await put('/server.properties.bak-'+DAY+'-open',sp);await put('/server.properties',n);out.push('server.properties changed');}
+  const y=await get('/plugins/Geyser-Spigot/config.yml').catch(e=>'ERR '+e.message);out.push(y.split('\n').filter(x=>/^\s*(port|webrtc-port|address|auth-type|clone-remote-port|advertise)/i.test(x)).join(' | '));return out.join('\n');},
  async verify(){const bad=[];const ks=Object.keys(CFG);for(let i=0;i<ks.length;i+=4){await Promise.all(ks.slice(i,i+4).map(async f=>{if(state[f]==='written'&&(await get(f)).replace(/\r\n/g,'\n')!==LIVE[f].replace(/\r\n/g,'\n'))bad.push(f);}));await nap(150);}return 'rewritten by the server: '+(bad.join('\n')||'none');}
 };})();'loaded';

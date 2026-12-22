@@ -26,7 +26,8 @@ t=recolor_text(load(E+'announcement/reminder.yml'))
 def block(t,name,c):
     m=re.search(r'(?ms)^  '+name+r':\n.*?(?=^  [a-z]+:|\Z)',t);b=m[0]
     b=re.sub(r'&#(?!5865F2)[0-9A-F]{6}',c,b);return t[:m.start()]+b+t[m.end():]
-t=re.sub(r'(?ms)^  bedrock:\n.*?(?=^  [a-z]+:|\Z)','',t) # Bedrock is off since 2026-12-21
+# Bedrock is back on (2026-12-22 evening): cfg.json has the reminder again
+# t=re.sub(r'(?ms)^  bedrock:\n.*?(?=^  [a-z]+:|\Z)','',t) # Bedrock is off since 2026-12-21
 t=t.replace('&#FFC31C',Y)
 for n,c in dict(app=B,website=B,daily=Y,tickets=B,keyall=G,referral=M,quests=B).items():
     if re.search(r'(?m)^  '+n+':',t): t=block(t,n,c)
