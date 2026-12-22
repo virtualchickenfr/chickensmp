@@ -139,7 +139,7 @@ final class Menu implements Listener {
                 "&f&#FCE300/nick off &fremoves it",
                 "&f&#FCE300/realname <nick> &fshows who it is",
                 "",
-                "&#00A4FC&lHero&7: name   &#00FC00&lTitan&7: colours",
+                "&#00A4FC&lPlus&7: name   &#00FC00&lTitan&7: colours",
                 "&#A303F9&lMythic&7: gradients   &#F97603&lImmortal&7: bold")));
         inv.setItem(CLOSE, item(Material.BARRIER, "&#FC0000&lCLOSE", List.of()));
         h.actions.put(CLOSE, "close");

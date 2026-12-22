@@ -316,6 +316,13 @@ for ix in range(2, W - 2, 6):
 # Everything above stays exactly as it was (the staff's hall edits are stored relative to it), and the north side
 # (own portal of the owner) is left alone.
 R2 = np.random.default_rng(1700)
+# The staff built their own Frostfang gate of ice and glass (live lobby-edits.txt, x 86..105, z 47..70): nothing of 1.7
+# goes in there, only the invisible light.
+_put = setb
+def staff_gate(px, pz, m=0): return px >= 86 - m and 44 - m <= pz <= 73 + m
+def setb(px, py, pz, s):
+    if staff_gate(int(px), int(pz)) and not s.startswith("light["): return
+    _put(px, py, pz, s)
 SOFT = ("air", "light", "short_grass", "fern", "moss_carpet", "azalea", "flowering_azalea", "brown_mushroom", "red_mushroom", "glow_lichen", "snow")
 def base(px, py, pz): return get(px, py, pz).split("[")[0]
 def soft(px, py, pz): return base(px, py, pz) in SOFT
@@ -500,8 +507,8 @@ def colonnade(gx, el, dr):
             if get(ix, FY + 1, iz) and True: clear(ix, FY + 1, FY + 4, iz)
             setb(ix, FY, iz, ("lava[level=0]" if el == "fire" else "water[level=0]")); setb(ix, FY - 1, iz, p["dark"])
         for sd in (-3, 3): clear(ix, FY + 1, FY + 4, CZ + sd); setb(ix, FY, CZ + sd, p["trim"] if off % 3 == 0 else p["body"])
-facade(GX_W, "fire", 1); facade(GX_E, "ice", -1)
-colonnade(GX_W, "fire", 1); colonnade(GX_E, "ice", -1)
+facade(GX_W, "fire", 1)
+colonnade(GX_W, "fire", 1)
 
 # south: arch of the way home
 for iz in (PZ - 7, PZ - 13):
@@ -548,12 +555,15 @@ def head(ix, iz):
     ys = np.nonzero(air[ix, :, iz])[0]; return int(ys.max() - ys.min()) if len(ys) else 0
 def spire(ix, g, iz, h, r, lean, mats):
     """leaning crystal prism"""
+    skip = staff_gate(ix, iz, 4)
     for t in range(-2, h):
         k = 1 - max(0, t) / h; rr = r * k ** .75
         cx_, cz_ = ix + lean[0] * t, iz + lean[1] * t
         for ax in range(int(cx_ - r - 1), int(cx_ + r + 2)):
             for az in range(int(cz_ - r - 1), int(cz_ + r + 2)):
-                if abs(ax - cx_) + abs(az - cz_) <= rr * 1.35 + .35: setb(ax, g + t, az, mats[int(R2.integers(len(mats)))])
+                if abs(ax - cx_) + abs(az - cz_) <= rr * 1.35 + .35:
+                    m_ = mats[int(R2.integers(len(mats)))]
+                    if not skip: setb(ax, g + t, az, m_)
 placed = []
 def spots(cond, n, gap, rad=2):
     out = []

@@ -63,7 +63,7 @@ public final class EventsPlugin extends JavaPlugin {
         getServer().getPluginManager().registerEvents(lobbyShow, this);
         pvp = new PvpBoost(this);
         spare = new Spare(this);
-        spare.schedule(20L * 60);
+        spare.schedule(1L); // right at the start (live hotfix 2026-12-22 21:00)
         getServer().getPluginManager().registerEvents(pvp, this);
         // after a /reload: put back anyone who is still saved
         for (Player p : Bukkit.getOnlinePlayers()) if (store.has(p.getUniqueId())) {
