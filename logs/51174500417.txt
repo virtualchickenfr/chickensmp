@@ -1,0 +1,22 @@
+run 51174500417 – backup status
+
+[21:29:09] server state: running, ram 2.3 GB, disk 64.4 GB
+[21:29:10] api GET /backups/df4e2d73-9d68-4f35-b635-273a0a88f6cc
+{"object":"backup","attributes":{"uuid":"df4e2d73-9d68-4f35-b635-273a0a88f6cc","is_successful":false,"is_locked":false,"name":"Before update 2026-12-22","ignored_files":[],"checksum":null,"bytes":0,"created_at":"2026-12-22T22:21:43+01:00","completed_at":null}}
+[21:29:12] > packhost
+    packhost
+    [22:29:10 INFO]: Link: http://node2.penguhost.com:4309/pack.zip
+    [22:29:10 INFO]: Pack: 1972 KB, SHA1 96d08e6d55b8b71307e9ed1d9e20660dc52dc2ec
+    [22:29:10 INFO]: server.properties matches.
+[21:29:13] > list
+    list
+    [22:29:12 INFO]: There are 1 of a max of 500 players online: CarbonCPVP
+[21:29:14] read /plugins/Geyser-Spigot/config.yml (123 chars, grep ^\s*(port|webrtc-port|address|auth-type|clone-remote-port|advertise))
+-----8<-----
+  address: 0.0.0.0
+  port: 4177
+  webrtc-port: 0
+  clone-remote-port: false
+    advertise-addresses:
+  auth-type: floodgate
+-----8<-----
