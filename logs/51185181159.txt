@@ -1,0 +1,6 @@
+run 51185181159 – state before the second update
+
+[22:23:22] ERROR GET /websocket: fetch failed UND_ERR_CONNECT_TIMEOUT
+[22:23:32] check https://panel.penguhost.com/: UND_ERR_CONNECT_TIMEOUT
+[22:23:42] check https://penguhost.com/: UND_ERR_CONNECT_TIMEOUT
+[22:23:43] check https://api.mcsrvstat.us/3/chickensmp.net 200 game server online: false
