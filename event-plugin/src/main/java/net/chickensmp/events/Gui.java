@@ -21,6 +21,16 @@ final class Gui implements InventoryHolder {
         inv = Bukkit.createInventory(this, rows * 9, Text.c("&8" + Text.caps(title)));
     }
 
+    /** Menu with its own picture from the resource pack (font glyph); the title text goes on top of it. */
+    Gui(int rows, char glyph, String title) {
+        this(rows, glyph, title, EventsPlugin.texturedMenus);
+    }
+
+    private Gui(int rows, char glyph, String title, boolean picture) {
+        inv = Bukkit.createInventory(this, rows * 9, picture
+            ? Text.c("&f\uEAF0" + glyph + "\uF808\uF806\uF804\uF801&8" + Text.caps(title)) : Text.c("&8" + Text.caps(title)));
+    }
+
     @Override
     public Inventory getInventory() {
         return inv;
@@ -37,6 +47,18 @@ final class Gui implements InventoryHolder {
 
     void set(int slot, ItemStack it) {
         set(slot, it, null);
+    }
+
+    /** Icon plus an invisible copy on the name next to it, so the whole card shows the text and can be clicked. */
+    void card(int slot, ItemStack it, Consumer<InventoryClickEvent> action) {
+        set(slot, it, action);
+        for (int i = 1; i < 4; i++) set(slot + i, Items.model(it, "none"), action);
+    }
+
+    /** Option of a form: the text is part of the picture, the chosen one gets a green frame. */
+    void option(int slot, int width, boolean chosen, ItemStack it, Consumer<InventoryClickEvent> action) {
+        for (int i = 0; i < width; i++)
+            set(slot + i, Items.model(it, !chosen ? "none" : width == 1 ? "sel_1" : i == 0 ? "sel_l" : i == width - 1 ? "sel_r" : "sel_m"), action);
     }
 
     void clearActions() {

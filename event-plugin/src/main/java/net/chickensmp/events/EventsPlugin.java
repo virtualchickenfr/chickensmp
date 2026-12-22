@@ -30,9 +30,13 @@ public final class EventsPlugin extends JavaPlugin {
     private final Set<UUID> teleportOk = new HashSet<>();
     private final Map<String, Integer> pendingDelete = new HashMap<>();
 
+    /** Menus with their own picture from the server resource pack. */
+    static boolean texturedMenus = true;
+
     @Override
     public void onEnable() {
         saveDefaultConfig();
+        texturedMenus = getConfig().getBoolean("textured-menus", true);
         Items.init(this);
         store = new PlayerStore(this);
         layouts = new Layouts(this);
@@ -262,6 +266,7 @@ public final class EventsPlugin extends JavaPlugin {
             }
             case "reload" -> {
                 reloadConfig();
+                texturedMenus = getConfig().getBoolean("textured-menus", true);
                 if (pvp != null) pvp.reload();
                 Text.msg(s, "Config reloaded.");
             }

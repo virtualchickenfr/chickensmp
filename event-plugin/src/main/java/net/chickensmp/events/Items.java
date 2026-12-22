@@ -49,6 +49,17 @@ final class Items {
         return icon(m, name, Arrays.asList(lore));
     }
 
+    /** Same name and lore, but drawn as chickensmp:gui/<model>. */
+    static ItemStack model(ItemStack it, String model) {
+        ItemStack out = new ItemStack(Material.PAPER);
+        ItemMeta from = it.getItemMeta(), meta = out.getItemMeta();
+        meta.displayName(from.displayName());
+        meta.lore(from.lore());
+        meta.setItemModel(new org.bukkit.NamespacedKey("chickensmp", "gui/" + model));
+        out.setItemMeta(meta);
+        return out;
+    }
+
     static ItemStack glow(ItemStack it) {
         ItemMeta meta = it.getItemMeta();
         meta.setEnchantmentGlintOverride(true);

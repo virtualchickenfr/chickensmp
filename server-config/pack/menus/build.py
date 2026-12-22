@@ -186,6 +186,59 @@ add('dg_main',3,'Dungeons','18,22,26',key={10:ORANGE,13:BLUE,16:PURPLE},labels=d
 for n,t,c in (('diff_hollow','The Hollow Depths',ORANGE),('diff_frost','Frostfang Caverns',BLUE),('diff_void','The Void Rift',PURPLE)):
     add('dg_'+n,3,t,'18,26',c,key={10:GREEN,13:YELLOW,16:RED},labels=dl((10,'Normal'),(13,'Hard'),(16,'Nightmare')))
 add('dg_loot',3,'Dungeon Loot','0-26',YELLOW);add('dg_secret',3,'Secret Loot','0-26',PURPLE)
+# --- events: every button has its name next to it, options are shown side by side (item models gui/none + gui/sel_* on top)
+NAME=(222,227,235,255);DIM=(122,131,146,255)
+def panel(d,slot,w,c=None):
+    x,y=7+18*(slot%9),17+18*(slot//9)
+    d.rectangle((x,y,x+18*w-1,y+17),fill=rgb(S['slot']));d.line((x,y,x+18*w-1,y),fill=rgb(S['slo']));d.line((x,y,x,y+17),fill=rgb(S['slo']))
+    d.line((x,y+17,x+18*w-1,y+17),fill=rgb(S['shi']));d.line((x+18*w-1,y,x+18*w-1,y+17),fill=rgb(S['shi']))
+    if c: d.line((x,y,x,y+17),fill=soft(c));d.line((x+1,y,x+1,y+17),fill=soft(c))
+    return x,y
+def lines(im,x,y,t,col=NAME,center=0):
+    L=t.split('/')
+    for i,l in enumerate(L):
+        text(im,x+(center-tw(l))//2 if center else x,y+(5 if len(L)==1 else 1+8*i),l,col)
+def cards(*cs):
+    def art(im,d):
+        for slot,name,c in cs:
+            x,y=panel(d,slot,4,c);lines(im,x+22,y,name)
+    return art
+def form(*rows,start=None):
+    def art(im,d):
+        for r,row in enumerate(rows):
+            for lab,slot,opts in row:
+                lines(im,8+18*(slot%9),17+18*(slot//9),lab,LABEL)
+                for o,t,w in opts:
+                    x,y=panel(d,o,w);lines(im,x,y,t,NAME,18*w)
+        if start:
+            x,y=7+18*(start%9),17+18*(start//9);d.rectangle((x,y,x+89,y+17),fill=mix(rgb(GREEN),rgb('101318'),.62),outline=soft(GREEN));lines(im,x,y,'Start Event',(255,255,255,255),90)
+    return art
+def seq(a,ts,w): return [(a+i*w,t,w) for i,t in enumerate(ts)]
+def also(f,g):
+    def art(im,d): f(im,d);g(im,d)
+    return art
+def words(*ws):
+    def art(im,d):
+        for slot,t in ws: lines(im,8+18*(slot%9)+(1 if slot>43 else 0),17+18*(slot//9),t,LABEL)
+    return art
+add('ev_host',6,None,'45,49,53',art=also(cards((0,'Team/Fight',RED),(5,'Free/For All',RED),(9,'Spleef',BLUE),(14,'Sumo',BLUE),(18,'TNT Run',BLUE),(23,'Parkour/Race',BLUE),(27,'Mace/Roulette',BLUE),(32,'Pillars of/Fortune',BLUE),(36,'Murder/Mystery',BLUE)),words((46,'Lobby'),(50,'Manage'))))
+add('ev_kit',6,None,'45,53',YELLOW,art=cards(*[(9*(i//2)+5*(i%2),t,YELLOW) for i,t in enumerate(('Sword','Axe','UHC','Crystal','SMP','Pot','Netherite/OP','Mace','Spear/Mace'))]))
+def setup(name,first,pr):
+    rows=list(first);r=len(rows);
+    for lab,opts,w in (('Join time',('30 sec','1 min','2 min'),2),('Max/players',('∞','8','16','24','32','50'),1)): rows.append([(lab,9*r,seq(9*r+3,opts,w))]);r+=1
+    rows.append([(l,9*r+a,seq(9*r+b,o,w)) for l,a,b,o,w in pr]);r+=1
+    add(name,r+1,None,f'{9*r},{9*r+8}',GREEN,art=form(*rows,start=9*r+2))
+MAP=[('Map',0,seq(3,('Vanilla','Arena'),3))];SZ=lambda r,o=('Small','Medium','Large'):[('Size' if o[0]=='Small' else 'Length',9*r,seq(9*r+3,o,2))]
+PRIZE=[('Prize',0,3,('On','Off'),3)]
+setup('ev_teams',[MAP,SZ(1)],[('Teams',0,2,('2','3','4'),1),('Prize',5,7,('On','Off'),1)])
+setup('ev_ffa',[MAP,SZ(1)],PRIZE)
+setup('ev_mini',[SZ(0)],PRIZE)
+setup('ev_course',[SZ(0,('Short','Medium','Long'))],PRIZE)
+add('ev_open',5,None,'36,40,44',art=cards((0,'Start Now',GREEN),(5,'+30/Seconds',YELLOW),(9,'Joining',BLUE),(14,'Announce',BLUE),(18,'Spectate',BLUE),(23,'Players',MINT),(32,'Cancel/Event',RED)))
+add('ev_run',5,None,'36,40,44',art=cards((0,'Pause',BLUE),(5,'Heal All',GREEN),(9,'Rekit All',BLUE),(14,'Revive All',GREEN),(18,'Spectate',BLUE),(23,'Players',MINT),(27,'End Now',YELLOW),(32,'Cancel/Event',RED)))
+add('ev_player',3,None,'18,22,26',MINT,art=cards((0,'Revive',GREEN),(5,'Rekit',BLUE),(9,'Knock Out',RED),(14,'Kick',RED)))
+add('ev_players',6,None,'0-44,45,53',MINT)
+add('ev_preview',6,None,'0-35,38-41,44,45,49,53',YELLOW,line={k:YELLOW for k in range(27,36)},art=words((36,'Armour'),(43,'Off/hand')))
 # --- hopper sized
 def hopper(title,accent=BLUE):
     im=frame(133,accent=accent,invy=39,slots=50);d=ImageDraw.Draw(im)
@@ -229,12 +282,24 @@ def write_icons(P):
             d=f'{P}/assets/chickensmp/{sub}';os.makedirs(d,exist_ok=True)
             if data is None: im.save(f'{d}/{n}{ext}')
             else: json.dump(data,open(f'{d}/{n}{ext}','w'))
+def write_select(P):
+    "gui/none = invisible button, gui/sel_1|l|m|r = green frame over a whole 18x18 slot (part of a wide option)"
+    base=f'{P}/assets/chickensmp'
+    json.dump(dict(model=dict(type='minecraft:empty')),open(base+'/items/gui/none.json','w'))
+    g=soft(GREEN)
+    for n,(l,r) in dict(sel_1=(1,1),sel_l=(1,0),sel_m=(0,0),sel_r=(0,1)).items():
+        im=Image.new('RGBA',(32,32),(0,0,0,0));d=ImageDraw.Draw(im);d.rectangle((0,0,17,17),fill=rgb(GREEN,52));d.line((0,0,17,0),fill=g);d.line((0,17,17,17),fill=g)
+        if l: d.line((0,0,0,17),fill=g)
+        if r: d.line((17,0,17,17),fill=g)
+        im.save(f'{base}/textures/item/gui/{n}.png')
+        json.dump(dict(gui_light='front',textures=dict(a='chickensmp:item/gui/'+n,particle='chickensmp:item/gui/'+n),elements=[{'from':[-1,-1,8],'to':[17,17,8],'faces':{'south':dict(uv=[0,0,9,9],texture='#a')}}]),open(f'{base}/models/item/gui/{n}.json','w'))
+        json.dump(dict(model=dict(type='minecraft:model',model='chickensmp:item/gui/'+n),oversized_in_gui=True),open(f'{base}/items/gui/{n}.json','w')) # else the client cuts it to 16x16
 if __name__=='__main__':
     P=sys.argv[1];A=P+'/assets/minecraft/textures/font/chickensmp_ah/';D=P+'/assets/minecraft/textures/font/chickensmp_dungeons/'
     fj=P+'/assets/minecraft/font/default.json';F=json.load(open(fj))
     os.makedirs(P+'/assets/minecraft/textures/gui/container',exist_ok=True)
     have={os.path.basename(p['file'])[:-4]:p for p in F['providers'] if p['type']=='bitmap' and '/chickensmp_' in p['file']}
-    new=dict(guide_big=0xEC00,kits=0xEC01,homes=0xEC02,home_delete=0xEC03,bounties=0xEC04,bounty_confirm=0xEC05,stats=0xEC06,pay_confirm=0xEC07,rules=0xEC08,sellmulti=0xEC09)
+    new=dict(guide_big=0xEC00,kits=0xEC01,homes=0xEC02,home_delete=0xEC03,bounties=0xEC04,bounty_confirm=0xEC05,stats=0xEC06,pay_confirm=0xEC07,rules=0xEC08,sellmulti=0xEC09,**{'ev_'+n:0xEC10+i for i,n in enumerate(('host','kit','teams','ffa','mini','course','open','run','player','players','preview'))})
     for n,im in M.items():
         if n.startswith('dg_'): im.save(D+n[3:]+'.png');continue
         targets=[n]
@@ -253,5 +318,5 @@ if __name__=='__main__':
     for k in range(27): slotbox(d,7+18*(k%9),17+18*(k//9))
     o=Image.new('RGBA',(256,256),(0,0,0,0));o.paste(im,(0,0));o.save(P+'/assets/minecraft/textures/gui/container/shulker_box.png')
     hp=hopper(None);o=Image.new('RGBA',(256,256),(0,0,0,0));o.paste(hp,(0,0));o.save(P+'/assets/minecraft/textures/gui/container/hopper.png')
-    write_icons(P)
+    write_icons(P);write_select(P)
     print(len(M),'menus',len(ICONS),'icons')

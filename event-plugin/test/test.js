@@ -360,17 +360,26 @@ function restored(b, item, n, x, z, label) {
     await sleep(800);
     A.chat('/event host');
     await waitFor(() => A.currentWindow, 4000);
-    ok(A.currentWindow && /ᴇᴠᴇɴᴛ ʜᴏѕᴛ/.test(JSON.stringify(A.currentWindow.title)), 'gui: host menu opens');
-    await A.clickWindow(28, 0, 0); // kit preview
-    await sleep(800);
-    ok(A.currentWindow && /ᴋɪᴛ/.test(JSON.stringify(A.currentWindow.title)), 'gui: kit preview opens');
-    await A.clickWindow(45, 0, 0); // back
-    await sleep(800);
+    ok(A.currentWindow && /ʜᴏѕᴛ ᴀɴ ᴇᴠᴇɴᴛ/.test(JSON.stringify(A.currentWindow.title)), 'gui: host menu opens');
+    const title = (b) => b.currentWindow ? JSON.stringify(b.currentWindow.title) : '';
+    const step = async (b, slot, btn = 0) => { await b.clickWindow(slot, btn, 0); await sleep(700); };
+    await step(A, 2); // Team Fight (click on the name)
+    ok(/ᴛᴇᴀᴍ ꜰɪɢʜᴛ - ᴋɪᴛ/.test(title(A)), 'gui: PvP game asks for the kit first');
+    await step(A, 5, 1); // right click Axe
+    ok(/ᴀxᴇ ᴋɪᴛ/.test(title(A)), 'gui: kit preview opens');
+    await step(A, 49); // choose this kit
+    ok(/ᴛᴇᴀᴍ ꜰɪɢʜᴛ - ᴀxᴇ/.test(title(A)), 'gui: settings with the chosen kit');
+    const sel = (b, slot) => /sel_/.test(JSON.stringify(b.currentWindow.slots[slot]));
+    ok(sel(A, 3) && !sel(A, 6) && sel(A, 38), 'gui: vanilla map + 2 teams preselected');
+    await step(A, 7); await step(A, 40); await step(A, 25); await step(A, 32);
+    ok(sel(A, 6) && sel(A, 8) && !sel(A, 3) && sel(A, 40) && !sel(A, 38) && sel(A, 25) && sel(A, 26) && sel(A, 32), 'gui: options can be picked');
+    await step(A, 45); await step(A, 45); // back, back
+    ok(/ʜᴏѕᴛ ᴀɴ ᴇᴠᴇɴᴛ/.test(title(A)), 'gui: back to the game list');
     setMark();
     await A.clickWindow(14, 0, 0); // Sumo
     await sleep(800);
-    ok(A.currentWindow && /ѕᴇᴛᴜᴘ/.test(JSON.stringify(A.currentWindow.title)), 'gui: setup menu opens');
-    await A.clickWindow(49, 0, 0); // start
+    ok(A.currentWindow && /ѕᴜᴍᴏ/.test(JSON.stringify(A.currentWindow.title)), 'gui: setup menu opens');
+    await A.clickWindow(40, 0, 0); // start
     ok(await waitLog(/is open for joining/, 20000), 'gui: event created from the menu');
     B.chat('/event menu');
     await waitFor(() => B.currentWindow, 4000);
@@ -391,13 +400,13 @@ function restored(b, item, n, x, z, label) {
     restored(B, 'emerald', 4, 12, 70, 'gui spectate leave');
     A.chat('/event host');
     await waitFor(() => A.currentWindow, 4000);
-    await A.clickWindow(40, 0, 0); // manage
+    await A.clickWindow(49, 0, 0); // manage
     await sleep(800);
     ok(A.currentWindow && /ᴍᴀɴᴀɢᴇ/.test(JSON.stringify(A.currentWindow.title)), 'gui: manage menu opens');
     setMark();
-    await A.clickWindow(34, 0, 0);
+    await A.clickWindow(33, 0, 0);
     await sleep(300);
-    await A.clickWindow(34, 0, 0); // cancel (confirm)
+    await A.clickWindow(33, 0, 0); // cancel (confirm)
     ok(await ended(), 'gui: cancel from the menu deletes the world');
     con('deop Alpha');
     await sleep(1000);

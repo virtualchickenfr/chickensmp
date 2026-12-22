@@ -21,6 +21,8 @@ event-lobby:
 default-join-seconds: 60
 # Countdown after the join time, players are frozen on their start spots.
 countdown-seconds: 5
+# menus with their own picture from the server resource pack (false = plain chest menus)
+textured-menus: true
 # camera flight around the arena for everyone in the event before the countdown
 intro-cutscene: false
 intro-seconds: 7

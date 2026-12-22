@@ -2,7 +2,7 @@ package net.chickensmp.events;
 
 /** What the host picked in the setup menu. */
 final class Settings {
-    static final int[] JOIN_TIMES = {30, 60, 90, 120, 180};
+    static final int[] JOIN_TIMES = {30, 60, 120};
     static final int[] MAX_PLAYERS = {0, 8, 16, 24, 32, 50};
     static final String[] SIZES = {"Small", "Medium", "Large"};
 
