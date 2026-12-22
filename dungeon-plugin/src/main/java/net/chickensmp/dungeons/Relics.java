@@ -670,7 +670,7 @@ final class Relics implements Listener {
         World w = p.getWorld();
         Vector dir = p.getEyeLocation().getDirection();
         dir.setY(Math.max(-0.35, Math.min(0.45, dir.getY()))).normalize();
-        p.setVelocity(dir.clone().multiply(1.55).add(new Vector(0, 0.18, 0)));
+        p.setVelocity(dir.clone().multiply(1.45).add(new Vector(0, 0.28, 0)));
         p.setFallDistance(0);
         w.playSound(p.getLocation(), Sound.ITEM_FIRECHARGE_USE, 1f, 0.8f);
         w.playSound(p.getLocation(), Sound.ENTITY_BLAZE_SHOOT, 0.8f, 1.3f);
@@ -680,7 +680,8 @@ final class Relics implements Listener {
 
             @Override
             public void run() {
-                if (++t > 9 || !p.isOnline() || p.isDead() || p.getWorld() != w) {
+                if (++t > 8 || !p.isOnline() || p.isDead() || p.getWorld() != w) {
+                    if (t > 8 && p.isOnline()) p.setVelocity(dir.clone().multiply(0.12)); // stop after about 8 blocks
                     cancel();
                     return;
                 }
