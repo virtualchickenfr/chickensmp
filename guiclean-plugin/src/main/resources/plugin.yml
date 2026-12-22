@@ -3,7 +3,7 @@ version: ${project.version}
 main: net.chickensmp.guiclean.GuiClean
 api-version: '1.21'
 author: ChickenSMP
-description: Hides decorative glass panes in all chest menus (client side only).
+description: Clean chest menus - no decorative glass panes, icons for buttons (client side only).
 depend: [packetevents]
 commands:
   guiclean:

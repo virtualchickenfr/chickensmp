@@ -8,6 +8,8 @@ custom-screens: true
 gui-pack:
   url: "https://store.chickensmp.net/pack/dungeons-gui-c8cc6c49.zip"
   delay-ticks: 100
+  # true = the server's required resource pack already contains the dungeon textures, don't send the extra pack
+  in-main-pack: true
 
 # Dungeon lobby "The Delvers' Hall" (a big cave in the dungeon world): /dungeon teleports there,
 # the Dungeon Master NPC opens the menu, walking into a gate opens that dungeon's difficulties.

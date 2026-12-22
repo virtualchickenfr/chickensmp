@@ -968,7 +968,7 @@ final class EventGame {
 
     private void updateBars() {
         if (state == State.OPEN && joinBar != null) {
-            joinBar.name(Text.c(Text.ORANGE + "&lEVENT &7» " + s.type.title() + " &7• &f/event join &7• &f" + players.size()
+            joinBar.name(Text.c(Text.BLUE + "&lEVENT &7» " + s.type.title() + " &7• &f/event join &7• &f" + players.size()
                 + (s.maxPlayers > 0 ? "/" + s.maxPlayers : "") + " joined &7• " + Text.YELLOW + joinLeft + "s" + (locked ? " &7• " + Text.RED + "LOCKED" : "")));
             joinBar.progress(Math.max(0f, Math.min(1f, joinLeft / (float) Math.max(1, s.join))));
             return;

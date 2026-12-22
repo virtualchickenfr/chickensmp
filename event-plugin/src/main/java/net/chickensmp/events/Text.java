@@ -17,7 +17,7 @@ final class Text {
     static final String BLUE = "&#00A4FC";
     static final String PURPLE = "&#A303F9";
     static final String PINK = "&#FC00E3";
-    static final String PREFIX = ORANGE + "&lEVENT &r&7» &f";
+    static final String PREFIX = BLUE + "&lEVENT &r&7» &f";
 
     private static final String FROM = "abcdefghijklmnopqrstuvwxyz";
     private static final String TO = "ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘǫʀꜱᴛᴜᴠᴡxʏᴢ";

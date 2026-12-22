@@ -50,8 +50,15 @@ final class Screens implements Listener {
         return u == null ? "" : u;
     }
 
+    /** The server's own (required) resource pack already holds every dungeon texture, so the extra pack isn't needed. */
+    boolean inMainPack() {
+        return pl.getConfig().getBoolean("gui-pack.in-main-pack", true) && pl.getConfig().getBoolean("custom-screens") && Bukkit.isResourcePackRequired();
+    }
+
     boolean has(Player p) {
-        return p != null && enabled() && loaded.contains(p.getUniqueId());
+        if (p == null) return false;
+        if (inMainPack()) return !bedrock(p);
+        return enabled() && loaded.contains(p.getUniqueId());
     }
 
     /** Inventory title: the screen glyph for players with the pack, else the text title. */
@@ -64,7 +71,7 @@ final class Screens implements Listener {
     }
 
     void send(Player p) {
-        if (!enabled() || !p.isOnline() || bedrock(p)) return;
+        if (inMainPack() || !enabled() || !p.isOnline() || bedrock(p)) return;
         try {
             p.addResourcePack(PACK_ID, url(), sha, null, false);
         } catch (Throwable t) {
