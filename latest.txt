@@ -1,8 +1,8 @@
-run 51175008936 – backup status
+run 51176182611 – backup status
 
-[21:31:39] server state: running, ram 2.3 GB, disk 64.4 GB
-[21:31:39] api GET /backups/df4e2d73-9d68-4f35-b635-273a0a88f6cc
-{"object":"backup","attributes":{"uuid":"df4e2d73-9d68-4f35-b635-273a0a88f6cc","is_successful":false,"is_locked":false,"name":"Before update 2026-12-22","ignored_files":[],"checksum":null,"bytes":0,"created_at":"2026-12-22T22:21:43+01:00","completed_at":null}}
-[21:31:41] > list
+[21:37:16] server state: running, ram 2.6 GB, disk 64.4 GB
+[21:37:16] api GET /backups/df4e2d73-9d68-4f35-b635-273a0a88f6cc
+{"object":"backup","attributes":{"uuid":"df4e2d73-9d68-4f35-b635-273a0a88f6cc","is_successful":true,"is_locked":false,"name":"Before update 2026-12-22","ignored_files":[],"checksum":"sha1:00b690bfbe2f2816d446c46e0c8b09c8f416beb0","bytes":50254314186,"created_at":"2026-12-22T22:21:43+01:00","completed_at":"2026-12-22T22:33:23+01:00"}}
+[21:37:18] > list
     list
-    [22:31:40 INFO]: There are 1 of a max of 500 players online: CarbonCPVP
+    [22:37:16 INFO]: There are 1 of a max of 500 players online: CarbonCPVP
