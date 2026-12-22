@@ -5,7 +5,7 @@ const con = (c) => fs.appendFileSync('server.in', c + '\n');
 const log = () => fs.readFileSync('server.log', 'utf8'); let mark = 0;
 const since = () => log().slice(mark).replace(/\x1b\[[0-9;]*m/g, ''); const setMark = () => { mark = log().length; };
 const waitLog = async (re, ms = 15000) => { const t = Date.now(); while (Date.now() - t < ms) { if (re.test(since())) return true; await sleep(250); } return false; };
-const bot = (n) => new Promise((res) => { const b = mineflayer.createBot({ host: '127.0.0.1', port: 25599, username: n, auth: 'offline', version: '1.21.11' }); b.once('spawn', () => res(b)); setTimeout(() => res(b), 25000); });
+const bot = (n) => new Promise((res) => { const b = mineflayer.createBot({ host: '127.0.0.1', port: 25565, username: n, auth: 'offline', version: '1.21.11' }); b.once('spawn', () => res(b)); setTimeout(() => res(b), 25000); });
 (async () => {
   const bots = [await bot('T1'), await bot('T2'), await bot('T3'), await bot('T4')];
   await sleep(1500);

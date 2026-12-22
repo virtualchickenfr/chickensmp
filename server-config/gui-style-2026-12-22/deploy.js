@@ -1,6 +1,6 @@
 // Runs in the panel page (built-in browser tab "seed", https://panel.penguhost.com/). Paste, then: await D.check(); await D.write(); await D.jars(); await D.pack(); await D.verify()
 window.D=(()=>{
-const REF='e26d2eb086b3fa9dc8b36944f3500f9b8126a15d',RAW='https://raw.githubusercontent.com/virtualchickenfr/chickensmp/'+REF+'/',DAY='2026-12-22';
+const REF='ab26c39ced71bb977eb470b321aa10e75652fdc8',RAW='https://raw.githubusercontent.com/virtualchickenfr/chickensmp/'+REF+'/',DAY='2026-12-22';
 const X=()=>decodeURIComponent((document.cookie.match(/XSRF-TOKEN=([^;]+)/)||[])[1]||'');
 const SV=window.S||'/api/client/servers/b11147a6';
 const call=async(p,o={})=>{const r=await fetch(SV+p,{...o,headers:{Accept:'application/json','X-XSRF-TOKEN':X(),...(o.headers||{})}});if(!r.ok)throw new Error(r.status+' '+p+' '+(await r.text()).slice(0,200));return r;};
@@ -24,7 +24,7 @@ return{
   await js('/files/pull','POST',{url:RAW+j+'.jar',directory:'/plugins',filename:j+'.jar',foreground:true});out.push(j);await nap(400);}
   const l=await(await call('/files/list?directory=%2Fplugins')).json();return l.data.map(x=>x.attributes).filter(a=>/^(ChickenSMP(GuiClean|Events|Dungeons|Nick|Extras))\.jar$/.test(a.name)).map(a=>a.name+' '+a.size).join('\n');},
  async pack(){const d='/plugins/ChickenSMPPackHost';await js('/files/rename','PUT',{root:d,files:[{from:'pack.zip',to:'pack.zip.bak-'+DAY+'-style'}]});
-  await js('/files/pull','POST',{url:RAW+'pack-2026-12-22b.zip',directory:d,filename:'pack.zip',foreground:true});
+  await js('/files/pull','POST',{url:RAW+'pack-2026-12-22c.zip',directory:d,filename:'pack.zip',foreground:true});
   const l=await(await call('/files/list?directory='+encodeURIComponent(d))).json();return l.data.map(x=>x.attributes.name+' '+x.attributes.size).join('\n');},
  async verify(){const bad=[];const ks=Object.keys(CFG);for(let i=0;i<ks.length;i+=4){await Promise.all(ks.slice(i,i+4).map(async f=>{if(state[f]==='written'&&(await get(f)).replace(/\r\n/g,'\n')!==LIVE[f].replace(/\r\n/g,'\n'))bad.push(f);}));await nap(150);}return 'rewritten by the server: '+(bad.join('\n')||'none');}
 };})();'loaded';

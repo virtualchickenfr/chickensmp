@@ -69,6 +69,8 @@ function restored(b, item, n, x, z, label) {
 }
 
 (async () => {
+  // the camera flight is off by default, the checks below need it
+  { const f = 'plugins/ChickenSMPEvents/config.yml'; if (fs.existsSync(f)) { fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace(/intro-cutscene: false/, 'intro-cutscene: true')); fs.appendFileSync('server.in', 'event reload\n'); } }
   const A = await bot('Alpha');
   const B = await bot('Bravo');
   const C = await bot('Charlie');

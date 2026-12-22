@@ -119,8 +119,19 @@ final class Items {
         List<net.kyori.adventure.text.Component> l = new ArrayList<>();
         for (String s : lore) l.add(Text.c(s).decoration(net.kyori.adventure.text.format.TextDecoration.ITALIC, false));
         meta.lore(l);
-        meta.setEnchantmentGlintOverride(true);
+        if (EventsPlugin.texturedItems) meta.setItemModel(new NamespacedKey("chickensmp", "pf/" + id));
+        else meta.setEnchantmentGlintOverride(true);
         meta.getPersistentDataContainer().set(PF, PersistentDataType.STRING, id);
+        it.setItemMeta(meta);
+        return it;
+    }
+
+    /** Plain item that only shows the picture of a power item (flying snowball, fireball). */
+    static ItemStack look(Material m, String id) {
+        ItemStack it = new ItemStack(m);
+        if (!EventsPlugin.texturedItems) return it;
+        ItemMeta meta = it.getItemMeta();
+        meta.setItemModel(new NamespacedKey("chickensmp", "pf/" + id));
         it.setItemMeta(meta);
         return it;
     }

@@ -33,11 +33,14 @@ public final class EventsPlugin extends JavaPlugin {
 
     /** Menus with their own picture from the server resource pack. */
     static boolean texturedMenus = true;
+    /** Pillars of Fortune power items with their own picture from the server resource pack. */
+    static boolean texturedItems = true;
 
     @Override
     public void onEnable() {
         saveDefaultConfig();
         texturedMenus = getConfig().getBoolean("textured-menus", true);
+        texturedItems = getConfig().getBoolean("textured-items", true);
         Items.init(this);
         store = new PlayerStore(this);
         layouts = new Layouts(this);
@@ -270,6 +273,7 @@ public final class EventsPlugin extends JavaPlugin {
             case "reload" -> {
                 reloadConfig();
                 texturedMenus = getConfig().getBoolean("textured-menus", true);
+        texturedItems = getConfig().getBoolean("textured-items", true);
                 if (pvp != null) pvp.reload();
                 Text.msg(s, "Config reloaded.");
             }

@@ -243,13 +243,14 @@ final class PillarsItems implements Listener {
         LargeFireball f = p.launchProjectile(LargeFireball.class, p.getLocation().getDirection().multiply(1.2));
         f.setYield(2f);
         f.setIsIncendiary(false);
+        f.setDisplayItem(Items.look(Material.FIRE_CHARGE, "fireball"));
         p.getWorld().playSound(p.getLocation(), Sound.ENTITY_GHAST_SHOOT, 1f, 1f);
         return true;
     }
 
     private boolean frost(Player p) {
         Snowball s = p.launchProjectile(Snowball.class, p.getLocation().getDirection().multiply(1.6));
-        s.setItem(new ItemStack(Material.SNOWBALL));
+        s.setItem(Items.look(Material.SNOWBALL, "frost"));
         s.getPersistentDataContainer().set(frostKey, PersistentDataType.BYTE, (byte) 1);
         p.getWorld().playSound(p.getLocation(), Sound.ENTITY_SNOWBALL_THROW, 1f, 0.7f);
         return true;

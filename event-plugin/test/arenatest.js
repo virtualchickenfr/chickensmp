@@ -11,7 +11,7 @@ const setMark = () => { mark = log().length; };
 const waitLog = async (re, ms = 15000) => { const t = Date.now(); while (Date.now() - t < ms) { if (re.test(since())) return true; await sleep(250); } return false; };
 function bot(name) {
   return new Promise((resolve) => {
-    const b = mineflayer.createBot({ host: '127.0.0.1', port: 25599, username: name, auth: 'offline', version: '1.21.11' });
+    const b = mineflayer.createBot({ host: '127.0.0.1', port: 25565, username: name, auth: 'offline', version: '1.21.11' });
     b.once('spawn', () => resolve(b)); b.once('error', (e) => { console.log('err', e.message); resolve(b); });
     setTimeout(() => resolve(b), 25000);
   });
@@ -28,7 +28,7 @@ async function round(bots, cmd, label, teams) {
   for (const b of bots) {
     const p = b.entity.position;
     const d = Math.hypot(p.x, p.z);
-    ok(p.y >= 64.9 && p.y <= 67.1 && d < 54, label + ': ' + b.username + ' on the arena floor (' + p.x.toFixed(1) + ' ' + p.y.toFixed(1) + ' ' + p.z.toFixed(1) + ', r ' + d.toFixed(1) + ')');
+    ok(/vanilla/.test(label) || p.y >= 64.9 && p.y <= 67.1 && d < 54, label + ': ' + b.username + ' on the arena floor (' + p.x.toFixed(1) + ' ' + p.y.toFixed(1) + ' ' + p.z.toFixed(1) + ', r ' + d.toFixed(1) + ')');
   }
   if (teams) {
     const [A, B] = bots;

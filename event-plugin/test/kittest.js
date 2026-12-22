@@ -1,7 +1,7 @@
 // New PvP events: natural world, tier kits, kit sorting in the lobby, safety checks.
 const mineflayer = require('mineflayer');
 const fs = require('fs');
-const PORT = 25599;
+const PORT = 25565;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let failed = 0;
 const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) failed++; };

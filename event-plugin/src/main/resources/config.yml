@@ -23,6 +23,8 @@ default-join-seconds: 60
 countdown-seconds: 5
 # menus with their own picture from the server resource pack (false = plain chest menus)
 textured-menus: true
+# Pillars of Fortune power items with their own picture from the same pack (false = vanilla look with a glint)
+textured-items: true
 # camera flight around the arena for everyone in the event before the countdown
 intro-cutscene: false
 intro-seconds: 7
