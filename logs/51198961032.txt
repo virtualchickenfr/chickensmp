@@ -1,0 +1,6 @@
+run 51198961032 – is the panel back
+
+[23:36:10] ERROR GET /websocket: fetch failed UND_ERR_CONNECT_TIMEOUT
+[23:36:20] check https://panel.penguhost.com/: UND_ERR_CONNECT_TIMEOUT
+[23:36:31] check https://penguhost.com/: UND_ERR_CONNECT_TIMEOUT
+[23:36:31] check https://api.mcsrvstat.us/3/chickensmp.net 200 game server online: false
