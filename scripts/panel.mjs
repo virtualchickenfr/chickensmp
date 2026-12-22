@@ -10,7 +10,12 @@
 //      {"log":"/logs/2026-12-03-3.log.gz","grep":"regex"}  download (gunzip) a log, optional filter
 //      {"api":{"method":"GET","path":"/backups"}}  raw client API call (path relative to the server, '' = server)
 //      {"until":"Done (","timeout":240}  wait for a console line
+//      {"sha":"/plugins/x.zip"}  SHA-1 + size of a server file
+//      {"cfg":{"url":"https://raw.../cfg-<day>.json","stamp":"bak-<day>","write":false,"skip":[]}}  compare / write prepared configs;
+//          lines marked REDACTED are filled from the live file, contents are never logged (the log branch can be public)
+//      {"idle":600}  wait up to N seconds until nobody is online, otherwise stop the run here
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import WebSocket from 'ws';
 
 const HOST = process.env.PANEL_HOST || 'https://panel.penguhost.com';
@@ -82,6 +87,47 @@ async function until(text, timeout = 240) {
   return false;
 }
 
+// same redaction as when the prepared configs were made: secrets never leave the server
+const red = (t) => t.replace(/\r\n/g, '\n').split('\n').map((l) => (/(password|passwd|secret|token|webhook|api[-_]?key|mongodb(\+srv)?:\/\/|username|license)\s*["']?\s*:/i.test(l) && !/^\s*#/.test(l) && !/(%|&#)/.test(l)) || /discord(app)?\.com\/api\/webhooks/i.test(l) ? l.replace(/:.*/, ': "REDACTED"') : l).join('\n');
+const sha1 = (b) => crypto.createHash('sha1').update(b).digest('hex');
+function mergeCfg(live, next) {
+  const pool = {};
+  for (const l of live.replace(/\r\n/g, '\n').split('\n')) { if (red(l) === l) continue; const k = l.split(':')[0]; (pool[k] = pool[k] || []).push(l); }
+  return next.split('\n').map((l) => {
+    if (!/: "REDACTED"/.test(l)) return l;
+    const c = pool[l.split(':')[0]];
+    if (!c || !c.length) throw new Error('no live line for a redacted key');
+    return c.length > 1 ? c.shift() : c[0];
+  }).join('\n');
+}
+async function runCfg(o) {
+  const CFG = await (await fetch(o.url)).json();
+  const count = {};
+  for (const [f, v] of Object.entries(CFG)) {
+    if ((o.skip || []).includes(f)) { log('cfg skip ' + f); continue; }
+    await sleep(200);
+    let st;
+    try {
+      const live = await api('/files/contents?file=' + enc(f));
+      const same = live.replace(/\r\n/g, '\n');
+      const next = mergeCfg(live, v.new);
+      if (same === next) st = 'already new';
+      else if (sha1(red(live)) !== v.old) st = 'CHANGED since prepared';
+      else if (/: "REDACTED"/.test(next)) st = 'REDACTED LEFT';
+      else if (!o.write) st = 'ready';
+      else {
+        await api('/files/write?file=' + enc(f + '.' + o.stamp), { method: 'POST', body: live, raw: true });
+        await sleep(150);
+        await api('/files/write?file=' + enc(f), { method: 'POST', body: next, raw: true });
+        st = 'written';
+      }
+    } catch (e) { st = 'ERROR ' + e.message.slice(0, 80); }
+    count[st] = (count[st] || 0) + 1;
+    if (!['ready', 'written', 'already new'].includes(st)) log(`cfg ${f}: ${st}`);
+  }
+  log('cfg ' + JSON.stringify(count));
+}
+
 const enc = (p) => encodeURIComponent(p);
 const ops = JSON.parse(process.env.OPS || '[]');
 let failed = false;
@@ -126,6 +172,16 @@ try {
       fs.mkdirSync('/tmp/log/files', { recursive: true });
       fs.writeFileSync('/tmp/log/files/' + op.as, buf);
       log(`fetched ${op.fetch} (${buf.length} bytes) -> files/${op.as}`);
+    } else if (op.cfg) await runCfg(op.cfg);
+    else if (op.sha) {
+      const u = JSON.parse(await api('/files/download?file=' + enc(op.sha))).attributes.url;
+      const buf = Buffer.from(await (await fetch(u)).arrayBuffer());
+      log(`sha1 ${op.sha} ${sha1(buf)} ${buf.length}`);
+    } else if (op.idle) {
+      const end = Date.now() + op.idle * 1000;
+      let o;
+      while (!(o = await online()) || o.n > 0) { if (Date.now() > end) throw new Error('still players online: ' + (o ? o.line : 'unknown')); await sleep(15000); }
+      log('nobody online');
     } else if (op.api) {
       // raw client API call: {api:{method:'GET',path:'/backups',body:{...}}} (path relative to the server)
       const r = await api(op.api.path, op.api.body ? { method: op.api.method || 'POST', body: JSON.stringify(op.api.body) } : { method: op.api.method || 'GET' });
