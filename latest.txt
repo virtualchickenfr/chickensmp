@@ -1,8 +1,23 @@
-run 51181977869 – last hero member
+run 51182271169 – confirm last hero member
 
-[22:05:53] server state: running, ram 3.0 GB, disk 64.4 GB
-[22:05:55] > lp bulkupdate users delete "permission == group.hero"
-    lp bulkupdate users delete "permission == group.hero"
-    [23:05:53 INFO]: [LP] Bulk update operation was queued. (DELETE FROM users WHERE permission = group.hero)
-    [23:05:53 INFO]: [LP] Run /lp bulkupdate confirm 9086 to execute the update.
-[22:05:58] not seen within 3s: ~never~
+[22:07:13] server state: running, ram 3.1 GB, disk 64.4 GB
+[22:07:15] > lp bulkupdate confirm 9086
+    lp bulkupdate confirm 9086
+    [23:07:13 INFO]: [LP] Operation with id 9086 does not exist or has expired.
+[22:07:18] not seen within 3s: ~never~
+[22:07:20] > lp sync
+    lp sync
+    [23:07:18 INFO]: [LP] An update task has been requested, please wait.
+    [23:07:19 INFO]: [LP] Update task complete.
+[22:07:23] not seen within 3s: ~never~
+[22:07:25] > lp group hero listmembers
+    lp group hero listmembers
+    [23:07:23 INFO]: [LP] Searching for users and groups who inherit from hero...
+    [23:07:23 INFO]: [LP] Found 2 entries from 1 users and 1 groups.
+    [23:07:23 INFO]: [LP] Showing user entries:    (page 1 of 1 - 1 entries)
+    [23:07:23 INFO]: > .hyperxd49 
+    [23:07:23 INFO]: [LP] Showing group entries:    (page 1 of 1 - 1 entries)
+    [23:07:23 INFO]: > elite 
+[22:07:27] > list
+    list
+    [23:07:25 INFO]: There are 1 of a max of 500 players online: CarbonCPVP
