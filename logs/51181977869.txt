@@ -1,0 +1,8 @@
+run 51181977869 – last hero member
+
+[22:05:53] server state: running, ram 3.0 GB, disk 64.4 GB
+[22:05:55] > lp bulkupdate users delete "permission == group.hero"
+    lp bulkupdate users delete "permission == group.hero"
+    [23:05:53 INFO]: [LP] Bulk update operation was queued. (DELETE FROM users WHERE permission = group.hero)
+    [23:05:53 INFO]: [LP] Run /lp bulkupdate confirm 9086 to execute the update.
+[22:05:58] not seen within 3s: ~never~
