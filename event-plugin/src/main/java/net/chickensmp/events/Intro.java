@@ -80,7 +80,7 @@ final class Intro {
             p.setGameMode(GameMode.SPECTATOR);
             g.plugin.allowTeleport(p, cam.getLocation());
             p.playSound(p.getLocation(), Sound.EVENT_RAID_HORN, SoundCategory.MASTER, 1.2f, 1.1f);
-            p.showTitle(Title.title(Text.c(Text.YELLOW + "&l" + g.s.type.display.toUpperCase()), Text.c("&fGet ready!"),
+            p.showTitle(Title.title(Text.c(Text.YELLOW + "&l" + g.s.type.display.toUpperCase()), Text.c("&fGet ready."),
                 Title.Times.times(Duration.ofMillis(300), Duration.ofMillis(2500), Duration.ofMillis(500))));
         });
     }

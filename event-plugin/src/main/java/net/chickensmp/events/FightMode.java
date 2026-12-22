@@ -305,7 +305,7 @@ final class FightMode extends Mode {
             long ticks = Math.max(200, (long) (g.maxTicks * 0.6));
             g.world.getWorldBorder().changeSize(24, ticks);
             g.toEvent(p -> {
-                p.showTitle(net.kyori.adventure.title.Title.title(Text.c(Text.RED + "&lBORDER"), Text.c("&fThe border is shrinking!")));
+                p.showTitle(net.kyori.adventure.title.Title.title(Text.c(Text.RED + "&lBORDER"), Text.c("&fThe border is shrinking.")));
                 p.playSound(p.getLocation(), Sound.BLOCK_BEACON_DEACTIVATE, 0.8f, 0.7f);
             });
         }

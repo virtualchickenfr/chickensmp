@@ -135,7 +135,7 @@ final class StaffHelp {
         "teleport", Material.ENDER_PEARL, "server", Material.BEACON, "admin", Material.COMMAND_BLOCK);
     static final Map<String, String> CAT_COLOR = Map.of(
         "punish", "#FC0000", "lookup", "#FCE300", "tools", "#00A4FC",
-        "teleport", "#A303F9", "server", "#00FC00", "admin", "#F97603");
+        "teleport", "#00FC99", "server", "#00FC00", "admin", "#FC0000");
     static final int[] CAT_SLOTS = {1, 2, 3, 5, 6, 7};
     static final int[] CMD_SLOTS = {10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34, 37, 38, 39, 40, 41, 42, 43};
 
@@ -146,7 +146,7 @@ final class StaffHelp {
         final org.bukkit.inventory.Inventory inv;
         final Map<Integer, String> catAt = new java.util.HashMap<>();
         final Map<Integer, Entry> cmdAt = new java.util.HashMap<>();
-        Menu() { inv = Bukkit.createInventory(this, 54, c("&8ꜱᴛᴀꜰꜰ ᴄᴏᴍᴍᴀɴᴅꜱ")); }
+        Menu() { inv = Bukkit.createInventory(this, 54, c("&8ѕᴛᴀꜰꜰ ᴄᴏᴍᴍᴀɴᴅѕ")); }
         @Override public org.bukkit.inventory.Inventory getInventory() { return inv; }
 
         static void open(Player p, List<Entry> mine, String want) {
@@ -210,7 +210,7 @@ final class StaffHelp {
                 lore.add(Component.empty());
                 boolean runs = runsDirect(e);
                 lore.add(c("&" + col + "▶ &" + col + "&l&nCLICK&r &" + col + (runs ? "to Run" : "to Type it")));
-                if (runs) lore.add(c("&7Right-click to type it instead"));
+                if (runs) lore.add(c("&" + col + "▶ &" + col + "&l&nRIGHT-CLICK&r &" + col + "to Type it"));
                 String name = "&" + col + "&l" + cmd.toUpperCase(Locale.ROOT) + (args.isEmpty() ? "" : " &7" + args);
                 m.inv.setItem(CMD_SLOTS[j], item(e.icon(), name, lore));
                 m.cmdAt.put(CMD_SLOTS[j], e);

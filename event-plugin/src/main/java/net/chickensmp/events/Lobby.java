@@ -64,7 +64,7 @@ final class Lobby implements Listener {
             String err = g.join(p);
             if (err != null) Text.msg(p, err);
         } else {
-            Text.msg(p, "Welcome to the event lobby! You join the next event automatically when it opens.");
+            Text.msg(p, "Welcome to the event lobby. You join the next event automatically when it opens.");
         }
     }
 

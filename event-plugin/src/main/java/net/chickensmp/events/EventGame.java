@@ -160,7 +160,7 @@ final class EventGame {
         b.ring(0, 0, R, R + 1.3, y + 1, y + 9, Material.BARRIER);
         b.disk(y + 10, R + 1.3, (p, d) -> Material.BARRIER);
         // boards
-        b.label(0.5, y + 3.9, -8.4, Text.ORANGE + "&lEVENT\n" + s.type.title() + "\n&7" + s.type.about.get(0), 1.6f);
+        b.label(0.5, y + 3.9, -8.4, Text.BLUE + "&lEVENT\n" + s.type.title() + "\n&7" + s.type.about.get(0), 1.6f);
         String tips;
         if (mode.kit() != null) {
             tips = Text.YELLOW + "&lKIT: &f" + mode.kit().title()
@@ -232,7 +232,7 @@ final class EventGame {
                         if (countdown > 0) {
                             String c = countdown <= 3 ? Text.RED : Text.YELLOW;
                             int n = countdown;
-                            toEvent(p -> p.showTitle(Title.title(Text.c(c + "&l" + n), Text.c("&f" + s.type.display + " starts!"),
+                            toEvent(p -> p.showTitle(Title.title(Text.c(c + "&l" + n), Text.c("&f" + s.type.display + " starts."),
                                 Title.Times.times(Duration.ZERO, Duration.ofMillis(900), Duration.ofMillis(100)))));
                             sound(Sound.BLOCK_NOTE_BLOCK_PLING, 1f, 0.8f + (5 - Math.min(5, n)) * 0.1f);
                             countdown--;
@@ -304,7 +304,7 @@ final class EventGame {
             .hoverEvent(HoverEvent.showText(Text.c("&fWatch the event")));
         List<Component> lines = new ArrayList<>();
         lines.add(Component.empty());
-        lines.add(Text.c(Text.PREFIX + s.type.title() + " &fevent is starting!"));
+        lines.add(Text.c(Text.PREFIX + s.type.title() + " &fevent is starting."));
         for (String a : s.type.about) lines.add(Text.c("&7  " + a));
         if (mode.kit() != null) lines.add(Text.c("&7  Kit: " + mode.kit().title() + (s.type == GameType.TEAMS ? " &7• Teams: &f" + s.teams : "")));
         if (mode.natural()) lines.add(Text.c("&7  Map: &fa fresh vanilla world"));
@@ -317,7 +317,7 @@ final class EventGame {
             for (Component c : lines) p.sendMessage(c);
             p.playSound(p.getLocation(), Sound.BLOCK_NOTE_BLOCK_PLING, 0.8f, 1.6f);
             if (title && plugin.getConfig().getBoolean("announce-title", true) && !players.containsKey(p.getUniqueId())) {
-                p.showTitle(Title.title(Text.c(Text.ORANGE + "&lEVENT"), Text.c(s.type.title() + " &7• &f/event join"),
+                p.showTitle(Title.title(Text.c(Text.BLUE + "&lEVENT"), Text.c(s.type.title() + " &7• &f/event join"),
                     Title.Times.times(Duration.ofMillis(200), Duration.ofMillis(2500), Duration.ofMillis(500))));
             }
         }
@@ -362,10 +362,10 @@ final class EventGame {
         tp(p, lobbySpot());
         lobbyItems(p);
         if (mode.kit() != null) {
-            Text.msg(p, "Sort your " + mode.kit().title() + " &fkit now! Your order is saved and used in every " + mode.kit().display + " event.");
+            Text.msg(p, "Sort your " + mode.kit().title() + " &fkit now. Your order is saved and used in every " + mode.kit().display + " event.");
             Text.msg(p, "Leave with " + Text.YELLOW + "/event leave&f.");
         }
-        p.showTitle(Title.title(Text.c(Text.ORANGE + "&lJOINED"), Text.c(s.type.title() + " &fstarts soon"),
+        p.showTitle(Title.title(Text.c(Text.BLUE + "&lJOINED"), Text.c(s.type.title() + " &fstarts soon"),
             Title.Times.times(Duration.ofMillis(100), Duration.ofMillis(1600), Duration.ofMillis(400))));
         p.playSound(p.getLocation(), Sound.ENTITY_PLAYER_LEVELUP, 0.8f, 1.5f);
         for (String line : s.type.howTo) p.sendMessage(Text.c("&7 • &f" + line));
@@ -469,7 +469,7 @@ final class EventGame {
     private void begin() {
         state = State.RUNNING;
         runTicks = 0;
-        toEvent(p -> p.showTitle(Title.title(Text.c(Text.GREEN + "&lGO!"), Text.c("&fGood luck!"),
+        toEvent(p -> p.showTitle(Title.title(Text.c(Text.GREEN + "&lGO"), Text.c("&fGood luck."),
             Title.Times.times(Duration.ZERO, Duration.ofMillis(800), Duration.ofMillis(300)))));
         sound(Sound.ENTITY_ENDER_DRAGON_GROWL, 0.5f, 1.4f);
         mode.begin();
@@ -540,7 +540,7 @@ final class EventGame {
         prepare(p, mode.gameMode());
         tp(p, mode.revivePoint(pa));
         mode.kit(p, pa);
-        p.showTitle(Title.title(Text.c(Text.GREEN + "&lREVIVED"), Text.c("&fYou are back in the game!")));
+        p.showTitle(Title.title(Text.c(Text.GREEN + "&lREVIVED"), Text.c("&fYou are back in the game.")));
         p.playSound(p.getLocation(), Sound.ITEM_TOTEM_USE, 0.7f, 1.2f);
         world.spawnParticle(Particle.TOTEM_OF_UNDYING, p.getLocation().add(0, 1, 0), 40, 0.4, 0.8, 0.4, 0.3);
         toEvent(o -> o.sendMessage(Text.c(Text.GREEN + "✚ &f" + pa.name + " &7was revived")));
@@ -585,7 +585,7 @@ final class EventGame {
         if (state != State.RUNNING || paused == on) return;
         paused = on;
         toEvent(p -> p.showTitle(Title.title(Text.c(on ? Text.YELLOW + "&lPAUSED" : Text.GREEN + "&lRESUMED"),
-            Text.c(on ? "&fA staff member paused the event" : "&fGo!"))));
+            Text.c(on ? "&fA staff member paused the event" : "&fGo"))));
         sound(on ? Sound.BLOCK_BEACON_DEACTIVATE : Sound.BLOCK_BEACON_ACTIVATE, 0.8f, 1.2f);
     }
 
@@ -742,7 +742,7 @@ final class EventGame {
     private void endTeam(int team) {
         List<Participant> win = new ArrayList<>();
         if (team >= 0) for (Participant p : players.values()) if (p.team == team && !p.left) win.add(p);
-        String headline = team < 0 ? "&fNobody won." : "&fTeam " + FightMode.teamName(team) + " &fwon!";
+        String headline = team < 0 ? "&fNobody won." : "&fTeam " + FightMode.teamName(team) + " &fwon.";
         finishGame(win, List.of(), headline);
     }
 
@@ -750,7 +750,7 @@ final class EventGame {
         List<Participant> clean = new ArrayList<>();
         for (Participant p : ranking) if (!p.left && !clean.contains(p)) clean.add(p);
         List<Participant> first = clean.isEmpty() ? List.of() : List.of(clean.get(0));
-        String headline = first.isEmpty() ? "&fNobody won." : Text.YELLOW + first.get(0).name + " &fwon!";
+        String headline = first.isEmpty() ? "&fNobody won." : Text.YELLOW + first.get(0).name + " &fwon.";
         finishGame(first, clean, headline);
     }
 
@@ -764,7 +764,7 @@ final class EventGame {
         String winnerNames = String.join(", ", win.stream().map(p -> p.name).toList());
         toEvent(p -> {
             boolean w = winners.contains(p.getUniqueId());
-            p.showTitle(Title.title(Text.c(w ? Text.YELLOW + "&lVICTORY!" : Text.RED + "&lGAME OVER"),
+            p.showTitle(Title.title(Text.c(w ? Text.YELLOW + "&lVICTORY" : Text.RED + "&lGAME OVER"),
                 Text.c(w ? "&fYou won the " + s.type.display + " event" : headline),
                 Title.Times.times(Duration.ofMillis(200), Duration.ofMillis(3500), Duration.ofMillis(800))));
             p.playSound(p.getLocation(), w ? Sound.UI_TOAST_CHALLENGE_COMPLETE : Sound.BLOCK_NOTE_BLOCK_BASS, 1f, w ? 1f : 0.7f);
@@ -776,7 +776,7 @@ final class EventGame {
         // server-wide result
         List<Component> lines = new ArrayList<>();
         lines.add(Component.empty());
-        lines.add(Text.c(Text.PREFIX + s.type.title() + " &fis over! " + headline));
+        lines.add(Text.c(Text.PREFIX + s.type.title() + " &fis over. " + headline));
         if (s.type == GameType.TEAMS) {
             if (!win.isEmpty()) lines.add(Text.c("&7  Winners: &f" + winnerNames));
         } else {
@@ -867,7 +867,7 @@ final class EventGame {
             plugin.layouts.give(p, mode.kit());
             return;
         }
-        p.getInventory().setItem(0, Items.tool(Material.BOOK, "guide", Text.ORANGE + "&lHOW TO PLAY", "&7Right-click to read the rules."));
+        p.getInventory().setItem(0, Items.tool(Material.BOOK, "guide", Text.BLUE + "&lHOW TO PLAY", "&7Right-click to read the rules."));
         p.getInventory().setItem(8, Items.tool(Material.RED_DYE, "leave", Text.RED + "&lLEAVE EVENT", "&7Right-click to leave.", "&7You get your items back."));
     }
 

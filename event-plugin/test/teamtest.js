@@ -20,7 +20,7 @@ const bot = (n) => new Promise((res) => { const b = mineflayer.createBot({ host:
   const ys = bots.map((b) => b.entity.position.y.toFixed(0)); ok(true, 'heights ' + ys.join(','));
   // water bucket place
   setMark(); con('event status'); await sleep(500); ok(/state=RUNNING/.test(since()), 'running');
-  setMark(); con('event end'); ok(await waitLog(/won!|Nobody won/, 10000) || await waitLog(/deleted/, 30000), 'ended'); await waitLog(/deleted/, 40000);
+  setMark(); con('event end'); ok(await waitLog(/won\.|Nobody won/, 10000) || await waitLog(/deleted/, 30000), 'ended'); await waitLog(/deleted/, 40000);
   await sleep(1500);
   ok(bots.every((b) => !b.inventory.items().length), 'no items left after: ' + bots.map((b) => b.inventory.items().length));
   console.log(failed ? 'FAILED ' + failed : 'ALL PASSED'); process.exit(0);

@@ -16,13 +16,13 @@ import org.bukkit.potion.PotionType;
  * Every item remembers its kit slot ("kslot") so the player's own sorting can be saved.
  */
 enum Kit {
-    SWORD("sword", "Sword", Material.DIAMOND_SWORD, Text.BLUE, "Diamond armour and a", "diamond sword. Pure skill."),
-    AXE("axe", "Axe", Material.DIAMOND_AXE, Text.BLUE, "Diamond gear, shield,", "axe, bow and crossbow."),
-    UHC("uhc", "UHC", Material.LAVA_BUCKET, Text.ORANGE, "Diamond gear, buckets, blocks,", "cobwebs, golden apples and heads."),
-    CRYSTAL("crystal", "Vanilla (Crystal)", Material.END_CRYSTAL, Text.PURPLE, "Netherite gear, crystals,", "anchors, pearls and totems."),
-    SMP("smp", "SMP", Material.NETHERITE_CHESTPLATE, Text.GREEN, "Netherite gear, shield,", "pearls, gapples and potions."),
-    POT("pot", "Pot", Material.SPLASH_POTION, Text.RED, "Diamond gear and a full", "inventory of healing potions."),
-    NETH_OP("nethop", "Netherite OP", Material.NETHERITE_SWORD, Text.PINK, "Netherite gear, healing,", "strength, speed and totems."),
+    SWORD("sword", "Sword", Material.DIAMOND_SWORD, Text.YELLOW, "Diamond armour and a", "diamond sword. Pure skill."),
+    AXE("axe", "Axe", Material.DIAMOND_AXE, Text.YELLOW, "Diamond gear, shield,", "axe, bow and crossbow."),
+    UHC("uhc", "UHC", Material.LAVA_BUCKET, Text.YELLOW, "Diamond gear, buckets, blocks,", "cobwebs, golden apples and heads."),
+    CRYSTAL("crystal", "Vanilla (Crystal)", Material.END_CRYSTAL, Text.YELLOW, "Netherite gear, crystals,", "anchors, pearls and totems."),
+    SMP("smp", "SMP", Material.NETHERITE_CHESTPLATE, Text.YELLOW, "Netherite gear, shield,", "pearls, gapples and potions."),
+    POT("pot", "Pot", Material.SPLASH_POTION, Text.YELLOW, "Diamond gear and a full", "inventory of healing potions."),
+    NETH_OP("nethop", "Netherite OP", Material.NETHERITE_SWORD, Text.YELLOW, "Netherite gear, healing,", "strength, speed and totems."),
     MACE("mace", "Mace", Material.MACE, Text.YELLOW, "Netherite gear, maces, elytra,", "wind charges and pearls."),
     SPEAR_MACE("spearmace", "Spear Mace", Material.NETHERITE_SPEAR, Text.YELLOW, "Netherite spear, mace,", "wind charges and totems.");
 

@@ -53,7 +53,7 @@ final class SumoMode extends Mode {
         }
         bd.ring(0, waitZ, 4.5, 5.6, y + 1, y + 1, Material.PINK_STAINED_GLASS);
         bd.ring(0, waitZ, 4.5, 5.6, y + 2, y + 4, Material.BARRIER);
-        bd.label(0.5, y + 4.2, waitZ + 0.5, Text.PINK + "&lSUMO\n&fWait for your round", 1.4f);
+        bd.label(0.5, y + 4.2, waitZ + 0.5, Text.BLUE + "&lSUMO\n&fWait for your round", 1.4f);
         Deco.island(bd, 0, y, waitZ, 4.6, 5, Deco.STONE_ROCK, Material.MOSS_BLOCK, Deco.seed(g) + 9);
         spectate = look(0.5, y + 8, -rr - 9, 0.5, y, 0.5);
     }
@@ -90,7 +90,7 @@ final class SumoMode extends Mode {
             if (phaseTicks % 20 == 0 && phaseTicks > 0) {
                 int n = phaseTicks / 20;
                 for (Player p : new Player[]{pa, pb}) if (p != null) {
-                    p.showTitle(Title.title(Text.c(Text.PINK + "&l" + n), Text.c("&fGet ready!"), Title.Times.times(java.time.Duration.ZERO, java.time.Duration.ofMillis(900), java.time.Duration.ZERO)));
+                    p.showTitle(Title.title(Text.c(Text.BLUE + "&l" + n), Text.c("&fGet ready."), Title.Times.times(java.time.Duration.ZERO, java.time.Duration.ofMillis(900), java.time.Duration.ZERO)));
                     p.playSound(p.getLocation(), Sound.BLOCK_NOTE_BLOCK_HAT, 1f, 1.2f);
                 }
             }
@@ -98,7 +98,7 @@ final class SumoMode extends Mode {
                 phase = 2;
                 fightTicks = 0;
                 for (Player p : new Player[]{pa, pb}) if (p != null) {
-                    p.showTitle(Title.title(Text.c(Text.GREEN + "&lFIGHT!"), Text.c(""), Title.Times.times(java.time.Duration.ZERO, java.time.Duration.ofMillis(700), java.time.Duration.ofMillis(200))));
+                    p.showTitle(Title.title(Text.c(Text.GREEN + "&lFIGHT"), Text.c(""), Title.Times.times(java.time.Duration.ZERO, java.time.Duration.ofMillis(700), java.time.Duration.ofMillis(200))));
                     p.playSound(p.getLocation(), Sound.ENTITY_PLAYER_ATTACK_SWEEP, 1f, 1f);
                 }
             }
@@ -137,7 +137,7 @@ final class SumoMode extends Mode {
         pb.setHealth(maxHealth(pb));
         phase = 1;
         phaseTicks = 60;
-        g.toEvent(p -> Text.msg(p, "Round " + Text.YELLOW + round + " &7- " + Text.PINK + a.name + " &7vs " + Text.PINK + b.name));
+        g.toEvent(p -> Text.msg(p, "Round " + Text.YELLOW + round + " &7- " + Text.MINT + a.name + " &7vs " + Text.MINT + b.name));
         g.plugin.getLogger().info("Sumo round " + round + " - " + a.name + " vs " + b.name);
         g.sound(Sound.BLOCK_NOTE_BLOCK_PLING, 0.8f, 1.4f);
     }
@@ -156,7 +156,7 @@ final class SumoMode extends Mode {
         g.eliminate(loser, w, "knocked off the ring");
         if (w != null && winner.alive && g.state == EventGame.State.RUNNING) {
             g.toGame(w, waitSpot());
-            w.showTitle(Title.title(Text.c(Text.GREEN + "&lROUND WON"), Text.c("&fYou beat " + Text.PINK + loser.name)));
+            w.showTitle(Title.title(Text.c(Text.GREEN + "&lROUND WON"), Text.c("&fYou beat " + Text.MINT + loser.name)));
             w.playSound(w.getLocation(), Sound.ENTITY_PLAYER_LEVELUP, 1f, 1.2f);
         }
     }
@@ -225,7 +225,7 @@ final class SumoMode extends Mode {
     String bar(Participant pa) {
         if (phase >= 1 && a != null && b != null) {
             int left = Math.max(0, g.plugin.getConfig().getInt("sumo-round-seconds", 60) - fightTicks / 20);
-            return g.s.type.title() + " &7• &fRound " + round + " &7• " + Text.PINK + a.name + " &7vs " + Text.PINK + b.name + " &7• " + Text.YELLOW + Text.time(left);
+            return g.s.type.title() + " &7• &fRound " + round + " &7• " + Text.MINT + a.name + " &7vs " + Text.MINT + b.name + " &7• " + Text.YELLOW + Text.time(left);
         }
         return g.s.type.title() + " &7• &f" + g.alive().size() + " left &7• &fnext round soon";
     }

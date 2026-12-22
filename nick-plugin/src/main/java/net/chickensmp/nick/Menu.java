@@ -58,9 +58,9 @@ final class Menu implements Listener {
         inv.setItem(PREVIEW, item(Material.NAME_TAG, "&r" + shown, List.of(
                 "&7How your name looks",
                 "",
-                "&#00A4FC&lInformation",
-                "&f⚑ Real name: &#FCE300" + p.getName(),
-                "&f⚑ Nickname: " + (n != null && n.plain != null ? "&#FCE300" + n.plain : "&7none"),
+                "&#00A4FCInformation",
+                "&fReal name: &#00FC99" + p.getName(),
+                "&fNickname: " + (n != null && n.plain != null ? "&#FCE300" + n.plain : "&7none"),
                 "",
                 "&fSet a name with &#FCE300/nick <name>")));
 
@@ -79,10 +79,11 @@ final class Menu implements Listener {
             List<String> lore = new ArrayList<>();
             lore.add("&7Colour");
             lore.add("");
+            lore.add("&" + hex + "Information");
             lore.add("&fPreview: &" + hex + base);
             lore.add("");
-            lore.add(color ? (sel ? "&#00FC00✔ Selected" : "&" + hex + "&l▶ &n&lCLICK&r &" + hex + "&lto use")
-                    : "&#FC0000✖ Needs &#00FC00&lTITAN &#FC0000or higher");
+            lore.add(color ? (sel ? "&#00FC00✔ &fSelected" : "&" + hex + "▶ &" + hex + "&l&nCLICK&r &" + hex + "to Use")
+                    : "&#FC0000✖ &fNeeds &#00FC00&lTITAN &for higher");
             ItemStack it = item(mat(cs.getString(id + ".item"), Material.WHITE_DYE),
                     "&" + hex + "&l" + cs.getString(id + ".name", id).toUpperCase(Locale.ROOT), lore);
             if (sel) glow(it);
@@ -106,10 +107,11 @@ final class Menu implements Listener {
             List<String> lore = new ArrayList<>();
             lore.add("&7Gradient");
             lore.add("");
+            lore.add("&" + a + "Information");
             lore.add("&fPreview: " + demo.legacy());
             lore.add("");
-            lore.add(grad ? (sel ? "&#00FC00✔ Selected" : "&" + a + "&l▶ &n&lCLICK&r &" + a + "&lto use")
-                    : "&#FC0000✖ Needs &#A303F9&lMYTHIC &#FC0000or higher");
+            lore.add(grad ? (sel ? "&#00FC00✔ &fSelected" : "&" + a + "▶ &" + a + "&l&nCLICK&r &" + a + "to Use")
+                    : "&#FC0000✖ &fNeeds &#A303F9&lMYTHIC &for higher");
             ItemStack it = item(mat(gs.getString(id + ".item"), Material.WHITE_STAINED_GLASS), title.legacy(), lore);
             if (sel) glow(it);
             inv.setItem(GRAD_SLOTS[i], it);
@@ -118,27 +120,28 @@ final class Menu implements Listener {
         }
 
         boolean bold = n != null && n.bold, italic = n != null && n.italic;
-        inv.setItem(BOLD, toggle(Material.ANVIL, "&f&lBOLD", bold, fmt));
+        inv.setItem(BOLD, toggle(Material.ANVIL, "&#FCE300&lBOLD", bold, fmt));
         h.actions.put(BOLD, fmt ? "bold" : "locked:format");
-        inv.setItem(ITALIC, toggle(Material.FEATHER, "&f&oITALIC", italic, fmt));
+        inv.setItem(ITALIC, toggle(Material.FEATHER, "&#FCE300&lITALIC", italic, fmt));
         h.actions.put(ITALIC, fmt ? "italic" : "locked:format");
 
-        inv.setItem(CLEAR, item(Material.WATER_BUCKET, "&#1EB8E9&lCLEAR STYLE", List.of(
-                "&7Keep the name, remove colours", "", "&#1EB8E9&l▶ &n&lCLICK&r &#1EB8E9&lto clear")));
+        inv.setItem(CLEAR, item(Material.WATER_BUCKET, "&#00A4FC&lCLEAR STYLE", List.of(
+                "&7Style", "", "&#00A4FCInformation", "&fKeeps the name, removes colours.", "", "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Clear")));
         h.actions.put(CLEAR, "clear");
-        inv.setItem(OFF, item(Material.BARRIER, "&#FC0000&lREMOVE NICKNAME", List.of(
-                "&7Go back to &#FCE300" + p.getName(), "", "&#FC0000&l▶ &n&lCLICK&r &#FC0000&lto remove")));
+        inv.setItem(OFF, item(Material.RED_DYE, "&#FC0000&lREMOVE NICKNAME", List.of(
+                "&7Nickname", "", "&#FC0000Information", "&fGo back to &#00FC99" + p.getName() + "&f.", "", "&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to Remove")));
         h.actions.put(OFF, "off");
         inv.setItem(INFO, item(Material.WRITABLE_BOOK, "&#FCE300&lHOW IT WORKS", List.of(
                 "&7Nicknames",
                 "",
-                "&f⚑ &#FCE300/nick <name> &fsets a name",
-                "&f⚑ &#FCE300/nick off &fremoves it",
-                "&f⚑ &#FCE300/realname <nick> &fshows who it is",
+                "&#FCE300Information",
+                "&f&#FCE300/nick <name> &fsets a name",
+                "&f&#FCE300/nick off &fremoves it",
+                "&f&#FCE300/realname <nick> &fshows who it is",
                 "",
                 "&#00A4FC&lHero&7: name   &#00FC00&lTitan&7: colours",
                 "&#A303F9&lMythic&7: gradients   &#F97603&lImmortal&7: bold")));
-        inv.setItem(CLOSE, item(Material.OAK_DOOR, "&#FC0000&lCLOSE", List.of()));
+        inv.setItem(CLOSE, item(Material.BARRIER, "&#FC0000&lCLOSE", List.of()));
         h.actions.put(CLOSE, "close");
     }
 
@@ -196,9 +199,10 @@ final class Menu implements Listener {
         List<String> lore = new ArrayList<>();
         lore.add("&7Style");
         lore.add("");
+        lore.add("&#FCE300Information");
         lore.add("&fStatus: " + (on ? "&#00FC00ON" : "&#FC0000OFF"));
         lore.add("");
-        lore.add(allowed ? "&#FCE300&l▶ &n&lCLICK&r &#FCE300&lto toggle" : "&#FC0000✖ Needs &#F97603&lIMMORTAL");
+        lore.add(allowed ? "&#FCE300▶ &#FCE300&l&nCLICK&r &#FCE300to Toggle" : "&#FC0000✖ &fNeeds &#F97603&lIMMORTAL");
         ItemStack it = item(m, name, lore);
         if (on) glow(it);
         return it;

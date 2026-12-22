@@ -1,15 +1,15 @@
 # ============================================================
 #  ChickenSMPKillEffects
-#  21 kill effects (the victim's real skin, real blocks, fireworks and mobs) in 6 rarities. Players unlock them by:
+#  33 kill effects in 6 rarities. Players unlock them by:
 #    - permission:  killeffects.effect.<id>   (or killeffects.rarity.<rarity>, killeffects.effect.*)
 #    - crates:      gamble with money (Vault) or keys
-#    Duplicates from crates give part of the crate price back (duplicate-refund-percent).
+#    - shards:      duplicates from crates give shards, shards unlock any effect you want
 #  Admin: /ke give <player|*> <effect|rarity|all>   /ke keys <player|*> <crate|all> <amount>
 #  Colours: &a  &#55FF55  <gradient:#FF4D6D:#FFB020>text</gradient>
 # ============================================================
 
-# true = the crate icons use the textures from the resource pack.
-# The effects themselves are built from blocks and need no resource pack.
+# true = effects use the textures from the resource pack (icons, ghosts, crowns ...).
+# false = vanilla items in the menus and only particles in the world (no pack needed).
 custom-models: true
 
 # Seconds between two previews for one player
@@ -39,9 +39,24 @@ mystery-roll:
 # Crates were removed (2026-11-26). The Mystery Roll above is the way to get new effects.
 crates: {}
 
-# ------------------------------------------------------------ duplicates
-# Win an effect you already own -> get this % of the crate price back (0 = nothing)
-duplicate-refund-percent: 25
+# ------------------------------------------------------------ shards
+shards:
+  # shards you get when a crate gives you an effect you already own
+  duplicate:
+    common: 15
+    uncommon: 35
+    rare: 90
+    epic: 220
+    legendary: 600
+    mythic: 1500
+  # shards needed to unlock an effect of this rarity directly (shift-click it twice in /ke)
+  unlock-cost:
+    common: 60
+    uncommon: 150
+    rare: 400
+    epic: 1000
+    legendary: 3000
+    mythic: 8000
 
 # ------------------------------------------------------------ resource pack
 # The textures are in ChickenSMP-ResourcePack.zip (together with Tidal & Transition).
@@ -77,29 +92,29 @@ sounds:
 
 # ============================================================ texts
 messages:
-  prefix: "&#A303F9&lKILLFX &r&7» &f"
+  prefix: "&#00A4FC&lKILLFX &r&7» &f"
   none: "&7None"
   selected: "{prefix}Kill effect set to {effect}&f."
   deselected: "{prefix}Kill effect turned &#FC0000off&f."
   preview: "{prefix}Preview of {effect} &7(only you can see it)"
-  won: "{prefix}You got {effect} &7({rarity}&7)&f!"
+  won: "{prefix}You got {effect} &7({rarity}&7)&f."
   won-duplicate: "{prefix}{effect} &fwas a duplicate."
-  broadcast-win: "{prefix}&#FCE300{player} &fgot {rarity} {effect}&f!"
-  received: "{prefix}You received &#FCE300{what}&f! &7({amount} effect(s))"
+  broadcast-win: "{prefix}&#00FC99{player} &fgot {rarity} {effect}&f."
+  received: "{prefix}You received &#FCE300{what}&f. &7({amount} effect(s))"
   keys-received: "{prefix}You received &#FCE300{amount}x &fkey(s)."
-  admin-given: "{prefix}Gave &#FCE300{amount} &feffect(s) to &#FCE300{player}&f."
-  admin-taken: "{prefix}Took &#FCE300{amount} &feffect(s) from &#FCE300{player}&f."
-  admin-keys: "{prefix}Gave &#FCE300{amount} &fkey(s) to &#FCE300{player}&f."
-  admin-info: "{prefix}&#FCE300{player}&f: &#FCE300{owned}&f/&#FCE300{total} &feffects, selected &#FCE300{selected}&f, &#FCE300{kills} &fkills, &#FCE300{opened} &frolls"
+  admin-given: "{prefix}Gave &#FCE300{amount} &feffect(s) to &#00FC99{player}&f."
+  admin-taken: "{prefix}Took &#FCE300{amount} &feffect(s) from &#00FC99{player}&f."
+  admin-keys: "{prefix}Gave &#FCE300{amount} &fkey(s) to &#00FC99{player}&f."
+  admin-info: "{prefix}&#00FC99{player}&f: &#FCE300{owned}&f/&#FCE300{total} &feffects, selected &#FCE300{selected}&f, &#FCE300{kills} &fkills, &#FCE300{opened} &frolls"
   reloaded: "{prefix}Reloaded &7({effects} effects)"
   usage: "{prefix}Usage: &#FCE300{usage}"
   help:
     - ""
-    - " &#A303F9&lKILL EFFECTS"
-    - " &#A303F9▪ &f/{label} &7- your collection (select, preview)"
-    - " &#A303F9▪ &f/{label} mystery &7- Mystery Roll (random new effect)"
-    - " &#A303F9▪ &f/{label} select <effect|none> &7- choose an effect"
-    - " &#A303F9▪ &f/{label} preview <effect> &7- see an effect (only you)"
+    - " &#00A4FC&lKILL EFFECTS"
+    - " &#00A4FC▪ &f/{label} &7- your collection (select, preview)"
+    - " &#00A4FC▪ &f/{label} mystery &7- Mystery Roll (random new effect)"
+    - " &#00A4FC▪ &f/{label} select <effect|none> &7- choose an effect"
+    - " &#00A4FC▪ &f/{label} preview <effect> &7- see an effect (only you)"
     - ""
   help-admin:
     - " &#FC0000▪ &f/{label} give <player|*> <effect|rarity|all>"
@@ -107,31 +122,32 @@ messages:
     - " &#FC0000▪ &f/{label} play <effect> &7- play for everyone"
     - " &#FC0000▪ &f/{label} info <player>  &f/{label} reload"
   error:
-    no-permission: "{prefix}&#FC0000You don't have permission to do that."
-    players-only: "{prefix}&#FC0000Only players can do that."
-    unknown-command: "{prefix}&#FC0000Unknown sub-command &#FCE300{input}&#FC0000. Use &f/ke help"
-    unknown-effect: "{prefix}&#FC0000There is no kill effect called &#FCE300{input}&#FC0000."
-    unknown-crate: "{prefix}&#FC0000Crates were removed. Use the &#FCE300Mystery Roll &#FC0000in &f/ke&#FC0000."
-    player-not-found: "{prefix}&#FC0000Player &#FCE300{player} &#FC0000not found."
-    locked: "{prefix}You don't own {effect} &fyet. Get it from the &#A303F9Mystery Roll &fin &#FCE300/ke&f."
-    already-owned: "{prefix}&#FC0000You already own this effect."
-    not-enough-money: "{prefix}&#FC0000You need &#FCE300{amount} &#FC0000for that."
-    economy: "{prefix}&#FC0000The payment failed. Please try again."
-    no-key: "{prefix}&#FC0000Crates were removed."
-    crate-empty: "{prefix}&#FC0000Crates were removed."
-    preview-cooldown: "{prefix}&#FC0000Wait &#FCE300{seconds}s &#FC0000before the next preview."
+    no-permission: "&cYou don't have permission to do that."
+    players-only: "&cOnly players can do that."
+    unknown-command: "&cUnknown sub-command &#FCE300{input}&c. Use &f/ke help"
+    unknown-effect: "&cThere is no kill effect called &#FCE300{input}&c."
+    unknown-crate: "&cCrates were removed. Use the &#FCE300Mystery Roll &cin &f/ke&c."
+    player-not-found: "&cPlayer &#00FC99{player} &cnot found."
+    locked: "{prefix}You don't own {effect} &fyet. Get it from the &#00A4FCMystery Roll &fin &#FCE300/ke&f."
+    already-owned: "&cYou already own this effect."
+    not-enough-money: "&cYou need &#FCE300{amount} &cfor that."
+    economy: "&cThe payment failed. Please try again."
+    no-key: "&cCrates were removed."
+    crate-empty: "&cCrates were removed."
+    preview-cooldown: "&cWait &#FCE300{seconds}s &cbefore the next preview."
 
 # ============================================================ menus
 gui:
-  back: "&#FC0000&l« BACK"
+  back: "&#FC0000&lBACK"
   close: "&#FC0000&lCLOSE"
-  previous-page: "&#FCE300&l« PAGE {page}"
-  next-page: "&#FCE300&lPAGE {page} »"
+  previous-page: "&#FC0000&lPREVIOUS PAGE &7({page})"
+  next-page: "&#00FC00&lNEXT PAGE &7({page})"
   effect-lore:
     - "&7Kill Effect"
     - ""
+    - "&#00A4FCInformation"
+    - "&f{description}"
     - "&fRarity: {rarity}"
-    - "&7{description}"
     - ""
 
   collection:
@@ -139,42 +155,43 @@ gui:
     name: "{effect}"
     locked-name: "&7&l{effect}"
     owned-lore:
-      - "&#00FC00✔ Owned"
+      - "&#00FC00✔ &fOwned"
       - ""
-      - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to select"
-      - "&#00A4FC▶ &#00A4FC&l&nRIGHT-CLICK&r &#00A4FCto preview"
+      - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Select"
+      - "&#00A4FC▶ &#00A4FC&l&nRIGHT-CLICK&r &#00A4FCto Preview"
     selected-lore:
-      - "&#00FC00&l✔ SELECTED"
+      - "&#00FC00✔ &fSelected"
       - ""
-      - "&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to turn off"
-      - "&#00A4FC▶ &#00A4FC&l&nRIGHT-CLICK&r &#00A4FCto preview"
+      - "&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to Turn off"
+      - "&#00A4FC▶ &#00A4FC&l&nRIGHT-CLICK&r &#00A4FCto Preview"
     locked-lore:
-      - "&#FC0000✖ Locked"
-      - "&fGet it from the &#A303F9Mystery Roll&f."
+      - "&#FC0000✖ &fLocked"
+      - "&fGet it from the &#00A4FCMystery Roll&f."
       - ""
-      - "&#00A4FC▶ &#00A4FC&l&nRIGHT-CLICK&r &#00A4FCto preview"
+      - "&#00A4FC▶ &#00A4FC&l&nRIGHT-CLICK&r &#00A4FCto Preview"
     current: "&#00FC00&lSELECTED &r&7» {effect}"
     current-lore:
       - ""
-      - "&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to turn off"
+      - "&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to Turn off"
     none-selected: "&7&lNO EFFECT SELECTED"
     none-selected-lore:
       - "&fClick an effect you own."
-    crates: "&#A303F9&lMYSTERY ROLL"
+    crates: "&#00A4FC&lMYSTERY ROLL"
     crates-lore:
       - "&7Kill Effects"
       - ""
+      - "&#00A4FCInformation"
       - "&fA random kill effect you"
-      - "&fdon't own yet, with a big show."
-      - ""
+      - "&fdon't own yet."
       - "&fLeft to get: &#FCE300{left}"
       - "&fPrice: &#00FC00{price}"
       - ""
-      - "&#A303F9▶ &#A303F9&l&nCLICK&r &#A303F9to open"
-    profile: "&#00A4FC&l{player}"
+      - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Open"
+    profile: "&#00FC99&l{player}"
     profile-lore:
-      - "&7Profile"
+      - "&7Your Stats"
       - ""
+      - "&#00FC99Information"
       - "&fEffects: &#FCE300{owned}&f/&#FCE300{total} &7({percent}%)"
       - "&fKills: &#FCE300{kills}"
       - "&fRolls: &#FCE300{opened}"
@@ -182,7 +199,8 @@ gui:
     filter-all: "&fAll"
     filter-lore:
       - ""
-      - "&#FCE300▶ &#FCE300&l&nCLICK&r &#FCE300next  &7|  &#FCE300&l&nRIGHT-CLICK&r &#FCE300back"
+      - "&#FCE300▶ &#FCE300&l&nCLICK&r &#FCE300to Change"
+      - "&#FCE300▶ &#FCE300&l&nRIGHT-CLICK&r &#FCE300to Go Back"
 
   crates:
     title: "&8ᴍʏѕᴛᴇʀʏ ʀᴏʟʟ"

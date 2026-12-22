@@ -22,7 +22,7 @@ final class Txt {
     static String prefix = ORANGE + "&lDUNGEONS &r&7» &f";
 
     private static final String FROM = "abcdefghijklmnopqrstuvwxyz";
-    private static final String TO = "ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘǫʀꜱᴛᴜᴠᴡxʏᴢ";
+    private static final String TO = "ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘǫʀѕᴛᴜᴠᴡxʏᴢ";
 
     private Txt() {}
 

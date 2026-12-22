@@ -146,7 +146,7 @@ function restored(b, item, n, x, z, label) {
     con('damage Bravo 500 minecraft:player_attack by Alpha');
     await sleep(500);
     con('damage Charlie 500 minecraft:player_attack by Alpha');
-    ok(await waitLog(/is over! .*Alpha/), 'ffa: Alpha wins');
+    ok(await waitLog(/is over. .*Alpha/), 'ffa: Alpha wins');
     ok(/Prize: moneymanager add Alpha 100000/.test(since()) || await waitLog(/Prize: moneymanager add Alpha 100000/, 4000), 'ffa: first prize command for Alpha');
     ok(/Prize: moneymanager add Charlie 50000/.test(since()), 'ffa: second prize for the last one out (Charlie)');
     ok(await ended(), 'ffa: world deleted after the event');
@@ -224,7 +224,7 @@ function restored(b, item, n, x, z, label) {
     setMark();
     con(`execute in minecraft:${world} run tp Bravo 0.5 50 0.5`);
     ok(await waitLog(/Bravo is out/), 'spleef: falling through knocks out');
-    ok(await waitLog(/is over! .*Alpha/), 'spleef: Alpha wins');
+    ok(await waitLog(/is over. .*Alpha/), 'spleef: Alpha wins');
     ok(await ended(), 'spleef: world deleted');
     await sleep(1500);
     restored(A, 'stone', 1, 10, 30, 'spleef');
@@ -276,7 +276,7 @@ function restored(b, item, n, x, z, label) {
         await sleep(3600);
         setMark();
         con(`execute in minecraft:${world} run tp ${r2[1]} 0.5 56 0.5`);
-        ok(await waitLog(/is over!/, 10000), 'sumo: last player wins (' + r2[2] + ')');
+        ok(await waitLog(/is over\./, 10000), 'sumo: last player wins (' + r2[2] + ')');
       } else ok(false, 'sumo: round 2 names');
     }
     ok(await ended(), 'sumo: world deleted');
@@ -344,7 +344,7 @@ function restored(b, item, n, x, z, label) {
     con(`execute in minecraft:${world} run tp Bravo ${+f[1] + 0.5} ${f[2]} ${+f[3] + 0.5}`);
     ok(await waitLog(/Bravo finished #1/, 6000), 'parkour: Bravo finishes 1st');
     con(`execute in minecraft:${world} run tp Alpha ${+f[1] + 0.5} ${f[2]} ${+f[3] + 0.5}`);
-    ok(await waitLog(/is over! .*Bravo/, 8000), 'parkour: race ends with Bravo as winner');
+    ok(await waitLog(/is over. .*Bravo/, 8000), 'parkour: race ends with Bravo as winner');
     ok(await waitLog(/Prize: moneymanager add Alpha 50000/, 5000), 'parkour: 2nd prize for Alpha');
     ok(await ended(), 'parkour: world deleted');
     await sleep(1500);
@@ -360,7 +360,7 @@ function restored(b, item, n, x, z, label) {
     await sleep(800);
     A.chat('/event host');
     await waitFor(() => A.currentWindow, 4000);
-    ok(A.currentWindow && /ᴇᴠᴇɴᴛ ʜᴏꜱᴛ/.test(JSON.stringify(A.currentWindow.title)), 'gui: host menu opens');
+    ok(A.currentWindow && /ᴇᴠᴇɴᴛ ʜᴏѕᴛ/.test(JSON.stringify(A.currentWindow.title)), 'gui: host menu opens');
     await A.clickWindow(28, 0, 0); // kit preview
     await sleep(800);
     ok(A.currentWindow && /ᴋɪᴛ/.test(JSON.stringify(A.currentWindow.title)), 'gui: kit preview opens');
@@ -369,12 +369,12 @@ function restored(b, item, n, x, z, label) {
     setMark();
     await A.clickWindow(14, 0, 0); // Sumo
     await sleep(800);
-    ok(A.currentWindow && /ꜱᴇᴛᴜᴘ/.test(JSON.stringify(A.currentWindow.title)), 'gui: setup menu opens');
+    ok(A.currentWindow && /ѕᴇᴛᴜᴘ/.test(JSON.stringify(A.currentWindow.title)), 'gui: setup menu opens');
     await A.clickWindow(49, 0, 0); // start
     ok(await waitLog(/is open for joining/, 20000), 'gui: event created from the menu');
-    B.chat('/event');
+    B.chat('/event menu');
     await waitFor(() => B.currentWindow, 4000);
-    ok(B.currentWindow && /ᴇᴠᴇɴᴛꜱ/.test(JSON.stringify(B.currentWindow.title)), 'gui: player menu opens for normal players');
+    ok(B.currentWindow && /ᴇᴠᴇɴᴛѕ/.test(JSON.stringify(B.currentWindow.title)), 'gui: player menu opens for normal players');
     await B.clickWindow(11, 0, 0); // join
     await sleep(1500);
     ok(has(B, 'red_dye'), 'gui: join button works');

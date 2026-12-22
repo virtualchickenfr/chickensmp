@@ -241,7 +241,7 @@ final class MurderMode extends Mode {
                     gold.put(pa.id, 0);
                     if (hasBow(p)) p.getInventory().addItem(Items.kit(Material.ARROW, 1));
                     else giveBow(p);
-                    p.sendActionBar(Text.c(Text.YELLOW + "10 gold &f= " + Text.YELLOW + (hasBow(p) ? "a bow!" : "an arrow!")));
+                    p.sendActionBar(Text.c(Text.YELLOW + "10 gold &f= " + Text.YELLOW + (hasBow(p) ? "a bow." : "an arrow.")));
                 } else p.sendActionBar(Text.c(Text.YELLOW + "⛁ &fGold: " + Text.YELLOW + n + "&7/10"));
                 return true;
             });
@@ -249,8 +249,8 @@ final class MurderMode extends Mode {
                 bowDrop.remove();
                 bowDrop = null;
                 giveBow(p);
-                p.showTitle(Title.title(Text.c(Text.BLUE + "&lYOU HAVE THE BOW"), Text.c("&fFind the murderer!")));
-                g.toEvent(o -> o.sendMessage(Text.c(Text.BLUE + "🏹 &fSomeone picked up the detective's bow!")));
+                p.showTitle(Title.title(Text.c(Text.BLUE + "&lYOU HAVE THE BOW"), Text.c("&fFind the murderer.")));
+                g.toEvent(o -> o.sendMessage(Text.c(Text.BLUE + "➳ &fSomeone picked up the detective's bow.")));
             }
         }
         if (bowDrop != null && bowDrop.isValid() && g.tick % 2 == 0) {
@@ -282,7 +282,7 @@ final class MurderMode extends Mode {
                 Participant shooter = attacker;
                 Bukkit.getScheduler().runTask(g.plugin, () -> {
                     Player sp = shooter.player();
-                    if (sp != null) sp.sendMessage(Text.c(Text.RED + "You shot an innocent player!"));
+                    if (sp != null) sp.sendMessage(Text.c(Text.RED + "You shot an innocent player."));
                     kill(shooter, "shot an innocent");
                 });
             }
@@ -306,7 +306,7 @@ final class MurderMode extends Mode {
             g.world.playSound(vp.getLocation(), Sound.ENTITY_PLAYER_DEATH, 1f, 1f);
             if (victim == detective || hasBow(vp)) {
                 if (bowDrop == null || !bowDrop.isValid()) bowDrop = floating(vp.getLocation().add(0, 0.8, 0), new ItemStack(Material.BOW), 0.9f);
-                if (victim == detective) g.toEvent(o -> o.sendMessage(Text.c(Text.BLUE + "🏹 &fThe detective is dead - the bow is on the ground!")));
+                if (victim == detective) g.toEvent(o -> o.sendMessage(Text.c(Text.BLUE + "➳ &fThe detective is dead - the bow is on the ground.")));
             }
         }
         g.eliminate(victim, null, how);
@@ -330,14 +330,14 @@ final class MurderMode extends Mode {
             List<Participant> win = new ArrayList<>();
             for (Participant p : g.players.values()) if (p != murderer && !p.left) win.add(p);
             reveal();
-            g.finishGame(win, win, Text.GREEN + "The innocents won! &7(" + Text.RED + murderer.name + " &7was the murderer)");
+            g.finishGame(win, win, Text.GREEN + "The innocents won. &7(" + Text.RED + murderer.name + " &7was the murderer)");
             return true;
         }
         boolean othersLeft = false;
         for (Participant p : alive) if (p != murderer) othersLeft = true;
         if (!othersLeft) {
             reveal();
-            g.finishGame(List.of(murderer), List.of(murderer), Text.RED + murderer.name + " &fthe murderer won!");
+            g.finishGame(List.of(murderer), List.of(murderer), Text.RED + murderer.name + " &fthe murderer won.");
             return true;
         }
         return true; // otherwise keep playing (the default "last one standing" rule doesn't apply)
@@ -349,7 +349,7 @@ final class MurderMode extends Mode {
         List<Participant> win = new ArrayList<>();
         for (Participant p : g.alive()) if (p != murderer) win.add(p);
         reveal();
-        g.finishGame(win, win, Text.GREEN + "Time is up - the innocents survived! &7(" + Text.RED + murderer.name + " &7was the murderer)");
+        g.finishGame(win, win, Text.GREEN + "Time is up - the innocents survived. &7(" + Text.RED + murderer.name + " &7was the murderer)");
         return true;
     }
 

@@ -59,7 +59,7 @@ final class MaceRouletteMode extends Mode {
             Deco.pylon(b, px, pz, FLOOR_Y - 4, FLOOR_Y + 8, Material.POLISHED_BLACKSTONE_BRICKS, Material.GOLD_BLOCK, Material.SHROOMLIGHT, Material.ORANGE_STAINED_GLASS);
             Deco.island(b, px, FLOOR_Y - 4, pz, 2.2, 4, Deco.DARK_ROCK, null, Deco.seed(g) + i);
         }
-        b.label(0.5, FLOOR_Y + 12, 0.5, Text.ORANGE + "&lMACE ROULETTE\n&7Will you be chosen?", 2.4f);
+        b.label(0.5, FLOOR_Y + 12, 0.5, Text.BLUE + "&lMACE ROULETTE\n&7Will you be chosen?", 2.4f);
         spectate = look(0.5, FLOOR_Y + 16, -r - 3, 0.5, FLOOR_Y, 0.5);
     }
 
@@ -114,14 +114,14 @@ final class MaceRouletteMode extends Mode {
         Player p = macer.player();
         if (p == null) { macer = null; waitTicks = 10; return; }
         giveMace(p);
-        p.showTitle(Title.title(Text.c(Text.ORANGE + "&lYOU HAVE THE MACE"), Text.c("&fJump with wind charges and smash someone!"),
+        p.showTitle(Title.title(Text.c(Text.BLUE + "&lYOU HAVE THE MACE"), Text.c("&fJump with wind charges and smash someone."),
             Title.Times.times(Duration.ofMillis(150), Duration.ofMillis(1800), Duration.ofMillis(400))));
         p.playSound(p.getLocation(), Sound.ITEM_MACE_SMASH_GROUND_HEAVY, 1f, 1f);
         g.world.spawnParticle(Particle.FLAME, p.getLocation().add(0, 1, 0), 40, 0.4, 0.8, 0.4, 0.05);
         String name = macer.name;
         g.toEvent(o -> {
             if (o.equals(p)) return;
-            o.showTitle(Title.title(Text.c(""), Text.c(Text.ORANGE + "⚒ &f" + name + " &fhas the mace!"),
+            o.showTitle(Title.title(Text.c(""), Text.c(Text.BLUE + "⚒ &f" + name + " &fhas the mace."),
                 Title.Times.times(Duration.ofMillis(100), Duration.ofMillis(1500), Duration.ofMillis(300))));
             o.playSound(o.getLocation(), Sound.BLOCK_NOTE_BLOCK_BELL, 1f, 0.7f);
         });
@@ -138,7 +138,7 @@ final class MaceRouletteMode extends Mode {
         if (mp == null) { macer = null; return; }
         if (--turnLeft <= 0) {
             String name = macer.name;
-            g.toEvent(o -> o.sendMessage(Text.c(Text.ORANGE + "⚒ &f" + name + " &7missed - the mace moves on!")));
+            g.toEvent(o -> o.sendMessage(Text.c(Text.BLUE + "⚒ &f" + name + " &7missed - the mace moves on.")));
             pick();
             return;
         }
@@ -149,7 +149,7 @@ final class MaceRouletteMode extends Mode {
         }
         if (g.tick % 10 == 0) {
             int s = (turnLeft + 19) / 20;
-            String line = Text.ORANGE + "⚒ &f" + macer.name + " &7• " + (s <= 3 ? Text.RED : Text.YELLOW) + s + "s";
+            String line = Text.BLUE + "⚒ &f" + macer.name + " &7• " + (s <= 3 ? Text.RED : Text.YELLOW) + s + "s";
             g.toEvent(o -> o.sendActionBar(Text.c(line)));
             if (s <= 3 && turnLeft % 20 == 0) mp.playSound(mp.getLocation(), Sound.BLOCK_NOTE_BLOCK_HAT, 1f, 1.6f);
         }
@@ -173,7 +173,7 @@ final class MaceRouletteMode extends Mode {
         }
         shrinkR -= 1;
         g.toEvent(o -> o.playSound(o.getLocation(), Sound.BLOCK_BASALT_BREAK, 0.6f, 0.6f));
-        if (shrinkR == r - 1) g.toEvent(o -> o.sendMessage(Text.c(Text.RED + "⚠ &fThe arena is shrinking!")));
+        if (shrinkR == r - 1) g.toEvent(o -> o.sendMessage(Text.c(Text.RED + "⚠ &fThe arena is shrinking.")));
     }
 
     private static int count(Player p, Material m) {
@@ -189,7 +189,7 @@ final class MaceRouletteMode extends Mode {
         Player ap = attacker.player();
         if (ap == null || ap.getInventory().getItemInMainHand().getType() != Material.MACE) return false;
         if (ap.getFallDistance() < 1.5f) {
-            ap.sendActionBar(Text.c(Text.RED + "Jump first - only smash attacks count!"));
+            ap.sendActionBar(Text.c(Text.RED + "Jump first - only smash attacks count."));
             return false;
         }
         e.setDamage(1000);
@@ -212,7 +212,7 @@ final class MaceRouletteMode extends Mode {
 
     @Override
     String bar(Participant pa) {
-        String m = macer == null ? "&7choosing..." : (pa == macer ? Text.ORANGE + "&lYOU" : "&f" + macer.name);
+        String m = macer == null ? "&7choosing..." : (pa == macer ? Text.BLUE + "&lYOU" : "&f" + macer.name);
         return g.s.type.title() + " &7• ⚒ " + m + " &7• &f" + g.alive().size() + " alive &7• " + Text.YELLOW + Text.time(g.secondsLeft());
     }
 }

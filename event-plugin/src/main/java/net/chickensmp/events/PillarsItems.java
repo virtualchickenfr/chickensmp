@@ -120,7 +120,7 @@ final class PillarsItems implements Listener {
             x.getWorld().playSound(x.getLocation(), Sound.ENTITY_ENDERMAN_TELEPORT, 1f, 1f);
             x.getWorld().spawnParticle(Particle.PORTAL, x.getLocation().add(0, 1, 0), 40, 0.4, 0.6, 0.4, 0.2);
         }
-        t.sendActionBar(Text.c("&#A303F9" + p.getName() + " &fswapped places with you!"));
+        t.sendActionBar(Text.c(Text.MINT + p.getName() + " &fswapped places with you."));
         return true;
     }
 

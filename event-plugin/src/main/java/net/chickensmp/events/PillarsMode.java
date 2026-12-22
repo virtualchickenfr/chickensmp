@@ -82,7 +82,7 @@ final class PillarsMode extends Mode {
         int every = fast ? 50 : 80;
         if (!fast && g.runTicks > g.maxTicks / 2) {
             fast = true;
-            g.toEvent(o -> o.sendMessage(Text.c(Text.YELLOW + "⚡ &fItems come faster now!")));
+            g.toEvent(o -> o.sendMessage(Text.c(Text.YELLOW + "⚡ &fItems come faster now.")));
             for (Participant pa : g.alive()) {
                 Player p = pa.player();
                 if (p != null) p.addPotionEffect(new PotionEffect(PotionEffectType.GLOWING, 20 * 3600, 0, false, false));
@@ -165,7 +165,7 @@ final class PillarsMode extends Mode {
         new Loot(2, () -> Items.power(Material.HEART_OF_THE_SEA, 1, "swap", "&#A303F9&lSwap Orb", G + "Right-click to swap places", G + "with the nearest player.")),
         new Loot(3, () -> Items.power(Material.BRICK, 1, "bridge", "&#F97603&lInstant Bridge", G + "Right-click to build a bridge", G + "in front of you.")),
         new Loot(2, () -> Items.power(Material.NETHER_BRICK, 1, "wall", "&#F97603&lInstant Wall", G + "Right-click to build a wall", G + "in front of you.")),
-        new Loot(3, () -> Items.power(Material.PRISMARINE_SHARD, 1, "rescue", "&#00A4FC&lRescue Platform", G + "Right-click to make a platform", G + "under you - even while falling!")),
+        new Loot(3, () -> Items.power(Material.PRISMARINE_SHARD, 1, "rescue", "&#00A4FC&lRescue Platform", G + "Right-click to make a platform", G + "under you - even while falling.")),
         new Loot(2, () -> Items.power(Material.ECHO_SHARD, 1, "tower", "&#00FC99&lSky Tower", G + "Right-click to shoot up", G + "on a 6 block tower.")),
         new Loot(2, () -> Items.power(Material.BLAZE_POWDER, 1, "shockwave", "&#FC0000&lShockwave", G + "Right-click to knock away", G + "everyone close to you.")),
         new Loot(2, () -> Items.power(Material.FIREWORK_STAR, 1, "magnet", "&#FC00E3&lMagnet", G + "Right-click to pull nearby", G + "players to you.")),

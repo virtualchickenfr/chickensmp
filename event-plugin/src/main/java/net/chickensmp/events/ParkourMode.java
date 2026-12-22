@@ -42,7 +42,7 @@ final class ParkourMode extends Mode {
         Random rnd = new Random();
         int y0 = 64;
         for (int x = -3; x <= 3; x++) for (int z = -3; z <= 3; z++) b.set(x, y0, z, x == 3 ? Material.ORANGE_CONCRETE : Material.LIGHT_GRAY_CONCRETE);
-        b.label(0.5, y0 + 3.6, 0.5, Text.GREEN + "&lPARKOUR RACE\n&fRun to the gold finish!", 1.4f);
+        b.label(0.5, y0 + 3.6, 0.5, Text.GREEN + "&lPARKOUR RACE\n&fRun to the gold finish.", 1.4f);
         Deco.gate(b, 3, y0, 3, 4, Material.POLISHED_BLACKSTONE_BRICKS, Material.ORANGE_CONCRETE, Material.SHROOMLIGHT);
         Deco.island(b, 0, y0, 0, 4.6, 6, Deco.STONE_ROCK, Material.MOSS_BLOCK, Deco.seed(g));
         start = at(0.5, y0 + 1, 0.5);
@@ -189,7 +189,7 @@ final class ParkourMode extends Mode {
 
     @Override
     String bar(Participant pa) {
-        String cp = pa.finishedAt >= 0 ? Text.GREEN + "Finished!" : "&fCheckpoint " + pa.checkpoint + "/" + checkpoints.size();
+        String cp = pa.finishedAt >= 0 ? Text.GREEN + "Finished." : "&fCheckpoint " + pa.checkpoint + "/" + checkpoints.size();
         return g.s.type.title() + " &7• " + cp + " &7• &f" + g.finishers.size() + " finished &7• " + Text.YELLOW + Text.time(g.secondsLeft());
     }
 

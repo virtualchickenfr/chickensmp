@@ -122,7 +122,7 @@ final class SpleefMode extends Mode {
         int sd = g.plugin.getConfig().getInt("spleef-melt-after-seconds", 150);
         if (!sudden && g.runTicks >= sd * 20L) {
             sudden = true;
-            g.toEvent(p -> p.showTitle(net.kyori.adventure.title.Title.title(Text.c(Text.BLUE + "&lSUDDEN DEATH"), Text.c("&fThe snow starts melting!"))));
+            g.toEvent(p -> p.showTitle(net.kyori.adventure.title.Title.title(Text.c(Text.BLUE + "&lSUDDEN DEATH"), Text.c("&fThe snow starts melting."))));
             g.sound(Sound.ENTITY_ELDER_GUARDIAN_CURSE, 0.6f, 1.2f);
         }
         if (sudden && decay != null) {
