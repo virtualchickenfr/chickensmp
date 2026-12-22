@@ -1,0 +1,14 @@
+name: ChickenSMPBorderFix
+version: '1.1.0'
+main: net.chickensmp.borderfix.BorderFix
+api-version: '1.21'
+author: ChickenSMP
+description: Keeps the world border shown to players correct.
+commands:
+  borderfix:
+    description: Show or fix the border a player sees
+    usage: /borderfix <player> [info|off|on] or /borderfix unlock
+    permission: chickensmp.borderfix
+permissions:
+  chickensmp.borderfix:
+    default: op

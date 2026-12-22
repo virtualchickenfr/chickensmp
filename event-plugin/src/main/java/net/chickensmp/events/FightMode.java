@@ -132,6 +132,8 @@ final class FightMode extends Mode {
         wb.setDamageBuffer(0);
         wb.setDamageAmount(1.0);
         wb.setWarningDistance(10);
+        // clients older than 1.21.11 read these ticks as seconds and tint the whole screen red while the border moves
+        wb.setWarningTimeTicks(0);
     }
 
     private void ready(Runnable done) {
@@ -308,9 +310,12 @@ final class FightMode extends Mode {
             });
         }
         if (g.tick % 20 != 0) return;
+        boolean resend = g.tick % 100 == 0;
         for (Participant pa : g.alive()) {
             Player p = pa.player();
             if (p == null) continue;
+            // a client that missed or mixed up a border update can't place or break anything: send it again
+            if (resend) p.setWorldBorder(null);
             String border = "&7Border &f" + (int) g.world.getWorldBorder().getSize();
             if (teams) {
                 int mates = 0;
