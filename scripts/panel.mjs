@@ -13,6 +13,7 @@
 //      {"sha":"/plugins/x.zip"}  SHA-1 + size of a server file
 //      {"cfg":{"url":"https://raw.../cfg-<day>.json","stamp":"bak-<day>","write":false,"skip":[]}}  compare / write prepared configs;
 //          lines marked REDACTED are filled from the live file, contents are never logged (the log branch can be public)
+//      {"follow":{"cmd":"lp bulkupdate users delete ...","match":"(lp bulkupdate confirm \\d+)"}}  run a command, then the command found in its answer
 //      {"idle":600}  wait up to N seconds until nobody is online, otherwise stop the run here
 import fs from 'node:fs';
 import crypto from 'node:crypto';
@@ -172,6 +173,11 @@ try {
       fs.mkdirSync('/tmp/log/files', { recursive: true });
       fs.writeFileSync('/tmp/log/files/' + op.as, buf);
       log(`fetched ${op.fetch} (${buf.length} bytes) -> files/${op.as}`);
+    } else if (op.follow) {
+      const mark = console_.length;
+      await cmd(op.follow.cmd);
+      const m = console_.slice(mark).map((l) => l.match(new RegExp(op.follow.match))).filter(Boolean).pop();
+      if (m) await cmd(m[1]); else log('follow: no match');
     } else if (op.cfg) await runCfg(op.cfg);
     else if (op.sha) {
       const u = JSON.parse(await api('/files/download?file=' + enc(op.sha))).attributes.url;
