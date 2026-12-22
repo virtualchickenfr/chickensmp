@@ -25,6 +25,7 @@ public final class EventsPlugin extends JavaPlugin {
     Layouts layouts;
     HostQuota quota;
     PvpBoost pvp;
+    Shield shield;
     Spare spare;
     EventGame current;
     private final Set<UUID> teleportOk = new HashSet<>();
@@ -44,7 +45,9 @@ public final class EventsPlugin extends JavaPlugin {
         menus = new Menus(this);
         int cleaned = Worlds.cleanup();
         if (cleaned > 0) getLogger().info("Deleted " + cleaned + " old event world(s) left over from a crash.");
+        shield = new Shield(this);
         getServer().getPluginManager().registerEvents(new Guard(this), this);
+        getServer().getPluginManager().registerEvents(shield, this);
         getServer().getPluginManager().registerEvents(new PillarsItems(this), this);
         getServer().getPluginManager().registerEvents(menus, this);
         lobby = new Lobby(this);

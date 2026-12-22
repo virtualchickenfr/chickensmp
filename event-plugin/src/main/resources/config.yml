@@ -55,6 +55,9 @@ announce-title: true
 # Commands players in an event may use. Everything else is blocked (no /home, /spawn, /ec, /tpa ...).
 allowed-commands: [event, events, msg, tell, w, r, reply, m, help]
 
+# Players who hit someone or got hit outside an event can't join, watch or use /event lobby for this long.
+combat-block-seconds: 15
+
 # Where players go if their saved world is gone.
 fallback-worlds: [Spawn1, world]
 # ChickenSMPAuth login world - players there can't join.

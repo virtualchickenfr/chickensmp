@@ -57,6 +57,8 @@ final class Lobby implements Listener {
         Location l = spot();
         if (l == null) { plugin.menus.player(p); return; }
         if (plugin.inLimbo(p)) { Text.msg(p, "Log in first."); return; }
+        int fight = in(p) ? 0 : plugin.shield.combatLeft(p);
+        if (fight > 0) { Text.msg(p, "You are in combat. Try again in " + Text.YELLOW + fight + "s&f."); return; }
         if (!p.teleport(l)) { Text.msg(p, "You can't go to the event lobby right now."); return; }
         p.playSound(l, Sound.ENTITY_ENDERMAN_TELEPORT, 0.7f, 1.2f);
         EventGame g = plugin.current;
@@ -128,6 +130,42 @@ final class Lobby implements Listener {
     @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
     public void onPlace(BlockPlaceEvent e) {
         if (in(e.getPlayer()) && !builder(e.getPlayer())) e.setCancelled(true);
+    }
+
+    /** No pearls, wind charges, buckets, boats or frames in the lobby. */
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onLaunch(org.bukkit.event.entity.ProjectileLaunchEvent e) {
+        if (e.getEntity().getShooter() instanceof Player p && in(p) && !builder(p)) e.setCancelled(true);
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onBucket(org.bukkit.event.player.PlayerBucketEmptyEvent e) {
+        if (in(e.getPlayer()) && !builder(e.getPlayer())) e.setCancelled(true);
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onFill(org.bukkit.event.player.PlayerBucketFillEvent e) {
+        if (in(e.getPlayer()) && !builder(e.getPlayer())) e.setCancelled(true);
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onEntityPlace(org.bukkit.event.entity.EntityPlaceEvent e) {
+        if (e.getPlayer() != null && in(e.getPlayer()) && !builder(e.getPlayer())) e.setCancelled(true);
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onHanging(org.bukkit.event.hanging.HangingPlaceEvent e) {
+        if (e.getPlayer() != null && in(e.getPlayer()) && !builder(e.getPlayer())) e.setCancelled(true);
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onChorus(org.bukkit.event.player.PlayerTeleportEvent e) {
+        if (e.getCause() == org.bukkit.event.player.PlayerTeleportEvent.TeleportCause.CONSUMABLE_EFFECT && in(e.getPlayer()) && !builder(e.getPlayer())) e.setCancelled(true);
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onExplode(org.bukkit.event.entity.EntityExplodeEvent e) {
+        if (e.getLocation().getWorld().equals(world())) e.blockList().clear();
     }
 
     @EventHandler(priority = EventPriority.MONITOR)

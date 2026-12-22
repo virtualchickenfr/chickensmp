@@ -272,6 +272,16 @@ final class FightMode extends Mode {
         return g.world.getWorldBorder().isInside(b.getLocation()) && b.getY() > g.world.getMinHeight() && b.getY() < 260;
     }
 
+    /** No pearls over the border, into the stands or onto the arena wall. */
+    @Override
+    boolean inside(Location l) {
+        if (!l.getWorld().equals(g.world) || !g.world.getWorldBorder().isInside(l)) return false;
+        if (!arena) return l.getY() > g.world.getMinHeight() && l.getY() < 260;
+        double d = Math.hypot(l.getX() - 0.5, l.getZ() - 0.5);
+        if (l.getY() < Arena.Y || l.getY() > Arena.Y + 31 || d > floorR + 1) return false;
+        return d <= floorR || l.getY() < Arena.Y + 5.5;
+    }
+
     /** Arena blocks can never be broken or blown up - only what players placed. */
     private boolean ours(Block b) {
         return arena && built != null && built.at(b.getX(), b.getY(), b.getZ()) != null;

@@ -65,6 +65,11 @@ abstract class Mode {
         return b.getY() < 110; // never the waiting lobby (y 120 / 300)
     }
 
+    /** Where a player may bring himself with pearls and chorus fruit: the arena, not the lobby above or the void. */
+    boolean inside(Location l) {
+        return l.getWorld().equals(g.world) && l.getY() > voidY && l.getY() < 108 && g.world.getWorldBorder().isInside(l);
+    }
+
     /** Fresh vanilla terrain instead of a built arena. */
     boolean natural() {
         return false;

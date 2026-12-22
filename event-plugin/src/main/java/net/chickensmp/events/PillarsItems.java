@@ -64,7 +64,7 @@ final class PillarsItems implements Listener {
             case "tower" -> tower(g, pa, p);
             case "shockwave" -> shockwave(g, p);
             case "magnet" -> magnet(g, p);
-            case "thunder" -> thunder(p);
+            case "thunder" -> thunder(g, p);
             case "levitate" -> levitate(g, p);
             case "fireball" -> fireball(p);
             case "frost" -> frost(p);
@@ -91,6 +91,12 @@ final class PillarsItems implements Listener {
 
     private static boolean put(EventGame g, Participant pa, Block b, Material m) {
         if (!b.getType().isAir() || !g.mode.canPlace(pa, b)) return false;
+        // never into another player
+        org.bukkit.util.BoundingBox box = org.bukkit.util.BoundingBox.of(b);
+        for (Participant o : g.alive()) {
+            Player t = o == pa ? null : o.player();
+            if (t != null && t.getWorld().equals(b.getWorld()) && t.getBoundingBox().overlaps(box)) return false;
+        }
         b.setType(m, false);
         return true;
     }
@@ -116,6 +122,7 @@ final class PillarsItems implements Listener {
         Location a = p.getLocation(), b = t.getLocation();
         p.teleport(b);
         t.teleport(a);
+        g.credit(t, p);
         for (Player x : new Player[]{p, t}) {
             x.getWorld().playSound(x.getLocation(), Sound.ENTITY_ENDERMAN_TELEPORT, 1f, 1f);
             x.getWorld().spawnParticle(Particle.PORTAL, x.getLocation().add(0, 1, 0), 40, 0.4, 0.6, 0.4, 0.2);
@@ -180,6 +187,7 @@ final class PillarsItems implements Listener {
             Vector v = t.getLocation().toVector().subtract(c.toVector()).setY(0);
             if (v.lengthSquared() < 1e-3) v = new Vector(1, 0, 0);
             t.setVelocity(v.normalize().multiply(1.8).setY(0.6));
+            g.credit(t, p);
         }
         p.getWorld().spawnParticle(Particle.EXPLOSION, c, 3, 1, 0.2, 1);
         p.getWorld().playSound(c, Sound.ENTITY_GENERIC_EXPLODE, 0.8f, 1.4f);
@@ -194,6 +202,7 @@ final class PillarsItems implements Listener {
             if (t == null || t.equals(p) || !t.getWorld().equals(p.getWorld()) || t.getLocation().distance(c) > 12) continue;
             Vector v = c.toVector().subtract(t.getLocation().toVector());
             t.setVelocity(v.multiply(0.18).setY(0.45));
+            g.credit(t, p);
             n++;
         }
         p.getWorld().spawnParticle(Particle.REVERSE_PORTAL, c.clone().add(0, 1, 0), 60, 3, 1, 3, 0.1);
@@ -202,11 +211,15 @@ final class PillarsItems implements Listener {
         return true;
     }
 
-    private boolean thunder(Player p) {
+    private boolean thunder(EventGame g, Player p) {
         RayTraceResult r = p.getWorld().rayTrace(p.getEyeLocation(), p.getLocation().getDirection(), 50,
             org.bukkit.FluidCollisionMode.NEVER, true, 0.6, e -> e instanceof Player && !e.equals(p));
         if (r == null) return false;
         Location at = r.getHitEntity() != null ? r.getHitEntity().getLocation() : r.getHitPosition().toLocation(p.getWorld());
+        for (Participant o : g.alive()) {
+            Player t = o.player();
+            if (t != null && t.getWorld().equals(at.getWorld()) && t.getLocation().distanceSquared(at) < 16) g.credit(t, p);
+        }
         p.getWorld().strikeLightning(at);
         return true;
     }
@@ -220,6 +233,7 @@ final class PillarsItems implements Listener {
             return false;
         }
         tp.addPotionEffect(new PotionEffect(PotionEffectType.LEVITATION, 60, 1));
+        g.credit(tp, p);
         tp.getWorld().spawnParticle(Particle.END_ROD, tp.getLocation().add(0, 1, 0), 30, 0.4, 0.8, 0.4, 0.03);
         tp.getWorld().playSound(tp.getLocation(), Sound.ENTITY_SHULKER_SHOOT, 1f, 1.2f);
         return true;
@@ -251,7 +265,8 @@ final class PillarsItems implements Listener {
     @EventHandler
     public void onHit(ProjectileHitEvent e) {
         if (!(e.getEntity() instanceof Snowball s) || !s.getPersistentDataContainer().has(frostKey, PersistentDataType.BYTE)) return;
-        if (e.getHitEntity() instanceof Player t) {
+        if (e.getHitEntity() instanceof Player t && playing(t) != null) {
+            if (s.getShooter() instanceof Player by) plugin.current.credit(t, by);
             t.addPotionEffect(new PotionEffect(PotionEffectType.SLOWNESS, 60, 3));
             t.setFreezeTicks(Math.max(t.getFreezeTicks(), 140));
             t.getWorld().spawnParticle(Particle.SNOWFLAKE, t.getLocation().add(0, 1, 0), 30, 0.4, 0.6, 0.4, 0.02);

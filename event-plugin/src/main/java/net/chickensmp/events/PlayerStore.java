@@ -28,11 +28,17 @@ import org.bukkit.potion.PotionEffect;
 final class PlayerStore {
     private final EventsPlugin plugin;
     private final File dir;
+    /** Pearls thrown before an event that landed during it. */
+    private final java.util.Map<UUID, Integer> pearls = new java.util.HashMap<>();
 
     PlayerStore(EventsPlugin plugin) {
         this.plugin = plugin;
         this.dir = new File(plugin.getDataFolder(), "saves");
         dir.mkdirs();
+    }
+
+    void refundPearl(UUID id) {
+        if (has(id)) pearls.merge(id, 1, Integer::sum);
     }
 
     File file(UUID id) {
@@ -143,11 +149,23 @@ final class PlayerStore {
         p.setAllowFlight(allowFlight);
         if (allowFlight) p.setFlying(y.getBoolean("flying"));
         Items.strip(p);
+        plugin.shield.clearPearls(p);
+        Integer back = pearls.get(p.getUniqueId());
+        if (back != null) p.getInventory().addItem(new ItemStack(org.bukkit.Material.ENDER_PEARL, back));
         if (teleport) {
             Location to = location(y);
             plugin.allowTeleport(p, to);
         }
-        if (deleteFile) f.delete();
+        if (deleteFile) {
+            // write the player file first: a crash right after the event must not bring back the empty inventory
+            try {
+                p.saveData();
+            } catch (Throwable t) {
+                plugin.getLogger().warning("Could not write the player file of " + p.getName() + ": " + t);
+            }
+            f.delete();
+            pearls.remove(p.getUniqueId());
+        }
         p.updateInventory();
         plugin.getLogger().info("Restored " + p.getName() + " (" + countItems(fit) + " stacks" + (teleport ? ", sent back" : "") + (deleteFile ? "" : ", file kept") + ").");
         return true;

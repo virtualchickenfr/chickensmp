@@ -67,6 +67,7 @@ final class Guard implements Listener {
         UUID id = p.getUniqueId();
         Bukkit.getScheduler().runTaskLater(plugin, () -> {
             if (!p.isOnline()) return;
+            plugin.shield.restored(id);
             EventGame cur = game();
             if (cur != null && cur.inSession(id)) return;
             if (plugin.store.has(id)) {
@@ -190,6 +191,7 @@ final class Guard implements Listener {
     @EventHandler(priority = EventPriority.HIGHEST)
     public void onConsume(org.bukkit.event.player.PlayerItemConsumeEvent e) {
         if (session(e.getPlayer()) && playing(e.getPlayer()) == null) { e.setCancelled(true); return; }
+        if (playing(e.getPlayer()) != null && Items.isKit(e.getItem()) && e.getReplacement() != null) e.setReplacement(Items.tag(e.getReplacement()));
         if (Kit.isGoldenHead(e.getItem())) {
             Player p = e.getPlayer();
             org.bukkit.Bukkit.getScheduler().runTask(plugin, () -> {

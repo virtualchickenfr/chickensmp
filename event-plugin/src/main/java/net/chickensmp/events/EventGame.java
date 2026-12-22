@@ -353,6 +353,9 @@ final class EventGame {
         if (s.maxPlayers > 0 && players.size() >= s.maxPlayers) return "The event is full (" + s.maxPlayers + " players).";
         if (plugin.inLimbo(p)) return "Log in first.";
         if (p.isDead()) return "You can't join while dead.";
+        String busy = busy(p);
+        if (busy != null) return busy;
+        if (closeMenu(p, () -> join(p))) return null;
         if (watchers.contains(id)) leave(p, false, true);
         if (plugin.store.has(id)) plugin.store.restore(p, false, true);
         if (!plugin.store.save(p)) return "Your items could not be saved, so you can't join right now. Tell a staff member.";
@@ -375,12 +378,48 @@ final class EventGame {
         return null;
     }
 
+    /** Why this player can't enter right now (fighting, item on the cursor with a full inventory), or null. */
+    private String busy(Player p) {
+        int fight = plugin.shield.combatLeft(p);
+        if (fight > 0 && !plugin.lobby.in(p)) return "You are in combat. Try again in " + Text.YELLOW + fight + "s&f.";
+        if (!p.getItemOnCursor().getType().isAir() && p.getInventory().firstEmpty() < 0) return "Put the item on your cursor away first.";
+        return null;
+    }
+
+    private final Set<UUID> closing = new HashSet<>();
+
+    /**
+     * Items on the cursor, in the 2x2 grid or in an open menu (trades, crafting table) are not in the inventory yet
+     * and would be missing in the save. Closes the menu; true = try again two ticks later, when everything is back.
+     */
+    private boolean closeMenu(Player p, java.util.function.Supplier<String> again) {
+        org.bukkit.event.inventory.InventoryType t = p.getOpenInventory().getType();
+        boolean open = t != org.bukkit.event.inventory.InventoryType.CRAFTING && t != org.bukkit.event.inventory.InventoryType.CREATIVE;
+        p.closeInventory();
+        if (!open || !closing.add(p.getUniqueId())) {
+            closing.remove(p.getUniqueId());
+            return false;
+        }
+        Bukkit.getScheduler().runTaskLater(plugin, () -> {
+            if (p.isOnline() && plugin.current == this) {
+                String err = again.get();
+                if (err != null) Text.msg(p, err);
+            }
+            closing.remove(p.getUniqueId());
+        }, 2L);
+        return true;
+    }
+
     String spectate(Player p) {
         UUID id = p.getUniqueId();
         if (isPlaying(id)) return "You are already in the event.";
         if (watchers.contains(id)) return "You are already watching.";
         if (state == State.BUILDING || state == State.ENDING || state == State.DONE) return "There is nothing to watch right now.";
         if (plugin.inLimbo(p)) return "Log in first.";
+        if (p.isDead()) return "You can't watch while dead.";
+        String busy = busy(p);
+        if (busy != null) return busy;
+        if (closeMenu(p, () -> spectate(p))) return null;
         if (plugin.store.has(id)) plugin.store.restore(p, false, true);
         if (!plugin.store.save(p)) return "Your items could not be saved. Tell a staff member.";
         watchers.add(id);
@@ -404,7 +443,7 @@ final class EventGame {
                 if (!silent) toEvent(o -> o.sendMessage(Text.c(Text.RED + "- &f" + p.getName() + " &7left the event (" + players.size() + ")")));
             } else {
                 pa.left = true;
-                if (pa.alive && state == State.RUNNING) eliminate(pa, null, "left the event");
+                if (pa.alive && state == State.RUNNING) eliminate(pa, recentAttacker(pa), "left the event");
             }
         }
         hideBar(p);
@@ -489,6 +528,13 @@ final class EventGame {
         }
     }
 
+    /** Knocked around by an item (shockwave, magnet, ...): a fall right after it counts for the one who used it. */
+    void credit(Player victim, Player by) {
+        if (victim.equals(by) || !isPlaying(victim.getUniqueId()) || !isPlaying(by.getUniqueId())) return;
+        lastHitBy.put(victim.getUniqueId(), by.getUniqueId());
+        lastHitAt.put(victim.getUniqueId(), tick);
+    }
+
     Player recentAttacker(Participant pa) {
         UUID a = lastHitBy.get(pa.id);
         Long at = lastHitAt.get(pa.id);
@@ -504,6 +550,7 @@ final class EventGame {
         Participant kp = killer == null ? null : players.get(killer.getUniqueId());
         if (kp != null && kp != pa) kp.kills++; else kp = null;
         Player p = pa.player();
+        if (p != null) plugin.shield.clearPearls(p);
         if (p != null && !pa.left) {
             Location l = p.getLocation();
             world.spawnParticle(Particle.CLOUD, l.clone().add(0, 1, 0), 25, 0.3, 0.6, 0.3, 0.05);
