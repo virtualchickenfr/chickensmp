@@ -1,8 +1,36 @@
-run 51176182611 – backup status
+run 51176416518 – install configs, jars, pack
 
-[21:37:16] server state: running, ram 2.6 GB, disk 64.4 GB
-[21:37:16] api GET /backups/df4e2d73-9d68-4f35-b635-273a0a88f6cc
-{"object":"backup","attributes":{"uuid":"df4e2d73-9d68-4f35-b635-273a0a88f6cc","is_successful":true,"is_locked":false,"name":"Before update 2026-12-22","ignored_files":[],"checksum":"sha1:00b690bfbe2f2816d446c46e0c8b09c8f416beb0","bytes":50254314186,"created_at":"2026-12-22T22:21:43+01:00","completed_at":"2026-12-22T22:33:23+01:00"}}
-[21:37:18] > list
-    list
-    [22:37:16 INFO]: There are 1 of a max of 500 players online: CarbonCPVP
+[21:38:19] server state: running, ram 2.7 GB, disk 64.4 GB
+[21:38:21] cfg skip /plugins/Auction/gui/wipe_confirm.yml
+[21:39:22] cfg {"written":50}
+[21:39:22] renamed /plugins/ChickenSMPGuiClean.jar -> ChickenSMPGuiClean.jar.bak-2026-12-22-style
+[21:39:22] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/61bfd4eb5a8142d6125eefc3fb8f4b6475784626/ChickenSMPGuiClean.jar -> /plugins/ChickenSMPGuiClean.jar
+[21:39:23] renamed /plugins/ChickenSMPEvents.jar -> ChickenSMPEvents.jar.bak-2026-12-22-style
+[21:39:23] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/61bfd4eb5a8142d6125eefc3fb8f4b6475784626/ChickenSMPEvents.jar -> /plugins/ChickenSMPEvents.jar
+[21:39:23] renamed /plugins/ChickenSMPDungeons.jar -> ChickenSMPDungeons.jar.bak-2026-12-22-style
+[21:39:24] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/61bfd4eb5a8142d6125eefc3fb8f4b6475784626/ChickenSMPDungeons.jar -> /plugins/ChickenSMPDungeons.jar
+[21:39:25] renamed /plugins/ChickenSMPNick.jar -> ChickenSMPNick.jar.bak-2026-12-22-style
+[21:39:25] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/61bfd4eb5a8142d6125eefc3fb8f4b6475784626/ChickenSMPNick.jar -> /plugins/ChickenSMPNick.jar
+[21:39:25] renamed /plugins/ChickenSMPExtras.jar -> ChickenSMPExtras.jar.bak-2026-12-22-style
+[21:39:26] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/61bfd4eb5a8142d6125eefc3fb8f4b6475784626/ChickenSMPExtras.jar -> /plugins/ChickenSMPExtras.jar
+[21:39:26] renamed /plugins/ChickenSMPPackHost/pack.zip -> pack.zip.bak-2026-12-22-style
+[21:39:26] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/61bfd4eb5a8142d6125eefc3fb8f4b6475784626/pack-2026-12-22e.zip -> /plugins/ChickenSMPPackHost/pack.zip
+[21:39:29] sha1 /plugins/ChickenSMPPackHost/pack.zip 791a00fca07538832722ae6c6597d2166f93a9b9 2240857
+[21:39:29] sha1 /plugins/ChickenSMPDungeons.jar 65220d2459ee2289f6fc9d954400bf1577dfc75e 1783640
+[21:39:30] sha1 /plugins/ChickenSMPEvents.jar 985f7c0f60e602464dcf9a241e6837d6ba783075 425593
+[21:39:31] ls /plugins/ChickenSMPPackHost
+         1742014  2026-12-13T17:35  pack.zip.bak-seraph
+         1666911  2026-12-13T17:33  pack.zip.bak-logo2
+         1668368  2026-12-13T16:59  pack.zip.bak-logo
+         1760648  2026-12-13T22:39  pack.zip.bak-hero
+         1722848  2026-12-13T20:05  pack.zip.bak-ecken
+         1747322  2026-12-13T18:04  pack.zip.bak-aurafx
+         2020040  2026-12-22T20:03  pack.zip.bak-2026-12-22-style
+         1961673  2026-12-20T17:54  pack.zip.bak-2026-12-22-ah
+         1760540  2026-12-18T22:27  pack.zip.bak-2026-12-20-merge
+         1730809  2026-12-13T17:25  pack.zip.bak-2026-12-13b
+         1756983  2026-12-13T18:12  pack.zip.bak-2026-12-13-3d
+         1703624  2026-12-13T16:04  pack.zip.bak-2026-12-13
+         2240857  2026-12-22T22:39  pack.zip
+         1734938  2026-12-13T17:24  pack-cosmetics.zip.wip
+             477  2026-12-13T16:06  config.yml
