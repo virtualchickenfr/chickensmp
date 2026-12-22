@@ -31,7 +31,7 @@ const strip = (s) => s.replace(/\x1b\[[0-9;]*[A-Za-z]/g, '').replace(/§./g, '')
 async function api(path, opt = {}) {
   // network hiccups between GitHub and the panel: try again (not for commands, renames and power)
   const again = !opt.method || opt.method === 'GET' || path.startsWith('/files/write') || path.startsWith('/files/pull');
-  const go = async (url, o) => { for (let i = 0; ; i++) { try { return await fetch(url, o); } catch (e) { if (!again || i >= 4) throw new Error(`${opt.method || 'GET'} ${path.split('?')[0]}: ${e.message}`); await new Promise((r) => setTimeout(r, 3000 * (i + 1))); } } };
+  const go = async (url, o) => { for (let i = 0; ; i++) { try { return await fetch(url, o); } catch (e) { if (!again || i >= 4) throw new Error(`${opt.method || 'GET'} ${path.split('?')[0]}: ${e.message} ${e.cause?.code || e.cause?.message || ''}`); await new Promise((r) => setTimeout(r, 3000 * (i + 1))); } } };
   const res = await go(BASE + path, {
     ...opt,
     headers: { Authorization: 'Bearer ' + KEY, Accept: 'application/json', 'Content-Type': opt.raw ? 'text/plain' : 'application/json', ...(opt.headers || {}) },
@@ -258,6 +258,9 @@ try {
 } catch (e) {
   failed = true;
   log('ERROR ' + e.message);
+  if (/fetch failed/.test(e.message)) for (const u of [HOST + '/', 'https://penguhost.com/', 'https://api.mcsrvstat.us/3/chickensmp.net']) { // who is down?
+    try { const r = await fetch(u, { signal: AbortSignal.timeout(15000) }); const t = await r.text(); log(`check ${u} ${r.status} ${u.includes('mcsrv') ? 'game server online: ' + JSON.parse(t).online : ''}`); } catch (x) { log(`check ${u}: ${x.cause?.code || x.message}`); }
+  }
 }
 try { ws && ws.terminate(); } catch {}
 fs.writeFileSync('panel-out.txt', out.join('\n') + '\n');
