@@ -81,7 +81,7 @@ jobs:
           PANEL_KEY: ${{ secrets.PANEL_KEY || secrets.PANNEL_KEY }}
           OPS: >-
             [{"ls":"/plugins"},
-             {"replace":"/plugins/ChickenSMPDungeons/config.yml","from":"^  url: .*dungeons-gui-.*$","to":"  url: \"https://raw.githubusercontent.com/virtualchickenfr/chickensmp/media/pack/dungeons-gui-c8cc6c49.zip\""},
+             {"replace":"/plugins/ChickenSMPDungeons/config.yml","from":"^  url: .*dungeons-gui-.*$","to":"  url: \"https://store.chickensmp.net/pack/dungeons-gui-c8cc6c49.zip\""},
              {"pull":{"url":"https://raw.githubusercontent.com/virtualchickenfr/chickensmp/plugin-dist/ChickenSMPDungeons.jar","dir":"/plugins","name":"ChickenSMPDungeons.jar"}},
              {"cmd":"save-all flush"},
              {"wait":5},

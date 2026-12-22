@@ -2,7 +2,7 @@
 
 Offizielle App für den Minecraft-Server **ChickenSMP** (chickensmp.net) – gebaut mit Expo / React Native.
 
-**Download (Android):** https://github.com/virtualchickenfr/chickensmp/releases/latest/download/ChickenSMP.apk
+**Download (Android):** https://store.chickensmp.net/ChickenSMP.apk
 
 ## Version 1
 - Live-Serverstatus und Spielerzahl, IP mit einem Tipp kopieren

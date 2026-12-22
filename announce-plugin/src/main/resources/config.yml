@@ -26,7 +26,7 @@ links:
   store: "https://store.chickensmp.net"
   # The old invite expired - put the new never-expiring invite here (e.g. https://discord.gg/abc123)
   discord: "https://store.chickensmp.net"
-  apk: "https://github.com/virtualchickenfr/Chickensmp-App/releases/latest/download/ChickenSMP.apk"
+  apk: "https://store.chickensmp.net/ChickenSMP.apk"
   ip: "chickensmp.net"
 
 prefix: "<gradient:#3b7bff:#7cc4ff><bold>ChickenSMP</bold></gradient> <dark_gray>»</dark_gray> "

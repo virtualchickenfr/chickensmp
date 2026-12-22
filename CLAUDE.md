@@ -2,6 +2,13 @@
 
 The owner writes in German and wants short German answers. **Everything in game is English only** (no German texts in plugins/configs). Do the work yourself; only stop for decisions that can't be undone.
 
+## READ FIRST: repo is going private (2026-12-22, owner: "machs privat")
+Nothing public may depend on GitHub any more. Since deploy `dpl_4vTKrADRTSajRiRrt3p7CsAiD8BU` everything the public needs is copied to Vercel **at deploy time** by `backend/build.mjs` (static output `public/`): website (`web` branch) at `/`, app updates (`ota` branch) at `/ota/`, texture packs (`media` branch, only `pack/*.zip`) at `/pack/`, the APK at `/ChickenSMP.apk`. `api/web.js` is gone; `vercel.json` has a buildCommand + outputDirectory. This replaces every older note about Vercel proxying raw.githubusercontent.com.
+- **A push to main no longer updates the website or the app by itself.** After web.yml/android.yml finished, make a new production deployment (all files by sha as usual, plus `build.mjs`, `vercel.json`, `sources.json`). Where the new files come from: `sources.json` `{"web": "<url>", "ota": "<url>", "media": "<url>", "apk": "<url>"}` with short-lived signed download links of the private repo (tarball/release asset; not tried yet), or the optional env `GITHUB_READ_TOKEN` (read-only contents token, only the owner sets it). A part without a source is copied unchanged from the live site (checksums in `/_files.json`), so backend-only deploys with `sources.json` = `{}` are safe (tested).
+- raw.githubusercontent.com / release links 404 for everyone without access. Jars from `plugin-dist` can't be fetched from the panel page by raw URL any more (this also breaks the `[deploy]` step of dungeon-plugin.yml, which lets the panel pull the jar from there).
+- **Still to do on the Minecraft server (panel was signed out):** `plugins/ChickenSMPDungeons/config.yml` `gui-pack.url` -> `https://store.chickensmp.net/pack/dungeons-gui-c8cc6c49.zip` (same file, same SHA-1; until then the dungeon menus fall back to text titles) and the APK link in the live EconomyCore `reminder.yml` -> `https://store.chickensmp.net/ChickenSMP.apk` (both already changed in this repo).
+- discord-status.yml has no schedule any more (private repos have limited Actions minutes; the website reads the counts from Discord directly).
+
 ## What this repo is
 One repo for everything around the Minecraft server **ChickenSMP**:
 - **App + website** (Expo / React Native, one codebase): `App.js`, `src/`, `assets/`, `app.json`, `index.js`

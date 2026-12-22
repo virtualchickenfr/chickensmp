@@ -1,7 +1,8 @@
 // Expo Updates endpoint: the app asks here on start whether newer code exists.
+// The files are copied to /ota/ at deploy time (build.mjs), so the GitHub repo can be private.
 import crypto from 'node:crypto';
 
-const RAW = 'https://raw.githubusercontent.com/virtualchickenfr/chickensmp/ota';
+const RAW = 'https://store.chickensmp.net/ota';
 
 export default async function handler(req, res) {
   const runtime = String(req.headers['expo-runtime-version'] || (req.query && req.query['runtime-version']) || '');

@@ -72,7 +72,7 @@ reminders:
       - "&fClaim &#7CC4FFfree crate keys &fevery day and open &#7CC4FFtickets&f."
       - "&fType &#7CC4FF/app &fin game to get your login code."
       - ""
-      - "      <click:open_url:'https://github.com/virtualchickenfr/chickensmp/releases/latest/download/ChickenSMP.apk'><hover:show_text:'&7Click to download the Android app'>&#3B7BFF▶ Download the app ◀</hover></click>"
+      - "      <click:open_url:'https://store.chickensmp.net/ChickenSMP.apk'><hover:show_text:'&7Click to download the Android app'>&#3B7BFF▶ Download the app ◀</hover></click>"
 
   website:
     interval-minutes: 48
