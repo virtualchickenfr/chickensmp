@@ -1,0 +1,22 @@
+run 51177833401 – check from outside
+
+[21:45:15] server state: running, ram 2.9 GB, disk 64.4 GB
+[21:45:17] fetched http://node2.penguhost.com:4309/pack.zip (2240857 bytes) -> files/check-pack.zip
+[21:45:17] fetched https://api.mcsrvstat.us/3/chickensmp.net (8946 bytes) -> files/check-java.json
+[21:45:20] fetched https://api.mcsrvstat.us/bedrock/3/chickensmp.net:4177 (465 bytes) -> files/check-bedrock.json
+[21:45:25] fetched https://api.mcstatus.io/v2/status/bedrock/chickensmp.net:4177 (158 bytes) -> files/check-bedrock2.json
+[21:45:27] > list
+    list
+    [22:45:26 INFO]: There are 0 of a max of 500 players online: 
+[21:45:29] > maintenance status
+    maintenance status
+    [22:45:28 INFO]: [Maintenance] Maintenance mode is currently enabled.
+[21:45:29] read /plugins/ChickenSMPDungeons/config.yml (81 chars, grep ^relics|  chance:|normal: 0|hard: 0|nightmare: 1)
+-----8<-----
+relics:
+  chance:
+    normal: 0.25
+    hard: 0.5
+    nightmare: 1.0
+  chance: 0.2
+-----8<-----
