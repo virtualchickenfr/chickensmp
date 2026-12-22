@@ -61,7 +61,8 @@ final class PassengerPackets {
         n[ps.length] = d.getEntityId();
         for (Player v : p.getWorld().getPlayers()) {
             if (v == p || !v.canSee(d)) continue;
-            PacketEvents.getAPI().getPlayerManager().sendPacketSilently(v, new WrapperPlayServerSetPassengers(p.getEntityId(), n));
+            // not silent: other plugins add their own client-side passengers (relics on the back)
+            PacketEvents.getAPI().getPlayerManager().sendPacket(v, new WrapperPlayServerSetPassengers(p.getEntityId(), n));
         }
     }
 

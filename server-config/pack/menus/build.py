@@ -1,13 +1,15 @@
 """ChickenSMP menu textures: one calm frame for every chest menu (EconomyCore palette).
-Light title bar (small-caps titles in &8 are readable on it), dark body, only the slots a menu uses, thin accent line.
+Dark all over (2026-12-22, owner: "remove the white stuff at the top and bottom"): light title text, thin accent line below it,
+only the slots a menu uses. Titles the server sends in dark gray are made light by ChickenSMPGuiClean (light-titles), the
+client's own "Inventory" label is emptied in every language file (it would be dark on dark).
 Run: python3 build.py <unpacked pack dir>"""
 from gk import *
 from PIL import ImageDraw
 import sys,json,os,re
 BLUE,GREEN,RED,YELLOW,MINT,PURPLE,ORANGE='00A4FC','00FC00','FC0000','FCE300','00FC99','A303F9','F97603'
 PINK,END='FC00E3','CC99FF'
-S=dict(edge='0D0F13',body='2B303A',body2='20242C',bodyhi='343A46',band='C9CED6',bandhi='E8EBEF',bandlo='7F8898',slot='16191F',slo='0C0E12',shi='3B414D')
-TITLE=(85,85,85,255);LABEL=(170,178,191,255)
+S=dict(edge='0D0F13',body='2B303A',body2='20242C',bodyhi='343A46',band='232832',bandhi='3B4250',slot='16191F',slo='0C0E12',shi='3B414D')
+TITLE=(226,230,237,255);LABEL=(170,178,191,255)
 def soft(c): # palette colour, a little calmer for thin lines and frames
     return mix(rgb(c),rgb(S['slot']),.18)
 def R(s):
@@ -33,9 +35,7 @@ def frame(H,W=176,inv=True,accent=BLUE,invy=None,slots=None):
     d.line((1,14,W-2,14),fill=soft(accent));d.line((1,15,W-2,15),fill=rgb(S['edge']));d.line((1,16,W-2,16),fill=rgb(S['bodyhi']))
     if inv:
         y=invy if invy is not None else H-94
-        d.line((1,y-3,W-2,y-3),fill=rgb(S['edge']))
-        d.rectangle((1,y-2,W-2,y+8),fill=rgb(S['band']));d.line((1,y-2,W-2,y-2),fill=rgb(S['bandhi']))
-        d.line((1,y+8,W-2,y+8),fill=rgb(S['bandlo']));
+        d.line((7,y+3,W-8,y+3),fill=rgb(S['edge']));d.line((7,y+4,W-8,y+4),fill=rgb(S['bodyhi'])) # quiet divider
         for r in range(3):
             for c in range(9): slotbox(d,7+18*c,(slots or y+10)+18*r)
         for c in range(9): slotbox(d,7+18*c,(slots or y+10)+58)
@@ -294,6 +294,13 @@ def write_select(P):
         im.save(f'{base}/textures/item/gui/{n}.png')
         json.dump(dict(gui_light='front',textures=dict(a='chickensmp:item/gui/'+n,particle='chickensmp:item/gui/'+n),elements=[{'from':[-1,-1,8],'to':[17,17,8],'faces':{'south':dict(uv=[0,0,9,9],texture='#a')}}]),open(f'{base}/models/item/gui/{n}.json','w'))
         json.dump(dict(model=dict(type='minecraft:model',model='chickensmp:item/gui/'+n),oversized_in_gui=True),open(f'{base}/items/gui/{n}.json','w')) # else the client cuts it to 16x16
+LANGS='''af_za ar_sa ast_es az_az ba_ru bar be_by be_latn bg_bg br_fr brb bs_ba ca_es cbk_zam cs_cz cv_cu cy_gb da_dk de_at de_ch de_de el_gr en_au en_ca en_gb en_nz en_pt en_ud en_us enp enws eo_uy es_ar es_cl es_ec es_es es_mx es_uy es_ve esan et_ee eu_es fa_ir fi_fi fil_ph fo_fo fr_ca fr_ch fr_fr fra_de fur_it fy_nl ga_ie gd_gb gl_es go_fr got_de hal_ua haw_us he_il hi_in hn_no hr_hr hu_hu hy_am id_id ig_ng io_en is_is isv it_it ja_jp jbo_en jv_id ka_ge kk_kz kn_in ko_kr ksh kw_gb ky_kg la_la lb_lu li_li lmo lo_la lol_us lt_lt lv_lv lzh mk_mk mn_mn ms_my mt_mt nah nds_de nl_be nl_nl nn_no no_no oc_fr ovd pl_pl pls pt_br pt_pt qcb_es qid qya_aa ro_ro rpr ru_ru ry_ua sah_sah se_no sk_sk sl_si so_so sq_al sr_cs sr_sp sv_se sxu szl ta_in th_th tl_ph tlh_aa tok tr_tr tt_ru tzo_mx uk_ua uz_uz val_es vec_it vi_vn vp_vl vro yi_de yo_ng zh_cn zh_hk zh_tw zlm_arab'''.split()
+def write_lang(P):
+    "no 'Inventory' label between menu and inventory (drawn by the client in dark gray)"
+    d=P+'/assets/minecraft/lang';os.makedirs(d,exist_ok=True)
+    for l in LANGS:
+        f=f'{d}/{l}.json';j=json.load(open(f)) if os.path.exists(f) else {}
+        j['container.inventory']='';json.dump(j,open(f,'w'),ensure_ascii=True,separators=(',',':'))
 if __name__=='__main__':
     P=sys.argv[1];A=P+'/assets/minecraft/textures/font/chickensmp_ah/';D=P+'/assets/minecraft/textures/font/chickensmp_dungeons/'
     fj=P+'/assets/minecraft/font/default.json';F=json.load(open(fj))
@@ -318,5 +325,5 @@ if __name__=='__main__':
     for k in range(27): slotbox(d,7+18*(k%9),17+18*(k//9))
     o=Image.new('RGBA',(256,256),(0,0,0,0));o.paste(im,(0,0));o.save(P+'/assets/minecraft/textures/gui/container/shulker_box.png')
     hp=hopper(None);o=Image.new('RGBA',(256,256),(0,0,0,0));o.paste(hp,(0,0));o.save(P+'/assets/minecraft/textures/gui/container/hopper.png')
-    write_icons(P);write_select(P)
+    write_icons(P);write_select(P);write_lang(P)
     print(len(M),'menus',len(ICONS),'icons')

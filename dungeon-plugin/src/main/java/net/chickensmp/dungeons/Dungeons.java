@@ -43,6 +43,8 @@ public final class Dungeons extends JavaPlugin {
     Menus menus;
     Screens screens;
     Relics relics;
+    Music music;
+    private BackWeapons backs;
     final Party.Manager parties = new Party.Manager();
     final List<DungeonData> data = new ArrayList<>();
     final List<Run> runs = new ArrayList<>();
@@ -115,12 +117,17 @@ public final class Dungeons extends JavaPlugin {
             getServer().getPluginManager().registerEvents(lobby, this);
             lobby.start();
         }
+        music = new Music(this);
+        backs = new BackWeapons(this);
+        getServer().getPluginManager().registerEvents(music, this);
         getLogger().info("ChickenSMPDungeons ready: " + data.size() + " dungeons, " + cfg.maxSlots + " slots each ("
             + (System.currentTimeMillis() - t0) + " ms).");
     }
 
     @Override
     public void onDisable() {
+        if (music != null) music.shutdown();
+        if (backs != null) backs.stop();
         if (relics != null) relics.stop();
         if (edits != null && world != null) edits.save(world);
         if (lobby != null) lobby.stop();
@@ -510,6 +517,7 @@ public final class Dungeons extends JavaPlugin {
                 else relics.givePending(p);
             }
             case "relics", "relic", "items" -> menus.relics(p);
+            case "music", "sound" -> music.toggle(p, a.length > 1 && (a[1].equalsIgnoreCase("on") || a[1].equalsIgnoreCase("off")) ? a[1] : null);
             case "menu", "gui" -> {
                 if (!runOf.containsKey(p.getUniqueId())) menus.main(p);
             }
@@ -556,7 +564,7 @@ public final class Dungeons extends JavaPlugin {
             case "stats" -> {
                 Txt.msg(p, "&fRuns: " + Txt.YELLOW + store.runs(p.getUniqueId()) + " &7┃ &fCleared: " + Txt.YELLOW + store.clears(p.getUniqueId()));
             }
-            default -> Txt.msg(p, "&f/dungeon " + Txt.YELLOW + "&7[menu|lobby|play|invite|accept|leave|kick|party|top|stats]");
+            default -> Txt.msg(p, "&f/dungeon " + Txt.YELLOW + "&7[menu|lobby|relics|claim|music|play|invite|accept|leave|kick|party|top|stats]");
         }
         return true;
     }
@@ -591,9 +599,13 @@ public final class Dungeons extends JavaPlugin {
                 reloadConfig();
                 cfg = new Cfg(getConfig());
                 relics.load(getConfig());
+                music.load(getConfig());
                 if (lobby != null) lobby.reloadPortals();
                 for (String w : cfg.warnings) Txt.msg(s, Txt.RED + w);
                 Txt.msg(s, "&fConfig reloaded (max-slots needs a restart).");
+            }
+            case "music" -> {
+                if (s instanceof Player p) music.preview(p, a.length > 2 ? a[2].toLowerCase(Locale.ROOT) : "stop");
             }
             case "opengate" -> {
                 for (Run r : runs) if (a.length < 3 || a[2].equals(String.valueOf(r.id))) {
@@ -742,14 +754,16 @@ public final class Dungeons extends JavaPlugin {
     public List<String> onTabComplete(CommandSender s, Command cmd, String label, String[] a) {
         List<String> out = new ArrayList<>();
         if (a.length == 1) {
-            out.addAll(List.of("menu", "lobby", "relics", "claim", "play", "invite", "accept", "deny", "leave", "kick", "party", "top", "stats"));
+            out.addAll(List.of("menu", "lobby", "relics", "claim", "music", "play", "invite", "accept", "deny", "leave", "kick", "party", "top", "stats"));
             if (s.hasPermission("chickensmp.dungeons.admin")) out.add("admin");
         } else if (a.length == 2 && (a[0].equalsIgnoreCase("play") || a[0].equalsIgnoreCase("top"))) out.addAll(cfg.dungeons.keySet());
         else if (a.length == 3 && a[0].equalsIgnoreCase("play")) out.addAll(cfg.diffs.keySet());
         else if (a.length == 2 && (a[0].equalsIgnoreCase("invite") || a[0].equalsIgnoreCase("kick") || a[0].equalsIgnoreCase("accept"))) {
             for (Player p : Bukkit.getOnlinePlayers()) if (!(s instanceof Player sp) || sp.canSee(p)) out.add(p.getName());
         } else if (a.length == 2 && a[0].equalsIgnoreCase("admin") && s.hasPermission("chickensmp.dungeons.admin"))
-            out.addAll(List.of("status", "stop", "reload", "opengate", "killboss", "ability", "cooldown", "view", "start", "relic", "chest"));
+            out.addAll(List.of("status", "stop", "reload", "opengate", "killboss", "ability", "cooldown", "view", "start", "relic", "chest", "music"));
+        else if (a.length == 2 && a[0].equalsIgnoreCase("music")) out.addAll(List.of("on", "off"));
+        else if (a.length == 3 && a[0].equalsIgnoreCase("admin") && a[1].equalsIgnoreCase("music")) out.addAll(List.of("lobby", "molten", "frost", "void", "stop"));
         else if (a.length == 3 && a[0].equalsIgnoreCase("admin") && a[1].equalsIgnoreCase("relic")) {
             out.add("all");
             for (Relic r : Relic.values()) out.add(r.id());

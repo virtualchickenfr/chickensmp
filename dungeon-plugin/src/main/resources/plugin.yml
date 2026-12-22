@@ -3,6 +3,7 @@ version: '${project.version}'
 main: net.chickensmp.dungeons.Dungeons
 api-version: '1.21'
 author: ChickenSMP
+softdepend: [packetevents]
 description: Instanced cave dungeons with parties, mob waves, loot and bosses.
 commands:
   dungeon:

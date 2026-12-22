@@ -450,6 +450,11 @@ def fx_magma():
     s.box((2.85, 6.6, 2.85), (13.15, 7.7, 13.15), 'lava'); s.box((6.2, 2.85, 2.85), (7.2, 13.15, 13.15), 'lava'); s.box((2.85, 2.85, 9), (13.15, 13.15, 9.9), 'lava')
     return s, {}
 
+WEAPONS = 'emberreaper wardenbreaker cinder_fang winterpiercer icebreaker blizzard_staff voidreaper riftblade singularity voidstring trinity'.split()
+def off_hand_empty(model):
+    """nothing in the off hand: ChickenSMPDungeons (BackWeapons) shows the weapon on the player's back"""
+    side = lambda h: dict(type='minecraft:select', property='minecraft:display_context', cases=[dict(when=[f'firstperson_{h}hand', f'thirdperson_{h}hand'], model=dict(type='minecraft:empty'))], fallback=model)
+    return dict(type='minecraft:select', property='minecraft:main_hand', cases=[dict(when='left', model=side('right'))], fallback=side('left'))
 def write(out, names=None):
     for d in ('models/relic', 'textures/item/relic', 'items/relic'): os.makedirs(f'{out}/chickensmp/{d}', exist_ok=True)
     for n, f in ITEMS.items():
@@ -458,9 +463,10 @@ def write(out, names=None):
         json.dump(dict(texture_size=[s.tex, s.tex], textures={'0': f'chickensmp:item/relic/{n}', 'particle': f'chickensmp:item/relic/{n}'}, elements=E, display=disp, gui_light='front'), open(f'{out}/chickensmp/models/relic/{n}.json', 'w'), separators=(',', ':'))
         tx.save(f'{out}/chickensmp/textures/item/relic/{n}.png', optimize=True)
         if s.frames > 1: json.dump(dict(animation=dict(frametime=3, interpolate=True)), open(f'{out}/chickensmp/textures/item/relic/{n}.png.mcmeta', 'w'))
-        json.dump(dict(model=dict(type='minecraft:model', model=f'chickensmp:relic/{n}')), open(f'{out}/chickensmp/items/relic/{n}.json', 'w'))
+        one = dict(type='minecraft:model', model=f'chickensmp:relic/{n}')
+        json.dump(dict(model=off_hand_empty(one) if n in WEAPONS else one), open(f'{out}/chickensmp/items/relic/{n}.json', 'w'))
         print(n, len(E), 'cubes')
     m = lambda n: dict(type='minecraft:model', model=f'chickensmp:relic/{n}')
-    if not names or 'voidstring' in names: json.dump(dict(model=dict(type='minecraft:condition', property='minecraft:using_item', on_false=m('voidstring'), on_true=dict(type='minecraft:range_dispatch', property='minecraft:use_duration', scale=.05,
-        entries=[dict(threshold=.65, model=m('voidstring_2')), dict(threshold=.9, model=m('voidstring_3'))], fallback=m('voidstring_1')))), open(f'{out}/chickensmp/items/relic/voidstring.json', 'w'))
+    if not names or 'voidstring' in names: json.dump(dict(model=off_hand_empty(dict(type='minecraft:condition', property='minecraft:using_item', on_false=m('voidstring'), on_true=dict(type='minecraft:range_dispatch', property='minecraft:use_duration', scale=.05,
+        entries=[dict(threshold=.65, model=m('voidstring_2')), dict(threshold=.9, model=m('voidstring_3'))], fallback=m('voidstring_1'))))), open(f'{out}/chickensmp/items/relic/voidstring.json', 'w'))
 if __name__ == '__main__': write(sys.argv[1], sys.argv[2:])

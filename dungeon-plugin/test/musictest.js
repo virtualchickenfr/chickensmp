@@ -1,0 +1,32 @@
+// Music test: hall music on arrival, stops in a run, boss track in the fight, again after respawn, stops when the boss dies, /dungeon music off.
+const mineflayer = require('mineflayer'), fs = require('fs');
+const SRV = process.env.SRV || process.cwd(), PORT = +(process.env.BOT_PORT || 25599), STYLE = process.env.DUNGEON || 'hollow_depths';
+const sleep = ms => new Promise(r => setTimeout(r, ms)), cmd = c => fs.appendFileSync(SRV + '/server.in', c + '\n');
+let fails = 0; const ok = (c, m, x) => { console.log((c ? 'PASS ' : 'FAIL ') + m + (x !== undefined ? '  [' + x + ']' : '')); if (!c) fails++; };
+(async () => {
+  const b = mineflayer.createBot({ host: 'localhost', port: PORT, username: 'MusicBot', version: '1.21.11', auth: 'offline' });
+  const log = []; const src = p => p.soundCategory ?? p.source ?? p.category;
+  b._client.on('entity_sound_effect', p => { if (p.entityId === b.entity?.id && p.volume < 1 && [2, 'record', 'records'].includes(src(p))) log.push({ t: 'play', id: JSON.stringify(p.sound ?? p.soundEvent ?? p.soundId), v: +p.volume.toFixed(2), cat: src(p) }); });
+  b._client.on('stop_sound', p => log.push({ t: 'stop', s: p.sound, src: p.source }));
+  const plays = () => log.filter(x => x.t === 'play'), named = () => log.filter(x => x.t === 'stop' && x.s);
+  await new Promise(r => b.once('spawn', r)); await sleep(2500); cmd('op MusicBot'); cmd('gamemode survival MusicBot'); await sleep(500);
+  ok(plays().length === 0, 'no music outside the dungeon world');
+  b.chat('/dungeon'); await sleep(4500);
+  ok(plays().length === 1, 'hall music starts once', JSON.stringify(plays())); ok(log.some(x => x.t === 'stop' && !x.s), 'game music is stopped');
+  b.chat('/dungeon music off'); await sleep(1200); ok(named().length === 1, '/dungeon music off stops it', named().map(x => x.s));
+  await sleep(1500); ok(plays().length === 1, 'stays off'); b.chat('/dungeon music'); await sleep(1500); ok(plays().length === 2, '/dungeon music turns it on again');
+  cmd('dungeon admin cooldown MusicBot'); await sleep(300); b.chat(`/dungeon play ${STYLE} normal`); await sleep(9000);
+  ok(named().length === 2, 'hall music stops in the run', named().map(x => x.s)); ok(plays().length === 2, 'no music while clearing the caves');
+  cmd('minecraft:effect give MusicBot minecraft:resistance infinite 5 true'); cmd('dungeon admin opengate'); await sleep(1500);
+  const n = plays().length; const M = JSON.parse(fs.readFileSync(`${process.env.RES || __dirname + '/../src/main/resources/dungeons'}/${STYLE}.json`)); const base = { hollow_depths: 0, frostfang_caverns: 1024, void_rift: 2048 }[STYLE];
+  const pos = M.boss.arena_center;
+  cmd(`execute in minecraft:chickensmp_dungeons run minecraft:tp MusicBot ${pos[0]} ${pos[1] + 1} ${base + pos[2] - 4}`); await sleep(6000);
+  ok(plays().length === n + 1, 'boss music starts', JSON.stringify(plays().at(-1)));
+  await sleep(4000); ok(plays().length === n + 1, 'plays only once');
+  cmd('minecraft:effect clear MusicBot'); cmd('minecraft:kill MusicBot'); await sleep(4500);
+  ok(plays().length === n + 2, 'starts again after a respawn', plays().length - n);
+  cmd('minecraft:effect give MusicBot minecraft:resistance infinite 5 true'); const s0 = named().length; cmd('dungeon admin killboss'); await sleep(2500);
+  ok(named().length === s0 + 1, 'stops when the boss is dead', named().slice(s0).map(x => x.s));
+  await sleep(1000); b.chat('/dungeon leave'); await sleep(5000); console.log('end', b.entity.position.toString(), plays().length - n);
+  console.log(fails ? 'FAILED ' + fails : 'ALL PASSED'); b.quit(); process.exit(fails ? 1 : 0);
+})();

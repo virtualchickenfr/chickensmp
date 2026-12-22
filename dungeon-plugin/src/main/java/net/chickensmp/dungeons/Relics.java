@@ -88,7 +88,8 @@ final class Relics implements Listener {
     private final Map<UUID, Boolean> stars = new HashMap<>();
     // config
     boolean enabled;
-    double damageMult, pvpMult;
+    double damageMult, pvpMult, meleeMult = 1;
+    boolean onBack = true;
     List<String> blockedWorlds = List.of();
     final Map<Relic, Integer> cooldownCfg = new EnumMap<>(Relic.class);
     final Map<Relic, Integer> weights = new EnumMap<>(Relic.class);
@@ -105,6 +106,8 @@ final class Relics implements Listener {
         enabled = c.getBoolean("relics.enabled", true);
         damageMult = Math.max(0, c.getDouble("relics.ability-damage", 1.0));
         pvpMult = Math.max(0, c.getDouble("relics.ability-damage-players", 1.0));
+        meleeMult = Math.max(0.1, c.getDouble("relics.weapon-damage", 1.0));
+        onBack = c.getBoolean("relics.offhand-on-back", true);
         blockedWorlds = c.getStringList("relics.blocked-worlds");
         cooldownCfg.clear();
         weights.clear();
@@ -548,7 +551,7 @@ final class Relics implements Listener {
         return true;
     }
 
-    private static boolean flying(ItemStack it) {
+    static boolean flying(ItemStack it) {
         return it != null && !it.isEmpty() && it.getPersistentDataContainer().has(Relic.THROWN);
     }
 
@@ -1018,7 +1021,9 @@ final class Relics implements Listener {
     @EventHandler(ignoreCancelled = true, priority = EventPriority.HIGH)
     public void onShoot(EntityShootBowEvent e) {
         if (!(e.getEntity() instanceof Player p) || Relic.of(e.getBow()) != Relic.VOIDSTRING || !(e.getProjectile() instanceof AbstractArrow a)) return;
-        if (e.getForce() < 0.95f || !canUse(p)) return;
+        if (!canUse(p)) return;
+        a.setDamage(a.getDamage() * meleeMult);
+        if (e.getForce() < 0.95f) return;
         boolean rain = p.isSneaking();
         if (rain && left(p, Relic.VOIDSTRING) > 0) {
             Txt.bar(p, Relic.VOIDSTRING.rarity.col + "Star rain &fis ready in " + Txt.YELLOW + (left(p, Relic.VOIDSTRING) / 1000 + 1) + "s");
@@ -1103,6 +1108,10 @@ final class Relics implements Listener {
     private void passives() {
         if (!enabled) return;
         for (Player p : Bukkit.getOnlinePlayers()) {
+            for (ItemStack it : new ItemStack[] {p.getInventory().getItemInMainHand(), p.getInventory().getItemInOffHand()}) {
+                Relic x = Relic.of(it);
+                if (x != null) x.refresh(it, this);
+            }
             Relic r = Relic.of(p.getInventory().getHelmet());
             if (r == null || !canUse(p)) continue;
             if (r == Relic.WARDEN_HORNS) {

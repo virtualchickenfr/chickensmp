@@ -69,3 +69,9 @@ voice-mute:
   # Players muted with /mute (ChickenSMPAC) can't talk in voice chat either
   enabled: true
   message: "&#FC0000You are muted &7- &fvoice chat is disabled."
+
+updates:
+  # Screen with the latest update, once per update after joining (texts: updates.yml, /updates reload)
+  show-on-join: true
+  # Players whose resource pack never finishes loading see it after this time
+  fallback-seconds: 12

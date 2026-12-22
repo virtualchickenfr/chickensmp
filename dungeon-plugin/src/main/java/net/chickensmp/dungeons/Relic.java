@@ -136,13 +136,26 @@ enum Relic {
             it.setData(DataComponentTypes.EQUIPPABLE, Equippable.equippable(EquipmentSlot.HEAD)
                 .equipSound(Key.key("minecraft", "item.armor.equip_netherite")).swappable(true).build());
         } else if (base != Material.BOW) {
-            it.setData(DataComponentTypes.ATTRIBUTE_MODIFIERS, ItemAttributeModifiers.itemAttributes()
-                .addModifier(Attribute.ATTACK_DAMAGE, new AttributeModifier(NamespacedKey.minecraft("base_attack_damage"), damage - 1, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.MAINHAND))
-                .addModifier(Attribute.ATTACK_SPEED, new AttributeModifier(NamespacedKey.minecraft("base_attack_speed"), speed - 4, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.MAINHAND)).build());
+            it.setData(DataComponentTypes.ATTRIBUTE_MODIFIERS, attributes(rs));
         }
         it.setData(DataComponentTypes.LORE, ItemLore.lore(lore(rs)));
         it.setData(DataComponentTypes.TOOLTIP_DISPLAY, TooltipDisplay.tooltipDisplay().build());
         return it;
+    }
+
+    private ItemAttributeModifiers attributes(Relics rs) {
+        return ItemAttributeModifiers.itemAttributes()
+            .addModifier(Attribute.ATTACK_DAMAGE, new AttributeModifier(NamespacedKey.minecraft("base_attack_damage"), damage * rs.meleeMult - 1, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.MAINHAND))
+            .addModifier(Attribute.ATTACK_SPEED, new AttributeModifier(NamespacedKey.minecraft("base_attack_speed"), speed - 4, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.MAINHAND)).build();
+    }
+
+    /** Relics that players already own get the current damage too. */
+    void refresh(ItemStack it, Relics rs) {
+        if (helmet() || base == Material.BOW) return;
+        ItemAttributeModifiers m = it.getData(DataComponentTypes.ATTRIBUTE_MODIFIERS);
+        if (m != null) for (ItemAttributeModifiers.Entry e : m.modifiers())
+            if (e.attribute() == Attribute.ATTACK_DAMAGE && Math.abs(e.modifier().getAmount() - (damage * rs.meleeMult - 1)) < 0.01) return;
+        it.setData(DataComponentTypes.ATTRIBUTE_MODIFIERS, attributes(rs));
     }
 
     List<Component> lore(Relics rs) {

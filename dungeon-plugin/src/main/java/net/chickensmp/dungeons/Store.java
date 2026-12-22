@@ -91,6 +91,16 @@ final class Store {
         save(stats, statsFile);
     }
 
+    // ---- music on/off ----
+    boolean music(UUID u) {
+        return stats.getBoolean(u + ".music", true);
+    }
+
+    void setMusic(UUID u, boolean on) {
+        stats.set(u + ".music", on ? null : false);
+        save(stats, statsFile);
+    }
+
     // ---- stats ----
     void recordClear(UUID u, String name, String dungeon, String diff, long seconds) {
         String b = u + ".";

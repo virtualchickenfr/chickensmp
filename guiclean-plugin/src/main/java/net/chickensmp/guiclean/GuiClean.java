@@ -15,6 +15,7 @@ import com.github.retrooper.packetevents.wrapper.play.server.WrapperPlayServerOp
 import com.github.retrooper.packetevents.wrapper.play.server.WrapperPlayServerSetSlot;
 import com.github.retrooper.packetevents.wrapper.play.server.WrapperPlayServerWindowItems;
 import net.kyori.adventure.text.Component;
+import net.kyori.adventure.text.format.TextColor;
 import net.kyori.adventure.text.serializer.plain.PlainTextComponentSerializer;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandSender;
@@ -37,7 +38,7 @@ import java.util.concurrent.ConcurrentHashMap;
 public final class GuiClean extends JavaPlugin {
     private record Window(int id, int size, String title) { }
 
-    private volatile boolean enabled, icons;
+    private volatile boolean enabled, icons, lightTitles;
     private volatile List<String> skip = List.of();
     private final Map<UUID, Window> open = new ConcurrentHashMap<>();
     private PacketListenerCommon listener;
@@ -78,6 +79,7 @@ public final class GuiClean extends JavaPlugin {
         getConfig().options().copyDefaults(true);
         enabled = getConfig().getBoolean("enabled", true);
         icons = getConfig().getBoolean("icons", true);
+        lightTitles = getConfig().getBoolean("light-titles", true);
         List<String> l = new ArrayList<>();
         for (String s : getConfig().getStringList("skip-titles")) l.add(s.toLowerCase(Locale.ROOT));
         skip = l;
@@ -101,6 +103,29 @@ public final class GuiClean extends JavaPlugin {
             if (v != null && v.getTopInventory().getLocation() != null && v.getTopInventory().getSize() == size) size = -1;
         }
         open.put(id, new Window(w.getContainerId(), size, title));
+        // chests, hoppers and shulker boxes are dark in the resource pack (Bedrock players don't have it)
+        if (enabled && lightTitles && (type >= 0 && type <= 5 || type == 16 || type == 20) && id.getMostSignificantBits() != 0) {
+            Component t = w.getTitle(), l = light(t, true);
+            if (!l.equals(t)) { w.setTitle(l); e.markForReEncode(true); }
+        }
+    }
+
+    private static final TextColor LIGHT = TextColor.color(0xE2E6ED);
+
+    /** Black and dark gray title text becomes light, every other colour stays. */
+    static Component light(Component c, boolean root) {
+        if (c == null) return Component.empty();
+        TextColor k = c.color();
+        if (k == null ? root : dark(k)) c = c.color(LIGHT);
+        if (c.children().isEmpty()) return c;
+        List<Component> l = new ArrayList<>();
+        for (Component x : c.children()) l.add(light(x, false));
+        return c.children(l);
+    }
+
+    private static boolean dark(TextColor k) {
+        int hi = Math.max(k.red(), Math.max(k.green(), k.blue())), lo = Math.min(k.red(), Math.min(k.green(), k.blue()));
+        return hi < 0x78 && hi - lo < 0x18;
     }
 
     private Window menu(PacketSendEvent e, int windowId) {

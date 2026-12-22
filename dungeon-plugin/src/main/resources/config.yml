@@ -74,8 +74,12 @@ relics:
   # Relics of this rarity and better are announced to the whole server
   broadcast-from: LEGENDARY
   # Damage of the abilities: everything / extra factor against players
-  ability-damage: 1.0
+  ability-damage: 1.5
   ability-damage-players: 1.0
+  # Damage of normal hits and arrows (1.0 = like in the item list, 1.5 = 50 % more)
+  weapon-damage: 1.5
+  # A relic weapon in the off hand hangs on the player's back
+  offhand-on-back: true
   # No abilities in these worlds (* at the end = every world that starts like this)
   blocked-worlds: [event_lobby, chickenauth_limbo, "chickensmp_event_*", afk]
   # weight = how often it is picked compared to the others, cooldown in seconds
@@ -93,6 +97,26 @@ relics:
     singularity: {weight: 50, cooldown: 20}
     voidstring: {weight: 20, cooldown: 16}
     trinity: {weight: 2, cooldown: 7}
+# Music: quiet in the Delvers' Hall, one track per boss fight. Players turn it off with /dungeon music.
+# sound = any sound of the game (or of the resource pack), seconds = its length, volume = 0 to 1.
+# Listen to it: /dungeon admin music <lobby|molten|frost|void>, reload: /dungeon admin reload
+music:
+  enabled: true
+  # Volume slider of the players: RECORDS (Jukebox/Note Blocks), MUSIC, AMBIENT or MASTER
+  category: RECORDS
+  lobby-pause-seconds: 6
+  lobby:
+    - {sound: "minecraft:music_disc.far", seconds: 174.5, volume: 0.36}
+    - {sound: "minecraft:music_disc.creator_music_box", seconds: 73.1, volume: 0.42}
+    - {sound: "minecraft:music_disc.mall", seconds: 197.2, volume: 0.38}
+    - {sound: "minecraft:music_disc.relic", seconds: 219, volume: 0.19}
+  boss:
+    molten:
+      - {sound: "minecraft:music_disc.pigstep", seconds: 146.5, volume: 0.6}
+    frost:
+      - {sound: "minecraft:music_disc.precipice", seconds: 298, volume: 0.65}
+    void:
+      - {sound: "minecraft:music_disc.tears", seconds: 173, volume: 0.62}
 # Commands players may use inside a run (everything else is blocked)
 allowed-commands: [dungeon, dg, dungeons, msg, tell, w, r, reply, m]
 # Worlds you can't start a dungeon from (prefix match)

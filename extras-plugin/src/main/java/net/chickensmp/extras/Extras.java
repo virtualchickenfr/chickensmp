@@ -40,6 +40,7 @@ public final class Extras extends JavaPlugin implements Listener {
 
     private final Map<UUID, Long> supportCooldown = new HashMap<>();
     private NamespacedKey tokenKey;
+    private Updates updates;
 
     // key all claim window
     private volatile boolean claimOpen;
@@ -56,6 +57,8 @@ public final class Extras extends JavaPlugin implements Listener {
         getServer().getPluginManager().registerEvents(this, this);
         getServer().getPluginManager().registerEvents(new BannedItems(this), this);
         getServer().getPluginManager().registerEvents(new Rewards(this), this);
+        updates = new Updates(this);
+        getServer().getPluginManager().registerEvents(updates, this);
         if (getServer().getPluginManager().getPlugin("voicechat") != null) {
             try { VoiceMute.register(this); } catch (Throwable t) { getLogger().warning("Voice mute failed: " + t); }
         }
@@ -80,6 +83,7 @@ public final class Extras extends JavaPlugin implements Listener {
             case "support" -> support(s, a);
             case "claimkeys" -> claimKeys(s, a);
             case "chickentoken" -> tokenCmd(s, a);
+            case "updates" -> updates.command(s, a);
             case "staffhelp" -> {
                 if (s instanceof Player pl) StaffHelp.open(pl, a);
                 else s.sendMessage(c(StaffHelp.PRE + "&cOnly players can do that."));

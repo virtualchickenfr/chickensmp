@@ -3,5 +3,7 @@ enabled: true
 # Buttons made of glass panes, arrows and barriers show the icons of the resource pack
 # (chickensmp:gui/confirm, cancel, back, next, ...). The icon comes from the button's name.
 icons: true
+# Dark gray titles become light, because the menus of the resource pack are dark
+light-titles: true
 # Menus whose title contains one of these (colour codes ignored) are left alone
 skip-titles: []
