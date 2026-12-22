@@ -403,6 +403,24 @@ def chest(theme, lid):
 for _t in TH:
     for _l in (0, 1): ITEMS[f'chest_{_t}_' + ('lid' if _l else 'base')] = (lambda a, b: lambda: chest(a, b))(_t, _l)
 
+@item
+def event_trophy():
+    """golden cup over the fountain of the event lobby"""
+    s = Sculpt(64, 64, unit=.5, top=26); cx = 32
+    for d in (-1, 1):
+        m, t, sd = s.curve([(cx + d * 11, 9), (cx + d * 19, 9), (cx + d * 20, 17), (cx + d * 15, 24), (cx + d * 8, 27)], 1.7); s.paint(m, GOLD, .62 - .12 * sd * d, dep=1.5)
+    s.mat('gold', GOLD, .62, .5); s.mat('light', GOLD, .85, .4); s.mat('dark', GOLD, .35, .4); s.mat('stone', OBS, .55, .6); s.mat('gem', VGLOW, .62, glow=True, fn='fit', tex=.3)
+    for r, y0, y1, m in ((6.3, 22.6, 24, 'light'), (5.7, 18.5, 22.8, 'gold'), (5.1, 15.5, 18.6, 'gold'), (3.9, 13.5, 15.6, 'gold'), (2.3, 12.4, 13.6, 'dark'), (1.2, 8.6, 12.5, 'gold'), (2.2, 9.8, 10.8, 'light'), (3.2, 7.2, 8.7, 'light'), (4.4, 6, 7.3, 'gold')):
+        k = r * .4142
+        for rot in (0, 45):
+            o = ((8, y0, 8), 'y', rot) if rot else None; s.box((8 - r, y0, 8 - k), (8 + r, y1, 8 + k), m, o); s.box((8 - k, y0, 8 - r), (8 + k, y1, 8 + r), m, o)
+    s.box((2.6, 2, 2.6), (13.4, 6.1, 13.4), 'stone'); s.box((3.4, 3, 13), (12.6, 5.2, 13.9), 'light'); s.box((3.4, 3, 2.1), (12.6, 5.2, 3), 'light'); s.box((1.8, 1, 1.8), (14.2, 2.2, 14.2), 'stone')
+    s.ring(8, 24.3, 8, 6, .9, .8, 'light', 'y')
+    for z, sg in ((14, 1), (2, -1)):
+        zz = 8 + sg * 5.9; s.gem(8, 19.6, zz, 2.1, 'gem'); s.box((7.3, 16.4, zz - .5), (8.7, 22.8, zz + .5), 'light'); s.box((4.8, 18.9, zz - .5), (11.2, 20.3, zz + .5), 'light')
+    s.gem(8, 26.6, 8, 2.4, 'gem')
+    return s, {}
+
 # ------------------------------------------------------ effect models used by the abilities
 @item
 def fx_hole():
@@ -428,7 +446,8 @@ def fx_spike():
 def fx_magma():
     """chunk of glowing rock thrown up by the hammer"""
     s = Sculpt(16, 16, tex=64); s.mat('stone', BLACKSTONE, .5, .7); s.mat('lava', LAVA, .6, glow=True, tex=.6)
-    s.box((3, 3, 3), (13, 13, 13), 'lava'); s.box((2, 4, 4.4), (14, 9, 12), 'stone'); s.box((4, 2, 4), (11, 14, 9), 'stone'); s.box((4.6, 5, 2), (12.6, 11.6, 14), 'stone'); s.box((5, 4, 5), (12, 14.6, 12), 'stone', ((8, 8, 8), 'y', 45))
+    s.box((3, 3, 3), (13, 13, 13), 'stone'); s.box((2.6, 4.4, 4.4), (13.4, 11, 11.8), 'stone', ((8, 8, 8), 'y', 22.5)); s.box((4.4, 2, 4), (11.6, 14.4, 11), 'stone', ((8, 8, 8), 'z', 22.5))
+    s.box((2.85, 6.6, 2.85), (13.15, 7.7, 13.15), 'lava'); s.box((6.2, 2.85, 2.85), (7.2, 13.15, 13.15), 'lava'); s.box((2.85, 2.85, 9), (13.15, 13.15, 9.9), 'lava')
     return s, {}
 
 def write(out, names=None):

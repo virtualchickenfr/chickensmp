@@ -307,6 +307,7 @@ final class BossChest extends BukkitRunnable {
         if (h < HOLD) {
             float punch = h < 4 ? 1.45f : h < 8 ? 0.92f : 1f + (float) Math.sin(h * 0.18) * 0.03f;
             Relics.pose(s.d, new Vector3f(0, (float) Math.sin(h * 0.12) * 0.08f, 0), turn(s.spin), size(s.z.item(), s.z.relic()) * punch, h < 8 ? 3 : 1);
+            if (h == 12) s.d.setGlowing(false); // the outline is only a flash, after that you see the model itself
             if (s.z.relic() != null && h % 2 == 0) {
                 double a = h * 0.35;
                 for (int i = 0; i < 2; i++) w.spawnParticle(Particle.DUST, s.d.getLocation().add(Math.cos(a + i * Math.PI) * 0.95, -0.7 + (h % 28) * 0.055, Math.sin(a + i * Math.PI) * 0.95), 1, 0, 0, 0, 0,

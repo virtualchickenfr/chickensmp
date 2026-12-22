@@ -875,9 +875,9 @@ final class Relics implements Listener {
         double dist = rt == null ? 14 : Math.max(1.5, rt.getHitPosition().distance(eye.toVector()) - 1.2);
         Location c = eye.clone().add(dir.clone().multiply(dist));
         Location floor = ground(c);
-        if (floor != null && c.getY() < floor.getY() + 2.3) { // floats above the ground
+        if (floor != null && c.getY() < floor.getY() + 2.8) { // floats above the ground
             Location up = c.clone();
-            up.setY(floor.getY() + 2.3);
+            up.setY(floor.getY() + 2.8);
             if (up.getBlock().isPassable()) c = up;
         }
         hole(p, w, eye, dir, c);
@@ -908,7 +908,7 @@ final class Relics implements Listener {
                 }
                 if (t < 9) return;
                 float sc = t < 20 ? 0.15f + (t - 8) * 0.075f : 1f + (float) Math.sin(t * 0.4) * 0.06f;
-                pose(d, new Vector3f(), new Quaternionf().rotateX(0.35f).rotateY(t * 0.32f), sc * 2.3f, 2);
+                pose(d, new Vector3f(), new Quaternionf().rotateX(0.35f).rotateY(t * 0.32f), sc * 3.6f, 2);
                 for (int i = 0; i < 8; i++) {
                     double a = rnd.nextDouble() * 6.283, r = 3 + rnd.nextDouble() * 3;
                     Location l = c.clone().add(Math.cos(a) * r, (rnd.nextDouble() - 0.5) * 2, Math.sin(a) * r);

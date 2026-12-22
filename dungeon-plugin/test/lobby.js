@@ -66,7 +66,7 @@ async function walk(b, target, ms = 6000) {
     cmd(`execute in minecraft:chickensmp_dungeons run tp Lobbyist ${by[0]} ${by[1]} ${by[2] + 2.5} 180 0`);
     await sleep(1500);
     w = await new Promise((r) => { const t = setTimeout(() => r(null), 4000); b.once('windowOpen', (x) => { clearTimeout(t); r(x); }); b.activateEntity(npc); });
-    ok(!!w && /Dungeons|ᴅᴜɴɢᴇᴏɴꜱ|EB80/i.test(JSON.stringify(w.title)) , 'NPC click opens the dungeon menu ' + (w ? JSON.stringify(w.title).slice(0, 50) : ''));
+    ok(!!w && /Dungeons|ᴅᴜɴɢᴇᴏɴꜱ|ᴅᴜɴɢᴇᴏɴѕ|EB80|\uEB80/i.test(JSON.stringify(w.title)) , 'NPC click opens the dungeon menu ' + (w ? JSON.stringify(w.title).slice(0, 50) : ''));
     if (w) b.closeWindow(w);
     await sleep(500);
     w = await new Promise((r) => { const t = setTimeout(() => r(null), 4000); b.once('windowOpen', (x) => { clearTimeout(t); r(x); }); b.attack(npc); });

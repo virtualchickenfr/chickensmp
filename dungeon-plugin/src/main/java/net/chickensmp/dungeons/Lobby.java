@@ -56,7 +56,10 @@ final class Lobby implements Listener {
     private final List<Gate> gates = new ArrayList<>();
     private final List<Entity> hall = new ArrayList<>();
     private Mannequin npc;
-    private BlockDisplay crystal;
+    private org.bukkit.entity.Display crystal;
+    /** relic models that float over their pedestals */
+    private final java.util.Map<org.bukkit.entity.ItemDisplay, Float> gallery = new java.util.LinkedHashMap<>();
+    private final java.util.Set<String> pedestals = new java.util.HashSet<>();
     private final Map<UUID, Long> cooldown = new HashMap<>(), gateCd = new HashMap<>();
     private BukkitTask task;
     private long tick;
@@ -323,7 +326,15 @@ final class Lobby implements Listener {
             crystal.setInterpolationDelay(0);
             crystal.setInterpolationDuration(20);
             crystal.setTransformation(crystalTf(spin));
+            float bob = (float) Math.sin(tick * 0.06) * 0.06f;
+            gallery.forEach((d, a) -> {
+                if (!d.isValid()) return;
+                d.setInterpolationDelay(0);
+                d.setInterpolationDuration(20);
+                d.setTransformation(relicTf(a + spin * 0.7f, bob, ((org.bukkit.entity.ItemDisplay) d).getItemStack()));
+            });
         }
+        if (tick % 6 == 0) ambient();
         Location cr = at(m.getAsJsonObject("labels").getAsJsonArray("crystal"));
         if (tick % 4 == 0) {
             pl.world.spawnParticle(Particle.END_ROD, cr.clone().add(0, 0.6, 0), 1, 0.5, 0.5, 0.5, 0.01);
@@ -349,7 +360,27 @@ final class Lobby implements Listener {
         }
     }
 
+    private static Transformation relicTf(float a, float bob, ItemStack it) {
+        float s = it != null && String.valueOf(it.getData(io.papermc.paper.datacomponent.DataComponentTypes.ITEM_MODEL)).matches(".*(horns|crown)") ? 0.8f : 0.72f;
+        return new Transformation(new Vector3f(0, bob, 0), new Quaternionf().rotateY(a), new Vector3f(s, s, s), new Quaternionf());
+    }
+
+    private final java.util.Random rnd = new java.util.Random();
+
+    /** Embers over the lava side, snow over the ice side, a few sparks in the middle. */
+    private void ambient() {
+        Location c = at(m.getAsJsonArray("center"));
+        for (int i = 0; i < 3; i++) {
+            double r = 14 + rnd.nextDouble() * 24, a = (rnd.nextDouble() - 0.5) * 2.2;
+            pl.world.spawnParticle(Particle.SMALL_FLAME, c.clone().add(-Math.cos(a) * r, rnd.nextDouble() * 5, Math.sin(a) * r), 0, 0, 0.6 + rnd.nextDouble(), 0, 0.05);
+            pl.world.spawnParticle(Particle.SNOWFLAKE, c.clone().add(Math.cos(a) * r, 5 + rnd.nextDouble() * 9, Math.sin(a) * r), 0, 0, -1, 0, 0.06);
+        }
+        pl.world.spawnParticle(Particle.LAVA, c.clone().add(-27.2, -0.2, (rnd.nextDouble() - 0.5) * 30), 1);
+    }
+
     private Transformation crystalTf(float a) {
+        if (crystal instanceof org.bukkit.entity.ItemDisplay) // the sword hangs tip down over the stone
+            return new Transformation(new Vector3f(0, 0.35f + (float) Math.sin(a) * 0.08f, 0), new Quaternionf().rotateY(a * 0.5f).rotateX((float) Math.PI), new Vector3f(1.45f, 1.45f, 1.45f), new Quaternionf());
         Quaternionf q = new Quaternionf().rotateY(a).rotateX((float) Math.toRadians(35)).rotateZ((float) Math.toRadians(45));
         float s = 1.15f;
         Vector3f t = new Quaternionf(q).transform(new Vector3f(-s / 2, -s / 2, -s / 2));
@@ -398,7 +429,33 @@ final class Lobby implements Listener {
             Txt.ORANGE + "&lDUNGEON MASTER", "&7" + Txt.caps("server npc"), "", "&#FFB066&lInformation",
             "&f⚑ Command: " + Txt.ORANGE + "/dungeon", "", Txt.ORANGE + "&l▶ &n&lCLICK&r " + Txt.ORANGE + "&l◀"}, 1.0f);
         Location cr = at(m.getAsJsonObject("labels").getAsJsonArray("crystal"));
-        crystal = tag(pl.world.spawn(cr, BlockDisplay.class, d -> {
+        cr.setYaw(0);
+        if (pl.relics.enabled) {
+            crystal = tag(pl.world.spawn(cr, org.bukkit.entity.ItemDisplay.class, d -> {
+                d.setItemStack(Relic.modelItem("trinity"));
+                d.setBrightness(new Display.Brightness(15, 15));
+                d.setViewRange(3f);
+            }));
+            crystal.setTransformation(crystalTf(0));
+            if (m.has("pedestals")) for (var e : m.getAsJsonObject("pedestals").entrySet()) {
+                Relic r = Relic.byId(e.getKey());
+                if (r == null) continue;
+                JsonArray b = e.getValue().getAsJsonArray();
+                Location l = at(b).add(0.5, 2.75, 0.5);
+                l.setYaw(0);
+                org.bukkit.entity.ItemDisplay d = tag(pl.world.spawn(l, org.bukkit.entity.ItemDisplay.class, x -> {
+                    x.setItemStack(Relic.modelItem(r.id()));
+                    x.setBrightness(new Display.Brightness(15, 15));
+                    x.setViewRange(2f);
+                }));
+                float start = (float) (gallery.size() * 0.8);
+                d.setTransformation(relicTf(start, 0, d.getItemStack()));
+                gallery.put(d, start);
+                label(l.clone().add(0, 1.45, 0), new String[] {r.display(), "&7" + Txt.caps(r.rarity.title + " relic")}, 0.7f);
+                Location bl = at(b);
+                pedestals.add(bl.getBlockX() + "," + bl.getBlockZ());
+            }
+        } else crystal = tag(pl.world.spawn(cr, BlockDisplay.class, d -> {
             d.setBlock(Material.AMETHYST_BLOCK.createBlockData());
             d.setTransformation(crystalTf(0));
             d.setBrightness(new Display.Brightness(15, 15));
@@ -407,7 +464,7 @@ final class Lobby implements Listener {
             d.setTeleportDuration(0);
             d.setViewRange(2.5f);
         }));
-        label(cr.clone().add(0, 1.6, 0), new String[] {Txt.PURPLE + "&lTHE DELVERS' HALL", "&7" + Txt.caps("dungeon lobby")}, 1.3f);
+        label(cr.clone().add(0, pl.relics.enabled ? 2.9 : 1.6, 0), new String[] {Txt.PURPLE + "&lTHE DELVERS' HALL", "&7" + Txt.caps("dungeon lobby")}, 1.3f);
     }
 
     private void clearHall() {
@@ -415,6 +472,7 @@ final class Lobby implements Listener {
         hall.clear();
         npc = null;
         crystal = null;
+        gallery.clear();
     }
 
     private TextDisplay label(Location l, String[] lines, float scale) {
@@ -430,6 +488,17 @@ final class Lobby implements Listener {
     }
 
     // ------------------------------------------------------------------ NPC + gates
+
+    /** Right-click a pedestal: all relics with their drop chances. */
+    @EventHandler(priority = EventPriority.LOWEST)
+    public void onPedestal(org.bukkit.event.player.PlayerInteractEvent e) {
+        org.bukkit.block.Block b = e.getClickedBlock();
+        if (b == null || b.getWorld() != pl.world || e.getAction() != org.bukkit.event.block.Action.RIGHT_CLICK_BLOCK || e.getHand() != org.bukkit.inventory.EquipmentSlot.HAND) return;
+        if (!pedestals.contains(b.getX() + "," + b.getZ()) || !inHall(b.getLocation()) || pl.runOf.containsKey(e.getPlayer().getUniqueId())) return;
+        if (e.getPlayer().isSneaking() && e.getItem() != null && e.getPlayer().hasPermission("chickensmp.dungeons.build")) return; // staff builds here
+        e.setCancelled(true);
+        pl.menus.relics(e.getPlayer());
+    }
 
     private boolean isNpc(Entity e) {
         return e instanceof Mannequin && e.getPersistentDataContainer().has(key, PersistentDataType.BYTE);

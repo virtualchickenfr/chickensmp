@@ -36,6 +36,9 @@ public final class EventsPlugin extends JavaPlugin {
     /** Pillars of Fortune power items with their own picture from the server resource pack. */
     static boolean texturedItems = true;
 
+    LobbyBuild lobbyBuild;
+    LobbyShow lobbyShow;
+
     @Override
     public void onEnable() {
         saveDefaultConfig();
@@ -55,6 +58,9 @@ public final class EventsPlugin extends JavaPlugin {
         getServer().getPluginManager().registerEvents(menus, this);
         lobby = new Lobby(this);
         getServer().getPluginManager().registerEvents(lobby, this);
+        lobbyBuild = new LobbyBuild(this);
+        lobbyShow = new LobbyShow(this);
+        getServer().getPluginManager().registerEvents(lobbyShow, this);
         pvp = new PvpBoost(this);
         spare = new Spare(this);
         spare.schedule(20L * 60);
@@ -71,6 +77,7 @@ public final class EventsPlugin extends JavaPlugin {
 
     @Override
     public void onDisable() {
+        if (lobbyShow != null) lobbyShow.clear();
         if (pvp != null) pvp.disable();
         if (spare != null) spare.discard();
         if (current != null) {
@@ -228,6 +235,11 @@ public final class EventsPlugin extends JavaPlugin {
                 if (g == null || !g.leave(p, false, false)) Text.msg(p, "You are not in an event.");
             }
             case "status", "info" -> status(s);
+            case "lobbybuild" -> {
+                if (!s.hasPermission("chickensmp.events.lobby.build")) { Text.msg(s, "&cYou don't have permission to do that."); return true; }
+                if (a.length > 1 && a[1].equalsIgnoreCase("check")) lobbyBuild.check(s);
+                else lobbyBuild.run(s, a.length > 1 && a[1].equalsIgnoreCase("undo"));
+            }
             case "lobby", "spawn" -> {
                 if (p == null) return true;
                 if (g != null && g.inSession(p.getUniqueId())) { Text.msg(p, "Leave the event first with " + Text.YELLOW + "/event leave&f."); return true; }

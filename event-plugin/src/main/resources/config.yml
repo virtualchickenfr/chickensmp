@@ -11,11 +11,15 @@ event-lobby:
   world: event_lobby
   x: -17.5
   y: -43
-  z: 92.5
+  z: 95.5
   yaw: 180
   pitch: 0
   void-y: -70
   auto-join: true
+  # Island (placed once with /event lobbybuild, /event lobbybuild undo = old lobby back): spinning icons + title
+  island-show: true
+  # Fixed time of day players see in the lobby (11900 = sunset, -1 = normal)
+  sky-time: 11900
 
 # Join time pre-selected in the setup menu (seconds).
 default-join-seconds: 60
