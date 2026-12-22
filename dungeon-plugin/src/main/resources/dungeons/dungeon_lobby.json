@@ -87,8 +87,70 @@
   ],
   "crystal": [
    56.5,
-   16.0,
+   17.3,
    56.5
+  ]
+ },
+ "pedestals": {
+  "emberreaper": [
+   44,
+   13,
+   67
+  ],
+  "wardenbreaker": [
+   39,
+   13,
+   60
+  ],
+  "cinder_fang": [
+   39,
+   13,
+   51
+  ],
+  "warden_horns": [
+   44,
+   13,
+   44
+  ],
+  "winterpiercer": [
+   67,
+   13,
+   67
+  ],
+  "icebreaker": [
+   72,
+   13,
+   60
+  ],
+  "blizzard_staff": [
+   72,
+   13,
+   51
+  ],
+  "frostfang_crown": [
+   67,
+   13,
+   44
+  ],
+  "voidreaper": [
+   51,
+   13,
+   72
+  ],
+  "riftblade": [
+   60,
+   13,
+   72
+  ],
+  "singularity": [
+   51,
+   13,
+   39
+  ],
+  "voidstring": [
+   60,
+   13,
+   39
   ]
  }
 }

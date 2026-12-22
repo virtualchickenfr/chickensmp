@@ -91,6 +91,15 @@ final class Run {
         return origin.clone().add(p[0] + 0.5, p[1], p[2] + 0.5);
     }
 
+    /** May a relic teleport put a player here? Not past a closed gate, not out of the dungeon. */
+    boolean canStand(Location l) {
+        if (!contains(l) || l.getY() < origin.getY() - 4) return false;
+        if (gateOpen || state != State.RUNNING) return true;
+        Location a = loc(d.arenaCenter);
+        double dx = l.getX() - a.getX(), dz = l.getZ() - a.getZ();
+        return l.getZ() - origin.getZ() < d.gateZ - 0.5 || dx * dx + dz * dz > (d.arenaRadius + 6) * (d.arenaRadius + 6);
+    }
+
     boolean contains(Location l) {
         if (l == null || l.getWorld() != w) return false;
         double x = l.getX() - origin.getX(), z = l.getZ() - origin.getZ();
@@ -685,6 +694,7 @@ final class Run {
         for (Mob m : mobs) if (m.isValid()) m.remove();
         for (Entity e : extras) if (e.isValid()) e.remove();
         List<String> winners = new ArrayList<>();
+        int endDelay = pl.relics.enabled ? Math.max(pl.cfg.endDelay, (40 + BossChest.TOTAL) / 20 + 6) : pl.cfg.endDelay;
         long until = System.currentTimeMillis() + diff.cooldownMin() * 60_000L;
         for (Player p : players()) {
             winners.add(p.getName());
@@ -699,13 +709,13 @@ final class Run {
             }
             pl.store.recordClear(p.getUniqueId(), p.getName(), d.id, diff.id(), secs);
             pl.store.setCooldown(p.getUniqueId(), d.id, diff.id(), until);
-            Txt.title(p, Txt.YELLOW + "&lVICTORY", "&fCleared in " + Txt.YELLOW + Txt.time(secs) + " &7• " + diff.name(), 300, 5000, 1000);
+            Txt.title(p, Txt.YELLOW + "&lVICTORY", "&fCleared in " + Txt.YELLOW + Txt.time(secs) + " &7• " + diff.name(), 200, 1700, 400);
             p.playSound(p.getLocation(), Sound.UI_TOAST_CHALLENGE_COMPLETE, 1f, 1f);
             p.playSound(p.getLocation(), Sound.ENTITY_PLAYER_LEVELUP, 1f, 0.8f);
             StringBuilder r = new StringBuilder("&fRewards: ");
             for (int i = 0; i < diff.rewardText().size(); i++) r.append(i == 0 ? "" : "&7, ").append(diff.rewardText().get(i));
             Txt.msg(p, r.toString());
-            Txt.msg(p, "&fYou'll be sent back in " + Txt.YELLOW + pl.cfg.endDelay + "s&f. Loot your chests now!");
+            Txt.msg(p, "&fYou'll be sent back in " + Txt.YELLOW + endDelay + "s&f. Loot your chests now.");
         }
         String who = String.join("&7, " + Txt.YELLOW, winners);
         Bukkit.broadcast(Txt.c(Txt.prefix + Txt.YELLOW + who + " &fcleared " + dc.name() + " &r&7(" + diff.name() + "&r&7) &fin " + Txt.YELLOW + Txt.time(secs) + "&f!"));
@@ -715,7 +725,7 @@ final class Run {
 
             @Override
             public void run() {
-                if (++t > pl.cfg.endDelay * 2) {
+                if (++t > (pl.relics.enabled ? 4 : pl.cfg.endDelay * 2)) {
                     cancel();
                     return;
                 }
@@ -727,7 +737,25 @@ final class Run {
                 }
             }
         }.runTaskTimer(pl, 5L, 10L);
-        Bukkit.getScheduler().runTaskLater(pl, this::finish, pl.cfg.endDelay * 20L);
+        if (pl.relics.enabled) dropChest(c);
+        Bukkit.getScheduler().runTaskLater(pl, this::finish, endDelay * 20L);
+    }
+
+    /** Everyone's prize is decided and written to disk now; the show only hands it over. */
+    private void dropChest(Location c) {
+        List<BossChest.Prize> prizes = new ArrayList<>();
+        org.bukkit.util.Vector mid = new org.bukkit.util.Vector();
+        for (Player p : players()) {
+            Relic r = pl.relics.roll(style(), diff.id());
+            ItemStack it = r != null ? r.item(pl.relics) : pl.cfg.roll("secret", rnd);
+            if (it == null) it = new ItemStack(Material.DIAMOND, 4);
+            pl.store.addPending(p.getUniqueId(), it);
+            prizes.add(new BossChest.Prize(p.getUniqueId(), p.getName(), r, it));
+            mid.add(p.getLocation().toVector().subtract(c.toVector()));
+            pl.getLogger().info("Boss chest: " + p.getName() + " gets " + (r != null ? r.id() : it.getAmount() + "x " + it.getType()) + " (" + d.id + " " + diff.id() + ")");
+        }
+        if (prizes.isEmpty()) return;
+        Bukkit.getScheduler().runTaskLater(pl, () -> new BossChest(pl, c, mid, style(), prizes, id, null).begin(), 40L);
     }
 
     void fail(String reason) {
@@ -751,6 +779,7 @@ final class Run {
             if (p != null) {
                 p.closeInventory();
                 sendBack(p);
+                Bukkit.getScheduler().runTaskLater(pl, () -> pl.relics.givePending(p), 40L);
             }
         }
         active.clear();

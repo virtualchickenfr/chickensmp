@@ -255,7 +255,7 @@ final class Guard implements Listener {
     public void onSpawn(CreatureSpawnEvent e) {
         if (!ours(e.getLocation().getWorld())) return;
         if (pl.spawning) e.setCancelled(false);
-        else e.setCancelled(true);
+        else if (e.getSpawnReason() != CreatureSpawnEvent.SpawnReason.COMMAND) e.setCancelled(true);
     }
 
     @EventHandler(ignoreCancelled = true, priority = EventPriority.HIGH)

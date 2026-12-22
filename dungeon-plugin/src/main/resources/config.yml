@@ -62,6 +62,37 @@ elites:
   chance: 0.2
   health-multiplier: 1.8
   strength-level: 2
+# Boss chest: after every boss a chest drops into the arena, every player gets one item out of it -
+# a relic of that dungeon (13 custom items with 3D models and abilities) or bonus loot (loot table "secret").
+relics:
+  enabled: true
+  # Chance that a player gets a relic instead of bonus loot (0.25 = 25 %)
+  chance:
+    normal: 0.25
+    hard: 0.5
+    nightmare: 1.0
+  # Relics of this rarity and better are announced to the whole server
+  broadcast-from: LEGENDARY
+  # Damage of the abilities: everything / extra factor against players
+  ability-damage: 1.0
+  ability-damage-players: 1.0
+  # No abilities in these worlds (* at the end = every world that starts like this)
+  blocked-worlds: [event_lobby, chickenauth_limbo, "chickensmp_event_*", afk]
+  # weight = how often it is picked compared to the others, cooldown in seconds
+  items:
+    emberreaper: {weight: 8, cooldown: 12}
+    wardenbreaker: {weight: 20, cooldown: 14}
+    cinder_fang: {weight: 50, cooldown: 8}
+    warden_horns: {weight: 20, cooldown: 60}
+    winterpiercer: {weight: 8, cooldown: 12}
+    icebreaker: {weight: 20, cooldown: 12}
+    blizzard_staff: {weight: 50, cooldown: 8}
+    frostfang_crown: {weight: 20, cooldown: 60}
+    voidreaper: {weight: 8, cooldown: 14}
+    riftblade: {weight: 20, cooldown: 10}
+    singularity: {weight: 50, cooldown: 20}
+    voidstring: {weight: 20, cooldown: 16}
+    trinity: {weight: 2, cooldown: 7}
 # Commands players may use inside a run (everything else is blocked)
 allowed-commands: [dungeon, dg, dungeons, msg, tell, w, r, reply, m]
 # Worlds you can't start a dungeon from (prefix match)
