@@ -46,9 +46,11 @@ async function count(type) {
     const n = await count('mannequin') + await count('block_display') + await count('item_display') + await count('text_display') + await count('firework_rocket');
     const failed = / failed: |Exception/.test(log().slice(before));
     check(n > 0 && !failed, `play ${id}: ${n} displays`);
-    await sleep(id === 'chicken_god' || id === 'supernova' ? 4500 : 3500);
-    // every effect cleans up after itself
-    const rest = await everything() - base;
+    await sleep(2500);
+    // every effect cleans up after itself (the longest one runs for 7 s, everything is removed after 10 s at the latest)
+    let rest = 1;
+    const until = Date.now() + 7000;
+    while (rest > 0 && Date.now() < until) rest = await everything() - base;
     check(rest === 0 && !/ failed: |Exception/.test(log().slice(before)), `clean after ${id} (${rest} left)`);
   }
   await sleep(6000);
