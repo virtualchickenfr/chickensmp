@@ -3,16 +3,18 @@ package net.chickensmp.dungeons;
 import java.io.File;
 import java.io.IOException;
 import java.util.ArrayList;
+import java.util.Base64;
 import java.util.List;
 import java.util.UUID;
 import org.bukkit.Location;
 import org.bukkit.configuration.ConfigurationSection;
 import org.bukkit.configuration.file.YamlConfiguration;
+import org.bukkit.inventory.ItemStack;
 
 /** Stats, cooldowns and return points (crash safety) on disk. */
 final class Store {
-    private final File statsFile, returnsFile;
-    private final YamlConfiguration stats, returns;
+    private final File statsFile, returnsFile, pendingFile;
+    private final YamlConfiguration stats, returns, pending;
 
     Store(File dir) {
         dir.mkdirs();
@@ -20,6 +22,8 @@ final class Store {
         returnsFile = new File(dir, "returns.yml");
         stats = YamlConfiguration.loadConfiguration(statsFile);
         returns = YamlConfiguration.loadConfiguration(returnsFile);
+        pendingFile = new File(dir, "pending.yml");
+        pending = YamlConfiguration.loadConfiguration(pendingFile);
     }
 
     private void save(YamlConfiguration y, File f) {
@@ -27,6 +31,29 @@ final class Store {
             y.save(f);
         } catch (IOException ignored) {
         }
+    }
+
+    // ---- boss chest items a player hasn't received yet ----
+    List<ItemStack> pending(UUID u) {
+        String b = pending.getString(u.toString());
+        if (b == null) return List.of();
+        try {
+            return new ArrayList<>(List.of(ItemStack.deserializeItemsFromBytes(Base64.getDecoder().decode(b))));
+        } catch (Exception e) {
+            org.bukkit.Bukkit.getLogger().warning("[ChickenSMPDungeons] Unreadable pending item of " + u + ": " + e);
+            return List.of();
+        }
+    }
+
+    void setPending(UUID u, List<ItemStack> items) {
+        pending.set(u.toString(), items.isEmpty() ? null : Base64.getEncoder().encodeToString(ItemStack.serializeItemsAsBytes(items)));
+        save(pending, pendingFile);
+    }
+
+    void addPending(UUID u, ItemStack it) {
+        List<ItemStack> l = new ArrayList<>(pending(u));
+        l.add(it);
+        setPending(u, l);
     }
 
     // ---- return points ----

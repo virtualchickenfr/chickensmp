@@ -42,6 +42,7 @@ public final class Dungeons extends JavaPlugin {
     Store store;
     Menus menus;
     Screens screens;
+    Relics relics;
     final Party.Manager parties = new Party.Manager();
     final List<DungeonData> data = new ArrayList<>();
     final List<Run> runs = new ArrayList<>();
@@ -100,6 +101,8 @@ public final class Dungeons extends JavaPlugin {
         }
         getServer().getPluginManager().registerEvents(new Guard(this), this);
         getServer().getPluginManager().registerEvents(screens, this);
+        relics = new Relics(this);
+        getServer().getPluginManager().registerEvents(relics, this);
         if (edits != null) {
             int n = edits.apply(world);
             if (n > 0) getLogger().info("Placed " + n + " hall edits.");
@@ -118,6 +121,7 @@ public final class Dungeons extends JavaPlugin {
 
     @Override
     public void onDisable() {
+        if (relics != null) relics.stop();
         if (edits != null && world != null) edits.save(world);
         if (lobby != null) lobby.stop();
         for (Run r : new ArrayList<>(runs)) {
@@ -501,6 +505,11 @@ public final class Dungeons extends JavaPlugin {
                 } else if (lobby == null || lobby.inHall(p.getLocation())) menus.main(p);
                 else lobby.toHall(p, false);
             }
+            case "claim" -> {
+                if (store.pending(p.getUniqueId()).isEmpty()) Txt.msg(p, "&fThere is nothing to claim.");
+                else relics.givePending(p);
+            }
+            case "relics", "relic", "items" -> menus.relics(p);
             case "menu", "gui" -> {
                 if (!runOf.containsKey(p.getUniqueId())) menus.main(p);
             }
@@ -581,6 +590,7 @@ public final class Dungeons extends JavaPlugin {
                 saveConfig();
                 reloadConfig();
                 cfg = new Cfg(getConfig());
+                relics.load(getConfig());
                 if (lobby != null) lobby.reloadPortals();
                 for (String w : cfg.warnings) Txt.msg(s, Txt.RED + w);
                 Txt.msg(s, "&fConfig reloaded (max-slots needs a restart).");
@@ -645,6 +655,38 @@ public final class Dungeons extends JavaPlugin {
                 }
                 Txt.msg(s, "&fForced " + Txt.YELLOW + a[2] + " &fon " + n + " boss(es).");
             }
+            case "relic" -> {
+                Relic r = a.length > 2 ? Relic.byId(a[2]) : null;
+                Player t = a.length > 3 ? Bukkit.getPlayerExact(a[3]) : s instanceof Player sp ? sp : null;
+                if (r == null && !(a.length > 2 && a[2].equalsIgnoreCase("all")) || t == null) {
+                    Txt.msg(s, "&f/dungeon admin relic <id|all> [player] &7(" + String.join(", ", java.util.Arrays.stream(Relic.values()).map(Relic::id).toList()) + ")");
+                    return true;
+                }
+                for (Relic x : r == null ? Relic.values() : new Relic[]{r}) {
+                    getLogger().info(s.getName() + " gave " + t.getName() + " the relic " + x.id());
+                    for (org.bukkit.inventory.ItemStack rest : t.getInventory().addItem(x.item(relics)).values()) t.getWorld().dropItem(t.getLocation(), rest);
+                }
+                Txt.msg(s, "&fGave " + Txt.YELLOW + (r == null ? "all relics" : r.title) + " &fto " + "&#00FC99" + t.getName() + "&f.");
+            }
+            case "chest" -> {
+                // /dungeon admin chest <molten|frost|void> [relic|loot] [n]  (only the show, nobody gets anything)
+                if (!(s instanceof Player sp)) return true;
+                String st = a.length > 2 ? a[2].toLowerCase(Locale.ROOT) : "molten";
+                if (!List.of("molten", "frost", "void").contains(st)) st = "molten";
+                Relic r = a.length > 3 ? Relic.byId(a[3]) : null;
+                int n = a.length > 4 ? Math.max(1, Math.min(4, Integer.parseInt(a[4]))) : 1;
+                List<BossChest.Prize> pr = new ArrayList<>();
+                List<Relic> pool = java.util.Arrays.stream(Relic.values()).filter(x -> x.theme.equals("any") || a.length < 3 || x.theme.equals(a[2].toLowerCase(Locale.ROOT))).toList();
+                for (int i = 0; i < n; i++) {
+                    Relic x = i == 0 && r != null ? r : a.length > 3 && a[3].equals("loot") ? null : pool.get(new java.util.Random().nextInt(pool.size()));
+                    org.bukkit.inventory.ItemStack it = x == null ? cfg.roll("secret", new java.util.Random()) : x.item(relics);
+                    pr.add(new BossChest.Prize(sp.getUniqueId(), sp.getName(), x, it));
+                }
+                org.bukkit.util.Vector dir = sp.getLocation().getDirection().setY(0).normalize();
+                Location at = sp.getLocation().add(dir.clone().multiply(6));
+                Location g = Relics.ground(at);
+                new BossChest(this, g == null ? at : g, dir.multiply(-1), st, pr, -1, null).begin();
+            }
             case "cooldown" -> {
                 if (a.length < 3) {
                     Txt.msg(s, "&f/dungeon admin cooldown <player>");
@@ -691,7 +733,7 @@ public final class Dungeons extends JavaPlugin {
                 for (Player p : ps.subList(1, ps.size())) parties.join(party, p.getUniqueId());
                 tryStart(lead, a[2].toLowerCase(Locale.ROOT), a[3].toLowerCase(Locale.ROOT));
             }
-            default -> Txt.msg(s, "&f/dungeon admin <status|stop [id]|reload|opengate [id]|killboss [id]|ability <id>|cooldown <player>|view <dungeon> [slot]|start ...>");
+            default -> Txt.msg(s, "&f/dungeon admin <status|stop [id]|reload|opengate [id]|killboss [id]|ability <id>|relic <id|all> [player]|chest <style> [relic] [n]|cooldown <player>|view <dungeon> [slot]|start ...>");
         }
         return true;
     }
@@ -700,14 +742,19 @@ public final class Dungeons extends JavaPlugin {
     public List<String> onTabComplete(CommandSender s, Command cmd, String label, String[] a) {
         List<String> out = new ArrayList<>();
         if (a.length == 1) {
-            out.addAll(List.of("menu", "lobby", "play", "invite", "accept", "deny", "leave", "kick", "party", "top", "stats"));
+            out.addAll(List.of("menu", "lobby", "relics", "claim", "play", "invite", "accept", "deny", "leave", "kick", "party", "top", "stats"));
             if (s.hasPermission("chickensmp.dungeons.admin")) out.add("admin");
         } else if (a.length == 2 && (a[0].equalsIgnoreCase("play") || a[0].equalsIgnoreCase("top"))) out.addAll(cfg.dungeons.keySet());
         else if (a.length == 3 && a[0].equalsIgnoreCase("play")) out.addAll(cfg.diffs.keySet());
         else if (a.length == 2 && (a[0].equalsIgnoreCase("invite") || a[0].equalsIgnoreCase("kick") || a[0].equalsIgnoreCase("accept"))) {
             for (Player p : Bukkit.getOnlinePlayers()) if (!(s instanceof Player sp) || sp.canSee(p)) out.add(p.getName());
         } else if (a.length == 2 && a[0].equalsIgnoreCase("admin") && s.hasPermission("chickensmp.dungeons.admin"))
-            out.addAll(List.of("status", "stop", "reload", "opengate", "killboss", "ability", "cooldown", "view", "start"));
+            out.addAll(List.of("status", "stop", "reload", "opengate", "killboss", "ability", "cooldown", "view", "start", "relic", "chest"));
+        else if (a.length == 3 && a[0].equalsIgnoreCase("admin") && a[1].equalsIgnoreCase("relic")) {
+            out.add("all");
+            for (Relic r : Relic.values()) out.add(r.id());
+        } else if (a.length == 3 && a[0].equalsIgnoreCase("admin") && a[1].equalsIgnoreCase("chest")) out.addAll(List.of("molten", "frost", "void"));
+        else if (a.length == 4 && a[0].equalsIgnoreCase("admin") && a[1].equalsIgnoreCase("relic")) for (Player p : Bukkit.getOnlinePlayers()) out.add(p.getName());
         String last = a.length == 0 ? "" : a[a.length - 1].toLowerCase(Locale.ROOT);
         out.removeIf(x -> !x.toLowerCase(Locale.ROOT).startsWith(last));
         return out;

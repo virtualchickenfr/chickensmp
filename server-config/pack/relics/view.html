@@ -1,0 +1,23 @@
+<!doctype html><body style="margin:0;background:#14161b"><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import * as T from 'three';
+const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true,alpha:true});document.body.appendChild(r.domElement);
+async function load(name,frame=0){const m=await(await fetch('/out/models/'+name+'.json')).json();
+ const tn=Object.values(m.textures)[0].split('/').pop();const im=await new Promise(o=>{const i=new Image();i.onload=()=>o(i);i.src='/out/textures/'+tn+'.png'});
+ const c=document.createElement('canvas');c.width=c.height=im.width;c.getContext('2d').drawImage(im,0,-frame*im.width);
+ const tx=new T.CanvasTexture(c);tx.magFilter=tx.minFilter=T.NearestFilter;tx.colorSpace=T.SRGBColorSpace;tx.generateMipmaps=false;
+ const g=new T.Group(),lit=[],un=[];
+ for(const e of m.elements){const [x0,y0,z0]=e.from,[x1,y1,z1]=e.to;const P={
+  south:[[x0,y1,z1],[x0,y0,z1],[x1,y0,z1],[x1,y1,z1]],north:[[x1,y1,z0],[x1,y0,z0],[x0,y0,z0],[x0,y1,z0]],
+  east:[[x1,y1,z1],[x1,y0,z1],[x1,y0,z0],[x1,y1,z0]],west:[[x0,y1,z0],[x0,y0,z0],[x0,y0,z1],[x0,y1,z1]],
+  up:[[x0,y1,z0],[x0,y1,z1],[x1,y1,z1],[x1,y1,z0]],down:[[x0,y0,z1],[x0,y0,z0],[x1,y0,z0],[x1,y0,z1]]};
+  let M=null;if(e.rotation){const o=new T.Vector3(...e.rotation.origin),a={x:[1,0,0],y:[0,1,0],z:[0,0,1]}[e.rotation.axis];M=new T.Matrix4().makeTranslation(o).multiply(new T.Matrix4().makeRotationAxis(new T.Vector3(...a),e.rotation.angle*Math.PI/180)).multiply(new T.Matrix4().makeTranslation(o.clone().negate()))}
+  for(const f in e.faces){const [u0,v0,u1,v1]=e.faces[f].uv.map(v=>v/16);(e.light_emission?un:lit).push({p:P[f].map(q=>{const v=new T.Vector3(...q);if(M)v.applyMatrix4(M);return v}),uv:[[u0,v0],[u0,v1],[u1,v1],[u1,v0]]})}}
+ for(const [L,basic] of [[lit,0],[un,1]]){if(!L.length)continue;const pos=[],uv=[],ix=[];L.forEach((q,i)=>{q.p.forEach((v,k)=>{pos.push(v.x-8,v.y-8,v.z-8);uv.push(q.uv[k][0],1-q.uv[k][1])});ix.push(i*4,i*4+1,i*4+2,i*4,i*4+2,i*4+3)});
+  let b=new T.BufferGeometry();b.setAttribute('position',new T.Float32BufferAttribute(pos,3));b.setAttribute('uv',new T.Float32BufferAttribute(uv,2));b.setIndex(ix);b=b.toNonIndexed();b.computeVertexNormals();
+  g.add(new T.Mesh(b,basic?new T.MeshBasicMaterial({map:tx,side:T.DoubleSide}):new T.MeshLambertMaterial({map:tx,side:T.DoubleSide})))}
+ g.userData={n:m.elements.length,display:m.display};return g}
+window.shot=async(name,w,h,o={})=>{r.setSize(w,h);r.setClearColor(0,0);const s=new T.Scene();s.add(new T.AmbientLight(0xffffff,1.7));const a=new T.DirectionalLight(0xffffff,1.9);a.position.set(-3,6,5);s.add(a);const b=new T.DirectionalLight(0x9db8ff,.7);b.position.set(5,1,-3);s.add(b);
+ const g=new T.Group();g.userData.n=0;for(const part of name.split('+')){const [n,tf]=part.split('@');const m=await load(n,o.frame||0);g.userData.n+=m.userData.n;if(tf){const [x,y,z,a]=tf.split(',').map(Number);m.rotation.x=(a||0)*Math.PI/180;m.position.set(x,y,z)}g.add(m)}const p=new T.Group();p.add(g);p.rotation.set((o.rx??12)*Math.PI/180,(o.ry??-28)*Math.PI/180,(o.rz??0)*Math.PI/180,'XYZ');s.add(p);p.updateMatrixWorld(true);
+ const bx=new T.Box3().setFromObject(p,true),c=bx.getCenter(new T.Vector3()),z=bx.getSize(new T.Vector3());const k=o.k||Math.max(z.y,z.x*h/w)*1.08;const cam=new T.OrthographicCamera(-k*w/h/2,k*w/h/2,k/2,-k/2,.1,500);cam.position.set(c.x,c.y,c.z+200);r.render(s,cam);return g.userData.n};
+window.ready=1</script>

@@ -72,6 +72,13 @@ final class Menus {
         }
         inv.setItem(partySlot, partyItem(p));
         h.slots[partySlot] = "party";
+        if (pl.relics.enabled) {
+            ItemStack ri = item(Material.STICK, Txt.YELLOW + "&lRELICS", List.of("&7Boss chests", "", Txt.YELLOW + "Information", "&fEvery boss drops a chest.", "&fIt can hold one of 13 relics", "&fwith their own abilities.", "",
+                Txt.YELLOW + "▶ " + Txt.YELLOW + "&l&nCLICK&r " + Txt.YELLOW + "to View"));
+            ri.setData(io.papermc.paper.datacomponent.DataComponentTypes.ITEM_MODEL, Screens.bedrock(p) ? Material.NETHERITE_SWORD.getKey() : Relic.TRINITY.model());
+            inv.setItem(20, ri);
+            h.slots[20] = "relics";
+        }
         inv.setItem(22, statsItem(p));
         h.slots[22] = "stats";
         inv.setItem(26, item(Material.BARRIER, Txt.RED + "&lCLOSE", List.of("&7Close this menu.")));
@@ -164,6 +171,40 @@ final class Menus {
         p.openInventory(inv);
     }
 
+    /** All 13 relics with their drop chances (only to look at). */
+    void relics(Player p) {
+        Holder h = new Holder("relics", null);
+        Inventory inv = Bukkit.createInventory(h, 54, Txt.c("&8" + Txt.caps("relics")));
+        int[][] rows = {{10, 12, 14, 16}, {19, 21, 23, 25}, {28, 30, 32, 34}};
+        List<String> themes = List.of("molten", "frost", "void");
+        int[] n = new int[3];
+        for (Relic r : Relic.values()) {
+            int k = themes.indexOf(r.theme);
+            int slot = k < 0 ? 40 : n[k] < 4 ? rows[k][n[k]++] : -1;
+            if (slot < 0) continue;
+            ItemStack it = r.item(pl.relics);
+            it.editPersistentDataContainer(c -> c.remove(Relic.KEY));
+            ItemMeta im = it.getItemMeta();
+            List<net.kyori.adventure.text.Component> l = new ArrayList<>();
+            l.add(Txt.c("&7" + r.rarity.title + " relic"));
+            l.add(net.kyori.adventure.text.Component.empty());
+            l.add(Txt.c(r.rarity.col + "Information"));
+            for (String s : r.text) l.add(Txt.c("&f" + s));
+            l.add(net.kyori.adventure.text.Component.empty());
+            l.add(Txt.c("&fSource: " + r.source()));
+            for (Cfg.Diff df : pl.cfg.diffs.values()) l.add(Txt.c("&f" + Txt.plain(df.name()).charAt(0) + Txt.plain(df.name()).substring(1).toLowerCase(java.util.Locale.ROOT) + ": " + Txt.YELLOW + pl.relics.percent(r, df.id())));
+            im.lore(l);
+            im.addItemFlags(ItemFlag.HIDE_ATTRIBUTES);
+            it.setItemMeta(im);
+            inv.setItem(slot, it);
+        }
+        inv.setItem(45, item(Material.ARROW, "&f&lBACK", List.of("&7Back to all dungeons.")));
+        h.slots[45] = "back";
+        inv.setItem(53, item(Material.BARRIER, Txt.RED + "&lCLOSE", List.of("&7Close this menu.")));
+        h.slots[53] = "close";
+        p.openInventory(inv);
+    }
+
     private static String fmt(double d) {
         return d == Math.floor(d) ? String.valueOf((int) d) : String.format(java.util.Locale.ROOT, "%.1f", d);
     }
@@ -174,6 +215,7 @@ final class Menus {
         p.playSound(p.getLocation(), Sound.UI_BUTTON_CLICK, 0.6f, 1.2f);
         if (a.equals("close")) p.closeInventory();
         else if (a.equals("back")) main(p);
+        else if (a.equals("relics")) relics(p);
         else if (a.equals("party")) {
             p.closeInventory();
             pl.partyInfo(p);
