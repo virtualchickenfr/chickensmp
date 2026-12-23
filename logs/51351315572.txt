@@ -1,0 +1,13 @@
+run 51351315572 – server open check
+
+[14:05:26] server state: running, ram 3.5 GB, disk 64.4 GB
+[14:05:28] > minecraft:list
+    minecraft:list
+    [15:05:26 INFO]: There are 0 of a max of 500 players online: 
+[14:05:29] > maintenance status
+    maintenance status
+    [15:05:28 INFO]: [Maintenance] Maintenance mode is currently disabled.
+[14:05:31] > mspt
+    mspt
+    [15:05:29 INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
+    [15:05:29 INFO]: ◴ 0.6/0.4/2.8, 0.5/0.4/2.8, 0.5/0.4/3.9
