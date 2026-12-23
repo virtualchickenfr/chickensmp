@@ -1,28 +1,27 @@
-name: Web app (iPhone)
-
+name: Build website
+# Website = site/ (own code, not the app). Pushes the finished files to the branch "web"; going live is a Vercel deployment.
 on:
   push:
     branches: [main]
+    paths: ["site/**", "src/content.js", "scripts/legal/**", ".github/workflows/web.yml"]
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   web:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - name: Build web app
-        run: bash scripts/build-web.sh
-      - name: Publish to web branch (served at store.chickensmp.net)
-        working-directory: build/dist
+        with: { node-version: 22 }
+      - run: npm ci --no-audit --no-fund
+        working-directory: site
+      - run: node build.mjs
+        working-directory: site
+      - name: Push to branch web
         run: |
+          cd site/dist
           git init -q -b web
           git add -A
-          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Web app ${{ github.sha }}"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" web
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Website ${GITHUB_SHA}"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}" web

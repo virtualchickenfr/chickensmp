@@ -1,0 +1,3 @@
+{ "name": "chickensmp-site", "private": true, "type": "module", "scripts": { "build": "node build.mjs" },
+  "dependencies": { "preact": "^10", "preact-render-to-string": "^6", "three": "^0.170", "@fontsource-variable/mona-sans": "*", "@fontsource-variable/hubot-sans": "*", "@fontsource-variable/anybody": "*", "@fontsource-variable/archivo": "*" },
+  "devDependencies": { "esbuild": "^0.24" } }

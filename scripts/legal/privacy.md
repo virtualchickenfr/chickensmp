@@ -16,7 +16,8 @@ ChickenSMP is run by its owners. You can reach us at any time through a support 
 - When you log in, we store your Minecraft name, UUID and a login token. The token is kept in your browser or app so you stay logged in. There are no advertising or tracking cookies.
 - Support tickets (category, text and replies) are sent to our private Discord channels so staff can answer them.
 - The leaderboard shows Minecraft names and stats of players.
-- We do not use analytics or ads.
+- We count how the website is used: page views, clicks on buttons, time on the page, language, phone or computer, country and the website you came from. This works without cookies. To count visitors, your IP address and browser name are turned into a number that is only used for a statistical estimate. We do not store your IP address for this, and we can't recognize you.
+- We do not use ads.
 
 ## Services we use
 - **Game server host**: runs the Minecraft server and stores the world and plugin data.

@@ -9,6 +9,8 @@ export const TIKTOK = 'https://www.tiktok.com/@chickensmpnet';
 export const YOUTUBE = 'https://www.youtube.com/channel/UCK05N8LXaqojGe14Kd0dBmw';
 // Home page news, newest first: date, title, points.
 export const NEWS = [
+  { date: '2026-12-23', en: ['Christmas sale and a new website', ['30% off every rank and crate key until 12 January', 'This website is completely new: turn the 13 relics in 3D, watch the kill effects and see who is playing right now']],
+    de: ['Weihnachts-Aktion und eine neue Website', ['30 % auf alle Ränge und Crate-Keys bis 12. Januar', 'Diese Website ist komplett neu: Dreh die 13 Relikte in 3D, schau dir die Kill-Effekte an und sieh, wer gerade spielt']] },
   { date: '2026-12-23', en: ['Duels, 51 kill effects and one share', ['Fight 1v1 in five closed arenas with your own items: /duel', 'All kill effects are new and have their own 3D models: /ke', 'One share for the whole server, worth $1,000 per player online: /stocks', 'Custom fish can be sold in /sell, and farm crops pay a lot more', 'Snow at spawn and our own music in the dungeon lobby']],
     de: ['Duelle, 51 Kill-Effekte und eine Aktie', ['Kämpfe 1v1 in fünf geschlossenen Arenen mit deinen eigenen Items: /duel', 'Alle Kill-Effekte sind neu und haben eigene 3D-Modelle: /ke', 'Eine Aktie für den ganzen Server, 1.000 $ pro Spieler online: /stocks', 'Custom-Fische gehen jetzt in /sell, und Farm-Crops bringen viel mehr', 'Schnee am Spawn und eigene Musik in der Dungeon-Lobby']] },
   { date: '2026-12-22', en: ['13 relics and a new event island', ['Every dungeon boss drops a chest that can hold a relic weapon', 'The event lobby is a floating island of its own', 'Bedrock is back, on port 4177']],

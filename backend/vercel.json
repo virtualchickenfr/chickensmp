@@ -2,7 +2,8 @@
   "buildCommand": "node build.mjs",
   "outputDirectory": "public",
   "headers": [
-    { "source": "/(_expo|assets)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+    { "source": "/(_expo|assets|fonts)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+    { "source": "/(img|video|relics)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }] },
     { "source": "/ota/(_expo|assets)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
     { "source": "/ChickenSMP.apk", "headers": [{ "key": "Content-Type", "value": "application/vnd.android.package-archive" }] }
   ]
