@@ -1,537 +1,343 @@
-run 51331646176 – stocks look
+run 51335990094 – before stocks
 
-[12:25:26] server state: running, ram 2.4 GB, disk 64.4 GB
-[12:25:26] read /server.properties (63 chars, grep ^(online-mode|enforce-secure-profile|white-list)=)
+[12:48:04] server state: running, ram 2.5 GB, disk 64.4 GB
+[12:48:05] ls /plugins
+         1177934  2026-09-29T20:34  worldguard-bukkit-7.0.17.jar
+         7668652  2026-09-29T20:34  worldedit-bukkit-7.4.3.jar
+          931691  2026-12-10T20:36  voicechat-bukkit-2.6.18.jar
+         5982960  2026-12-13T15:05  packetevents-spigot-2.15.1.jar
+         5723413  2026-09-29T20:32  packetevents-spigot-2.14.0.jar.bak-old
+          189730  2026-09-29T21:55  multiverse-portals-5.3.0.jar
+         1805118  2026-09-29T21:55  multiverse-inventories-5.3.6.jar
+         4627993  2026-09-29T21:56  multiverse-core-5.8.1.jar
+         2700095  2026-09-29T20:31  mongodb-driver-5.8.0+2026-05-29-all.jar.bak
+         2700115  2026-10-30T21:07  mongodb-driver-5.8.0+2026-05-29-all.jar
+        13363889  2026-12-13T15:05  grimac-bukkit-2.3.75-62963a7.jar.bak-2026-12-20
+        13295342  2026-12-20T20:55  grimac-bukkit-2.3.75-509db82.jar
+        13190550  2026-11-13T18:11  grimac-bukkit-2.3.74.jar.bak-old
+        11561096  2026-10-22T19:44  floodgate-spigot.jar
+            4867  2026-09-29T20:31  attributeswapfixer-1.0.jar
+        16775270  2026-12-19T10:32  archive-2026-12-19T103220+0100.tar.gz
+         3383654  2026-12-10T20:36  Vulcan-2.9.7.26.jar.MALWARE-disabled
+         6597425  2026-12-11T18:35  ViaVersion-5.13.0.jar
+         6508809  2026-11-22T21:13  ViaVersion-5.12.2.jar.disabled
+          408809  2026-11-22T21:13  ViaRewind-4.2.0.jar
+         1440114  2026-12-11T18:35  ViaBackwards-5.13.0.jar
+         1439641  2026-11-22T21:13  ViaBackwards-5.12.2.jar.disabled
+          272259  2026-09-29T20:33  Vault.jar
+           86718  2026-11-24T17:48  Tidal-1.0.1-chickensmp.jar.bak-2026-12-20-freerod
+           88290  2026-12-20T13:23  Tidal-1.0.1-chickensmp.jar
+           84099  2026-12-10T20:36  Tidal-1.0.0.jar.disabled
+           84265  2026-12-10T20:36  Tidal-1.0.0-chickensmp.jar.disabled
+         8360195  2026-09-29T20:33  TAB v6.0.3 - Vanilla.jar
+        21299751  2026-12-10T20:36  Spawner-1.0.21.jar.disabled
+         2210551  2026-09-29T20:32  SimpleScore-4.2.0 (1).jar
+           13408  2026-10-04T21:38  RtpLock-1.0.1.jar
+         1471004  2026-10-04T21:19  RayGuard-1.4.6.jar
+         1160690  2026-09-29T20:32  PlaceholderAPI-2.12.3.jar
+         1732134  2026-09-29T23:51  Order-1.0.24.jar
+          233744  2026-09-29T20:31  Maintenance-Paper-5.1.0.jar
+         1490252  2026-09-29T20:31  LuckPerms-Bukkit-5.5.53.jar
+           11605  2026-10-09T16:37  LowestPrefix-1.1.0.jar
+        52216329  2026-11-13T19:04  Geyser-Spigot.jar.bak-2.12.1-b1302
+        53570071  2026-12-13T14:57  Geyser-Spigot.jar
+         6754124  2026-10-04T23:19  FancyNpcs-2.12.1.jar
+         1219423  2026-10-04T23:17  FancyHolograms-2.12.0.jar
+            3172  2026-10-31T02:55  FakeMaxPlayers-1.0 (1) - Kopie.jar
+         2747246  2026-09-29T20:31  EconomyCore-1.0.9.jar
+         1555136  2026-09-29T23:51  Crates-1.0.1.jar
+           91187  2026-11-24T17:25  CookieClicker-1.2.1-chickensmp.jar
+           90144  2026-12-10T20:36  CookieClicker-1.2.0.jar.disabled
+           90227  2026-12-10T20:36  CookieClicker-1.2.0-chickensmp.jar.disabled
+           73078  2026-12-10T20:36  CoinFlip-2.1.0.jar.disabled
+           73175  2026-10-30T11:47  CoinFlip-2.1.0-chickensmp.jar
+          296244  2026-11-18T17:07  Chunky-Bukkit-1.4.40.jar
+            6598  2026-12-10T20:36  ChickenStore-1.0.0.jar.disabled
+            4209  2026-12-05T21:11  ChickenSMPWorldLoader.jar
+           13491  2026-12-23T10:09  ChickenSMPWinter.jar
+           30119  2026-12-22T21:19  ChickenSMPWebAdmin-1.0.0.jar
+            4795  2026-12-20T18:12  ChickenSMPTpAll-1.0.0.jar
+            3029  2026-12-21T16:24  ChickenSMPTotemPop-1.0.0.jar
+           12388  2026-12-15T16:20  ChickenSMPTabGroups.jar.bak-2026-12-20-aus
+           10608  2026-12-15T16:14  ChickenSMPTabGroups.jar.bak-1.0.0
+           25618  2026-12-10T20:36  ChickenSMPSus.jar.disabled
+           23583  2026-12-10T20:36  ChickenSMPStocks-3.0.1.jar.disabled
+           27020  2026-12-10T20:36  ChickenSMPStocks-3.0.0.jar.disabled
+           30312  2026-11-25T20:06  ChickenSMPStocks-2.7.0.jar
+           31367  2026-12-10T20:36  ChickenSMPStocks-2.6.0.jar.disabled
+           13287  2026-10-24T20:58  ChickenSMPSpawn-1.0.0.jar
+           15853  2026-11-17T16:27  ChickenSMPSign.jar
+           30026  2026-12-22T14:29  ChickenSMPShield-1.1.0.jar
+           28748  2026-12-22T14:22  ChickenSMPShield-1.0.0.jar.bak-2026-12-22
+           14363  2026-10-23T11:40  ChickenSMPRestart-1.0.0.jar
+           41158  2026-10-27T20:31  ChickenSMPReferral-1.0.0.jar
+           18523  2026-12-20T17:54  ChickenSMPPayHistory-1.0.0.jar
+           13523  2026-12-22T21:19  ChickenSMPPackHost-1.3.0.jar
+           12358  2026-12-22T14:29  ChickenSMPPackHost-1.2.0.jar.bak-2026-12-22-web
+            9399  2026-12-22T14:22  ChickenSMPPackHost-1.1.0.jar.bak-2026-12-22
+            8010  2026-12-13T16:04  ChickenSMPPackHost-1.0.0.jar.bak-2026-12-22
+           14961  2026-12-13T18:12  ChickenSMPNpcFX-1.4.0.jar.bak-2026-12-20-opt
+           17133  2026-12-20T19:49  ChickenSMPNpcFX-1.4.0.jar
+           14593  2026-12-13T18:04  ChickenSMPNpcFX-1.3.0.jar.bak
+           12363  2026-12-13T17:35  ChickenSMPNpcFX-1.2.0.jar.bak
+           11933  2026-12-13T17:25  ChickenSMPNpcFX-1.1.0.jar.bak
+            9761  2026-12-13T17:11  ChickenSMPNpcFX-1.0.0.jar.bak
+           42956  2026-12-22T22:39  ChickenSMPNick.jar.bak-2026-12-23
+           42985  2026-12-18T22:32  ChickenSMPNick.jar.bak-2026-12-22-style
+           42857  2026-12-12T22:05  ChickenSMPNick.jar.bak-2026-12-18-plus
+           42162  2026-12-12T21:32  ChickenSMPNick.jar.bak-2026-12-12d
+           38385  2026-12-12T20:28  ChickenSMPNick.jar.bak-2026-12-12c
+           37767  2026-12-12T18:10  ChickenSMPNick.jar.bak-2026-12-12b
+           28839  2026-12-11T20:19  ChickenSMPNick.jar.bak-2026-12-12
+           42949  2026-12-23T09:57  ChickenSMPNick.jar
+           16514  2026-10-25T21:35  ChickenSMPMoneyBat-1.0.1.jar
+           27800  2026-12-20T18:39  ChickenSMPMiniGames-1.0.0.jar
+            7279  2026-10-23T14:57  ChickenSMPLogo-1.0.0.jar.bak-invalid-yml
+            7284  2026-12-04T19:36  ChickenSMPLogo-1.0.0.jar.bak-1.0.0
+            7781  2026-12-12T22:41  ChickenSMPLogo-1.0.0.jar
+           21929  2026-12-20T13:11  ChickenSMPLagGuard-1.0.0.jar
+          257413  2026-12-23T09:57  ChickenSMPKillEffects-5.0.0.jar
+          145648  2026-11-26T12:55  ChickenSMPKillEffects-4.4.0.jar.disabled
+          147134  2026-12-10T20:36  ChickenSMPKillEffects-4.3.0.jar.disabled
+          134670  2026-12-10T20:36  ChickenSMPKillEffects-4.2.0.jar.disabled
+          131817  2026-12-10T20:36  ChickenSMPKillEffects-4.1.1.jar.disabled
+          130989  2026-12-10T20:36  ChickenSMPKillEffects-4.1.0.jar.disabled
+          126487  2026-12-10T20:36  ChickenSMPKillEffects-4.0.1.jar.disabled
+          126490  2026-12-10T20:36  ChickenSMPKillEffects-4.0.0.jar.disabled
+          146661  2026-12-10T20:36  ChickenSMPKillEffects-3.0.0.jar.disabled
+          128722  2026-12-10T20:36  ChickenSMPKillEffects-2.2.0.jar.disabled
+          124279  2026-12-10T20:36  ChickenSMPKillEffects-2.1.0.jar.disabled
+          105189  2026-12-10T20:36  ChickenSMPKillEffects-2.0.0.jar.disabled
+           75205  2026-12-10T20:36  ChickenSMPKillEffects-1.1.0.jar.disabled
+           17992  2026-10-25T22:16  ChickenSMPKeyAll-1.2.2.jar
+            5656  2026-12-19T09:53  ChickenSMPJoinAlert.jar
+           13227  2026-12-22T20:18  ChickenSMPInput-1.0.0.jar
+           11398  2026-12-22T22:39  ChickenSMPGuiClean.jar.bak-2026-12-23
+            7843  2026-12-12T20:28  ChickenSMPGuiClean.jar.bak-2026-12-22-style
+           12159  2026-12-23T09:57  ChickenSMPGuiClean.jar
+           14434  2026-12-20T19:10  ChickenSMPFarms.jar
+           50668  2026-12-22T22:39  ChickenSMPExtras.jar.bak-2026-12-23
+           50686  2026-12-21T15:47  ChickenSMPExtras.jar.bak-2026-12-22-style
+           35048  2026-12-20T19:10  ChickenSMPExtras.jar.bak-1.2.0
+           25330  2026-12-20T18:33  ChickenSMPExtras.jar.bak-1.1.0
+           16881  2026-12-20T18:21  ChickenSMPExtras.jar.bak-1.0.1
+           63445  2026-12-23T09:57  ChickenSMPExtras.jar
+          237370  2026-12-22T21:00  ChickenSMPEvents.jar.bak-2026-12-22-style
+          237794  2026-12-22T14:12  ChickenSMPEvents.jar.bak-2026-12-22-spare
+          237715  2026-12-21T19:28  ChickenSMPEvents.jar.bak-2026-12-22
+          225206  2026-12-20T18:33  ChickenSMPEvents.jar.bak-2026-12-21
+          196514  2026-12-11T16:12  ChickenSMPEvents.jar.bak-2026-12-20
+          191311  2026-12-11T15:55  ChickenSMPEvents.jar.bak-2026-12-11d
+          183118  2026-12-11T15:37  ChickenSMPEvents.jar.bak-2026-12-11c
+          168647  2026-12-11T14:29  ChickenSMPEvents.jar.bak-2026-12-11b
+          164337  2026-12-06T19:29  ChickenSMPEvents.jar.bak-2026-12-11
+          163905  2026-12-06T18:48  ChickenSMPEvents.jar.bak-2026-12-06b
+          161840  2026-12-05T21:42  ChickenSMPEvents.jar.bak-2026-12-06
+          159270  2026-12-04T19:02  ChickenSMPEvents.jar.bak-2026-12-05
+          159267  2026-12-04T18:47  ChickenSMPEvents.jar.bak-2026-12-04d
+          142629  2026-12-04T18:00  ChickenSMPEvents.jar.bak-2026-12-04c
+          142510  2026-12-04T17:54  ChickenSMPEvents.jar.bak-2026-12-04b
+          137676  2026-12-03T23:20  ChickenSMPEvents.jar.bak-2026-12-04
+          131989  2026-12-03T18:15  ChickenSMPEvents.jar.bak-2026-12-03
+          425593  2026-12-22T22:39  ChickenSMPEvents.jar
+           10277  2026-11-22T20:49  ChickenSMPEnderchest.jar
+         1806405  2026-12-23T09:57  ChickenSMPDungeons.jar.bak-2026-12-23b
+         1783640  2026-12-22T22:39  ChickenSMPDungeons.jar.bak-2026-12-23
+         1693921  2026-12-20T17:54  ChickenSMPDungeons.jar.bak-2026-12-22-style
+         1692904  2026-12-15T19:57  ChickenSMPDungeons.jar.bak-2026-12-20-merge
+         1806608  2026-12-23T13:22  ChickenSMPDungeons.jar
+           12866  2026-12-12T18:05  ChickenSMPDaily-1.0.0.jar.bak-1.1.0
+           11629  2026-10-31T00:57  ChickenSMPDaily-1.0.0.jar.bak-1.0.0
+           14209  2026-12-12T18:13  ChickenSMPDaily-1.0.0.jar
+           31671  2026-11-03T13:52  ChickenSMPCodes-1.0.0.jar
+           17459  2026-11-22T19:25  ChickenSMPChickenRun-1.0.0.jar
+            8291  2026-12-20T20:35  ChickenSMPBorderFix-1.0.0.jar.bak-1.0.2
+            8144  2026-12-20T15:06  ChickenSMPBorderFix-1.0.0.jar.bak-1.0.1
+            7339  2026-12-20T15:00  ChickenSMPBorderFix-1.0.0.jar.bak-1.0.0
+            9619  2026-12-22T14:10  ChickenSMPBorderFix-1.0.0.jar
+          112348  2026-12-13T17:11  ChickenSMPBoards-1.0.0.jar.bak-2026-12-20-opt
+          112335  2026-12-13T16:09  ChickenSMPBoards-1.0.0.jar.bak-1.25.1
+          112058  2026-12-13T16:04  ChickenSMPBoards-1.0.0.jar.bak-1.25.0
+          111699  2026-12-13T15:24  ChickenSMPBoards-1.0.0.jar.bak-1.24.2
+          111213  2026-12-12T22:41  ChickenSMPBoards-1.0.0.jar.bak-1.24.1
+          111048  2026-12-12T22:32  ChickenSMPBoards-1.0.0.jar.bak-1.24.0
+          108974  2026-12-12T22:25  ChickenSMPBoards-1.0.0.jar.bak-1.23.1
+          106342  2026-12-12T22:18  ChickenSMPBoards-1.0.0.jar.bak-1.23.0
+          106502  2026-12-12T22:05  ChickenSMPBoards-1.0.0.jar.bak-1.22.3
+          105990  2026-12-12T22:02  ChickenSMPBoards-1.0.0.jar.bak-1.22.2
+          105374  2026-12-12T21:57  ChickenSMPBoards-1.0.0.jar.bak-1.22.1
+          104995  2026-12-12T21:51  ChickenSMPBoards-1.0.0.jar.bak-1.22.0
+           96984  2026-12-12T19:53  ChickenSMPBoards-1.0.0.jar.bak-1.21.0
+          103024  2026-12-12T19:48  ChickenSMPBoards-1.0.0.jar.bak-1.20.1
+          102875  2026-12-12T18:55  ChickenSMPBoards-1.0.0.jar.bak-1.20.0
+           86779  2026-12-12T18:35  ChickenSMPBoards-1.0.0.jar.bak-1.19.0
+           71108  2026-12-12T18:05  ChickenSMPBoards-1.0.0.jar.bak-1.18.0
+           67556  2026-12-12T17:52  ChickenSMPBoards-1.0.0.jar.bak-1.17.9
+           66980  2026-12-12T17:39  ChickenSMPBoards-1.0.0.jar.bak-1.17.8
+           66651  2026-12-12T17:24  ChickenSMPBoards-1.0.0.jar.bak-1.17.7
+           53259  2026-12-12T17:10  ChickenSMPBoards-1.0.0.jar.bak-1.17.6
+           53092  2026-12-12T17:07  ChickenSMPBoards-1.0.0.jar.bak-1.17.5
+           52663  2026-12-11T15:55  ChickenSMPBoards-1.0.0.jar.bak-1.17.4
+           52628  2026-12-11T15:47  ChickenSMPBoards-1.0.0.jar.bak-1.17.3
+           51497  2026-12-04T20:15  ChickenSMPBoards-1.0.0.jar.bak-1.17.2
+           51105  2026-12-04T15:21  ChickenSMPBoards-1.0.0.jar.bak-1.17.1
+           50954  2026-12-04T15:21  ChickenSMPBoards-1.0.0.jar.bak-1.17.0
+           39094  2026-11-23T12:04  ChickenSMPBoards-1.0.0.jar.bak-1.16
+          114594  2026-12-20T19:49  ChickenSMPBoards-1.0.0.jar
+           14202  2026-12-20T20:22  ChickenSMPAutoFish-1.0.0.jar
+           48484  2026-11-22T20:49  ChickenSMPAuth.jar.bak-2026-11-26
+           53388  2026-11-26T16:27  ChickenSMPAuth.jar.bak-1.1.0
+           53692  2026-12-13T15:15  ChickenSMPAuth.jar
+           15679  2026-12-01T19:12  ChickenSMPApp.jar.bak-2026-12-20-sync
+           13915  2026-11-13T00:10  ChickenSMPApp.jar.bak-2026-12-01
+           19619  2026-12-20T19:41  ChickenSMPApp.jar
+           26438  2026-12-22T18:22  ChickenSMPAntiXray-1.0.0.jar
+           53463  2026-10-20T21:45  ChickenSMPAntiLag-1.0.0.jar
+           10373  2026-12-10T20:36  ChickenSMPAnnounce.jar.disabled
+           81219  2026-12-21T14:28  ChickenSMPAdmin.jar.bak-2026-12-21
+           82460  2026-12-21T14:28  ChickenSMPAdmin.jar
+           76892  2026-12-10T20:36  ChickenSMPAdmin-1.0.0-old.jar.disabled
+          137731  2026-12-10T14:54  ChickenSMPAC-plus.jar.bak-2026-12-15
+          137075  2026-12-04T15:52  ChickenSMPAC-plus.jar.bak-2026-12-10
+          104628  2026-12-01T22:26  ChickenSMPAC-plus.jar.bak-2026-12-03
+           83958  2026-11-26T17:17  ChickenSMPAC-plus.jar.bak-2026-12-01
+           81698  2026-11-26T16:27  ChickenSMPAC-plus.jar.bak-2026-11-26e
+           81165  2026-11-26T16:15  ChickenSMPAC-plus.jar.bak-2026-11-26d
+           79112  2026-11-26T14:18  ChickenSMPAC-plus.jar.bak-2026-11-26c
+           77823  2026-11-26T10:56  ChickenSMPAC-plus.jar.bak-2026-11-26b
+           78353  2026-11-25T14:58  ChickenSMPAC-plus.jar.bak-2026-11-26
+           67529  2026-11-13T22:06  ChickenSMPAC-plus.jar.bak-2026-11-25
+          141079  2026-12-15T15:49  ChickenSMPAC-plus.jar
+          240979  2026-11-26T13:15  ChickenSMPAC-2.1.2.jar.bak-2026-12-20-tpcrash
+          240983  2026-12-20T14:22  ChickenSMPAC-2.1.2.jar
+          237950  2026-12-10T20:36  ChickenSMPAC-2.1.1.jar.disabled
+          234117  2026-12-10T20:36  ChickenSMPAC-2.1.0.jar.disabled
+           24873  2026-10-31T04:50  ChickenQuests-1.0.0.jar
+         7418387  2026-09-29T22:08  AxiomPaperPlugin-6.0.1-for-MC1.21.11.jar
+           16420  2026-12-20T01:55  AuraOwner-1.0.0.jar
+         1726518  2026-09-29T23:51  Auction-1.0.22.jar
+           29442  2026-12-22T22:33  AntiFlood-1.0.0.jar
+         5012821  2026-09-29T20:31  AdvancedServerList-Paper-5.9.0.jar
+    d       4096  2026-12-23T13:24  .paper-remapped
+    d       4096  2026-12-10T20:36  AdvancedServerList
+    d       4096  2026-12-22T22:34  AntiFlood
+    d       4096  2026-12-23T13:24  Auction
+    d       4096  2026-12-20T01:55  AuraOwner
+    d       4096  2026-12-10T20:36  AuthMe
+    d       4096  2026-12-10T20:37  AxiomPaper
+    d       4096  2026-12-10T20:36  Bastion
+    d       4096  2026-12-22T22:38  ChickenQuests
+    d       4096  2026-12-23T13:24  ChickenSMPAC
+    d       4096  2026-12-23T13:44  ChickenSMPAC-plus
+    d       4096  2026-12-23T13:23  ChickenSMPAdmin
+    d       4096  2026-12-22T22:39  ChickenSMPAntiLag
+    d       4096  2026-12-22T18:24  ChickenSMPAntiXray
+    d       4096  2026-12-10T20:36  ChickenSMPApp
+    d       4096  2026-12-23T13:23  ChickenSMPAuth
+    d       4096  2026-12-20T21:01  ChickenSMPAutoFish
+    d       4096  2026-12-22T22:39  ChickenSMPBoards
+    d       4096  2026-12-20T15:06  ChickenSMPBorderFix
+    d       4096  2026-12-22T22:38  ChickenSMPChickenRun
+    d       4096  2026-12-22T22:39  ChickenSMPCodes
+    d       4096  2026-12-22T22:39  ChickenSMPDaily
+    d       4096  2026-12-23T13:23  ChickenSMPDungeons
+    d       4096  2026-12-22T22:38  ChickenSMPEnderchest
+    d       4096  2026-12-22T22:43  ChickenSMPEvents
+    d       4096  2026-12-23T09:59  ChickenSMPExtras
+    d       4096  2026-12-20T19:57  ChickenSMPFarms
+    d       4096  2026-12-12T20:35  ChickenSMPGuiClean
+    d       4096  2026-12-22T20:20  ChickenSMPInput
+    d       4096  2026-12-22T22:39  ChickenSMPKeyAll
+    d       4096  2026-12-23T13:24  ChickenSMPKillEffects
+    d       4096  2026-12-22T22:38  ChickenSMPLagGuard
+    d       4096  2026-12-10T20:36  ChickenSMPLogo
+    d       4096  2026-12-20T18:42  ChickenSMPMiniGames
+    d       4096  2026-12-22T22:39  ChickenSMPMoneyBat
+    d       4096  2026-12-22T18:49  ChickenSMPNick
+    d       4096  2026-12-20T19:59  ChickenSMPNpcFX
+    d       4096  2026-12-23T13:22  ChickenSMPPackHost
+    d       4096  2026-12-20T19:06  ChickenSMPPayHistory
+    d       4096  2026-12-22T22:39  ChickenSMPReferral
+    d       4096  2026-12-22T22:39  ChickenSMPRestart
+    d       4096  2026-12-23T13:44  ChickenSMPShield
+    d       4096  2026-12-20T13:53  ChickenSMPSign
+    d       4096  2026-12-22T22:39  ChickenSMPSpawn
+    d       4096  2026-12-22T22:39  ChickenSMPStocks
+    d       4096  2026-12-10T20:36  ChickenSMPSus
+    d       4096  2026-12-20T13:53  ChickenSMPTabGroups
+    d       4096  2026-12-22T21:23  ChickenSMPWebAdmin
+    d       4096  2026-12-23T10:11  ChickenSMPWinter
+    d       4096  2026-12-10T20:36  ChickenSMPWorldLoader
+    d       4096  2026-12-10T20:36  ChickenStore
+    d       4096  2026-12-10T20:36  Chunky
+    d       4096  2026-12-23T13:24  CoinFlip
+    d       4096  2026-12-23T13:24  CookieClicker
+    d       4096  2026-12-23T13:24  Crates
+    d       4096  2026-12-10T20:36  DecentHolograms
+    d       4096  2026-12-23T13:24  EconomyCore
+    d       4096  2026-12-10T20:36  FancyAnalytics
+    d       4096  2026-12-12T22:07  FancyHolograms
+    d       4096  2026-12-23T13:14  FancyNpcs
+    d       4096  2026-12-19T17:21  Geyser-Spigot
+    d       4096  2026-12-20T20:57  GrimAC
+    d       4096  2026-12-10T20:36  LPC
+    d       4096  2026-12-10T20:36  LowestPrefix
+    d       4096  2026-12-22T23:00  LuckPerms
+    d       4096  2026-12-10T20:36  Maintenance
+    d       4096  2026-12-10T20:36  ModDetector
+    d       4096  2026-12-10T20:36  Multiverse-Core
+    d       4096  2026-12-20T19:54  Multiverse-Inventories
+    d       4096  2026-12-10T20:36  Multiverse-Portals
+    d       4096  2026-12-23T13:24  Order
+    d       4096  2026-12-21T15:44  PlaceholderAPI
+    d       4096  2026-12-10T20:36  RayGuard
+    d       4096  2026-12-22T22:38  RtpLock
+    d       4096  2026-12-20T18:14  SimpleScore
+    d       4096  2026-12-10T20:36  Spawner
+    d       4096  2026-12-21T15:44  TAB
+    d       4096  2026-12-23T13:24  Tidal
+    d       4096  2026-12-10T20:36  Vault
+    d       4096  2026-12-10T20:36  ViaBackwards
+    d       4096  2026-12-10T20:36  ViaRewind
+    d       4096  2026-12-10T20:36  ViaVersion
+    d       4096  2026-12-10T20:36  Vulcan
+    d       4096  2026-12-10T20:37  WorldEdit
+    d       4096  2026-12-10T20:36  WorldGuard
+    d       4096  2026-12-10T20:36  _disabled
+    d       4096  2026-12-10T20:36  _old-via-backup
+    d       4096  2026-12-10T20:36  bStats
+    d       4096  2026-12-10T20:36  faststats
+    d       4096  2026-12-10T20:36  floodgate
+    d       4096  2026-12-20T21:05  spark
+    d       4096  2026-12-10T20:41  voicechat
+[12:48:05] read /plugins/ChickenSMPAC-plus/config.yml (463 chars, grep stock-hologram|^  enabled|world: Spawn1|x:|y:|z:)
 -----8<-----
-enforce-secure-profile=false
-online-mode=false
-white-list=false
+  xray: 5.0
+  prefix: '<color:#00A4FC><bold>SUS</bold></color> <gray>»</gray> '
+  list-empty: <color:#00FC00>Nobody has been flagged yet.</color>
+  enabled: true
+  enabled: true
+  first-join-only: true
+  enabled: true
+  enabled-message: <color:#00FC00>Staff mode on.</color> <gray>Only staff can see
+  enabled: true
+  world: Spawn1
+  safe-max:
+  enabled: true
+  max-y: 32
+stock-hologram:
+  enabled: true
+    world: Spawn1
+    x: -171.54
+    y: -51.0
+    z: 434.21
 -----8<-----
-[12:25:27] log /logs/latest.log (2457 chars, grep ChickenSMPAuth|Stocks)
+[12:48:05] read /plugins/EconomyCore/economy/menus/guide.yml (69 chars, grep Trade ores|Buy low)
 -----8<-----
- - AntiFlood (1.0.0), AttributeSwapFixer (1.0), Auction (1.0.22), AuraOwner (1.0.0), AxiomPaper (6.0.1+1.21.11), ChickenQuests (1.0.0), ChickenSMPAC (2.1.2), ChickenSMPAC-plus (1.10.0), ChickenSMPAdmin (1.0.0), ChickenSMPAntiLag (1.0.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPAutoFish (1.0.0), ChickenSMPBoards (1.25.2), ChickenSMPBorderFix (1.1.0), ChickenSMPChickenRun (1.0.0), ChickenSMPCodes (1.0.0), ChickenSMPDaily (1.2.0), ChickenSMPDungeons (1.8.1), ChickenSMPEnderchest (1.0.0), ChickenSMPEvents (1.15.0), ChickenSMPExtras (1.8.0), ChickenSMPFarms (1.0.0), ChickenSMPGuiClean (1.2.0), ChickenSMPInput (1.0.0), ChickenSMPJoinAlert (1.0.0), ChickenSMPKeyAll (1.2.2), ChickenSMPKillEffects (5.0.0), ChickenSMPLagGuard (1.0.0), ChickenSMPLogo (1.0.1), ChickenSMPMiniGames (1.0.0), ChickenSMPMoneyBat (1.0.1), ChickenSMPNick (1.2.3), ChickenSMPNpcFX (1.4.0), ChickenSMPPackHost (1.3.0), ChickenSMPPayHistory (1.0.0), ChickenSMPReferral (1.0.0), ChickenSMPRestart (1.0.0), ChickenSMPShield (1.1.0), ChickenSMPSign (1.3.0), ChickenSMPSpawn (1.0.0), ChickenSMPStocks (2.7.0), ChickenSMPTotemPop (1.0.0), ChickenSMPTpAll (1.0.0), ChickenSMPWebAdmin (1.0.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.0.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.1), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LowestPrefix (1.1.0), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), RtpLock (1.0.1), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
-[13:23:57] [Server thread/INFO]: [ChickenSMPStocks] Loading server plugin ChickenSMPStocks v2.7.0
-[13:23:57] [Server thread/INFO]: [ChickenSMPAuth] Loading server plugin ChickenSMPAuth v1.1.1
-[13:24:06] [Server thread/INFO]: [ChickenSMPStocks] Enabling ChickenSMPStocks v2.7.0
-[13:24:07] [Server thread/INFO]: [ChickenSMPAuth] Enabling ChickenSMPAuth v1.1.1
-[13:24:08] [Server thread/INFO]: [ChickenSMPAuth] ChickenSMPAuth ready. Floodgate: true, cracked accounts: 13
+      - "&fTrade ores on the market."
+      - "&fBuy low, sell high!"
 -----8<-----
-[12:25:27] read /plugins/ChickenSMPStocks/config.yml (3956 chars)
------8<-----
-# ChickenSMP Stocks: 5 ores whose prices move on their own, with market news.
-# Buy an ore when it is cheap, sell it when the price is higher - the difference is your profit.
-# Players buy and sell shares with server money (Vault). Prices are saved in data.yml.
-
-# How often prices move, in seconds. volatility, pull and news-chance below are per 5 minutes.
-tick-seconds: 30
-
-# Fee on every buy and sell, in percent of the trade (money sink).
-fee-percent: 1.5
-
-# How much one share bought or sold pushes the price, in percent (max-impact-percent per trade).
-impact-percent: 0.05
-max-impact-percent: 6.0
-
-# Most shares one player can hold of one ore.
-max-shares: 1000
-
-# How many past prices are kept for the chart.
-history: 24
-
-# Chance per tick, in percent, that an ore gets a news event.
-news-chance: 4.0
-
-# A move of at least this many percent in one tick is announced in chat.
-announce-move-percent: 8.0
-
-# Floodgate name prefix of Bedrock players. They see the screens without the resource-pack art.
-bedrock-prefix: "."
-
-# The ores. id: used in commands. base: the price it drifts back to over time.
-# volatility: the usual move per tick in percent. pull: how fast it returns to base (0-1 per tick).
-# icon: picture from the resource pack. card: colour of the card.
-companies:
-  redstone:
-    name: "&#FC0000&lREDSTONE"
-    ticker: RDST
-    sector: Ore
-    material: REDSTONE
-    icon: 7
-    card: red
-    base: 150
-    volatility: 3.0
-    pull: 0.03
-    news-up:
-      - "Everyone is building redstone farms!"
-      - "A new auto-farm design goes viral."
-    news-down:
-      - "A huge redstone cave was found."
-      - "Lag rules ban big redstone builds."
-  gold:
-    name: "&#FCE300&lGOLD"
-    ticker: GOLD
-    sector: Ore
-    material: GOLD_INGOT
-    icon: 15
-    card: gold
-    base: 1000
-    volatility: 2.5
-    pull: 0.03
-    news-up:
-      - "Gold rush! Piglins want more gold."
-      - "Golden apples are the new trend."
-    news-down:
-      - "A gold farm flooded the market."
-      - "Nobody wants gold armour anymore."
-  emerald:
-    name: "&#00FC00&lEMERALD"
-    ticker: EMRD
-    sector: Ore
-    material: EMERALD
-    icon: 14
-    card: green
-    base: 2500
-    volatility: 3.0
-    pull: 0.03
-    news-up:
-      - "Villagers raise their prices!"
-      - "Emeralds are rare this week."
-    news-down:
-      - "A trading hall opened at spawn."
-      - "Raid farms flood the market with emeralds."
-  diamond:
-    name: "&#00A4FC&lDIAMOND"
-    ticker: DMND
-    sector: Ore
-    material: DIAMOND
-    icon: 5
-    card: blue
-    base: 4000
-    volatility: 3.5
-    pull: 0.025
-    news-up:
-      - "Diamonds are rare this week!"
-      - "Everyone needs a new pickaxe."
-    news-down:
-      - "Someone found a giant diamond cave."
-      - "Diamond tools are out of fashion."
-  netherite:
-    name: "&#A303F9&lNETHERITE"
-    ticker: NTRT
-    sector: Ore
-    material: NETHERITE_INGOT
-    icon: 9
-    card: purple
-    base: 15000
-    volatility: 4.0
-    pull: 0.02
-    news-up:
-      - "Every PvPer wants full netherite!"
-      - "Ancient debris is running out."
-    news-down:
-      - "Ancient debris everywhere, prices crash."
-      - "A cheaper armour trend takes over."
-
-messages:
-  prefix: "&#00A4FC&lSTOCKS &r&7» &f"
-  no-economy: "&cThe economy is not available right now."
-  not-enough-money: "&cYou need &#00FC00$%cost% &cfor that."
-  not-enough-shares: "&cYou do not have that many shares."
-  max-shares: "&cYou can hold at most &#FCE300%max% &cshares of one ore."
-  bought: "%prefix%&fBought &#FCE300%amount% %ticker% &ffor &#00FC00$%cost% &7(fee $%fee%)"
-  sold: "%prefix%&fSold &#FCE300%amount% %ticker% &ffor &#00FC00$%cost% &7(fee $%fee%)"
-  news: "&#00A4FC&lMARKET NEWS &r&7» &f%name% &f%headline% %change%"
-  big-move: "&#00A4FC&lSTOCKS &r&7» &f%name% &fmoved %change% &fto &#00FC00$%price%"
-  reloaded: "%prefix%&fConfig reloaded."
-  set: "%prefix%&fSet %ticker% to &#00FC00$%price%&f."
-  unknown-company: "&cNo ore with that id."
-
------8<-----
-[12:25:27] ls /plugins/ChickenSMPStocks
-            4391  2026-11-25T20:06  data.yml.bak-2026-11-25-v3
-            6655  2026-11-25T15:40  data.yml.bak-2026-11-25
-            6290  2026-12-23T13:25  data.yml
-            3905  2026-12-22T22:39  config.yml.bak-2026-12-22-style
-            2723  2026-11-25T16:57  config.yml.bak-2026-11-25-v3
-            7248  2026-11-22T20:57  config.yml.bak-2026-11-25
-            7086  2026-11-22T20:57  config.yml.bak-2.5
-            4513  2026-11-22T19:42  config.yml.bak-1.0
-            3959  2026-12-22T22:39  config.yml
-[12:25:28] read /plugins/ChickenSMPStocks/data.yml (6274 chars)
------8<-----
-prices:
-  coal:
-    price: 50.53
-    history:
-    - 48.1
-    - 47.54
-    - 48.34
-    - 48.11
-    - 47.53
-    - 47.15
-    - 47.49
-    - 47.36
-    - 47.47
-    - 48.12
-    - 48.46
-    - 47.73
-    - 48.72
-    - 48.09
-    - 48.58
-    - 48.08
-    - 48.86
-    - 49.16
-    - 49.34
-    - 49.98
-    - 50.03
-    - 50.36
-    - 49.81
-    - 50.27
-    - 50.93
-    - 50.78
-    - 50.57
-    - 50.16
-    - 49.21
-    - 49.38
-    - 49.17
-    - 49.54
-    - 49.75
-    - 50.77
-    - 50.49
-    - 50.73
-    - 51.1
-    - 50.88
-    - 50.78
-    - 50.43
-    - 49.94
-    - 49.77
-    - 49.26
-    - 48.56
-    - 49.61
-    - 49.04
-    - 49.02
-    - 49.05
-    - 49.64
-    - 49.31
-    - 48.98
-    - 48.68
-    - 49.02
-    - 49.37
-    - 49.78
-    - 50.05
-    - 50.71
-    - 50.98
-    - 50.73
-    - 50.53
-  iron:
-    price: 263.23
-    history:
-    - 236.0
-    - 236.55
-    - 240.59
-    - 247.89
-    - 250.63
-    - 255.53
-    - 257.79
-    - 264.8
-    - 262.28
-    - 260.25
-    - 252.05
-    - 254.99
-    - 254.96
-    - 249.43
-    - 252.66
-    - 251.8
-    - 254.53
-    - 249.45
-    - 248.48
-    - 249.55
-    - 247.31
-    - 249.27
-    - 268.37
-    - 268.11
-    - 264.63
-    - 259.73
-    - 254.51
-    - 258.33
-    - 257.14
-    - 248.16
-    - 244.69
-    - 244.42
-    - 235.8
-    - 240.61
-    - 245.44
-    - 242.63
-    - 242.86
-    - 244.19
-    - 239.87
-    - 244.14
-    - 247.92
-    - 242.27
-    - 246.43
-    - 249.64
-    - 242.86
-    - 242.92
-    - 237.44
-    - 239.64
-    - 239.53
-    - 237.37
-    - 243.27
-    - 240.06
-    - 244.92
-    - 246.32
-    - 246.15
-    - 248.58
-    - 262.47
-    - 259.35
-    - 259.17
-    - 263.23
-  gold:
-    price: 871.25
-    history:
-    - 723.93
-    - 724.51
-    - 725.03
-    - 714.33
-    - 722.71
-    - 726.62
-    - 725.95
-    - 726.15
-    - 723.76
-    - 722.53
-    - 714.63
-    - 719.73
-    - 715.63
-    - 883.75
-    - 876.02
-    - 872.79
-    - 876.61
-    - 877.91
-    - 878.14
-    - 881.1
-    - 873.55
-    - 869.06
-    - 870.64
-    - 871.25
-    change: 0.07
-  diamond:
-    price: 3760.79
-    history:
-    - 3536.19
-    - 3522.09
-    - 3594.14
-    - 3539.03
-    - 3588.98
-    - 3677.23
-    - 3761.82
-    - 3735.43
-    - 3807.11
-    - 3784.9
-    - 3866.85
-    - 3873.25
-    - 3837.73
-    - 3831.58
-    - 3765.64
-    - 3713.24
-    - 3730.44
-    - 3696.23
-    - 3659.97
-    - 3663.45
-    - 3641.41
-    - 3650.05
-    - 3702.4
-    - 3760.79
-    change: 1.58
-  netherite:
-    price: 13795.56
-    history:
-    - 14538.56
-    - 14543.16
-    - 14314.63
-    - 14281.15
-    - 14172.79
-    - 13931.62
-    - 14132.99
-    - 14121.61
-    - 14298.78
-    - 14101.17
-    - 14194.95
-    - 14130.35
-    - 14249.64
-    - 13828.85
-    - 14131.69
-    - 13894.18
-    - 13912.76
-    - 13924.5
-    - 13593.61
-    - 13788.77
-    - 13650.94
-    - 13545.07
-    - 13786.07
-    - 13795.56
-    change: 0.07
-  redstone:
-    price: 174.82
-    change: -1.43
-    history:
-    - 180.95
-    - 179.85
-    - 176.66
-    - 176.14
-    - 177.55
-    - 176.37
-    - 174.27
-    - 174.66
-    - 173.15
-    - 169.87
-    - 171.38
-    - 173.67
-    - 175.21
-    - 174.06
-    - 173.61
-    - 173.31
-    - 174.48
-    - 174.99
-    - 174.06
-    - 172.7
-    - 175.39
-    - 175.63
-    - 177.36
-    - 174.82
-  emerald:
-    price: 2796.83
-    change: -0.39
-    history:
-    - 2725.45
-    - 2665.91
-    - 2665.05
-    - 2661.35
-    - 2690.94
-    - 2656.73
-    - 2689.34
-    - 2717.5
-    - 2709.37
-    - 2682.74
-    - 2677.8
-    - 2678.64
-    - 2696.8
-    - 2685.5
-    - 2713.8
-    - 2747.69
-    - 2785.39
-    - 2827.24
-    - 2838.44
-    - 2865.97
-    - 2829.29
-    - 2823.04
-    - 2807.83
-    - 2796.83
-players:
-  6a291609-f975-45de-98eb-6c5bc40cf258:
-    name: CarbonCPVP
-    holdings:
-      redstone:
-        shares: 1000
-        cost: 102900.7
-      gold:
-        shares: 301
-        cost: 424091.23
-      emerald:
-        shares: 4
-        cost: 11951.57
-    refund: 249565.1
-  8aae6529-3b81-4583-b85a-dc5da92c6ddd:
-    name: Fuzed_d
-    holdings:
-      netherite:
-        shares: 1000
-        cost: 1.908986625E7
-      redstone:
-        shares: 1000
-        cost: 169809.5
-      emerald:
-        shares: 1000
-        cost: 3041274.95
-  0f15caed-bbe1-4ac1-86d4-1fd14f0f4cc4:
-    name: Qwer1234545
-    holdings: {}
-  f44b3ca4-dad9-4a4a-846c-8027728b956d:
-    name: IchBinVerity
-    holdings: {}
-  81fb2f1c-1895-47e1-9782-9b0a4aea109f:
-    name: VillainsAreMade
-    holdings:
-      emerald:
-        shares: 2
-        cost: 4695.25
-  0e25953f-b48c-49a0-9ae9-d9b603670523:
-    name: KyloDerFeiniii
-    holdings: {}
-  c4c70036-1227-4bd3-9107-1926ebe22b37:
-    name: VerySteve
-    holdings:
-      netherite:
-        shares: 100
-        cost: 1975091.05
-  4bba1863-5625-4db5-bbbd-d344d9982813:
-    name: BanPending
-    holdings: {}
-  7f230cac-f630-4684-9f08-072d4750abc5:
-    name: KinqV1
-    holdings:
-      redstone:
-        shares: 110
-        cost: 19207.15
-  899c463e-d36d-4a2b-b59b-f23b0e87e3d2:
-    name: NullReferenz
-    holdings:
-      netherite:
-        shares: 6
-        cost: 74380.86
-  86f1c451-1569-4965-8186-72a0cecb5bf6:
-    name: xdenis20
-    holdings:
-      netherite:
-        shares: 100
-        cost: 1346599.49
-  5af88ec7-dc93-48d9-b632-24b09f2d3006:
-    name: HaseMitDerNase
-    holdings:
-      redstone:
-        shares: 101
-        cost: 17412.17
-      gold:
-        shares: 100
-        cost: 86360.26
-      diamond:
-        shares: 10
-        cost: 39724.77
-      netherite:
-        shares: 100
-        cost: 1501755.43
-  ce1ed553-1792-4fa6-b6ca-ad073671f50b:
-    name: _EMK4_
-    holdings:
-      redstone:
-        shares: 1
-        cost: 183.29
-  18520739-7622-4132-a4ae-a1b33716ad78:
-    name: Z4QO
-    holdings:
-      netherite:
-        shares: 100
-        cost: 1010070.15
-  4082a509-358b-430a-b0ac-2d457624ec02:
-    name: Blafix
-    holdings: {}
-news:
-- '&713:19 &fGOLD &#46C25A▲ +23.5% &7Golden apples are the new trend.'
-- '&712:59 &fGOLD &#E5484D▼ -22.5% &7A gold farm flooded the market.'
-- '&712:20 &fGOLD &#E5484D▼ -13.7% &7A gold farm flooded the market.'
-- '&710:56 &fEMRD &#46C25A▲ +21.4% &7Emeralds are rare this week.'
-- '&710:45 &fNTRT &#E5484D▼ -14.4% &7A cheaper armour trend takes over.'
-- '&709:50 &fRDST &#46C25A▲ +20.8% &7Everyone is building redstone farms!'
-- '&700:02 &fGOLD &#46C25A▲ +14.5% &7Gold rush! Piglins want more gold.'
-- '&722:12 &fDMND &#E5484D▼ -11.7% &7Someone found a giant diamond cave.'
-
------8<-----
+[12:48:08] sha1 /plugins/ChickenSMPPackHost/pack.zip 7ae17dc1a926115ec52b2b673892b7f397accdb3 7836607
+[12:48:10] > minecraft:list
+    minecraft:list
+    [13:48:08 INFO]: There are 1 of a max of 500 players online: CarbonCPVP
