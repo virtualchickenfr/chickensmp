@@ -105,7 +105,11 @@ music:
   # Volume slider of the players: RECORDS (Jukebox/Note Blocks), MUSIC, AMBIENT or MASTER
   category: RECORDS
   lobby-pause-seconds: 6
+  # Delvers' Hall: our own track, it is part of the server resource pack
   lobby:
+    - {sound: "chickensmp:music.dungeon_lobby", seconds: 180, volume: 0.4}
+  # for players without the resource pack (Bedrock)
+  lobby-without-pack:
     - {sound: "minecraft:music_disc.far", seconds: 174.5, volume: 0.36}
     - {sound: "minecraft:music_disc.creator_music_box", seconds: 73.1, volume: 0.42}
     - {sound: "minecraft:music_disc.mall", seconds: 197.2, volume: 0.38}

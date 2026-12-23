@@ -27,9 +27,10 @@ updates:
           - "everyone sees it on your back."
           - "All relic weapons are now 50% stronger."
       - icon: music_disc_pigstep
-        name: "BOSS MUSIC"
+        name: "DUNGEON MUSIC"
         text:
-          - "Every boss has its own track."
+          - "Every boss has its own track and the"
+          - "lobby plays a song made for ChickenSMP."
           - "&#FCE300/dungeon music &7turns it off"
       - icon: firework_rocket
         name: "NEW EVENT ISLAND"

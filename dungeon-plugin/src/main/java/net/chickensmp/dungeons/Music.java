@@ -23,7 +23,8 @@ import org.bukkit.scheduler.BukkitTask;
 
 /**
  * Music in the dungeon world: quiet tracks in the Delvers' Hall, an own track for every boss fight.
- * The client gets normal game sounds that follow the player, so nothing has to be in the resource pack.
+ * The client gets sounds that follow the player. The hall has its own track in the server resource pack (chickensmp:music.dungeon_lobby),
+ * players without the pack (Bedrock) hear the game's own tracks there.
  * Sounds stop on the client when its player entity is replaced (respawn, world change) - then the track starts again.
  */
 final class Music implements Listener {
@@ -65,6 +66,7 @@ final class Music implements Listener {
             default -> Sound.Source.RECORD;
         };
         read(c, "lobby", "music.lobby");
+        read(c, "lobby-without-pack", "music.lobby-without-pack");
         for (String st : List.of("molten", "frost", "void")) read(c, st, "music.boss." + st);
     }
 
@@ -104,6 +106,7 @@ final class Music implements Listener {
             UUID u = p.getUniqueId();
             Playing cur = playing.get(u);
             String z = zone(p);
+            if ("lobby".equals(z) && !pl.screens.has(p) && !zones.getOrDefault("lobby-without-pack", List.of()).isEmpty()) z = "lobby-without-pack"; // our own track is in the resource pack
             if (z != null && zones.getOrDefault(z, List.of()).isEmpty()) z = null;
             if (z == null) {
                 if (cur != null) stop(p, u);
@@ -114,11 +117,11 @@ final class Music implements Listener {
                 if (cur != null) stop(p, u);
                 cur = new Playing();
                 cur.zone = z;
-                cur.index = z.equals("lobby") ? ThreadLocalRandom.current().nextInt(zones.get(z).size()) : 0;
+                cur.index = z.startsWith("lobby") ? ThreadLocalRandom.current().nextInt(zones.get(z).size()) : 0;
                 playing.put(u, cur);
                 play(p, cur, now);
-                if (z.equals("lobby") && hinted.add(u)) Txt.bar(p, "&7♪ Music on &8• " + Txt.YELLOW + "/dungeon music &7turns it off");
-            } else if (now >= cur.endsAt + (z.equals("lobby") ? gapMs : 0)) {
+                if (z.startsWith("lobby") && hinted.add(u)) Txt.bar(p, "&7♪ Music on &8• " + Txt.YELLOW + "/dungeon music &7turns it off");
+            } else if (now >= cur.endsAt + (z.startsWith("lobby") ? gapMs : 0)) {
                 cur.index = (cur.index + 1) % zones.get(z).size();
                 play(p, cur, now);
             } else if (now >= cur.quietAt) quiet(p, cur, now);
