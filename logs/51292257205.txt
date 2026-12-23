@@ -1,0 +1,96 @@
+run 51292257205 – restart with update
+
+[08:58:31] server state: running, ram 2.7 GB, disk 64.4 GB
+[08:58:33] > list
+    list
+    [09:58:32 INFO]: There are 0 of a max of 500 players online: 
+[08:58:35] > save-all
+    save-all
+    [09:58:33 INFO]: Saving the game (this may take a moment!)
+    [09:58:34 INFO]: Saved the game
+[08:58:41] not seen within 6s: ~never~
+[08:58:42] players: [09:58:42 INFO]: There are 0 of a max of 500 players online: 
+[08:58:43] restart sent
+[08:59:15] seen: [09:59:14 INFO]: [Geyser-Spigot] Done (3.502s)! Run /geyser help for help!
+[08:59:30] not seen within 15s: ~never~
+[08:59:32] > list
+    list
+    [09:59:31 INFO]: There are 0 of a max of 500 players online: 
+[08:59:33] ls /plugins/ChickenSMPExtras
+            1870  2026-12-23T09:59  updates.yml
+             890  2026-12-22T22:39  config.yml.bak-2026-12-22-style
+             890  2026-12-22T22:39  config.yml
+[08:59:35] > mv info Spawn1
+    mv info Spawn1
+    [09:59:33 INFO]: ---- World Info: Spawn1 ----
+    [09:59:33 INFO]: World Key: minecraft:spawn1
+    [09:59:33 INFO]: World Name: Spawn1
+    [09:59:33 INFO]: World Alias: empty
+    [09:59:33 INFO]: World UID: 8d05dd17-2b05-4be1-8f32-8f3a6c7ece7f
+    [09:59:33 INFO]: Game Mode: SURVIVAL
+    [09:59:33 INFO]: Difficulty: HARD
+    [09:59:33 INFO]: Spawn Location: X: -174 Y: -51 Z: 423 P: -0.6 Y: 90.9
+    [09:59:33 INFO]: Respawn World: empty
+    [09:59:33 INFO]: Bed Respawn: true
+    [09:59:33 INFO]: Anchor Respawn: true
+    [09:59:33 INFO]: Seed: 8212742871426307548
+    [09:59:33 INFO]: Environment: NORMAL
+    [09:59:33 INFO]: World Type: FLAT
+    [09:59:33 INFO]: Biome: empty
+    [09:59:33 INFO]: Generator: empty
+    [09:59:33 INFO]: Generator Settings: empty
+    [09:59:33 INFO]: Generate Structures: true
+    [09:59:33 INFO]: Auto Load: true
+    [09:59:33 INFO]: Keep Spawn In Memory: false
+    [09:59:33 INFO]: Entry Fee: FREE!
+    [09:59:33 INFO]: World Scale: 1.0
+    [09:59:33 INFO]: Weather Enabled: true
+    [09:59:33 INFO]: Allow Flight: false
+    [09:59:33 INFO]: Grant Advancements: true
+    [09:59:33 INFO]: Auto Heal: true
+    [09:59:33 INFO]: Hunger Depletes: true
+    [09:59:33 INFO]: PVP Enabled: true
+    [09:59:33 INFO]: Portal Form: ALL
+    [09:59:33 INFO]: Player Limit: -1
+    [09:59:33 INFO]: World Blacklist: empty
+[08:59:36] > minecraft:execute in minecraft:spawn1 run weather query
+    minecraft:execute in minecraft:spawn1 run weather query
+    [09:59:35 INFO]: Incorrect argument for command
+    ...n weather query<--[HERE]
+[08:59:38] > minecraft:execute in minecraft:spawn1 run gamerule advance_weather
+    minecraft:execute in minecraft:spawn1 run gamerule advance_weather
+    [09:59:37 INFO]: Gamerule advance_weather is currently set to: false
+[08:59:39] read /logs/latest.log (3164 chars, grep ^(?!.*\[/)(?!.*logged in).*(ERROR|Exception|Done \(|Could not load|PackHost\]|backend|ChickenSMP(Dungeons|Events|Extras|Nick|GuiClean|KillEffects)\]))
+-----8<-----
+[09:58:59] [Server thread/INFO]: [ChickenSMPPackHost] Loading server plugin ChickenSMPPackHost v1.3.0
+[09:58:59] [Server thread/INFO]: [ChickenSMPNick] Loading server plugin ChickenSMPNick v1.2.3
+[09:58:59] [Server thread/INFO]: [ChickenSMPGuiClean] Loading server plugin ChickenSMPGuiClean v1.2.0
+[09:58:59] [Server thread/INFO]: [ChickenSMPEvents] Loading server plugin ChickenSMPEvents v1.15.0
+[09:58:59] [Server thread/INFO]: [ChickenSMPExtras] Loading server plugin ChickenSMPExtras v1.8.0
+[09:58:59] [Server thread/INFO]: [ChickenSMPDungeons] Loading server plugin ChickenSMPDungeons v1.8.0
+[09:59:00] [Server thread/INFO]: [ChickenSMPKillEffects] Loading server plugin ChickenSMPKillEffects v5.0.0
+[09:59:04] [Server thread/INFO]: [grim-datastore] [grim-datastore] storage initialized: 1 backend(s), 7 route(s) installed
+[09:59:07] [Server thread/INFO]: [ChickenSMPPackHost] Enabling ChickenSMPPackHost v1.3.0
+[09:59:07] [Server thread/INFO]: [ChickenSMPPackHost] Loaded pack.zip: 5417 KB, SHA1 1e179bdeaa0883ac13e2dd438e27f3131f8f957e
+[09:59:07] [Server thread/INFO]: [ChickenSMPPackHost] Serving the resource pack on http://node2.penguhost.com:4309/pack.zip
+[09:59:08] [Server thread/INFO]: [ChickenSMPNick] Enabling ChickenSMPNick v1.2.3
+[09:59:08] [Server thread/INFO]: [ChickenSMPNick] PlaceholderAPI: %chickennick_name% registered.
+[09:59:08] [Server thread/INFO]: [ChickenSMPNick] ChickenSMPNick ready (5 saved).
+[09:59:08] [Server thread/INFO]: [ChickenSMPGuiClean] Enabling ChickenSMPGuiClean v1.2.0
+[09:59:08] [Server thread/INFO]: [ChickenSMPGuiClean] GuiClean ready (enabled=true, icons=true).
+[09:59:08] [Server thread/INFO]: [ChickenSMPEvents] Enabling ChickenSMPEvents v1.15.0
+[09:59:08] [Server thread/INFO]: [ChickenSMPEvents] ChickenSMPEvents ready (3 pending restore(s)).
+[09:59:08] [Server thread/INFO]: [ChickenSMPExtras] Enabling ChickenSMPExtras v1.8.0
+[09:59:08] [Server thread/INFO]: [ChickenSMPExtras] Voice mute active (ChickenSMPAC mutes also mute voice chat).
+[09:59:08] [Server thread/INFO]: [ChickenSMPExtras] ChickenSMPExtras ready (/support, /staffhelp, key claim, Chicken Token).
+[09:59:09] [Server thread/INFO]: [ChickenSMPDungeons] Enabling ChickenSMPDungeons v1.8.0
+[09:59:10] [Server thread/INFO]: [ChickenSMPDungeons] Placed 2243 hall edits.
+[09:59:10] [Server thread/INFO]: [ChickenSMPDungeons] ChickenSMPDungeons ready: 3 dungeons, 6 slots each (1414 ms).
+[09:59:10] [Server thread/INFO]: [ChickenSMPKillEffects] Enabling ChickenSMPKillEffects v5.0.0
+[09:59:10] [Server thread/INFO]: [ChickenSMPKillEffects] ChickenSMPKillEffects 5.0.0 | 52 effects | 0 crates | economy: EconomyCore
+[09:59:10] [ForkJoinPool.commonPool-worker-1/INFO]: [ChickenSMPApp] Connected to the ChickenSMP app backend.
+[09:59:14] [Server thread/INFO]: [Geyser-Spigot] Done (3.502s)! Run /geyser help for help!
+[09:59:15] [Server thread/INFO]: [ChickenSMPEvents] Preparing a spare world for the next PvP event: chickensmp_event_smxzwiii6
+[09:59:15] [Server thread/INFO]: Done (29.417s)! For help, type "help"
+[09:59:30] [Server thread/INFO]: [ChickenSMPEvents] Spare world chickensmp_event_smxzwiii6 ready (380 chunks in 10 s, arena at 390 48).
+-----8<-----
