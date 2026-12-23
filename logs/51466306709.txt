@@ -1,0 +1,18 @@
+run 51466306709 – check dungeons version after nightly restart
+
+[23:44:53] server state: running, ram 3.2 GB, disk 64.5 GB
+[23:44:55] > version ChickenSMPDungeons
+    version ChickenSMPDungeons
+    [00:44:53 INFO]: ChickenSMPDungeons version 1.10.0
+    Instanced cave dungeons with parties, mob waves, loot and bosses.
+    Author: ChickenSMP
+[23:45:20] not seen within 25s: 1.10.0
+[23:45:20] ls /plugins/PlaceholderAPI/expansions
+           13805  2026-09-29T22:48  Expansion-statistic.jar
+           20218  2026-10-26T18:29  Expansion-server.jar
+           22463  2026-09-29T22:48  Expansion-player.jar
+           18961  2026-09-29T22:59  Expansion-luckperms.jar
+            4332  2026-12-21T15:44  ChickenStatsExpansion-1.1.0.jar
+            6001  2026-12-23T19:18  ChickenRelicEnchantExpansion.jar
+            4111  2026-12-21T15:45  ChickenPeakExpansion.jar
+            8217  2026-12-23T15:03  ChickenFishSellExpansion.jar
