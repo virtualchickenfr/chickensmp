@@ -1,0 +1,35 @@
+run 51336740976 – balance check
+
+[12:52:10] server state: running, ram 2.6 GB, disk 64.4 GB
+[12:52:11] wrote stocks-plugin/src/main/resources/config.yml -> /plugins/ChickenSMPStocks/config.yml (2023 chars)
+[12:52:13] > stocks reload
+    stocks reload
+    [13:52:11 INFO]: STOCKS » Config reloaded.
+[12:52:15] > moneymanager
+    moneymanager
+    [13:52:13 INFO]: Usage: /moneymanager <add|set|remove> <player> <amount>
+[12:52:17] > balance Fuzed_d
+    balance Fuzed_d
+    [13:52:15 INFO]: Unknown or incomplete command. See below for error
+    balance Fuzed_d<--[HERE]
+[12:52:18] > balance CarbonCPVP
+    balance CarbonCPVP
+    [13:52:17 INFO]: Unknown or incomplete command. See below for error
+    balance CarbonCPVP<--[HERE]
+[12:52:20] > balance VerySteve
+    balance VerySteve
+    [13:52:19 INFO]: Unknown or incomplete command. See below for error
+    balance VerySteve<--[HERE]
+[12:52:22] > bal Z4QO
+    bal Z4QO
+    [13:52:21 INFO]: Unknown or incomplete command. See below for error
+    bal Z4QO<--[HERE]
+[12:52:24] > baltop
+    baltop
+[12:52:28] not seen within 4s: ~never~
+[12:52:29] read /plugins/ChickenSMPStocks/config.yml (35 chars, grep   [xyz]:)
+-----8<-----
+  x: -171.54
+  y: -51.0
+  z: 434.21
+-----8<-----
