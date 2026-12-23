@@ -1,0 +1,91 @@
+run 51337051209 – which anticheat
+
+[12:53:38] server state: running, ram 2.6 GB, disk 64.4 GB
+[12:53:40] > version ChickenSMPShield
+    version ChickenSMPShield
+    [13:53:39 INFO]: ChickenSMPShield version 1.1.0
+    Stops connection floods, bots and broken clients before they reach the game.
+    Author: ChickenSMP
+[12:53:42] > version ChickenSMPAntiXray
+    version ChickenSMPAntiXray
+    [13:53:40 INFO]: ChickenSMPAntiXray version 1.0.0
+    Kicks players with SeedCracker and finds X-ray by mods and digging pattern.
+    Author: ChickenSMP
+[12:53:44] > version ChickenSMPInput
+    version ChickenSMPInput
+    [13:53:42 INFO]: ChickenSMPInput version 1.0.0
+    Shows a clean text box instead of the wooden sign when a menu asks for text.
+[12:53:46] > version ChickenSMPWebAdmin
+    version ChickenSMPWebAdmin
+    [13:53:44 INFO]: ChickenSMPWebAdmin version 1.0.0
+    Admin panel as a website (online players, inventories, ender chests, money, shards, kick).
+    [13:53:44 INFO]: CarbonCPVP issued server command: /spawn
+[12:53:47] > version RayGuard
+    version RayGuard
+    [13:53:46 INFO]: RayGuard version 1.4.6
+    Author: Shycraft
+    Contributors: Shy
+    [13:53:46 INFO]: [ChickenSMPBoards] Click area for 'playtime' at Spawn1 -169.5 -49.8 441.6 (4.6 x 4.0)
+    [13:53:46 INFO]: [ChickenSMPBoards] Click area for 'shards' at Spawn1 -163.5 -51.8 405.5 (4.6 x 4.0)
+    [13:53:46 INFO]: [ChickenSMPBoards] Click area for 'balance' at Spawn1 -179.4 -51.8 415.5 (4.6 x 4.0)
+[12:53:49] > version AntiFlood
+    version AntiFlood
+    [13:53:47 INFO]: AntiFlood version 1.0.0
+    Stops flood machines and water/lava lag machines.
+    Author: ChickenSMP
+[12:53:51] > version ChickenSMPLagGuard
+    version ChickenSMPLagGuard
+    [13:53:49 INFO]: ChickenSMPLagGuard version 1.0.0
+    Stops players from building lag machines (works together with ChickenSMPAntiLag)
+    Author: ChickenSMP
+[12:53:51] ls /plugins/ChickenSMPShield
+            2158  2026-12-23T13:50  trusted.txt
+              64  2026-12-22T14:33  shield.log
+            1503  2026-12-22T14:31  messages.yml
+            2146  2026-12-22T14:31  config.yml
+[12:53:51] ls /plugins/ChickenSMPInput
+             806  2026-12-22T20:20  config.yml
+[12:53:52] ls /plugins/ChickenSMPAntiXray
+            1335  2026-12-22T18:24  messages.yml
+            1519  2026-12-22T18:24  config.yml
+[12:53:52] read /plugins/ChickenSMPShield/config.yml (1340 chars, grep ^[a-z#]|^  [a-z-]+:)
+-----8<-----
+# ChickenSMPShield: protection against connection floods and bots.
+# It works before the game does anything for a connection, so blocked ones cost almost nothing.
+# It cannot stop an attack that fills the whole internet line of the host. Only the host can.
+# Bedrock players come in through Geyser and are not checked here.
+# Private addresses (a gateway of the host) are never limited or blocked.
+# Reload with /shield reload
+# Emergency switch: true turns the protection off without removing the plugin.
+lockdown: false
+# Limits for one IP address (IPv6: one /64 network, that is one household).
+address:
+  max-open: 8
+  max-logins: 6
+  burst: 20
+  per-second: 1.0
+# Logins that are not finished yet, for all addresses together.
+max-pending-logins: 500
+# How long a connection may take.
+timeouts:
+  first-packet-seconds: 6
+  server-list-seconds: 15
+  login-seconds: 35
+# An address gets strikes for bad behaviour. At this number it is blocked for a while.
+block:
+  strikes: 10
+  strike-decay-seconds: 10
+  seconds: [60, 600, 3600, 21600]
+# Addresses of players who stayed online for more than 5 minutes.
+trusted:
+  days: 30
+  factor: 3
+# Attack mode: only trusted addresses and a few new ones per second get in.
+attack:
+  connections-per-second: 30
+  after-seconds: 3
+  quiet-seconds: 60
+  new-players-per-second: 5
+alerts:
+  blocks: true
+-----8<-----
