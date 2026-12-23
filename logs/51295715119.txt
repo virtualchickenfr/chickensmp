@@ -1,0 +1,35 @@
+run 51295715119 – schedule
+
+[09:16:30] server state: running, ram 2.7 GB, disk 64.4 GB
+[09:16:30] api POST /schedules
+{"object":"server_schedule","attributes":{"id":97,"name":"Maintenance off 23.12. 15:00","cron":{"day_of_week":"*","day_of_month":"23","month":"12","hour":"15","minute":"0"},"is_active":true,"is_processing":false,"only_when_online":true,"last_run_at":null,"next_run_at":"2026-12-23T15:00:00+01:00","created_at":"2026-12-23T10:16:30+01:00","updated_at":"2026-12-23T10:16:30+01:00","relationships":{"tasks":{"object":"list","data":[]}}}}
+[09:16:32] > maintenance status
+    maintenance status
+    [10:16:31 INFO]: [Maintenance] Maintenance mode is currently enabled.
+[09:16:32] read /plugins/Maintenance/config.yml (1761 chars, grep ^maintenance-enabled|endtimer|timer)
+-----8<-----
+maintenance-enabled: true
+  # If set to true and an endtimer is currently running, a message from this pool will be chosen
+  # instead of the ones above, so you can have different messages for when an endtimer is running/not running.
+  enable-timer-specific-messages: true
+  # If running an endtimer, the time left can be displayed by including '%TIMER%' in a ping message.
+  timer-messages:
+    - '            <bold><gradient:#3E8EDB:#A7ECFB:#3E8EDB>ᴄʜɪᴄᴋᴇɴꜱᴍᴘ</gradient></bold> <#8C9BA5>¦ <#FC3030>⚠ <white>ᴍᴀɪɴᴛᴇɴᴀɴᴄᴇ<br>              <#FCE300>⌚ <white>ʙᴀᴄᴋ ɪɴ <#8C9BA5>¦ <#FCE300>%TIMER%'
+  # If set to true and an endtimer is currently running, the timer message will be used instead of the normal one.
+  enable-timer-specific-message: true
+  timer-messages:
+    default: <yellow>⌚ %TIMER%
+  # If set to true and an endtimer is currently running, the timer message will be used instead of the normal one.
+  enable-timer-specific-message: true
+  timer-messages:
+    default: '<aqua><bold>ᴄʜɪᴄᴋᴇɴꜱᴍᴘ</bold><br><gray>ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ<br><br><dark_gray>¦ <red>⚠ <white>Under maintenance<br><dark_gray>¦ <yellow>⌚ <white>Back in: <yellow>%TIMER%'
+# If enabled and the server is restarted while running an endtimer, the timer will be continued after the restart.
+# If the timer ends while the server is offline, maintenance will be disabled as soon as the server starts again.
+continue-endtimer-after-restart:
+  # This value is set everytime an endtimer is started, cancelled or ended.
+# If using the timer command: In what intervalls before enabling/disabling maintenance there will be a broadcast.
+timer-broadcast-for-seconds:
+  # Possible values: maintenance_status, starttimer_started, endtimer_started, blocked_join
+  - starttimer_started
+  - endtimer_started
+-----8<-----

@@ -1,70 +1,35 @@
-run 51294532668 – winter live
+run 51295715119 – schedule
 
-[09:10:22] server state: running, ram 2.5 GB, disk 64.4 GB
-[09:10:22] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (1982 chars)
-[09:10:23] players: [10:10:23 INFO]: There are 0 of a max of 500 players online: 
-[09:10:24] restart sent
-[09:10:57] seen: [10:10:57 INFO]: [Geyser-Spigot] Done (3.784s)! Run /geyser help for help!
-[09:10:59] > winter on
-    winter on
-    [10:10:58 INFO]: [Geyser-Spigot] [mcxboxbroadcast] [Primary Session] Successfully authenticated as chickensmpp (2535460896743868) with 2/1000 friends
-    [10:10:58 INFO]: [Geyser-Spigot] [mcxboxbroadcast] [Primary Session] Creating Xbox LIVE session...
-    [10:10:58 INFO]: Loading 0 persistent chunks for world 'minecraft:chickensmp_event_smxzwxkmx'...
-    [10:10:58 INFO]: Preparing spawn area: 100%
-    [10:10:58 INFO]: Prepared spawn area in 881 ms
-    [10:10:58 INFO]: [WorldGuard] Default configuration file written: config_world.yml
-    [10:10:58 INFO]: [WorldGuard] Default configuration file written: blacklist.txt
-    [10:10:58 INFO]: [WorldGuard] (chickensmp_event_smxzwxkmx) TNT ignition is PERMITTED.
-    [10:10:58 INFO]: [WorldGuard] (chickensmp_event_smxzwxkmx) Lighters are PERMITTED.
-    [10:10:58 INFO]: [WorldGuard] (chickensmp_event_smxzwxkmx) Lava fire is PERMITTED.
-    [10:10:58 INFO]: [WorldGuard] (chickensmp_event_smxzwxkmx) Fire spread is UNRESTRICTED.
-    [10:10:58 INFO]: [WorldGuard] Loaded configuration for world 'chickensmp_event_smxzwxkmx'
-    [10:10:58 INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world chickensmp_event_smxzwxkmx
-    [10:10:58 INFO]: [ChickenSMPEvents] Preparing a spare world for the next PvP event: chickensmp_event_smxzwxkmx
-    [10:10:58 WARN]: [ViaVersion] There is a newer plugin version available: 5.13.2, you're on: 5.13.0
-    [10:10:58 INFO]: Done (30.769s)! For help, type "help"
-    [10:10:58 INFO]: [Vault] Checking for Updates ... 
-    [10:10:58 INFO]: [voicechat] Loading plugins
-    [10:10:58 INFO]: [voicechat] Loaded 1 plugin(s)
-    [10:10:58 INFO]: [voicechat] Initializing plugins
-    [10:10:58 INFO]: [voicechat] Initialized 1 plugin(s)
-    [10:10:58 INFO]: [voicechat] Registering events for 'chickensmp_extras'
-    [10:10:58 WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
-    [10:10:58 INFO]: [voicechat] Using the Minecraft servers port as voice chat port
-    [10:10:58 INFO]: [voicechat] Voice chat server started at port 4049
-    [10:10:58 INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
-    [10:10:58 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenpeak [1.0.0]
-    [10:10:58 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenstats [1.1.0]
-    [10:10:58 INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
-    [10:10:58 INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
-    [10:10:58 INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
-    [10:10:58 INFO]: 6 placeholder hook(s) registered!
-    [10:10:58 INFO]: [Vault] No new version available
-    [10:10:58 INFO]: New GrimAC version found! Version 2.3.75-71a1e59 is available to be downloaded here: https://modrinth.com/plugin/grimac
-    [10:10:58 WARN]: *** You are running an outdated version of Minecraft, which is 6 release(s) and 1 build(s) behind!
-    [10:10:58 WARN]: *** Please update to the latest stable version on https://papermc.io/downloads/paper ***
-[09:11:04] seen: [10:11:03 INFO]: WINTER » Snow is on, 249770 changes.
-[09:11:06] > winter status
-    winter status
-    [10:11:05 INFO]: WINTER » Snow is on.
-[09:11:08] > minecraft:list
-    minecraft:list
-    [10:11:06 INFO]: There are 0 of a max of 500 players online: 
-[09:11:10] > mspt
-    mspt
-    [10:11:08 INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
-    [10:11:08 INFO]: ◴ 3.6/0.7/97.6, 10.2/0.7/959.3, 10.2/0.7/959.3
-[09:11:10] ls /plugins/ChickenSMPWinter
-         7871350  2026-12-23T10:11  undo.txt
-             205  2026-12-23T10:10  config.yml
-[09:11:11] log /logs/latest.log (2628 chars, grep Winter|ERROR|Exception)
+[09:16:30] server state: running, ram 2.7 GB, disk 64.4 GB
+[09:16:30] api POST /schedules
+{"object":"server_schedule","attributes":{"id":97,"name":"Maintenance off 23.12. 15:00","cron":{"day_of_week":"*","day_of_month":"23","month":"12","hour":"15","minute":"0"},"is_active":true,"is_processing":false,"only_when_online":true,"last_run_at":null,"next_run_at":"2026-12-23T15:00:00+01:00","created_at":"2026-12-23T10:16:30+01:00","updated_at":"2026-12-23T10:16:30+01:00","relationships":{"tasks":{"object":"list","data":[]}}}}
+[09:16:32] > maintenance status
+    maintenance status
+    [10:16:31 INFO]: [Maintenance] Maintenance mode is currently enabled.
+[09:16:32] read /plugins/Maintenance/config.yml (1761 chars, grep ^maintenance-enabled|endtimer|timer)
 -----8<-----
-[10:10:28] [Paper Plugin Remapper Thread - 1/INFO]: [PluginRemapper] Remapping plugin 'plugins/ChickenSMPWinter.jar'...
-[10:10:29] [Paper Plugin Remapper Thread - 1/INFO]: [PluginRemapper] Done remapping plugin 'plugins/ChickenSMPWinter.jar' in 171ms.
- - AntiFlood (1.0.0), AttributeSwapFixer (1.0), Auction (1.0.22), AuraOwner (1.0.0), AxiomPaper (6.0.1+1.21.11), ChickenQuests (1.0.0), ChickenSMPAC (2.1.2), ChickenSMPAC-plus (1.10.0), ChickenSMPAdmin (1.0.0), ChickenSMPAntiLag (1.0.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPAutoFish (1.0.0), ChickenSMPBoards (1.25.2), ChickenSMPBorderFix (1.1.0), ChickenSMPChickenRun (1.0.0), ChickenSMPCodes (1.0.0), ChickenSMPDaily (1.2.0), ChickenSMPDungeons (1.8.0), ChickenSMPEnderchest (1.0.0), ChickenSMPEvents (1.15.0), ChickenSMPExtras (1.8.0), ChickenSMPFarms (1.0.0), ChickenSMPGuiClean (1.2.0), ChickenSMPInput (1.0.0), ChickenSMPJoinAlert (1.0.0), ChickenSMPKeyAll (1.2.2), ChickenSMPKillEffects (5.0.0), ChickenSMPLagGuard (1.0.0), ChickenSMPLogo (1.0.1), ChickenSMPMiniGames (1.0.0), ChickenSMPMoneyBat (1.0.1), ChickenSMPNick (1.2.3), ChickenSMPNpcFX (1.4.0), ChickenSMPPackHost (1.3.0), ChickenSMPPayHistory (1.0.0), ChickenSMPReferral (1.0.0), ChickenSMPRestart (1.0.0), ChickenSMPShield (1.1.0), ChickenSMPSign (1.3.0), ChickenSMPSpawn (1.0.0), ChickenSMPStocks (2.7.0), ChickenSMPTotemPop (1.0.0), ChickenSMPTpAll (1.0.0), ChickenSMPWebAdmin (1.0.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.0.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.1), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LowestPrefix (1.1.0), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), RtpLock (1.0.1), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
-[10:10:42] [Server thread/INFO]: [ChickenSMPWinter] Loading server plugin ChickenSMPWinter v1.0.0
-[10:10:51] [Server thread/INFO]: [ChickenSMPWinter] Enabling ChickenSMPWinter v1.0.0
-[10:11:03] [Server thread/INFO]: WINTER » Snow is on, 249770 changes.
-[10:11:03] [Server thread/INFO]: [ChickenSMPWinter] Snow is on, 249770 changes.
-[10:11:05] [Server thread/INFO]: WINTER » Snow is on.
+maintenance-enabled: true
+  # If set to true and an endtimer is currently running, a message from this pool will be chosen
+  # instead of the ones above, so you can have different messages for when an endtimer is running/not running.
+  enable-timer-specific-messages: true
+  # If running an endtimer, the time left can be displayed by including '%TIMER%' in a ping message.
+  timer-messages:
+    - '            <bold><gradient:#3E8EDB:#A7ECFB:#3E8EDB>ᴄʜɪᴄᴋᴇɴꜱᴍᴘ</gradient></bold> <#8C9BA5>¦ <#FC3030>⚠ <white>ᴍᴀɪɴᴛᴇɴᴀɴᴄᴇ<br>              <#FCE300>⌚ <white>ʙᴀᴄᴋ ɪɴ <#8C9BA5>¦ <#FCE300>%TIMER%'
+  # If set to true and an endtimer is currently running, the timer message will be used instead of the normal one.
+  enable-timer-specific-message: true
+  timer-messages:
+    default: <yellow>⌚ %TIMER%
+  # If set to true and an endtimer is currently running, the timer message will be used instead of the normal one.
+  enable-timer-specific-message: true
+  timer-messages:
+    default: '<aqua><bold>ᴄʜɪᴄᴋᴇɴꜱᴍᴘ</bold><br><gray>ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ<br><br><dark_gray>¦ <red>⚠ <white>Under maintenance<br><dark_gray>¦ <yellow>⌚ <white>Back in: <yellow>%TIMER%'
+# If enabled and the server is restarted while running an endtimer, the timer will be continued after the restart.
+# If the timer ends while the server is offline, maintenance will be disabled as soon as the server starts again.
+continue-endtimer-after-restart:
+  # This value is set everytime an endtimer is started, cancelled or ended.
+# If using the timer command: In what intervalls before enabling/disabling maintenance there will be a broadcast.
+timer-broadcast-for-seconds:
+  # Possible values: maintenance_status, starttimer_started, endtimer_started, blocked_join
+  - starttimer_started
+  - endtimer_started
 -----8<-----
