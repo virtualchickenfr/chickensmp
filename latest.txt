@@ -1,7 +1,5 @@
-run 51411914781 – join screen text
+run 51413188948 – Dungeons 1.10.0 jar
 
-[18:53:20] server state: running, ram 6.0 GB, disk 64.5 GB
-[18:53:21] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (3642 chars)
-[18:53:23] > updates reload
-    updates reload
-    [19:53:21 INFO]: UPDATES » Loaded 1 updates.
+[18:59:52] server state: running, ram 5.9 GB, disk 64.5 GB
+[18:59:54] sha1 /plugins/ChickenSMPDungeons.jar 307ef06a7503490f32c099870eb39dc8534011c1 1807923
+[18:59:54] ERROR PUT /files/rename -> 422 {"errors":[{"code":"ValidationException","status":"422","detail":"The root field is required.","meta":{"source_field":"root","rule":"required"}}]}
