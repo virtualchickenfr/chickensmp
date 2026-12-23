@@ -1,0 +1,4 @@
+run 51411126355 – party size unlimited
+
+[18:49:24] server state: running, ram 5.9 GB, disk 64.5 GB
+[18:49:25] ERROR GET /files/contents?file=undefined -> 500 {"errors":[{"code":"DaemonConnectionException","status":"500","detail":"There was an error while communicating with the machine running this server. This error has been logged, please try again. (code: 500) (request_id: 3ccb3abf-29b8-4272-952c-8cf00ece6e58)"}]}
