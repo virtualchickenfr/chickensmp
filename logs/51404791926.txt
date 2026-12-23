@@ -1,0 +1,56 @@
+run 51404791926 – relics stronger
+
+[18:18:14] server state: running, ram 5.9 GB, disk 64.5 GB
+[18:18:14] backup /plugins/ChickenSMPDungeons/config.yml -> /plugins/ChickenSMPDungeons/config.yml.bak-2026-12-23f
+[18:18:15] replace /plugins/ChickenSMPDungeons/config.yml: ^  ability-damage: 1\.5\s*$ ->   ability-damage: 3.45
+[18:18:15] replace /plugins/ChickenSMPDungeons/config.yml: ^  weapon-damage: 1\.5\s*$ ->   weapon-damage: 3.45
+[18:18:16] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/561585f99ca07a8a012381abac0269f65c1aa150/ChickenRelicEnchantExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenRelicEnchantExpansion.jar
+[18:18:16] sha1 /plugins/PlaceholderAPI/expansions/ChickenRelicEnchantExpansion.jar ce656d0f47ce1c4590a7fcc594fda9eac9f9369a 6001
+[18:18:18] > papi reload
+    papi reload
+    [19:18:17 INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+    [19:18:17 INFO]: [PlaceholderAPI] Fetching available expansion information...
+    [19:18:17 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenfishsell [1.0.0]
+    [19:18:17 INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+    [19:18:17 WARN]: [PlaceholderAPI] Failed to load external expansion chickenpeak. Identifier is already in use.
+    [19:18:17 WARN]: [PlaceholderAPI] Cannot load expansion chickenpeak due to an unknown issue.
+    [19:18:17 WARN]: [PlaceholderAPI] Failed to load external expansion chickenstats. Identifier is already in use.
+    [19:18:17 WARN]: [PlaceholderAPI] Cannot load expansion chickenstats due to an unknown issue.
+    [19:18:17 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player ItzTotemHere, which is not a valid number.
+    [19:18:17 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player DrCheese6293, which is not a valid number.
+    [19:18:17 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Leogaus123, which is not a valid number.
+    [19:18:17 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player IchBinVerity, which is not a valid number.
+    [19:18:17 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Graskopf64, which is not a valid number.
+    [19:18:17 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Medium10, which is not a valid number.
+    [19:18:17 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Gurkibroky17, which is not a valid number.
+    [19:18:17 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player KinqV1, which is not a valid number.
+    [19:18:17 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player 2acceike, which is not a valid number.
+    [19:18:17 INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
+    [19:18:17 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player _EMK4_, which is not a valid number.
+    [19:18:17 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Fuzed_d, which is not a valid number.
+    [19:18:17 INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+    [19:18:17 INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
+    [19:18:17 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenrelicenchant [1.0.0]
+    [19:18:17 INFO]: 6 placeholder hook(s) registered!
+[18:18:20] > dungeon admin reload
+    dungeon admin reload
+    [19:18:18 INFO]: DUNGEONS » Config reloaded (max-slots needs a restart).
+    [19:18:18 INFO]: DrCheese6293 issued server command: /sell
+[18:18:20] renamed /plugins/ChickenSMPDungeons.jar -> ChickenSMPDungeons.jar.bak-2026-12-23f
+[18:18:21] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/561585f99ca07a8a012381abac0269f65c1aa150/ChickenSMPDungeons.jar -> /plugins/ChickenSMPDungeons.jar
+[18:18:23] sha1 /plugins/ChickenSMPDungeons.jar 307ef06a7503490f32c099870eb39dc8534011c1 1807923
+[18:18:23] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2026-12-23f
+[18:18:24] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (3446 chars)
+[18:18:25] > updates reload
+    updates reload
+    [19:18:24 INFO]: UPDATES » Loaded 1 updates.
+    [19:18:25 INFO]: Named entity WitherSkeleton['✦ ELITE Pit Guard'/399599, uuid='503cbc73-561a-437e-8e8b-65e33218068e', l='ServerLevel[chickensmp_dungeons]', x=79.86, y=52.00, z=306.54, cpos=[4, 19], tl=2344, v=true] died: ✦ ELITE Pit Guard was slain by Fuzed_d
+    [19:18:25 INFO]: Leogaus123 issued server command: /shop
+[18:18:27] > papi parse --null %chickenrelicenchant_done%
+    papi parse --null %chickenrelicenchant_done%
+    [19:18:26 INFO]: 4
+[18:18:29] > dungeon admin status
+    dungeon admin status
+    [19:18:27 INFO]: DUNGEONS » Screens: on (0 players with the GUI pack, sha c8cc6c49)
+    [19:18:27 INFO]: DUNGEONS » Dungeons: 3 ┃ runs: 1 ┃ world: chickensmp_dungeons
+    [19:18:27 INFO]:   #9 hollow_depths nightmare slot 0 RUNNING 12:48 mobs 4/190 gate false [Fuzed_d(2), KinqV1(2), 2acceike(2), Medium10(3)]
