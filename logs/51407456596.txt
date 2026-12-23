@@ -1,0 +1,26 @@
+run 51407456596 – weapons weaker, cooldowns shorter
+
+[18:31:16] server state: running, ram 5.9 GB, disk 64.5 GB
+[18:31:18] > list
+    list
+    [19:31:16 INFO]: There are 10 of a max of 500 players online: Graskopf64, Gurkibroky17, _EMK4_, Medium10, DrCheese6293, Leogaus123, Fuzed_d, 2acceike, Flo29082011, KinqV1
+    [19:31:16 INFO]: Gurkibroky17 issued server command: /ec
+    [19:31:16 INFO]: _EMK4_ issued server command: /shop
+[18:31:18] backup /plugins/ChickenSMPDungeons/config.yml -> /plugins/ChickenSMPDungeons/config.yml.bak-2026-12-23g
+[18:31:19] replace /plugins/ChickenSMPDungeons/config.yml: ^  weapon-damage: 3\.45\s*$ ->   weapon-damage: 1.04
+[18:31:19] replace /plugins/ChickenSMPDungeons/config.yml: (    emberreaper:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )12 -> $19
+[18:31:20] replace /plugins/ChickenSMPDungeons/config.yml: (    wardenbreaker:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )14 -> $111
+[18:31:20] replace /plugins/ChickenSMPDungeons/config.yml: (    cinder_fang:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )8 -> $16
+[18:31:21] replace /plugins/ChickenSMPDungeons/config.yml: (    winterpiercer:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )12 -> $19
+[18:31:21] replace /plugins/ChickenSMPDungeons/config.yml: (    icebreaker:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )12 -> $19
+[18:31:22] replace /plugins/ChickenSMPDungeons/config.yml: (    blizzard_staff:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )8 -> $16
+[18:31:22] replace /plugins/ChickenSMPDungeons/config.yml: (    voidreaper:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )14 -> $111
+[18:31:23] replace /plugins/ChickenSMPDungeons/config.yml: (    riftblade:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )10 -> $18
+[18:31:23] replace /plugins/ChickenSMPDungeons/config.yml: (    singularity:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )20 -> $116
+[18:31:23] replace /plugins/ChickenSMPDungeons/config.yml: (    voidstring:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )16 -> $112
+[18:31:24] replace /plugins/ChickenSMPDungeons/config.yml: (    trinity:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )7 -> $16
+[18:31:26] > dungeon admin reload
+    dungeon admin reload
+    [19:31:24 INFO]: DUNGEONS » Config reloaded (max-slots needs a restart).
+    [19:31:24 INFO]: Gurkibroky17 issued server command: /sell
+    [19:31:25 INFO]: Flo29082011 issued server command: /fish

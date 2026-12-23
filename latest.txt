@@ -1,20 +1,26 @@
-run 51404953155 – verify
+run 51407456596 – weapons weaker, cooldowns shorter
 
-[18:19:29] server state: running, ram 5.9 GB, disk 64.5 GB
-[18:19:31] > papi parse --null %chickenpeak_count%
-    [19:19:29 INFO]: Named entity Spider['Cave Spider'/403203, uuid='e54843d2-68bf-49cb-9d53-f92e80a06e3e', l='ServerLevel[chickensmp_dungeons]', x=20.49, y=63.00, z=450.92, cpos=[1, 28], tl=651, v=true] died: Cave Spider was slain by Medium10
-    papi parse --null %chickenpeak_count%
-    [19:19:29 INFO]: 23
-    [19:19:30 INFO]: Named entity Skeleton['Cave Archer'/404043, uuid='cbeeffa9-2376-46a3-aec7-a0eb51ac9772', l='ServerLevel[chickensmp_dungeons]', x=25.30, y=62.00, z=467.04, cpos=[1, 29], tl=197, v=true] died: Cave Archer was slain by Fuzed_d
-[18:19:33] > papi parse --null %chickenrelicenchant_done%
-    papi parse --null %chickenrelicenchant_done%
-    [19:19:31 INFO]: 4
-[18:19:34] > papi parse Fuzed_d %chickenstats_kd%
-    papi parse Fuzed_d %chickenstats_kd%
-    [19:19:33 INFO]: 0.38
-    [19:19:34 INFO]: Named entity Skeleton['Cave Archer'/404045, uuid='dfb600cf-aa01-4c38-9d13-98584e873795', l='ServerLevel[chickensmp_dungeons]', x=35.70, y=63.00, z=461.30, cpos=[2, 28], tl=265, v=true] died: Cave Archer was slain by 2acceike
-    [19:19:34 INFO]: DrCheese6293 issued server command: /home
-[18:19:36] > data get entity Fuzed_d SelectedItem
-    data get entity Fuzed_d SelectedItem
-    [19:19:35 INFO]: Fuzed_d has the following entity data: {id: "minecraft:bamboo", count: 1, components: {"minecraft:tooltip_display": {hidden_components: ["minecraft:enchantments"]}, "minecraft:enchantments": {"minecraft:sweeping_edge": 255, "minecraft:fire_aspect": 255, "minecraft:sharpness": 255, "minecraft:wind_burst": 255, "minecraft:knockback": 255}, "minecraft:damage": 0}}
-    [19:19:35 INFO]: Named entity Spider['Cave Spider'/404037, uuid='7a7d90bd-c539-4a97-aa1a-ae457beb5465', l='ServerLevel[chickensmp_dungeons]', x=35.41, y=63.31, z=462.86, cpos=[2, 28], tl=296, v=true] died: Cave Spider was slain by Fuzed_d
+[18:31:16] server state: running, ram 5.9 GB, disk 64.5 GB
+[18:31:18] > list
+    list
+    [19:31:16 INFO]: There are 10 of a max of 500 players online: Graskopf64, Gurkibroky17, _EMK4_, Medium10, DrCheese6293, Leogaus123, Fuzed_d, 2acceike, Flo29082011, KinqV1
+    [19:31:16 INFO]: Gurkibroky17 issued server command: /ec
+    [19:31:16 INFO]: _EMK4_ issued server command: /shop
+[18:31:18] backup /plugins/ChickenSMPDungeons/config.yml -> /plugins/ChickenSMPDungeons/config.yml.bak-2026-12-23g
+[18:31:19] replace /plugins/ChickenSMPDungeons/config.yml: ^  weapon-damage: 3\.45\s*$ ->   weapon-damage: 1.04
+[18:31:19] replace /plugins/ChickenSMPDungeons/config.yml: (    emberreaper:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )12 -> $19
+[18:31:20] replace /plugins/ChickenSMPDungeons/config.yml: (    wardenbreaker:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )14 -> $111
+[18:31:20] replace /plugins/ChickenSMPDungeons/config.yml: (    cinder_fang:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )8 -> $16
+[18:31:21] replace /plugins/ChickenSMPDungeons/config.yml: (    winterpiercer:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )12 -> $19
+[18:31:21] replace /plugins/ChickenSMPDungeons/config.yml: (    icebreaker:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )12 -> $19
+[18:31:22] replace /plugins/ChickenSMPDungeons/config.yml: (    blizzard_staff:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )8 -> $16
+[18:31:22] replace /plugins/ChickenSMPDungeons/config.yml: (    voidreaper:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )14 -> $111
+[18:31:23] replace /plugins/ChickenSMPDungeons/config.yml: (    riftblade:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )10 -> $18
+[18:31:23] replace /plugins/ChickenSMPDungeons/config.yml: (    singularity:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )20 -> $116
+[18:31:23] replace /plugins/ChickenSMPDungeons/config.yml: (    voidstring:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )16 -> $112
+[18:31:24] replace /plugins/ChickenSMPDungeons/config.yml: (    trinity:\r?\n(?:      weight: \d+\r?\n)?      cooldown: )7 -> $16
+[18:31:26] > dungeon admin reload
+    dungeon admin reload
+    [19:31:24 INFO]: DUNGEONS » Config reloaded (max-slots needs a restart).
+    [19:31:24 INFO]: Gurkibroky17 issued server command: /sell
+    [19:31:25 INFO]: Flo29082011 issued server command: /fish
