@@ -1,13 +1,13 @@
-run 51351315572 – server open check
+run 51351489137 – players back?
 
-[14:05:26] server state: running, ram 3.5 GB, disk 64.4 GB
-[14:05:28] > minecraft:list
+[14:06:17] status chickensmp.net: online false, ip 167.233.141.33:4049, version -, players -, motd 
+[14:06:19] server state: running, ram 3.5 GB, disk 64.4 GB
+[14:06:21] > minecraft:list
     minecraft:list
-    [15:05:26 INFO]: There are 0 of a max of 500 players online: 
-[14:05:29] > maintenance status
-    maintenance status
-    [15:05:28 INFO]: [Maintenance] Maintenance mode is currently disabled.
-[14:05:31] > mspt
-    mspt
-    [15:05:29 INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
-    [15:05:29 INFO]: ◴ 0.6/0.4/2.8, 0.5/0.4/2.8, 0.5/0.4/3.9
+    [15:06:20 INFO]: There are 0 of a max of 500 players online: 
+[14:06:41] not seen within 20s: ~never~
+[14:06:43] > minecraft:list
+    minecraft:list
+    [15:06:42 INFO]: There are 0 of a max of 500 players online: 
+    [15:06:42 INFO]: [ChickenSMPAuth] Premium account verified: LukiTheWall (eb7baefe-50ec-4c08-977b-224cd1063945)
+    [15:06:42 INFO]: UUID of player LukiTheWall is eb7baefe-50ec-4c08-977b-224cd1063945

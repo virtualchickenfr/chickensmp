@@ -1,0 +1,13 @@
+run 51351489137 – players back?
+
+[14:06:17] status chickensmp.net: online false, ip 167.233.141.33:4049, version -, players -, motd 
+[14:06:19] server state: running, ram 3.5 GB, disk 64.4 GB
+[14:06:21] > minecraft:list
+    minecraft:list
+    [15:06:20 INFO]: There are 0 of a max of 500 players online: 
+[14:06:41] not seen within 20s: ~never~
+[14:06:43] > minecraft:list
+    minecraft:list
+    [15:06:42 INFO]: There are 0 of a max of 500 players online: 
+    [15:06:42 INFO]: [ChickenSMPAuth] Premium account verified: LukiTheWall (eb7baefe-50ec-4c08-977b-224cd1063945)
+    [15:06:42 INFO]: UUID of player LukiTheWall is eb7baefe-50ec-4c08-977b-224cd1063945
