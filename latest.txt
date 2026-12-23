@@ -1,20 +1,29 @@
-run 51295823202 – schedules
+run 51295953519 – maintenance timer
 
-[09:17:04] server state: running, ram 2.7 GB, disk 64.4 GB
-[09:17:05] api GET /schedules
-{"object":"list","data":[{"object":"server_schedule","attributes":{"id":97,"name":"Maintenance off 23.12. 15:00","cron":{"day_of_week":"*","day_of_month":"23","month":"12","hour":"15","minute":"0"},"is_active":true,"is_processing":false,"only_when_online":true,"last_run_at":null,"next_run_at":"2026-12-23T15:00:00+01:00","created_at":"2026-12-23T10:16:30+01:00","updated_at":"2026-12-23T10:16:30+01:00","relationships":{"tasks":{"object":"list","data":[]}}}}]}
-[09:17:07] > maintenance help
-    maintenance help
-    [10:17:05 INFO]: 
-    [10:17:05 INFO]: ========[ MaintenancePaper | 1/3 ]========
-    [10:17:05 INFO]: /maintenance help [page] (Shows this beautiful help window)
-    [10:17:05 INFO]: /maintenance reload (Reloads the config file, whitelist file and the server-icon)
-    [10:17:05 INFO]: /maintenance <on/off> [mode] (Enables/disables maintenance mode with an optional display mode when enabling)
-    [10:17:05 INFO]: /maintenance status (Shows the current maintenance status and any running timers)
-    [10:17:05 INFO]: /maintenance starttimer <enable in> (After the given time, e.g. 1h5m, maintenance mode will be enabled)
-    [10:17:05 INFO]: /maintenance endtimer <disable in> (After the given time, e.g. 1h5m, maintenance mode will be disabled)
-    [10:17:05 INFO]: /maintenance scheduletimer <enable in> <maintenance duration> (After the given time, e.g. 1h5m, maintenance mode will be enabled)
-    [10:17:05 INFO]: /maintenance aborttimer (If running, the current timer will be aborted)
-    [10:17:05 INFO]: Use /maintenance help 2 to get to the next help window.
-    [10:17:05 INFO]: ========[ MaintenancePaper | 1/3 ]========
-    [10:17:05 INFO]: 
+[09:17:46] server state: running, ram 2.7 GB, disk 64.4 GB
+[09:17:48] > maintenance endtimer 4h42m8s
+    maintenance endtimer 4h42m8s
+    [10:17:46 INFO]: [Maintenance] Started timer: Maintenance mode will be deactivated in 4 hours 42 minutes 8 seconds.
+[09:17:50] > maintenance status
+    maintenance status
+    [10:17:48 INFO]: [Maintenance] Maintenance mode is currently enabled and will be disabled in 4 hours 42 minutes 6 seconds.
+[09:17:50] api DELETE /schedules/97
+
+[09:17:50] api GET /schedules
+{"object":"list","data":[]}
+[09:17:50] read /plugins/Maintenance/config.yml (480 chars, grep after-restart|enabled: |end:|current-value|value)
+-----8<-----
+maintenance-enabled: true
+# Value for the %REASON% placeholder in maintenance messages.
+  enabled: true
+  enabled: true
+  enabled: true
+continue-endtimer-after-restart:
+  enabled: false
+  # This value is set everytime an endtimer is started, cancelled or ended.
+  # Do not manually change this value.
+  end: 0
+  enabled: false
+  # Possible values: maintenance_status, starttimer_started, endtimer_started, blocked_join
+# Used for autoupdating the config, do not change this value.
+-----8<-----

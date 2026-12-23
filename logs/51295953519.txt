@@ -1,0 +1,29 @@
+run 51295953519 – maintenance timer
+
+[09:17:46] server state: running, ram 2.7 GB, disk 64.4 GB
+[09:17:48] > maintenance endtimer 4h42m8s
+    maintenance endtimer 4h42m8s
+    [10:17:46 INFO]: [Maintenance] Started timer: Maintenance mode will be deactivated in 4 hours 42 minutes 8 seconds.
+[09:17:50] > maintenance status
+    maintenance status
+    [10:17:48 INFO]: [Maintenance] Maintenance mode is currently enabled and will be disabled in 4 hours 42 minutes 6 seconds.
+[09:17:50] api DELETE /schedules/97
+
+[09:17:50] api GET /schedules
+{"object":"list","data":[]}
+[09:17:50] read /plugins/Maintenance/config.yml (480 chars, grep after-restart|enabled: |end:|current-value|value)
+-----8<-----
+maintenance-enabled: true
+# Value for the %REASON% placeholder in maintenance messages.
+  enabled: true
+  enabled: true
+  enabled: true
+continue-endtimer-after-restart:
+  enabled: false
+  # This value is set everytime an endtimer is started, cancelled or ended.
+  # Do not manually change this value.
+  end: 0
+  enabled: false
+  # Possible values: maintenance_status, starttimer_started, endtimer_started, blocked_join
+# Used for autoupdating the config, do not change this value.
+-----8<-----
