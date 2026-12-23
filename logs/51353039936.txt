@@ -1,0 +1,11 @@
+run 51353039936 – players
+
+[14:13:40] server state: running, ram 3.6 GB, disk 64.4 GB
+[14:13:42] > minecraft:list
+    minecraft:list
+    [15:13:41 INFO]: There are 5 of a max of 500 players online: Graskopf64, ySnqwy, KinqV1, CarbonCPVP, xdenis20
+[14:13:44] > mspt
+    [15:13:42 INFO]: PLUS ✦ KinqV1: CarbonCPVP hat es gesehn
+    mspt
+    [15:13:42 INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
+    [15:13:42 INFO]: ◴ 3.9/2.5/14.7, 4.1/2.4/14.7, 3.6/1.4/24.8

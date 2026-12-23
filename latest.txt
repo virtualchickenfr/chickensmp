@@ -1,14 +1,11 @@
-run 51352636500 – players stable?
+run 51353039936 – players
 
-[14:11:45] server state: running, ram 3.6 GB, disk 64.4 GB
-[14:11:47] > minecraft:list
+[14:13:40] server state: running, ram 3.6 GB, disk 64.4 GB
+[14:13:42] > minecraft:list
     minecraft:list
-    [15:11:45 INFO]: There are 3 of a max of 500 players online: Graskopf64, ySnqwy, KinqV1
-    [15:11:47 INFO]: KinqV1 issued server command: /tp ySnqwy
-[14:11:49] > mspt
+    [15:13:41 INFO]: There are 5 of a max of 500 players online: Graskopf64, ySnqwy, KinqV1, CarbonCPVP, xdenis20
+[14:13:44] > mspt
+    [15:13:42 INFO]: PLUS ✦ KinqV1: CarbonCPVP hat es gesehn
     mspt
-    [15:11:47 INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
-    [15:11:47 INFO]: ◴ 2.5/1.3/17.3, 2.5/1.3/17.3, 2.4/1.1/22.0
-[14:11:50] > papi parse --null %chickenfishsell_sold%
-    papi parse --null %chickenfishsell_sold%
-    [15:11:49 INFO]: 0
+    [15:13:42 INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
+    [15:13:42 INFO]: ◴ 3.9/2.5/14.7, 4.1/2.4/14.7, 3.6/1.4/24.8
