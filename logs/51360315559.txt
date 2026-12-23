@@ -1,0 +1,45 @@
+run 51360315559 – app plugin
+
+[14:48:16] server state: running, ram 4.5 GB, disk 64.4 GB
+[14:48:17] log /logs/latest.log (6081 chars, grep ChickenSMPApp)
+-----8<-----
+ - AntiFlood (1.0.0), AttributeSwapFixer (1.0), Auction (1.0.22), AuraOwner (1.0.0), AxiomPaper (6.0.1+1.21.11), ChickenQuests (1.0.0), ChickenSMPAC (2.1.2), ChickenSMPAC-plus (1.10.0), ChickenSMPAdmin (1.0.0), ChickenSMPAntiLag (1.0.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPAutoFish (1.0.0), ChickenSMPBoards (1.25.2), ChickenSMPBorderFix (1.1.0), ChickenSMPChickenRun (1.0.0), ChickenSMPCodes (1.0.0), ChickenSMPDaily (1.2.0), ChickenSMPDuels (1.0.0), ChickenSMPDungeons (1.8.1), ChickenSMPEnderchest (1.0.0), ChickenSMPEvents (1.15.0), ChickenSMPExtras (1.8.0), ChickenSMPFarms (1.0.0), ChickenSMPGuiClean (1.2.0), ChickenSMPInput (1.0.0), ChickenSMPJoinAlert (1.0.0), ChickenSMPKeyAll (1.2.2), ChickenSMPKillEffects (5.0.0), ChickenSMPLagGuard (1.0.0), ChickenSMPLogo (1.0.1), ChickenSMPMiniGames (1.0.0), ChickenSMPMoneyBat (1.0.1), ChickenSMPNick (1.2.3), ChickenSMPNpcFX (1.4.0), ChickenSMPPackHost (1.3.0), ChickenSMPPayHistory (1.0.0), ChickenSMPReferral (1.0.0), ChickenSMPRestart (1.0.0), ChickenSMPShield (1.1.0), ChickenSMPSign (1.3.0), ChickenSMPSpawn (1.0.0), ChickenSMPStocks (4.0.0), ChickenSMPTotemPop (1.0.0), ChickenSMPTpAll (1.0.0), ChickenSMPWebAdmin (1.0.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.0.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.1), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LowestPrefix (1.1.0), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), RtpLock (1.0.1), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
+[15:18:36] [Server thread/INFO]: [ChickenSMPApp] Loading server plugin ChickenSMPApp v1.3.0
+[15:18:48] [Server thread/INFO]: [ChickenSMPApp] Enabling ChickenSMPApp v1.3.0
+[15:18:48] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:18:48] [ForkJoinPool.commonPool-worker-1/INFO]: [ChickenSMPApp] Could not connect to the app backend: HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:19:23] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:19:55] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:19:56] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:19:58] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:19:59] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:20:01] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:20:02] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:20:04] [ChickenSMPApp-OfflineSync/INFO]: [ChickenSMPApp] Synced 282 offline players in 10s (longest main thread step 0 ms)
+[15:20:04] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:20:04] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:22:43] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:24:23] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:25:13] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:25:57] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:26:45] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:29:23] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:30:27] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:32:45] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:34:03] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:34:23] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:39:01] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:39:23] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:40:01] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:40:32] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:40:56] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:44:23] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:45:48] [ForkJoinPool.commonPool-worker-3/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+-----8<-----
+[14:48:19] > minecraft:list
+    minecraft:list
+    [15:48:17 INFO]: There are 6 of a max of 500 players online: Medium10, 2acceike, Leogaus123, KinqV1, _EMK4_, CarbonCPVP
+[14:48:21] > mspt
+    mspt
+    [15:48:19 INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
+    [15:48:19 INFO]: ◴ 5.4/3.4/10.6, 5.4/3.4/15.9, 6.1/2.9/36.2
