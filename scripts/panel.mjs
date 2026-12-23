@@ -136,11 +136,17 @@ const enc = (p) => encodeURIComponent(p);
 const ops = JSON.parse(process.env.OPS || '[]');
 let failed = false;
 try {
+  // {"status": "host:port"} = is the game server online (public status API, works without the panel)
+  for (const op of ops.filter((o) => o.status)) {
+    try { const j = await (await fetch('https://api.mcsrvstat.us/3/' + op.status, { signal: AbortSignal.timeout(20000), headers: { 'User-Agent': 'chickensmp-panel' } })).json(); log(`status ${op.status}: online ${j.online}, ip ${j.ip}:${j.port}, version ${j.version || '-'}, players ${j.players ? j.players.online : '-'}, motd ${(j.motd?.clean || []).join(' | ')}`); } catch (x) { log(`status ${op.status}: ${x.message}`); }
+  }
+  if (ops.every((o) => o.status)) throw new Error('done (status only)');
   if (!KEY) throw new Error('Secret PANEL_KEY is missing');
   await connect();
   const st = JSON.parse(await api('/resources')).attributes;
   log(`server state: ${st.current_state}, ram ${(st.resources.memory_bytes / 1e9).toFixed(1)} GB, disk ${(st.resources.disk_bytes / 1e9).toFixed(1)} GB`);
   for (const op of ops) {
+    if (op.status) continue;
     if (op.cmd) await cmd(op.cmd);
     else if (op.cmds) for (const c of op.cmds) await cmd(c);
     else if (op.wait) { const mark = console_.length; await sleep(op.wait * 1000); log(`waited ${op.wait}s`); for (const l of console_.slice(mark)) out.push('    ' + l); }
