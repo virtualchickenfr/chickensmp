@@ -7,35 +7,64 @@ export const STATUS_API = 'https://api.mcsrvstat.us/3/chickensmp.net';
 export const STATUS_API_BACKUP = 'https://api.mcstatus.io/v2/status/java/chickensmp.net';
 export const TIKTOK = 'https://www.tiktok.com/@chickensmpnet';
 export const YOUTUBE = 'https://www.youtube.com/channel/UCK05N8LXaqojGe14Kd0dBmw';
-// Home page news, newest first.
+// Home page news, newest first: date, title, points.
 export const NEWS = [
-  { date: '2026-12-15', img: 'openbeta', en: ['Open Beta is live', 'ChickenSMP is open for everyone. Join, play and tell us what you think on Discord.'], de: ['Die Open Beta ist live', 'ChickenSMP ist für alle offen. Komm rein, spiel und sag uns auf Discord, was du denkst.'] },
-  { date: '2026-12-15', img: 'voidrift', en: ['New dungeon: The Void Rift', 'An End-themed cave dungeon with a new boss, The Void Herald.'], de: ['Neuer Dungeon: The Void Rift', 'Ein Höhlen-Dungeon im End-Stil mit einem neuen Boss, dem Void Herald.'] },
+  { date: '2026-12-23', en: ['Duels, 51 kill effects and one share', ['Fight 1v1 in five closed arenas with your own items: /duel', 'All kill effects are new and have their own 3D models: /ke', 'One share for the whole server, worth $1,000 per player online: /stocks', 'Custom fish can be sold in /sell, and farm crops pay a lot more', 'Snow at spawn and our own music in the dungeon lobby']],
+    de: ['Duelle, 51 Kill-Effekte und eine Aktie', ['Kämpfe 1v1 in fünf geschlossenen Arenen mit deinen eigenen Items: /duel', 'Alle Kill-Effekte sind neu und haben eigene 3D-Modelle: /ke', 'Eine Aktie für den ganzen Server, 1.000 $ pro Spieler online: /stocks', 'Custom-Fische gehen jetzt in /sell, und Farm-Crops bringen viel mehr', 'Schnee am Spawn und eigene Musik in der Dungeon-Lobby']] },
+  { date: '2026-12-22', en: ['13 relics and a new event island', ['Every dungeon boss drops a chest that can hold a relic weapon', 'The event lobby is a floating island of its own', 'Bedrock is back, on port 4177']],
+    de: ['13 Relikte und eine neue Event-Insel', ['Jeder Dungeon-Boss lässt eine Truhe fallen, in der eine Relikt-Waffe stecken kann', 'Die Event-Lobby ist jetzt eine eigene schwebende Insel', 'Bedrock ist zurück, auf Port 4177']] },
+  { date: '2026-12-15', en: ['Third dungeon: The Void Rift', ['An End-themed cave with a new boss, the Void Herald']],
+    de: ['Dritter Dungeon: The Void Rift', ['Eine Höhle im End-Stil mit einem neuen Boss, dem Void Herald']] },
 ];
 export const WEBSITE = 'https://store.chickensmp.net';
 
+// Navy = the plate behind our logo, yellow = the one main action of a page, blue = links and Java.
 export const C = {
-  bg: '#0a0a0b',
-  surface: '#131316',
-  surface2: '#1b1b1f',
-  border: '#232328',
-  text: '#f4f4f6',
-  muted: '#8e8e98',
-  soft: '#c4c4cc',
-  sunset: '#ffb86b',
+  bg: '#0c1633',
+  deep: '#080f25',
+  surface: '#132046',
+  surface2: '#1b2c5c',
+  border: '#2a3c70',
+  text: '#f4f7ff',
+  muted: '#94a4cd',
+  soft: '#c6d1ef',
+  sunset: '#ff9a4a',
   blue: '#00a4fc',
-  sky: '#4dc0ff',
+  sky: '#62c6ff',
   gold: '#f7c936',
   yellow: '#fce300',
-  green: '#2fd35b',
-  purple: '#a855f7',
+  green: '#43e06b',
+  purple: '#b26bff',
   pink: '#ff7ac6',
-  red: '#ff5a6a',
+  red: '#ff6474',
   discord: '#5865f2',
   orange: '#ff8c32',
 };
 
 const EN = {
+  // home
+  homeH: 'Survival with something to fight for', hLead: 'ChickenSMP is a free Minecraft server for Java and Bedrock. Win duels, clear boss dungeons and trade on a market that moves with the player count.',
+  rowSub: 'Java and Bedrock, version 1.21 or newer', copyIpBtn: 'Copy IP', plOnline: 'players online', rowHint: 'Copy the server address',
+  gTitle: 'Where to start', gIntro: 'Type the command in the chat once you are on the server.', cmdCopied: 'Command copied',
+  gDuel: 'Duels', gDuelT: 'Fight 1v1 with your own items in a huge arena with a real landscape inside. Nobody gets out, and the winner takes everything.',
+  gDun: 'Boss dungeons', gDunT: 'Three caves for up to four players. The boss at the end drops a chest, and with some luck one of 13 relic weapons.',
+  gKe: 'Kill effects', gKeT: '51 effects that play when you win a fight, from a rubber duck to a supernova.',
+  gEv: 'Events', gEvT: 'Team fights, spleef, parkour, murder mystery and more. Your own items stay safe.',
+  gSt: 'The ChickenSMP share', gStT: 'It costs $1,000 for every player online. Buy when it is quiet, sell when it is full.',
+  moreTitle: 'Also on the server',
+  mRtp: 'Teleport to a random spot in the world', mSell: 'Sell crops, ores and fish', mAh: 'Trade items with other players', mOrders: 'Tell players what you want to buy', mFish: 'Catch 100 different custom fish', mQuests: 'Finish quests for rewards', mTeam: 'Found a team with your friends', mKit: 'Grab your free starter kit', mDaily: 'Pick up a reward every day',
+  bTitle: 'Top players', bIntro: 'Straight from the server, updated every few minutes.', bAll: 'Show the top 10', bLess: 'Show less', bFirst: 'First place', bJoined: '{n} players have joined so far.',
+  nTitle: "What's new", nMore: 'All updates on Discord',
+  rTitle: 'Ranks', rIntro: 'Pay once and keep it. Every rank includes the perks of the ranks below it.', rCompare: 'Compare all perks',
+  dcTitle: 'Talk to us on Discord', dcText: 'Find people to play with, get help from the team and hear about events first.', dcCount: '{m} members, {o} online right now',
+  endTitle: 'See you at spawn', endText: 'Add the address in Multiplayer and join. No mods, no launcher.', guideBtn: 'Step by step guide',
+  fPlay: 'Play', fHelp: 'Help', fFollow: 'Follow us',
+  // join
+  jJava: 'PC and Mac', jBed: 'Phone, tablet and console', faqTitle: 'Questions', q1: 'Does it cost anything?', a1: 'No. You only need Minecraft. Ranks and keys in the store are optional.',
+  q2: 'Can Java and Bedrock play together?', a2: 'Yes. Everyone is on the same server and in the same world.', q3: 'Do I need mods?', a3: 'No. The server offers a resource pack when you join. Accept it, so menus and weapons look the way they should.', q4: 'What do I do first?', a4: 'Type /help. It opens a menu with everything there is to do.',
+  // store table
+  cPerk: 'Perk', cPrefix: 'Prefix in chat and tab', cHomes: 'Homes', cKit: 'Rank kit', cFx: 'Kill effects', cFxC: 'Common', cFxU: '+ Uncommon', cFxR: '+ Rare', cFxA: '+ Epic, Legendary', cTags: 'Chat tags', cSign: 'Item signatures per day', cHost: 'Events you can host per month', cRtp: 'No random teleport cooldown', cShards: 'Shards everywhere', cCraft: '/craft, /anvil, /smithing and more', cEc: 'Ender chest anywhere', cGlow: '/glow', cUtil: 'Every utility command', cAll: 'All', cUnlimited: 'Unlimited', yes: 'Included', no: 'Not included',
+  buyRank: 'Buy {n}', keyOne: 'One key', keyFive: 'Pack of 5', keyName: 'Key', buyShort: 'Buy', showPerks: 'Show all perks', hidePerks: 'Show less',
   heroTag: 'The survival SMP for Minecraft: Java & Bedrock Edition', playNow: 'PLAY NOW', onlineN: '{n} Online', ipHint: 'IP copied! Add it in Multiplayer.',
   featTitle: 'Choose your adventure', featIntro: 'Everything you can do on ChickenSMP', cmdLabel: 'COMMAND',
   fSurvival: 'Survival', fSurvivalD: 'Random teleport into a huge world', fDungeons: 'Dungeons', fDungeonsD: 'Three cave dungeons with bosses',
@@ -64,7 +93,7 @@ const EN = {
   otaTitle: 'Updating…', otaText: 'Getting the newest version of the app. One moment.',
   onlineList: 'Online now', back: 'Back', yourRank: 'Your rank', rankPlayer: 'Player', prefix: 'Prefix', rankUpsell: 'Get a rank to stand out and unlock perks like more homes and /craft.', seeRanks: 'See ranks',
   badges: 'Badges', statsTitle: 'Stats', bd_first: 'First steps', bd_regular: 'Regular', bd_veteran: 'Veteran', bd_legend: 'Legend', bd_fighter: 'Fighter', bd_hunter: 'Mob hunter', bd_walker: 'Wanderer', bd_jumper: 'Bunny', bd_survivor: 'Untouchable', bd_supporter: 'Supporter',
-  tkCard: 'Open a ticket', tkCardSub: 'Help, reports, purchases – straight to the team', tkMyTickets: 'My tickets / new ticket',
+  tkCard: 'Open a ticket', tkCardSub: 'Help, reports and purchases, straight to the team.', tkMyTickets: 'My tickets / new ticket',
   tkTitle: 'Ticket', tkIntro: 'Your ticket goes straight to the team on Discord. We answer there.', tkLoginFirst: 'Log in with your Minecraft account first (Profile tab).', tkToProfile: 'Go to profile',
   tkCategory: 'Category', tkCat_support: 'Help', tkCat_bug: 'Bug', tkCat_report: 'Report', tkCat_purchase: 'Purchase', tkCat_appeal: 'Appeal', tkCat_other: 'Other',
   tkTarget: 'Player to report', tkSubject: 'Subject', tkSubjectPh: 'Short summary', tkMessage: 'Message', tkMessagePh: 'Describe what happened, where and when…',
@@ -116,7 +145,7 @@ const EN = {
   rulesNote: "Staff can act against behavior that harms the community, even if it isn't listed. Punishments range from a warning to a permanent ban. Appeals via ticket on Discord.",
   teamTitle: 'Team', website: 'Website', disclaimer: 'Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.',
   pHero: 'A great start to support ChickenSMP.', pElite: 'More perks and a stronger look.', pTitan: 'Serious perks for serious players.', pPrestige: 'The best rank on ChickenSMP. Everything included.',
-  pBoost: 'Boost our Discord and get all Hero perks.', pMedia: 'For creators with 500+ YouTube subscribers, 1,000+ TikTok or 100+ Twitch followers.', pKey: 'One key for the matching crate at spawn.',
+  pBoost: 'Boost our Discord and get all Titan perks for as long as you boost.', pMedia: 'For creators with 500+ YouTube subscribers, 1,000+ TikTok or 100+ Twitch followers.', pKey: 'One key for the matching crate at spawn.',
   hPrefix: 'HERO ✦ prefix', hHomes: '4 homes', hRtp: 'No RTP cooldown', hShards: 'Shards everywhere', hKit: 'Hero kit every 24h', hSign: '2 /sign per day', hFx: 'All common kill effects', hEv: 'Host 1 event per month',
   eAll: 'All Hero perks', ePrefix: 'TITAN ❖ prefix', eHomes: '6 homes', eCraft: '/craft /anvil /smithing & more', eTags: '3 chat tags', eKit: 'Titan kit every 24h', eSign: '4 /sign per day', eFx: 'All uncommon kill effects', eEv: 'Host 2 events per month',
   tAll: 'All Hero & Titan perks', tPrefix: 'MYTHIC ✺ prefix', tHomes: '8 homes', tGlow: '/glow', tEc: 'Ender chest anywhere', tTags: '4 more chat tags', tKit: 'Mythic kit every 24h', tSign: '6 /sign per day', tFx: 'All rare kill effects', tEv: 'Host 3 events per month',
@@ -139,6 +168,26 @@ const EN = {
 };
 
 const DE = {
+  homeH: 'Survival, für das sich Kämpfen lohnt', hLead: 'ChickenSMP ist ein kostenloser Minecraft-Server für Java und Bedrock. Gewinne Duelle, besiege Dungeon-Bosse und handle auf einem Markt, der mit der Spielerzahl steigt und fällt.',
+  rowSub: 'Java und Bedrock, Version 1.21 oder neuer', copyIpBtn: 'IP kopieren', plOnline: 'Spieler online', rowHint: 'Serveradresse kopieren',
+  gTitle: 'Hier fängst du an', gIntro: 'Gib den Befehl im Chat ein, sobald du auf dem Server bist.', cmdCopied: 'Befehl kopiert',
+  gDuel: 'Duelle', gDuelT: 'Kämpfe 1v1 mit deinen eigenen Items in einer riesigen Arena mit echter Landschaft. Niemand kommt raus, und der Gewinner bekommt alles.',
+  gDun: 'Boss-Dungeons', gDunT: 'Drei Höhlen für bis zu vier Spieler. Der Boss am Ende lässt eine Truhe fallen, mit etwas Glück mit einer von 13 Relikt-Waffen.',
+  gKe: 'Kill-Effekte', gKeT: '51 Effekte, die laufen, wenn du einen Kampf gewinnst, von der Gummiente bis zur Supernova.',
+  gEv: 'Events', gEvT: 'Teamkämpfe, Spleef, Parkour, Murder Mystery und mehr. Deine eigenen Items bleiben sicher.',
+  gSt: 'Die ChickenSMP-Aktie', gStT: 'Sie kostet 1.000 $ pro Spieler online. Kauf, wenn wenig los ist, verkauf, wenn es voll ist.',
+  moreTitle: 'Auch auf dem Server',
+  mRtp: 'An einen zufälligen Ort teleportieren', mSell: 'Crops, Erze und Fische verkaufen', mAh: 'Items mit anderen Spielern handeln', mOrders: 'Sagen, was du kaufen willst', mFish: '100 verschiedene Custom-Fische fangen', mQuests: 'Quests für Belohnungen abschließen', mTeam: 'Mit Freunden ein Team gründen', mKit: 'Dein kostenloses Starter-Kit holen', mDaily: 'Jeden Tag eine Belohnung abholen',
+  bTitle: 'Beste Spieler', bIntro: 'Direkt vom Server, alle paar Minuten aktualisiert.', bAll: 'Top 10 anzeigen', bLess: 'Weniger anzeigen', bFirst: 'Platz 1', bJoined: '{n} Spieler waren bisher da.',
+  nTitle: 'Was ist neu', nMore: 'Alle Updates auf Discord',
+  rTitle: 'Ränge', rIntro: 'Einmal zahlen und behalten. Jeder Rang enthält die Vorteile der Ränge darunter.', rCompare: 'Alle Vorteile vergleichen',
+  dcTitle: 'Schreib mit uns auf Discord', dcText: 'Finde Mitspieler, hol dir Hilfe vom Team und erfahre zuerst von Events.', dcCount: '{m} Mitglieder, {o} gerade online',
+  endTitle: 'Wir sehen uns am Spawn', endText: 'Adresse unter Mehrspieler hinzufügen und joinen. Ohne Mods, ohne Launcher.', guideBtn: 'Anleitung Schritt für Schritt',
+  fPlay: 'Spielen', fHelp: 'Hilfe', fFollow: 'Folg uns',
+  jJava: 'PC und Mac', jBed: 'Handy, Tablet und Konsole', faqTitle: 'Fragen', q1: 'Kostet das etwas?', a1: 'Nein. Du brauchst nur Minecraft. Ränge und Keys im Shop sind freiwillig.',
+  q2: 'Können Java und Bedrock zusammen spielen?', a2: 'Ja. Alle sind auf demselben Server und in derselben Welt.', q3: 'Brauche ich Mods?', a3: 'Nein. Beim Joinen bietet der Server ein Texturenpaket an. Nimm es an, damit Menüs und Waffen richtig aussehen.', q4: 'Was mache ich zuerst?', a4: 'Gib /help ein. Es öffnet ein Menü mit allem, was es gibt.',
+  cPerk: 'Vorteil', cPrefix: 'Prefix in Chat und Tab', cHomes: 'Homes', cKit: 'Rang-Kit', cFx: 'Kill-Effekte', cFxC: 'Common', cFxU: '+ Uncommon', cFxR: '+ Rare', cFxA: '+ Epic, Legendary', cTags: 'Chat-Tags', cSign: 'Item-Signaturen pro Tag', cHost: 'Eigene Events pro Monat', cRtp: 'Kein Cooldown beim Zufalls-Teleport', cShards: 'Shards überall', cCraft: '/craft, /anvil, /smithing und mehr', cEc: 'Endertruhe überall', cGlow: '/glow', cUtil: 'Alle Utility-Befehle', cAll: 'Alle', cUnlimited: 'Unbegrenzt', yes: 'Enthalten', no: 'Nicht enthalten',
+  buyRank: '{n} kaufen', keyOne: 'Ein Key', keyFive: '5er-Pack', keyName: 'Key', buyShort: 'Kaufen', showPerks: 'Alle Vorteile', hidePerks: 'Weniger anzeigen',
   heroTag: 'Der Survival-SMP für Minecraft: Java & Bedrock Edition', playNow: 'JETZT SPIELEN', onlineN: '{n} online', ipHint: 'IP kopiert! Füg sie im Mehrspieler-Menü hinzu.',
   featTitle: 'Wähle dein Abenteuer', featIntro: 'Alles, was du auf ChickenSMP machen kannst', cmdLabel: 'BEFEHL',
   fSurvival: 'Survival', fSurvivalD: 'Zufälliger Teleport in eine riesige Welt', fDungeons: 'Dungeons', fDungeonsD: 'Drei Höhlen-Dungeons mit Bossen',
@@ -167,7 +216,7 @@ const DE = {
   otaTitle: 'Update läuft…', otaText: 'Die App holt sich die neueste Version. Einen Moment.',
   onlineList: 'Gerade online', back: 'Zurück', yourRank: 'Dein Rang', rankPlayer: 'Spieler', prefix: 'Prefix', rankUpsell: 'Hol dir einen Rang, um aufzufallen und Vorteile wie mehr Homes und /craft freizuschalten.', seeRanks: 'Ränge ansehen',
   badges: 'Abzeichen', statsTitle: 'Stats', bd_first: 'Erste Schritte', bd_regular: 'Stammgast', bd_veteran: 'Veteran', bd_legend: 'Legende', bd_fighter: 'Kämpfer', bd_hunter: 'Monsterjäger', bd_walker: 'Wanderer', bd_jumper: 'Springmaus', bd_survivor: 'Unbesiegt', bd_supporter: 'Unterstützer',
-  tkCard: 'Ticket erstellen', tkCardSub: 'Hilfe, Meldungen, Käufe – direkt ans Team', tkMyTickets: 'Meine Tickets / neues Ticket',
+  tkCard: 'Ticket erstellen', tkCardSub: 'Hilfe, Meldungen und Käufe, direkt ans Team.', tkMyTickets: 'Meine Tickets / neues Ticket',
   tkTitle: 'Ticket', tkIntro: 'Dein Ticket geht direkt an das Team auf Discord. Wir antworten dir dort.', tkLoginFirst: 'Melde dich zuerst mit deinem Minecraft-Account an (Tab Profil).', tkToProfile: 'Zum Profil',
   tkCategory: 'Kategorie', tkCat_support: 'Hilfe', tkCat_bug: 'Bug', tkCat_report: 'Melden', tkCat_purchase: 'Kauf', tkCat_appeal: 'Entbannung', tkCat_other: 'Sonstiges',
   tkTarget: 'Spieler, den du meldest', tkSubject: 'Betreff', tkSubjectPh: 'Kurze Zusammenfassung', tkMessage: 'Nachricht', tkMessagePh: 'Beschreib, was passiert ist, wo und wann…',
@@ -219,7 +268,7 @@ const DE = {
   rulesNote: 'Das Team kann auch bei nicht aufgeführtem Fehlverhalten eingreifen. Strafen reichen von Verwarnung bis Permabann. Einspruch per Ticket auf Discord.',
   teamTitle: 'Team', website: 'Website', disclaimer: 'Kein offizielles Minecraft-Produkt. Nicht von Mojang oder Microsoft genehmigt oder mit ihnen verbunden.',
   pHero: 'Ein guter Einstieg, um ChickenSMP zu unterstützen.', pElite: 'Mehr Vorteile und ein stärkerer Look.', pTitan: 'Starke Vorteile für echte Spieler.', pPrestige: 'Der beste Rang auf ChickenSMP. Alles inklusive.',
-  pBoost: 'Booste unseren Discord und erhalte alle Hero-Vorteile.', pMedia: 'Für Creator ab 500 YouTube-Abos, 1.000 TikTok- oder 100 Twitch-Followern.', pKey: 'Ein Key für die passende Crate am Spawn.',
+  pBoost: 'Booste unseren Discord und hol dir alle Titan-Vorteile, solange du boostest.', pMedia: 'Für Creator ab 500 YouTube-Abos, 1.000 TikTok- oder 100 Twitch-Followern.', pKey: 'Ein Key für die passende Crate am Spawn.',
   hPrefix: 'HERO ✦ Prefix', hHomes: '4 Homes', hRtp: 'Kein RTP-Cooldown', hShards: 'Shards überall', hKit: 'Hero-Kit alle 24h', hSign: '2× /sign pro Tag', hFx: 'Alle Common Kill Effects', hEv: '1 Event pro Monat hosten',
   eAll: 'Alle Hero-Vorteile', ePrefix: 'TITAN ❖ Prefix', eHomes: '6 Homes', eCraft: '/craft /anvil /smithing & mehr', eTags: '3 Chat-Tags', eKit: 'Titan-Kit alle 24h', eSign: '4× /sign pro Tag', eFx: 'Alle Uncommon Kill Effects', eEv: '2 Events pro Monat hosten',
   tAll: 'Alle Hero- & Titan-Vorteile', tPrefix: 'MYTHIC ✺ Prefix', tHomes: '8 Homes', tGlow: '/glow', tEc: 'Endertruhe überall', tTags: '4 weitere Chat-Tags', tKit: 'Mythic-Kit alle 24h', tSign: '6× /sign pro Tag', tFx: 'Alle Rare Kill Effects', tEv: '3 Events pro Monat hosten',
@@ -244,10 +293,27 @@ const DE = {
 export const STRINGS = { en: EN, de: DE };
 
 export const RANKS = [
-  { name: 'Hero', tag: '[HERO]', color: '#00a4fc', price: '€1.99', per: 'once', desc: 'pHero', perks: ['hPrefix', 'hHomes', 'hRtp', 'hShards', 'hKit', 'hSign', 'hFx', 'hEv'], art: 'crown' },
-  { name: 'Titan', tag: '[TITAN]', color: '#00fc00', price: '€3.99', per: 'once', desc: 'pElite', perks: ['eAll', 'ePrefix', 'eHomes', 'eCraft', 'eTags', 'eKit', 'eSign', 'eFx', 'eEv'], art: 'crown' },
-  { name: 'Mythic', tag: '[MYTHIC]', color: '#a303f9', price: '€5.99', per: 'once', desc: 'pTitan', popular: true, perks: ['tAll', 'tPrefix', 'tHomes', 'tGlow', 'tEc', 'tTags', 'tKit', 'tSign', 'tFx', 'tEv'], art: 'crown' },
-  { name: 'Immortal', tag: '[IMMORTAL]', color: '#f97603', price: '€9.99', per: 'once', desc: 'pPrestige', perks: ['xAll', 'xPrefix', 'xHomes', 'xTags', 'xUtil', 'xSign', 'xFx', 'xEv'], art: 'crown' },
+  { name: 'Hero', tag: '[HERO]', color: '#3db8ff', price: '€1.99', per: 'once', desc: 'pHero', perks: ['hPrefix', 'hHomes', 'hRtp', 'hShards', 'hKit', 'hSign', 'hFx', 'hEv'], art: 'crown' },
+  { name: 'Titan', tag: '[TITAN]', color: '#43e06b', price: '€3.99', per: 'once', desc: 'pElite', perks: ['eAll', 'ePrefix', 'eHomes', 'eCraft', 'eTags', 'eKit', 'eSign', 'eFx', 'eEv'], art: 'crown' },
+  { name: 'Mythic', tag: '[MYTHIC]', color: '#c27bff', price: '€5.99', per: 'once', desc: 'pTitan', popular: true, perks: ['tAll', 'tPrefix', 'tHomes', 'tGlow', 'tEc', 'tTags', 'tKit', 'tSign', 'tFx', 'tEv'], art: 'crown' },
+  { name: 'Immortal', tag: '[IMMORTAL]', color: '#ff9440', price: '€9.99', per: 'once', desc: 'pPrestige', perks: ['xAll', 'xPrefix', 'xHomes', 'xTags', 'xUtil', 'xSign', 'xFx', 'xEv'], art: 'crown' },
+];
+
+// Comparison table in the store: label key, then Hero, Titan, Mythic, Immortal (true = included, false = not, 'key' = text).
+export const COMPARE = [
+  ['cPrefix', 'HERO ✦', 'TITAN ❖', 'MYTHIC ✺', 'IMMORTAL ♛'],
+  ['cHomes', '4', '6', '8', '12'],
+  ['cKit', 'Hero', 'Titan', 'Mythic', 'Immortal'],
+  ['cFx', 'cFxC', 'cFxU', 'cFxR', 'cFxA'],
+  ['cTags', false, '3', '7', 'cAll'],
+  ['cSign', '2', '4', '6', 'cUnlimited'],
+  ['cHost', '1', '2', '3', '5'],
+  ['cRtp', true, true, true, true],
+  ['cShards', true, true, true, true],
+  ['cCraft', false, true, true, true],
+  ['cEc', false, false, true, true],
+  ['cGlow', false, false, true, true],
+  ['cUtil', false, false, false, true],
 ];
 
 export const KEYS = [
@@ -257,14 +323,14 @@ export const KEYS = [
 
 export const EXTRAS = [
   { name: 'Booster', tag: '[BOOSTER]', color: C.pink, price: 'free', desc: 'pBoost', perks: ['kAllElite', 'kBoostPrefix'], art: 'gem', claim: true },
-  { name: 'Media', tag: '[MEDIA]', color: C.red, price: 'free', desc: 'pMedia', perks: ['kMedYT', 'kMedTT', 'kMedTW', 'kMedIP', 'kMedAct', 'kAllPrestige', 'kMediaPrefix', 'kMediaReq'], art: 'star', claim: true },
+  { name: 'Media', tag: '[MEDIA]', color: C.red, price: 'free', desc: 'pMedia', perks: ['kAllElite', 'kMediaPrefix', 'kMedYT', 'kMedTT', 'kMedTW', 'kMedIP', 'kMedAct', 'kMediaReq'], art: 'star', claim: true },
 ];
 
 export const RULES = ['r1', 'r2', 'r3', 'r4', 'r5', 'r6', 'r7', 'r8'];
 
 export const TEAM = [
   { name: 'Fuzed_d', role: 'Owner', roleKey: null, text: 'm0', color: C.red },
-  { name: 'Carbon2834', role: 'Owner', roleKey: null, text: 'm0', color: C.red },
+  { name: 'CarbonCPVP', role: 'Owner', roleKey: null, text: 'm0', color: C.red },
   { name: 'ItzPinguTime', role: 'Admin', roleKey: null, text: 'm3', color: C.gold },
 ];
 

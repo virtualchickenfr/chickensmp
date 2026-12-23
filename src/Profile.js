@@ -9,7 +9,7 @@ export const API = 'https://store.chickensmp.net/api/app';
 const LOGIN_API = 'https://store.chickensmp.net/api/login';
 const TOKEN_KEY = 'csmp-token';
 
-const F = { r: 'Jakarta_400', m: 'Jakarta_500', b: 'Jakarta_700', x: 'Jakarta_800' };
+const F = { r: 'Rubik_400', m: 'Rubik_500', b: 'Rubik_700', x: 'Rubik_800' };
 
 function fmtHours(ticks) {
   const h = (ticks || 0) / 20 / 3600;
@@ -401,38 +401,38 @@ const st = StyleSheet.create({
   step: { flex: 1, color: C.soft, fontFamily: F.r, fontSize: 15 },
   otpWrap: { marginTop: 18, marginBottom: 10, height: 60, position: 'relative' },
   otpRow: { flexDirection: 'row', gap: 8, justifyContent: 'center', height: 60 },
-  otpBox: { width: 46, height: 60, borderRadius: 12, borderWidth: 1, borderColor: 'rgba(255,255,255,0.16)', backgroundColor: 'rgba(10,10,11,0.6)', alignItems: 'center', justifyContent: 'center' },
+  otpBox: { width: 46, height: 60, borderRadius: 8, borderWidth: 1, borderColor: 'rgba(255,255,255,0.16)', backgroundColor: 'rgba(8,15,37,0.6)', alignItems: 'center', justifyContent: 'center' },
   otpFilled: { borderColor: 'rgba(255,255,255,0.32)' },
   otpActive: { borderColor: C.blue, borderWidth: 2 },
   otpChar: { color: '#fff', fontFamily: F.x, fontSize: 26 },
   otpInput: { position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, opacity: 0.011, color: 'transparent', fontSize: 16 },
   input: {
-    marginTop: 18, marginBottom: 10, height: 60, borderRadius: 16, borderWidth: 1, borderColor: 'rgba(255,255,255,0.16)',
-    backgroundColor: 'rgba(10,10,11,0.6)', color: '#fff', fontFamily: F.x, fontSize: 26, letterSpacing: 4, textAlign: 'center',
+    marginTop: 18, marginBottom: 10, height: 60, borderRadius: 8, borderWidth: 1, borderColor: 'rgba(255,255,255,0.16)',
+    backgroundColor: 'rgba(8,15,37,0.6)', color: '#fff', fontFamily: F.x, fontSize: 26, letterSpacing: 4, textAlign: 'center',
   },
   err: { color: C.red, fontFamily: F.b, fontSize: 13, textAlign: 'center', marginBottom: 10 },
   hint: { color: C.muted, fontFamily: F.r, fontSize: 13, textAlign: 'center', marginTop: 12, lineHeight: 19 },
   body: { width: 120, height: 190, marginBottom: 8 },
   name: { color: '#fff', fontFamily: F.x, fontSize: 24 },
-  pill: { paddingHorizontal: 10, paddingVertical: 4, borderRadius: 999 },
+  pill: { paddingHorizontal: 10, paddingVertical: 4, borderRadius: 6 },
   pillText: { fontFamily: F.x, fontSize: 12, letterSpacing: 0.4 },
   since: { color: C.muted, fontFamily: F.m, fontSize: 12.5, marginTop: 10 },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginTop: 14 },
-  stat: { width: '31.4%', alignItems: 'center', paddingVertical: 14, paddingHorizontal: 6, borderRadius: 16 },
-  statIcon: { width: 34, height: 34, borderRadius: 10, alignItems: 'center', justifyContent: 'center', marginBottom: 6 },
+  stat: { width: '31.4%', alignItems: 'center', paddingVertical: 14, paddingHorizontal: 6, borderRadius: 8 },
+  statIcon: { width: 34, height: 34, borderRadius: 8, alignItems: 'center', justifyContent: 'center', marginBottom: 6 },
   statValue: { color: '#fff', fontFamily: F.x, fontSize: 16 },
   statLabel: { color: C.muted, fontFamily: F.b, fontSize: 12, letterSpacing: 0.3, marginTop: 1 },
-  section: { color: '#fff', fontFamily: F.x, fontSize: 22, textAlign: 'center', marginTop: 26, marginBottom: 12 },
-  rankIcon: { width: 54, height: 54, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },
+  section: { color: '#fff', fontFamily: F.x, fontSize: 26, lineHeight: 32, letterSpacing: -0.4, marginTop: 28, marginBottom: 14 },
+  rankIcon: { width: 54, height: 54, borderRadius: 8, alignItems: 'center', justifyContent: 'center' },
   label: { color: C.muted, fontFamily: F.b, fontSize: 12, letterSpacing: 0 },
   rankName: { fontFamily: F.x, fontSize: 24, marginTop: -2 },
   prefix: { color: C.soft, fontFamily: F.m, fontSize: 12.5 },
-  perkBox: { marginTop: 14, padding: 14, borderRadius: 14, backgroundColor: 'rgba(10,10,11,0.45)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.08)' },
+  perkBox: { marginTop: 14, padding: 14, borderRadius: 8, backgroundColor: 'rgba(8,15,37,0.45)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.08)' },
   perk: { color: C.soft, fontFamily: F.m, fontSize: 14 },
   badgeName: { color: '#fff', fontFamily: F.b, fontSize: 12 },
   bar: { alignSelf: 'stretch', height: 5, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.08)', marginTop: 8, marginHorizontal: 6, overflow: 'hidden' },
   barFill: { height: '100%', borderRadius: 3 },
-  row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 9, paddingHorizontal: 14, borderRadius: 12, marginHorizontal: 6 },
+  row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 9, paddingHorizontal: 14, borderRadius: 8, marginHorizontal: 6 },
   rank: { width: 22, color: C.muted, fontFamily: F.x, fontSize: 15, textAlign: 'center' },
   head: { width: 30, height: 30, borderRadius: 7, backgroundColor: 'rgba(255,255,255,0.06)' },
   rowName: { flex: 1, color: '#fff', fontFamily: F.b, fontSize: 15 },

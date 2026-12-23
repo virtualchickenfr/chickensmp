@@ -28,12 +28,12 @@ for (const p of pages) {
 <title>${p.title} – ChickenSMP</title><meta name="description" content="${p.title} of the ChickenSMP Minecraft server and store.chickensmp.net.">
 <link rel="canonical" href="https://store.chickensmp.net/${p.slug}"><link rel="icon" href="/icon-192.png">
 <style>
-:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#111419;color:#d7dbe2;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-header{border-bottom:1px solid #2c323d;background:#1a1e25}header div{max-width:760px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between}
-header img{height:34px}header a.back{color:#00a4fc;font-weight:600;text-decoration:none}
-main{max-width:760px;margin:0 auto;padding:36px 20px 60px}h1{color:#fff;font-size:34px;line-height:1.2;margin:0 0 6px}.upd{color:#8b93a1;margin:0 0 28px;font-size:14px}
-h2{color:#fff;font-size:20px;margin:34px 0 8px}a{color:#00a4fc}ul{padding-left:22px}li{margin:4px 0}strong{color:#fff}
-footer{border-top:1px solid #2c323d;color:#8b93a1;font-size:13px}footer div{max-width:760px;margin:0 auto;padding:18px 20px;display:flex;gap:18px;flex-wrap:wrap}footer a{color:#8b93a1}
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0c1633;color:#c6d1ef;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{border-bottom:1px solid #2a3c70;background:#080f25}header div{max-width:760px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between}
+header img{height:34px}header a.back{color:#62c6ff;font-weight:600;text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:36px 20px 60px}h1{color:#fff;font-size:34px;line-height:1.2;margin:0 0 6px}.upd{color:#94a4cd;margin:0 0 28px;font-size:14px}
+h2{color:#fff;font-size:20px;margin:34px 0 8px}a{color:#62c6ff}ul{padding-left:22px}li{margin:4px 0}strong{color:#fff}
+footer{border-top:1px solid #2a3c70;color:#94a4cd;font-size:13px}footer div{max-width:760px;margin:0 auto;padding:18px 20px;display:flex;gap:18px;flex-wrap:wrap}footer a{color:#94a4cd}
 </style></head><body>
 <header><div><a href="/"><img src="/legal-logo.png" alt="ChickenSMP" onerror="this.replaceWith('ChickenSMP')"></a><a class="back" href="/">Back to the website</a></div></header>
 <main><h1>${p.title}</h1><p class="upd">Last updated: 10 December 2026</p>

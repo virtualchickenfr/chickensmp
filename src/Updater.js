@@ -6,7 +6,7 @@ import { C } from './content';
 
 const REPO = 'virtualchickenfr/chickensmp';
 const LATEST_API = `https://api.github.com/repos/${REPO}/releases/latest`;
-const F = { r: 'Jakarta_400', b: 'Jakarta_700', x: 'Jakarta_800' };
+const F = { r: 'Rubik_400', b: 'Rubik_700', x: 'Rubik_800' };
 
 export function currentBuild() {
   const cfg = Constants.expoConfig || Constants.manifest || {};
@@ -79,7 +79,7 @@ const st = StyleSheet.create({
   backdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.6)', alignItems: 'center', justifyContent: 'center', padding: 24 },
   card: {
     width: '100%', maxWidth: 380, alignItems: 'center', padding: 24, borderRadius: 26, overflow: 'hidden',
-    backgroundColor: 'rgba(36,36,40,0.96)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.16)',
+    backgroundColor: 'rgba(27,44,92,0.98)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.16)',
   },
   shine: { position: 'absolute', top: 0, left: 24, right: 24, height: 1, backgroundColor: 'rgba(255,255,255,0.3)' },
   icon: { width: 64, height: 64, borderRadius: 20, backgroundColor: 'rgba(79,182,255,0.18)', alignItems: 'center', justifyContent: 'center', marginBottom: 14 },

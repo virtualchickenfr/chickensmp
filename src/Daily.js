@@ -5,7 +5,7 @@ import { Ionicons, MaterialCommunityIcons } from '@expo/vector-icons';
 import { C } from './content';
 import { API } from './Profile';
 
-const F = { r: 'Jakarta_400', m: 'Jakarta_500', b: 'Jakarta_700', x: 'Jakarta_800' };
+const F = { r: 'Rubik_400', m: 'Rubik_500', b: 'Rubik_700', x: 'Rubik_800' };
 const KEY_COLOR = { basic: '#b8b8b8', plus: C.green, core: C.sky, supreme: C.gold, crimson: '#e0364a', cherry: '#ff8fc8' };
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
@@ -17,7 +17,7 @@ function untilMidnightBerlin() {
   return `${Math.floor(m / 60)}h ${String(m % 60).padStart(2, '0')}m`;
 }
 
-export default function DailyReward({ ui, go, compact }) {
+export default function DailyReward({ ui, go, compact, home }) {
   const { t, toast, Glass, Btn } = ui;
   const [token, setToken] = useState(undefined);
   const [d, setD] = useState(null);
@@ -43,8 +43,8 @@ export default function DailyReward({ ui, go, compact }) {
       const j = await r.json();
       if (r.ok) {
         Animated.sequence([
-          Animated.spring(pop, { toValue: 1.12, useNativeDriver: true, speed: 30, bounciness: 14 }),
-          Animated.spring(pop, { toValue: 1, useNativeDriver: true, speed: 14, bounciness: 10 }),
+          Animated.timing(pop, { toValue: 1.03, duration: 120, useNativeDriver: true }),
+          Animated.timing(pop, { toValue: 1, duration: 200, useNativeDriver: true }),
         ]).start();
         toast(`${t('dlGot')} ${j.reward.amount}x ${cap(j.reward.key)} Key`);
       }
@@ -57,13 +57,13 @@ export default function DailyReward({ ui, go, compact }) {
   if (!token) {
     if (compact) return null;
     return (
-      <Glass style={{ padding: 18, marginTop: 14, flexDirection: 'row', alignItems: 'center', gap: 14 }}>
-        <View style={[st.gift, { backgroundColor: 'rgba(245,184,46,0.18)' }]}><MaterialCommunityIcons name="gift-open" size={26} color={C.gold} /></View>
-        <View style={{ flex: 1 }}>
-          <Text style={st.title}>{t('dlTitle')}</Text>
-          <Text style={st.sub}>{t('dlLoginFirst')}</Text>
+      <Glass style={{ padding: 24, flexGrow: 1 }}>
+        <Text style={st.title}>{t('dlTitle')}</Text>
+        <Text style={[st.sub, { marginTop: 6 }]}>{t('dlLoginFirst')}</Text>
+        <View style={{ flexDirection: 'row', gap: 8, marginTop: 14, flexWrap: 'wrap' }}>
+          {Object.values(KEY_COLOR).map((c) => <MaterialCommunityIcons key={c} name="key-variant" size={24} color={c} />)}
         </View>
-        <Btn small label={t('login')} onPress={() => go('profile')} />
+        <View style={{ flexDirection: 'row', marginTop: 16 }}><Btn small kind="ghost" label={t('login')} onPress={() => go('profile')} /></View>
       </Glass>
     );
   }
@@ -71,7 +71,7 @@ export default function DailyReward({ ui, go, compact }) {
 
   return (
     <Animated.View style={{ transform: [{ scale: pop }] }}>
-      <Glass style={{ padding: 18, marginTop: 14 }} accent={d.claimedToday ? null : 'rgba(245,184,46,0.6)'}>
+      <Glass style={{ padding: 20, marginTop: home ? 0 : 14 }} accent={d.claimedToday ? null : 'rgba(245,184,46,0.6)'}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 14 }}>
           <View style={[st.gift, { backgroundColor: 'rgba(245,184,46,0.18)' }]}><MaterialCommunityIcons name="gift-open" size={26} color={C.gold} /></View>
           <View style={{ flex: 1 }}>
@@ -111,16 +111,16 @@ export default function DailyReward({ ui, go, compact }) {
 }
 
 const st = StyleSheet.create({
-  gift: { width: 46, height: 46, borderRadius: 14, alignItems: 'center', justifyContent: 'center' },
-  title: { color: '#fff', fontFamily: F.x, fontSize: 16 },
-  sub: { color: C.muted, fontFamily: F.m, fontSize: 12.5 },
-  flame: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: 10, paddingVertical: 5, borderRadius: 999, backgroundColor: '#ff6a24' },
+  gift: { width: 46, height: 46, borderRadius: 8, alignItems: 'center', justifyContent: 'center' },
+  title: { color: '#fff', fontFamily: F.b, fontSize: 20, lineHeight: 26, letterSpacing: -0.2 },
+  sub: { color: C.soft, fontFamily: F.r, fontSize: 16, lineHeight: 24 },
+  flame: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: 10, paddingVertical: 5, borderRadius: 6, backgroundColor: '#ff6a24' },
   flameText: { color: '#fff', fontFamily: F.x, fontSize: 13 },
   days: { flexDirection: 'row', gap: 6 },
-  day: { flex: 1, alignItems: 'center', gap: 4, paddingVertical: 10, borderRadius: 12, borderWidth: 1, borderColor: 'rgba(255,255,255,0.1)', backgroundColor: 'rgba(10,10,11,0.45)' },
+  day: { flex: 1, alignItems: 'center', gap: 4, paddingVertical: 10, borderRadius: 8, borderWidth: 1, borderColor: 'rgba(255,255,255,0.1)', backgroundColor: 'rgba(8,15,37,0.45)' },
   dayLabel: { color: C.muted, fontFamily: F.b, fontSize: 12 },
   dayAmount: { fontFamily: F.x, fontSize: 12 },
-  doneBox: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, marginTop: 14, paddingVertical: 12, borderRadius: 14, backgroundColor: 'rgba(255,255,255,0.05)' },
+  doneBox: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, marginTop: 14, paddingVertical: 12, borderRadius: 8, backgroundColor: 'rgba(255,255,255,0.05)' },
   doneText: { color: C.soft, fontFamily: F.b, fontSize: 13.5 },
   note: { color: C.muted, fontFamily: F.r, fontSize: 12, textAlign: 'center', marginTop: 10 },
 });

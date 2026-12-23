@@ -43,8 +43,8 @@ export default function OtaUpdate({ t }) {
 }
 
 const st = StyleSheet.create({
-  overlay: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(10,10,12,0.85)', alignItems: 'center', justifyContent: 'center' },
-  card: { alignItems: 'center', padding: 28, borderRadius: 24, backgroundColor: 'rgba(40,40,44,0.95)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.14)', gap: 10, width: 280 },
-  title: { color: '#fff', fontFamily: 'Jakarta_800', fontSize: 18 },
-  text: { color: C.soft, fontFamily: 'Jakarta_400', fontSize: 13.5, textAlign: 'center' },
+  overlay: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(8,15,37,0.85)', alignItems: 'center', justifyContent: 'center' },
+  card: { alignItems: 'center', padding: 28, borderRadius: 24, backgroundColor: 'rgba(27,44,92,0.97)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.14)', gap: 10, width: 280 },
+  title: { color: '#fff', fontFamily: 'Rubik_800', fontSize: 18 },
+  text: { color: C.soft, fontFamily: 'Rubik_400', fontSize: 13.5, textAlign: 'center' },
 });

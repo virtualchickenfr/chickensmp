@@ -5,7 +5,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { C } from './content';
 import { API } from './Profile';
 
-const F = { r: 'Jakarta_400', m: 'Jakarta_500', b: 'Jakarta_700', x: 'Jakarta_800' };
+const F = { r: 'Rubik_400', m: 'Rubik_500', b: 'Rubik_700', x: 'Rubik_800' };
 
 export const CATEGORIES = [
   { id: 'support', icon: 'help-buoy', color: C.blue },
@@ -315,13 +315,13 @@ export default function TicketScreen({ ui, go }) {
 }
 
 const st = StyleSheet.create({
-  back: { flexDirection: 'row', alignItems: 'center', gap: 4, alignSelf: 'flex-start', paddingVertical: 6, paddingHorizontal: 10, borderRadius: 12, backgroundColor: 'rgba(0,164,252,0.18)', borderWidth: 1, borderColor: 'rgba(0,164,252,0.5)' },
+  back: { flexDirection: 'row', alignItems: 'center', gap: 4, alignSelf: 'flex-start', paddingVertical: 6, paddingHorizontal: 10, borderRadius: 8, backgroundColor: 'rgba(0,164,252,0.18)', borderWidth: 1, borderColor: 'rgba(0,164,252,0.5)' },
   backText: { color: '#fff', fontFamily: F.b, fontSize: 13 },
   label: { color: C.muted, fontFamily: F.b, fontSize: 12, letterSpacing: 0, marginTop: 14, marginBottom: 6 },
   cats: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  cat: { width: '31.5%', alignItems: 'center', gap: 4, paddingVertical: 10, borderRadius: 14, borderWidth: 1, borderColor: 'rgba(255,255,255,0.1)', backgroundColor: 'rgba(10,10,11,0.45)' },
+  cat: { width: '31.5%', alignItems: 'center', gap: 4, paddingVertical: 10, borderRadius: 8, borderWidth: 1, borderColor: 'rgba(255,255,255,0.1)', backgroundColor: 'rgba(8,15,37,0.45)' },
   catText: { color: C.muted, fontFamily: F.b, fontSize: 12 },
-  input: { minHeight: 48, borderRadius: 14, borderWidth: 1, borderColor: 'rgba(255,255,255,0.14)', backgroundColor: 'rgba(10,10,11,0.6)', color: '#fff', fontFamily: F.m, fontSize: 16, paddingHorizontal: 14 },
+  input: { minHeight: 48, borderRadius: 8, borderWidth: 1, borderColor: 'rgba(255,255,255,0.14)', backgroundColor: 'rgba(8,15,37,0.6)', color: '#fff', fontFamily: F.m, fontSize: 16, paddingHorizontal: 14 },
   count: { color: C.muted, fontFamily: F.r, fontSize: 12, textAlign: 'right', marginTop: 4 },
   err: { color: C.red, fontFamily: F.b, fontSize: 13, textAlign: 'center', marginTop: 12 },
   hint: { color: C.muted, fontFamily: F.r, fontSize: 12.5, textAlign: 'center', marginTop: 12, lineHeight: 18 },
@@ -330,23 +330,23 @@ const st = StyleSheet.create({
   id: { color: C.green, fontFamily: F.x, fontSize: 16, marginVertical: 6 },
   okIcon: { width: 64, height: 64, borderRadius: 22, backgroundColor: C.green, alignItems: 'center', justifyContent: 'center' },
   section: { color: '#fff', fontFamily: F.x, fontSize: 20, textAlign: 'center', marginTop: 24, marginBottom: 12 },
-  row: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 12, borderRadius: 16 },
-  rowIcon: { width: 38, height: 38, borderRadius: 12, alignItems: 'center', justifyContent: 'center' },
+  row: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 12, borderRadius: 8 },
+  rowIcon: { width: 38, height: 38, borderRadius: 8, alignItems: 'center', justifyContent: 'center' },
   rowTitle: { color: '#fff', fontFamily: F.b, fontSize: 14.5 },
   rowSub: { color: C.muted, fontFamily: F.r, fontSize: 12 },
-  badge: { paddingHorizontal: 8, paddingVertical: 3, borderRadius: 999 },
+  badge: { paddingHorizontal: 8, paddingVertical: 3, borderRadius: 6 },
   badgeText: { fontFamily: F.x, fontSize: 12 },
   msgRow: { flexDirection: 'row', alignItems: 'flex-end', gap: 8 },
   av: { width: 30, height: 30, borderRadius: 15 },
   avStaff: { backgroundColor: C.gold + '55', alignItems: 'center', justifyContent: 'center' },
-  bubble: { maxWidth: '82%', paddingHorizontal: 12, paddingVertical: 8, borderRadius: 16 },
+  bubble: { maxWidth: '82%', paddingHorizontal: 12, paddingVertical: 8, borderRadius: 8 },
   mine: { backgroundColor: 'rgba(0,164,252,0.85)', borderBottomRightRadius: 4 },
   theirs: { backgroundColor: 'rgba(255,255,255,0.09)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.12)', borderBottomLeftRadius: 4 },
   who: { fontFamily: F.b, fontSize: 12, marginBottom: 2 },
   msg: { color: '#fff', fontFamily: F.r, fontSize: 14.5, lineHeight: 20 },
   at: { color: 'rgba(255,255,255,0.5)', fontFamily: F.r, fontSize: 12, alignSelf: 'flex-end', marginTop: 3 },
-  img: { width: 220, height: 160, borderRadius: 10, marginTop: 6 },
+  img: { width: 220, height: 160, borderRadius: 8, marginTop: 6 },
   compose: { flexDirection: 'row', alignItems: 'flex-end', gap: 8, marginTop: 12 },
-  sendBtn: { width: 48, height: 48, borderRadius: 14, backgroundColor: C.blue, alignItems: 'center', justifyContent: 'center' },
-  closedBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', marginTop: 12, paddingVertical: 10, borderRadius: 12, backgroundColor: 'rgba(255,255,255,0.05)' },
+  sendBtn: { width: 48, height: 48, borderRadius: 8, backgroundColor: C.blue, alignItems: 'center', justifyContent: 'center' },
+  closedBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', marginTop: 12, paddingVertical: 10, borderRadius: 8, backgroundColor: 'rgba(255,255,255,0.05)' },
 });

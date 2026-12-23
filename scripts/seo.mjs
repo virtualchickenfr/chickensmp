@@ -15,23 +15,24 @@ const today = new Date().toISOString().slice(0, 10);
 // social preview image under a stable name (the app bundle uses hashed ones)
 const OG_ALT = 'ChickenSMP logo – Minecraft survival server, IP chickensmp.net';
 fs.copyFileSync(path.join(process.env.SRC, 'assets/shots/og.jpg'), 'og.jpg');
-fs.copyFileSync(path.join(process.env.SRC, 'assets/logo.png'), 'boot-logo.png');
+fs.copyFileSync(path.join(process.env.SRC, 'assets/web/logo.webp'), 'boot-logo.webp');
 // Clean loading screen while the app starts; the app fades it out. Crawlers still get the text in #root.
-const BOOT = '<div id="boot" aria-hidden="true"><img src="/boot-logo.png" alt="" width="260" height="107"><div class="bar"><i></i></div></div>';
-const BOOT_CSS = '<script>document.documentElement.classList.add("js")</script><style>.js #root>main{visibility:hidden}#boot{position:fixed;inset:0;z-index:9999;background:#0a0a0b;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .45s ease}#boot.done{opacity:0;pointer-events:none}#boot img{width:260px;height:auto;animation:bootIn .6s cubic-bezier(.2,.8,.2,1) both}#boot .bar{width:140px;height:3px;border-radius:3px;background:#232833;overflow:hidden}#boot .bar i{display:block;width:40%;height:100%;background:#00a4fc;border-radius:3px;animation:bootBar 1.1s ease-in-out infinite}@keyframes bootIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}@keyframes bootBar{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}@media (prefers-reduced-motion:reduce){#boot img,#boot .bar i{animation:none}}</style>';
+const BOOT = '<div id="boot" aria-hidden="true"><img src="/boot-logo.webp" alt="" width="260" height="107"><div class="bar"><i></i></div></div>';
+const BOOT_CSS = '<script>document.documentElement.classList.add("js")</script><style>.js #root>main{visibility:hidden}#boot{position:fixed;inset:0;z-index:9999;background:#0c1633;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .45s ease}#boot.done{opacity:0;pointer-events:none}#boot img{width:260px;height:auto;animation:bootIn .6s cubic-bezier(.2,.8,.2,1) both}#boot .bar{width:140px;height:3px;background:#1b2c5c;overflow:hidden}#boot .bar i{display:block;width:40%;height:100%;background:#fce300;animation:bootBar 1.1s ease-in-out infinite}@keyframes bootIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}@keyframes bootBar{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}@media (prefers-reduced-motion:reduce){#boot img,#boot .bar i{animation:none}}</style>';
 
 const steps = (keys) => `<ol>${keys.map((k) => `<li>${esc(EN[k])}</li>`).join('')}</ol>`;
 const features = [
-  'Survival with friends: build bases, set homes and form teams.',
-  'Player economy: shop, auction house, buy orders and an ore stock market.',
-  'Quests, daily rewards and crate keys.',
-  'PvP area around spawn and a 1v1 queue.',
-  'Kill effects, chat tags, homes, kits, fishing and coinflip.',
+  'Survival in a large world with homes and teams.',
+  '1v1 duels with your own items in huge closed arenas (/duel).',
+  'Three boss dungeons for up to four players with 13 relic weapons (/dungeon).',
+  'Player economy: shop, auction house, buy orders and one share that moves with the player count (/stocks).',
+  '51 animated kill effects, chat tags, kits, quests, daily rewards and 100 custom fish.',
+  'Hosted events: team fights, spleef, parkour, murder mystery and more (/event).',
 ];
 const faq = [
-  ['What is the ChickenSMP server IP?', `The server address is ${IP}. It works for Minecraft Java Edition ${c.VERSION}.`],
+  ['What is the ChickenSMP server IP?', `The server address is ${IP}. Bedrock players also need port ${c.BEDROCK_PORT}.`],
   ['Which Minecraft version does ChickenSMP use?', `ChickenSMP runs on Minecraft ${c.VERSION} for Java and Bedrock.`],
-  ['Is ChickenSMP free to play?', 'Yes. Ranks and crate keys in the store are optional.'],
+  ...[1, 2, 3, 4].map((n) => [EN['q' + n], EN['a' + n]]),
 ];
 const nav = `<nav style="display:flex;gap:18px;flex-wrap:wrap;margin:28px 0"><a href="/">Home</a><a href="/join">How to join</a><a href="/store">Store</a><a href="/community">Community</a></nav>`;
 
@@ -39,9 +40,9 @@ const pages = [
   {
     path: '',
     title: `ChickenSMP – Minecraft Survival Server (Java & Bedrock) | IP ${IP}`,
-    desc: `ChickenSMP is a Minecraft survival server for Java and Bedrock ${c.VERSION}. Build with friends, trade in the player economy, do quests and PvP. Server IP: ${IP}.`,
+    desc: `ChickenSMP is a Minecraft survival server for Java and Bedrock ${c.VERSION}. Win duels, clear boss dungeons and trade in the player economy. Free to play. Server IP: ${IP}.`,
     body: `<h1>ChickenSMP – Minecraft Survival Server</h1>
-<p>${esc(EN.tagline)}</p>
+<p>${esc(EN.hLead)}</p>
 <p><strong>Server IP: ${IP}</strong> · Minecraft Java &amp; Bedrock ${esc(c.VERSION)}</p>
 <h2>What you can do on ChickenSMP</h2>
 <ul>${features.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>
@@ -130,7 +131,7 @@ for (const p of pages) {
     process.env.GOOGLE_VERIFY ? `<meta name="google-site-verification" content="${esc(process.env.GOOGLE_VERIFY)}">` : '',
     ld(p),
   ].join('');
-  const body = `<main style="max-width:760px;margin:0 auto;padding:88px 20px 60px;font-family:Poppins,system-ui,sans-serif;color:#c9d5ea;line-height:1.6">${p.body}${nav}<p style="font-size:13px;color:#8c9bb8">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p></main>`;
+  const body = `<main style="max-width:760px;margin:0 auto;padding:88px 20px 60px;font-family:Rubik,system-ui,sans-serif;color:#c9d5ea;line-height:1.6">${p.body}${nav}<p style="font-size:13px;color:#8c9bb8">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p></main>`;
   const html = base.replace('</head>', `${head}</head>`).replace(/<noscript>[^<]*<\/noscript>/, '').replace(/<div id="root"><\/div>/, `${BOOT}<div id="root">${body}</div>`);
   if (!html.includes(body)) throw new Error('root div not found in index.html');
   const file = p.path ? `${p.path}/index.html` : 'index.html';
