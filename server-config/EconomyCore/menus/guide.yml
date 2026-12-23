@@ -210,8 +210,8 @@ items:
       - "&7Economy"
       - ""
       - "&#00A4FCInformation"
-      - "&fTrade ores on the market."
-      - "&fBuy low, sell high!"
+      - "&fThe share price is $1,000"
+      - "&ffor every player online."
       - ""
       - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto open"
     ACTIONS:

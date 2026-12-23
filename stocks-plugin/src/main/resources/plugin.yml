@@ -2,17 +2,17 @@ name: ChickenSMPStocks
 version: '${project.version}'
 main: net.chickensmp.stocks.StocksPlugin
 api-version: '1.21'
-description: A simple ore market (/stocks). Buy ores cheap, sell them for more.
+description: The ChickenSMP share. Its price is $1,000 times the players online (/stocks).
 depend: [Vault]
 softdepend: [EconomyCore]
 
 commands:
   stocks:
-    description: Open the ore market.
+    description: Buy and sell ChickenSMP shares.
     usage: /stocks
-    aliases: [stock, market, aktien, ores]
+    aliases: [stock, market, shares]
 
 permissions:
   stocks.admin:
-    description: Reload, set prices and trigger market news.
+    description: Reload, look at the market and place the hologram.
     default: op

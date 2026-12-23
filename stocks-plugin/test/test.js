@@ -1,84 +1,37 @@
-// Mineflayer test for ChickenSMPStocks 3 (ore market). Run next to server.in / server.log.
-const mineflayer = require('mineflayer');
-const fs = require('fs');
-const sleep = ms => new Promise(r => setTimeout(r, ms));
-let fail = 0;
-const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fail++; };
-const con = c => fs.appendFileSync('server.in', c + '\n');
-const log = () => fs.readFileSync('server.log', 'utf8');
-const NAME = 'StockBot';
-const b = mineflayer.createBot({ host: process.env.BOT_HOST || '127.0.0.1', port: +(process.env.BOT_PORT || 25565), username: NAME, auth: 'offline', version: '1.21.11' });
-const msgs = [];
-b.on('messagestr', m => msgs.push(m));
-const said = re => msgs.some(m => re.test(m));
-const win = () => new Promise(r => { b.once('windowOpen', r); setTimeout(() => r(null), 5000); });
-const title = w => { try { return JSON.stringify(w.title); } catch { return String(w.title); } };
-const lore = it => { try { return JSON.stringify(it.components || it.nbt); } catch { return ''; } };
-async function click(w, slot) { const n = win(); await b.clickWindow(slot, 0, 0); return n; }
-
-b.once('spawn', async () => {
-  try {
-    await sleep(4000);
-    ok(said(/old stocks were sold/), 'old stocks were paid out and the player was told');
-    con('op ' + NAME);
-    await sleep(1000);
-    b.chat('/stocks');
-    let w = await win();
-    ok(w && title(w).includes('ORE MARKET'), 'market opens ' + (w && title(w)));
-    const ores = [20, 21, 22, 23, 24].map(s => w.slots[s] && w.slots[s].name);
-    ok(JSON.stringify(ores) === JSON.stringify(['coal', 'iron_ingot', 'gold_ingot', 'diamond', 'netherite_ingot']), '5 ores shown ' + ores);
-    ok(lore(w.slots[23]).includes('4,000.00') && !lore(w.slots[23]).includes('own: "},{"color":"#FCE300","text":"3'), 'old diamond company price/shares not used for the diamond ore');
-    ok(w.slots[4] && w.slots[4].name === 'book' && lore(w.slots[4]).includes('HOW IT WORKS'), 'how it works book');
-    ok(w.slots[38] && w.slots[38].name === 'chest', 'your ores item');
-    ok(w.slots[42] && w.slots[42].name === 'nether_star', 'top traders item');
-    // taking an item must not work
-    await b.clickWindow(10, 0, 1); await sleep(500);
-    ok(!b.inventory.items().some(i => i.name.includes('glass_pane')), 'cannot take items out');
-
-    w = await click(w, 22); // gold
-    ok(w && title(w).includes('GOLD'), 'gold screen opens ' + (w && title(w)));
-    await b.clickWindow(29, 0, 0); await sleep(800); // buy 10
-    ok(said(/Bought 10 GOLD/i), 'bought 10 gold');
-    await b.clickWindow(30, 0, 0); await sleep(800); // buy 64
-    ok(said(/Bought 64 GOLD/i), 'bought 64 gold');
-    w = b.currentWindow;
-    ok(w && w.slots[13] && w.slots[13].count === 64 && lore(w.slots[13]).includes('74'), 'screen shows 74 owned');
-    await b.clickWindow(32, 0, 0); await sleep(800); // sell 1
-    ok(said(/Sold 1 GOLD/i), 'sold 1 gold');
-    await b.clickWindow(34, 0, 0); await sleep(800); // sell all
-    ok(said(/Sold 73 GOLD/i), 'sold all 73 gold');
-    await b.clickWindow(32, 0, 0); await sleep(800);
-    ok(said(/don't have that much/i), 'selling with nothing is refused');
-
-    // max: netherite max 25
-    w = await click(b.currentWindow, 40);
-    ok(w && title(w).includes('ORE MARKET'), 'back to market');
-    w = await click(w, 24);
-    await b.clickWindow(30, 0, 0); await sleep(800);
-    ok(said(/Bought 25 NETHERITE/i), 'buy 64 netherite is capped at 25');
-    await b.clickWindow(28, 0, 0); await sleep(800);
-    ok(said(/at most 25/i), 'max message');
-    b.closeWindow(b.currentWindow); await sleep(500);
-
-    // admin
-    b.chat('/stocks news coal up'); await sleep(800);
-    ok(said(/ORE NEWS/), 'news broadcast');
-    b.chat('/stocks set diamond 5000'); await sleep(800);
-    ok(said(/Set DIAMOND to \$5,000.00/i), 'admin set');
-    b.chat('/stocks reload'); await sleep(800);
-    ok(said(/Config reloaded/), 'reload');
-    b.chat('/stocks'); w = await win();
-    ok(w && lore(w.slots[42]).includes(NAME), 'top traders lists the bot');
-    ok(lore(w.slots[23]).includes('5,000.00'), 'diamond price shown as 5,000');
-    b.closeWindow(w);
-  } catch (e) { console.log('ERROR', e); fail++; }
-  await sleep(500);
-  const l = log();
-  ok(/Paid out old stock fish x10/.test(l) && /Paid out old stock crate x2/.test(l) && /Paid out old stock diamond x3 = \$48,000.00/.test(l), 'console logs the payouts');
-  ok(!/Exception[^\n]*\n(\s+at [^\n]*\n)*[^\n]*stocks/i.test(l) && !/net\.chickensmp\.stocks/.test(l), 'no exceptions from the plugin');
-  console.log(msgs.filter(m => /ORES|NEWS/.test(m)).join('\n'));
-  console.log(fail ? 'FAILED ' + fail : 'ALL PASSED');
-  b.quit(); process.exit(fail ? 1 : 0);
-});
-b.on('kicked', r => { console.log('kicked', r); process.exit(1); });
-b.on('error', e => { console.log('error', e); });
+// Test for ChickenSMPStocks 4 (one share, price = $1,000 x players). Server folder = SRV, needs testeco and an old data.yml with shares.
+const mineflayer = require('mineflayer'), fs = require('fs');
+const SRV = process.env.SRV || process.cwd(), PORT = +(process.env.BOT_PORT || 25599), OUT = process.env.OUT_IP;
+const sleep = ms => new Promise(r => setTimeout(r, ms)), log = () => fs.readFileSync(SRV + '/server.log', 'utf8').replace(/\x1b\[[0-9;]*m/g, '');
+let fails = 0; const ok = (c, m, x) => { console.log((c ? 'PASS ' : 'FAIL ') + m + (x !== undefined ? '  [' + x + ']' : '')); if (!c) fails++; };
+const cmd = async c => { const n = log().length; fs.appendFileSync(SRV + '/server.in', c + '\n'); await sleep(700); return log().slice(n); };
+const bal = async p => +(await cmd('teco ' + p)).match(/ECO \S+ ([\d.-]+)/)[1];
+const price = async () => { const m = (await cmd('stocks info')).match(/Price \$([\d,]+), players counted (\d+)\/(\d+)/); return [+m[1].replace(/,/g, ''), +m[2], +m[3]]; };
+const join = (name, host = '127.0.0.1') => new Promise(r => { const b = mineflayer.createBot({ host, port: PORT, username: name, version: '1.21.11', auth: 'offline' }); b.msgs = []; b.dialogs = 0;
+  b.on('messagestr', m => b.msgs.push(m)); b._client.on('show_dialog', () => b.dialogs++); b.on('error', () => {}); b.once('spawn', () => setTimeout(() => r(b), 1500)); });
+const say = async (b, c) => { const n = b.msgs.length; b.chat(c); await sleep(700); return b.msgs.slice(n).join(' | '); };
+(async () => {
+  const D = SRV + '/plugins/ChickenSMPStocks/';
+  ok(!fs.existsSync(D + 'data.yml') && fs.existsSync(D + 'data.yml.old-stocks'), 'old stocks file is done');
+  ok(await bal('8aae6529-3b81-4583-b85a-dc5da92c6ddd') === 16767210, 'old shares were paid out at the last price'); ok(await bal('4082a509-358b-430a-b0ac-2d457624ec02') === 0, 'no shares, no money');
+  const a = await join('TraderA'); await cmd('teco TraderA 10000000'); let p = await price(); ok(p[0] === 1000 && p[1] === 1, '1 player = $1,000', p);
+  if (/opens in/.test(await cmd('stocks info'))) ok(/market opens in/.test(await say(a, '/stocks buy 1')), 'closed after a restart'); await cmd('stocks open');
+  const b = await join('TraderB'); await sleep(800); p = await price(); ok(p[0] === 2000, '2 players = $2,000', p);
+  const c = await join('TraderC'); await sleep(800); p = await price(); ok(p[0] === 3000, '3 players = $3,000', p);
+  let m = await say(a, '/stocks buy 10'); ok(await bal('TraderA') === 10000000 - 30450, 'buy 10 at $3,000 + 1.5% fee', m);
+  m = await say(a, '/stocks sell 10'); ok(/You can sell in/.test(m) && await bal('TraderA') === 9969550, 'no selling right after buying', m);
+  m = await say(a, '/stocks buy all'); ok(await bal('TraderA') === 9695500, 'buy all stops at 100 shares', m); m = await say(a, '/stocks buy 1'); ok(/100 shares at most/.test(m), 'not more than 100', m);
+  m = await say(b, '/stocks buy 1'); ok(/You need/.test(m) && await bal('TraderB') === 0, 'no money, no shares', m);
+  for (const x of ['-5', '0', 'abc', '1e9', '99999999999']) { m = await say(a, '/stocks sell ' + x); ok(await bal('TraderA') === 9695500, 'bad amount ' + x + ' does nothing', m); }
+  await cmd('teco TraderB 7000'); m = await say(b, '/stocks buy all'); ok(await bal('TraderB') === 910, 'buy all buys what the money is enough for', m);
+  b.chat('/stocks'); a.chat('/stocks'); await sleep(900); ok(a.dialogs === 1 && b.dialogs === 1, 'screen opens', a.dialogs + ' ' + b.dialogs); a.chat('/stocks top'); await sleep(700); ok(a.dialogs === 2, 'top traders opens');
+  ok(/Usage/.test(await say(c, '/stocks reload')), 'reload is for admins only');
+  // no waiting time from here on
+  const cfg = D + 'config.yml'; fs.writeFileSync(cfg, fs.readFileSync(cfg, 'utf8').replace(/hold-minutes: \d+/, 'hold-minutes: 0')); await cmd('stocks reload'); await cmd('teco TraderC 100000'); await say(c, '/stocks buy 10');
+  const d = await join('TraderD'); await sleep(900); p = await price(); ok(p[0] === 4000, '4 players = $4,000', p); const before = await bal('TraderC'); m = await say(c, '/stocks sell all'); ok(await bal('TraderC') === before + 10 * 4000 * .985, 'sold with profit', m);
+  m = await say(c, '/stocks sell 1'); ok(/don't own that many/.test(m), 'nothing left to sell', m);
+  if (OUT) { const e = await join('AltE', OUT), f = await join('AltF', OUT); await sleep(900); p = await price(); ok(p[0] === 5000 && p[2] === 6, 'two accounts of one connection count once', p); e.quit(); f.quit(); await sleep(1200); }
+  a.quit(); await sleep(1500); p = await price(); ok(p[0] === 3000, 'price falls when a player leaves', p);
+  const a2 = await join('TraderA'); await sleep(5500); ok(a2.msgs.some(x => /Your 100 shares are worth \$400,000/.test(x)), 'told the value on join', a2.msgs.filter(x => /shares/.test(x)));
+  ok(!/Exception/.test(log().split('Done (')[1]?.replace(/packetevents[\s\S]{0,400}/g, '') || ''), 'no errors in the log');
+  console.log(fails ? 'FAILED ' + fails : 'ALL PASSED'); process.exit(fails ? 1 : 0);
+})();

@@ -1,0 +1,6 @@
+name: TestEco
+version: "1"
+main: TestEco
+api-version: "1.21"
+depend: [Vault]
+commands: {teco: {}}

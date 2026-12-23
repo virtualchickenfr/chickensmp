@@ -2,7 +2,7 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
-  - id: "2026-12-23"
+  - id: "2026-12-23b"
     title: "THE BIG UPDATE"
     date: "23 December 2026"
     entries:
@@ -13,6 +13,13 @@ updates:
           - "models: Kraken, Supernova, Time Stop,"
           - "Express Train, Grim Reaper and more."
           - "&#FCE300/ke &7opens your collection"
+      - icon: chicken_spawn_egg
+        name: "CHICKENSMP STOCK"
+        text:
+          - "There is only one share now. It costs"
+          - "$1,000 for every player online. Buy low,"
+          - "sell high. Old shares were paid out."
+          - "&#FCE300/stocks &7opens the market"
       - icon: relic/voidreaper
         name: "13 DUNGEON RELICS"
         text:
