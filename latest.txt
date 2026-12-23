@@ -1,9 +1,13 @@
-run 51388090797 – join screen christmas
+run 51403392689 – check dungeons
 
-[16:57:55] server state: running, ram 5.0 GB, disk 64.5 GB
-[16:57:56] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2026-12-23e
-[16:57:56] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (3165 chars)
-[16:57:58] > updates reload
-    updates reload
-    [17:57:57 INFO]: UPDATES » Loaded 1 updates.
-    [17:57:57 INFO]: Leogaus123 issued server command: /sell
+[18:11:49] server state: running, ram 5.8 GB, disk 64.5 GB
+[18:11:51] > list
+    list
+    [19:11:50 INFO]: There are 11 of a max of 500 players online: Graskopf64, Gurkibroky17, KinqV1, Fuzed_d, ItzTotemHere, _EMK4_, Medium10, 2acceike, DrCheese6293, Leogaus123, IchBinVerity
+[18:11:54] sha1 /plugins/ChickenSMPDungeons.jar e2f3a71dff0eedb92fbce981dedbfabe1d1df194 1806608
+[18:11:55] > dungeon admin status
+    [19:11:54 INFO]: Named entity Skeleton['Cave Archer'/385152, uuid='20addd28-b56a-4e57-8f8a-e7f4c0194b51', l='ServerLevel[chickensmp_dungeons]', x=104.70, y=50.00, z=139.70, cpos=[6, 8], tl=1071, v=true] died: Cave Archer was slain by Medium10
+    dungeon admin status
+    [19:11:54 INFO]: DUNGEONS » Screens: on (0 players with the GUI pack, sha c8cc6c49)
+    [19:11:54 INFO]: DUNGEONS » Dungeons: 3 ┃ runs: 1 ┃ world: chickensmp_dungeons
+    [19:11:54 INFO]:   #9 hollow_depths nightmare slot 0 RUNNING 06:14 mobs 67/125 gate false [Fuzed_d(3), KinqV1(3), 2acceike(3), Medium10(3)]

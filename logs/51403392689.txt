@@ -1,0 +1,13 @@
+run 51403392689 – check dungeons
+
+[18:11:49] server state: running, ram 5.8 GB, disk 64.5 GB
+[18:11:51] > list
+    list
+    [19:11:50 INFO]: There are 11 of a max of 500 players online: Graskopf64, Gurkibroky17, KinqV1, Fuzed_d, ItzTotemHere, _EMK4_, Medium10, 2acceike, DrCheese6293, Leogaus123, IchBinVerity
+[18:11:54] sha1 /plugins/ChickenSMPDungeons.jar e2f3a71dff0eedb92fbce981dedbfabe1d1df194 1806608
+[18:11:55] > dungeon admin status
+    [19:11:54 INFO]: Named entity Skeleton['Cave Archer'/385152, uuid='20addd28-b56a-4e57-8f8a-e7f4c0194b51', l='ServerLevel[chickensmp_dungeons]', x=104.70, y=50.00, z=139.70, cpos=[6, 8], tl=1071, v=true] died: Cave Archer was slain by Medium10
+    dungeon admin status
+    [19:11:54 INFO]: DUNGEONS » Screens: on (0 players with the GUI pack, sha c8cc6c49)
+    [19:11:54 INFO]: DUNGEONS » Dungeons: 3 ┃ runs: 1 ┃ world: chickensmp_dungeons
+    [19:11:54 INFO]:   #9 hollow_depths nightmare slot 0 RUNNING 06:14 mobs 67/125 gate false [Fuzed_d(3), KinqV1(3), 2acceike(3), Medium10(3)]
