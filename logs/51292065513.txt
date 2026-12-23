@@ -1,0 +1,33 @@
+run 51292065513 – install update
+
+[08:57:27] server state: running, ram 2.7 GB, disk 64.4 GB
+[08:57:28] renamed /plugins/ChickenSMPGuiClean.jar -> ChickenSMPGuiClean.jar.bak-2026-12-23
+[08:57:28] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/c2d924ff0f5e06a80c926ebe00d521e207cc39fe/ChickenSMPGuiClean.jar -> /plugins/ChickenSMPGuiClean.jar
+[08:57:29] sha1 /plugins/ChickenSMPGuiClean.jar e4f687b56022b15023b7e4e3e015b10ab0e97ad7 12159
+[08:57:29] renamed /plugins/ChickenSMPDungeons.jar -> ChickenSMPDungeons.jar.bak-2026-12-23
+[08:57:30] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/c2d924ff0f5e06a80c926ebe00d521e207cc39fe/ChickenSMPDungeons.jar -> /plugins/ChickenSMPDungeons.jar
+[08:57:31] sha1 /plugins/ChickenSMPDungeons.jar 2c8ddd54856b34613eb1c8eb799597f85b968f50 1806405
+[08:57:31] renamed /plugins/ChickenSMPNick.jar -> ChickenSMPNick.jar.bak-2026-12-23
+[08:57:32] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/c2d924ff0f5e06a80c926ebe00d521e207cc39fe/ChickenSMPNick.jar -> /plugins/ChickenSMPNick.jar
+[08:57:32] sha1 /plugins/ChickenSMPNick.jar 1423610f98c6c2f8493952098b25bd5cff3346df 42949
+[08:57:32] renamed /plugins/ChickenSMPExtras.jar -> ChickenSMPExtras.jar.bak-2026-12-23
+[08:57:33] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/c2d924ff0f5e06a80c926ebe00d521e207cc39fe/ChickenSMPExtras.jar -> /plugins/ChickenSMPExtras.jar
+[08:57:33] sha1 /plugins/ChickenSMPExtras.jar 6598ca40135175970e4449930a6a07bc3217dd78 63445
+[08:57:34] renamed /plugins/ChickenSMPKillEffects-4.4.0.jar -> ChickenSMPKillEffects-4.4.0.jar.disabled
+[08:57:34] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/c2d924ff0f5e06a80c926ebe00d521e207cc39fe/ChickenSMPKillEffects-5.0.0.jar -> /plugins/ChickenSMPKillEffects-5.0.0.jar
+[08:57:35] sha1 /plugins/ChickenSMPKillEffects-5.0.0.jar a22acb2524dfff1edd8096e880e286eee33f8193 257413
+[08:57:35] backup /plugins/ChickenSMPKillEffects/killeffects.db -> /plugins/ChickenSMPKillEffects/killeffects.db.bak-2026-12-23
+[08:57:36] backup /plugins/ChickenSMPDungeons/config.yml -> /plugins/ChickenSMPDungeons/config.yml.bak-2026-12-23
+[08:57:36] replace /plugins/ChickenSMPDungeons/config.yml: ^  ability-damage: 1\.0$ ->   ability-damage: 1.5
+[08:57:36] renamed /plugins/ChickenSMPPackHost/pack.zip -> pack.zip.bak-2026-12-23
+[08:57:37] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/c2d924ff0f5e06a80c926ebe00d521e207cc39fe/pack-2026-12-23b.zip -> /plugins/ChickenSMPPackHost/pack.zip
+[08:57:39] sha1 /plugins/ChickenSMPPackHost/pack.zip 1e179bdeaa0883ac13e2dd438e27f3131f8f957e 5547973
+[08:57:41] > packhost apply
+    packhost apply
+    [09:57:39 INFO]: [ChickenSMPPackHost] Loaded pack.zip: 5417 KB, SHA1 1e179bdeaa0883ac13e2dd438e27f3131f8f957e
+    [09:57:39 INFO]: New pack is served now. SHA1 1e179bdeaa0883ac13e2dd438e27f3131f8f957e
+    [09:57:39 INFO]: Link and SHA1 written to server.properties (backup: server.properties.bak-packhost).
+    [09:57:39 INFO]: Restart the server so players get the new pack.
+[08:57:43] > list
+    list
+    [09:57:41 INFO]: There are 0 of a max of 500 players online: 
