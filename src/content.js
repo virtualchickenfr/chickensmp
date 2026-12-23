@@ -9,6 +9,8 @@ export const TIKTOK = 'https://www.tiktok.com/@chickensmpnet';
 export const YOUTUBE = 'https://www.youtube.com/channel/UCK05N8LXaqojGe14Kd0dBmw';
 // Home page news, newest first: date, title, points.
 export const NEWS = [
+  { date: '2026-12-23', en: ['Better relic attacks, no party limit', ['Relic attacks reach farther, hit again at the end and are ready sooner', 'All relics are fully enchanted, also the ones you already own', 'Dungeon parties have no player limit any more: /dungeon invite']],
+    de: ['Bessere Relikt-Angriffe, kein Gruppenlimit', ['Relikt-Angriffe reichen weiter, treffen am Ende noch mal und sind schneller wieder bereit', 'Alle Relikte sind voll verzaubert, auch die, die du schon hast', 'Dungeon-Gruppen haben kein Spielerlimit mehr: /dungeon invite']] },
   { date: '2026-12-23', en: ['Christmas sale and a new website', ['30% off every rank and crate key until 12 January', 'This website is completely new: turn the 13 relics in 3D, watch the kill effects and see who is playing right now']],
     de: ['Weihnachts-Aktion und eine neue Website', ['30 % auf alle Ränge und Crate-Keys bis 12. Januar', 'Diese Website ist komplett neu: Dreh die 13 Relikte in 3D, schau dir die Kill-Effekte an und sieh, wer gerade spielt']] },
   { date: '2026-12-23', en: ['Duels, 51 kill effects and one share', ['Fight 1v1 in five closed arenas with your own items: /duel', 'All kill effects are new and have their own 3D models: /ke', 'One share for the whole server, worth $1,000 per player online: /stocks', 'Custom fish can be sold in /sell, and farm crops pay a lot more', 'Snow at spawn and our own music in the dungeon lobby']],
@@ -49,7 +51,7 @@ const EN = {
   rowSub: 'Java and Bedrock, version 1.21 or newer', copyIpBtn: 'Copy IP', plOnline: 'players online', rowHint: 'Copy the server address',
   gTitle: 'Where to start', gIntro: 'Type the command in the chat once you are on the server.', cmdCopied: 'Command copied',
   gDuel: 'Duels', gDuelT: 'Fight 1v1 with your own items in a huge arena with a real landscape inside. Nobody gets out, and the winner takes everything.',
-  gDun: 'Boss dungeons', gDunT: 'Three caves for up to four players. The boss at the end drops a chest, and with some luck one of 13 relic weapons.',
+  gDun: 'Boss dungeons', gDunT: 'Three caves for you and as many friends as you like. The boss at the end drops a chest, and with some luck one of 13 relic weapons.',
   gKe: 'Kill effects', gKeT: '51 effects that play when you win a fight, from a rubber duck to a supernova.',
   gEv: 'Events', gEvT: 'Team fights, spleef, parkour, murder mystery and more. Your own items stay safe.',
   gSt: 'The ChickenSMP share', gStT: 'It costs $1,000 for every player online. Buy when it is quiet, sell when it is full.',
@@ -174,7 +176,7 @@ const DE = {
   rowSub: 'Java und Bedrock, Version 1.21 oder neuer', copyIpBtn: 'IP kopieren', plOnline: 'Spieler online', rowHint: 'Serveradresse kopieren',
   gTitle: 'Hier fängst du an', gIntro: 'Gib den Befehl im Chat ein, sobald du auf dem Server bist.', cmdCopied: 'Befehl kopiert',
   gDuel: 'Duelle', gDuelT: 'Kämpfe 1v1 mit deinen eigenen Items in einer riesigen Arena mit echter Landschaft. Niemand kommt raus, und der Gewinner bekommt alles.',
-  gDun: 'Boss-Dungeons', gDunT: 'Drei Höhlen für bis zu vier Spieler. Der Boss am Ende lässt eine Truhe fallen, mit etwas Glück mit einer von 13 Relikt-Waffen.',
+  gDun: 'Boss-Dungeons', gDunT: 'Drei Höhlen für dich und so viele Freunde, wie du willst. Der Boss am Ende lässt eine Truhe fallen, mit etwas Glück mit einer von 13 Relikt-Waffen.',
   gKe: 'Kill-Effekte', gKeT: '51 Effekte, die laufen, wenn du einen Kampf gewinnst, von der Gummiente bis zur Supernova.',
   gEv: 'Events', gEvT: 'Teamkämpfe, Spleef, Parkour, Murder Mystery und mehr. Deine eigenen Items bleiben sicher.',
   gSt: 'Die ChickenSMP-Aktie', gStT: 'Sie kostet 1.000 $ pro Spieler online. Kauf, wenn wenig los ist, verkauf, wenn es voll ist.',

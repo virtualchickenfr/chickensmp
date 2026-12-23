@@ -7,12 +7,18 @@ updates:
     date: "23 December 2026"
     entries:
       - icon: relic/emberreaper
-        name: "STRONGER RELICS"
+        name: "BETTER RELIC ATTACKS"
         text:
-          - "All dungeon relics hit 130% harder and"
-          - "are fully enchanted now. The ones you"
-          - "already own are updated too."
+          - "Relic attacks are ready sooner, and all"
+          - "relics are fully enchanted, also the"
+          - "ones you already own."
           - "&#FCE300/dungeon relics &7shows them all"
+      - icon: player_head
+        name: "NO PARTY LIMIT"
+        text:
+          - "Take as many friends into the dungeons"
+          - "as you like."
+          - "&#FCE300/dungeon invite <player>"
       - icon: snowball
         name: "CHRISTMAS SALE"
         text:

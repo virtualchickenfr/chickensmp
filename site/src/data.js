@@ -12,19 +12,19 @@ export const num = (s) => Number(String(s).replace(/[^0-9.]/g, ''));
 export const salePrice = (s) => euro(Math.round(num(s) * (1 - SALE.off) * 100) / 100);
 
 export const RELICS = [
-  ['winterpiercer', 'Winterpiercer', 'legendary', 'frost', 12, 'Throw the spear. It freezes the target, bursts into ice and flies back to you.', 'Wirf den Speer. Er friert dein Ziel ein, platzt in Eis und fliegt zu dir zurück.'],
-  ['icebreaker', 'Icebreaker', 'epic', 'frost', 12, 'Split the ground. A line of ice spikes breaks out in front of you.', 'Spalte den Boden. Vor dir bricht eine Reihe Eisstacheln heraus.'],
-  ['blizzard_staff', 'Blizzard Staff', 'rare', 'frost', 8, 'Fire five ice shards that find their target on their own.', 'Feuere fünf Eissplitter ab, die ihr Ziel selbst finden.'],
+  ['winterpiercer', 'Winterpiercer', 'legendary', 'frost', 9, 'Throw the spear. It freezes the target, bursts into ice and flies back to you.', 'Wirf den Speer. Er friert dein Ziel ein, platzt in Eis und fliegt zu dir zurück.'],
+  ['icebreaker', 'Icebreaker', 'epic', 'frost', 9, 'Split the ground. A line of ice spikes breaks out in front of you and bursts at its end.', 'Spalte den Boden. Vor dir bricht eine Reihe Eisstacheln heraus, die am Ende zerplatzt.'],
+  ['blizzard_staff', 'Blizzard Staff', 'rare', 'frost', 6, 'Fire seven ice shards that find their target on their own.', 'Feuere sieben Eissplitter ab, die ihr Ziel selbst finden.'],
   ['frostfang_crown', "Frostfang's Crown", 'epic', 'frost', 60, 'You can never freeze. Below four hearts an ice shield protects you.', 'Du frierst nie ein. Unter vier Herzen schützt dich ein Eisschild.'],
-  ['emberreaper', 'Emberreaper', 'legendary', 'molten', 12, 'Throw the scythe. It burns everyone it cuts and flies back to you.', 'Wirf die Sense. Sie verbrennt jeden, den sie trifft, und fliegt zu dir zurück.'],
-  ['wardenbreaker', 'Wardenbreaker', 'epic', 'molten', 14, 'Slam the ground. The shock wave throws everyone near you into the air.', 'Schlag auf den Boden. Die Schockwelle wirft alle um dich herum in die Luft.'],
-  ['cinder_fang', 'Cinder Fang', 'rare', 'molten', 8, 'Dash forward in flames and burn everyone in your way.', 'Spring in Flammen nach vorne und verbrenne jeden, der im Weg steht.'],
+  ['emberreaper', 'Emberreaper', 'legendary', 'molten', 9, 'Throw the scythe. It burns everyone it cuts, explodes at the farthest point and flies back to you.', 'Wirf die Sense. Sie verbrennt jeden, den sie trifft, explodiert am weitesten Punkt und fliegt zu dir zurück.'],
+  ['wardenbreaker', 'Wardenbreaker', 'epic', 'molten', 11, 'Slam the ground. The shock wave throws everyone near you into the air.', 'Schlag auf den Boden. Die Schockwelle wirft alle um dich herum in die Luft.'],
+  ['cinder_fang', 'Cinder Fang', 'rare', 'molten', 6, 'Dash forward in flames and burn everyone in your way. It ends with an explosion.', 'Spring in Flammen nach vorne und verbrenne jeden, der im Weg steht. Am Ende kommt eine Explosion.'],
   ['warden_horns', "Warden's Horns", 'epic', 'molten', 60, 'Fire and lava can’t hurt you. Below four hearts you get stronger.', 'Feuer und Lava machen dir nichts. Unter vier Herzen wirst du stärker.'],
-  ['voidreaper', 'Voidreaper', 'legendary', 'void', 14, 'Throw the scythe. Click again while it flies to teleport to it.', 'Wirf die Sense. Klick nochmal, während sie fliegt, und du teleportierst dich zu ihr.'],
-  ['riftblade', 'Riftblade', 'epic', 'void', 10, 'Blink seven blocks forward and cut everyone on the way.', 'Spring sieben Blöcke nach vorne und triff jeden auf dem Weg.'],
-  ['singularity', 'Singularity', 'rare', 'void', 20, 'Throw a black hole. It pulls enemies in and collapses after three seconds.', 'Wirf ein schwarzes Loch. Es zieht Gegner an und fällt nach drei Sekunden zusammen.'],
-  ['voidstring', 'Voidstring', 'epic', 'void', 16, 'Full shots fly dead straight. Sneak while shooting to call down a rain of stars.', 'Volle Schüsse fliegen schnurgerade. Geduckt rufst du einen Sternenregen.'],
-  ['trinity', 'Trinity', 'mythic', 'any', 7, 'Every swing is another element: a fire wave, an ice wave, a void wave.', 'Jeder Schlag ist ein anderes Element: Feuerwelle, Eiswelle, Leerenwelle.'],
+  ['voidreaper', 'Voidreaper', 'legendary', 'void', 11, 'Throw the scythe. Click again while it flies to teleport to it with a shock wave.', 'Wirf die Sense. Klick nochmal, während sie fliegt, und du teleportierst dich mit einer Schockwelle zu ihr.'],
+  ['riftblade', 'Riftblade', 'epic', 'void', 8, 'Blink nine blocks forward and cut everyone on the way twice.', 'Spring neun Blöcke nach vorne und triff jeden auf dem Weg zweimal.'],
+  ['singularity', 'Singularity', 'rare', 'void', 16, 'Throw a black hole. It pulls enemies in and collapses after three seconds.', 'Wirf ein schwarzes Loch. Es zieht Gegner an und fällt nach drei Sekunden zusammen.'],
+  ['voidstring', 'Voidstring', 'epic', 'void', 12, 'Full shots fly dead straight. Sneak while shooting to call down a rain of stars.', 'Volle Schüsse fliegen schnurgerade. Geduckt rufst du einen Sternenregen.'],
+  ['trinity', 'Trinity', 'mythic', 'any', 6, 'Every swing is another element: a fire wave, an ice wave, a void wave.', 'Jeder Schlag ist ein anderes Element: Feuerwelle, Eiswelle, Leerenwelle.'],
 ].map(([id, name, rarity, from, cd, en, de]) => ({ id, name, rarity, from, cd, en, de }));
 
 export const BOSSES = [
