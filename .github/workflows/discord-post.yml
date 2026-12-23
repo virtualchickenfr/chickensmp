@@ -1,0 +1,20 @@
+name: discord-post
+# Posts a text the owner approved into the Discord update channel.
+on:
+  workflow_dispatch:
+    inputs:
+      text: { description: Message, required: false, type: string }
+      ping: { description: Allow pings, required: false, type: boolean, default: false }
+      test: { description: Only check the webhook, required: false, type: boolean, default: false }
+permissions: { contents: read }
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/discord-post.mjs
+        env:
+          HOOK: ${{ secrets.DISCORD_UPDATE_WEBHOOK }}
+          TEXT: ${{ inputs.text }}
+          PING: ${{ inputs.ping }}
+          TEST: ${{ inputs.test }}
