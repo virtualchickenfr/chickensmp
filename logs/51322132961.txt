@@ -1,0 +1,9 @@
+run 51322132961 – backup tasks
+
+[11:34:44] server state: running, ram 2.6 GB, disk 64.4 GB
+[11:34:45] api POST /schedules/98/tasks
+{"object":"schedule_task","attributes":{"id":193,"sequence_id":1,"action":"command","payload":"save-all","time_offset":0,"is_queued":false,"continue_on_failure":true,"created_at":"2026-12-23T12:34:45+01:00","updated_at":"2026-12-23T12:34:45+01:00"}}
+[11:34:45] api POST /schedules/98/tasks
+{"object":"schedule_task","attributes":{"id":194,"sequence_id":2,"action":"backup","payload":"","time_offset":30,"is_queued":false,"continue_on_failure":false,"created_at":"2026-12-23T12:34:45+01:00","updated_at":"2026-12-23T12:34:45+01:00"}}
+[11:34:45] api GET /schedules/98
+{"object":"server_schedule","attributes":{"id":98,"name":"Daily backup 04:07","cron":{"day_of_week":"*","day_of_month":"*","month":"*","hour":"4","minute":"7"},"is_active":true,"is_processing":false,"only_when_online":false,"last_run_at":null,"next_run_at":"2026-12-24T04:07:00+01:00","created_at":"2026-12-23T12:34:09+01:00","updated_at":"2026-12-23T12:34:45+01:00","relationships":{"tasks":{"object":"list","data":[{"object":"schedule_task","attributes":{"id":193,"sequence_id":1,"action":"command","payload":"save-all","time_offset":0,"is_queued":false,"continue_on_failure":true,"created_at":"2026-12-23T12:34:45+01:00","updated_at":"2026-12-23T12:34:45+01:00"}},{"object":"schedule_task","attributes":{"id":194,"sequence_id":2,"action":"backup","payload":"","time_offset":30,"is_queued":false,"continue_on_failure":false,"created_at":"2026-12-23T12:34:45+01:00","updated_at":"2026-12-23T12:34:45+01:00"}}]}}}}
