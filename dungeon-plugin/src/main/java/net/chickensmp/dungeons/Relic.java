@@ -7,8 +7,10 @@ import io.papermc.paper.datacomponent.item.ItemLore;
 import io.papermc.paper.datacomponent.item.TooltipDisplay;
 import io.papermc.paper.datacomponent.item.UseCooldown;
 import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 import net.kyori.adventure.key.Key;
 import net.kyori.adventure.text.Component;
 import org.bukkit.Color;
@@ -16,6 +18,7 @@ import org.bukkit.Material;
 import org.bukkit.NamespacedKey;
 import org.bukkit.attribute.Attribute;
 import org.bukkit.attribute.AttributeModifier;
+import org.bukkit.enchantments.Enchantment;
 import org.bukkit.inventory.EquipmentSlot;
 import org.bukkit.inventory.EquipmentSlotGroup;
 import org.bukkit.inventory.ItemStack;
@@ -140,7 +143,45 @@ enum Relic {
         }
         it.setData(DataComponentTypes.LORE, ItemLore.lore(lore(rs)));
         it.setData(DataComponentTypes.TOOLTIP_DISPLAY, TooltipDisplay.tooltipDisplay().build());
+        enchant(it, rs);
         return it;
+    }
+
+    /** Every useful enchantment at its highest level. No Fire Aspect on ice weapons: fire takes the freezing away. */
+    Map<Enchantment, Integer> enchantments() {
+        Map<Enchantment, Integer> m = new LinkedHashMap<>();
+        if (helmet()) {
+            m.put(Enchantment.PROTECTION, 4);
+            m.put(Enchantment.RESPIRATION, 3);
+            m.put(Enchantment.AQUA_AFFINITY, 1);
+        } else if (base == Material.BOW) {
+            m.put(Enchantment.POWER, 5);
+            m.put(Enchantment.FLAME, 1);
+            m.put(Enchantment.INFINITY, 1);
+        } else {
+            m.put(Enchantment.SHARPNESS, 5);
+            if (base == Material.NETHERITE_AXE) {
+                m.put(Enchantment.EFFICIENCY, 5);
+                m.put(Enchantment.FORTUNE, 3);
+            } else {
+                if (!theme.equals("frost")) m.put(Enchantment.FIRE_ASPECT, 2);
+                m.put(Enchantment.LOOTING, 3);
+                m.put(Enchantment.SWEEPING_EDGE, 3);
+            }
+        }
+        m.put(Enchantment.UNBREAKING, 3);
+        m.put(Enchantment.MENDING, 1);
+        return m;
+    }
+
+    /** Adds what is missing, never lowers a level a player has put on it. */
+    private void enchant(ItemStack it, Relics rs) {
+        if (!rs.enchanted) return;
+        enchantments().forEach((e, l) -> {
+            if (it.getEnchantmentLevel(e) < l) it.addUnsafeEnchantment(e, l);
+        });
+        // the shimmer would cover the textures of the 3D models
+        if (!Boolean.FALSE.equals(it.getData(DataComponentTypes.ENCHANTMENT_GLINT_OVERRIDE))) it.setData(DataComponentTypes.ENCHANTMENT_GLINT_OVERRIDE, false);
     }
 
     private ItemAttributeModifiers attributes(Relics rs) {
@@ -149,8 +190,9 @@ enum Relic {
             .addModifier(Attribute.ATTACK_SPEED, new AttributeModifier(NamespacedKey.minecraft("base_attack_speed"), speed - 4, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.MAINHAND)).build();
     }
 
-    /** Relics that players already own get the current damage too. */
+    /** Relics that players already own get the current damage and enchantments too. */
     void refresh(ItemStack it, Relics rs) {
+        enchant(it, rs);
         if (helmet() || base == Material.BOW) return;
         ItemAttributeModifiers m = it.getData(DataComponentTypes.ATTRIBUTE_MODIFIERS);
         if (m != null) for (ItemAttributeModifiers.Entry e : m.modifiers())

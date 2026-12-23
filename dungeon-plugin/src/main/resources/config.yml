@@ -74,10 +74,12 @@ relics:
   # Relics of this rarity and better are announced to the whole server
   broadcast-from: LEGENDARY
   # Damage of the abilities: everything / extra factor against players
-  ability-damage: 1.5
+  ability-damage: 3.45
   ability-damage-players: 1.0
-  # Damage of normal hits and arrows (1.0 = like in the item list, 1.5 = 50 % more)
-  weapon-damage: 1.5
+  # Damage of normal hits and arrows (1.0 = like in the item list, 3.45 = 1.5 x 2.3)
+  weapon-damage: 3.45
+  # Relics come fully enchanted, the ones players already own too
+  enchanted: true
   # A relic weapon in the off hand hangs on the player's back
   offhand-on-back: true
   # No abilities in these worlds (* at the end = every world that starts like this)

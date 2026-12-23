@@ -87,7 +87,7 @@ final class Relics implements Listener {
     private final Set<Entity> fx = new HashSet<>();
     private final Map<UUID, Boolean> stars = new HashMap<>();
     // config
-    boolean enabled;
+    boolean enabled, enchanted = true;
     double damageMult, pvpMult, meleeMult = 1;
     boolean onBack = true;
     List<String> blockedWorlds = List.of();
@@ -107,6 +107,7 @@ final class Relics implements Listener {
         damageMult = Math.max(0, c.getDouble("relics.ability-damage", 1.0));
         pvpMult = Math.max(0, c.getDouble("relics.ability-damage-players", 1.0));
         meleeMult = Math.max(0.1, c.getDouble("relics.weapon-damage", 1.0));
+        enchanted = c.getBoolean("relics.enchanted", true);
         onBack = c.getBoolean("relics.offhand-on-back", true);
         blockedWorlds = c.getStringList("relics.blocked-worlds");
         cooldownCfg.clear();
@@ -1108,7 +1109,7 @@ final class Relics implements Listener {
     private void passives() {
         if (!enabled) return;
         for (Player p : Bukkit.getOnlinePlayers()) {
-            for (ItemStack it : new ItemStack[] {p.getInventory().getItemInMainHand(), p.getInventory().getItemInOffHand()}) {
+            for (ItemStack it : p.getInventory().getContents()) {
                 Relic x = Relic.of(it);
                 if (x != null) x.refresh(it, this);
             }
@@ -1222,6 +1223,15 @@ final class Relics implements Listener {
         if (thrown.containsKey(e.getPlayer().getUniqueId())) return;
         ItemStack it = e.getPlayer().getInventory().getItem(e.getNewSlot());
         if (fix(it)) e.getPlayer().getInventory().setItem(e.getNewSlot(), it);
+    }
+
+    /** Relics get their enchantments back, so a grindstone would be endless XP. */
+    @EventHandler(priority = EventPriority.HIGHEST)
+    public void onGrindstone(org.bukkit.event.inventory.PrepareGrindstoneEvent e) {
+        for (ItemStack it : e.getInventory().getContents()) if (Relic.of(it) != null) {
+            e.setResult(null);
+            return;
+        }
     }
 
     // EconomyCore gives every item a sell price: relics are taken out of the inventory while a sell command runs
