@@ -1,0 +1,13 @@
+run 51338275250 – stocks ok
+
+[13:00:28] server state: running, ram 2.7 GB, disk 64.4 GB
+[13:00:30] > stocks info
+    stocks info
+    [14:00:28 INFO]: STOCKS » Price $1,000, players counted 0/0, shares sold 0, record $1,000
+[13:00:31] log /logs/latest.log (0 chars, grep Stocks.*(WARN|ERROR|SEVERE)|Exception)
+-----8<-----
+
+-----8<-----
+[13:00:33] > minecraft:list
+    minecraft:list
+    [14:00:31 INFO]: There are 0 of a max of 500 players online: 
