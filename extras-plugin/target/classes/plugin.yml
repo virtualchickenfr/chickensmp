@@ -1,5 +1,5 @@
 name: ChickenSMPExtras
-version: "1.6.0"
+version: "1.8.0"
 main: net.chickensmp.extras.Extras
 api-version: "1.21"
 author: ChickenSMP
@@ -15,6 +15,10 @@ commands:
     usage: /staffhelp [category]
     permission: chickensmp.support.see
     aliases: [staffcommands, staffcmds, sh]
+  updates:
+    description: Shows the latest server update
+    usage: /updates
+    aliases: [update, changelog, news, whatsnew]
   claimkeys:
     description: Open a key claim window (players type W in chat)
     permission: chickensmp.extras.admin

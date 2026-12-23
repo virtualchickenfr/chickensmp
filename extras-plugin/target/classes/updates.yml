@@ -1,0 +1,51 @@
+# The update screen players see once after they join (and with /updates). Newest update first.
+# id = has to be new for every update, so everyone sees it again. Reload: /updates reload
+# icon = item name or a model of the resource pack (relic/voidreaper)
+updates:
+  - id: "2026-12-23"
+    title: "THE BIG UPDATE"
+    date: "23 December 2026"
+    entries:
+      - icon: nether_star
+        name: "51 NEW KILL EFFECTS"
+        text:
+          - "All of them are new, with their own 3D"
+          - "models: Kraken, Supernova, Time Stop,"
+          - "Express Train, Grim Reaper and more."
+          - "&#FCE300/ke &7opens your collection"
+      - icon: relic/voidreaper
+        name: "13 DUNGEON RELICS"
+        text:
+          - "Every dungeon boss drops a chest with"
+          - "custom weapons. Throw scythes, split the"
+          - "ground or open a black hole."
+          - "&#FCE300/dungeon relics &7shows them all"
+      - icon: relic/trinity
+        name: "WEAPONS ON YOUR BACK"
+        text:
+          - "Hold a relic weapon in your off hand and"
+          - "everyone sees it on your back."
+          - "All relic weapons are now 50% stronger."
+      - icon: music_disc_pigstep
+        name: "BOSS MUSIC"
+        text:
+          - "Every boss has its own track."
+          - "&#FCE300/dungeon music &7turns it off"
+      - icon: firework_rocket
+        name: "NEW EVENT ISLAND"
+        text:
+          - "The event lobby is a new floating island"
+          - "and event items have their own textures."
+      - icon: item_frame
+        name: "NEW MENUS"
+        text:
+          - "Every menu has a clear dark look."
+      - icon: grass_block
+        name: "BEDROCK IS BACK"
+        text:
+          - "Join on chickensmp.net with port 4177."
+    buttons:
+      - text: "Kill Effects"
+        command: "ke"
+      - text: "Open Dungeons"
+        command: "dungeon"

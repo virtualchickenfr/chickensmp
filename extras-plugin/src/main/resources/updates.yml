@@ -36,6 +36,10 @@ updates:
         text:
           - "The event lobby is a new floating island"
           - "and event items have their own textures."
+      - icon: snowball
+        name: "WINTER AT SPAWN"
+        text:
+          - "Snow covers the whole spawn."
       - icon: item_frame
         name: "NEW MENUS"
         text:
