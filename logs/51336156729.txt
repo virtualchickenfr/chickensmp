@@ -1,0 +1,109 @@
+run 51336156729 – stocks 4
+
+[12:48:58] server state: running, ram 2.5 GB, disk 64.4 GB
+[12:48:59] backup /plugins/ChickenSMPStocks/data.yml -> /plugins/ChickenSMPStocks/data.yml.bak-2026-12-23
+[12:49:00] renamed /plugins/ChickenSMPStocks/config.yml -> config.yml.bak-2026-12-23
+[12:49:00] wrote stocks-plugin/src/main/resources/config.yml -> /plugins/ChickenSMPStocks/config.yml (2021 chars)
+[12:49:00] renamed /plugins/ChickenSMPStocks-2.7.0.jar -> ChickenSMPStocks-2.7.0.jar.disabled
+[12:49:01] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/bc3e8a015f1056e5fe6b91dde481e8eacae40a62/ChickenSMPStocks.jar -> /plugins/ChickenSMPStocks-4.0.0.jar
+[12:49:02] sha1 /plugins/ChickenSMPStocks-4.0.0.jar 0c060fbafe7d0a30c50fdf093b751b1bc1379e1b 44287
+[12:49:02] backup /plugins/ChickenSMPAC-plus/config.yml -> /plugins/ChickenSMPAC-plus/config.yml.bak-2026-12-23
+[12:49:03] replace /plugins/ChickenSMPAC-plus/config.yml: (stock-hologram:\s*\n(?:\s*#.*\n)*\s*enabled: )true -> $1false
+[12:49:03] backup /plugins/EconomyCore/economy/menus/guide.yml -> /plugins/EconomyCore/economy/menus/guide.yml.bak-2026-12-23
+[12:49:04] replace /plugins/EconomyCore/economy/menus/guide.yml: &fTrade ores on the market\."\n(\s*- ")&fBuy low, sell high! -> &fThe share price is $$1,000"
+$1&ffor every player online.
+[12:49:04] read /plugins/EconomyCore/economy/menus/guide.yml (74 chars, grep share price|every player)
+-----8<-----
+      - "&fThe share price is $1,000"
+      - "&ffor every player online."
+-----8<-----
+[12:49:04] renamed /plugins/ChickenSMPPackHost/pack.zip -> pack.zip.bak-2026-12-23c
+[12:49:06] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/bc3e8a015f1056e5fe6b91dde481e8eacae40a62/pack-2026-12-23d.zip -> /plugins/ChickenSMPPackHost/pack.zip
+[12:49:08] sha1 /plugins/ChickenSMPPackHost/pack.zip f1a3c963f31f0832a520a0575ebfa8630650ffd4 7840700
+[12:49:10] > packhost apply
+    packhost apply
+    [13:49:08 INFO]: [ChickenSMPPackHost] Loaded pack.zip: 7656 KB, SHA1 f1a3c963f31f0832a520a0575ebfa8630650ffd4
+    [13:49:08 INFO]: New pack is served now. SHA1 f1a3c963f31f0832a520a0575ebfa8630650ffd4
+    [13:49:08 INFO]: Link and SHA1 written to server.properties (backup: server.properties.bak-packhost).
+    [13:49:08 INFO]: Restart the server so players get the new pack.
+[12:49:10] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (2333 chars)
+[12:49:12] > minecraft:tell @a The server restarts in 60 seconds for the new stock market. It is back in about a minute.
+    minecraft:tell @a The server restarts in 60 seconds for the new stock market. It is back in about a minute.
+    [13:49:11 INFO]: You whisper to CarbonCPVP: The server restarts in 60 seconds for the new stock market. It is back in about a minute.
+[12:50:12] not seen within 60s: ~never~
+[12:50:14] > save-all
+    save-all
+    [13:50:13 INFO]: Saving the game (this may take a moment!)
+    [13:50:13 INFO]: Saved the game
+[12:50:20] not seen within 6s: ~never~
+[12:50:22] players: [13:50:21 INFO]: There are 1 of a max of 500 players online: CarbonCPVP
+[12:50:22] restart sent
+[12:50:56] seen: [13:50:55 INFO]: [Geyser-Spigot] Done (3.597s)! Run /geyser help for help!
+[12:51:10] not seen within 14s: ~never~
+[12:51:12] log /logs/latest.log (2974 chars, grep Stocks|ERROR|Exception|PackHost)
+-----8<-----
+[13:50:28] [Paper Plugin Remapper Thread - 0/INFO]: [PluginRemapper] Remapping plugin 'plugins/ChickenSMPStocks-4.0.0.jar'...
+[13:50:28] [Paper Plugin Remapper Thread - 0/INFO]: [PluginRemapper] Done remapping plugin 'plugins/ChickenSMPStocks-4.0.0.jar' in 166ms.
+ - AntiFlood (1.0.0), AttributeSwapFixer (1.0), Auction (1.0.22), AuraOwner (1.0.0), AxiomPaper (6.0.1+1.21.11), ChickenQuests (1.0.0), ChickenSMPAC (2.1.2), ChickenSMPAC-plus (1.10.0), ChickenSMPAdmin (1.0.0), ChickenSMPAntiLag (1.0.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPAutoFish (1.0.0), ChickenSMPBoards (1.25.2), ChickenSMPBorderFix (1.1.0), ChickenSMPChickenRun (1.0.0), ChickenSMPCodes (1.0.0), ChickenSMPDaily (1.2.0), ChickenSMPDungeons (1.8.1), ChickenSMPEnderchest (1.0.0), ChickenSMPEvents (1.15.0), ChickenSMPExtras (1.8.0), ChickenSMPFarms (1.0.0), ChickenSMPGuiClean (1.2.0), ChickenSMPInput (1.0.0), ChickenSMPJoinAlert (1.0.0), ChickenSMPKeyAll (1.2.2), ChickenSMPKillEffects (5.0.0), ChickenSMPLagGuard (1.0.0), ChickenSMPLogo (1.0.1), ChickenSMPMiniGames (1.0.0), ChickenSMPMoneyBat (1.0.1), ChickenSMPNick (1.2.3), ChickenSMPNpcFX (1.4.0), ChickenSMPPackHost (1.3.0), ChickenSMPPayHistory (1.0.0), ChickenSMPReferral (1.0.0), ChickenSMPRestart (1.0.0), ChickenSMPShield (1.1.0), ChickenSMPSign (1.3.0), ChickenSMPSpawn (1.0.0), ChickenSMPStocks (4.0.0), ChickenSMPTotemPop (1.0.0), ChickenSMPTpAll (1.0.0), ChickenSMPWebAdmin (1.0.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.0.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.1), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LowestPrefix (1.1.0), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), RtpLock (1.0.1), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
+[13:50:41] [Server thread/INFO]: [ChickenSMPPackHost] Loading server plugin ChickenSMPPackHost v1.3.0
+[13:50:41] [Server thread/INFO]: [ChickenSMPStocks] Loading server plugin ChickenSMPStocks v4.0.0
+[13:50:48] [Server thread/INFO]: [ChickenSMPPackHost] Enabling ChickenSMPPackHost v1.3.0
+[13:50:48] [Server thread/INFO]: [ChickenSMPPackHost] Loaded pack.zip: 7656 KB, SHA1 f1a3c963f31f0832a520a0575ebfa8630650ffd4
+[13:50:48] [Server thread/INFO]: [ChickenSMPPackHost] Serving the resource pack on http://node2.penguhost.com:4309/pack.zip
+[13:50:49] [Server thread/INFO]: [ChickenSMPStocks] Enabling ChickenSMPStocks v4.0.0
+[13:51:01] [Server thread/INFO]: [ChickenSMPStocks] Old stocks paid out: 10 players, $23,165,493
+-----8<-----
+[12:51:12] ls /plugins/ChickenSMPStocks
+            1195  2026-12-23T13:51  trades.log
+            1357  2026-12-23T13:51  share.yml
+            5136  2026-12-23T13:51  data.yml.old-stocks
+            6280  2026-12-23T13:48  data.yml.bak-2026-12-23
+            4391  2026-11-25T20:06  data.yml.bak-2026-11-25-v3
+            6655  2026-11-25T15:40  data.yml.bak-2026-11-25
+            3959  2026-12-22T22:39  config.yml.bak-2026-12-23
+            3905  2026-12-22T22:39  config.yml.bak-2026-12-22-style
+            2723  2026-11-25T16:57  config.yml.bak-2026-11-25-v3
+            7248  2026-11-22T20:57  config.yml.bak-2026-11-25
+            7086  2026-11-22T20:57  config.yml.bak-2.5
+            4513  2026-11-22T19:42  config.yml.bak-1.0
+            2022  2026-12-23T13:49  config.yml
+[12:51:13] read /plugins/ChickenSMPStocks/trades.log (1195 chars)
+-----8<-----
+2026-12-23 13:51:01 old stocks CarbonCPVP gets $439,789
+2026-12-23 13:51:01 old stocks CarbonCPVP paid, balance $0 -> $0
+2026-12-23 13:51:01 old stocks Fuzed_d gets $16,889,260
+2026-12-23 13:51:01 old stocks Fuzed_d paid, balance $0 -> $0
+2026-12-23 13:51:01 old stocks VillainsAreMade gets $5,581
+2026-12-23 13:51:01 old stocks VillainsAreMade paid, balance $0 -> $0
+2026-12-23 13:51:01 old stocks VerySteve gets $1,394,582
+2026-12-23 13:51:01 old stocks VerySteve paid, balance $0 -> $0
+2026-12-23 13:51:01 old stocks KinqV1 gets $16,836
+2026-12-23 13:51:01 old stocks KinqV1 paid, balance $0 -> $0
+2026-12-23 13:51:01 old stocks NullReferenz gets $83,675
+2026-12-23 13:51:01 old stocks NullReferenz paid, balance $0 -> $0
+2026-12-23 13:51:01 old stocks xdenis20 gets $1,394,582
+2026-12-23 13:51:01 old stocks xdenis20 paid, balance $0 -> $0
+2026-12-23 13:51:01 old stocks HaseMitDerNase gets $1,546,454
+2026-12-23 13:51:01 old stocks HaseMitDerNase paid, balance $0 -> $0
+2026-12-23 13:51:01 old stocks _EMK4_ gets $153
+2026-12-23 13:51:01 old stocks _EMK4_ paid, balance $0 -> $0
+2026-12-23 13:51:01 old stocks Z4QO gets $1,394,582
+2026-12-23 13:51:01 old stocks Z4QO paid, balance $0 -> $0
+
+-----8<-----
+[12:51:14] > stocks info
+    stocks info
+    [13:51:13 INFO]: STOCKS » Price $1,000, players counted 1/1, shares sold 0, record $0, opens in 4m 37s
+[12:51:16] > winter status
+    winter status
+    [13:51:15 INFO]: WINTER » Snow is on.
+[12:51:18] > maintenance status
+    maintenance status
+    [13:51:16 INFO]: [Maintenance] Maintenance mode is currently enabled and will be disabled in 1 hour 8 minutes 46 seconds.
+[12:51:20] > minecraft:list
+    minecraft:list
+    [13:51:18 INFO]: There are 1 of a max of 500 players online: CarbonCPVP
+[12:51:22] > mspt
+    mspt
+    [13:51:20 INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
+    [13:51:20 INFO]: ◴ 3.7/1.7/31.1, 4.0/1.7/31.1, 5.7/0.6/199.6
