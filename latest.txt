@@ -1,15 +1,19 @@
-run 51352164878 – connection check
+run 51352318840 – players?
 
-[14:09:29] server state: running, ram 3.5 GB, disk 64.4 GB
-[14:09:29] api GET /resources
-{"object":"stats","attributes":{"current_state":"running","is_suspended":false,"resources":{"memory_bytes":3522699264,"cpu_absolute":4.406,"disk_bytes":64404569248,"network_rx_bytes":14805164,"network_tx_bytes":123911563,"uptime":2061213}}}
-[14:09:31] > minecraft:list
+[14:10:19] server state: running, ram 3.5 GB, disk 64.4 GB
+[14:10:21] > minecraft:list
     minecraft:list
-    [15:09:29 INFO]: There are 0 of a max of 500 players online: 
-[14:09:32] log /logs/latest.log (277 chars, grep ERROR)
+    [15:10:20 INFO]: There are 0 of a max of 500 players online: 
+[14:11:01] not seen within 40s: ~never~
+[14:11:03] > minecraft:list
+    minecraft:list
+    [15:11:02 INFO]: There are 2 of a max of 500 players online: Graskopf64, ySnqwy
+[14:11:04] log /logs/latest.log (877 chars, grep App backend unreachable|Signaling Exception)
 -----8<-----
 [15:01:16] [nioEventLoopGroup-9-1/ERROR]: [com.rtm516.mcxboxbroadcast.core.nethernet.HttpRelaySignaling] Signaling Exception: Connection reset
-[15:06:10] [ForkJoinPool.commonPool-worker-15/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+[15:01:19] [ForkJoinPool.commonPool-worker-6/WARN]: [ChickenSMPApp] App backend unreachable: java.net.http.HttpTimeoutException: request timed out
+[15:01:19] [ForkJoinPool.commonPool-worker-6/WARN]: [ChickenSMPApp] App backend unreachable: java.net.http.HttpTimeoutException: request timed out
+[15:01:19] [ForkJoinPool.commonPool-worker-6/WARN]: [ChickenSMPApp] App backend unreachable: java.net.http.HttpTimeoutException: request timed out
+[15:01:19] [ForkJoinPool.commonPool-worker-6/WARN]: [ChickenSMPApp] App backend unreachable: java.net.http.HttpTimeoutException: request timed out
+[15:01:29] [ForkJoinPool.commonPool-worker-6/WARN]: [ChickenSMPApp] App backend unreachable: java.net.http.HttpTimeoutException: request timed out
 -----8<-----
-[14:09:32] api GET /resources
-{"object":"stats","attributes":{"current_state":"running","is_suspended":false,"resources":{"memory_bytes":3522699264,"cpu_absolute":4.406,"disk_bytes":64404569248,"network_rx_bytes":14805164,"network_tx_bytes":123911563,"uptime":2061213}}}
