@@ -1,0 +1,4 @@
+run 51296090712 – maintenance timer survives restart
+
+[09:18:26] server state: running, ram 2.7 GB, disk 64.4 GB
+[09:18:27] ERROR GET /files/contents?file=undefined -> 500 {"errors":[{"code":"DaemonConnectionException","status":"500","detail":"There was an error while communicating with the machine running this server. This error has been logged, please try again. (code: 500) (request_id: 48a38a7a-b671-405d-883e-8b0548b0737e)"}]}
