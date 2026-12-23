@@ -1,0 +1,65 @@
+run 51291877709 – pack link and shop files
+
+[08:56:35] server state: running, ram 2.7 GB, disk 64.4 GB
+[08:56:36] read /server.properties (144 chars, grep ^(resource-pack|resource-pack-sha1|server-ip|server-port)=)
+-----8<-----
+resource-pack=http\://node2.penguhost.com\:4309/pack.zip
+resource-pack-sha1=ce507b12d49d9ec07dab7a5637a41f22c437d32c
+server-ip=
+server-port=4049
+-----8<-----
+[08:56:36] read /plugins/ChickenSMPPackHost/config.yml (301 chars, grep host|port|url|address)
+-----8<-----
+# ChickenSMPPackHost: serves plugins/ChickenSMPPackHost/pack.zip over HTTP.
+# Players download it from http://<public-host>:<port>/pack.zip
+#   1. Upload the new zip as plugins/ChickenSMPPackHost/pack.zip (file manager)
+#   2. In the console: packhost apply
+port: 4309
+public-host: node2.penguhost.com
+-----8<-----
+[08:56:37] read /plugins/Geyser-Spigot/config.yml (255 chars, grep advertise|^ *address|167\.|^ *port)
+-----8<-----
+  address: 0.0.0.0
+  port: 4177
+    advertise-addresses:
+    # Finds this server's public address through STUN when "advertise-addresses" is empty.
+    # While set, players can only reach the media port through these relays, so "advertise-addresses" under
+-----8<-----
+[08:56:37] read /plugins/voicechat/voicechat-server.properties (87 chars, grep host|port=)
+-----8<-----
+port=-1
+# The hostname that clients should use to connect to the voice chat
+voice_host=
+-----8<-----
+[08:56:37] ls /plugins/EconomyCore/economy/shop
+             160  2026-09-29T20:26  sounds.yml
+           33028  2026-12-22T22:39  shop.yml.bak-2026-12-22-style
+           33029  2026-12-21T15:01  shop.yml.bak-2026-12-21
+           30136  2026-12-20T19:01  shop.yml.bak-2026-12-20
+           30159  2026-10-30T00:35  shop.yml.bak
+           33034  2026-12-22T22:39  shop.yml
+             352  2026-09-29T20:26  messages.yml
+            2418  2026-09-29T20:26  config.yml
+    d       4096  2026-12-10T20:36  gui
+[08:56:38] log /logs/latest.log (2375 chars, grep ^(?!.*\[/).*(ERROR|Exception|PackHost\]|Done \())
+-----8<-----
+[09:32:59] [Server thread/INFO]: [ChickenSMPPackHost] Loading server plugin ChickenSMPPackHost v1.3.0
+[09:33:07] [Server thread/INFO]: [ChickenSMPPackHost] Enabling ChickenSMPPackHost v1.3.0
+[09:33:07] [Server thread/INFO]: [ChickenSMPPackHost] Loaded pack.zip: 2222 KB, SHA1 ce507b12d49d9ec07dab7a5637a41f22c437d32c
+[09:33:07] [Server thread/INFO]: [ChickenSMPPackHost] Serving the resource pack on http://node2.penguhost.com:4309/pack.zip
+[09:33:10] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"167.233.141.33"}
+[09:33:10] [ForkJoinPool.commonPool-worker-1/INFO]: [ChickenSMPApp] Could not connect to the app backend: HTTP 403 {"error":"ip","ip":"167.233.141.33"}
+[09:33:14] [Server thread/INFO]: [Geyser-Spigot] Done (3.477s)! Run /geyser help for help!
+[09:33:15] [Server thread/INFO]: Done (28.747s)! For help, type "help"
+[09:33:45] [ForkJoinPool.commonPool-worker-6/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"167.233.141.33"}
+[09:34:17] [ForkJoinPool.commonPool-worker-6/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"167.233.141.33"}
+[09:34:19] [ForkJoinPool.commonPool-worker-6/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"167.233.141.33"}
+[09:34:21] [ForkJoinPool.commonPool-worker-6/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"167.233.141.33"}
+[09:34:23] [ForkJoinPool.commonPool-worker-6/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"167.233.141.33"}
+[09:34:25] [ForkJoinPool.commonPool-worker-6/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"167.233.141.33"}
+[09:34:27] [ForkJoinPool.commonPool-worker-6/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"167.233.141.33"}
+[09:34:29] [ForkJoinPool.commonPool-worker-6/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"167.233.141.33"}
+[09:34:29] [ForkJoinPool.commonPool-worker-6/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"167.233.141.33"}
+[09:38:45] [ForkJoinPool.commonPool-worker-9/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"167.233.141.33"}
+[09:43:45] [ForkJoinPool.commonPool-worker-11/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"167.233.141.33"}
+-----8<-----
