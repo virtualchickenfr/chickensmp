@@ -1,0 +1,13 @@
+run 51411253690 – party size unlimited
+
+[18:50:04] server state: running, ram 6.0 GB, disk 64.5 GB
+[18:50:05] backup /plugins/ChickenSMPDungeons/config.yml -> /plugins/ChickenSMPDungeons/config.yml.bak-2026-12-23h
+[18:50:05] replace /plugins/ChickenSMPDungeons/config.yml: ^party-max: \d+ -> party-max: 1000
+[18:50:07] > dungeon admin reload
+    dungeon admin reload
+    [19:50:05 INFO]: DUNGEONS » Config reloaded (max-slots needs a restart).
+[18:50:09] > list
+    list
+    [19:50:07 INFO]: There are 11 of a max of 500 players online: Graskopf64, Gurkibroky17, _EMK4_, DrCheese6293, Leogaus123, Fuzed_d, 2acceike, BanPending, Medium10, KinqV1, .Mathis4142418
+    [19:50:07 INFO]: _EMK4_ issued server command: /shop
+    [19:50:08 INFO]: 2acceike issued server command: /sell
