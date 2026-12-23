@@ -1,0 +1,20 @@
+run 51350349250 – fish sell jar
+
+[14:00:53] server state: running, ram 3.6 GB, disk 64.4 GB
+[14:00:54] backup /plugins/EconomyCore/economy/worth/worth.yml -> /plugins/EconomyCore/economy/worth/worth.yml.bak-2026-12-23
+[14:00:54] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/cff59b513d24c6a8c35567750ce6164591235509/ChickenFishSellExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenFishSellExpansion.jar
+[14:00:56] > maintenance status
+    maintenance status
+    [15:00:55 INFO]: [Maintenance] Maintenance mode is currently disabled.
+[14:00:58] > minecraft:list
+    minecraft:list
+    [15:00:56 INFO]: There are 4 of a max of 500 players online: CarbonCPVP, Globetroper42, _EMK4_, Medium10
+    [15:00:58 INFO]: xdenis20 (86f1c451-1569-4965-8186-72a0cecb5bf6) lost connection: Timed out
+[14:00:58] ls /plugins/PlaceholderAPI/expansions
+           13805  2026-09-29T22:48  Expansion-statistic.jar
+           20218  2026-10-26T18:29  Expansion-server.jar
+           22463  2026-09-29T22:48  Expansion-player.jar
+           18961  2026-09-29T22:59  Expansion-luckperms.jar
+            4332  2026-12-21T15:44  ChickenStatsExpansion-1.1.0.jar
+            4111  2026-12-21T15:45  ChickenPeakExpansion.jar
+            5958  2026-12-23T15:00  ChickenFishSellExpansion.jar

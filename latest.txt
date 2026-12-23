@@ -1,75 +1,20 @@
-run 51349563324 – 15:00 check + worth backup
+run 51350349250 – fish sell jar
 
-[13:57:12] server state: running, ram 3.5 GB, disk 64.4 GB
-[13:57:13] log /logs/latest.log (6211 chars, grep Enabling (EconomyCore|Tidal|Vault|PlaceholderAPI)|Tidal\]|maintenance)
------8<-----
- - AntiFlood (1.0.0), AttributeSwapFixer (1.0), Auction (1.0.22), AuraOwner (1.0.0), AxiomPaper (6.0.1+1.21.11), ChickenQuests (1.0.0), ChickenSMPAC (2.1.2), ChickenSMPAC-plus (1.10.0), ChickenSMPAdmin (1.0.0), ChickenSMPAntiLag (1.0.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPAutoFish (1.0.0), ChickenSMPBoards (1.25.2), ChickenSMPBorderFix (1.1.0), ChickenSMPChickenRun (1.0.0), ChickenSMPCodes (1.0.0), ChickenSMPDaily (1.2.0), ChickenSMPDuels (1.0.0), ChickenSMPDungeons (1.8.1), ChickenSMPEnderchest (1.0.0), ChickenSMPEvents (1.15.0), ChickenSMPExtras (1.8.0), ChickenSMPFarms (1.0.0), ChickenSMPGuiClean (1.2.0), ChickenSMPInput (1.0.0), ChickenSMPJoinAlert (1.0.0), ChickenSMPKeyAll (1.2.2), ChickenSMPKillEffects (5.0.0), ChickenSMPLagGuard (1.0.0), ChickenSMPLogo (1.0.1), ChickenSMPMiniGames (1.0.0), ChickenSMPMoneyBat (1.0.1), ChickenSMPNick (1.2.3), ChickenSMPNpcFX (1.4.0), ChickenSMPPackHost (1.3.0), ChickenSMPPayHistory (1.0.0), ChickenSMPReferral (1.0.0), ChickenSMPRestart (1.0.0), ChickenSMPShield (1.1.0), ChickenSMPSign (1.3.0), ChickenSMPSpawn (1.0.0), ChickenSMPStocks (4.0.0), ChickenSMPTotemPop (1.0.0), ChickenSMPTpAll (1.0.0), ChickenSMPWebAdmin (1.0.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.0.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.1), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LowestPrefix (1.1.0), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), RtpLock (1.0.1), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
-[14:35:22] [Server thread/INFO]: [Maintenance] Loading server plugin Maintenance v5.1.0
-[14:35:22] [Server thread/INFO]: [Tidal] Loading server plugin Tidal v1.0.1
-[14:35:24] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
-[14:35:26] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.12.3
-[14:35:28] [Server thread/INFO]: [EconomyCore] Enabling EconomyCore v1.0.9
-[14:35:29] [Server thread/INFO]: [Maintenance] Enabling Maintenance v5.1.0
-[14:35:29] [Server thread/INFO]: [Maintenance] Found interrupted endtimer from last uptime...
-[14:35:29] [Server thread/INFO]: [Maintenance] The timer has been continued - maintenance will be disabled in: 00:24:25
-[14:35:30] [Server thread/INFO]: [Tidal] Enabling Tidal v1.0.1
-[14:35:30] [Server thread/INFO]: [Tidal] Loaded 7 rarities, 100 fish, 4 money finds, 13 rods
-[14:35:30] [Server thread/INFO]: [Tidal] Tidal 1.0.0 | 100 fish | 13 rods | 1 fishing area(s) | economy: EconomyCore
-[14:35:39] [Craft Scheduler Thread - 0 - Maintenance/WARN]: [Maintenance] Newest version available: Version 5.1.1, you're on 5.1.0
-[14:36:04] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [LuckPerms, Maintenance, ChickenSMPJoinAlert, WorldGuard]
-[14:36:07] [Server thread/INFO]: [Maintenance] Maintenance mode is currently enabled and will be disabled in 23 minutes 56 seconds.
-[14:40:04] [Server thread/INFO]: [Maintenance] Maintenance mode will be disabled in 20 minutes.
-[14:40:36] [Server thread/INFO]: [ChickenSMPJoinAlert] KinqV1 (7f230cac-f630-4684-9f08-072d4750abc5) tried to join during maintenance.
-⚠ The server is currently under maintenance!
-⚠ The server is currently under maintenance!
-[14:40:54] [Server thread/INFO]: [ChickenSMPJoinAlert] KinqV1 (7f230cac-f630-4684-9f08-072d4750abc5) tried to join during maintenance.
-⚠ The server is currently under maintenance!
-⚠ The server is currently under maintenance!
-⚠ The server is currently under maintenance!
-⚠ The server is currently under maintenance!
-[14:43:28] [Server thread/INFO]: [ChickenSMPJoinAlert] NoahXD12 (fae6e1b2-f603-49de-a873-c3fb6e99f4ab) tried to join during maintenance.
-⚠ The server is currently under maintenance!
-⚠ The server is currently under maintenance!
-[14:44:26] [Server thread/INFO]: [ChickenSMPJoinAlert] McNailSteve (258c146d-a37c-4f19-8f53-c2167ce533bd) tried to join during maintenance.
-⚠ The server is currently under maintenance!
-⚠ The server is currently under maintenance!
-[14:45:04] [Server thread/INFO]: [Maintenance] Maintenance mode will be disabled in 15 minutes.
-[14:49:14] [Server thread/INFO]: [ChickenSMPJoinAlert] xdenis20 (86f1c451-1569-4965-8186-72a0cecb5bf6) tried to join during maintenance.
-⚠ The server is currently under maintenance!
-⚠ The server is currently under maintenance!
-[14:50:04] [Server thread/INFO]: [Maintenance] Maintenance mode will be disabled in 10 minutes.
-[14:53:01] [Server thread/INFO]: [ChickenSMPJoinAlert] 2acceike (f601b5b3-b911-416d-b7eb-395267ea38e5) tried to join during maintenance.
-⚠ The server is currently under maintenance!
-⚠ The server is currently under maintenance!
-[14:54:35] [Server thread/INFO]: [ChickenSMPJoinAlert] 2acceike (f601b5b3-b911-416d-b7eb-395267ea38e5) tried to join during maintenance.
-⚠ The server is currently under maintenance!
-⚠ The server is currently under maintenance!
-[14:55:00] [Server thread/INFO]: [ChickenSMPJoinAlert] 2acceike (f601b5b3-b911-416d-b7eb-395267ea38e5) tried to join during maintenance.
-⚠ The server is currently under maintenance!
-⚠ The server is currently under maintenance!
-[14:55:04] [Server thread/INFO]: [Maintenance] Maintenance mode will be disabled in 5 minutes.
-[14:56:11] [Server thread/INFO]: [ChickenSMPJoinAlert] Globetroper42 (9550ecdf-d7c2-4483-8fec-efc3adcfdef7) tried to join during maintenance.
-⚠ The server is currently under maintenance!
-⚠ The server is currently under maintenance!
-[14:56:26] [Server thread/INFO]: [ChickenSMPJoinAlert] Globetroper42 (9550ecdf-d7c2-4483-8fec-efc3adcfdef7) tried to join during maintenance.
-⚠ The server is currently under maintenance!
-⚠ The server is currently under maintenance!
------8<-----
-[13:57:15] > maintenance status
+[14:00:53] server state: running, ram 3.6 GB, disk 64.4 GB
+[14:00:54] backup /plugins/EconomyCore/economy/worth/worth.yml -> /plugins/EconomyCore/economy/worth/worth.yml.bak-2026-12-23
+[14:00:54] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/cff59b513d24c6a8c35567750ce6164591235509/ChickenFishSellExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenFishSellExpansion.jar
+[14:00:56] > maintenance status
     maintenance status
-    [14:57:13 INFO]: [Maintenance] Maintenance mode is currently enabled and will be disabled in 2 minutes 50 seconds.
-[13:57:17] > minecraft:list
+    [15:00:55 INFO]: [Maintenance] Maintenance mode is currently disabled.
+[14:00:58] > minecraft:list
     minecraft:list
-    [14:57:15 INFO]: There are 1 of a max of 500 players online: CarbonCPVP
-[13:57:19] > mspt
-    mspt
-    [14:57:17 INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
-    [14:57:17 INFO]: ◴ 1.9/1.1/4.9, 1.9/1.1/6.2, 2.0/1.1/12.1
-[13:57:21] > chickenfarms stats
-    chickenfarms stats
-    [14:57:19 INFO]: FARMS » Plants grow 20x faster.
-    [14:57:19 INFO]:   world: 13430 plants
-    [14:57:19 INFO]:   world_nether: 934 plants
-    [14:57:19 INFO]:   Spawn1: 5 plants
-    [14:57:19 INFO]:   Extra growth ticks: 0/s, 0 since start
-[13:57:21] ERROR GET /files/contents?file=undefined -> 500 {"errors":[{"code":"DaemonConnectionException","status":"500","detail":"There was an error while communicating with the machine running this server. This error has been logged, please try again. (code: 500) (request_id: e8f7cb48-3212-4a90-831b-81a50097de86)"}]}
+    [15:00:56 INFO]: There are 4 of a max of 500 players online: CarbonCPVP, Globetroper42, _EMK4_, Medium10
+    [15:00:58 INFO]: xdenis20 (86f1c451-1569-4965-8186-72a0cecb5bf6) lost connection: Timed out
+[14:00:58] ls /plugins/PlaceholderAPI/expansions
+           13805  2026-09-29T22:48  Expansion-statistic.jar
+           20218  2026-10-26T18:29  Expansion-server.jar
+           22463  2026-09-29T22:48  Expansion-player.jar
+           18961  2026-09-29T22:59  Expansion-luckperms.jar
+            4332  2026-12-21T15:44  ChickenStatsExpansion-1.1.0.jar
+            4111  2026-12-21T15:45  ChickenPeakExpansion.jar
+            5958  2026-12-23T15:00  ChickenFishSellExpansion.jar
