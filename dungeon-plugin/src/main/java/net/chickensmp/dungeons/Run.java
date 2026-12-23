@@ -304,7 +304,9 @@ final class Run {
     private void spawnRegion(String key, List<int[]> pts) {
         Cfg.Region rc = dc.region(key);
         if (rc == null || rc.mobs().isEmpty()) return;
-        double per = diff.mobsPerPoint() * (1 + pl.cfg.partyScaling * Math.max(0, partySize - 1));
+        // big parties: never more than party-mob-cap times the mobs, above that the mobs get more health instead
+        double scale = 1 + pl.cfg.partyScaling * Math.max(0, partySize - 1), more = Math.min(scale, pl.cfg.partyMobCap), tough = scale / more;
+        double per = diff.mobsPerPoint() * more;
         int count = 0;
         for (int[] pt : pts) {
             int k = (int) Math.floor(per) + (rnd.nextDouble() < per - Math.floor(per) ? 1 : 0);
@@ -314,7 +316,7 @@ final class Run {
             for (int i = 0; i < k; i++) {
                 Cfg.MobSpec spec = rc.mobs().get(rnd.nextInt(rc.mobs().size()));
                 Location at = base.clone().add((rnd.nextDouble() - 0.5) * 0.8, 0.05, (rnd.nextDouble() - 0.5) * 0.8);
-                Mob m = spawnMob(spec, at, 1.0);
+                Mob m = spawnMob(spec, at, tough);
                 if (m != null) {
                     mobs.add(m);
                     spawned++;

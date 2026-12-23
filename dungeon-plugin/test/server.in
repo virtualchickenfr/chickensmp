@@ -1,0 +1,34 @@
+execute in minecraft:overworld run forceload add 960 960 1040 1040
+execute in minecraft:overworld run fill 988 100 988 1012 100 1012 stone
+execute in minecraft:overworld run fill 988 101 988 1012 107 1012 air
+gamerule pvp true
+difficulty normal
+deop Att
+gamemode survival Att
+clear Att
+effect clear Att
+deop Vic
+gamemode survival Vic
+clear Vic
+effect clear Vic
+execute in minecraft:overworld run tp Vic 1000.5 101 1002.5 180 0
+execute in minecraft:overworld run tp Att 1000.5 101 1000.5 0 0
+clear Att
+dungeon admin relic emberreaper Att
+deop Att
+gamemode survival Att
+gamemode survival Vic
+gamerule pvp true
+execute in minecraft:overworld run forceload add 960 960 1040 1040
+execute in minecraft:overworld run fill 975 100 975 1025 100 1025 stone
+execute in minecraft:overworld run fill 975 101 975 1025 111 1025 air
+difficulty normal
+gamemode survival Att
+gamemode survival Vic
+clear Vic
+attribute Att minecraft:max_health base set 40
+execute in minecraft:overworld run tp Vic 1000.5 101 1006.5 180 0
+execute in minecraft:overworld run tp Att 1000.5 101 1000.5 0 0
+effect clear Vic
+attribute Vic minecraft:max_health base set 200
+effect give Vic minecraft:instant_health 1 20 true

@@ -382,7 +382,7 @@ public final class Dungeons extends JavaPlugin {
             String n = m != null ? m.getName() : Bukkit.getOfflinePlayer(u).getName();
             names.add((u.equals(party.leader) ? Txt.YELLOW + "♛ " : "&f") + n);
         }
-        Txt.msg(p, "&fParty " + "&8(" + party.members.size() + "/" + cfg.partyMax + ")&f: " + String.join("&7, ", names));
+        Txt.msg(p, "&fParty " + "&8(" + cfg.partySize(party.members.size()) + ")&f: " + String.join("&7, ", names));
     }
 
     private void invite(Player p, String name) {
@@ -446,7 +446,7 @@ public final class Dungeons extends JavaPlugin {
             return;
         }
         parties.join(party, p.getUniqueId());
-        for (Player m : party.online()) Txt.msg(m, Txt.YELLOW + p.getName() + " &fjoined the party &8(" + party.members.size() + "/" + cfg.partyMax + ")");
+        for (Player m : party.online()) Txt.msg(m, Txt.YELLOW + p.getName() + " &fjoined the party &8(" + cfg.partySize(party.members.size()) + ")");
     }
 
     void leaveParty(Player p, boolean quiet) {

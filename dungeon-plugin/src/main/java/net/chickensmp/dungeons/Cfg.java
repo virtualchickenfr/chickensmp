@@ -42,7 +42,7 @@ final class Cfg {
     boolean mobsGlow;
     double bossHealthMult, bossDamageMult, eliteChance, eliteHealth;
     int eliteStrength;
-    double partyScaling;
+    double partyScaling, partyMobCap;
     List<String> allowedCommands, blockedWorlds;
     final Map<String, Diff> diffs = new LinkedHashMap<>();
     final Map<String, Dungeon> dungeons = new LinkedHashMap<>();
@@ -52,7 +52,9 @@ final class Cfg {
     Cfg(FileConfiguration c) {
         Txt.prefix = c.getString("prefix", Txt.prefix);
         maxSlots = Math.max(1, Math.min(32, c.getInt("max-slots", 6)));
-        partyMax = Math.max(1, c.getInt("party-max", 4));
+        partyMax = c.getInt("party-max", 0);
+        if (partyMax <= 0 || partyMax >= 1000) partyMax = Integer.MAX_VALUE; // no limit
+        partyMobCap = Math.max(1, c.getDouble("party-mob-cap", 4));
         partyScaling = c.getDouble("party-scaling", 0.5);
         countdown = Math.max(0, c.getInt("countdown-seconds", 5));
         timeLimitMin = Math.max(1, c.getInt("time-limit-minutes", 30));
@@ -164,5 +166,10 @@ final class Cfg {
             }
         }
         return null;
+    }
+
+    /** "3/4", or just "3" without a party limit. */
+    String partySize(int n) {
+        return partyMax == Integer.MAX_VALUE ? String.valueOf(n) : n + "/" + partyMax;
     }
 }

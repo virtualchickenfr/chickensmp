@@ -98,7 +98,7 @@ final class Menus {
         if (party == null || party.members.size() <= 1) {
             lore.add("&7You are playing " + Txt.YELLOW + "solo&7.");
         } else {
-            lore.add("&7Members &8(" + party.members.size() + "/" + pl.cfg.partyMax + ")&7:");
+            lore.add("&7Members &8(" + pl.cfg.partySize(party.members.size()) + ")&7:");
             for (UUID u : party.members) {
                 OfflinePlayer op = Bukkit.getOfflinePlayer(u);
                 lore.add((u.equals(party.leader) ? Txt.YELLOW + "♛ " : "&7• ") + "&f" + op.getName() + (op.isOnline() ? "" : " &8(offline)"));

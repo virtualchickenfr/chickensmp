@@ -23,7 +23,7 @@ const model = s => (s.match(/"minecraft:item_model": "([^"]+)"/) || [])[1];
 (async () => {
   cmd('deop Att'); cmd('gamemode survival Att'); cmd('gamemode survival Vic'); cmd('gamerule pvp true'); cmd('execute in minecraft:overworld run forceload add 960 960 1040 1040'); await sleep(1500);
   cmd(`execute in minecraft:overworld run fill ${X - 25} ${Y - 1} ${Z - 25} ${X + 25} ${Y - 1} ${Z + 25} stone`); cmd(`execute in minecraft:overworld run fill ${X - 25} ${Y} ${Z - 25} ${X + 25} ${Y + 10} ${Z + 25} air`); cmd('difficulty normal');
-  a = await join('Att'); v = await join('Vic'); cmd('gamemode survival Att'); cmd('gamemode survival Vic'); cmd('attribute Att minecraft:max_health base set 40'); await sleep(500);
+  a = await join('Att'); v = await join('Vic'); cmd('gamemode survival Att'); cmd('gamemode survival Vic'); cmd('clear Vic'); cmd('attribute Att minecraft:max_health base set 40'); await sleep(500);
   const only = process.env.ONLY ? process.env.ONLY.split(',') : null; const want = k => !only || only.includes(k);
   if (want('abilities')) for (const [id, dist, wait, min] of [['emberreaper', 6, 3500, 5], ['wardenbreaker', 3, 1500, 5], ['cinder_fang', 2, 1500, 4], ['winterpiercer', 12, 3500, 6], ['icebreaker', 6, 2000, 4], ['blizzard_staff', 9, 3500, 5], ['voidreaper', 6, 3500, 5], ['riftblade', 4, 1200, 4], ['singularity', 9, 5000, 5], ['trinity', 5, 2000, 4]].filter(x => !process.env.IDS || process.env.IDS.split(',').includes(x[0]))) {
     await setup(dist); await give(id); const h0 = await health('Vic'); const before = await hand('Att'); await use();

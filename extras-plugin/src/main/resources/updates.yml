@@ -2,16 +2,16 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
-  - id: "2026-12-23f"
+  - id: "2026-12-23g"
     title: "THE BIG UPDATE"
     date: "23 December 2026"
     entries:
       - icon: relic/emberreaper
         name: "BETTER RELIC ATTACKS"
         text:
-          - "Relic attacks are ready sooner, and all"
-          - "relics are fully enchanted, also the"
-          - "ones you already own."
+          - "Relic attacks reach farther, hit again at"
+          - "the end and are ready sooner. All relics"
+          - "are fully enchanted, yours too."
           - "&#FCE300/dungeon relics &7shows them all"
       - icon: player_head
         name: "NO PARTY LIMIT"

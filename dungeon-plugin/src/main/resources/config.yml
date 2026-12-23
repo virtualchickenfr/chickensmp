@@ -31,10 +31,12 @@ spawn-portal:
 
 # Instances per dungeon that can run at the same time (each is a fresh copy).
 max-slots: 6
-# Party
-party-max: 4
+# Party: how many players can play together (0 = no limit)
+party-max: 0
 # Extra mobs / boss health per extra party member (0.5 = +50 % per player)
 party-scaling: 0.5
+# Never more than this times the mobs (against lag); above it the mobs get more health instead
+party-mob-cap: 4
 # Seconds of countdown before the party is teleported in
 countdown-seconds: 5
 # Run rules
@@ -76,8 +78,8 @@ relics:
   # Damage of the abilities: everything / extra factor against players
   ability-damage: 3.45
   ability-damage-players: 1.0
-  # Damage of normal hits and arrows (1.0 = like in the item list, 3.45 = 1.5 x 2.3)
-  weapon-damage: 3.45
+  # Damage of normal hits and arrows (1.0 = like in the item list)
+  weapon-damage: 1.04
   # Relics come fully enchanted, the ones players already own too
   enchanted: true
   # A relic weapon in the off hand hangs on the player's back
@@ -86,19 +88,19 @@ relics:
   blocked-worlds: [event_lobby, chickenauth_limbo, "chickensmp_event_*", afk]
   # weight = how often it is picked compared to the others, cooldown in seconds
   items:
-    emberreaper: {weight: 8, cooldown: 12}
-    wardenbreaker: {weight: 20, cooldown: 14}
-    cinder_fang: {weight: 50, cooldown: 8}
+    emberreaper: {weight: 8, cooldown: 9}
+    wardenbreaker: {weight: 20, cooldown: 11}
+    cinder_fang: {weight: 50, cooldown: 6}
     warden_horns: {weight: 20, cooldown: 60}
-    winterpiercer: {weight: 8, cooldown: 12}
-    icebreaker: {weight: 20, cooldown: 12}
-    blizzard_staff: {weight: 50, cooldown: 8}
+    winterpiercer: {weight: 8, cooldown: 9}
+    icebreaker: {weight: 20, cooldown: 9}
+    blizzard_staff: {weight: 50, cooldown: 6}
     frostfang_crown: {weight: 20, cooldown: 60}
-    voidreaper: {weight: 8, cooldown: 14}
-    riftblade: {weight: 20, cooldown: 10}
-    singularity: {weight: 50, cooldown: 20}
-    voidstring: {weight: 20, cooldown: 16}
-    trinity: {weight: 2, cooldown: 7}
+    voidreaper: {weight: 8, cooldown: 11}
+    riftblade: {weight: 20, cooldown: 8}
+    singularity: {weight: 50, cooldown: 16}
+    voidstring: {weight: 20, cooldown: 12}
+    trinity: {weight: 2, cooldown: 6}
 # Music: quiet in the Delvers' Hall, one track per boss fight. Players turn it off with /dungeon music.
 # sound = any sound of the game (or of the resource pack), seconds = its length, volume = 0 to 1.
 # Listen to it: /dungeon admin music <lobby|molten|frost|void>, reload: /dungeon admin reload

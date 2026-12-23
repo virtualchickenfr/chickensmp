@@ -262,7 +262,7 @@ final class Relics implements Listener {
             case EMBERREAPER, VOIDREAPER, WINTERPIERCER -> new Throw(p, r).begin();
             case WARDENBREAKER -> slam(p);
             case CINDER_FANG -> dash(p);
-            case ICEBREAKER -> spikes(p, p.getLocation(), 12, 7);
+            case ICEBREAKER -> spikes(p, p.getLocation(), 15, 7);
             case BLIZZARD_STAFF -> shards(p);
             case RIFTBLADE -> blink(p);
             case SINGULARITY -> hole(p);
@@ -299,6 +299,10 @@ final class Relics implements Listener {
         d.setTransformation(new Transformation(off, rot, new Vector3f(scale), new Quaternionf()));
     }
 
+    void track(Entity d) {
+        fx.add(d);
+    }
+
     void drop(Entity d) {
         fx.remove(d);
         if (d.isValid()) d.remove();
@@ -313,12 +317,13 @@ final class Relics implements Listener {
         l.getWorld().spawnParticle(Particle.DUST, l, n, spread, spread, spread, 0, new Particle.DustOptions(Color.fromRGB(rgb), size));
     }
 
-    /** Highest ground within 3 blocks up / 5 down of this spot, or null. */
+    /** The ground below this spot (5 down), or on top of the block it is in (3 up), or null. Never a ceiling above it. */
     static Location ground(Location l) {
-        Block b = l.getBlock();
-        for (int i = 3; i >= -5; i--) {
-            Block x = b.getRelative(0, i, 0);
-            if (!x.isPassable() && x.getRelative(0, 1, 0).isPassable()) return new Location(l.getWorld(), l.getX(), x.getY() + Math.max(0.1, Math.min(1, x.getBoundingBox().getHeight())), l.getZ());
+        Block x = l.getBlock();
+        boolean open = x.isPassable();
+        for (int i = 0; i <= (open ? 5 : 3); i++) {
+            Block b = x.getRelative(0, open ? -i : i, 0);
+            if (!b.isPassable() && b.getRelative(0, 1, 0).isPassable()) return new Location(l.getWorld(), l.getX(), b.getY() + Math.max(0.1, Math.min(1, b.getBoundingBox().getHeight())), l.getZ());
         }
         return null;
     }
@@ -339,6 +344,15 @@ final class Relics implements Listener {
                 default -> l.getWorld().spawnParticle(Particle.FLAME, l, 2, 0.1, 0.1, 0.1, 0.02);
             }
         }
+    }
+
+    /** Hits everybody around a spot who is not in `done` yet. */
+    private void around(Player p, Location c, double r, double dmg, Set<UUID> done, java.util.function.Consumer<LivingEntity> then) {
+        for (LivingEntity e : near(c, r)) if (done.add(e.getUniqueId()) && victim(p, e) && hit(p, e, dmg)) then.accept(e);
+    }
+
+    private static void burn(LivingEntity e, int ticks) {
+        e.setFireTicks(Math.max(e.getFireTicks(), ticks));
     }
 
     private static void slow(LivingEntity t, int level, int ticks) {
@@ -421,7 +435,7 @@ final class Relics implements Listener {
                     else {
                         w.playSound(at, Sound.BLOCK_ANVIL_LAND, 0.5f, 1.7f);
                         w.spawnParticle(Particle.CRIT, at, 14, 0.2, 0.2, 0.2, 0.3);
-                        back = true;
+                        turn();
                     }
                     move();
                     return;
@@ -433,7 +447,7 @@ final class Relics implements Listener {
             }
             if (!back) {
                 flown += speed;
-                if (flown >= (spear ? 42 : 19)) back = true;
+                if (flown >= (spear ? 46 : 22)) turn();
             }
             spin += 0.95;
             trail();
@@ -449,7 +463,7 @@ final class Relics implements Listener {
         }
 
         private boolean cut() {
-            for (LivingEntity e : near(at, spear ? 0.55 : 1.35)) {
+            for (LivingEntity e : near(at, spear ? 0.65 : 1.5)) {
                 if (!(back ? hitBack : hitOut).add(e.getUniqueId()) || !victim(p, e)) continue;
                 if (spear && back) continue;
                 if (!hit(p, e, spear ? 10 : 7)) continue;
@@ -459,7 +473,7 @@ final class Relics implements Listener {
                     move();
                     return true;
                 }
-                w.spawnParticle(Particle.SWEEP_ATTACK, e.getLocation().add(0, e.getHeight() / 2, 0), 1);
+                Pic.slash(Relics.this, e.getLocation().add(0, e.getHeight() / 2, 0), relic == Relic.EMBERREAPER ? Pic.FIRE : Pic.VOID, 2.6);
                 w.playSound(e.getLocation(), Sound.ENTITY_PLAYER_ATTACK_SWEEP, 1f, 0.7f);
                 if (relic == Relic.EMBERREAPER) e.setFireTicks(Math.max(e.getFireTicks(), 80));
                 else e.addPotionEffect(new PotionEffect(PotionEffectType.DARKNESS, 40, 0, false, false, false));
@@ -492,6 +506,19 @@ final class Relics implements Listener {
             if (!spear && t % 3 == 0) w.playSound(at, Sound.ENTITY_PLAYER_ATTACK_SWEEP, 0.55f, 0.6f);
         }
 
+        /** The farthest point: the Emberreaper explodes there, then both scythes come back. */
+        private void turn() {
+            back = true;
+            if (spear) return;
+            boolean fire = relic == Relic.EMBERREAPER;
+            Pic.flash(Relics.this, at, fire ? Pic.FIRE : Pic.VOID, 3);
+            if (!fire) return;
+            Pic.blast(Relics.this, at, Pic.Sheet.BOOM, 4.2);
+            w.spawnParticle(Particle.LAVA, at, 10, 0.4, 0.3, 0.4);
+            w.playSound(at, Sound.ENTITY_GENERIC_EXPLODE, 0.8f, 1.3f);
+            around(p, at, 2.6, 4, new HashSet<>(), e -> burn(e, 100));
+        }
+
         /** The spear hit something: ice burst, stays there for a moment. */
         private void burst(LivingEntity target) {
             stuck = 14;
@@ -500,9 +527,20 @@ final class Relics implements Listener {
             w.spawnParticle(Particle.BLOCK, at, 40, 0.6, 0.5, 0.6, Material.PACKED_ICE.createBlockData());
             w.spawnParticle(Particle.SNOWFLAKE, at, 40, 0.8, 0.8, 0.8, 0.08);
             if (target != null) slow(target, 4, 70);
-            for (LivingEntity e : near(at, 3)) if (e != target && victim(p, e) && hit(p, e, 4)) slow(e, 2, 60);
+            Set<UUID> hurt = new HashSet<>();
+            if (target != null) hurt.add(target.getUniqueId());
+            around(p, at, 3.8, 5, hurt, e -> slow(e, 2, 70));
+            Pic.flash(Relics.this, at, Pic.ICE, 4);
             Location g = ground(at);
-            if (g != null && g.distance(at) < 3.5) spike(g, 0.9f, 26);
+            if (g != null && g.distance(at) < 3.5) {
+                spike(g, 1f, 26);
+                Pic.shock(Relics.this, g, Pic.ICE, 4.2, 12);
+                for (int i = 0; i < 5; i++) {
+                    double a = i * Math.PI * 2 / 5 + rnd.nextDouble() * 0.5;
+                    Location o = ground(g.clone().add(Math.cos(a) * 1.9, 0, Math.sin(a) * 1.9));
+                    if (o != null) Bukkit.getScheduler().runTaskLater(pl, () -> spike(o, 0.55f + rnd.nextFloat() * 0.25f, 22), 1 + i);
+                }
+            }
         }
 
         void clickAgain() {
@@ -512,7 +550,16 @@ final class Relics implements Listener {
                 Txt.bar(p, Txt.RED + "✖ &fNo room to teleport there.");
                 return;
             }
-            if (jump(p, to)) end(true);
+            if (!jump(p, to)) return;
+            end(true);
+            Location c = p.getLocation();
+            Pic.blast(Relics.this, c.clone().add(0, 1, 0), Pic.Sheet.BOOM_VOID, 3.6);
+            Pic.shock(Relics.this, c, Pic.VOID, 3.8, 11);
+            w.playSound(c, Sound.ENTITY_WARDEN_SONIC_BOOM, 0.45f, 1.7f);
+            around(p, c.clone().add(0, 0.9, 0), 3.4, 5, new HashSet<>(), e -> {
+                Vector v = e.getLocation().toVector().subtract(c.toVector()).setY(0);
+                if (v.lengthSquared() > 0.01) e.setVelocity(v.normalize().multiply(0.45).setY(0.35));
+            });
         }
 
         void end(boolean caught) {
@@ -606,6 +653,9 @@ final class Relics implements Listener {
         w.playSound(c, Sound.BLOCK_ANVIL_LAND, 0.5f, 0.5f);
         w.spawnParticle(Particle.LAVA, c.clone().add(0, 0.3, 0), 24, 0.8, 0.2, 0.8);
         w.spawnParticle(Particle.EXPLOSION, c.clone().add(0, 0.4, 0), 2, 0.6, 0.1, 0.6);
+        Pic.crack(this, c, Pic.FIRE, 8.5, 26);
+        Pic.shock(this, c, Pic.FIRE, 7.5, 13);
+        Pic.blast(this, c.clone().add(0, 1, 0), Pic.Sheet.BOOM, 4.5);
         Set<UUID> done = new HashSet<>();
         new BukkitRunnable() {
             int t;
@@ -613,7 +663,7 @@ final class Relics implements Listener {
             @Override
             public void run() {
                 double r = 1.2 + t * 1.15;
-                if (t++ > 4) {
+                if (t++ > 5) {
                     cancel();
                     return;
                 }
@@ -631,8 +681,8 @@ final class Relics implements Listener {
                     if (!done.add(e.getUniqueId()) || !victim(p, e) || !hit(p, e, dmg)) continue;
                     Vector v = e.getLocation().toVector().subtract(c.toVector()).setY(0);
                     if (v.lengthSquared() < 0.01) v = new Vector(0.01, 0, 0);
-                    e.setVelocity(v.normalize().multiply(0.45).setY(0.7));
-                    e.setFireTicks(Math.max(e.getFireTicks(), 40));
+                    e.setVelocity(v.normalize().multiply(0.45).setY(0.8));
+                    burn(e, 40);
                 }
             }
         }.runTaskTimer(pl, 0L, 2L);
@@ -684,9 +734,15 @@ final class Relics implements Listener {
 
             @Override
             public void run() {
-                if (++t > 8 || !p.isOnline() || p.isDead() || p.getWorld() != w) {
-                    if (t > 8 && p.isOnline()) p.setVelocity(dir.clone().multiply(0.12)); // stop after about 8 blocks
+                if (++t > 10 || !p.isOnline() || p.isDead() || p.getWorld() != w) {
                     cancel();
+                    if (t <= 10 || !p.isOnline()) return;
+                    p.setVelocity(dir.clone().multiply(0.12)); // stop after about 10 blocks, with a burst of fire
+                    Location c = p.getLocation();
+                    Pic.blast(Relics.this, c.clone().add(0, 1, 0), Pic.Sheet.BOOM, 3.6);
+                    Pic.shock(Relics.this, c, Pic.FIRE, 3.4, 10);
+                    w.playSound(c, Sound.ENTITY_GENERIC_EXPLODE, 0.7f, 1.5f);
+                    around(p, c.clone().add(0, 0.9, 0), 3, 4, new HashSet<>(), e -> burn(e, 80));
                     return;
                 }
                 p.setFallDistance(0);
@@ -697,6 +753,7 @@ final class Relics implements Listener {
                 for (LivingEntity e : near(c, 1.5)) {
                     if (!done.add(e.getUniqueId()) || !victim(p, e) || !hit(p, e, 6)) continue;
                     e.setFireTicks(Math.max(e.getFireTicks(), 80));
+                    Pic.slash(Relics.this, e.getLocation().add(0, e.getHeight() / 2, 0), Pic.FIRE, 2.4);
                     w.playSound(e.getLocation(), Sound.ENTITY_PLAYER_ATTACK_CRIT, 1f, 0.8f);
                 }
             }
@@ -731,24 +788,43 @@ final class Relics implements Listener {
             public void run() {
                 if (++i > len || !p.isOnline()) {
                     cancel();
+                    if (p.isOnline()) finish(last);
                     return;
                 }
                 Location next = last.clone().add(dd);
                 Location g = ground(next);
                 if (g == null || Math.abs(g.getY() - last.getY()) > 2.1) { // wall or cliff
                     cancel();
+                    if (i > 2) finish(last);
                     return;
                 }
                 last = g.clone();
                 last.setDirection(dd);
                 Location at = g.clone().add((rnd.nextDouble() - 0.5) * 0.5, 0, (rnd.nextDouble() - 0.5) * 0.5);
                 spike(at, 0.75f + i * 0.045f, 24);
+                if (i % 3 == 1) Pic.crack(Relics.this, g, Pic.ICE, 3, 18);
                 w.playSound(g, Sound.BLOCK_GLASS_BREAK, 0.8f, 0.6f + i * 0.05f);
                 for (LivingEntity e : near(g.clone().add(0, 0.9, 0), 1.5)) {
                     if (!done.add(e.getUniqueId()) || !victim(p, e) || !hit(p, e, dmg)) continue;
                     e.setVelocity(dd.clone().multiply(0.2).setY(0.62));
                     slow(e, 2, 60);
                 }
+            }
+
+            /** The end of the line breaks open. */
+            void finish(Location c) {
+                w.playSound(c, Sound.BLOCK_GLASS_BREAK, 1.4f, 0.5f);
+                Pic.shock(Relics.this, c, Pic.ICE, 3.8, 11);
+                Pic.flash(Relics.this, c.clone().add(0, 1, 0), Pic.ICE, 3.5);
+                for (int k = 0; k < 6; k++) {
+                    double a = k * Math.PI / 3;
+                    Location o = ground(c.clone().add(Math.cos(a) * 1.7, 0, Math.sin(a) * 1.7));
+                    if (o != null) spike(o, 1f, 24);
+                }
+                around(p, c.clone().add(0, 0.9, 0), 3.2, 5, done, e -> {
+                    e.setVelocity(new Vector(0, 0.6, 0));
+                    slow(e, 3, 70);
+                });
             }
         }.runTaskTimer(pl, 0L, 1L);
     }
@@ -759,8 +835,10 @@ final class Relics implements Listener {
         World w = p.getWorld();
         w.playSound(p.getLocation(), Sound.ENTITY_PLAYER_HURT_FREEZE, 1f, 1.4f);
         w.playSound(p.getLocation(), Sound.BLOCK_AMETHYST_BLOCK_RESONATE, 1.2f, 1.2f);
-        for (int i = 0; i < 5; i++) {
-            final double side = (i - 2) * 0.55;
+        Location m = p.getEyeLocation().add(p.getEyeLocation().getDirection().multiply(1.6));
+        Pic.facing(this, Pic.Sheet.ARCANE, m, Pic.ICE, p.getYaw(), p.getPitch()).size(2.6).spin(18, 7);
+        for (int i = 0; i < 7; i++) {
+            final double side = (i - 3) * 0.5;
             final int wait = i * 2;
             new BukkitRunnable() {
                 Location at;
@@ -821,6 +899,7 @@ final class Relics implements Listener {
                 void pop() {
                     w.spawnParticle(Particle.BLOCK, at, 14, 0.15, 0.15, 0.15, Material.ICE.createBlockData());
                     w.playSound(at, Sound.BLOCK_GLASS_BREAK, 0.7f, 1.6f);
+                    Pic.flash(Relics.this, at, Pic.ICE, 1.6);
                     stop();
                 }
 
@@ -840,7 +919,7 @@ final class Relics implements Listener {
         Vector dir = p.getEyeLocation().getDirection();
         dir.setY(Math.max(-0.4, Math.min(0.4, dir.getY()))).normalize();
         Location best = null;
-        for (double s = 0.5; s <= 7; s += 0.5) {
+        for (double s = 0.5; s <= 9; s += 0.5) {
             Location l = from.clone().add(dir.clone().multiply(s));
             if (!room(l)) {
                 Location up = l.clone().add(0, 1, 0);
@@ -856,18 +935,31 @@ final class Relics implements Listener {
         Location to = best;
         double len = Math.max(0.1, from.distance(to));
         Set<UUID> done = new HashSet<>();
+        List<LivingEntity> cut = new ArrayList<>();
+        for (int i = 0; i < 3; i++) Pic.facing(this, Pic.Sheet.ARC, from.clone().add(to.toVector().subtract(from.toVector()).multiply((i + 0.5) / 3)).add(0, 1, 0), Pic.VOID, from.getYaw(), 90).size(4.4).roll(i % 2 * 180).apply(0).play(1);
         for (double s = 0; s <= len; s += 0.4) {
             Location l = from.clone().add(to.toVector().subtract(from.toVector()).multiply(s / len)).add(0, 1, 0);
             dust(l, 0xDC4DFF, 1.5f, 2, 0.08);
             w.spawnParticle(Particle.DUST, l.clone().add(0, 0.15, 0), 1, 0, 0, 0, 0, new Particle.DustOptions(Color.WHITE, 0.9f));
             for (LivingEntity e : near(l, 1.2)) {
                 if (!done.add(e.getUniqueId()) || !victim(p, e) || !hit(p, e, 8)) continue;
-                w.spawnParticle(Particle.SWEEP_ATTACK, e.getLocation().add(0, 1, 0), 2, 0.3, 0.3, 0.3);
+                cut.add(e);
+                Pic.slash(this, e.getLocation().add(0, e.getHeight() / 2, 0), Pic.VOID, 2.6);
                 w.playSound(e.getLocation(), Sound.ENTITY_PLAYER_ATTACK_CRIT, 1f, 0.7f);
             }
         }
         w.playSound(to, Sound.ENTITY_PLAYER_ATTACK_SWEEP, 1f, 0.6f);
         w.playSound(to, Sound.ENTITY_BREEZE_SLIDE, 0.6f, 1.6f);
+        if (cut.isEmpty()) return;
+        Bukkit.getScheduler().runTaskLater(pl, () -> { // the rift closes: a second cut
+            if (p.isOnline()) for (LivingEntity e : cut) {
+                if (!e.isValid() || e.getWorld() != w || !hit(p, e, 4)) continue;
+                Location c = e.getLocation().add(0, e.getHeight() / 2, 0);
+                Pic.of(this, Pic.Sheet.SCRATCH, c, Pic.VOID).size(2.4).roll(rnd.nextInt(180)).apply(0).fade(4, 6, 1.1);
+                Pic.flash(this, c, Pic.VOID, 2.2);
+                w.playSound(c, Sound.ENTITY_PLAYER_ATTACK_CRIT, 1f, 0.5f);
+            }
+        }, 9L);
     }
 
     // ------------------------------------------------------------------ Singularity
@@ -922,7 +1014,11 @@ final class Relics implements Listener {
                 }
                 if (t % 10 == 0) w.playSound(c, Sound.BLOCK_BEACON_AMBIENT, 1f, 0.5f);
                 boolean tick = t % 10 == 0;
-                for (LivingEntity e : near(c, 6.5)) {
+                if (t == 20) {
+                    Pic.flat(Relics.this, Pic.Sheet.GALAXY, c, Pic.VOID).size(8.5).spin(48, 9);
+                    Pic.under(Relics.this, Pic.Sheet.GALAXY, c, Pic.VOID).size(8.5).spin(48, -9);
+                }
+                for (LivingEntity e : near(c, 7.5)) {
                     if (!victim(p, e)) continue;
                     if (tick) {
                         if (hit(p, e, 1.5)) pull.add(e.getUniqueId());
@@ -937,11 +1033,14 @@ final class Relics implements Listener {
                 if (t >= 70) {
                     cancel();
                     w.spawnParticle(Particle.FLASH, c, 1, 0, 0, 0, 0, Color.fromRGB(0xDC4DFF));
-                    w.spawnParticle(Particle.EXPLOSION, c, 3, 0.6, 0.6, 0.6, 0);
+                    Pic.blast(Relics.this, c, Pic.Sheet.BOOM_VOID, 6.5);
+                    Pic.flash(Relics.this, c, Pic.VOID, 6);
+                    Location g = ground(c);
+                    if (g != null) Pic.shock(Relics.this, g, Pic.VOID, 5.5, 12);
                     w.spawnParticle(Particle.REVERSE_PORTAL, c, 160, 0.3, 0.3, 0.3, 0.5);
                     w.playSound(c, Sound.ENTITY_GENERIC_EXPLODE, 1f, 1.4f);
                     w.playSound(c, Sound.ENTITY_WARDEN_SONIC_BOOM, 0.6f, 1.5f);
-                    for (LivingEntity e : near(c, 3.5)) if (victim(p, e) && hit(p, e, 6)) {
+                    for (LivingEntity e : near(c, 4.6)) if (victim(p, e) && hit(p, e, 7)) {
                         Vector v = e.getBoundingBox().getCenter().subtract(c.toVector());
                         if (v.lengthSquared() > 0.01) e.setVelocity(v.normalize().multiply(0.5).setY(0.4));
                     }
@@ -965,13 +1064,16 @@ final class Relics implements Listener {
         Vector dir = p.getEyeLocation().getDirection();
         dir.setY(Math.max(-0.5, Math.min(0.5, dir.getY()))).normalize();
         Vector right = new Vector(-dir.getZ(), 0, dir.getX()).normalize();
+        final int rgb = k == 1 ? Pic.FIRE : k == 2 ? Pic.ICE : Pic.VOID;
+        Pic.facing(this, Pic.Sheet.ARC, o.clone().add(dir.clone().multiply(1.2)), rgb, p.getYaw(), 90).size(5).apply(0).play(1);
+        Pic.shock(this, p.getLocation(), rgb, 2.6, 8);
         Set<UUID> done = new HashSet<>();
         new BukkitRunnable() {
             int t;
 
             @Override
             public void run() {
-                if (++t > 11 || !p.isOnline()) {
+                if (++t > 14 || !p.isOnline()) {
                     cancel();
                     return;
                 }
@@ -980,7 +1082,7 @@ final class Relics implements Listener {
                     cancel();
                     return;
                 }
-                double half = 0.8 + t * 0.17;
+                double half = 0.8 + t * 0.18;
                 for (double s = -half; s <= half; s += 0.22) {
                     Location l = mid.clone().add(right.clone().multiply(s)).subtract(dir.clone().multiply(s * s * 0.28));
                     switch (st) {
@@ -1001,13 +1103,18 @@ final class Relics implements Listener {
                 for (LivingEntity e : near(mid, half + 0.5)) {
                     if (!done.add(e.getUniqueId()) || !victim(p, e) || !hit(p, e, 8)) continue;
                     switch (st) {
-                        case "molten" -> e.setFireTicks(Math.max(e.getFireTicks(), 100));
+                        case "molten" -> {
+                            burn(e, 100);
+                            Pic.blast(Relics.this, e.getLocation().add(0, 1, 0), Pic.Sheet.BOOM, 2.8);
+                        }
                         case "frost" -> {
                             slow(e, 3, 70);
                             Location g = ground(e.getLocation());
-                            if (g != null) spike(g, 0.8f, 20);
+                            if (g != null) spike(g, 1f, 22);
+                            Pic.flash(Relics.this, e.getLocation().add(0, 1, 0), Pic.ICE, 2.6);
                         }
                         default -> {
+                            Pic.blast(Relics.this, e.getLocation().add(0, 1, 0), Pic.Sheet.BOOM_VOID, 2.8);
                             Vector v = p.getLocation().toVector().subtract(e.getLocation().toVector());
                             if (v.lengthSquared() > 1) e.setVelocity(v.normalize().multiply(0.9).setY(0.35));
                         }
@@ -1065,16 +1172,18 @@ final class Relics implements Listener {
         w.spawnParticle(Particle.REVERSE_PORTAL, c.clone().add(0, 0.6, 0), 30, 0.2, 0.3, 0.2, 0.12);
         if (!rain || !canUse(p)) return;
         w.playSound(c, Sound.BLOCK_BEACON_POWER_SELECT, 1f, 1.7f);
+        Location low = ground(c);
+        if (low != null) Pic.flat(this, Pic.Sheet.ARCANE, low.clone().add(0, 0.06, 0), Pic.VOID).size(8.5).spin(46, 4);
         new BukkitRunnable() {
             int t;
 
             @Override
             public void run() {
-                if (++t > 14 || !p.isOnline()) {
+                if (++t > 18 || !p.isOnline()) {
                     cancel();
                     return;
                 }
-                double a = rnd.nextDouble() * 6.283, r = Math.sqrt(rnd.nextDouble()) * 3.6;
+                double a = rnd.nextDouble() * 6.283, r = Math.sqrt(rnd.nextDouble()) * 4;
                 Location top = c.clone().add(Math.cos(a) * r, 0, Math.sin(a) * r);
                 Location g = ground(top);
                 Location hitAt = g == null ? top : g;
@@ -1099,6 +1208,7 @@ final class Relics implements Listener {
             drop(d);
             w.spawnParticle(Particle.FIREWORK, to, 14, 0.1, 0.1, 0.1, 0.12);
             for (int i = 0; i < 6; i++) dust(to.clone().add(0, i * 0.4, 0), 0xDC4DFF, 1.2f, 2, 0.05);
+            Pic.flash(this, to.clone().add(0, 0.4, 0), Pic.VOID, 2.2);
             w.playSound(to, Sound.BLOCK_AMETHYST_BLOCK_BREAK, 1f, 1.5f);
             for (LivingEntity e : near(to.clone().add(0, 0.8, 0), 1.4)) if (victim(p, e)) hit(p, e, 3);
         }, fall + 1L);
@@ -1138,12 +1248,14 @@ final class Relics implements Listener {
             w.playSound(c, Sound.ENTITY_WARDEN_ROAR, 1f, 1.3f);
             w.spawnParticle(Particle.LAVA, c.clone().add(0, 1, 0), 24, 0.5, 0.6, 0.5);
             wave(c, 2, "molten");
+            Pic.shock(this, c, Pic.FIRE, 3.4, 11);
             Txt.bar(p, Txt.ORANGE + "&lWARDEN'S RAGE");
         } else if (r == Relic.FROSTFANG_CROWN) {
             p.addPotionEffect(new PotionEffect(PotionEffectType.ABSORPTION, 160, 1, false, true, true));
             p.addPotionEffect(new PotionEffect(PotionEffectType.RESISTANCE, 60, 0, false, true, true));
             w.playSound(c, Sound.BLOCK_GLASS_BREAK, 1.4f, 0.5f);
             wave(c, 2.5, "frost");
+            Pic.shock(this, c, Pic.ICE, 4, 11);
             Txt.bar(p, Txt.BLUE + "&lICE SHIELD");
             Bukkit.getScheduler().runTask(pl, () -> {
                 for (int i = 0; i < 6; i++) {

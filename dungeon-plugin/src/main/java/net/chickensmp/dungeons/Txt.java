@@ -56,6 +56,10 @@ final class Txt {
         return String.format("%02d:%02d", seconds / 60, seconds % 60);
     }
 
+    static String plain(Component c) {
+        return net.kyori.adventure.text.serializer.plain.PlainTextComponentSerializer.plainText().serialize(c);
+    }
+
     static String plain(String legacy) {
         return net.kyori.adventure.text.serializer.plain.PlainTextComponentSerializer.plainText().serialize(L.deserialize(legacy));
     }
