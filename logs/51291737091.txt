@@ -1,0 +1,72 @@
+run 51291737091 – compare pack, find old ip
+
+[08:55:36] server state: running, ram 2.7 GB, disk 64.4 GB
+[08:55:36] ls /plugins/ChickenSMPPackHost
+         1742014  2026-12-13T17:35  pack.zip.bak-seraph
+         1666911  2026-12-13T17:33  pack.zip.bak-logo2
+         1668368  2026-12-13T16:59  pack.zip.bak-logo
+         1760648  2026-12-13T22:39  pack.zip.bak-hero
+         1722848  2026-12-13T20:05  pack.zip.bak-ecken
+         1747322  2026-12-13T18:04  pack.zip.bak-aurafx
+         2020040  2026-12-22T20:03  pack.zip.bak-2026-12-22-style
+         2240857  2026-12-22T22:39  pack.zip.bak-2026-12-22-neues-design
+         1961673  2026-12-20T17:54  pack.zip.bak-2026-12-22-ah
+         1760540  2026-12-18T22:27  pack.zip.bak-2026-12-20-merge
+         1730809  2026-12-13T17:25  pack.zip.bak-2026-12-13b
+         1756983  2026-12-13T18:12  pack.zip.bak-2026-12-13-3d
+         1703624  2026-12-13T16:04  pack.zip.bak-2026-12-13
+         2275402  2026-12-22T23:12  pack.zip
+         1734938  2026-12-13T17:24  pack-cosmetics.zip.wip
+             477  2026-12-13T16:06  config.yml
+[08:55:38] saved /plugins/ChickenSMPPackHost/pack.zip (2275402 bytes) -> files/pack-live-1223.zip
+[08:55:38] read /server.properties (0 chars, grep 212\.87\.214\.90)
+-----8<-----
+
+-----8<-----
+[08:55:39] read /plugins/Geyser-Spigot/config.yml (0 chars, grep 212\.87\.214\.90)
+-----8<-----
+
+-----8<-----
+[08:55:39] read /plugins/voicechat/voicechat-server.properties (0 chars, grep 212\.87\.214\.90)
+-----8<-----
+
+-----8<-----
+[08:55:39] read /plugins/ChickenSMPPackHost/config.yml (0 chars, grep 212\.87\.214\.90)
+-----8<-----
+
+-----8<-----
+[08:55:39] read /plugins/ChickenSMPDungeons/config.yml (0 chars, grep 212\.87\.214\.90)
+-----8<-----
+
+-----8<-----
+[08:55:40] read /plugins/ChickenSMPWebAdmin/config.yml (0 chars, grep 212\.87\.214\.90)
+-----8<-----
+
+-----8<-----
+[08:55:40] read /plugins/floodgate/config.yml (0 chars, grep 212\.87\.214\.90)
+-----8<-----
+
+-----8<-----
+[08:55:40] read /plugins/ChickenSMPShield/config.yml (0 chars, grep 212\.87\.214\.90)
+-----8<-----
+
+-----8<-----
+[08:55:40] read /plugins/ChickenSMPApp/config.yml (0 chars, grep 212\.87\.214\.90)
+-----8<-----
+
+-----8<-----
+[08:55:41] read /plugins/AdvancedServerList/config.yml (0 chars, grep 212\.87\.214\.90)
+-----8<-----
+
+-----8<-----
+[08:55:41] read /plugins/EconomyCore/economy/announcement/reminder.yml (0 chars, grep 212\.87\.214\.90)
+-----8<-----
+
+-----8<-----
+[08:55:41] api GET /schedules
+{"object":"list","data":[]}
+[08:55:41] api GET /backups
+{"object":"list","data":[{"object":"backup","attributes":{"uuid":"0c49b521-02d9-4ac5-9a39-078c6b27b651","is_successful":true,"is_locked":false,"name":"Backup vom 19.12.2026 17:44","ignored_files":[],"checksum":null,"bytes":49899668358,"created_at":"2026-12-19T17:44:20+01:00","completed_at":"2026-12-19T17:44:20+01:00"}},{"object":"backup","attributes":{"uuid":"df4e2d73-9d68-4f35-b635-273a0a88f6cc","is_successful":true,"is_locked":false,"name":"Backup vom 22.12.2026 22:29","ignored_files":[],"checksum":null,"bytes":50254314186,"created_at":"2026-12-22T22:29:46+01:00","completed_at":"2026-12-22T22:29:46+01:00"}}],"meta":{"backup_count":2,"pagination":{"total":2,"count":2,"per_page":20,"current_page":1,"total_pages":1,"links":{}}}}
+[08:55:43] > list
+    list
+    [09:55:41 INFO]: There are 0 of a max of 500 players online: 
