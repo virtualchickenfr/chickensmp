@@ -1,0 +1,4 @@
+run 51466512712 – relic enchant expansion no longer needed (1.10.0 live)
+
+[23:46:07] server state: running, ram 3.2 GB, disk 64.5 GB
+[23:46:07] renamed /plugins/PlaceholderAPI/expansions/ChickenRelicEnchantExpansion.jar -> ChickenRelicEnchantExpansion.jar.disabled
