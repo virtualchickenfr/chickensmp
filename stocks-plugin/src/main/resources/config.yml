@@ -24,9 +24,9 @@ record-broadcast-minutes: 10
 hologram:
   enabled: true
   world: Spawn1
-  x: -162.5
-  y: -52.0
-  z: 433.5
+  x: -171.54
+  y: -51.0
+  z: 434.21
 
 messages:
   prefix: "&#00A4FC&lSTOCKS &r&7» &f"
