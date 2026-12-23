@@ -1,0 +1,7 @@
+run 51411914781 – join screen text
+
+[18:53:20] server state: running, ram 6.0 GB, disk 64.5 GB
+[18:53:21] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (3642 chars)
+[18:53:23] > updates reload
+    updates reload
+    [19:53:21 INFO]: UPDATES » Loaded 1 updates.
