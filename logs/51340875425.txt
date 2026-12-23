@@ -1,0 +1,88 @@
+run 51340875425 – duel check
+
+[13:13:16] server state: running, ram 2.9 GB, disk 64.4 GB
+[13:13:18] > minecraft:help duel
+    [14:13:16 INFO]: CarbonCPVP issued server command: /ke
+    minecraft:help duel
+    [14:13:16 INFO]: Unknown command or insufficient permissions
+[13:13:20] > duel
+    duel
+    [14:13:18 INFO]: Unknown or incomplete command. See below for error
+    duel<--[HERE]
+[13:13:22] > help rtpq
+    help rtpq
+    [14:13:20 INFO]: Only players can open menus.
+[13:13:22] ls /plugins/EconomyCore/economy
+    d       4096  2026-12-10T20:36  afk
+    d       4096  2026-12-22T22:38  announcement
+    d       4096  2026-12-10T20:36  bounty
+    d       4096  2026-12-21T14:36  chat
+    d       4096  2026-12-10T20:36  combat
+    d       4096  2026-12-10T20:36  homes
+    d       4096  2026-12-10T20:36  keyall
+    d       4096  2026-12-10T20:36  kits
+    d       4096  2026-12-10T20:36  leaderboard
+    d       4096  2026-12-23T13:49  menus
+    d       4096  2026-12-10T20:36  mythictools
+    d       4096  2026-12-10T20:36  pay
+    d       4096  2026-12-10T20:36  rtp
+    d       4096  2026-12-10T20:36  rtpqueue
+    d       4096  2026-12-10T20:36  rtpzone
+    d       4096  2026-12-10T20:36  sell
+    d       4096  2026-12-10T20:36  sellmulti
+    d       4096  2026-12-10T20:36  settings
+    d       4096  2026-12-22T22:39  shop
+    d       4096  2026-12-10T20:36  skins
+    d       4096  2026-12-10T20:36  spawn
+    d       4096  2026-12-10T20:36  stats
+    d       4096  2026-12-12T18:11  tags
+    d       4096  2026-12-10T20:36  team
+    d       4096  2026-12-10T20:36  tpa
+    d       4096  2026-12-10T20:36  util
+    d       4096  2026-12-22T22:38  worth
+[13:13:23] ls /plugins/EconomyCore/economy/rtpqueue
+             530  2026-09-29T20:26  sounds.yml
+            1361  2026-09-29T20:26  messages.yml
+            1352  2026-11-21T10:26  config.yml.bak-2026-11-21
+            1353  2026-11-21T10:26  config.yml
+    d       4096  2026-12-10T20:36  gui
+[13:13:23] read /plugins/EconomyCore/economy/rtpqueue/config.yml (1353 chars)
+-----8<-----
+# ============================================================================
+#  RTPQueue - a 1v1 random-teleport queue. Two players who queue for the SAME
+#  world are matched, a short countdown runs, and both are teleported to the
+#  SAME safe random location (right next to each other). Toggle the feature
+#  on/off with features.rtpqueue in config/config.yml.
+#
+#  Open the queue menu with /rtpqueue. While queued (and no opponent found yet)
+#  run /rtpqueue again to leave. Once an opponent is found the match is locked.
+# ============================================================================
+
+# Countdown (seconds) once two players are matched, before both are teleported.
+countdown-seconds: 5
+
+# Number of search rounds per attempt when looking for a safe location.
+# Higher = more reliable, more async chunk loads. The search retries forever
+# until a safe spot is found, so a match never fails to teleport.
+search-attempts: 15
+
+# Radius settings PER WORLD. Only worlds listed here can be queued for; the
+# GUI world button cycles through exactly these worlds.
+WORLD-SETTINGS:
+  world:
+    MAX-RADIUS: 10000
+    MIN-RADIUS: 500
+    CENTER-X: 0
+    CENTER-Z: 0
+  world_nether:
+    MAX-RADIUS: 500
+    MIN-RADIUS: 50
+    CENTER-X: 0
+    CENTER-Z: 0
+  world_the_end:
+    MAX-RADIUS: 2000
+    MIN-RADIUS: 150
+    CENTER-X: 0
+    CENTER-Z: 0
+
+-----8<-----
