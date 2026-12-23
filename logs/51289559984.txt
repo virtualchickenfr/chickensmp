@@ -1,0 +1,5 @@
+run 51289559984 – is the game server up on the new IP
+
+[08:44:10] status node2.penguhost.com:4049: online true, ip 167.233.141.33:4049, version ⚠ ᴍᴀɪɴᴛᴇɴᴀɴᴄᴇ, players 0, motd             ᴄʜɪᴄᴋᴇɴꜱᴍᴘ ¦ ⚠ ᴍᴀɪɴᴛᴇɴᴀɴᴄᴇ |      ☻ ᴡᴇ&#039;ʀᴇ ᴜᴘɢʀᴀᴅɪɴɢ ᴛʜᴇ ꜱᴇʀᴠᴇʀ ¦ ʙᴀᴄᴋ ꜱᴏᴏɴ
+[08:44:12] status 167.233.141.33:4049: online true, ip 167.233.141.33:4049, version ⚠ ᴍᴀɪɴᴛᴇɴᴀɴᴄᴇ, players 0, motd             ᴄʜɪᴄᴋᴇɴꜱᴍᴘ ¦ ⚠ ᴍᴀɪɴᴛᴇɴᴀɴᴄᴇ |      ☻ ᴡᴇ&#039;ʀᴇ ᴜᴘɢʀᴀᴅɪɴɢ ᴛʜᴇ ꜱᴇʀᴠᴇʀ ¦ ʙᴀᴄᴋ ꜱᴏᴏɴ
+[08:44:12] ERROR done (status only)
