@@ -1,0 +1,3 @@
+run 51261973420 – state check
+
+[06:03:41] ERROR GET /websocket -> 401 {"errors":[{"code":"AuthenticationException","status":"401","detail":"Unauthenticated."}]}
