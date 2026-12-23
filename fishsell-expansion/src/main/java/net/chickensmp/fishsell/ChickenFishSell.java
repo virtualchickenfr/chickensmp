@@ -1,24 +1,33 @@
 package net.chickensmp.fishsell;
 
 import java.io.File;
+import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.Method;
+import java.lang.reflect.Proxy;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.UUID;
 import me.clip.placeholderapi.expansion.PlaceholderExpansion;
+import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.serializer.legacy.LegacyComponentSerializer;
 import net.kyori.adventure.text.serializer.plain.PlainTextComponentSerializer;
 import org.bukkit.Bukkit;
 import org.bukkit.NamespacedKey;
 import org.bukkit.OfflinePlayer;
+import org.bukkit.block.ShulkerBox;
 import org.bukkit.command.CommandSender;
+import org.bukkit.command.ConsoleCommandSender;
+import org.bukkit.command.PluginCommand;
 import org.bukkit.configuration.file.YamlConfiguration;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
 import org.bukkit.event.Listener;
 import org.bukkit.event.inventory.InventoryCloseEvent;
+import org.bukkit.event.server.ServerCommandEvent;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.ItemStack;
+import org.bukkit.inventory.meta.BlockStateMeta;
 import org.bukkit.persistence.PersistentDataType;
 import org.bukkit.plugin.Plugin;
 
@@ -35,25 +44,39 @@ public final class ChickenFishSell extends PlaceholderExpansion implements Liste
     @Override public String getIdentifier() { return "chickenfishsell"; }
     @Override public String getAuthor() { return "ChickenSMP"; }
     @Override public String getVersion() { return "1.0.0"; }
-    @Override public boolean persist() { return true; }
     @Override public String onRequest(OfflinePlayer p, String params) { return params.equals("sold") ? String.valueOf(sold) : null; }
+
+    private static boolean isFish(ItemStack it) {
+        return it != null && !it.isEmpty() && it.getPersistentDataContainer().has(FISH, PersistentDataType.STRING);
+    }
 
     @EventHandler(priority = EventPriority.LOWEST)
     public void onClose(InventoryCloseEvent e) {
         Inventory top = e.getInventory();
         if (!(e.getPlayer() instanceof Player p) || !isSell(e, top)) return;
-        List<Integer> slots = new ArrayList<>();
+        List<ItemStack> found = new ArrayList<>();
         for (int i = 0; i < top.getSize(); i++) {
             ItemStack it = top.getItem(i);
-            if (it != null && !it.isEmpty() && it.getPersistentDataContainer().has(FISH, PersistentDataType.STRING)) slots.add(i);
+            if (isFish(it)) {
+                found.add(it.clone());
+                top.setItem(i, null);
+            } else if (it != null && it.getItemMeta() instanceof BlockStateMeta m && m.hasBlockState() && m.getBlockState() instanceof ShulkerBox box) {
+                boolean any = false; // EconomyCore also sells what is inside a shulker box
+                for (int j = 0; j < box.getInventory().getSize(); j++) if (isFish(box.getInventory().getItem(j))) {
+                    found.add(box.getInventory().getItem(j).clone());
+                    box.getInventory().setItem(j, null);
+                    any = true;
+                }
+                if (any) {
+                    m.setBlockState(box);
+                    it.setItemMeta(m);
+                    top.setItem(i, it);
+                }
+            }
         }
-        if (slots.isEmpty()) return;
+        if (found.isEmpty()) return;
         Plugin tidal = Bukkit.getPluginManager().getPlugin("Tidal");
-        ItemStack[] fish = new ItemStack[slots.size()];
-        for (int i = 0; i < fish.length; i++) {
-            fish[i] = top.getItem(slots.get(i)).clone();
-            top.setItem(slots.get(i), null);
-        }
+        ItemStack[] fish = found.toArray(new ItemStack[0]);
         double[] r = {0, 0};
         try {
             if (tidal != null && tidal.isEnabled()) {
@@ -76,6 +99,39 @@ public final class ChickenFishSell extends PlaceholderExpansion implements Liste
             send.invoke(tidal, p, "sold", new Object[] {"count", (long) r[0], "amount", money.invoke(tidal, r[1])});
         } catch (ReflectiveOperationException | RuntimeException x) {
             p.sendMessage(LegacyComponentSerializer.legacyAmpersand().deserialize("&aSold " + (long) r[0] + " fish"));
+        }
+    }
+
+    /** /worthmanager set <item> <price> is for players only; this makes it work from the console too (prices change without a restart). */
+    @EventHandler(ignoreCancelled = true)
+    public void onConsole(ServerCommandEvent e) {
+        if (!(e.getSender() instanceof ConsoleCommandSender) || !e.getCommand().matches("worthmanager set [A-Za-z_]+ [0-9.]+")) return;
+        PluginCommand cmd = Bukkit.getPluginCommand("worthmanager");
+        if (cmd == null) return;
+        e.setCancelled(true);
+        String[] args = e.getCommand().substring("worthmanager ".length()).split(" ");
+        UUID id = new UUID(0, 0);
+        Player admin = (Player) Proxy.newProxyInstance(Player.class.getClassLoader(), new Class<?>[] {Player.class}, (o, m, a) -> switch (m.getName()) {
+            case "hasPermission", "isOp", "isOnline", "isPermissionSet" -> true;
+            case "getName" -> "Console";
+            case "getUniqueId" -> id;
+            case "getServer" -> Bukkit.getServer();
+            case "getLocation" -> Bukkit.getWorlds().get(0).getSpawnLocation();
+            case "getWorld" -> Bukkit.getWorlds().get(0);
+            case "hashCode" -> 0;
+            case "equals" -> o == a[0];
+            case "toString" -> "Console";
+            case "sendMessage", "sendRichMessage" -> {
+                for (Object x : a) if (x instanceof String t) Bukkit.getConsoleSender().sendMessage(t); else if (x instanceof Component t) Bukkit.getConsoleSender().sendMessage(t);
+                yield null;
+            }
+            default -> m.isDefault() ? InvocationHandler.invokeDefault(o, m, a) : m.getReturnType() == boolean.class ? (Object) false : m.getReturnType() == int.class ? (Object) 0
+                    : m.getReturnType() == long.class ? (Object) 0L : m.getReturnType() == float.class ? (Object) 0f : m.getReturnType() == double.class ? (Object) 0d : null;
+        });
+        try {
+            cmd.getExecutor().onCommand(admin, cmd, "worthmanager", args);
+        } catch (RuntimeException x) {
+            Bukkit.getLogger().warning("[ChickenFishSell] worthmanager: " + x);
         }
     }
 

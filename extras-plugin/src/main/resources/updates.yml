@@ -2,10 +2,21 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
-  - id: "2026-12-23c"
+  - id: "2026-12-23d"
     title: "THE BIG UPDATE"
     date: "23 December 2026"
     entries:
+      - icon: wheat
+        name: "CROPS X30"
+        text:
+          - "Farm crops now sell for 30 times more."
+          - "Wheat is $540, sugar cane is $600."
+          - "&#FCE300/sell &7opens the sell menu"
+      - icon: cod
+        name: "SELL YOUR FISH"
+        text:
+          - "All custom fish can be sold in /sell"
+          - "now, at their full fishing price."
       - icon: netherite_sword
         name: "DUELS"
         text:
