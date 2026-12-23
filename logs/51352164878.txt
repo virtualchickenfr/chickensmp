@@ -1,0 +1,15 @@
+run 51352164878 – connection check
+
+[14:09:29] server state: running, ram 3.5 GB, disk 64.4 GB
+[14:09:29] api GET /resources
+{"object":"stats","attributes":{"current_state":"running","is_suspended":false,"resources":{"memory_bytes":3522699264,"cpu_absolute":4.406,"disk_bytes":64404569248,"network_rx_bytes":14805164,"network_tx_bytes":123911563,"uptime":2061213}}}
+[14:09:31] > minecraft:list
+    minecraft:list
+    [15:09:29 INFO]: There are 0 of a max of 500 players online: 
+[14:09:32] log /logs/latest.log (277 chars, grep ERROR)
+-----8<-----
+[15:01:16] [nioEventLoopGroup-9-1/ERROR]: [com.rtm516.mcxboxbroadcast.core.nethernet.HttpRelaySignaling] Signaling Exception: Connection reset
+[15:06:10] [ForkJoinPool.commonPool-worker-15/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"212.87.214.90"}
+-----8<-----
+[14:09:32] api GET /resources
+{"object":"stats","attributes":{"current_state":"running","is_suspended":false,"resources":{"memory_bytes":3522699264,"cpu_absolute":4.406,"disk_bytes":64404569248,"network_rx_bytes":14805164,"network_tx_bytes":123911563,"uptime":2061213}}}
