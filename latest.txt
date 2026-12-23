@@ -1,4 +1,61 @@
-run 51296090712 – maintenance timer survives restart
+run 51296186374 – maintenance timer survives restart
 
-[09:18:26] server state: running, ram 2.7 GB, disk 64.4 GB
-[09:18:27] ERROR GET /files/contents?file=undefined -> 500 {"errors":[{"code":"DaemonConnectionException","status":"500","detail":"There was an error while communicating with the machine running this server. This error has been logged, please try again. (code: 500) (request_id: 48a38a7a-b671-405d-883e-8b0548b0737e)"}]}
+[09:18:59] server state: running, ram 2.7 GB, disk 64.4 GB
+[09:19:00] replace /plugins/Maintenance/config.yml: (continue-endtimer-after-restart:\s*\n(?:\s*#.*\n)*\s*enabled: )false -> $1true
+[09:19:02] > maintenance aborttimer
+    maintenance aborttimer
+    [10:19:00 INFO]: [Maintenance] The current timer has been disabled.
+[09:19:04] > maintenance reload
+    maintenance reload
+    [10:19:02 INFO]: [Maintenance] Reloaded config, whitelistedplayers, language file and the maintenance icon.
+[09:19:05] > maintenance endtimer 4h40m52s
+    maintenance endtimer 4h40m52s
+    [10:19:04 INFO]: [Maintenance] Started timer: Maintenance mode will be deactivated in 4 hours 40 minutes 52 seconds.
+[09:19:07] > maintenance status
+    maintenance status
+    [10:19:05 INFO]: [Maintenance] Maintenance mode is currently enabled and will be disabled in 4 hours 40 minutes 50 seconds.
+[09:19:10] not seen within 3s: ~never~
+[09:19:11] read /plugins/Maintenance/config.yml (160 chars, grep after-restart|enabled: |end:)
+-----8<-----
+maintenance-enabled: true
+  enabled: true
+  enabled: true
+  enabled: true
+continue-endtimer-after-restart:
+  enabled: true
+  end: 1798034396250
+  enabled: false
+-----8<-----
+[09:19:11] read /plugins/ChickenSMPRestart/config.yml (1372 chars, grep times|:00|:10|enabled|- )
+-----8<-----
+#  At every time in announce-times an announcement comes, and the server
+#  restarts delay-minutes later (00:00 -> restart at 00:10).
+# Timezone for the times below (Germany = Europe/Berlin, also handles summer time)
+# Fixed clock times (HH:mm) for the restart announcement. Every 12 hours = 00:00 and 12:00.
+announce-times:
+  - "00:00"
+  - "12:00"
+  enabled: true
+  - "save-all"
+    - ""
+    - "{prefix}&fThe server restarts in &#FCE300{time} &7(at {clock})&f."
+    - "{prefix}&fThis is the automatic restart every 12 hours."
+    - ""
+    - ""
+    - "{prefix}&fThe server restarts in &#FCE300{time}&f."
+    - ""
+    - "&#00A4FC&lCHICKENSMP"
+    - ""
+    - "&fThe server is restarting."
+    - "&7Join again in about a minute!"
+  status: "{prefix}Restarts every day at &#FCE300{times} &7({zone})&f, {delay} after the announcement. Next: &#FCE300{next}"
+  reloaded: "{prefix}&#00FC00Reloaded. Times: &#FCE300{times}&#00FC00, next: &#FCE300{next}"
+    - "&8&m                                        "
+    - " &#FC0000&lRESTART"
+    - " &#FCE300/{label} &7» &fnext restart"
+    - " &#FCE300/{label} start [10 | 30s | 1h] &7» &frestart after a countdown"
+    - " &#FCE300/{label} now &7» &frestart in a few seconds"
+    - " &#FCE300/{label} cancel &7» &fcancel the countdown"
+    - " &#FCE300/{label} skip &7» &fskip the next automatic restart"
+    - " &#FCE300/{label} reload"
+-----8<-----
