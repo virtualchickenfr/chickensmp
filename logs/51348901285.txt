@@ -1,0 +1,62 @@
+run 51348901285 – sell+fish look
+
+[13:53:29] server state: running, ram 3.5 GB, disk 64.4 GB
+[13:53:31] > minecraft:list
+    minecraft:list
+    [14:53:30 INFO]: There are 1 of a max of 500 players online: CarbonCPVP
+[13:53:32] ls /plugins/EconomyCore/economy
+    d       4096  2026-12-10T20:36  afk
+    d       4096  2026-12-22T22:38  announcement
+    d       4096  2026-12-10T20:36  bounty
+    d       4096  2026-12-21T14:36  chat
+    d       4096  2026-12-10T20:36  combat
+    d       4096  2026-12-10T20:36  homes
+    d       4096  2026-12-10T20:36  keyall
+    d       4096  2026-12-10T20:36  kits
+    d       4096  2026-12-10T20:36  leaderboard
+    d       4096  2026-12-23T13:49  menus
+    d       4096  2026-12-10T20:36  mythictools
+    d       4096  2026-12-10T20:36  pay
+    d       4096  2026-12-10T20:36  rtp
+    d       4096  2026-12-10T20:36  rtpqueue
+    d       4096  2026-12-10T20:36  rtpzone
+    d       4096  2026-12-10T20:36  sell
+    d       4096  2026-12-10T20:36  sellmulti
+    d       4096  2026-12-10T20:36  settings
+    d       4096  2026-12-22T22:39  shop
+    d       4096  2026-12-10T20:36  skins
+    d       4096  2026-12-10T20:36  spawn
+    d       4096  2026-12-10T20:36  stats
+    d       4096  2026-12-12T18:11  tags
+    d       4096  2026-12-10T20:36  team
+    d       4096  2026-12-10T20:36  tpa
+    d       4096  2026-12-10T20:36  util
+    d       4096  2026-12-22T22:38  worth
+[13:53:32] ls /plugins/EconomyCore/economy/sell
+             103  2026-09-29T20:26  sounds.yml
+              38  2026-09-29T20:26  messages.yml
+              54  2026-09-29T20:26  config.yml
+    d       4096  2026-12-10T20:36  history
+[13:53:32] ls /plugins/Tidal
+               0  2026-12-10T20:36  tidal.db-wal.stale-2026-12-10
+               0  2026-12-23T14:35  tidal.db-wal
+           32768  2026-12-10T20:36  tidal.db-shm.stale-2026-12-10
+           32768  2026-12-23T14:35  tidal.db-shm
+          557056  2026-12-22T18:51  tidal.db
+            1954  2026-12-22T22:38  rods.yml.bak-2026-12-22-style
+            2014  2026-12-22T22:38  rods.yml
+             123  2026-10-10T18:26  regions.yml
+             572  2026-12-21T16:54  free-rods.yml
+           12279  2026-10-10T18:24  fish.yml
+           17052  2026-12-22T22:38  config.yml.bak-2026-12-22-style
+           17054  2026-12-21T15:53  config.yml.bak-2026-12-21b
+           17052  2026-12-21T14:58  config.yml.bak-2026-12-21
+           16873  2026-11-24T17:48  config.yml.bak-2026-11-24
+           16735  2026-11-22T14:23  config.yml.bak-2026-11-22
+           16361  2026-11-20T17:34  config.yml.bak-2026-11-20
+           16357  2026-10-30T21:57  config.yml.bak
+           18018  2026-12-22T22:38  config.yml
+[13:53:33] log /logs/latest.log (0 chars, grep ERROR|Exception)
+-----8<-----
+
+-----8<-----
