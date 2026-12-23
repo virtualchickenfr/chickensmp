@@ -1,0 +1,100 @@
+run 51337214446 – antixray
+
+[12:54:36] server state: running, ram 2.7 GB, disk 64.4 GB
+[12:54:36] read /plugins/ChickenSMPAntiXray/config.yml (1519 chars)
+-----8<-----
+# ChickenSMP anti X-ray. Hiding the ores is done by RayGuard, this plugin finds and stops the players.
+
+# Mod check after joining. The client is asked for texts that only exist if the mod is installed.
+mod-check:
+  enabled: true
+  # Ticks after joining (20 = 1 second).
+  delay-ticks: 40
+  # action: kick = kick and tell staff, alert = only tell staff.
+  # At least two of the keys must exist, so one shared text can never kick a normal player.
+  mods:
+    seedcracker:
+      name: "SeedCracker"
+      action: kick
+      keys: ["tmachine.lookingForPillarSeed", "info.noStructureSeeds", "data.restoreStructures", "finder.warpedFungus"]
+    advanced-xray:
+      name: "Advanced XRay"
+      action: alert
+      keys: ["xray.single.cancel", "xray.single.clear_all", "message.xray_active", "message.xray_deactivate"]
+    xray-ate47:
+      name: "XRay"
+      action: alert
+      keys: ["x13.mod.xray", "x13.mod.cave", "x13.mod.redstone"]
+
+# Digging pattern: how many hidden veins does a player hit compared to the stone he digs?
+# Ores that were already visible in a cave never count.
+digging:
+  enabled: true
+  window-minutes: 60
+  min-veins: 7
+  # Alert if a normal player would be this lucky only with this chance (0.0001 = 1 in 10,000).
+  chance: 0.0001
+  # veins-per-block: very generous value for honest mining. max-y: deeper blocks count.
+  diamond:
+    veins-per-block: 0.008
+    max-y: 16
+  debris:
+    veins-per-block: 0.006
+    max-y: 40
+  # Minutes between two chat alerts for the same player.
+  alert-minutes: 5
+
+-----8<-----
+[12:54:37] read /plugins/ChickenSMPAntiXray/messages.yml (1327 chars)
+-----8<-----
+# Colours: blue = info, green = good, red = danger, yellow = values, mint = players
+kick: "&#00A4FC&lCHICKENSMP\n\n&#FC0000%mod% &fis not allowed on this server.\n&fRemove the mod and join again."
+mod-kick: "&#FC0000&lANTIXRAY &r&7» &#00FC99%player% &fwas kicked for &#FCE300%mod%&f."
+mod-alert: "&#FC0000&lANTIXRAY &r&7» &#00FC99%player% &fjoined with &#FCE300%mod%&f."
+mod-hidden: "&#00A4FC&lANTIXRAY &r&7» &#00FC99%player% &fblocks the mod check."
+dig-alert: "&#FC0000&lANTIXRAY &r&7» &#00FC99%player% &fdigs like X-ray: &#FCE300%veins% &fhidden veins in &#FCE300%blocks% &fblocks &7(%ore%)"
+info-header: "&#00A4FC&lANTIXRAY &r&7» &fPlayer &#00FC99%player%&f:"
+info-mods: "&fMod check: &#FCE300%result%"
+info-dig: "&f%ore%: &#FCE300%veins% &fhidden veins in &#FCE300%blocks% &fblocks &7(last %minutes% min)"
+checking: "&#00A4FC&lANTIXRAY &r&7» &fChecking &#00FC99%player%&f. See the result with &#FCE300/antixray %player%&f."
+status: "&#00A4FC&lANTIXRAY &r&7» &fChecked: &#FCE300%checked%&f, clean: &#FCE300%clean%&f, blocked the check: &#FCE300%hidden%&f, no answer: &#FCE300%silent%&f, kicked: &#FCE300%kicked%"
+not-online: "&cThis player is not online."
+bedrock: "&cBedrock players can't have these mods."
+reloaded: "&#00FC00&lANTIXRAY &r&7» &fConfig reloaded."
+usage: "&cUsage: /antixray [player|check <player>|reload]"
+
+-----8<-----
+[12:54:37] log /logs/latest.log (3370 chars, grep AntiXray|GrimAC\]|Shield)
+-----8<-----
+ - AntiFlood (1.0.0), AttributeSwapFixer (1.0), Auction (1.0.22), AuraOwner (1.0.0), AxiomPaper (6.0.1+1.21.11), ChickenQuests (1.0.0), ChickenSMPAC (2.1.2), ChickenSMPAC-plus (1.10.0), ChickenSMPAdmin (1.0.0), ChickenSMPAntiLag (1.0.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPAutoFish (1.0.0), ChickenSMPBoards (1.25.2), ChickenSMPBorderFix (1.1.0), ChickenSMPChickenRun (1.0.0), ChickenSMPCodes (1.0.0), ChickenSMPDaily (1.2.0), ChickenSMPDungeons (1.8.1), ChickenSMPEnderchest (1.0.0), ChickenSMPEvents (1.15.0), ChickenSMPExtras (1.8.0), ChickenSMPFarms (1.0.0), ChickenSMPGuiClean (1.2.0), ChickenSMPInput (1.0.0), ChickenSMPJoinAlert (1.0.0), ChickenSMPKeyAll (1.2.2), ChickenSMPKillEffects (5.0.0), ChickenSMPLagGuard (1.0.0), ChickenSMPLogo (1.0.1), ChickenSMPMiniGames (1.0.0), ChickenSMPMoneyBat (1.0.1), ChickenSMPNick (1.2.3), ChickenSMPNpcFX (1.4.0), ChickenSMPPackHost (1.3.0), ChickenSMPPayHistory (1.0.0), ChickenSMPReferral (1.0.0), ChickenSMPRestart (1.0.0), ChickenSMPShield (1.1.0), ChickenSMPSign (1.3.0), ChickenSMPSpawn (1.0.0), ChickenSMPStocks (4.0.0), ChickenSMPTotemPop (1.0.0), ChickenSMPTpAll (1.0.0), ChickenSMPWebAdmin (1.0.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.0.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.1), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LowestPrefix (1.1.0), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), RtpLock (1.0.1), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
+[13:50:39] [Server thread/INFO]: [GrimAC] Loading server plugin GrimAC v2.3.75-509db82
+[13:50:39] [Server thread/INFO]: [GrimAC] Loading PacketEvents...
+[13:50:41] [Server thread/INFO]: [ChickenSMPShield] Loading server plugin ChickenSMPShield v1.1.0
+[13:50:41] [Server thread/INFO]: [ChickenSMPAntiXray] Loading server plugin ChickenSMPAntiXray v1.0.0
+[13:50:45] [Server thread/INFO]: [GrimAC] Enabling GrimAC v2.3.75-509db82
+[13:50:45] [Server thread/INFO]: [GrimAC] Registering packets...
+[13:50:45] [Server thread/INFO]: [GrimAC] Registering tick schedulers...
+[13:50:46] [Server thread/WARN]: [GrimAC] GrimAC has detected that you have installed ViaBackwards on a 1.21.2+ server.
+[13:50:46] [Server thread/WARN]: [GrimAC] This setup is currently unsupported and you will experience issues with older clients using vehicles.
+[13:50:46] [Server thread/INFO]: [GrimAC] LuckPerms detected
+[13:50:49] [Server thread/INFO]: [ChickenSMPShield] Enabling ChickenSMPShield v1.1.0
+[13:50:49] [Server thread/INFO]: [ChickenSMPShield] Shield active on 1 port(s), 77 trusted addresses
+[13:50:49] [Server thread/INFO]: [ChickenSMPAntiXray] Enabling ChickenSMPAntiXray v1.0.0
+[13:50:49] [Server thread/INFO]: [ChickenSMPAntiXray] Ready: 3 mods, digging check on
+[13:53:39] [Server thread/INFO]: ChickenSMPShield version 1.1.0
+[13:53:40] [Server thread/INFO]: ChickenSMPAntiXray version 1.0.0
+-----8<-----
+[12:54:39] > papi parse CarbonCPVP %economy_balance%
+    papi parse CarbonCPVP %economy_balance%
+    [13:54:38 INFO]: %economy_balance%
+[12:54:41] > papi parse CarbonCPVP %economy_money%
+    papi parse CarbonCPVP %economy_money%
+    [13:54:39 INFO]: 3.23M
+[12:54:43] > papi parse CarbonCPVP %vault_eco_balance%
+    papi parse CarbonCPVP %vault_eco_balance%
+    [13:54:41 INFO]: %vault_eco_balance%
+[12:54:43] read /plugins/SimpleScore/scoreboards.yml (97 chars, grep Money)
+-----8<-----
+    8: '&#00FC00Money &f$%economy_money%'
+    11: '&#00FC00$ &fMoney: &#00FC00$%economy_money%'
+-----8<-----
