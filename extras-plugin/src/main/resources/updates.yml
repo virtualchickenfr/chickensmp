@@ -2,10 +2,17 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
-  - id: "2026-12-23b"
+  - id: "2026-12-23c"
     title: "THE BIG UPDATE"
     date: "23 December 2026"
     entries:
+      - icon: netherite_sword
+        name: "DUELS"
+        text:
+          - "Fight 1v1 with your own items in a huge"
+          - "natural arena. No way out, the winner"
+          - "takes everything."
+          - "&#FCE300/duel &7finds an opponent"
       - icon: nether_star
         name: "51 NEW KILL EFFECTS"
         text:
@@ -57,7 +64,7 @@ updates:
         text:
           - "Join on chickensmp.net with port 4177."
     buttons:
-      - text: "Kill Effects"
-        command: "ke"
+      - text: "Find a duel"
+        command: "duel"
       - text: "Open Dungeons"
         command: "dungeon"

@@ -1,0 +1,67 @@
+# ChickenSMP duels: both players fight with their own items, the loser drops everything, the winner takes it.
+# The arenas are natural terrain of this world (fixed seed) with a huge wall around it. They are built once and
+# put back into their old state after every duel.
+world: chickensmp_duels
+seed: 20261223
+
+# Size of the arenas (radius) and how high the wall stands above the highest ground.
+radius: 48
+wall-height: 30
+
+arenas:
+  - {id: flowers, name: "Flower Forest", x: -17272, z: -19336}
+  - {id: canyon, name: "Red Canyon", x: 11336, z: 17048}
+  - {id: ice, name: "Ice Spikes", x: -19416, z: -12008}
+  - {id: savanna, name: "Savanna", x: 9976, z: -17512}
+  - {id: snow, name: "Snow Forest", x: 6008, z: 7816}
+
+countdown-seconds: 5
+# Players glow after this time, so nobody can hide.
+glow-after-seconds: 180
+# Nobody won: both go back with their items.
+max-seconds: 600
+# Time for the winner to pick up the loot (/duel leave = go back at once, everything left is collected).
+loot-seconds: 60
+request-seconds: 60
+# No queue and no challenge right after a fight outside.
+combat-seconds: 15
+# At most one "is looking for a duel" message per player in this time.
+announce-seconds: 60
+
+# Everything else is blocked in a duel.
+allowed-commands: [duel, duels, msg, tell, w, r, reply, m, message]
+# Players in these worlds can't start a duel (beginning of the name).
+blocked-worlds: [chickensmp_event_, chickensmp_dungeons, chickenauth_limbo, event_lobby]
+# Where players go if there is no way back.
+spawn: {world: Spawn1, x: -187.5, y: -52.0, z: 425.5}
+
+messages:
+  prefix: "&#FC0000&lDUELS &r&7» &f"
+  queue-join: "%prefix%You are in the queue. &7Own items, the winner takes everything. Leave with &#FCE300/duel leave"
+  queue-leave: "%prefix%You left the queue."
+  searching: "%prefix%&#00FC99%player% &fis looking for a duel. "
+  found: "%prefix%Opponent found: &#00FC99%player%&f. Preparing the arena."
+  request-sent: "%prefix%You challenged &#00FC99%player%&f. &7Valid for %seconds% seconds."
+  request: "%prefix%&#00FC99%player% &fchallenges you to a duel. &7Own items, the winner takes everything. "
+  denied: "%prefix%&#00FC99%player% &fdeclined your duel."
+  denied-you: "%prefix%You declined the duel."
+  start: "%prefix%Fight. &7There is no way out until one of you wins."
+  won: "%prefix%You won. &7You have &#FCE300%seconds%s &7to take the loot, then you go back. &#FCE300/duel leave &7ends it now."
+  result: "%prefix%&#00FC99%winner% &fwon a duel against &#00FC99%loser%&f."
+  draw: "%prefix%Nobody won in time. You both keep your items."
+  cancelled: "%prefix%The duel was cancelled. You keep your items."
+  back: "%prefix%You are back."
+  collected: "%prefix%The rest of the loot was put into your inventory."
+  dropped: "%prefix%Your inventory is full. The rest lies at your feet."
+  no-command: "&cYou can't use that command in a duel."
+  no-container: "&cYou can't place containers in a duel."
+  not-here: "&cYou can't start a duel here."
+  in-combat: "&cYou are in combat."
+  in-duel: "&cYou are already in a duel."
+  other-busy: "&c%player% can't duel right now."
+  not-online: "&cThis player is not online."
+  self: "&cYou can't duel yourself."
+  no-request: "&cThere is no open challenge from this player."
+  no-arena: "&cAll arenas are in use. Try again in a moment."
+  preparing: "&cThe arenas are still being built. Try again in a few minutes."
+  nothing: "&cYou are not in a queue."

@@ -1,0 +1,19 @@
+name: ChickenSMPDuels
+version: '${project.version}'
+main: net.chickensmp.duels.DuelsPlugin
+api-version: '1.21'
+description: 1v1 duels with your own items in big natural arenas. Nobody gets out before it is over.
+load: POSTWORLD
+softdepend: [Multiverse-Core, Floodgate]
+
+commands:
+  duel:
+    description: Find an opponent or challenge a player.
+    usage: /duel [player]
+    aliases: [duels]
+
+permissions:
+  chickensmp.duels.use:
+    default: true
+  chickensmp.duels.admin:
+    default: op
