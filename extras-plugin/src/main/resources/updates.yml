@@ -2,10 +2,16 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
-  - id: "2026-12-23d"
+  - id: "2026-12-23e"
     title: "THE BIG UPDATE"
     date: "23 December 2026"
     entries:
+      - icon: snowball
+        name: "CHRISTMAS SALE"
+        text:
+          - "All ranks and keys are 30% off"
+          - "until 12 January."
+          - "&#FCE300store.chickensmp.net &7is all new too"
       - icon: wheat
         name: "CROPS X30"
         text:
