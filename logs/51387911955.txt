@@ -1,0 +1,4 @@
+run 51387911955 – check updates.yml
+
+[16:57:18] server state: running, ram 5.0 GB, disk 64.5 GB
+[16:57:19] sha1 /plugins/ChickenSMPExtras/updates.yml 59b43dbd4c77bd2958db637759edda6c8975be57 2960
