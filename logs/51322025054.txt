@@ -1,0 +1,33 @@
+run 51322025054 – backup schedule
+
+[11:34:08] server state: running, ram 2.6 GB, disk 64.4 GB
+[11:34:09] api POST /schedules
+{"object":"server_schedule","attributes":{"id":98,"name":"Daily backup 04:07","cron":{"day_of_week":"*","day_of_month":"*","month":"*","hour":"4","minute":"7"},"is_active":true,"is_processing":false,"only_when_online":false,"last_run_at":null,"next_run_at":"2026-12-24T04:07:00+01:00","created_at":"2026-12-23T12:34:09+01:00","updated_at":"2026-12-23T12:34:09+01:00","relationships":{"tasks":{"object":"list","data":[]}}}}
+[11:34:09] api GET /schedules
+{"object":"list","data":[{"object":"server_schedule","attributes":{"id":98,"name":"Daily backup 04:07","cron":{"day_of_week":"*","day_of_month":"*","month":"*","hour":"4","minute":"7"},"is_active":true,"is_processing":false,"only_when_online":false,"last_run_at":null,"next_run_at":"2026-12-24T04:07:00+01:00","created_at":"2026-12-23T12:34:09+01:00","updated_at":"2026-12-23T12:34:09+01:00","relationships":{"tasks":{"object":"list","data":[]}}}}]}
+[11:34:09] api GET /backups
+{"object":"list","data":[{"object":"backup","attributes":{"uuid":"0c49b521-02d9-4ac5-9a39-078c6b27b651","is_successful":true,"is_locked":false,"name":"Backup vom 19.12.2026 17:44","ignored_files":[],"checksum":null,"bytes":49899668358,"created_at":"2026-12-19T17:44:20+01:00","completed_at":"2026-12-19T17:44:20+01:00"}},{"object":"backup","attributes":{"uuid":"df4e2d73-9d68-4f35-b635-273a0a88f6cc","is_successful":true,"is_locked":false,"name":"Backup vom 22.12.2026 22:29","ignored_files":[],"checksum":null,"bytes":50254314186,"created_at":"2026-12-22T22:29:46+01:00","completed_at":"2026-12-22T22:29:46+01:00"}}],"meta":{"backup_count":2,"pagination":{"total":2,"count":2,"per_page":20,"current_page":1,"total_pages":1,"links":{}}}}
+[11:34:09] read /.pteroignore (259 chars)
+-----8<-----
+# Files left out of panel backups (Pterodactyl .pteroignore, same syntax as .gitignore)
+logs/
+cache/
+.cache/
+libraries/
+versions/
+chickenauth_limbo/
+chickensmp_event_*/
+plugins/spark/tmp/
+plugins/*.disabled
+plugins/*.MALWARE-disabled
+plugins/.paper-remapped/
+
+-----8<-----
+[11:34:10] api GET 
+{"object":"server","attributes":{"server_owner":true,"identifier":"b11147a6","internal_id":763,"uuid":"b11147a6-e22b-4975-aea4-6f999547ac73","name":"ChickenSMP","node":"node2","is_node_under_maintenance":false,"nest_id":1,"egg_id":3,"sftp_details":{"ip":"node2.penguhost.com","port":4502},"description":"","limits":{"memory":32000,"swap":-1,"disk":200000,"io":500,"cpu":800,"threads":null,"oom_disabled":false},"invocation":"java $(for a in -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:MaxTenuringThreshold=1 -XX:SurvivorRatio=32 -XX:+ParallelRefProcEnabled -XX:+DisableExplicitGC; do case $a in -Xmn*|-XX:NewSize=*|-XX:VMOptionsFile=*|-XX:Flags=*|@*) ;; *) printf '%s ' $a;; esac; done) -Xms128M -XX:MaxRAMPercentage=85.0 $(L=$(cat \/sys\/fs\/cgroup\/memory.max 2>\/dev\/null); [ \"$L\" -gt 0 ] 2>\/dev\/null && echo -Xmx$(( L \/= 1048576, B = L - 512 - L \/ 20, B = B < L * 6 \/ 10 ? L * 6 \/ 10 : B, P = L * 85 \/ 100, P < B ? P : B ))M) -XX:-AlwaysPreTouch -Dterminal.jline=false -Dterminal.ansi=true -jar server.jar","docker_image":"ghcr.io\/pterodactyl\/yolks:java_25","egg_features":["eula","java_version","pid_limit"],"feature_limits":{"databases":0,"allocations":100,"backups":5},"status":null,"is_suspended":false,"is_installing":false,"is_transferring":false,"relationships":{"allocations":{"object":"list","data":[{"object":"allocation","attributes":{"id":9438,"ip":"0.0.0.0","ip_alias":"node2.penguhost.com","port":4049,"notes":null,"is_default":true}},{"object":"allocation","attributes":{"id":9557,"ip":"0.0.0.0","ip_alias":"node2.penguhost.com","port":4177,"notes":null,"is_default":false}},{"object":"allocation","attributes":{"id":9669,"ip":"0.0.0.0","ip_alias":"node2.penguhost.com","port":4309,"notes":null,"is_default":false}}]},"variables":{"object":"list","data":[{"object":"egg_variable","attributes":{"name":"Minecraft Version","description":"The version of minecraft to download. \r\n\r\nLeave at latest to always get the latest version. Invalid versions will default to latest.","env_variable":"MINECRAFT_VERSION","default_value":"latest","server_value":"latest","is_editable":true,"rules":"nullable|string|max:20"}},{"object":"egg_variable","attributes":{"name":"Server Jar File","description":"The name of the server jarfile to run the server with.","env_variable":"SERVER_JARFILE","default_value":"server.jar","server_value":"server.jar","is_editable":true,"rules":"required|regex:\/^([\\w\\d._-]+)(\\.jar)$\/"}},{"object":"egg_variable","attributes":{"name":"Build Number","description":"The build number for the paper release.\r\n\r\nLeave at latest to always get the latest version. Invalid versions will default to latest.","env_variable":"BUILD_NUMBER","default_value":"latest","server_value":"latest","is_editable":true,"rules":"required|string|max:20"}},{"object":"egg_variable","attributes":{"name":"Java Arguments","description":"Extra Java flags. Memory limits are set by us and always win. Applies on the next start.","env_variable":"JVM_ARGS","default_value":"","server_value":"-XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:MaxTenuringThreshold=1 -XX:SurvivorRatio=32 -XX:+ParallelRefProcEnabled -XX:+DisableExplicitGC","is_editable":true,"rules":"nullable|string|max:500|regex:#^[A-Za-z0-9 ._:=+,\/@-]*$#"}},{"object":"egg_variable","attributes":{"name":"Java Heap (%)","description":"Upper limit for the Java heap in percent of your RAM (30 to 90). Some memory always stays free for Java itself. Applies on the next start.","env_variable":"HEAP_PERCENT","default_value":"85","server_value":"85","is_editable":true,"rules":"required|integer|between:30,90|regex:\/^[0-9]{2}$\/"}}]}}},"meta":{"is_server_owner":true,"user_permissions":["*"]}}
+[11:34:11] > maintenance status
+    maintenance status
+    [12:34:10 INFO]: [Maintenance] Maintenance mode is currently enabled and will be disabled in 2 hours 25 minutes 56 seconds.
+[11:34:13] > winter status
+    winter status
+    [12:34:12 INFO]: WINTER » Snow is on.
