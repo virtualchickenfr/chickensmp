@@ -1,0 +1,7 @@
+run 51648434824 – upload test from the private repo
+
+[18:58:31] server state: running, ram 5.8 GB, disk 64.7 GB
+[18:58:32] sha1 /plugins/PlaceholderAPI/expansions/ChickenRelicEnchantExpansion.jar.disabled ce656d0f47ce1c4590a7fcc594fda9eac9f9369a 6001
+[18:58:34] /plugins/PlaceholderAPI/expansions/ChickenRelicEnchantExpansion.jar.disabled: 6001 bytes, arrived unchanged
+[18:58:34] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/plugin-dist/ChickenRelicEnchantExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenRelicEnchantExpansion.jar.disabled
+[18:58:35] sha1 /plugins/PlaceholderAPI/expansions/ChickenRelicEnchantExpansion.jar.disabled ce656d0f47ce1c4590a7fcc594fda9eac9f9369a 6001
