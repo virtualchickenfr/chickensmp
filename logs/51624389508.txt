@@ -1,0 +1,34 @@
+run 51624389508 – hoppers x32
+
+[16:25:40] server state: running, ram 4.5 GB, disk 64.6 GB
+[16:25:41] backup /spigot.yml -> /spigot.yml.bak-2026-12-24
+[16:25:41] replace /spigot.yml: ^    hopper-amount: 1$ ->     hopper-amount: 32
+[16:25:41] read /spigot.yml (102 chars, grep hopper)
+-----8<-----
+      hopper-transfer: 8
+      hopper-check: 1
+    hopper-amount: 32
+    hopper-can-load-chunks: false
+-----8<-----
+[16:25:42] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2026-12-24
+[16:25:42] replace /plugins/ChickenSMPExtras/updates.yml: ^updates:
+ -> updates:
+  - id: "2026-12-24c"
+    title: "FASTER HOPPERS"
+    date: "24 December 2026"
+    entries:
+      - icon: hopper
+        name: "HOPPERS X32"
+        text:
+          - "Every hopper now moves 32 items at once"
+          - "instead of 1. Item sorters keep working."
+
+[16:25:42] read /plugins/ChickenSMPExtras/updates.yml (150 chars, grep   - id:|title:)
+-----8<-----
+  - id: "2026-12-24c"
+    title: "FASTER HOPPERS"
+  - id: "2026-12-24b"
+    title: "BLACKWOOD MANOR"
+  - id: "2026-12-23g"
+    title: "THE BIG UPDATE"
+-----8<-----

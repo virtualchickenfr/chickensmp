@@ -1,34 +1,34 @@
-run 51622774730 – hopper settings
+run 51624389508 – hoppers x32
 
-[16:15:56] server state: running, ram 4.2 GB, disk 64.6 GB
-[16:15:56] read /spigot.yml (179 chars, grep hopper|^  [a-zA-Z_]+:$|ticks-per)
+[16:25:40] server state: running, ram 4.5 GB, disk 64.6 GB
+[16:25:41] backup /spigot.yml -> /spigot.yml.bak-2026-12-24
+[16:25:41] replace /spigot.yml: ^    hopper-amount: 1$ ->     hopper-amount: 32
+[16:25:41] read /spigot.yml (102 chars, grep hopper)
 -----8<-----
-  attribute:
-  disabled:
-  default:
-    ticks-per:
       hopper-transfer: 8
       hopper-check: 1
-    hopper-amount: 1
+    hopper-amount: 32
     hopper-can-load-chunks: false
-  worldeditregentempworld:
 -----8<-----
-[16:15:56] read /config/paper-world-defaults.yml (95 chars, grep hopper|cooldown-when-full|disable-move-event|ignore-occluding)
+[16:25:42] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2026-12-24
+[16:25:42] replace /plugins/ChickenSMPExtras/updates.yml: ^updates:
+ -> updates:
+  - id: "2026-12-24c"
+    title: "FASTER HOPPERS"
+    date: "24 December 2026"
+    entries:
+      - icon: hopper
+        name: "HOPPERS X32"
+        text:
+          - "Every hopper now moves 32 items at once"
+          - "instead of 1. Item sorters keep working."
+
+[16:25:42] read /plugins/ChickenSMPExtras/updates.yml (150 chars, grep   - id:|title:)
 -----8<-----
-hopper:
-  cooldown-when-full: true
-  disable-move-event: false
-  ignore-occluding-blocks: false
+  - id: "2026-12-24c"
+    title: "FASTER HOPPERS"
+  - id: "2026-12-24b"
+    title: "BLACKWOOD MANOR"
+  - id: "2026-12-23g"
+    title: "THE BIG UPDATE"
 -----8<-----
-[16:15:58] > paper dumplisteners org.bukkit.event.inventory.InventoryMoveItemEvent
-    paper dumplisteners org.bukkit.event.inventory.InventoryMoveItemEvent
-    [17:15:56 INFO]: Listeners for org.bukkit.event.inventory.InventoryMoveItemEvent:
-    [17:15:56 INFO]: WorldGuard (com.sk89q.worldguard.bukkit.listener.EventAbstractionListener)
-    [17:15:56 INFO]: ChickenSMPAntiLag (dev.chickensmpantilag.Monitor)
-    [17:15:56 INFO]: Total listeners: 2
-[16:15:59] > cheatguard
-    [17:15:58 INFO]: LukiTheWall issued server command: /ah
-    cheatguard
-    [17:15:58 INFO]: Unknown or incomplete command. See below for error
-    cheatguard<--[HERE]
-    [17:15:59 INFO]: KinqV1 issued server command: /shop
