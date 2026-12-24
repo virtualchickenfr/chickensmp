@@ -62,15 +62,23 @@ async function fromLive(part) {
   return names.length;
 }
 
-// Legal notice: name and address come from the Vercel environment (IMPRINT_NAME, IMPRINT_STREET, IMPRINT_CITY, IMPRINT_MAIL), never from the repo.
-// If one of them is missing, the page and all links to it are left out.
+// Legal notice: the details come from the Vercel environment (IMPRINT_NAME, IMPRINT_MAIL, optional IMPRINT_STREET + IMPRINT_CITY), never from the repo.
+// Without name and mail the page and all links to it are left out. Without an address its lines are dropped, also the reference to the law.
 function imprint() {
-  const v = Object.fromEntries(['NAME', 'STREET', 'CITY', 'MAIL'].map((k) => [k, String(process.env[`IMPRINT_${k}`] || '').trim()]));
-  const page = path.join(OUT, 'impressum/index.html'); const ok = Object.values(v).every(Boolean) && fs.existsSync(page);
+  const v = Object.fromEntries(['NAME', 'MAIL', 'STREET', 'CITY'].map((k) => [k, String(process.env[`IMPRINT_${k}`] || '').trim()]));
+  const page = path.join(OUT, 'impressum/index.html'); const ok = !!(v.NAME && v.MAIL && fs.existsSync(page)); const addr = !!(v.STREET && v.CITY);
   const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-  if (ok) fs.writeFileSync(page, fs.readFileSync(page, 'utf8').replace(/\{\{(NAME|STREET|CITY|MAIL)\}\}/g, (_, k) => (k === 'MAIL' ? `<a href="mailto:${esc(v.MAIL)}">${esc(v.MAIL)}</a>` : esc(v[k]))));
-  else { fs.rmSync(path.join(OUT, 'impressum'), { recursive: true, force: true }); for (const f of walk(OUT).filter((x) => x.endsWith('.html'))) { const p = path.join(OUT, f); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace(/ ?<a [^>]*data-imprint[^>]*>[^<]*<\/a>/g, '')); } }
-  console.log(`imprint: ${ok ? 'filled in' : 'left out, details are missing'}`);
+  if (ok) {
+    let h = fs.readFileSync(page, 'utf8');
+    if (!addr) h = h.replace('<br>{{STREET}}<br>{{CITY}}<br>Deutschland', '').replace('<p>Angaben gemäß § 5 DDG</p>', '').replace('{{NAME}}, Anschrift wie oben', '{{NAME}}');
+    h = h.replace(/\{\{(NAME|STREET|CITY|MAIL)\}\}/g, (_, k) => (k === 'MAIL' ? `<a href="mailto:${esc(v.MAIL)}">${esc(v.MAIL)}</a>` : esc(v[k])));
+    if (h.includes('{{')) throw new Error('imprint: a field is empty');
+    fs.writeFileSync(page, h);
+  } else {
+    fs.rmSync(path.join(OUT, 'impressum'), { recursive: true, force: true });
+    for (const f of walk(OUT).filter((x) => x.endsWith('.html'))) { const p = path.join(OUT, f); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace(/ ?<a [^>]*data-imprint[^>]*>[^<]*<\/a>/g, '')); }
+  }
+  console.log(`imprint: ${ok ? (addr ? 'complete' : 'without address') : 'left out, name or mail is missing'}`);
 }
 
 fs.rmSync(OUT, { recursive: true, force: true }); fs.mkdirSync(OUT);
