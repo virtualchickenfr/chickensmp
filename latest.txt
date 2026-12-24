@@ -1,164 +1,78 @@
-run 51627181497 – shards
+run 51628193447 – find
 
-[16:42:43] server state: running, ram 5.5 GB, disk 64.6 GB
-[16:42:43] ls /plugins/EconomyCore/economy/afk
-             124  2026-09-29T20:26  sounds.yml
-             944  2026-09-29T20:26  messages.yml
-            1722  2026-09-29T20:26  config.yml
-[16:42:43] read /plugins/EconomyCore/economy/afk/config.yml (1719 chars)
------8<-----
-afk:
-  teleport-delay: 5
-  reward:
-    # enabled: false = players get NO shards while standing in an AFK zone.
-    enabled: true
-    interval-seconds: 60
-    shards-per-interval: 1
-
-# Shards everywhere: earn shards anywhere on the server, not just in AFK zones.
-# Disabled by default. Even with enabled: true, a player only earns if they hold
-#   economy.shards.everywhere.amount.<N>
-# That node is the SOLE gate: it both grants the earning and sets shards-per-interval
-# to <N> (opt-in per rank). There is no separate on/off node. If several are granted
-# the HIGHEST value wins. This amount also applies inside AFK zones (it beats
-# afk.reward.shards-per-interval there too).
-shards-everywhere:
-  enabled: false
-  interval-seconds: 60
-  shards-per-interval: 1
-
-# Shards on kill: killing another player awards shards. There is a per-victim
-# cooldown so farming the same target does nothing until it expires. Each
-# (killer, victim) pair has its own cooldown, so killing player A does not
-# delay the reward for killing player B. Cooldowns live on the killer's player
-# document (`kill-cooldowns` field, victim UUID → expiry epoch millis) and
-# survive restarts. Suicides never reward, and neither does a kill that has no
-# player killer (mob, environment, /kill).
-shards-per-kill:
-  enabled: true
-  amount: 10
-  cooldown-seconds: 86400
-  # Sent to the killer only when shards are actually awarded. Nothing is sent
-  # when the kill is skipped because the victim is still on the killer's
-  # cooldown, so cooldown-blocked kills stay silent.
-  # Placeholders: %amount% = shards granted, %player% = victim name.
-  message: "&#A303F9&lSHARDS &r&7» &fYou earned &#A303F9%amount% shards &ffrom killing &#FCE300%player%&f."
-
------8<-----
-[16:42:43] read /plugins/EconomyCore/economy/keyall/config.yml (71 chars)
------8<-----
-keyall:
-  interval-minutes: 60
-  command: "keyall give %player% key 1"
-
------8<-----
-[16:42:44] ls /plugins/EconomyCore/economy/leaderboard
-              52  2026-09-29T20:26  sounds.yml
-    d       4096  2026-12-22T22:39  gui
-[16:42:45] > chickenfarms
-    chickenfarms
-    [17:42:44 INFO]: FARMS » Plants grow 20x faster.
-    [17:42:44 INFO]:   world: 26588 plants
-    [17:42:44 INFO]:   world_nether: 971 plants
-    [17:42:44 INFO]:   Spawn1: 5 plants
-    [17:42:44 INFO]:   Extra growth ticks: 134/s, 1514069 since start
-[16:42:47] > papi parse Fuzed_d %economy_shards% | %economy_balance%
-    papi parse Fuzed_d %economy_shards% | %economy_balance%
-    [17:42:45 INFO]: 1.86K | %economy_balance%
-[16:42:49] > lp group default permission info
-    lp group default permission info
-    [17:42:47 INFO]: [LP] default's Permissions:  (page 1 of 2 - 25 entries)
-    [17:42:47 INFO]: > mvinv.bypass.world.* 
-    [17:42:47 INFO]: > chickensmpac.* 
-    [17:42:47 INFO]: > bukkit.command.plugins 
-    [17:42:47 INFO]: > bukkit.command.version 
-    [17:42:47 INFO]: > chickensmp.web.kick 
-    [17:42:47 INFO]: > chickensmp.web.money 
-    [17:42:47 INFO]: > chickensmp.web.notify 
-    [17:42:47 INFO]: > chickensmp.web.use 
-    [17:42:47 INFO]: > chickensmpac.report 
-    [17:42:47 INFO]: > economy.glow 
-    [17:42:47 INFO]: > economy.glow.use 
-    [17:42:47 INFO]: > economy.rtp.cooldown.30 
-    [17:42:47 INFO]: > economy.util.anvil 
-    [17:42:47 INFO]: > economy.util.cartography 
-    [17:42:47 INFO]: > economy.util.grindstone 
-    [17:42:47 INFO]: > economy.util.loom 
-    [17:42:47 INFO]: > economy.util.smithing 
-    [17:42:47 INFO]: > economy.util.stonecutter 
-    [17:42:47 INFO]: > economy.util.workbench 
-[16:42:50] > lp group prestige permission info
-    lp group prestige permission info
-    [17:42:49 INFO]: [LP] prestige (Immortal)'s Permissions:  (page 1 of 1 - 12 entries)
-    [17:42:49 INFO]: > economy.util.* 
-    [17:42:49 INFO]: > economycore.tag.* 
-    [17:42:49 INFO]: > chickensmp.events.host.monthly.5 
-    [17:42:49 INFO]: > chickensmp.nick.format 
-    [17:42:49 INFO]: > chickensmp.sign.unlimited 
-    [17:42:49 INFO]: > displayname.Immortal 
-    [17:42:49 INFO]: > economy.homes.12 
-    [17:42:49 INFO]: > economy.shards.everywhere.amount.10 
-    [17:42:49 INFO]: > economycore.kit.immortal 
-    [17:42:49 INFO]: > killeffects.rarity.epic 
-    [17:42:49 INFO]: > killeffects.rarity.legendary 
-    [17:42:49 INFO]: > weight.5 
+[16:49:05] server state: running, ram 5.5 GB, disk 64.6 GB
+[16:49:07] found /usercache.json:1  (player cache, removed)
+[16:49:09] found /ops.json:10  "name": "CARBON2834",
+[16:49:10] find done: 13 files read, 2 lines
+[16:49:12] found /plugins/AdvancedServerList/playercache.json:1  (player cache, removed)
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:5  [2026-11-24 19:36:31] Fuzed_d ran: /lp user CARBON2834 parent add manager
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:6  [2026-11-24 19:38:07] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:7  [2026-11-24 19:38:17] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:8  [2026-11-24 19:38:17] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:9  [2026-11-24 19:38:17] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:10  [2026-11-24 19:38:17] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:11  [2026-11-24 19:38:17] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:12  [2026-11-24 19:38:17] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:13  [2026-11-24 19:38:18] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:14  [2026-11-24 19:38:18] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:15  [2026-11-24 19:38:18] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:16  [2026-11-24 19:38:18] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:17  [2026-11-24 19:38:18] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:18  [2026-11-24 19:38:18] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:20  [2026-11-24 20:37:15] CARBON2834 gave tool pickaxe to Fuzed_d
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:21  [2026-11-24 20:37:16] CARBON2834 gave tool pickaxe to Fuzed_d
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:22  [2026-11-24 20:37:16] CARBON2834 gave tool pickaxe to Fuzed_d
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:23  [2026-11-24 20:37:16] CARBON2834 gave tool pickaxe to Fuzed_d
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:24  [2026-11-24 20:37:16] CARBON2834 gave tool pickaxe to Fuzed_d
+[16:49:37] found /plugins/ChickenSMPAuth/users.yml:3  carbon2834: 6a291609-f975-45de-98eb-6c5bc40cf258
+[16:50:05] found /plugins/ChickenSMPReferral/data.yml:1353  name: .Carbon2834
+[16:50:31] found /plugins/FancyNpcs/npcs.yml:628  identifier: CARBON2834
+[16:50:44] found /plugins/Maintenance/WhitelistedPlayers.yml:1  1b9c9bb7-22f4-3a20-b5b9-5a8c1716dac4: .carbon2834
+[16:50:44] found /plugins/Maintenance/WhitelistedPlayers.yml:5  00000000-0000-0000-0009-01f3d04950db: .Carbon2834
+[16:50:50] found /plugins/Multiverse-Inventories/playernames.json:1  (player cache, removed)
+[16:51:35] find done: 279 files read, 26 lines
+[16:51:37] > lp user CarbonCPVP info
+    lp user CarbonCPVP info
+    [17:51:36 INFO]: [LP] > User Info: carboncpvp
+    [17:51:36 INFO]: [LP] - UUID: 6a291609-f975-45de-98eb-6c5bc40cf258
+    [17:51:36 INFO]: [LP]     (type: official)
+    [17:51:36 INFO]: [LP] - Status: Online
+    [17:51:36 INFO]: [LP] - Parent Groups:
+    [17:51:36 INFO]: [LP]     > owner 
+    [17:51:36 INFO]: NullReferenz issued server command: /v
+    [17:51:36 INFO]: CHICKENSMP AC » NullReferenz vanished.
+    [17:51:36 INFO]: [LP] - Contextual Data: (mode: active player)
+    [17:51:36 INFO]: [LP]     Contexts: (dimension-type=overworld) (gamemode=survival) (mvinv:worldgroup=default) (world=spawn1)
+    [17:51:36 INFO]: [LP]     Prefix: "ᴏᴡɴᴇʀ ☬ "
+    [17:51:36 INFO]: [LP]     Suffix: "%economy_tag%"
+    [17:51:36 INFO]: [LP]     Primary Group: owner
+    [17:51:36 INFO]: [LP]     Meta: (lp-editor-key=dxsgpHVcJZa+C2QoUFVza2t8tUo=) (npcrank=ᴏᴡɴᴇʀ ☬ ) (weight=200) (primarygroup=owner) (scorerank=ᴏᴡɴᴇʀ ☬)
+[16:51:39] > lp user CARBON2834 info
+    lp user CARBON2834 info
+    [17:51:37 INFO]: [LP] > User Info: carbon2834
+    [17:51:37 INFO]: [LP] - UUID: 63896075-2c30-3fc0-96e5-ebff78420b69
+    [17:51:37 INFO]: [LP]     (type: offline)
+    [17:51:37 INFO]: [LP] - Status: Offline
+    [17:51:37 INFO]: [LP] - Parent Groups:
+    [17:51:37 INFO]: [LP]     > default 
+    [17:51:37 INFO]: [LP] - Contextual Data: (mode: server)
+    [17:51:37 INFO]: [LP]     Contexts: None
+    [17:51:37 INFO]: [LP]     Prefix: ""
+    [17:51:37 INFO]: [LP]     Suffix: "%economy_tag%"
+    [17:51:37 INFO]: [LP]     Primary Group: default
+    [17:51:37 INFO]: [LP]     Meta: (default=true) (npcrank=MEMBER ) (primarygroup=default) (scorerank=MEMBER)
+[16:51:41] > lp user .Carbon2834 info
+    lp user .Carbon2834 info
+    [17:51:39 INFO]: [LP] .Carbon2834 is not a valid username/uuid.
+[16:51:42] > lp group owner listmembers
+    lp group owner listmembers
+    [17:51:41 INFO]: [LP] Searching for users and groups who inherit from owner...
+    [17:51:41 INFO]: [LP] Found 4 entries from 3 users and 1 groups.
+    [17:51:41 INFO]: [LP] Showing user entries:    (page 1 of 1 - 3 entries)
+    [17:51:41 INFO]: > fuzed_d 
+    [17:51:41 INFO]: > chickensmp_ 
+    [17:51:41 INFO]: > carboncpvp 
+    [17:51:41 INFO]: [LP] Showing group entries:    (page 1 of 1 - 1 entries)
+    [17:51:41 INFO]: > chickensmp 
     list
-    [17:42:49 INFO]: There are 11 of a max of 500 players online: Medium10, Leogaus123, X_Nyxar_X, kyngzx2, LukiTheWall, CarbonCPVP, 2acceike, Fuzed_d, HaseMitDerNase, NullReferenz, .ArguableSoup664
-[16:42:52] > lp group titan permission info
-    lp group titan permission info
-    [17:42:50 INFO]: [LP] titan (Mythic)'s Permissions:  (page 1 of 1 - 17 entries)
-    [17:42:50 INFO]: > chickensmp.events.host.monthly.3 
-    [17:42:50 INFO]: > chickensmp.nick.gradient 
-    [17:42:50 INFO]: > chickensmp.sign.limit.6 
-    [17:42:50 INFO]: > displayname.Mythic 
-    [17:42:50 INFO]: > economy.glow 
-    [17:42:50 INFO]: > economy.glow.use 
-    [17:42:50 INFO]: > economy.homes.8 
-    [17:42:50 INFO]: > economy.shards.everywhere.amount.7 
-    [17:42:50 INFO]: > economy.util.enderchest 
-    [17:42:50 INFO]: > economycore.kit.supreme 
-    [17:42:50 INFO]: > economycore.tag.dragon 
-    [17:42:50 INFO]: > economycore.tag.galaxy 
-    [17:42:50 INFO]: > economycore.tag.king 
-    [17:42:50 INFO]: > economycore.tag.legend 
-    [17:42:50 INFO]: > glow 
-    [17:42:50 INFO]: > killeffects.rarity.rare 
-    [17:42:50 INFO]: > weight.4 
-[16:42:54] > lp group elite permission info
-    lp group elite permission info
-    [17:42:52 INFO]: [LP] elite's Permissions:  (page 1 of 1 - 19 entries)
-    [17:42:52 INFO]: > chickensmp.enderchest 
-    [17:42:52 INFO]: > chickensmp.events.host.monthly.2 
-    [17:42:52 INFO]: > chickensmp.nick.color 
-    [17:42:52 INFO]: > chickensmp.sign.limit.4 
-    [17:42:52 INFO]: > economy.homes.6 
-    [17:42:52 INFO]: > economy.shards.everywhere.amount.5 
-    [17:42:52 INFO]: > economy.util.anvil 
-    [17:42:52 INFO]: > economy.util.cartography 
-    [17:42:52 INFO]: > economy.util.grindstone 
-    [17:42:52 INFO]: > economy.util.loom 
-    [17:42:52 INFO]: > economy.util.smithing 
-    [17:42:52 INFO]: > economy.util.stonecutter 
-    [17:42:52 INFO]: > economy.util.workbench 
-    [17:42:52 INFO]: > economycore.kit.core 
-    [17:42:52 INFO]: > economycore.tag.fire 
-    [17:42:52 INFO]: > economycore.tag.gold 
-    [17:42:52 INFO]: > economycore.tag.ocean 
-    [17:42:52 INFO]: > killeffects.rarity.uncommon 
-    [17:42:52 INFO]: > weight.3 
-    [17:42:53 INFO]: LukiTheWall issued server command: /nick redoxxl
-[16:42:55] > lp group hero permission info
-    lp group hero permission info
-    [17:42:54 INFO]: [LP] hero (Plus)'s Permissions:  (page 1 of 1 - 12 entries)
-    [17:42:54 INFO]: > chickensmp.acplus.viewdistance.8 
-    [17:42:54 INFO]: > chickensmp.events.host.monthly.1 
-    [17:42:54 INFO]: > chickensmp.nick.use 
-    [17:42:54 INFO]: > chickensmp.sign.limit.2 
-    [17:42:54 INFO]: > displayname.Plus 
-    [17:42:54 INFO]: > economy.homes.4 
-    [17:42:54 INFO]: > economy.rtp.cooldown.0 
-    [17:42:54 INFO]: > economy.rtp.cooldown.30 
-    [17:42:54 INFO]: > economy.shards.everywhere.amount.3 
-    [17:42:54 INFO]: > economycore.kit.plus 
-    [17:42:54 INFO]: > killeffects.rarity.common 
-    [17:42:54 INFO]: > weight.2 
+    [17:51:41 INFO]: There are 12 of a max of 500 players online: Medium10, X_Nyxar_X, kyngzx2, LukiTheWall, CarbonCPVP, Fuzed_d, HaseMitDerNase, NullReferenz, .ArguableSoup664, Leogaus123, 2acceike, ySnqwy

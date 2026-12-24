@@ -1,0 +1,78 @@
+run 51628193447 – find
+
+[16:49:05] server state: running, ram 5.5 GB, disk 64.6 GB
+[16:49:07] found /usercache.json:1  (player cache, removed)
+[16:49:09] found /ops.json:10  "name": "CARBON2834",
+[16:49:10] find done: 13 files read, 2 lines
+[16:49:12] found /plugins/AdvancedServerList/playercache.json:1  (player cache, removed)
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:5  [2026-11-24 19:36:31] Fuzed_d ran: /lp user CARBON2834 parent add manager
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:6  [2026-11-24 19:38:07] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:7  [2026-11-24 19:38:17] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:8  [2026-11-24 19:38:17] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:9  [2026-11-24 19:38:17] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:10  [2026-11-24 19:38:17] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:11  [2026-11-24 19:38:17] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:12  [2026-11-24 19:38:17] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:13  [2026-11-24 19:38:18] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:14  [2026-11-24 19:38:18] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:15  [2026-11-24 19:38:18] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:16  [2026-11-24 19:38:18] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:17  [2026-11-24 19:38:18] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:18  [2026-11-24 19:38:18] Fuzed_d ran: /shardmanager add CARBON2834 10
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:20  [2026-11-24 20:37:15] CARBON2834 gave tool pickaxe to Fuzed_d
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:21  [2026-11-24 20:37:16] CARBON2834 gave tool pickaxe to Fuzed_d
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:22  [2026-11-24 20:37:16] CARBON2834 gave tool pickaxe to Fuzed_d
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:23  [2026-11-24 20:37:16] CARBON2834 gave tool pickaxe to Fuzed_d
+[16:49:33] found /plugins/ChickenSMPAdmin/log.txt:24  [2026-11-24 20:37:16] CARBON2834 gave tool pickaxe to Fuzed_d
+[16:49:37] found /plugins/ChickenSMPAuth/users.yml:3  carbon2834: 6a291609-f975-45de-98eb-6c5bc40cf258
+[16:50:05] found /plugins/ChickenSMPReferral/data.yml:1353  name: .Carbon2834
+[16:50:31] found /plugins/FancyNpcs/npcs.yml:628  identifier: CARBON2834
+[16:50:44] found /plugins/Maintenance/WhitelistedPlayers.yml:1  1b9c9bb7-22f4-3a20-b5b9-5a8c1716dac4: .carbon2834
+[16:50:44] found /plugins/Maintenance/WhitelistedPlayers.yml:5  00000000-0000-0000-0009-01f3d04950db: .Carbon2834
+[16:50:50] found /plugins/Multiverse-Inventories/playernames.json:1  (player cache, removed)
+[16:51:35] find done: 279 files read, 26 lines
+[16:51:37] > lp user CarbonCPVP info
+    lp user CarbonCPVP info
+    [17:51:36 INFO]: [LP] > User Info: carboncpvp
+    [17:51:36 INFO]: [LP] - UUID: 6a291609-f975-45de-98eb-6c5bc40cf258
+    [17:51:36 INFO]: [LP]     (type: official)
+    [17:51:36 INFO]: [LP] - Status: Online
+    [17:51:36 INFO]: [LP] - Parent Groups:
+    [17:51:36 INFO]: [LP]     > owner 
+    [17:51:36 INFO]: NullReferenz issued server command: /v
+    [17:51:36 INFO]: CHICKENSMP AC » NullReferenz vanished.
+    [17:51:36 INFO]: [LP] - Contextual Data: (mode: active player)
+    [17:51:36 INFO]: [LP]     Contexts: (dimension-type=overworld) (gamemode=survival) (mvinv:worldgroup=default) (world=spawn1)
+    [17:51:36 INFO]: [LP]     Prefix: "ᴏᴡɴᴇʀ ☬ "
+    [17:51:36 INFO]: [LP]     Suffix: "%economy_tag%"
+    [17:51:36 INFO]: [LP]     Primary Group: owner
+    [17:51:36 INFO]: [LP]     Meta: (lp-editor-key=dxsgpHVcJZa+C2QoUFVza2t8tUo=) (npcrank=ᴏᴡɴᴇʀ ☬ ) (weight=200) (primarygroup=owner) (scorerank=ᴏᴡɴᴇʀ ☬)
+[16:51:39] > lp user CARBON2834 info
+    lp user CARBON2834 info
+    [17:51:37 INFO]: [LP] > User Info: carbon2834
+    [17:51:37 INFO]: [LP] - UUID: 63896075-2c30-3fc0-96e5-ebff78420b69
+    [17:51:37 INFO]: [LP]     (type: offline)
+    [17:51:37 INFO]: [LP] - Status: Offline
+    [17:51:37 INFO]: [LP] - Parent Groups:
+    [17:51:37 INFO]: [LP]     > default 
+    [17:51:37 INFO]: [LP] - Contextual Data: (mode: server)
+    [17:51:37 INFO]: [LP]     Contexts: None
+    [17:51:37 INFO]: [LP]     Prefix: ""
+    [17:51:37 INFO]: [LP]     Suffix: "%economy_tag%"
+    [17:51:37 INFO]: [LP]     Primary Group: default
+    [17:51:37 INFO]: [LP]     Meta: (default=true) (npcrank=MEMBER ) (primarygroup=default) (scorerank=MEMBER)
+[16:51:41] > lp user .Carbon2834 info
+    lp user .Carbon2834 info
+    [17:51:39 INFO]: [LP] .Carbon2834 is not a valid username/uuid.
+[16:51:42] > lp group owner listmembers
+    lp group owner listmembers
+    [17:51:41 INFO]: [LP] Searching for users and groups who inherit from owner...
+    [17:51:41 INFO]: [LP] Found 4 entries from 3 users and 1 groups.
+    [17:51:41 INFO]: [LP] Showing user entries:    (page 1 of 1 - 3 entries)
+    [17:51:41 INFO]: > fuzed_d 
+    [17:51:41 INFO]: > chickensmp_ 
+    [17:51:41 INFO]: > carboncpvp 
+    [17:51:41 INFO]: [LP] Showing group entries:    (page 1 of 1 - 1 entries)
+    [17:51:41 INFO]: > chickensmp 
+    list
+    [17:51:41 INFO]: There are 12 of a max of 500 players online: Medium10, X_Nyxar_X, kyngzx2, LukiTheWall, CarbonCPVP, Fuzed_d, HaseMitDerNase, NullReferenz, .ArguableSoup664, Leogaus123, 2acceike, ySnqwy
