@@ -293,6 +293,8 @@ final class Guard implements Listener {
         if (e.getAction() == Action.PHYSICAL || !session(e.getPlayer())) return;
         String tool = Items.toolId(e.getItem());
         if (tool == null) {
+            if (e.getAction() == Action.RIGHT_CLICK_BLOCK && game() != null && game().mode instanceof MurderMode && !MurderMode.usable(e.getClickedBlock()))
+                e.setUseInteractedBlock(org.bukkit.event.Event.Result.DENY);
             // kit items (food, pearls, crystals, buckets, wind charges, ...) only while playing
             if (playing(e.getPlayer()) == null && (e.getItem() != null || e.getAction() == Action.RIGHT_CLICK_BLOCK)) e.setCancelled(true);
             return;

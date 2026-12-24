@@ -26,6 +26,7 @@ public final class EventsPlugin extends JavaPlugin {
     HostQuota quota;
     PvpBoost pvp;
     Shield shield;
+    BuildWatch watch;
     Spare spare;
     EventGame current;
     private final Set<UUID> teleportOk = new HashSet<>();
@@ -53,6 +54,8 @@ public final class EventsPlugin extends JavaPlugin {
         if (cleaned > 0) getLogger().info("Deleted " + cleaned + " old event world(s) left over from a crash.");
         shield = new Shield(this);
         getServer().getPluginManager().registerEvents(new Guard(this), this);
+        watch = new BuildWatch(this);
+        getServer().getPluginManager().registerEvents(watch, this);
         getServer().getPluginManager().registerEvents(shield, this);
         getServer().getPluginManager().registerEvents(new PillarsItems(this), this);
         getServer().getPluginManager().registerEvents(menus, this);

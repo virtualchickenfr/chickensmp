@@ -97,7 +97,7 @@ final class EventGame {
                 name = spare.getName();
                 presetSpot = plugin.spare.spot();
             } else world = Worlds.createNatural(name);
-        } else world = Worlds.create(name);
+        } else world = Worlds.create(name, s.type == GameType.MURDER);
         if (natural) lobbyY = 300;
         if (world == null) return false;
         long t1 = System.nanoTime();
@@ -803,6 +803,7 @@ final class EventGame {
 
     void finishGame(List<Participant> win, List<Participant> ranking, String headline) {
         if (state != State.RUNNING) return;
+        mode.ended();
         state = State.ENDING;
         paused = false;
         endTicks = 20 * Math.max(5, plugin.getConfig().getInt("end-seconds", 9));
@@ -870,6 +871,7 @@ final class EventGame {
         boolean announced = state != State.BUILDING;
         if (announced) Bukkit.broadcast(Text.c(Text.PREFIX + s.type.title() + " &fwas cancelled. &7" + why));
         plugin.getLogger().info("Event " + s.type.id + " cancelled: " + why);
+        if (state == State.RUNNING && mode != null) mode.ended();
         finish();
     }
 

@@ -6,7 +6,6 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Random;
 import java.util.UUID;
 import java.util.concurrent.ThreadLocalRandom;
 import net.kyori.adventure.title.Title;
@@ -35,120 +34,86 @@ import org.joml.Vector3f;
  * any innocent can pick it up. Gold lies around: 10 gold = a bow (or an arrow).
  */
 final class MurderMode extends Mode {
-    private static final int Y = 64, HALF = 22;
     private static final int GRACE_TICKS = 10 * 20;
+    /** A new gold ingot every 4 s: the manor is big. */
+    private static final int GOLD_TICKS = 80;
     private Participant murderer, detective;
     private final Map<UUID, Integer> gold = new HashMap<>();
     private final List<ItemDisplay> goldDrops = new ArrayList<>();
     private ItemDisplay bowDrop;
-    private boolean swordGiven;
+    private boolean swordGiven, compassGiven;
     private int goldTicks;
     private final List<int[]> spots = new ArrayList<>();
 
     MurderMode(EventGame g) {
         super(g);
-        voidY = Y - 10;
+        voidY = 48;
     }
 
     // ------------------------------------------------------------------ map
 
+    /**
+     * Blackwood Manor, made by server-config/murder-map/gen.py: blocks, Christmas extras and every spot a player can reach.
+     * A file maps/blackwood.gz in the plugin folder is used instead of the one in the jar (to try out changes).
+     */
     @Override
     void build(Build b) {
-        Random rnd = new Random(Deco.seed(g));
-        // ground: grass with paths
-        for (int x = -HALF; x <= HALF; x++) for (int z = -HALF; z <= HALF; z++) {
-            boolean path = Math.abs(x) <= 1 || Math.abs(z) <= 1 || Math.abs(x) == 12 || Math.abs(z) == 12;
-            b.set(x, Y, z, path ? (rnd.nextInt(5) == 0 ? Material.COARSE_DIRT : Material.DIRT_PATH) : (rnd.nextInt(9) == 0 ? Material.MOSS_BLOCK : Material.GRASS_BLOCK));
-            b.set(x, Y - 1, z, Material.DIRT);
-            b.set(x, Y - 2, z, Material.STONE);
+        java.io.File own = new java.io.File(g.plugin.getDataFolder(), "maps/blackwood.gz");
+        try (java.io.InputStream raw = own.isFile() ? new java.io.FileInputStream(own) : g.plugin.getResource("maps/blackwood.gz");
+             java.io.DataInputStream in = new java.io.DataInputStream(new java.io.BufferedInputStream(new java.util.zip.GZIPInputStream(raw, 1 << 16), 1 << 16))) {
+            org.bukkit.block.data.BlockData[] pal = new org.bukkit.block.data.BlockData[in.readInt()];
+            int blocks = in.readInt(), extras = in.readInt(), n = in.readInt();
+            for (int i = 0; i < pal.length; i++) pal[i] = Bukkit.createBlockData("minecraft:" + in.readUTF());
+            boolean xmas = christmas();
+            for (int i = 0; i < blocks + extras; i++) {
+                int x = in.readShort(), y = in.readShort(), z = in.readShort();
+                org.bukkit.block.data.BlockData d = pal[in.readUnsignedShort()];
+                if (i < blocks || xmas) b.data(x, y, z, d);
+            }
+            for (int i = 0; i < n; i++) spots.add(new int[]{in.readShort(), in.readShort(), in.readShort()});
+        } catch (java.io.IOException e) {
+            throw new IllegalStateException("Murder Mystery map: " + e.getMessage(), e);
         }
-        // outer wall + invisible roof
-        for (int i = -HALF - 1; i <= HALF + 1; i++) for (int y = Y; y <= Y + 5; y++) {
-            Material m = y == Y + 5 ? Material.STONE_BRICK_SLAB : (y == Y + 1 && i % 6 == 0 ? Material.CHISELED_STONE_BRICKS : Material.STONE_BRICKS);
-            b.set(i, y, -HALF - 1, m);
-            b.set(i, y, HALF + 1, m);
-            b.set(-HALF - 1, y, i, m);
-            b.set(HALF + 1, y, i, m);
-        }
-        for (int x = -HALF - 1; x <= HALF + 1; x++) for (int z = -HALF - 1; z <= HALF + 1; z++) b.set(x, Y + 14, z, Material.BARRIER);
-        for (int i = -HALF - 1; i <= HALF + 1; i++) for (int y = Y + 6; y <= Y + 13; y++) {
-            b.set(i, y, -HALF - 1, Material.BARRIER);
-            b.set(i, y, HALF + 1, Material.BARRIER);
-            b.set(-HALF - 1, y, i, Material.BARRIER);
-            b.set(HALF + 1, y, i, Material.BARRIER);
-        }
-        // fountain in the middle
-        b.set(0, Y + 1, 0, Material.CHISELED_STONE_BRICKS);
-        b.set(0, Y + 2, 0, Material.SEA_LANTERN);
-        for (int[] d : new int[][]{{-2, -2}, {-2, 2}, {2, -2}, {2, 2}}) b.set(d[0], Y + 1, d[1], Material.STONE_BRICK_WALL);
-        // houses in the four quarters (two per quarter)
-        int[][] houses = {{-18, -18}, {-6, -18}, {6, -18}, {16, -18}, {-18, 6}, {-6, 6}, {6, 6}, {16, 6}};
-        Material[] walls = {Material.OAK_PLANKS, Material.SPRUCE_PLANKS, Material.BIRCH_PLANKS, Material.STRIPPED_OAK_LOG};
-        for (int i = 0; i < houses.length; i++) {
-            int hx = houses[i][0], hz = houses[i][1];
-            house(b, hx, hz, walls[i % walls.length], i % 2 == 0);
-        }
-        // cover: hay, barrels, bushes, lamp posts
-        for (int i = 0; i < 26; i++) {
-            int x = rnd.nextInt(HALF * 2 - 3) - HALF + 2, z = rnd.nextInt(HALF * 2 - 3) - HALF + 2;
-            if (b.at(x, Y + 1, z) != null || Math.abs(x) <= 1 || Math.abs(z) <= 1) continue;
-            Material m = switch (rnd.nextInt(4)) { case 0 -> Material.HAY_BLOCK; case 1 -> Material.BARREL; case 2 -> Material.OAK_LEAVES; default -> Material.AZALEA_LEAVES; };
-            b.set(x, Y + 1, z, m);
-            if (rnd.nextInt(3) == 0 && m != Material.HAY_BLOCK) b.set(x, Y + 2, z, Material.OAK_LEAVES);
-        }
-        for (int[] l : new int[][]{{-12, -3}, {12, 3}, {-3, 12}, {3, -12}, {-12, 12}, {12, -12}}) {
-            b.set(l[0], Y + 1, l[1], Material.SPRUCE_FENCE);
-            b.set(l[0], Y + 2, l[1], Material.SPRUCE_FENCE);
-            b.set(l[0], Y + 3, l[1], Material.LANTERN);
-        }
-        b.label(0.5, Y + 6, 0.5, Text.RED + "&lMURDER MYSTERY\n&7Trust nobody", 2f);
-        spectate = look(0.5, Y + 12, -HALF + 2, 0.5, Y, 4.5);
-        // free ground spots for spawns and gold (decided after the build, checked again when used)
-        for (int x = -HALF + 1; x <= HALF - 1; x++) for (int z = -HALF + 1; z <= HALF - 1; z++)
-            if (b.at(x, Y + 1, z) == null && b.at(x, Y + 2, z) == null) spots.add(new int[]{x, z});
+        g.world.setTime(13100); // last light of the day, the lamps already glow
+        b.label(0.5, 74.6, 26.5, Text.RED + "&lBLACKWOOD MANOR\n&7Trust nobody", 2f);
+        spectate = look(0.5, 86, 34.5, 0.5, 70, 2.5);
     }
 
-    /** 7x7 house with door, windows, roof; open inside. */
-    private void house(Build b, int x0, int z0, Material wall, boolean doorNorth) {
-        int s = 6;
-        for (int x = x0; x <= x0 + s; x++) for (int z = z0; z <= z0 + s; z++) {
-            boolean edge = x == x0 || x == x0 + s || z == z0 || z == z0 + s;
-            b.set(x, Y, z, Material.SPRUCE_PLANKS);
-            for (int y = Y + 1; y <= Y + 3; y++) {
-                if (!edge) continue;
-                boolean corner = (x == x0 || x == x0 + s) && (z == z0 || z == z0 + s);
-                boolean window = y == Y + 2 && !corner && ((x - x0) % 3 == 1 || (z - z0) % 3 == 1);
-                b.set(x, y, z, corner ? Material.OAK_LOG : window ? Material.GLASS_PANE : wall);
-            }
-            b.set(x, Y + 4, z, edge ? Material.DARK_OAK_PLANKS : Material.DARK_OAK_SLAB);
-        }
-        int dz = doorNorth ? z0 : z0 + s, dx = x0 + 3;
-        b.set(dx, Y + 1, dz, Material.AIR);
-        b.set(dx, Y + 2, dz, Material.AIR);
-        b.set(x0 + s, Y + 1, z0 + 3, Material.AIR); // back door so nobody gets trapped
-        b.set(x0 + s, Y + 2, z0 + 3, Material.AIR);
-        b.set(x0 + 1, Y + 1, z0 + 1, Material.CRAFTING_TABLE);
-        b.set(x0 + 5, Y + 1, z0 + 5, Material.BOOKSHELF);
-        b.set(x0 + 3, Y + 3, z0 + 3, Material.LANTERN);
+    /** 1 December to 6 January: the manor gets its Christmas tree. */
+    private static boolean christmas() {
+        java.time.LocalDate d = java.time.LocalDate.now(java.time.ZoneId.of("Europe/Berlin"));
+        return d.getMonthValue() == 12 || (d.getMonthValue() == 1 && d.getDayOfMonth() <= 6);
+    }
+
+    /** Right clicks only open doors. Pots, shelves, candles and beds would change the map (or swallow the sword). */
+    static boolean usable(org.bukkit.block.Block b) {
+        return b != null && org.bukkit.Tag.WOODEN_DOORS.isTagged(b.getType());
     }
 
     private Location randomSpot() {
         for (int tries = 0; tries < 60 && !spots.isEmpty(); tries++) {
             int[] s = spots.get(ThreadLocalRandom.current().nextInt(spots.size()));
-            if (g.world.getBlockAt(s[0], Y + 1, s[1]).getType().isAir() && g.world.getBlockAt(s[0], Y + 2, s[1]).getType().isAir())
-                return at(s[0] + 0.5, Y + 1, s[1] + 0.5);
+            org.bukkit.block.Block feet = g.world.getBlockAt(s[0], s[1], s[2]);
+            if (feet.isPassable() && feet.getRelative(0, 1, 0).isPassable()) return at(s[0] + 0.5, s[1], s[2] + 0.5);
         }
-        return at(0.5, Y + 1, 3.5);
+        return at(0.5, 66, 5.5);
     }
 
     // ------------------------------------------------------------------ flow
 
     @Override
     void place(List<Participant> alive) {
+        List<Location> used = new ArrayList<>();
         for (Participant pa : alive) {
             Player p = pa.player();
             if (p == null) continue;
             Location l = randomSpot();
+            for (int t = 0; t < 40; t++) { // not next to someone else
+                Location near = l;
+                if (used.stream().noneMatch(o -> o.distanceSquared(near) < 100)) break;
+                l = randomSpot();
+            }
+            used.add(l.clone());
             l.setYaw(ThreadLocalRandom.current().nextFloat() * 360f);
             g.toGame(p, l);
             kit(p, pa);
@@ -161,7 +126,8 @@ final class MurderMode extends Mode {
         Collections.shuffle(list);
         murderer = list.get(0);
         detective = list.size() >= 3 || list.size() == 2 ? list.get(1) : null;
-        goldTicks = 200;
+        goldTicks = GOLD_TICKS;
+        for (int i = 0; i < 12; i++) gold();
         for (Participant pa : list) {
             Player p = pa.player();
             if (p == null) continue;
@@ -170,6 +136,7 @@ final class MurderMode extends Mode {
             p.showTitle(Title.title(Text.c(role), Text.c(sub), Title.Times.times(Duration.ofMillis(200), Duration.ofSeconds(4), Duration.ofMillis(600))));
             p.playSound(p.getLocation(), pa == murderer ? Sound.ENTITY_WITHER_SPAWN : Sound.BLOCK_NOTE_BLOCK_BELL, 0.6f, pa == murderer ? 1.6f : 1f);
             if (pa == detective) giveBow(p);
+            p.sendMessage(Text.c(Text.PREFIX + "Map: " + Text.YELLOW + "Blackwood Manor&f. Two floors, an attic, a cellar and one secret way out."));
         }
         g.plugin.getLogger().info("Murder Mystery roles: murderer=" + murderer.name + ", detective=" + (detective == null ? "-" : detective.name));
     }
@@ -214,6 +181,11 @@ final class MurderMode extends Mode {
             }
             g.toEvent(o -> o.playSound(o.getLocation(), Sound.ENTITY_WARDEN_HEARTBEAT, 1f, 1f));
         }
+        if (g.tick % 20 == 0) compass();
+        if (g.tick % 10 == 0) g.toEvent(p -> { // a few snowflakes outside
+            Location l = p.getLocation();
+            if (l.getBlockY() >= 64 && l.getBlock().getLightFromSky() > 9) p.spawnParticle(Particle.WHITE_ASH, l.add(0, 5, 0), 60, 12, 5, 12, 0);
+        });
         // bow owners get an arrow back every 5 s
         if (g.tick % 100 == 0) {
             for (Participant pa : g.alive()) {
@@ -224,8 +196,8 @@ final class MurderMode extends Mode {
         }
         // gold
         if (--goldTicks <= 0) {
-            goldTicks = 200;
-            if (goldDrops.size() < 10) goldDrops.add(floating(randomSpot().add(0, 0.6, 0), new ItemStack(Material.GOLD_INGOT), 0.6f));
+            goldTicks = GOLD_TICKS;
+            if (goldDrops.size() < 28) gold();
         }
         for (Participant pa : g.alive()) {
             Player p = pa.player();
@@ -258,6 +230,32 @@ final class MurderMode extends Mode {
             l.setYaw(l.getYaw() + 8);
             bowDrop.teleport(l);
             g.world.spawnParticle(Particle.END_ROD, l.clone().add(0, 0.4, 0), 1, 0.1, 0.2, 0.1, 0);
+        }
+    }
+
+    private void gold() {
+        goldDrops.add(floating(randomSpot().add(0, 0.6, 0), new ItemStack(Material.GOLD_INGOT), 0.6f));
+    }
+
+    /** When only two are left to find, the murderer gets a compass to the nearest one. */
+    private void compass() {
+        Player m = murderer.player();
+        if (m == null || !murderer.alive || !swordGiven) return;
+        List<Participant> others = new ArrayList<>(g.alive());
+        others.remove(murderer);
+        if (others.isEmpty() || others.size() > 2 || g.players.size() < 4) return;
+        Player best = null;
+        for (Participant o : others) {
+            Player p = o.player();
+            if (p != null && p.getWorld().equals(m.getWorld()) && (best == null || p.getLocation().distanceSquared(m.getLocation()) < best.getLocation().distanceSquared(m.getLocation()))) best = p;
+        }
+        if (best == null) return;
+        m.setCompassTarget(best.getLocation());
+        if (!compassGiven) {
+            compassGiven = true;
+            m.getInventory().setItem(4, Items.kit(Material.COMPASS, 1));
+            m.sendActionBar(Text.c("&fYour compass points to the " + Text.YELLOW + "nearest player&f."));
+            m.playSound(m.getLocation(), Sound.ITEM_LODESTONE_COMPASS_LOCK, 1f, 1f);
         }
     }
 

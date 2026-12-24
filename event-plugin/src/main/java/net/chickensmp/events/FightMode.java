@@ -307,8 +307,31 @@ final class FightMode extends Mode {
         return safeSpot(rnd.nextDouble() * Math.PI * 2, r * 0.5);
     }
 
+    /** GO: everybody gets game mode and border once more, a client that missed one of them can't build at all. */
+    @Override
+    void begin() {
+        g.plugin.watch.start(g);
+        for (Participant pa : g.alive()) refresh(pa.player(), true);
+    }
+
+    private void refresh(Player p, boolean mode) {
+        if (p == null) return;
+        if (mode) p.setGameMode(org.bukkit.GameMode.ADVENTURE); // the client only gets the packet when it changes
+        if (p.getGameMode() != org.bukkit.GameMode.SURVIVAL) p.setGameMode(org.bukkit.GameMode.SURVIVAL);
+        p.setAllowFlight(false);
+        p.setWorldBorder(null);
+    }
+
+    @Override
+    void ended() {
+        g.plugin.watch.report(g, "end");
+        g.plugin.watch.stop();
+    }
+
     @Override
     void tick() {
+        if (g.runTicks == 20 || g.runTicks == 60) for (Participant pa : g.alive()) refresh(pa.player(), false);
+        if (g.runTicks == 300 || g.runTicks == 900) g.plugin.watch.report(g, g.runTicks == 300 ? "15s" : "45s");
         long shrinkAt = (long) (g.maxTicks * 0.3);
         if (!shrinking && g.runTicks >= shrinkAt) {
             shrinking = true;

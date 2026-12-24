@@ -34,6 +34,10 @@ final class PvpPackets implements PacketListener {
 
     @Override
     public void onPacketReceive(PacketReceiveEvent e) {
+        if (e.getPacketType() == PacketType.Play.Client.PLAYER_DIGGING || e.getPacketType() == PacketType.Play.Client.PLAYER_BLOCK_PLACEMENT) {
+            User w = e.getUser();
+            if (w != null && w.getUUID() != null) boost.plugin.watch.packet(w.getUUID(), e.getPacketType() == PacketType.Play.Client.PLAYER_DIGGING, e.isCancelled());
+        }
         if (e.isCancelled()) return; // e.g. the anticheat refused it - the server won't do it either
         User u = e.getUser();
         UUID id = u == null ? null : u.getUUID();

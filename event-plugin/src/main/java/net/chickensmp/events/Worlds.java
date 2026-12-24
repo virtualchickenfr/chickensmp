@@ -49,10 +49,16 @@ final class Worlds {
         return name != null && name.startsWith(PREFIX);
     }
 
-    static World create(String name) {
+    /** One biome everywhere (snowy = it snows instead of raining). */
+    static final class Snowy extends BiomeProvider {
+        @Override public Biome getBiome(WorldInfo info, int x, int y, int z) { return Biome.SNOWY_TAIGA; }
+        @Override public List<Biome> getBiomes(WorldInfo info) { return List.of(Biome.SNOWY_TAIGA); }
+    }
+
+    static World create(String name, boolean snowy) {
         World w = new WorldCreator(name)
             .generator(new Void())
-            .biomeProvider(new Plains())
+            .biomeProvider(snowy ? new Snowy() : new Plains())
             .environment(World.Environment.NORMAL)
             .generateStructures(false)
             .keepSpawnLoaded(TriState.FALSE)

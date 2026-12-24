@@ -44,6 +44,9 @@ abstract class Mode {
     /** GO! */
     void begin() {}
 
+    /** The game is over or was cancelled while it ran. */
+    void ended() {}
+
     /** Every tick while running (not paused). */
     void tick() {}
 
