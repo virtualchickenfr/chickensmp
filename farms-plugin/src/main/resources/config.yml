@@ -43,3 +43,11 @@ plants:
   - CHERRY_SAPLING
   - PALE_OAK_SAPLING
   - MANGROVE_PROPAGULE
+
+# Fast hoppers: one whole stack per tick instead of one item every 8 ticks.
+# Item sorters, hopper clocks and hoppers that feed a crafter are recognised and keep working.
+# spigot.yml has to stay at hopper-transfer 8 and hopper-amount 1.
+hoppers:
+  enabled: true
+  max-per-tick: 3000
+  disabled-worlds: '^(chickensmp_event_.*|chickensmp_duels|chickenauth_limbo)$'

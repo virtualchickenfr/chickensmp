@@ -7,10 +7,10 @@ updates:
     date: "24 December 2026"
     entries:
       - icon: hopper
-        name: "HOPPERS X32"
+        name: "A STACK EVERY TICK"
         text:
-          - "Every hopper now moves 32 items at once"
-          - "instead of 1. Item sorters keep working."
+          - "Every hopper now moves a full stack per tick."
+          - "Item sorters are faster too and keep working."
   - id: "2026-12-24b"
     title: "BLACKWOOD MANOR"
     date: "24 December 2026"

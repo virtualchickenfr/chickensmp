@@ -54,6 +54,7 @@ public final class Farms extends JavaPlugin implements Listener {
     private int multiplier, maxPlants, chunkRadius;
     private boolean fullWarned;
     private long extraTicks, extraTicksLast;
+    private final Hoppers hoppers = new Hoppers(this);
 
     @Override public void onEnable() {
         saveDefaultConfig();
@@ -80,6 +81,7 @@ public final class Farms extends JavaPlugin implements Listener {
             Material m = Material.matchMaterial(s);
             if (m != null) tracked.add(m); else getLogger().warning("Unknown plant in config: " + s);
         }
+        hoppers.load();
     }
 
     private int total() { int n = 0; for (Set<Long> s : plants.values()) n += s.size(); return n; }
@@ -285,6 +287,7 @@ public final class Farms extends JavaPlugin implements Listener {
                     if (set != null && !set.isEmpty()) s.sendMessage(c("  &7" + w.getName() + ": &#FCE300" + set.size() + " &fplants" + (enabled(w) ? "" : " &c(off here)")));
                 }
                 s.sendMessage(c("  &7Extra growth ticks: &#FCE300" + extraTicksLast + "&7/s, &#FCE300" + extraTicks + " &7since start"));
+                s.sendMessage(c("  &7Hoppers: &#FCE300" + hoppers.stats()));
             }
         }
         return true;
