@@ -1,58 +1,182 @@
-run 51667158179 – check after the owner restart
+run 51667276135 – startup error context
 
-[21:07:43] server state: running, ram 3.4 GB, disk 64.7 GB
-[21:07:45] > tps
-    tps
-    [22:07:43 INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 20.0
-    [22:07:44 INFO]: Fuzed_d issued server command: /ecsee 2acceike
-[21:07:47] > geyser version
-    geyser version
-    [22:07:45 INFO]: This server is running Geyser version 2.12.2-b1333 (git-master-52e8a8a) (Java: 26.3, Bedrock: 26.40 - 26.70)
-    [22:07:45 INFO]: Checking version, please wait...
-    [22:07:45 INFO]: You are 19 versions behind; download the latest build from https://geysermc.org/download
-[21:07:48] > chickenfarms
-    chickenfarms
-    [22:07:47 INFO]: FARMS » Plants grow 20x faster.
-    [22:07:47 INFO]:   world: 28618 plants
-    [22:07:47 INFO]:   world_nether: 971 plants
-    [22:07:47 INFO]:   Spawn1: 5 plants
-    [22:07:47 INFO]:   Extra growth ticks: 323/s, 122324 since start
-    [22:07:47 INFO]:   Hoppers: 26 fast hoppers, 0 in item sorters, 38 stack moves in the last second
-[21:07:50] > cheatguard
-    cheatguard
-    [22:07:48 INFO]: CHEATGUARD » Version 1.2.2
-    [22:07:48 INFO]: ▶ /cheatguard opens the menu
-    [22:07:48 INFO]: ▶ /cheatguard alerts switches your alerts
-    [22:07:48 INFO]: ▶ /cheatguard verbose shows every report
-    [22:07:48 INFO]: ▶ /cheatguard check <player> shows current violations
-    [22:07:48 INFO]: ▶ /cheatguard history <player> [page] shows earlier alerts
-    [22:07:48 INFO]: ▶ /cheatguard reset <player> clears the violations
-    [22:07:48 INFO]: ▶ /cheatguard mod <player> <mods> reports detected mods
-    [22:07:48 INFO]: ▶ /cheatguard reload reloads the configs
-    [22:07:49 INFO]: Medium10 issued server command: /gm spectator
-[21:07:52] > maintenance
-    maintenance
-    [22:07:50 INFO]: 
-    [22:07:50 INFO]: ========[ MaintenancePaper | 1/3 ]========
-    [22:07:50 INFO]: /maintenance help [page] (Shows this beautiful help window)
-    [22:07:50 INFO]: /maintenance reload (Reloads the config file, whitelist file and the server-icon)
-    [22:07:50 INFO]: /maintenance <on/off> [mode] (Enables/disables maintenance mode with an optional display mode when enabling)
-    [22:07:50 INFO]: /maintenance status (Shows the current maintenance status and any running timers)
-    [22:07:50 INFO]: /maintenance starttimer <enable in> (After the given time, e.g. 1h5m, maintenance mode will be enabled)
-    [22:07:50 INFO]: /maintenance endtimer <disable in> (After the given time, e.g. 1h5m, maintenance mode will be disabled)
-    [22:07:50 INFO]: /maintenance scheduletimer <enable in> <maintenance duration> (After the given time, e.g. 1h5m, maintenance mode will be enabled)
-    [22:07:50 INFO]: /maintenance aborttimer (If running, the current timer will be aborted)
-    [22:07:50 INFO]: Use /maintenance help 2 to get to the next help window.
-    [22:07:50 INFO]: ========[ MaintenancePaper | 1/3 ]========
-    [22:07:50 INFO]: 
-[21:07:53] log /logs/latest.log (645 chars, grep Done \(|ERROR\]|Could not load|Error occurred while enabling|Started Geyser|Hoppers)
+[21:08:32] server state: running, ram 3.4 GB, disk 64.7 GB
+[21:08:34] log /logs/latest.log (19931 chars, grep ^\[22:01:1[34]\]|unknown world|IllegalArgument|Caused by|\.jar)
 -----8<-----
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/xerial/sqlite-jdbc/x.x.x.x/sqlite-jdbc-3.47.1.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/com/google/protobuf/protobuf-java/4.26.1/protobuf-java-4.26.1.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-sync/5.3.0/mongodb-driver-sync-5.3.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/mongodb/bson/5.3.0/bson-5.3.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-core/5.3.0/mongodb-driver-core-5.3.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/mongodb/bson-record-codec/5.3.0/bson-record-codec-5.3.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-sync/5.3.0/mongodb-driver-sync-5.3.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/bson/5.3.0/bson-5.3.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-core/5.3.0/mongodb-driver-core-5.3.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/bson-record-codec/5.3.0/bson-record-codec-5.3.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/xerial/sqlite-jdbc/x.x.x.x/sqlite-jdbc-3.47.1.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/com/google/protobuf/protobuf-java/4.26.1/protobuf-java-4.26.1.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Auction] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-sync/5.3.0/mongodb-driver-sync-5.3.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Auction] Loaded library /home/container/libraries/org/mongodb/bson/5.3.0/bson-5.3.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Auction] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-core/5.3.0/mongodb-driver-core-5.3.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Auction] Loaded library /home/container/libraries/org/mongodb/bson-record-codec/5.3.0/bson-record-codec-5.3.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Auction] Loaded library /home/container/libraries/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Auction] Loaded library /home/container/libraries/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Auction] Loaded library /home/container/libraries/org/xerial/sqlite-jdbc/x.x.x.x/sqlite-jdbc-3.47.1.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Auction] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Auction] Loaded library /home/container/libraries/com/google/protobuf/protobuf-java/4.26.1/protobuf-java-4.26.1.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/xerial/sqlite-jdbc/x.x.x.x/sqlite-jdbc-3.47.1.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/com/google/protobuf/protobuf-java/4.26.1/protobuf-java-4.26.1.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-sync/5.3.0/mongodb-driver-sync-5.3.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/mongodb/bson/5.3.0/bson-5.3.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-core/5.3.0/mongodb-driver-core-5.3.0.jar
+[22:00:58] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/mongodb/bson-record-codec/5.3.0/bson-record-codec-5.3.0.jar
+[22:01:13] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: multiverse-inventories [5.3.6]
+[22:01:13] [Server thread/INFO]: [Multiverse-Inventories] Loading player names map...
+[22:01:13] [Server thread/INFO]: [Multiverse-Inventories] Version 5.3.6 (API v5.3) Enabled - By dumptruckman and benwoo1110
+[22:01:13] [Server thread/INFO]: [AdvancedServerList] Enabling AdvancedServerList v5.9.0
+[22:01:13] [Server thread/INFO]: [AdvancedServerList] Registering internal Placeholders...
+[22:01:13] [Server thread/INFO]: [AdvancedServerList] Starting AdvancedServerList v5.9.0...
+[22:01:13] [Server thread/INFO]: [AdvancedServerList]      __      _______ ___
+[22:01:13] [Server thread/INFO]: [AdvancedServerList]     /\ \    / ____|_| | |
+[22:01:13] [Server thread/INFO]: [AdvancedServerList]    /  \ \  | (_(___ | | |
+[22:01:13] [Server thread/INFO]: [AdvancedServerList]   / /\ \ \  \___ \ \| | |
+[22:01:13] [Server thread/INFO]: [AdvancedServerList]  / ____ \ \ ____) | | |_|____
+[22:01:13] [Server thread/INFO]: [AdvancedServerList] /_/_/  \_\_\_____/_/|______|_|
+[22:01:13] [Server thread/INFO]: [AdvancedServerList] 
+[22:01:13] [Server thread/INFO]: [AdvancedServerList] Merry Christmas!
+[22:01:13] [Server thread/INFO]: [AdvancedServerList] 
+[22:01:13] [Server thread/INFO]: [AdvancedServerList] Platform: Paper (ID: papermc:paper, Version: 1.21.11, Build: 132)
+[22:01:13] [Server thread/INFO]: [AdvancedServerList] 
+[22:01:13] [Server thread/INFO]: [AdvancedServerList] [-] Loading profiles...
+[22:01:13] [Server thread/INFO]: [AdvancedServerList] [✓] Successfully loaded 1 profile(s)!
+[22:01:13] [Server thread/INFO]: [AdvancedServerList] [-] Loading local images as Favicons...
+[22:01:13] [Server thread/INFO]: [AdvancedServerList] [✓] Loaded 1 local Favicon(s).
+[22:01:13] [Server thread/INFO]: [AdvancedServerList] [✓] Loaded Command /advancedserverlist!
+[22:01:13] [Server thread/INFO]: [AdvancedServerList] [✓] Loaded 414 players into cache!
+[22:01:13] [Server thread/INFO]: [AdvancedServerList] [✓] AdvancedServerList is ready!
+[22:01:13] [AdvancedServerList-UpdateThread/INFO]: [AdvancedServerList] [-] Looking for an update...
+[22:01:13] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: asl [5.9.0]
+[22:01:13] [Server thread/INFO]: [CheatGuard] Enabling CheatGuard v1.2.2
+[22:01:13] [Server thread/INFO]: [CheatGuard] Bedrock players are recognised by: GeyserApiBase + FloodgateApi
+[22:01:13] [Server thread/INFO]: [CheatGuard] ModDetector is not used.
+[22:01:13] [Server thread/INFO]: [CheatGuard] observe-only is on: nobody is set back or punished.
+[22:01:13] [Server thread/INFO]: [LowestPrefix] Enabling LowestPrefix v1.1.0
+[22:01:13] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: lowestprefix [1.1.0]
+[22:01:13] [Server thread/INFO]: [LowestPrefix] Hooked into PlaceholderAPI: %lowestprefix_prefix%
+[22:01:13] [Server thread/INFO]: [LowestPrefix] Using the highest prefix in chat.
+[22:01:13] [Server thread/INFO]: [ChickenSMPInput] Enabling ChickenSMPInput v1.0.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPInput] Ready: text box for Search
+[22:01:13] [Server thread/INFO]: [ChickenSMPAntiXray] Enabling ChickenSMPAntiXray v1.0.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPAntiXray] Ready: 3 mods, digging check on
+[22:01:13] [Server thread/INFO]: [AttributeSwapFixer] Enabling AttributeSwapFixer v1.0
+[22:01:13] [Server thread/INFO]: [CoinFlip] Enabling CoinFlip v2.1.0-chickensmp
+[22:01:13] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: coinflip [2.1.0]
+[22:01:13] [Server thread/INFO]: [CoinFlip] CoinFlip 2.1.0 | economy: EconomyCore | 0 open bet(s) | 17 players with stats
+[22:01:13] [Server thread/INFO]: [ChickenSMPNpcFX] Enabling ChickenSMPNpcFX v1.4.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPAdmin] Enabling ChickenSMPAdmin v1.0.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPAdmin] ChickenSMPAdmin enabled: 35 spawner types, 28 spawners placed.
+[22:01:13] [Server thread/INFO]: [ChickenSMPDaily] Enabling ChickenSMPDaily v1.2.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPGifts] Enabling ChickenSMPGifts v1.1.1
+[22:01:13] [Server thread/INFO]: [ChickenSMPGifts] 20 gifts, 26 players so far, 19 found all, running
+[22:01:13] [Server thread/INFO]: [ChickenSMPChat] Enabling ChickenSMPChat v1.0.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPLagGuard] Enabling ChickenSMPLagGuard v1.0.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPLagGuard] LagGuard active: 11 part groups, 28 blocks
+[22:01:13] [Server thread/INFO]: [ChickenSMPAutoFish] Enabling ChickenSMPAutoFish v1.0.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPAutoFish] Trap ready.
+[22:01:13] [Server thread/INFO]: [AntiFlood] Enabling AntiFlood v1.0.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPNick] Enabling ChickenSMPNick v1.2.3
+[22:01:13] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: chickennick [1.2.3]
+[22:01:13] [Server thread/INFO]: [ChickenSMPNick] PlaceholderAPI: %chickennick_name% registered.
+[22:01:13] [Server thread/INFO]: [ChickenSMPNick] ChickenSMPNick ready (7 saved).
+[22:01:13] [Server thread/INFO]: [ChickenSMPBoards] Enabling ChickenSMPBoards v1.25.2
+[22:01:13] [Server thread/INFO]: [ChickenSMPBoards] Settings tooltips via PacketEvents enabled.
+[22:01:13] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: chickenboard [1.25.2]
+[22:01:13] [Server thread/INFO]: [ChickenQuests] Enabling ChickenQuests v1.0.0
+[22:01:13] [Server thread/INFO]: [ChickenQuests] Loaded 120 quests (41 hourly, 45 daily, 34 weekly).
+[22:01:13] [Server thread/INFO]: [ChickenSMPAuth] Enabling ChickenSMPAuth v1.1.1
+[22:01:13] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] =======================================================================
+[22:01:13] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] You are running an outdated version of AdvancedServerList!
+[22:01:13] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] 
+[22:01:13] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] Your version: 5.9.0
+[22:01:13] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] Modrinth:     6.0.0-b4
+[22:01:13] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] 
+[22:01:13] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] WARNING!
+[22:01:13] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] This is a beta version and may contain breaking changes and/or bugs!
+[22:01:13] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] 
+[22:01:13] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] Download the latest version from here:
+[22:01:13] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] https://modrinth.com/plugin/advancedserverlist/version/V5nwDcJ4
+[22:01:13] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] =======================================================================
+[22:01:13] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:chickenauth_limbo'...
+[22:01:13] [Server thread/INFO]: Prepared spawn area in 1 ms
+[22:01:13] [Server thread/INFO]: [WorldGuard] (chickenauth_limbo) TNT ignition is PERMITTED.
+[22:01:13] [Server thread/INFO]: [WorldGuard] (chickenauth_limbo) Lighters are PERMITTED.
+[22:01:13] [Server thread/INFO]: [WorldGuard] (chickenauth_limbo) Lava fire is PERMITTED.
+[22:01:13] [Server thread/INFO]: [WorldGuard] (chickenauth_limbo) Fire spread is UNRESTRICTED.
+[22:01:13] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'chickenauth_limbo'
+[22:01:13] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world chickenauth_limbo
+[22:01:13] [Server thread/INFO]: [ChickenSMPAuth] ChickenSMPAuth ready. Floodgate: true, cracked accounts: 19
+[22:01:13] [Server thread/INFO]: [ChickenSMPTpAll] Enabling ChickenSMPTpAll v1.0.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPGuiClean] Enabling ChickenSMPGuiClean v1.2.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPGuiClean] GuiClean ready (enabled=true, icons=true).
+[22:01:13] [Server thread/INFO]: [ChickenSMPSpawn] Enabling ChickenSMPSpawn v1.0.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPSpawn] ChickenSMPSpawn 1.0.0 | spawn: Spawn1 -174 -51 423
+[22:01:13] [Server thread/INFO]: [ChickenSMPTotemPop] Enabling ChickenSMPTotemPop v1.0.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPEvents] Enabling ChickenSMPEvents v1.16.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPEvents] ChickenSMPEvents ready (3 pending restore(s)).
+[22:01:13] [Server thread/INFO]: [ChickenSMPCodes] Enabling ChickenSMPCodes v1.0.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPCodes] ChickenSMPCodes 1.0.0 enabled - 1 codes. Manage them with /codes
+[22:01:13] [Server thread/INFO]: [ChickenSMPMiniGames] Enabling ChickenSMPMiniGames v1.0.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPWebAdmin] Enabling ChickenSMPWebAdmin v1.0.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPWebAdmin] Admin website: http://node2.penguhost.com:4309/admin
+[22:01:13] [Server thread/INFO]: [ChickenSMPJoinAlert] Enabling ChickenSMPJoinAlert v1.0.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPExtras] Enabling ChickenSMPExtras v1.8.0
+[22:01:13] [Server thread/INFO]: [ChickenSMPExtras] Voice mute active (ChickenSMPAC mutes also mute voice chat).
+[22:01:13] [Server thread/INFO]: [ChickenSMPExtras] ChickenSMPExtras ready (/support, /staffhelp, key claim, Chicken Token).
+[22:01:13] [Server thread/INFO]: [AxiomPaper] Enabling AxiomPaper v6.0.1+1.21.11
+[22:01:14] [Server thread/INFO]: [AxiomPaper] LuckPerms integration enabled
+[22:01:14] [Server thread/INFO]: [ChickenSMPDungeons] Enabling ChickenSMPDungeons v1.10.0
 [22:01:14] [Server thread/ERROR]: [org.bukkit.configuration.serialization.ConfigurationSerialization] Could not call method 'public static org.bukkit.Location org.bukkit.Location.deserialize(java.util.Map)' of class org.bukkit.Location for deserialization
-[22:01:19] [Server thread/INFO]: [Geyser-Spigot] Done (3.799s)! Run /geyser help for help!
-[22:01:20] [Server thread/INFO]: Done (30.336s)! For help, type "help"
-[22:04:51] [Server thread/INFO]:   Hoppers: 12 fast hoppers, 0 in item sorters, 34 stack moves in the last second
-[22:07:47] [Server thread/INFO]:   Hoppers: 26 fast hoppers, 0 in item sorters, 38 stack moves in the last second
+java.lang.IllegalArgumentException: unknown world
+	at org.bukkit.Location.deserialize(Location.java:1219) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.configuration.serialization.ConfigurationSerialization.deserializeViaMethod(ConfigurationSerialization.java:87) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.configuration.serialization.ConfigurationSerialization.deserialize(ConfigurationSerialization.java:129) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.configuration.serialization.ConfigurationSerialization.deserializeObject(ConfigurationSerialization.java:209) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.configuration.file.YamlConstructor$ConstructCustomObject.construct(YamlConstructor.java:58) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObjectNoCheck(BaseConstructor.java:264) ~[snakeyaml-2.2.jar:?]
+	at org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:247) ~[snakeyaml-2.2.jar:?]
+	at org.bukkit.configuration.file.YamlConstructor.construct(YamlConstructor.java:37) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.configuration.file.YamlConfiguration.fromNodeTree(YamlConfiguration.java:164) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.configuration.file.YamlConfiguration.loadFromString(YamlConfiguration.java:121) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.configuration.file.FileConfiguration.load(FileConfiguration.java:160) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.configuration.file.FileConfiguration.load(FileConfiguration.java:128) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.configuration.file.YamlConfiguration.loadConfiguration(YamlConfiguration.java:310) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at ChickenSMPDungeons.jar//net.chickensmp.dungeons.Store.<init>(Store.java:24) ~[?:?]
+	at ChickenSMPDungeons.jar//net.chickensmp.dungeons.Dungeons.onEnable(Dungeons.java:77) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:279) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:207) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:520) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:639) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:596) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.server.MinecraftServer.initPostWorld(MinecraftServer.java:636) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:365) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1253) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+[22:01:14] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:chickensmp_dungeons'...
+[22:01:14] [Server thread/INFO]: Prepared spawn area in 0 ms
+[22:01:14] [Server thread/INFO]: [WorldGuard] (chickensmp_dungeons) TNT ignition is PERMITTED.
+[22:01:14] [Server thread/INFO]: [WorldGuard] (chickensmp_dungeons) Lighters are PERMITTED.
+[22:01:14] [Server thread/INFO]: [WorldGuard] (chickensmp_dungeons) Lava fire is PERMITTED.
+[22:01:14] [Server thread/INFO]: [WorldGuard] (chickensmp_dungeons) Fire spread is UNRESTRICTED.
+[22:01:14] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'chickensmp_dungeons'
+[22:01:14] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world chickensmp_dungeons
 -----8<-----
-[21:07:54] found /spigot.yml:125  hopper-transfer: 8
-[21:07:54] found /spigot.yml:127  hopper-amount: 1
-[21:07:55] find done: 6 files read, 2 lines
