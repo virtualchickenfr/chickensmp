@@ -1,0 +1,5 @@
+run 51648236546 – check after private
+
+[18:57:13] status 212.87.214.90:4049: online true, ip 212.87.214.90:4049, version 1.21.11, players 9, motd            ᴄʜɪᴄᴋᴇɴꜱᴍᴘ ¦ ⚑ ᴏᴘᴇɴ ʙᴇᴛᴀ |       $ ᴇᴄᴏɴᴏᴍʏ ¦ ⚔ ᴘᴠᴘ ¦ ✦ ᴄʀᴀᴛᴇꜱ ¦ ☁ 1.21+
+[18:57:16] server state: running, ram 5.8 GB, disk 64.7 GB
+[18:57:16] ERROR Failed to parse URL from undefined
