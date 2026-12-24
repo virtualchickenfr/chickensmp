@@ -1,0 +1,15 @@
+run 51667892489 – anticheat details
+
+[21:12:51] server state: running, ram 3.4 GB, disk 64.7 GB
+[21:12:53] > list
+    list
+    [22:12:52 INFO]: There are 6 of a max of 500 players online: Gurkibroky17, Leogaus123, 2acceike, _EMK4_, Medium10, X_Nyxar_X
+[21:12:54] ls /plugins/CheatGuard
+             306  2026-12-24T22:00  sounds.yml
+             679  2026-12-24T22:00  punishments.yml
+            4139  2026-12-24T22:00  messages.yml
+            3578  2026-12-24T16:43  config.yml
+            9392  2026-12-24T22:00  checks.yml
+    d       4096  2026-12-24T22:00  data
+    d       4096  2026-12-24T22:00  gui
+[21:12:54] ERROR GET /files/list?directory=%2Fplugins%2FCheatGuard%2Flogs -> 500 {"errors":[{"code":"DaemonConnectionException","status":"500","detail":"There was an error while communicating with the machine running this server. This error has been logged, please try again. (code: 500) (request_id: 96194402-04cc-4edd-9c44-dabf42fc79b1)"}]}
