@@ -285,6 +285,12 @@ final class Guard implements Listener {
             e.setDamage(e.getDamage() * mult);
     }
 
+    /** Bosses never get health back (owner: "the end boss must not regenerate"): no potions, no effects, nothing. */
+    @EventHandler(ignoreCancelled = true, priority = EventPriority.HIGHEST)
+    public void onBossHeal(org.bukkit.event.entity.EntityRegainHealthEvent e) {
+        if (e.getEntity().getPersistentDataContainer().has(pl.keyBoss, PersistentDataType.BYTE)) e.setCancelled(true);
+    }
+
     @EventHandler(ignoreCancelled = true, priority = EventPriority.HIGH)
     public void onDamage(EntityDamageEvent e) {
         if (!ours(e.getEntity().getWorld())) return;
@@ -299,7 +305,7 @@ final class Guard implements Listener {
                 }
             }
             Run r = runOf(en);
-            if (r != null && r.boss != null) e.setDamage(e.getDamage() * r.boss.dmgScale);
+            if (r != null && r.boss != null) e.setDamage(e.getDamage() * r.boss.dmgScale * r.boss.shieldFactor());
         } else if (en.getPersistentDataContainer().has(pl.keyRun, PersistentDataType.INTEGER) && e.getCause() == EntityDamageEvent.DamageCause.SUFFOCATION) {
             e.setCancelled(true);
         }

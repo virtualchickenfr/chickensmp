@@ -35,7 +35,7 @@ export const BOSSES = [
     en: 'His arena is a ring of lava. One of his beams sweeps the whole floor at knee height, so jump. When he is nearly down he gets faster.',
     de: 'Seine Arena ist ein Ring aus Lava. Einer seiner Strahlen fegt auf Kniehöhe über den ganzen Boden, also spring. Wenn er fast besiegt ist, wird er schneller.' },
   { id: 'void', art: 'void', name: 'The Void Herald', place: 'The Void Rift', attacks: { en: ['Eye beam', 'Blink strike', 'Gravity rift', 'Dragon breath'], de: ['Augenstrahl', 'Blinkschlag', 'Schwerkraftriss', 'Drachenatem'] },
-    en: 'He blinks behind you, opens rifts that drag you in and heals himself with End crystals. Break the crystals first.',
+    en: 'He blinks behind you, opens rifts that drag you in and is shielded by End crystals. Break them to hurt him fully.',
     de: 'Er taucht hinter dir auf, öffnet Risse, die dich ansaugen, und heilt sich mit Endkristallen. Zerstör zuerst die Kristalle.' },
 ];
 

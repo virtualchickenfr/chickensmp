@@ -708,6 +708,13 @@ abstract class Boss {
     }
 
 
+    /** While a Void Herald crystal stands, he takes half damage (they used to heal him). */
+    double shieldFactor() {
+        if (!look().equals("void")) return 1;
+        for (List<Entity> ps : crystalParts.values()) if (!ps.isEmpty() && ps.get(0) instanceof org.bukkit.entity.EnderCrystal ec && ec.isValid()) return 0.5;
+        return 1;
+    }
+
     // ------------------------------------------------------------------ crystals that can be smashed
 
     final Map<UUID, int[]> crystalHp = new HashMap<>();
@@ -1418,13 +1425,13 @@ abstract class Boss {
             return 75;
         }
 
-        /** End crystals that heal the Herald until players smash them. */
+        /** End crystals that shield the Herald (half damage) until players smash them. He never heals. */
         int crystals() {
             dbg("crystals");
             int n = phase >= 3 ? 4 : 3, hp = phase >= 3 ? 4 : 3;
             castT = 30;
             w.playSound(e.getLocation(), Sound.BLOCK_BEACON_ACTIVATE, 2f, 0.6f);
-            for (Player p : targets()) Txt.bar(p, Txt.PURPLE + "✦ &fEnd crystals heal the Herald! &7Hit them to break them.");
+            for (Player p : targets()) Txt.bar(p, Txt.PURPLE + "✦ &fEnd crystals shield the Herald! &7Break them to hurt him fully.");
             double base = run.rnd.nextDouble() * Math.PI * 2;
             for (int i = 0; i < n; i++) {
                 double a = base + i * Math.PI * 2 / n, r = run.d.arenaRadius * 0.62;
@@ -1451,12 +1458,8 @@ abstract class Boss {
                         }
                         t++;
                         if (t % 10 == 0) ec.setBeamTarget(e.getLocation().add(0, 3.5, 0));
-                        if (t % 20 == 0 && e.isValid() && !e.isDead()) {
-                            AttributeInstance mh = e.getAttribute(Attribute.MAX_HEALTH);
-                            double max = mh != null ? mh.getValue() : e.getHealth();
-                            e.setHealth(Math.min(max, e.getHealth() + max * 0.01));
-                            w.spawnParticle(Particle.HEART, e.getLocation().add(0, 5, 0), 1, 0.3, 0.3, 0.3, 0);
-                        }
+                        if (t % 20 == 0 && e.isValid() && !e.isDead())
+                            w.spawnParticle(Particle.END_ROD, e.getLocation().add(0, 3.5, 0), 6, 0.6, 0.9, 0.6, 0.01);
                         if (t > 600) {
                             shatter(id);
                             cancel();

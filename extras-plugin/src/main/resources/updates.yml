@@ -9,10 +9,17 @@ updates:
       - icon: relic/emberreaper
         name: "EVEN MORE ENCHANTED"
         text:
-          - "All relic weapons now have Smite V and"
-          - "Bane of Arthropods V on top of Sharpness V."
+          - "All relics now have Smite VIII and Bane of"
+          - "Arthropods V, the Voidstring bow too."
           - "Relic helmets get every protection."
           - "&#FCE300/dungeon relics &7shows them all"
+      - icon: end_crystal
+        name: "NO MORE BOSS HEALING"
+        text:
+          - "Bosses never get health back now."
+          - "The Void Herald's crystals shield him"
+          - "instead: he takes half damage until"
+          - "you break them."
   - id: "2026-12-23g"
     title: "THE BIG UPDATE"
     date: "23 December 2026"

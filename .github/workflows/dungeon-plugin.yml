@@ -50,6 +50,8 @@ jobs:
         run: cd srv && SRV=$PWD RES=$PWD/../dungeon-plugin/src/main/resources/dungeons timeout 200 node lobby.js | tee lobby.out && grep -q "ALL PASSED" lobby.out
       - name: Bots - boss models + every boss ability (both dungeons)
         run: cd srv && timeout 900 node bossfx.js | tee bossfx.out && grep -q "ALL PASSED" bossfx.out
+      - name: Bots - bosses never heal, Herald crystals shield
+        run: cd srv && cp ../dungeon-plugin/test/healtest.js . && timeout 200 node healtest.js | tee heal.out && grep -q "ALL PASSED" heal.out
       - name: Bots - no item use in the dungeon world (pearls, hall)
         run: cd srv && timeout 120 node usetest.js | tee usetest.out && grep -q "ALL PASSED" usetest.out
       - name: bossfx output
@@ -83,7 +85,7 @@ jobs:
             [{"ls":"/plugins"},
              {"replace":"/plugins/ChickenSMPDungeons/config.yml","from":"^  url: .*dungeons-gui-.*$","to":"  url: \"https://store.chickensmp.net/pack/dungeons-gui-c8cc6c49.zip\""},
              {"pull":{"url":"https://raw.githubusercontent.com/virtualchickenfr/chickensmp/plugin-dist/ChickenSMPDungeons.jar","dir":"/plugins","name":"ChickenSMPDungeons.jar"}},
-             {"replace": "/plugins/ChickenSMPExtras/updates.yml", "from": "^updates:\\n(?!  - id: \"2026-12-24a\")", "to": "updates:\n  - id: \"2026-12-24a\"\n    title: \"RELIC UPDATE\"\n    date: \"24 December 2026\"\n    entries:\n      - icon: relic/emberreaper\n        name: \"EVEN MORE ENCHANTED\"\n        text:\n          - \"All relic weapons now have Smite V and\"\n          - \"Bane of Arthropods V on top of Sharpness V.\"\n          - \"Relic helmets get every protection.\"\n          - \"&#FCE300/dungeon relics &7shows them all\"\n"},
+             {"replace": "/plugins/ChickenSMPExtras/updates.yml", "from": "^updates:\\n(?!  - id: \"2026-12-24a\")", "to": "updates:\n  - id: \"2026-12-24a\"\n    title: \"RELIC UPDATE\"\n    date: \"24 December 2026\"\n    entries:\n      - icon: relic/emberreaper\n        name: \"EVEN MORE ENCHANTED\"\n        text:\n          - \"All relics now have Smite VIII and Bane of\"\n          - \"Arthropods V, the Voidstring bow too.\"\n          - \"Relic helmets get every protection.\"\n          - \"&#FCE300/dungeon relics &7shows them all\"\n      - icon: end_crystal\n        name: \"NO MORE BOSS HEALING\"\n        text:\n          - \"Bosses never get health back now.\"\n          - \"The Void Herald's crystals shield him\"\n          - \"instead: he takes half damage until\"\n          - \"you break them.\"\n"},
              {"cmd":"save-all flush"},
              {"wait":5},
              {"restart":true},

@@ -162,10 +162,14 @@ enum Relic {
             m.put(Enchantment.POWER, 5);
             m.put(Enchantment.FLAME, 1);
             m.put(Enchantment.INFINITY, 1);
+            // Smite / Bane also count for arrows from this bow (owner: "smite on all relics, the bow too")
+            m.put(Enchantment.SMITE, 8);
+            m.put(Enchantment.BANE_OF_ARTHROPODS, 5);
         } else {
             m.put(Enchantment.SHARPNESS, 5);
-            // normally only one of these three, relics get all of them (owner: "smite and so on")
-            m.put(Enchantment.SMITE, 5);
+            // normally only one of these three, relics get all of them (owner: "smite and so on");
+            // Smite VIII = +20 against undead instead of +12.5 (owner: "make smite 50 % better")
+            m.put(Enchantment.SMITE, 8);
             m.put(Enchantment.BANE_OF_ARTHROPODS, 5);
             if (base == Material.NETHERITE_AXE) {
                 m.put(Enchantment.EFFICIENCY, 5);
