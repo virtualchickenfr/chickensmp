@@ -10,6 +10,7 @@
 //      {"log":"/logs/2026-12-03-3.log.gz","grep":"regex"}  download (gunzip) a log, optional filter
 //      {"api":{"method":"GET","path":"/backups"}}  raw client API call (path relative to the server, '' = server)
 //      {"until":"Done (","timeout":240}  wait for a console line
+//      {"find":{"text":"regex","dirs":["/plugins"],"depth":3,"ext":"yml|json"}}  which config files contain a text (file + line, secrets redacted)
 //      {"sha":"/plugins/x.zip"}  SHA-1 + size of a server file
 //      {"cfg":{"url":"https://raw.../cfg-<day>.json","stamp":"bak-<day>","write":false,"skip":[]}}  compare / write prepared configs;
 //          lines marked REDACTED are filled from the live file, contents are never logged (the log branch can be public)
@@ -271,6 +272,28 @@ try {
       };
       for (const dir of op.recolor.dirs) { try { await walk('plugins/' + dir); } catch (e) { log('skip dir ' + dir + ': ' + e.message.slice(0, 80)); } }
       log(`recolor done: ${files} files, ${repl} codes`);
+    } else if (op.find) {
+      const f = op.find, re = new RegExp(f.text, 'i'), ext = new RegExp('\\.(' + (f.ext || 'yml|yaml|json|toml|txt|conf|properties') + ')$', 'i');
+      const no = /^(data|userdata|players?|playerdata|users|saves|backups?|worlds|cache|libs|libraries|logs?|lang|locales?|translations|layouts|stats|\.paper-remapped|bstats)$/i;
+      let seen = 0, hits = 0;
+      const walk = async (dir, d) => {
+        await sleep(120);
+        let list;
+        try { list = JSON.parse(await api('/files/list?directory=' + enc(dir))).data.map((x) => x.attributes); } catch (e) { log(`find ${dir}: ${e.message.slice(0, 80)}`); return; }
+        for (const a of list) {
+          const p = (dir === '/' ? '' : dir) + '/' + a.name;
+          if (!a.is_file) { if (d > 0 && !no.test(a.name)) await walk(p, d - 1); continue; }
+          if (!ext.test(a.name) || a.size > 400000 || a.size < 5) continue;
+          await sleep(120);
+          let t;
+          try { t = await api('/files/contents?file=' + enc(p)); } catch { continue; }
+          seen++;
+          if (!re.test(t)) continue;
+          red(t).split('\n').forEach((l, i) => { if (re.test(l)) { hits++; log(`found ${p}:${i + 1}  ${l.trim().slice(0, 160)}`); } });
+        }
+      };
+      for (const dir of f.dirs || ['/plugins']) await walk(dir, f.depth ?? 2);
+      log(`find done: ${seen} files read, ${hits} lines`);
     } else if (op.replace) {
       // in-place text edit of a server file: {replace: path, from: regex, to: text}
       let t;
