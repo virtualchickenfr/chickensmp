@@ -2,6 +2,15 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2026-12-24c"
+    title: "FASTER HOPPERS"
+    date: "24 December 2026"
+    entries:
+      - icon: hopper
+        name: "HOPPERS X32"
+        text:
+          - "Every hopper now moves 32 items at once"
+          - "instead of 1. Item sorters keep working."
   - id: "2026-12-24b"
     title: "BLACKWOOD MANOR"
     date: "24 December 2026"
