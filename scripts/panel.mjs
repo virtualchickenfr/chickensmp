@@ -28,7 +28,9 @@ const HOST = process.env.PANEL_HOST || 'https://panel.penguhost.com';
 const BASE = HOST + '/api/client/servers/' + (process.env.PANEL_SERVER || 'b11147a6');
 const KEY = process.env.PANEL_KEY;
 const out = [];
-const log = (s) => { const l = `[${new Date().toISOString().slice(11, 19)}] ${s}`; out.push(l); console.log(l); };
+// the log is public: no player addresses (our own server's address may stay)
+const noIp = (s) => String(s).replace(/\b(?!212\.87\.214\.90|167\.233\.141\.33|127\.0\.0\.1|0\.0\.0\.0)\d{1,3}(?:\.\d{1,3}){3}(?=[:"'\s,\]/)]|$)/g, 'x.x.x.x').replace(/\b(?:[0-9a-f]{1,4}:){4,7}[0-9a-f]{0,4}\b/gi, 'x:x').replace(/\b[0-9a-f]{1,4}(?::[0-9a-f]{1,4}){1,5}::(?:[0-9a-f]{1,4}(?::[0-9a-f]{1,4})*)?/gi, 'x:x');
+const log = (s) => { const l = noIp(`[${new Date().toISOString().slice(11, 19)}] ${s}`); out.push(l); console.log(l); };
 const console_ = [];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const strip = (s) => s.replace(/\x1b\[[0-9;]*[A-Za-z]/g, '').replace(/§./g, '');
@@ -283,7 +285,7 @@ try {
         for (const a of list) {
           const p = (dir === '/' ? '' : dir) + '/' + a.name;
           if (!a.is_file) { if (d > 0 && !no.test(a.name)) await walk(p, d - 1); continue; }
-          if (!ext.test(a.name) || a.size > 400000 || a.size < 5) continue;
+          if (!ext.test(a.name) || /cache|^log/i.test(a.name) || a.size > 400000 || a.size < 5) continue;
           await sleep(120);
           let t;
           try { t = await api('/files/contents?file=' + enc(p)); } catch { continue; }
@@ -336,5 +338,5 @@ try {
   }
 }
 try { ws && ws.terminate(); } catch {}
-fs.writeFileSync('panel-out.txt', out.join('\n') + '\n');
+fs.writeFileSync('panel-out.txt', out.map(noIp).join('\n') + '\n');
 process.exit(failed ? 1 : 0);

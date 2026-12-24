@@ -59,11 +59,11 @@ jobs:
             const u = route.request().url();
             const now = Date.now();
             const me = { uuid: '069a79f4-44e9-4726-a5be-fca90e38aaf5', name: 'Fuzed_d', stats: { uuid: '069a79f4-44e9-4726-a5be-fca90e38aaf5', name: 'Fuzed_d', online: true, rank: 'Core', groups: ['core', 'builder'], prefix: 'CORE', playtime: 20 * 3600 * 37, deaths: 12, playerKills: 31, mobKills: 842, jumps: 15400, walkCm: 21300000, joins: 88, firstPlayed: now - 86400000 * 40, lastSeen: now } };
-            const lb = { players: 3, playtime: [{ name: 'Fuzed_d', uuid: me.uuid, value: 20 * 3600 * 37 }, { name: 'Carbon2834', uuid: '853c80ef-3c37-49fd-aa49-938b674adae6', value: 20 * 3600 * 21 }], playerKills: [], mobKills: [] };
+            const lb = { players: 3, playtime: [{ name: 'Fuzed_d', uuid: me.uuid, value: 20 * 3600 * 37 }, { name: 'CarbonCPVP', uuid: '853c80ef-3c37-49fd-aa49-938b674adae6', value: 20 * 3600 * 21 }], playerKills: [], mobKills: [] };
             let body = {};
             if (u.includes('action=me')) body = me;
             else if (u.includes('action=leaderboard')) body = lb;
-            else if (u.includes('action=online')) body = { names: ['Fuzed_d', 'Carbon2834', 'ItzPinguTime'] };
+            else if (u.includes('action=online')) body = { names: ['Fuzed_d', 'CarbonCPVP', 'ItzPinguTime'] };
             else if (u.includes('action=daily')) body = { rewards: [{ key: 'basic', amount: 1 }, { key: 'basic', amount: 2 }, { key: 'plus', amount: 1 }, { key: 'plus', amount: 2 }, { key: 'core', amount: 1 }, { key: 'core', amount: 2 }, { key: 'supreme', amount: 1 }], claimedToday: false, streak: 3, nextIndex: 3, total: 9, undelivered: 1 };
             else if (u.includes('action=discord')) body = { members: 412, online: 57 };
             else if (u.includes('action=tickets')) body = { tickets: [{ id: 'A1B2C3', category: 'bug', subject: 'Chest verschwindet', createdAt: now - 3600000, delivered: true }] };
