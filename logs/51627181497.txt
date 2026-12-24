@@ -1,0 +1,164 @@
+run 51627181497 – shards
+
+[16:42:43] server state: running, ram 5.5 GB, disk 64.6 GB
+[16:42:43] ls /plugins/EconomyCore/economy/afk
+             124  2026-09-29T20:26  sounds.yml
+             944  2026-09-29T20:26  messages.yml
+            1722  2026-09-29T20:26  config.yml
+[16:42:43] read /plugins/EconomyCore/economy/afk/config.yml (1719 chars)
+-----8<-----
+afk:
+  teleport-delay: 5
+  reward:
+    # enabled: false = players get NO shards while standing in an AFK zone.
+    enabled: true
+    interval-seconds: 60
+    shards-per-interval: 1
+
+# Shards everywhere: earn shards anywhere on the server, not just in AFK zones.
+# Disabled by default. Even with enabled: true, a player only earns if they hold
+#   economy.shards.everywhere.amount.<N>
+# That node is the SOLE gate: it both grants the earning and sets shards-per-interval
+# to <N> (opt-in per rank). There is no separate on/off node. If several are granted
+# the HIGHEST value wins. This amount also applies inside AFK zones (it beats
+# afk.reward.shards-per-interval there too).
+shards-everywhere:
+  enabled: false
+  interval-seconds: 60
+  shards-per-interval: 1
+
+# Shards on kill: killing another player awards shards. There is a per-victim
+# cooldown so farming the same target does nothing until it expires. Each
+# (killer, victim) pair has its own cooldown, so killing player A does not
+# delay the reward for killing player B. Cooldowns live on the killer's player
+# document (`kill-cooldowns` field, victim UUID → expiry epoch millis) and
+# survive restarts. Suicides never reward, and neither does a kill that has no
+# player killer (mob, environment, /kill).
+shards-per-kill:
+  enabled: true
+  amount: 10
+  cooldown-seconds: 86400
+  # Sent to the killer only when shards are actually awarded. Nothing is sent
+  # when the kill is skipped because the victim is still on the killer's
+  # cooldown, so cooldown-blocked kills stay silent.
+  # Placeholders: %amount% = shards granted, %player% = victim name.
+  message: "&#A303F9&lSHARDS &r&7» &fYou earned &#A303F9%amount% shards &ffrom killing &#FCE300%player%&f."
+
+-----8<-----
+[16:42:43] read /plugins/EconomyCore/economy/keyall/config.yml (71 chars)
+-----8<-----
+keyall:
+  interval-minutes: 60
+  command: "keyall give %player% key 1"
+
+-----8<-----
+[16:42:44] ls /plugins/EconomyCore/economy/leaderboard
+              52  2026-09-29T20:26  sounds.yml
+    d       4096  2026-12-22T22:39  gui
+[16:42:45] > chickenfarms
+    chickenfarms
+    [17:42:44 INFO]: FARMS » Plants grow 20x faster.
+    [17:42:44 INFO]:   world: 26588 plants
+    [17:42:44 INFO]:   world_nether: 971 plants
+    [17:42:44 INFO]:   Spawn1: 5 plants
+    [17:42:44 INFO]:   Extra growth ticks: 134/s, 1514069 since start
+[16:42:47] > papi parse Fuzed_d %economy_shards% | %economy_balance%
+    papi parse Fuzed_d %economy_shards% | %economy_balance%
+    [17:42:45 INFO]: 1.86K | %economy_balance%
+[16:42:49] > lp group default permission info
+    lp group default permission info
+    [17:42:47 INFO]: [LP] default's Permissions:  (page 1 of 2 - 25 entries)
+    [17:42:47 INFO]: > mvinv.bypass.world.* 
+    [17:42:47 INFO]: > chickensmpac.* 
+    [17:42:47 INFO]: > bukkit.command.plugins 
+    [17:42:47 INFO]: > bukkit.command.version 
+    [17:42:47 INFO]: > chickensmp.web.kick 
+    [17:42:47 INFO]: > chickensmp.web.money 
+    [17:42:47 INFO]: > chickensmp.web.notify 
+    [17:42:47 INFO]: > chickensmp.web.use 
+    [17:42:47 INFO]: > chickensmpac.report 
+    [17:42:47 INFO]: > economy.glow 
+    [17:42:47 INFO]: > economy.glow.use 
+    [17:42:47 INFO]: > economy.rtp.cooldown.30 
+    [17:42:47 INFO]: > economy.util.anvil 
+    [17:42:47 INFO]: > economy.util.cartography 
+    [17:42:47 INFO]: > economy.util.grindstone 
+    [17:42:47 INFO]: > economy.util.loom 
+    [17:42:47 INFO]: > economy.util.smithing 
+    [17:42:47 INFO]: > economy.util.stonecutter 
+    [17:42:47 INFO]: > economy.util.workbench 
+[16:42:50] > lp group prestige permission info
+    lp group prestige permission info
+    [17:42:49 INFO]: [LP] prestige (Immortal)'s Permissions:  (page 1 of 1 - 12 entries)
+    [17:42:49 INFO]: > economy.util.* 
+    [17:42:49 INFO]: > economycore.tag.* 
+    [17:42:49 INFO]: > chickensmp.events.host.monthly.5 
+    [17:42:49 INFO]: > chickensmp.nick.format 
+    [17:42:49 INFO]: > chickensmp.sign.unlimited 
+    [17:42:49 INFO]: > displayname.Immortal 
+    [17:42:49 INFO]: > economy.homes.12 
+    [17:42:49 INFO]: > economy.shards.everywhere.amount.10 
+    [17:42:49 INFO]: > economycore.kit.immortal 
+    [17:42:49 INFO]: > killeffects.rarity.epic 
+    [17:42:49 INFO]: > killeffects.rarity.legendary 
+    [17:42:49 INFO]: > weight.5 
+    list
+    [17:42:49 INFO]: There are 11 of a max of 500 players online: Medium10, Leogaus123, X_Nyxar_X, kyngzx2, LukiTheWall, CarbonCPVP, 2acceike, Fuzed_d, HaseMitDerNase, NullReferenz, .ArguableSoup664
+[16:42:52] > lp group titan permission info
+    lp group titan permission info
+    [17:42:50 INFO]: [LP] titan (Mythic)'s Permissions:  (page 1 of 1 - 17 entries)
+    [17:42:50 INFO]: > chickensmp.events.host.monthly.3 
+    [17:42:50 INFO]: > chickensmp.nick.gradient 
+    [17:42:50 INFO]: > chickensmp.sign.limit.6 
+    [17:42:50 INFO]: > displayname.Mythic 
+    [17:42:50 INFO]: > economy.glow 
+    [17:42:50 INFO]: > economy.glow.use 
+    [17:42:50 INFO]: > economy.homes.8 
+    [17:42:50 INFO]: > economy.shards.everywhere.amount.7 
+    [17:42:50 INFO]: > economy.util.enderchest 
+    [17:42:50 INFO]: > economycore.kit.supreme 
+    [17:42:50 INFO]: > economycore.tag.dragon 
+    [17:42:50 INFO]: > economycore.tag.galaxy 
+    [17:42:50 INFO]: > economycore.tag.king 
+    [17:42:50 INFO]: > economycore.tag.legend 
+    [17:42:50 INFO]: > glow 
+    [17:42:50 INFO]: > killeffects.rarity.rare 
+    [17:42:50 INFO]: > weight.4 
+[16:42:54] > lp group elite permission info
+    lp group elite permission info
+    [17:42:52 INFO]: [LP] elite's Permissions:  (page 1 of 1 - 19 entries)
+    [17:42:52 INFO]: > chickensmp.enderchest 
+    [17:42:52 INFO]: > chickensmp.events.host.monthly.2 
+    [17:42:52 INFO]: > chickensmp.nick.color 
+    [17:42:52 INFO]: > chickensmp.sign.limit.4 
+    [17:42:52 INFO]: > economy.homes.6 
+    [17:42:52 INFO]: > economy.shards.everywhere.amount.5 
+    [17:42:52 INFO]: > economy.util.anvil 
+    [17:42:52 INFO]: > economy.util.cartography 
+    [17:42:52 INFO]: > economy.util.grindstone 
+    [17:42:52 INFO]: > economy.util.loom 
+    [17:42:52 INFO]: > economy.util.smithing 
+    [17:42:52 INFO]: > economy.util.stonecutter 
+    [17:42:52 INFO]: > economy.util.workbench 
+    [17:42:52 INFO]: > economycore.kit.core 
+    [17:42:52 INFO]: > economycore.tag.fire 
+    [17:42:52 INFO]: > economycore.tag.gold 
+    [17:42:52 INFO]: > economycore.tag.ocean 
+    [17:42:52 INFO]: > killeffects.rarity.uncommon 
+    [17:42:52 INFO]: > weight.3 
+    [17:42:53 INFO]: LukiTheWall issued server command: /nick redoxxl
+[16:42:55] > lp group hero permission info
+    lp group hero permission info
+    [17:42:54 INFO]: [LP] hero (Plus)'s Permissions:  (page 1 of 1 - 12 entries)
+    [17:42:54 INFO]: > chickensmp.acplus.viewdistance.8 
+    [17:42:54 INFO]: > chickensmp.events.host.monthly.1 
+    [17:42:54 INFO]: > chickensmp.nick.use 
+    [17:42:54 INFO]: > chickensmp.sign.limit.2 
+    [17:42:54 INFO]: > displayname.Plus 
+    [17:42:54 INFO]: > economy.homes.4 
+    [17:42:54 INFO]: > economy.rtp.cooldown.0 
+    [17:42:54 INFO]: > economy.rtp.cooldown.30 
+    [17:42:54 INFO]: > economy.shards.everywhere.amount.3 
+    [17:42:54 INFO]: > economycore.kit.plus 
+    [17:42:54 INFO]: > killeffects.rarity.common 
+    [17:42:54 INFO]: > weight.2 
