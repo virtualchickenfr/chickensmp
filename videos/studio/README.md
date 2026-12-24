@@ -6,6 +6,7 @@ Films the real 1.21.11 client with shaders, frame by frame, and edits the shots 
 |---|---|
 | `videos/studio/*.py`, `*.sh`, `bots.js` | `/home/claude/studio/` |
 | `edit/*.py` | `/home/claude/vid/edit/` |
+| (from the client jar) `textures/font/ascii.png` | `/home/claude/vid/edit/ascii.png` (chat in `t4.py`) |
 | `music/*.py` | `/home/claude/vid/mus/` (uses `server-config/pack/music/lib.py`, samples VSCO 2 CE, CC0, in `/tmp/vsco/s`) |
 | `site/static/fonts/{hubot-x,mona,digits}.woff2` | `/home/claude/vid/fonts/*.ttf` (convert with fontTools: `f = TTFont(x); f.flavor = None; f.save(y)`) |
 | names in `edit/sounds.txt` | `/home/claude/vid/snd/<name>.ogg` (Mojang assets `minecraft/sounds/…`, slashes become `_`) |

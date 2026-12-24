@@ -55,3 +55,14 @@ Locker und schnell, wie bei Video 1.
 4. And two of them have five million.
 5. Find all twenty, and you get a tag you can only get this year.
 6. It's chicken S M P dot net. Three days only.
+
+## Video 5: TikTok und Shorts, mit Freunden spielen, etwa 22 Sekunden
+
+Locker und schnell, wie bei Video 1.
+
+1. You can now play Minecraft with your friends for free.
+2. Premium or cracked, on my server everyone gets in.
+3. Just set a password once.
+4. Then fight bosses together.
+5. Or fight each other.
+6. It's chicken S M P dot net. Bring your friends.
