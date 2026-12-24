@@ -6,6 +6,8 @@ import java.io.*;import java.nio.*;import java.nio.channels.FileChannel;import j
 public class Studio extends JavaPlugin implements Listener {
     MappedByteBuffer shm; long done, n; boolean was; List<String[]> script = new ArrayList<>(); final Map<String, Mannequin> act = new LinkedHashMap<>(); final Map<String, String[]> skins = new HashMap<>(); Fight fight; final Map<String, double[]> glide = new HashMap<>(); Snow snow; final Random R = new Random(7);
     public void onEnable() {
+        // It stops the server between two pictures and turns mobs and daylight off, so it only starts on the film server (skins.txt in the server folder)
+        if (!Files.exists(Path.of("skins.txt")) || !Files.isDirectory(Path.of("/dev/shm"))) { getLogger().warning("Studio is only for the local film server and stays off here."); Bukkit.getPluginManager().disablePlugin(this); return; }
         try { shm = FileChannel.open(Path.of("/dev/shm/stu.bin"), StandardOpenOption.CREATE, StandardOpenOption.READ, StandardOpenOption.WRITE).map(FileChannel.MapMode.READ_WRITE, 0, 64); for (String l : Files.readAllLines(Path.of("skins.txt"))) { String[] p = l.split(" "); skins.put(p[0], p); } } catch (IOException e) { throw new RuntimeException(e); }
         Bukkit.getPluginManager().registerEvents(this, this);
         Bukkit.getScheduler().runTask(this, () -> { for (World w : Bukkit.getWorlds()) { w.setGameRule(GameRule.DO_DAYLIGHT_CYCLE, false); w.setGameRule(GameRule.DO_WEATHER_CYCLE, false); w.setGameRule(GameRule.DO_MOB_SPAWNING, false); } });

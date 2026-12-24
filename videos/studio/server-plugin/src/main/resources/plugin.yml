@@ -1,6 +1,11 @@
 name: Studio
-version: '1'
+version: '2'
 main: studio.Studio
 api-version: '1.21'
+description: Local film studio for the ChickenSMP videos. Never for the live server.
 commands:
-  stu: {}
+  stu:
+    permission: studio.use
+permissions:
+  studio.use:
+    default: op

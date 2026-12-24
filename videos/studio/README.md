@@ -24,4 +24,4 @@ Films the real 1.21.11 client with shaders, frame by frame, and edits the shots 
 - Xvfb `:99`, Mesa llvmpipe, no graphics card needed.
 
 ## Server (`/home/claude/srv-studio`)
-Paper 1.21.11 on port 25599, offline mode. Plugins: Studio, ChickenSMPDungeons, Duels, Events, KillEffects, Winter, packetevents, Vault. World `Spawn` = copy of the live world Spawn1 (`up.sh` copies it fresh from `/home/claude/srv-aura/Spawn` at every start).
+Paper 1.21.11 on port 25599, offline mode. `skins.txt` (name, skin value, signature) must be in the server folder, otherwise the Studio plugin stays off: it stops the server between two pictures and must never run on the live server. Plugins: Studio, ChickenSMPDungeons, Duels, Events, KillEffects, Winter, packetevents, Vault. World `Spawn` = copy of the live world Spawn1 (`up.sh` copies it fresh from `/home/claude/srv-aura/Spawn` at every start).
