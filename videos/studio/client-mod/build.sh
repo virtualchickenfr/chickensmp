@@ -1,0 +1,1 @@
+cd /home/claude/mcs/mod; mkdir -p out; javac -proc:none -nowarn -d out -cp "../game/.fabric/remappedJars/minecraft-1.21.11-0.20.1/client-intermediary.jar:../x:$(cat ../cp.txt)" src/stu/*.java src/stu/mixin/*.java 2>&1 | grep -v "Picked up\|warning"; cp fabric.mod.json stu.mixins.json out/; jar cf ../game/mods/stu.jar -C out . 2>&1 | grep -v Picked; ls -la ../game/mods

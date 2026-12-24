@@ -1,0 +1,6 @@
+name: Studio
+version: '1'
+main: studio.Studio
+api-version: '1.21'
+commands:
+  stu: {}

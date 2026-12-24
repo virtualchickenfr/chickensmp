@@ -1,0 +1,3 @@
+# captions of the TikTok: (t0,t1,[[words...]...]) - times are replaced when the voice is there
+CAP=[(0.15,2.05,['I own a','Minecraft server,'],1.5),(2.05,4.75,['and for Christmas','I buried the spawn','in snow.'],1.9),(4.95,8.3,['Every rank and','every key is','30% cheaper.'],1.6),(8.5,10.75,['You can fight','bosses this big.'],1.2),(10.85,13.15,['You can finish','people like this.'],1.0),(13.3,16.7,['Or drop them into','an arena nobody','can run from.'],2.1)]
+CUT=[('T1',0,4.8,0.),('T2',4.8,8.4,0.),('T3-0fireRing',8.4,10.8,.35),('T4-train',10.8,13.2,.95),('T5-snow',13.2,16.8,.1),('T6',16.8,22.4,0.)]

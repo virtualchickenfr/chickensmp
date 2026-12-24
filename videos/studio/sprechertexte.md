@@ -1,0 +1,46 @@
+# ChickenSMP Sprechertexte
+
+So nimmst du auf:
+
+- Handy reicht. Ruhiger Raum, Mund etwa eine Handbreit vom Mikro weg.
+- Nimm jeden Satz einzeln auf, mit 1 Sekunde Pause dazwischen. Wenn du dich versprichst, sag den Satz einfach noch mal.
+- Eine Datei pro Video. Ich schneide die Pausen raus und lege die Bilder auf deine Stimme.
+
+## Video 1: TikTok und Shorts, etwa 20 Sekunden
+
+Klingt locker, wie wenn du es einem Freund erzählst.
+
+1. I own a Minecraft server, and for Christmas I buried the whole spawn in snow.
+2. Then I made every rank and every key thirty percent cheaper.
+3. You can fight bosses this big.
+4. You can finish people like this.
+5. Or you drop them into an arena nobody can run away from.
+6. It's chicken S M P dot net. The sale ends on January twelfth.
+
+## Video 2: Trailer, etwa 55 Sekunden
+
+Ruhiger und etwas tiefer sprechen, mit Pausen.
+
+1. This is ChickenSMP. A survival server with its own economy.
+2. Sell what you farm. Trade at the auction house. Or buy a share in the server itself.
+3. Its price goes up with every player who joins.
+4. Then go underground.
+5. Three dungeons. Three bosses. Thirteen relics.
+6. And every one of them has its own power.
+7. Settle it in a duel. The walls are high, and the loser drops everything.
+8. End it your way, with fifty-one kill effects.
+9. Or host an event. Team fights, Spleef, Murder Mystery, and six more.
+10. It's free, on Java and on Bedrock.
+11. And until January twelfth, every rank and every key is thirty percent off.
+12. ChickenSMP dot net. See you in game.
+
+## Video 3: TikTok und Shorts, Dungeons, etwa 25 Sekunden
+
+Wieder locker, wie bei Video 1.
+
+1. I own a Minecraft server, and I dug this under the spawn.
+2. Every gate leads to a boss.
+3. This one freezes you.
+4. This one has a laser.
+5. Beat them, and they drop weapons that throw black holes.
+6. It's chicken S M P dot net. Free to join, on Java and on Bedrock.

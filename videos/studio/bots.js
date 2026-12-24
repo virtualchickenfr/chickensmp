@@ -1,0 +1,2 @@
+// node bots.js Name1 Name2 ... : cast members that only stand there (moved by the studio plugin)
+const m=require('mineflayer');for(const n of process.argv.slice(2)){const b=m.createBot({host:'127.0.0.1',port:25599,username:n,auth:'offline',version:'1.21.11',checkTimeoutInterval:3600000});b.once('spawn',()=>{b.physicsEnabled=true;console.log(n)});b.on('error',e=>console.log(n,e.message));b.on('kicked',r=>console.log(n,JSON.stringify(r).slice(0,300)));b.on('death',()=>b.respawn&&0);}
