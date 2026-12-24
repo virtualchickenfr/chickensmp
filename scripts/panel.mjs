@@ -2,7 +2,7 @@
 // Needs env PANEL_KEY (repo secret, set by the owner) and OPS (JSON array). Writes panel-out.txt.
 //
 // ops: {"cmd":"list"} | {"cmds":["a","b"]} | {"wait":5} | {"ls":"/plugins"} | {"read":"/plugins/x/config.yml"}
-//      {"pull":{"url":"https://raw...jar","dir":"/plugins","name":"X.jar"}}
+//      {"pull":{"url":"https://raw...jar","dir":"/plugins","name":"X.jar"}}   (raw links of this repo are read from git and uploaded, so they work while it is private)
 //      {"rename":{"root":"/plugins","from":"a.jar","to":"a.jar.disabled"}}
 //      {"write":{"path":"/plugins/x/config.yml","repo":"server-config/x/config.yml"}}   (file from this repo)
 //      {"copy":{"path":"/plugins/x/config.yml","to":"config.yml.bak-2026-12-03"}}      (backup next to it)
@@ -112,7 +112,7 @@ function mergeCfg(live, next) {
   }).join('\n');
 }
 async function runCfg(o) {
-  const CFG = await (await fetch(o.url)).json();
+  const own = ours(o.url); const CFG = own ? JSON.parse(own.toString('utf8')) : await (await fetch(o.url)).json();
   const count = {};
   for (const [f, v] of Object.entries(CFG)) {
     if ((o.skip || []).includes(f)) { log('cfg skip ' + f); continue; }
@@ -137,6 +137,24 @@ async function runCfg(o) {
     if (!['ready', 'written', 'already new'].includes(st)) log(`cfg ${f}: ${st}`);
   }
   log('cfg ' + JSON.stringify(count));
+}
+
+// files of this (private) repo: raw.githubusercontent.com links don't work from outside, so the run takes them from git and uploads them itself
+const OURS = /^https:\/\/raw\.githubusercontent\.com\/virtualchickenfr\/chickensmp\/([^/]+)\/([^?]+)/;
+function ours(url) {
+  const m = OURS.exec(url); if (!m) return null;
+  git(['fetch', '-q', '--depth=1', 'origin', m[1]]);
+  return git(['show', 'FETCH_HEAD:' + decodeURIComponent(m[2])]);
+}
+async function upload(dir, name, buf) {
+  const url = JSON.parse(await api('/files/upload')).attributes.url;
+  const form = new FormData(); form.append('files', new Blob([buf]), name);
+  const r = await fetch(url + '&directory=' + enc(dir), { method: 'POST', body: form });
+  if (!r.ok) throw new Error(`upload ${name}: ${r.status}`);
+  const u = JSON.parse(await api('/files/download?file=' + enc(dir + '/' + name))).attributes.url;
+  const back = Buffer.from(await (await fetch(u)).arrayBuffer());
+  if (sha1(back) !== sha1(buf)) throw new Error(`${dir}/${name}: DIFFERENT ON THE SERVER`);
+  log(`${dir}/${name}: ${back.length} bytes, arrived unchanged`);
 }
 
 const git = (args, input) => execFileSync('git', args, { input, maxBuffer: 1 << 28, stdio: ['pipe', 'pipe', 'ignore'], env: { ...process.env, GIT_AUTHOR_NAME: 'panel-bot', GIT_AUTHOR_EMAIL: 'panel-bot@users.noreply.github.com', GIT_COMMITTER_NAME: 'panel-bot', GIT_COMMITTER_EMAIL: 'panel-bot@users.noreply.github.com' } });
@@ -304,7 +322,9 @@ try {
       if (n === t) log(`replace ${op.replace}: no match for ${op.from}`);
       else { await api('/files/write?file=' + enc(op.replace), { method: 'POST', body: n, raw: true }); log(`replace ${op.replace}: ${op.from} -> ${op.to}`); }
     } else if (op.pull) {
-      await api('/files/pull', { method: 'POST', body: JSON.stringify({ url: op.pull.url, directory: op.pull.dir, filename: op.pull.name, use_header: false, foreground: true }) });
+      const own = ours(op.pull.url);
+      if (own) await upload(op.pull.dir, op.pull.name, own);
+      else await api('/files/pull', { method: 'POST', body: JSON.stringify({ url: op.pull.url, directory: op.pull.dir, filename: op.pull.name, use_header: false, foreground: true }) });
       log(`pulled ${op.pull.url} -> ${op.pull.dir}/${op.pull.name}`);
     } else if (op.rename) {
       await api('/files/rename', { method: 'PUT', body: JSON.stringify({ root: op.rename.root, files: [{ from: op.rename.from, to: op.rename.to }] }) });
