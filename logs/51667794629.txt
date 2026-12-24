@@ -1,0 +1,183 @@
+run 51667794629 – anticheat status
+
+[21:12:08] server state: running, ram 3.4 GB, disk 64.7 GB
+[21:12:10] > list
+    [22:12:08 INFO]: Medium10 issued server command: /fly
+    list
+    [22:12:09 INFO]: There are 7 of a max of 500 players online: Gurkibroky17, Leogaus123, 2acceike, _EMK4_, Fuzed_d, Medium10, X_Nyxar_X
+[21:12:10] ls /plugins/CheatGuard
+             306  2026-12-24T22:00  sounds.yml
+             679  2026-12-24T22:00  punishments.yml
+            4139  2026-12-24T22:00  messages.yml
+            3578  2026-12-24T16:43  config.yml
+            9392  2026-12-24T22:00  checks.yml
+    d       4096  2026-12-24T22:00  data
+    d       4096  2026-12-24T22:00  gui
+[21:12:11] found /plugins/CheatGuard/punishments.yml:1  # Named punishments. checks.yml says which check uses which one, and at which level.
+[21:12:11] found /plugins/CheatGuard/punishments.yml:8  # There is no ban on purpose. To add one, use the command of your punishment plugin, for example
+[21:12:11] found /plugins/CheatGuard/punishments.yml:12  # and then set `punishment: ban` for a check.
+[21:12:11] found /plugins/CheatGuard/punishments.yml:14  punishments:
+[21:12:11] found /plugins/CheatGuard/messages.yml:3  # ── Alerts ─────────────────────────────────────────────────────────────────
+[21:12:11] found /plugins/CheatGuard/messages.yml:21  alerts-enabled: "&#00A4FC&lCHEATGUARD &r&7» &fAlerts &#00FC00enabled&f."
+[21:12:11] found /plugins/CheatGuard/messages.yml:22  alerts-disabled: "&#00A4FC&lCHEATGUARD &r&7» &fAlerts &#FC0000disabled&f."
+[21:12:11] found /plugins/CheatGuard/messages.yml:23  verbose-enabled: "&#00A4FC&lCHEATGUARD &r&7» &fVerbose alerts &#00FC00enabled&f."
+[21:12:11] found /plugins/CheatGuard/messages.yml:24  verbose-disabled: "&#00A4FC&lCHEATGUARD &r&7» &fVerbose alerts &#FC0000disabled&f."
+[21:12:11] found /plugins/CheatGuard/messages.yml:38  history-line-punished: "&#FC0000⚠ &7%time% ago &f%check% &#FCE300x%vl% &7%detail% &#FC0000punished"
+[21:12:11] found /plugins/CheatGuard/messages.yml:39  history-empty: "&cNo alerts for %player%."
+[21:12:11] found /plugins/CheatGuard/messages.yml:48  help-alerts: "&#00A4FC▶ &f/cheatguard alerts &7switches your alerts"
+[21:12:11] found /plugins/CheatGuard/messages.yml:51  help-history: "&#00A4FC▶ &f/cheatguard history <player> [page] &7shows earlier alerts"
+[21:12:12] found /plugins/CheatGuard/config.yml:5  # checks.yml        Every check: on or off, Bedrock, strictness, punishment
+[21:12:12] found /plugins/CheatGuard/config.yml:6  # punishments.yml   What happens when a check reaches its punish-vl
+[21:12:12] found /plugins/CheatGuard/config.yml:18  # cheatguard.alerts              Alerts, /cheatguard alerts          Default: nobody
+[21:12:12] found /plugins/CheatGuard/config.yml:19  # cheatguard.alerts.verbose      Also reports below alert-vl         Default: nobody
+[21:12:12] found /plugins/CheatGuard/config.yml:26  # cheatguard.bypass.punish       Reported, but never punished        Default: nobody
+[21:12:12] found /plugins/CheatGuard/config.yml:33  # Emergency switch. When false, no check runs, nobody is set back or punished.
+[21:12:12] found /plugins/CheatGuard/config.yml:36  # Only watch: alerts and history work, but nobody is set back, blocked or punished.
+[21:12:12] found /plugins/CheatGuard/config.yml:37  # Use this for the first days, look at the alerts, then set it to false.
+[21:12:12] found /plugins/CheatGuard/config.yml:38  observe-only: true
+[21:12:12] found /plugins/CheatGuard/config.yml:40  alerts:
+[21:12:12] found /plugins/CheatGuard/config.yml:41  # Give alerts to everybody with cheatguard.alerts as soon as they join.
+[21:12:12] found /plugins/CheatGuard/config.yml:43  # Also write alerts to the console.
+[21:12:12] found /plugins/CheatGuard/config.yml:45  # Shortest time between two alerts for the same player and check. The level still counts up.
+[21:12:12] found /plugins/CheatGuard/config.yml:55  # Alerts older than this are deleted on the next start.
+[21:12:12] found /plugins/CheatGuard/config.yml:62  # its own punishments. CheatGuard adds the mods to alerts, history and the menu.
+[21:12:12] found /plugins/CheatGuard/config.yml:71  # Sends alerts to a Discord channel. Needs a webhook of your own server.
+[21:12:12] found /plugins/CheatGuard/config.yml:72  enabled: false
+[21:12:12] found /plugins/CheatGuard/config.yml:75  # Only alerts from this level on. Punishments are always sent.
+[21:12:12] found /plugins/CheatGuard/checks.yml:10  # alert-vl     Level at which staff is told. cheatguard.alerts.verbose shows everything.
+[21:12:12] found /plugins/CheatGuard/checks.yml:11  # punish-vl    Level at which the punishment runs. 0 = never.
+[21:12:12] found /plugins/CheatGuard/checks.yml:12  # punishment   Name from punishments.yml.
+[21:12:12] found /plugins/CheatGuard/checks.yml:14  # Checks with punish-vl 0 look at habits, not at rules of the game. A very good or very
+[21:12:12] found /plugins/CheatGuard/checks.yml:29  punish-vl: 25.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:30  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:39  punish-vl: 20.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:40  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:48  punish-vl: 30.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:49  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:57  punish-vl: 25.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:58  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:66  punish-vl: 25.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:67  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:75  punish-vl: 25.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:76  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:83  punish-vl: 15.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:84  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:93  punish-vl: 25.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:94  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:102  punish-vl: 15.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:103  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:114  punish-vl: 0.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:115  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:122  punish-vl: 12.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:123  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:134  punish-vl: 12.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:135  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:143  punish-vl: 12.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:144  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:152  punish-vl: 12.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:153  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:164  punish-vl: 0.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:165  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:176  punish-vl: 8.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:177  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:185  punish-vl: 12.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:186  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:194  punish-vl: 12.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:195  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:203  punish-vl: 0.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:204  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:215  punish-vl: 0.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:216  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:225  punish-vl: 0.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:226  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:233  punish-vl: 0.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:234  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:244  punish-vl: 15.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:245  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:253  punish-vl: 15.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:254  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:263  punish-vl: 15.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:264  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:273  punish-vl: 15.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:274  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:284  punish-vl: 15.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:285  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:294  punish-vl: 0.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:295  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:303  punish-vl: 5.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:304  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:311  punish-vl: 5.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:312  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:320  punish-vl: 10.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:321  punishment: kick
+[21:12:12] found /plugins/CheatGuard/checks.yml:325  # Detections of the ModDetector plugin. It punishes on its own, so punish-vl is 0 here.
+[21:12:12] found /plugins/CheatGuard/checks.yml:329  punish-vl: 0.0
+[21:12:12] found /plugins/CheatGuard/checks.yml:330  punishment: kick
+[21:12:13] found /plugins/CheatGuard/gui/player.yml:28  # Placeholders: %player%, %alerts%, %last%
+[21:12:13] found /plugins/CheatGuard/gui/player.yml:34  - "&7Earlier Alerts"
+[21:12:13] found /plugins/CheatGuard/gui/player.yml:37  - "&fAlerts: &#FCE300%alerts%"
+[21:12:13] found /plugins/CheatGuard/gui/player.yml:42  # Placeholders: %player%, %vl%, %top%, %ping%, %version%, %platform%, %mods%, %alerts%, %last%
+[21:12:13] found /plugins/CheatGuard/gui/mainmenu.yml:9  # Text for %status% of the alerts button.
+[21:12:13] found /plugins/CheatGuard/gui/mainmenu.yml:44  alerts:
+[21:12:13] found /plugins/CheatGuard/gui/mainmenu.yml:47  TITLE: "&#FCE300&lALERTS"
+[21:12:13] found /plugins/CheatGuard/gui/mainmenu.yml:49  - "&7Your Alerts"
+[21:12:13] found /plugins/CheatGuard/gui/checks.yml:48  # Placeholders: %check%, %category%, %description%, %bedrock%, %punishment%, %flagged%
+[21:12:13] found /plugins/CheatGuard/gui/checks.yml:58  - "&fPunishment: &#FCE300%punishment%"
+[21:12:13] found /plugins/CheatGuard/gui/checks.yml:63  # Placeholders: %check%, %category%, %description%, %bedrock%, %punishment%, %flagged%
+[21:12:13] find done: 9 files read, 111 lines
+[21:12:15] > sus
+    sus
+    [22:12:14 INFO]: SUS » Most flagged players:
+    [22:12:14 INFO]: 1. _EMK4_ - 3592.5 pts | Simulation (A) x752, BadPackets (J) x526 ● [x]
+    [22:12:14 INFO]: 2. __nvm_ - 1493 pts | Hitboxes (A) x500, InvalidInteractCursor (A) x492 [x]
+    [22:12:14 INFO]: 3. Medium10 - 1314 pts | Simulation (A) x1356, FastBreak (A) x210 ● [x]
+    [22:12:14 INFO]: 4. IchBinVerity - 1173.5 pts | Simulation (A) x488, Hitboxes (A) x108 [x]
+    [22:12:14 INFO]: 5. kyngzx2 - 1146 pts | Simulation (A) x866, AntiKB (A) x249 [x]
+    [22:12:14 INFO]: 6. Z4QO - 1018.5 pts | Simulation (A) x431, Post (A) x428 [x]
+    [22:12:14 INFO]: 7. Gurkibroky17 - 951.5 pts | Post (A) x411, Simulation (A) x238 ● [x]
+    [22:12:14 INFO]: 8. BanPending - 910.5 pts | Simulation (A) x1320, AirLiquidBreak (A) x115 [x]
+    [22:12:14 INFO]: 9. Linus3103 - 837 pts | Simulation (A) x315, FastBreak (A) x116 [x]
+    [22:12:14 INFO]: 10. 3s2s - 668.5 pts | Simulation (A) x278, Phase (A) x221 [x]
+[21:12:16] log /logs/latest.log (6292 chars, grep CHEATGUARD|CheatGuard|\[Grim|GrimAC|failed|kicked|Kicked)
+-----8<-----
+ - AntiFlood (1.0.0), AttributeSwapFixer (1.0), Auction (1.0.22), AuraOwner (1.0.0), AxiomPaper (6.0.1+1.21.11), CheatGuard (1.2.2), ChickenQuests (1.0.0), ChickenSMPAC (2.1.2), ChickenSMPAC-plus (1.10.0), ChickenSMPAdmin (1.0.0), ChickenSMPAntiLag (1.0.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPAutoFish (1.0.0), ChickenSMPBoards (1.25.2), ChickenSMPBorderFix (1.1.0), ChickenSMPBoss (1.0.3), ChickenSMPChat (1.0.0), ChickenSMPChickenRun (1.0.0), ChickenSMPCodes (1.0.0), ChickenSMPDaily (1.2.0), ChickenSMPDuels (1.0.0), ChickenSMPDungeons (1.10.0), ChickenSMPEnderchest (1.0.0), ChickenSMPEvents (1.16.0), ChickenSMPExtras (1.8.0), ChickenSMPFarms (1.1.0), ChickenSMPGifts (1.1.1), ChickenSMPGuiClean (1.2.0), ChickenSMPInput (1.0.0), ChickenSMPJoinAlert (1.0.0), ChickenSMPKeyAll (1.2.2), ChickenSMPKillEffects (5.0.0), ChickenSMPLagGuard (1.0.0), ChickenSMPLogo (1.0.1), ChickenSMPMiniGames (1.0.0), ChickenSMPMoneyBat (1.0.1), ChickenSMPNick (1.2.3), ChickenSMPNpcFX (1.4.0), ChickenSMPPackHost (1.3.0), ChickenSMPPayHistory (1.0.0), ChickenSMPReferral (1.0.0), ChickenSMPRestart (1.0.0), ChickenSMPShield (1.1.0), ChickenSMPSign (1.3.0), ChickenSMPSpawn (1.0.0), ChickenSMPStocks (4.0.0), ChickenSMPTotemPop (1.0.0), ChickenSMPTpAll (1.0.0), ChickenSMPWebAdmin (1.0.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.0.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.1), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LowestPrefix (1.1.0), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), RtpLock (1.0.1), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
+[22:01:02] [Server thread/INFO]: [GrimAC] Loading server plugin GrimAC v2.3.75-509db82
+[22:01:02] [Server thread/INFO]: [GrimAC] Loading PacketEvents...
+[22:01:03] [Server thread/INFO]: [packetevents] Loaded packetevents v2.15.2+fd38b82-SNAPSHOT for GrimAC
+[22:01:04] [Server thread/INFO]: [CheatGuard] Loading server plugin CheatGuard v1.2.2
+[22:01:08] [Server thread/INFO]: [GrimAC] Enabling GrimAC v2.3.75-509db82
+[22:01:08] [Server thread/INFO]: [GrimAC] Registering packets...
+[22:01:08] [Server thread/INFO]: [GrimAC] Registering tick schedulers...
+[22:01:09] [Server thread/INFO]: [grim-datastore] [grim-datastore] SQLite engine 3.49.1 — using modern dialect
+[22:01:09] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_players (players): 0 migration(s)
+[22:01:09] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_sessions (sessions): 0 migration(s)
+[22:01:09] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_violations (violations): 0 migration(s)
+[22:01:09] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_checks (checks): 0 migration(s)
+[22:01:09] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:verbose_schemas (verbose_schemas): 0 migration(s)
+[22:01:09] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_settings (settings): 0 migration(s)
+[22:01:09] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:server_startups (server_startups): 0 migration(s)
+[22:01:09] [Server thread/INFO]: [grim-datastore] [grim-datastore] storage initialized: 1 backend(s), 7 route(s) installed
+[22:01:09] [Server thread/INFO]: [grim-datastore] [grim-datastore] storage startup claimed: serverName='ChangeMe' instanceId=4f97ca9d-aa88-4b13-9f49-4c6279aa9d00 startupId=6102a841-dd07-4914-a1c8-6415e5857f3f fence=fc1e0446-7885-4391-b22f-6eaa7d7b22f7.
+[22:01:09] [Server thread/INFO]: [grim-datastore] [grim-datastore] History retention is configured but disabled; set database.retention.enabled: true to delete sessions older than 90 days and violations older than 365 days
+[22:01:09] [Server thread/WARN]: [GrimAC] GrimAC has detected that you have installed ViaBackwards on a 1.21.2+ server.
+[22:01:09] [Server thread/WARN]: [GrimAC] This setup is currently unsupported and you will experience issues with older clients using vehicles.
+[22:01:09] [Server thread/INFO]: [GrimAC] LuckPerms detected
+[22:01:11] [Server thread/INFO]: [ChickenSMPAC-plus] Hooked into GrimAC 2.3.75-509db82 - recording flags.
+[22:01:13] [Server thread/INFO]: [CheatGuard] Enabling CheatGuard v1.2.2
+[22:01:13] [Server thread/INFO]: [CheatGuard] Bedrock players are recognised by: GeyserApiBase + FloodgateApi
+[22:01:13] [Server thread/INFO]: [CheatGuard] ModDetector is not used.
+[22:01:13] [Server thread/INFO]: [CheatGuard] observe-only is on: nobody is set back or punished.
+[22:01:21] [Craft Scheduler Thread - 0 - GrimAC/INFO]: New GrimAC version found! Version 2.3.75-e3201a0 is available to be downloaded here: https://modrinth.com/plugin/grimac
+[22:04:53] [Server thread/INFO]:  - AntiFlood, AttributeSwapFixer, Auction, AuraOwner, AxiomPaper, CheatGuard, ChickenQuests, ChickenSMPAC, ChickenSMPAC-plus, ChickenSMPAdmin
+[22:04:53] [Server thread/INFO]:  Geyser-Spigot, GrimAC, LowestPrefix, LuckPerms, Maintenance, mongodb-driver, Multiverse-Core, Multiverse-Inventories, Multiverse-Portals, Order
+[22:06:22] [MCXboxBroadcast Thread-1/WARN]: [Geyser-Spigot] [mcxboxbroadcast] [Auth] Failed to get/refresh auth token
+[22:07:48] [Server thread/INFO]: CHEATGUARD » Version 1.2.2
+[22:07:48] [Server thread/INFO]: ▶ /cheatguard opens the menu
+[22:07:48] [Server thread/INFO]: ▶ /cheatguard alerts switches your alerts
+[22:07:48] [Server thread/INFO]: ▶ /cheatguard verbose shows every report
+[22:07:48] [Server thread/INFO]: ▶ /cheatguard check <player> shows current violations
+[22:07:48] [Server thread/INFO]: ▶ /cheatguard history <player> [page] shows earlier alerts
+[22:07:48] [Server thread/INFO]: ▶ /cheatguard reset <player> clears the violations
+[22:07:48] [Server thread/INFO]: ▶ /cheatguard mod <player> <mods> reports detected mods
+[22:07:48] [Server thread/INFO]: ▶ /cheatguard reload reloads the configs
+-----8<-----
