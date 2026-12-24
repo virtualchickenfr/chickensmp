@@ -1,37 +1,58 @@
-run 51666743961 – bedrock port check
+run 51667158179 – check after the owner restart
 
-[21:04:49] server state: running, ram 3.3 GB, disk 64.7 GB
-[21:04:51] > geyser version
+[21:07:43] server state: running, ram 3.4 GB, disk 64.7 GB
+[21:07:45] > tps
+    tps
+    [22:07:43 INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 20.0
+    [22:07:44 INFO]: Fuzed_d issued server command: /ecsee 2acceike
+[21:07:47] > geyser version
     geyser version
-    [22:04:50 INFO]: This server is running Geyser version 2.12.2-b1333 (git-master-52e8a8a) (Java: 26.3, Bedrock: 26.40 - 26.70)
-    [22:04:50 INFO]: Checking version, please wait...
-    [22:04:50 INFO]: You are 19 versions behind; download the latest build from https://geysermc.org/download
-[21:04:53] > chickenfarms
+    [22:07:45 INFO]: This server is running Geyser version 2.12.2-b1333 (git-master-52e8a8a) (Java: 26.3, Bedrock: 26.40 - 26.70)
+    [22:07:45 INFO]: Checking version, please wait...
+    [22:07:45 INFO]: You are 19 versions behind; download the latest build from https://geysermc.org/download
+[21:07:48] > chickenfarms
     chickenfarms
-    [22:04:51 INFO]: FARMS » Plants grow 20x faster.
-    [22:04:51 INFO]:   world: 28618 plants
-    [22:04:51 INFO]:   world_nether: 971 plants
-    [22:04:51 INFO]:   Spawn1: 5 plants
-    [22:04:51 INFO]:   Extra growth ticks: 293/s, 63797 since start
-    [22:04:51 INFO]:   Hoppers: 12 fast hoppers, 0 in item sorters, 34 stack moves in the last second
-[21:04:55] > plugins
-    plugins
-    [22:04:53 INFO]: ℹ Server Plugins (87):
-    [22:04:53 INFO]: Paper Plugins (3):
-    [22:04:53 INFO]:  - AdvancedServerList, FancyHolograms, FancyNpcs
-    [22:04:53 INFO]: Bukkit Plugins (84):
-    [22:04:53 INFO]:  - AntiFlood, AttributeSwapFixer, Auction, AuraOwner, AxiomPaper, CheatGuard, ChickenQuests, ChickenSMPAC, ChickenSMPAC-plus, ChickenSMPAdmin
-    [22:04:53 INFO]:  ChickenSMPAntiLag, ChickenSMPAntiXray, ChickenSMPApp, ChickenSMPAuth, ChickenSMPAutoFish, ChickenSMPBoards, ChickenSMPBorderFix, ChickenSMPBoss, ChickenSMPChat, ChickenSMPChickenRun
-    [22:04:53 INFO]:  ChickenSMPCodes, ChickenSMPDaily, ChickenSMPDuels, ChickenSMPDungeons, ChickenSMPEnderchest, ChickenSMPEvents, ChickenSMPExtras, ChickenSMPFarms, ChickenSMPGifts, ChickenSMPGuiClean
-    [22:04:53 INFO]:  ChickenSMPInput, ChickenSMPJoinAlert, ChickenSMPKeyAll, ChickenSMPKillEffects, ChickenSMPLagGuard, ChickenSMPLogo, ChickenSMPMiniGames, ChickenSMPMoneyBat, ChickenSMPNick, ChickenSMPNpcFX
-    [22:04:53 INFO]:  ChickenSMPPackHost, ChickenSMPPayHistory, ChickenSMPReferral, ChickenSMPRestart, ChickenSMPShield, ChickenSMPSign, ChickenSMPSpawn, ChickenSMPStocks, ChickenSMPTotemPop, ChickenSMPTpAll
-    [22:04:53 INFO]:  ChickenSMPWebAdmin, ChickenSMPWinter, ChickenSMPWorldLoader, Chunky, CoinFlip, CookieClicker, Crates, EconomyCore, FakeMaxPlayers, floodgate
-    [22:04:53 INFO]:  Geyser-Spigot, GrimAC, LowestPrefix, LuckPerms, Maintenance, mongodb-driver, Multiverse-Core, Multiverse-Inventories, Multiverse-Portals, Order
-    [22:04:53 INFO]:  packetevents, PlaceholderAPI, RayGuard, RtpLock, SimpleScore, TAB, Tidal, Vault, ViaBackwards, ViaRewind
-    [22:04:53 INFO]:  ViaVersion, voicechat, WorldEdit, WorldGuard
-[21:04:55] found /plugins/Geyser-Spigot/config.yml:22  port: 4177
-[21:04:55] found /plugins/Geyser-Spigot/config.yml:27  webrtc-port: 0
-[21:04:55] found /plugins/Geyser-Spigot/config.yml:32  transport: nethernet
-[21:04:55] found /plugins/Geyser-Spigot/config.yml:37  clone-remote-port: false
-[21:04:55] found /plugins/Geyser-Spigot/config.yml:269  broadcast-port: 0
-[21:04:55] find done: 1 files read, 5 lines
+    [22:07:47 INFO]: FARMS » Plants grow 20x faster.
+    [22:07:47 INFO]:   world: 28618 plants
+    [22:07:47 INFO]:   world_nether: 971 plants
+    [22:07:47 INFO]:   Spawn1: 5 plants
+    [22:07:47 INFO]:   Extra growth ticks: 323/s, 122324 since start
+    [22:07:47 INFO]:   Hoppers: 26 fast hoppers, 0 in item sorters, 38 stack moves in the last second
+[21:07:50] > cheatguard
+    cheatguard
+    [22:07:48 INFO]: CHEATGUARD » Version 1.2.2
+    [22:07:48 INFO]: ▶ /cheatguard opens the menu
+    [22:07:48 INFO]: ▶ /cheatguard alerts switches your alerts
+    [22:07:48 INFO]: ▶ /cheatguard verbose shows every report
+    [22:07:48 INFO]: ▶ /cheatguard check <player> shows current violations
+    [22:07:48 INFO]: ▶ /cheatguard history <player> [page] shows earlier alerts
+    [22:07:48 INFO]: ▶ /cheatguard reset <player> clears the violations
+    [22:07:48 INFO]: ▶ /cheatguard mod <player> <mods> reports detected mods
+    [22:07:48 INFO]: ▶ /cheatguard reload reloads the configs
+    [22:07:49 INFO]: Medium10 issued server command: /gm spectator
+[21:07:52] > maintenance
+    maintenance
+    [22:07:50 INFO]: 
+    [22:07:50 INFO]: ========[ MaintenancePaper | 1/3 ]========
+    [22:07:50 INFO]: /maintenance help [page] (Shows this beautiful help window)
+    [22:07:50 INFO]: /maintenance reload (Reloads the config file, whitelist file and the server-icon)
+    [22:07:50 INFO]: /maintenance <on/off> [mode] (Enables/disables maintenance mode with an optional display mode when enabling)
+    [22:07:50 INFO]: /maintenance status (Shows the current maintenance status and any running timers)
+    [22:07:50 INFO]: /maintenance starttimer <enable in> (After the given time, e.g. 1h5m, maintenance mode will be enabled)
+    [22:07:50 INFO]: /maintenance endtimer <disable in> (After the given time, e.g. 1h5m, maintenance mode will be disabled)
+    [22:07:50 INFO]: /maintenance scheduletimer <enable in> <maintenance duration> (After the given time, e.g. 1h5m, maintenance mode will be enabled)
+    [22:07:50 INFO]: /maintenance aborttimer (If running, the current timer will be aborted)
+    [22:07:50 INFO]: Use /maintenance help 2 to get to the next help window.
+    [22:07:50 INFO]: ========[ MaintenancePaper | 1/3 ]========
+    [22:07:50 INFO]: 
+[21:07:53] log /logs/latest.log (645 chars, grep Done \(|ERROR\]|Could not load|Error occurred while enabling|Started Geyser|Hoppers)
+-----8<-----
+[22:01:14] [Server thread/ERROR]: [org.bukkit.configuration.serialization.ConfigurationSerialization] Could not call method 'public static org.bukkit.Location org.bukkit.Location.deserialize(java.util.Map)' of class org.bukkit.Location for deserialization
+[22:01:19] [Server thread/INFO]: [Geyser-Spigot] Done (3.799s)! Run /geyser help for help!
+[22:01:20] [Server thread/INFO]: Done (30.336s)! For help, type "help"
+[22:04:51] [Server thread/INFO]:   Hoppers: 12 fast hoppers, 0 in item sorters, 34 stack moves in the last second
+[22:07:47] [Server thread/INFO]:   Hoppers: 26 fast hoppers, 0 in item sorters, 38 stack moves in the last second
+-----8<-----
+[21:07:54] found /spigot.yml:125  hopper-transfer: 8
+[21:07:54] found /spigot.yml:127  hopper-amount: 1
+[21:07:55] find done: 6 files read, 2 lines
