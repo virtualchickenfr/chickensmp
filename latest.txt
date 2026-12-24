@@ -1,82 +1,47 @@
-run 51667985666 – anticheat details
+run 51685389762 – check after the daily restart
 
-[21:13:28] server state: running, ram 3.4 GB, disk 64.7 GB
-[21:13:28] ls /plugins/CheatGuard/data
-[21:13:30] > sus _EMK4_
-    sus _EMK4_
-    [22:13:28 INFO]: SUS » _EMK4_ SUSPICIOUS ● online
-    [22:13:28 INFO]: Score: 3592.5 / 40 (3845 flags, never expires)
-    [22:13:28 INFO]: Sus alerts: 14x, first flag 20.12.2026 11:16, last 24.12.2026 22:05
-    [22:13:28 INFO]: Top checks: Simulation (A) x752, BadPackets (J) x526, RotationPlace (A) x482, AimDuplicateLook (A) x463, TickTimer (A) x460
-    [22:13:28 INFO]: Last flags:
-    [22:13:28 INFO]:  - Post (A) VL 1, 8m ago held item change v1.21.11
-    [22:13:28 INFO]:  - Post (A) VL 0, 8m ago held item change v1.21.11
-    [22:13:28 INFO]:  - Simulation (A) VL 0, 8m ago .002284
-    [22:13:28 INFO]:  - AntiExplosion (A) VL 0, 8m ago o: .002284
-    [22:13:28 INFO]:  - TickTimer (A) VL 1, 8m ago type=end, packets=2
-    [22:13:28 INFO]: [TP] [Watch] [History] [Punish] [Delete]
-[21:13:32] > sus __nvm_
-    sus __nvm_
-    [22:13:30 INFO]: SUS » __nvm_ SUSPICIOUS offline
-    [22:13:30 INFO]: Score: 1493 / 40 (994 flags, never expires)
-    [22:13:30 INFO]: Sus alerts: 3x, first flag 20.12.2026 13:08, last 20.12.2026 14:03
-    [22:13:30 INFO]: Top checks: Hitboxes (A) x500, InvalidInteractCursor (A) x492, Timer (A) x1, GroundSpoof (A) x1
-    [22:13:30 INFO]: Last flags:
-    [22:13:30 INFO]:  - Hitboxes (A) VL 227, 104h ago type=player
-    [22:13:30 INFO]:  - InvalidInteractCursor (A) VL 227, 104h ago 0.69008/1.62000/-0.38307
-    [22:13:30 INFO]:  - Hitboxes (A) VL 226, 104h ago type=player
-    [22:13:30 INFO]:  - InvalidInteractCursor (A) VL 226, 104h ago 0.69008/1.62000/-0.38307
-    [22:13:30 INFO]:  - Hitboxes (A) VL 225, 104h ago type=player
-    [22:13:30 INFO]: [History] [Punish] [Delete]
-[21:13:33] > sus Medium10
-    sus Medium10
-    [22:13:32 INFO]: SUS » Medium10 SUSPICIOUS ● online
-    [22:13:32 INFO]: Score: 1314 / 40 (1900 flags, never expires)
-    [22:13:32 INFO]: Sus alerts: 21x, first flag 19.12.2026 18:24, last 24.12.2026 22:08
-    [22:13:32 INFO]: Top checks: Simulation (A) x1356, FastBreak (A) x210, Phase (A) x132, GroundSpoof (A) x88, NoSlow (A) x50
-    [22:13:32 INFO]: Last flags:
-    [22:13:32 INFO]:  - Phase (A) VL 1, 5m ago 
-    [22:13:32 INFO]:  - Phase (A) VL 0, 5m ago 
-    [22:13:32 INFO]:  - GroundSpoof (A) VL 10, 7m ago claimed true
-    [22:13:32 INFO]:  - GroundSpoof (A) VL 9, 7m ago claimed true
-    [22:13:32 INFO]:  - GroundSpoof (A) VL 8, 7m ago claimed true
-    [22:13:32 INFO]: [TP] [Watch] [History] [Punish] [Delete]
-[21:13:35] > sus kyngzx2
-    sus kyngzx2
-    [22:13:33 INFO]: SUS » kyngzx2 SUSPICIOUS offline
-    [22:13:33 INFO]: Score: 1146 / 40 (1389 flags, never expires)
-    [22:13:33 INFO]: Sus alerts: 1x, first flag 24.12.2026 16:19, last 24.12.2026 21:57
-    [22:13:33 INFO]: Top checks: Simulation (A) x866, AntiKB (A) x249, GroundSpoof (A) x135, Post (A) x113, FastBreak (A) x9
-    [22:13:33 INFO]: Last flags:
-    [22:13:33 INFO]:  - Simulation (A) VL 20, 16m ago .001714
-    [22:13:33 INFO]:  - WrongBreak (A) VL 7, 22m ago action=FINISHED_DIGGING, last=-2630, 65, -4757, pos=-2630, 6...
-    [22:13:33 INFO]:  - WrongBreak (A) VL 6, 22m ago action=FINISHED_DIGGING, last=-2630, 65, -4757, pos=-2630, 6...
-    [22:13:33 INFO]:  - FastBreak (A) VL 8, 22m ago delay=197ms, type=iron_ore
-    [22:13:33 INFO]:  - Simulation (A) VL 19, 22m ago .127385
-    [22:13:33 INFO]: [History] [Punish] [Delete]
-[21:13:37] > cheatguard check _EMK4_
-    cheatguard check _EMK4_
-    [22:13:35 INFO]: CHEATGUARD » _EMK4_ (Java 1.21.11, 18ms, mods: none)
-    [22:13:35 INFO]: ✔ No violations.
-[21:13:38] > cheatguard history _EMK4_
-    cheatguard history _EMK4_
-    [22:13:37 INFO]: No alerts for _EMK4_.
-[21:13:40] > cheatguard check Medium10
-    cheatguard check Medium10
-    [22:13:38 INFO]: CHEATGUARD » Medium10 (Java 1.21.11, 17ms, mods: none)
-    [22:13:38 INFO]: ✔ No violations.
-[21:13:41] > cheatguard history Medium10
-    cheatguard history Medium10
-    [22:13:40 INFO]: No alerts for Medium10.
-[21:13:43] > cheatguard history Gurkibroky17
-    cheatguard history Gurkibroky17
-    [22:13:42 INFO]: No alerts for Gurkibroky17.
-[21:13:45] > cheatguard history 2acceike
-    cheatguard history 2acceike
-    [22:13:43 INFO]: No alerts for 2acceike.
-[21:13:46] > cheatguard history X_Nyxar_X
-    cheatguard history X_Nyxar_X
-    [22:13:45 INFO]: No alerts for X_Nyxar_X.
-[21:13:48] > cheatguard history Leogaus123
-    cheatguard history Leogaus123
-    [22:13:47 INFO]: No alerts for Leogaus123.
+[23:20:59] server state: running, ram 3.0 GB, disk 64.7 GB
+[23:21:01] > list
+    list
+    [00:21:00 INFO]: There are 3 of a max of 500 players online: Leogaus123, CarbonCPVP, Medium10
+    [00:21:00 INFO]: CarbonCPVP issued server command: /bossbar
+[23:21:03] > tps
+    [00:21:01 INFO]: ANTILAG » Removed 114 entities above the limit at world 6408, 3720 [TP]
+    [00:21:01 INFO]: CarbonCPVP issued server command: /bossbar
+    tps
+    [00:21:01 INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 20.0
+    [00:21:02 INFO]: CarbonCPVP issued server command: /bossbar
+[23:21:04] > chickenfarms
+    chickenfarms
+    [00:21:03 INFO]: FARMS » Plants grow 20x faster.
+    [00:21:03 INFO]:   world: 29472 plants
+    [00:21:03 INFO]:   world_nether: 977 plants
+    [00:21:03 INFO]:   Spawn1: 5 plants
+    [00:21:03 INFO]:   Extra growth ticks: 63/s, 39676 since start
+    [00:21:03 INFO]:   Hoppers: 15 fast hoppers, 0 in item sorters, 14 stack moves in the last second
+[23:21:06] > plugins
+    plugins
+    [00:21:05 INFO]: ℹ Server Plugins (87):
+    [00:21:05 INFO]: Paper Plugins (3):
+    [00:21:05 INFO]:  - AdvancedServerList, FancyHolograms, FancyNpcs
+    [00:21:05 INFO]: Bukkit Plugins (84):
+    [00:21:05 INFO]:  - AntiFlood, AttributeSwapFixer, Auction, AuraOwner, AxiomPaper, CheatGuard, ChickenQuests, ChickenSMPAC, ChickenSMPAC-plus, ChickenSMPAdmin
+    [00:21:05 INFO]:  ChickenSMPAntiLag, ChickenSMPAntiXray, ChickenSMPApp, ChickenSMPAuth, ChickenSMPAutoFish, ChickenSMPBoards, ChickenSMPBorderFix, ChickenSMPBoss, ChickenSMPChat, ChickenSMPChickenRun
+    [00:21:05 INFO]:  ChickenSMPCodes, ChickenSMPDaily, ChickenSMPDuels, ChickenSMPDungeons, ChickenSMPEnderchest, ChickenSMPEvents, ChickenSMPExtras, ChickenSMPFarms, ChickenSMPGifts, ChickenSMPGuiClean
+    [00:21:05 INFO]:  ChickenSMPInput, ChickenSMPJoinAlert, ChickenSMPKeyAll, ChickenSMPKillEffects, ChickenSMPLagGuard, ChickenSMPLogo, ChickenSMPMiniGames, ChickenSMPMoneyBat, ChickenSMPNick, ChickenSMPNpcFX
+    [00:21:05 INFO]:  ChickenSMPPackHost, ChickenSMPPayHistory, ChickenSMPReferral, ChickenSMPRestart, ChickenSMPShield, ChickenSMPSign, ChickenSMPSpawn, ChickenSMPStocks, ChickenSMPTotemPop, ChickenSMPTpAll
+    [00:21:05 INFO]:  ChickenSMPWebAdmin, ChickenSMPWinter, ChickenSMPWorldLoader, Chunky, CoinFlip, CookieClicker, Crates, EconomyCore, FakeMaxPlayers, floodgate
+    [00:21:05 INFO]:  Geyser-Spigot, GrimAC, LowestPrefix, LuckPerms, Maintenance, mongodb-driver, Multiverse-Core, Multiverse-Inventories, Multiverse-Portals, Order
+    [00:21:05 INFO]:  packetevents, PlaceholderAPI, RayGuard, RtpLock, SimpleScore, TAB, Tidal, Vault, ViaBackwards, ViaRewind
+    [00:21:05 INFO]:  ViaVersion, voicechat, WorldEdit, WorldGuard
+[23:21:07] found /spigot.yml:125  hopper-transfer: 8
+[23:21:07] found /spigot.yml:127  hopper-amount: 1
+[23:21:08] find done: 6 files read, 2 lines
+[23:21:09] log /logs/latest.log (565 chars, grep Done \(|ERROR\]|Could not load|Error occurred|observe-only|unknown world)
+-----8<-----
+[00:10:32] [Server thread/INFO]: [CheatGuard] observe-only is on: nobody is set back or punished.
+[00:10:33] [Server thread/ERROR]: [org.bukkit.configuration.serialization.ConfigurationSerialization] Could not call method 'public static org.bukkit.Location org.bukkit.Location.deserialize(java.util.Map)' of class org.bukkit.Location for deserialization
+java.lang.IllegalArgumentException: unknown world
+[00:10:38] [Server thread/INFO]: [Geyser-Spigot] Done (3.971s)! Run /geyser help for help!
+[00:10:39] [Server thread/INFO]: Done (31.026s)! For help, type "help"
+-----8<-----
