@@ -1,0 +1,4 @@
+run 51617659659 – player count
+
+[15:45:10] status chickensmp.net: online true, ip 212.87.214.90:4049, version 1.21.11, players 7, motd            ᴄʜɪᴄᴋᴇɴꜱᴍᴘ ¦ ⚑ ᴏᴘᴇɴ ʙᴇᴛᴀ |       $ ᴇᴄᴏɴᴏᴍʏ ¦ ⚔ ᴘᴠᴘ ¦ ✦ ᴄʀᴀᴛᴇꜱ ¦ ☁ 1.21+
+[15:45:10] ERROR done (status only)
