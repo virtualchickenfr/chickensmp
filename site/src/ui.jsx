@@ -27,7 +27,7 @@ const link = (lang, p) => (p.startsWith('/#') ? `${href(lang, '/')}${p.slice(1)}
 export function Header({ lang, t, path, over }) {
   const other = lang === 'de' ? 'en' : 'de';
   const items = NAV.map(([k, p]) => <a href={link(lang, p)} aria-current={p === path ? 'page' : undefined} data-track="nav">{t(k)}</a>);
-  const swap = <a class="lang" href={href(other, ['/404', '/terms', '/privacy'].includes(path) ? '/' : path)} hreflang={other} data-lang={other} data-track="lang" lang={other}>{other === 'de' ? 'Deutsch' : 'English'}</a>;
+  const swap = <a class="lang" href={href(other, ['/404', '/terms', '/privacy', '/impressum'].includes(path) ? '/' : path)} hreflang={other} data-lang={other} data-track="lang" lang={other}>{other === 'de' ? 'Deutsch' : 'English'}</a>;
   return (
     <header class={`top${over ? ' over' : ''}`} data-top>
       <a class="logo" href={href(lang, '/')} aria-label="ChickenSMP"><img src="/img/logo.webp" alt="ChickenSMP" width="560" height="230" /></a>
@@ -68,7 +68,7 @@ export function Footer({ lang, t }) {
         <div class="foot-end">
           <p>{t('fNot')}</p>
           <p>{t('fHost')} <a href={PENGU} target="_blank" rel="noopener" data-track="penguhost">PenguHost</a>. {t('fCode')}.</p>
-          <p>© 2025–2026 ChickenSMP. {t('fRights')} <a href="/terms">{t('terms')}</a> <a href="/privacy">{t('privacy')}</a></p>
+          <p>© 2025–2026 ChickenSMP. {t('fRights')} <a href="/terms">{t('terms')}</a> <a href="/privacy">{t('privacy')}</a> <a href="/impressum" data-imprint>{t('imprint')}</a></p>
         </div>
       </div>
     </footer>

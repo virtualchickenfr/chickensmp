@@ -31,10 +31,10 @@ function ld(path, lang, t) {
 }
 
 function doc({ path, lang, body, js, css, title, desc, extra = '', cls = '' }) {
-  const u = (l) => `${SITE}${href(l, path)}`; const priv = PRIVATE.includes(path); const legal = ['/terms', '/privacy'].includes(path);
+  const u = (l) => `${SITE}${href(l, path)}`; const priv = PRIVATE.includes(path); const legal = ['/terms', '/privacy'].includes(path); const quiet = path === '/impressum';
   return `<!doctype html><html lang="${lang}" class="${cls}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${esc(title)}</title>${desc ? `<meta name="description" content="${esc(desc)}">` : ''}${priv ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${legal ? SITE + path : u(lang)}">`}
-${priv || legal ? '' : `<link rel="alternate" hreflang="en" href="${u('en')}"><link rel="alternate" hreflang="de" href="${u('de')}"><link rel="alternate" hreflang="x-default" href="${u('en')}">`}
+<title>${esc(title)}</title>${desc ? `<meta name="description" content="${esc(desc)}">` : ''}${priv || quiet ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${legal ? SITE + path : u(lang)}">`}
+${priv || legal || quiet ? '' : `<link rel="alternate" hreflang="en" href="${u('en')}"><link rel="alternate" hreflang="de" href="${u('de')}"><link rel="alternate" hreflang="x-default" href="${u('en')}">`}
 <meta name="google-site-verification" content="${VERIFY}"><meta name="theme-color" content="#060b18"><meta name="color-scheme" content="dark">
 <meta property="og:type" content="website"><meta property="og:site_name" content="ChickenSMP"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc || '')}"><meta property="og:image" content="${SITE}/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="${u(lang)}"><meta property="og:locale" content="${lang === 'de' ? 'de_DE' : 'en_GB'}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.json">
@@ -73,6 +73,10 @@ export function pages({ js, css }) {
     const body = renderToString(<><SaleStrip lang="en" t={t} /><Header lang="en" t={t} path={`/${slug}`} /><main id="main" class="legal wrap"><h1>{title}</h1><p class="note">Last updated: 23 December 2026</p><div dangerouslySetInnerHTML={{ __html: text }} /></main><Footer lang="en" t={t} /></>);
     out.push({ file: `${slug}/index.html`, html: doc({ path: `/${slug}`, lang: 'en', body, js, css, title: `${title} – ChickenSMP`, desc: `${title} of the ChickenSMP Minecraft server.`, cls: 'plainpage' }) });
   }
+  // name and address are not in this (public) repo: backend/build.mjs fills them in from the Vercel environment, without them page and links are dropped
+  const d = make('de'); const text = md(fs.readFileSync(new URL('../scripts/legal/impressum.md', import.meta.url), 'utf8').replaceAll('  \n', '%BR%')).replaceAll('%BR%', '<br>');
+  const body = renderToString(<><SaleStrip lang="de" t={d} /><Header lang="de" t={d} path="/impressum" /><main id="main" class="legal wrap"><h1>Impressum</h1><div dangerouslySetInnerHTML={{ __html: text }} /></main><Footer lang="de" t={d} /></>);
+  out.push({ file: 'impressum/index.html', html: doc({ path: '/impressum', lang: 'de', body, js, css, title: 'Impressum – ChickenSMP', desc: '', cls: 'plainpage' }) });
   return out;
 }
 

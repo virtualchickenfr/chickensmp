@@ -62,6 +62,17 @@ async function fromLive(part) {
   return names.length;
 }
 
+// Legal notice: name and address come from the Vercel environment (IMPRINT_NAME, IMPRINT_STREET, IMPRINT_CITY, IMPRINT_MAIL), never from the repo.
+// If one of them is missing, the page and all links to it are left out.
+function imprint() {
+  const v = Object.fromEntries(['NAME', 'STREET', 'CITY', 'MAIL'].map((k) => [k, String(process.env[`IMPRINT_${k}`] || '').trim()]));
+  const page = path.join(OUT, 'impressum/index.html'); const ok = Object.values(v).every(Boolean) && fs.existsSync(page);
+  const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  if (ok) fs.writeFileSync(page, fs.readFileSync(page, 'utf8').replace(/\{\{(NAME|STREET|CITY|MAIL)\}\}/g, (_, k) => (k === 'MAIL' ? `<a href="mailto:${esc(v.MAIL)}">${esc(v.MAIL)}</a>` : esc(v[k]))));
+  else { fs.rmSync(path.join(OUT, 'impressum'), { recursive: true, force: true }); for (const f of walk(OUT).filter((x) => x.endsWith('.html'))) { const p = path.join(OUT, f); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace(/ ?<a [^>]*data-imprint[^>]*>[^<]*<\/a>/g, '')); } }
+  console.log(`imprint: ${ok ? 'filled in' : 'left out, details are missing'}`);
+}
+
 fs.rmSync(OUT, { recursive: true, force: true }); fs.mkdirSync(OUT);
 const gh = { Authorization: `Bearer ${TOKEN}`, Accept: 'application/vnd.github+json' };
 const files = {};
@@ -79,6 +90,7 @@ for (const part of ['web', 'ota', 'media', 'apk']) {
     try { const b = await load(); if (part === 'apk') write(DEST.apk, b); else unpack(part, b); from = name; break; } catch (e) { console.log(`${part}: ${name} failed (${e.message})`); }
   }
   if (!from) { await fromLive(part); from = 'live site'; }
+  if (part === 'web' && from !== 'live site') imprint();
   const mine = walk(OUT).filter((f) => !before.has(f));
   if (part === 'ota') { // app updates point to our own domain instead of raw.githubusercontent.com
     const p = path.join(OUT, 'ota/manifest.json');
