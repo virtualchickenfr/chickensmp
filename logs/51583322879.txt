@@ -1,0 +1,234 @@
+run 51583322879 – read gifts config
+
+[12:18:02] server state: running, ram 3.9 GB, disk 64.6 GB
+[12:18:02] ls /plugins/ChickenSMPGifts
+            2191  2026-12-24T13:11  progress.txt.bak-2026-12-24-vor-reset
+            7743  2026-12-24T13:17  progress.txt
+            4933  2026-12-24T13:10  config.yml.bak-2026-12-24-kleine-belohnungen
+            5600  2026-12-24T13:10  config.yml
+[12:18:03] read /plugins/ChickenSMPGifts/config.yml (5587 chars)
+-----8<-----
+# Christmas gift hunt at spawn (/gifts). After a change: /gifts reload
+# Admins: /gifts list, tp <number>, set <number> (hides the gift where you stand), check, reset <player>, reload
+enabled: true
+# The gifts disappear at this moment (yyyy-MM-dd HH:mm).
+end: '2026-12-31 23:59'
+timezone: Europe/Berlin
+world: Spawn1
+# This many accounts can collect gifts from the same internet connection (0 = no limit).
+max-accounts-per-ip: 2
+# Cracked and Bedrock accounts cost nothing, so new ones need this much playtime first (0 = off).
+# Bought Java accounts can collect at once.
+new-account-playtime-minutes: 120
+# Blocks. Gifts are only sent to players who are closer than this.
+show-distance: 40
+# A quiet bell when a player gets close to a gift they still miss.
+bell:
+  radius: 9
+  cooldown-seconds: 45
+# Chat reminder for players who still miss gifts (0 = off).
+reminder-minutes: 45
+# Used by the spawn button in the menu.
+spawn-command: spawn
+
+# model = 3D model from the resource pack, item = what Bedrock players see, loot-model = what floats out of the box
+types:
+  red:
+    name: Red Gift
+    color: '&#FC0000'
+    reward: '&#00FC00$500K &f+ &#00A4FCPlus Key'
+    model: chickensmp:gift_red
+    loot-model: chickensmp:gift_coin
+    item: RED_WOOL
+    commands:
+    - moneymanager add %player% 500000
+    - keymanager add %player% plus 1
+  green:
+    name: Green Gift
+    color: '&#00FC00'
+    reward: '&#00FC00$1M &f+ &#00FC99Elite Key'
+    model: chickensmp:gift_green
+    loot-model: chickensmp:gift_coin
+    item: LIME_WOOL
+    commands:
+    - moneymanager add %player% 1000000
+    - keymanager add %player% core 1
+  purple:
+    name: Purple Gift
+    color: '&#A303F9'
+    reward: '&#A303F9250 Shards &f+ &#FCE300Supreme Key'
+    model: chickensmp:gift_purple
+    loot-model: chickensmp:shardy_shard
+    item: PURPLE_WOOL
+    commands:
+    - shardmanager add %player% 250
+    - keymanager add %player% supreme 1
+  gold:
+    name: Gold Gift
+    color: '&#FCE300'
+    reward: '&#00FC00$5M &f+ &#FC0000Crimson Key'
+    model: chickensmp:gift_gold
+    loot-model: chickensmp:gift_coin
+    item: YELLOW_WOOL
+    commands:
+    - moneymanager add %player% 5000000
+    - keymanager add %player% crimson 1
+
+# For players who found every gift. The tag is in EconomyCore/economy/tags/tags.yml.
+all-found:
+  commands:
+  - tagsmanager give %player% xmas26
+  - moneymanager add %player% 5000000
+  - keymanager add %player% cherry 1
+  lore:
+  - "&fFind every gift and get:"
+  - "&#00FC00$5M &f+ &#FC00E3Cherry Key"
+  - "&8[&#FF3B3BX&#FF7070M&#FFA8A8A&#FFFFFFS&#8BE79B2&#2FA5576&8]\ue502&f\ue693 &ftag, only in 2026"
+
+menu:
+  # background picture from the resource pack
+  title: "&f\ueaf0\uecf0"
+  bedrock-title: "&8ɢɪꜰᴛ ʜᴜɴᴛ"
+
+messages:
+  prefix: "&#00A4FC&lGIFTS &r&7» &f"
+  found: "%prefix%You found a %gift% &fwith %reward%&f. &7(%found%/%total%)"
+  too-many-accounts: "&cOnly %max% accounts per connection can collect gifts."
+  new-account: "&cNew account: play &#FCE300%time% &cmore to collect gifts."
+  reminder-new: "%prefix%&#FCE300%total% &fgifts with &#00FC00millions &fand &#FCE300keys &fare hidden at spawn. Use &#FCE300/gifts&f."
+  reminder: "%prefix%You found &#FCE300%found%&f/&#FCE300%total% &fgifts. Use &#FCE300/gifts &ffor hints."
+  all-title: "&#00FC00&lALL GIFTS FOUND"
+  all-subtitle: "&#00FC00$5M &f+ &#FC00E3Cherry Key &f+ &#FCE300XMAS26 &fTag"
+  all-found: "%prefix%You got &#00FC00$5M&f, a &#FC00E3Cherry Key &fand a tag. Equip it with &#FCE300/tags&f."
+  all-broadcast: "%prefix%&#00FC99%player% &ffound all &#FCE300%total% &fgifts. &7(#%place%)"
+  over: "&cThe gift hunt is over."
+  over-broadcast: "%prefix%The gift hunt is over. &#FCE300%finishers% &fplayers found every gift."
+
+# The hiding places. x, y, z = block the gift stands in, yaw = where its front looks.
+gifts:
+  1: {type: red, x: -178, y: -52, z: 430, yaw: 189, hint: 'Next to the RTP globe.'}
+  2: {type: red, x: -148, y: -53, z: 422, yaw: -102, hint: 'At the rocks east of spawn.'}
+  3: {type: red, x: -206, y: -51, z: 432, yaw: 6, hint: 'Under the tree at Kill Effects.'}
+  4: {type: red, x: -179, y: -51, z: 404, yaw: 173, hint: 'Under the vines behind Daily.'}
+  5: {type: red, x: -152, y: -52, z: 388, yaw: 102, hint: 'Behind the waterfall.'}
+  6: {type: red, x: -157, y: -50, z: 457, yaw: -100, hint: 'Next to a plant at the church.'}
+  7: {type: red, x: -183, y: -50, z: 390, yaw: 5, hint: 'In the back of the old ruin.'}
+  8: {type: red, x: -212, y: -50, z: 446, yaw: 191, hint: 'At the red line in the west.'}
+  9: {type: green, x: -154, y: -51, z: 445, yaw: 9, hint: 'At the roots behind the Store.'}
+  10: {type: green, x: -203, y: -52, z: 388, yaw: 78, hint: 'At a tree in the northwest.'}
+  11: {type: green, x: -138, y: -52, z: 392, yaw: 6, hint: 'By a hedge in the northeast.'}
+  12: {type: green, x: -194, y: -49, z: 450, yaw: -97, hint: 'At the roots behind Quests.'}
+  13: {type: green, x: -144, y: -51, z: 454, yaw: 12, hint: 'At the roots in the southeast.'}
+  14: {type: green, x: -172, y: -50, z: 446, yaw: -100, hint: 'Inside the church.'}
+  15: {type: purple, x: -200, y: -52, z: 401, yaw: -85, hint: 'At the roots behind the Crates.'}
+  16: {type: purple, x: -169, y: -51, z: 395, yaw: 101, hint: 'In the snow behind Media.'}
+  17: {type: purple, x: -137, y: -53, z: 407, yaw: 99, hint: 'In a gap far in the east.'}
+  18: {type: purple, x: -169, y: -49, z: 462, yaw: 78, hint: 'Outside, behind the church.'}
+  19: {type: gold, x: -139, y: -59, z: 433, yaw: 96, hint: 'Deep below the rocks.'}
+  20: {type: gold, x: -205, y: -49, z: 458, yaw: -7, hint: 'Down in a gap, southwest.'}
+
+-----8<-----
+[12:18:03] read /plugins/ChickenSMPExtras/updates.yml (3658 chars)
+-----8<-----
+# The update screen players see once after they join (and with /updates). Newest update first.
+# id = has to be new for every update, so everyone sees it again. Reload: /updates reload
+# icon = item name or a model of the resource pack (relic/voidreaper)
+updates:
+  - id: "2026-12-23g"
+    title: "THE BIG UPDATE"
+    date: "23 December 2026"
+    entries:
+      - icon: relic/emberreaper
+        name: "BETTER RELIC ATTACKS"
+        text:
+          - "Relic attacks reach farther, hit again at"
+          - "the end and are ready sooner. All relics"
+          - "are fully enchanted, yours too."
+          - "&#FCE300/dungeon relics &7shows them all"
+      - icon: player_head
+        name: "NO PARTY LIMIT"
+        text:
+          - "Take as many friends into the dungeons"
+          - "as you like."
+          - "&#FCE300/dungeon invite <player>"
+      - icon: snowball
+        name: "CHRISTMAS SALE"
+        text:
+          - "All ranks and keys are 30% off"
+          - "until 12 January."
+          - "&#FCE300store.chickensmp.net &7is all new too"
+      - icon: wheat
+        name: "CROPS X30"
+        text:
+          - "Farm crops now sell for 30 times more."
+          - "Wheat is $540, sugar cane is $600."
+          - "&#FCE300/sell &7opens the sell menu"
+      - icon: cod
+        name: "SELL YOUR FISH"
+        text:
+          - "All custom fish can be sold in /sell"
+          - "now, at their full fishing price."
+      - icon: netherite_sword
+        name: "DUELS"
+        text:
+          - "Fight 1v1 with your own items in a huge"
+          - "natural arena. No way out, the winner"
+          - "takes everything."
+          - "&#FCE300/duel &7finds an opponent"
+      - icon: nether_star
+        name: "51 NEW KILL EFFECTS"
+        text:
+          - "All of them are new, with their own 3D"
+          - "models: Kraken, Supernova, Time Stop,"
+          - "Express Train, Grim Reaper and more."
+          - "&#FCE300/ke &7opens your collection"
+      - icon: chicken_spawn_egg
+        name: "CHICKENSMP STOCK"
+        text:
+          - "There is only one share now. It costs"
+          - "$1,000 for every player online. Buy low,"
+          - "sell high. Old shares were paid out."
+          - "&#FCE300/stocks &7opens the market"
+      - icon: relic/voidreaper
+        name: "13 DUNGEON RELICS"
+        text:
+          - "Every dungeon boss drops a chest with"
+          - "custom weapons. Throw scythes, split the"
+          - "ground or open a black hole."
+          - "&#FCE300/dungeon relics &7shows them all"
+      - icon: relic/trinity
+        name: "WEAPONS ON YOUR BACK"
+        text:
+          - "Hold a relic weapon in your off hand and"
+          - "everyone sees it on your back."
+          - "All relic weapons are now 50% stronger."
+      - icon: music_disc_pigstep
+        name: "DUNGEON MUSIC"
+        text:
+          - "Every boss has its own track and the"
+          - "lobby plays a song made for ChickenSMP."
+          - "&#FCE300/dungeon music &7turns it off"
+      - icon: firework_rocket
+        name: "NEW EVENT ISLAND"
+        text:
+          - "The event lobby is a new floating island"
+          - "and event items have their own textures."
+      - icon: snowball
+        name: "WINTER AT SPAWN"
+        text:
+          - "Snow covers the whole spawn."
+      - icon: item_frame
+        name: "NEW MENUS"
+        text:
+          - "Every menu has a clear dark look."
+      - icon: grass_block
+        name: "BEDROCK IS BACK"
+        text:
+          - "Join on chickensmp.net with port 4177."
+    buttons:
+      - text: "Find a duel"
+        command: "duel"
+      - text: "Open Dungeons"
+        command: "dungeon"
+
+-----8<-----
