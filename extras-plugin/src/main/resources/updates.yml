@@ -2,6 +2,29 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2026-12-24b"
+    title: "BLACKWOOD MANOR"
+    date: "24 December 2026"
+    entries:
+      - icon: iron_sword
+        name: "NEW MURDER MYSTERY MAP"
+        text:
+          - "A manor in the snow with two floors, an"
+          - "attic, a cellar, a graveyard and a"
+          - "greenhouse. One bookcase is not what it"
+          - "looks like."
+          - "&#FCE300/event &7joins the next event"
+      - icon: gold_ingot
+        name: "MORE GOLD"
+        text:
+          - "Murder Mystery drops gold much faster."
+          - "10 gold is still one bow."
+      - icon: chest
+        name: "CHRISTMAS GIFT HUNT"
+        text:
+          - "20 presents are hidden at spawn, with"
+          - "money, shards and keys inside."
+          - "&#FCE300/gifts &7shows what you have found"
   - id: "2026-12-24a"
     title: "RELIC UPDATE"
     date: "24 December 2026"
