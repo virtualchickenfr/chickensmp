@@ -106,26 +106,26 @@ messages:
 
 # The hiding places. x, y, z = block the gift stands in, yaw = where its front looks.
 gifts:
-  1: {type: red, x: -178, y: -52, z: 430, yaw: 189, hint: 'Next to the RTP globe.'}
-  2: {type: red, x: -148, y: -53, z: 422, yaw: -102, hint: 'At the rocks east of spawn.'}
-  3: {type: red, x: -206, y: -51, z: 432, yaw: 6, hint: 'Under the tree at Kill Effects.'}
-  4: {type: red, x: -179, y: -51, z: 404, yaw: 173, hint: 'Under the vines behind Daily.'}
-  5: {type: red, x: -152, y: -52, z: 388, yaw: 102, hint: 'Behind the waterfall.'}
-  6: {type: red, x: -157, y: -50, z: 457, yaw: -100, hint: 'Next to a plant at the church.'}
-  7: {type: red, x: -183, y: -50, z: 390, yaw: 5, hint: 'In the back of the old ruin.'}
-  8: {type: red, x: -212, y: -50, z: 446, yaw: 191, hint: 'At the red line in the west.'}
-  9: {type: green, x: -154, y: -51, z: 445, yaw: 9, hint: 'At the roots behind the Store.'}
-  10: {type: green, x: -203, y: -52, z: 388, yaw: 78, hint: 'At a tree in the northwest.'}
-  11: {type: green, x: -138, y: -52, z: 392, yaw: 6, hint: 'By a hedge in the northeast.'}
-  12: {type: green, x: -194, y: -49, z: 450, yaw: -97, hint: 'At the roots behind Quests.'}
-  13: {type: green, x: -144, y: -51, z: 454, yaw: 12, hint: 'At the roots in the southeast.'}
-  14: {type: green, x: -172, y: -50, z: 446, yaw: -100, hint: 'Inside the church.'}
-  15: {type: purple, x: -200, y: -52, z: 401, yaw: -85, hint: 'At the roots behind the Crates.'}
-  16: {type: purple, x: -169, y: -51, z: 395, yaw: 101, hint: 'In the snow behind Media.'}
-  17: {type: purple, x: -137, y: -53, z: 407, yaw: 99, hint: 'In a gap far in the east.'}
-  18: {type: purple, x: -169, y: -49, z: 462, yaw: 78, hint: 'Outside, behind the church.'}
-  19: {type: gold, x: -139, y: -59, z: 433, yaw: 96, hint: 'Deep below the rocks.'}
-  20: {type: gold, x: -205, y: -49, z: 458, yaw: -7, hint: 'Down in a gap, southwest.'}
+  1: {type: red … }
+  2: {type: red … }
+  3: {type: red … }
+  4: {type: red … }
+  5: {type: red … }
+  6: {type: red … }
+  7: {type: red … }
+  8: {type: red … }
+  9: {type: green … }
+  10: {type: green … }
+  11: {type: green … }
+  12: {type: green … }
+  13: {type: green … }
+  14: {type: green … }
+  15: {type: purple … }
+  16: {type: purple … }
+  17: {type: purple … }
+  18: {type: purple … }
+  19: {type: gold … }
+  20: {type: gold … }
 
 -----8<-----
 [12:18:03] read /plugins/ChickenSMPExtras/updates.yml (3658 chars)
