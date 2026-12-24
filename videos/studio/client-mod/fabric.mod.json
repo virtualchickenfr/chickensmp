@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"stu","version":"1","environment":"client","entrypoints":{"client":["stu.Rec"]},"mixins":["stu.mixins.json"],"depends":{}}

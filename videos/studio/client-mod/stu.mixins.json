@@ -1,0 +1,1 @@
+{"required":true,"package":"stu.mixin","compatibilityLevel":"JAVA_21","client":["MCam","MGr","MWin","MMc","MIris"],"injectors":{"defaultRequire":1}}
