@@ -1,0 +1,26 @@
+run 51583481507 – studio: pack and gifts jar
+
+[12:19:02] server state: running, ram 3.9 GB, disk 64.6 GB
+[12:19:05] saved /plugins/ChickenSMPPackHost/pack.zip (7906269 bytes) -> files/studio-pack.zip
+[12:19:06] saved /plugins/ChickenSMPGifts-1.1.0.jar (39381 bytes) -> files/studio-Gifts.jar
+[12:19:06] ls /plugins/ChickenSMPPackHost
+         1742014  2026-12-13T17:35  pack.zip.bak-seraph
+         1666911  2026-12-13T17:33  pack.zip.bak-logo2
+         1668368  2026-12-13T16:59  pack.zip.bak-logo
+         1760648  2026-12-13T22:39  pack.zip.bak-hero
+         1722848  2026-12-13T20:05  pack.zip.bak-ecken
+         1747322  2026-12-13T18:04  pack.zip.bak-aurafx
+         7840700  2026-12-23T13:49  pack.zip.bak-2026-12-24-geschenke
+         7836607  2026-12-23T13:22  pack.zip.bak-2026-12-23c
+         5547973  2026-12-23T09:57  pack.zip.bak-2026-12-23b
+         2275402  2026-12-22T23:12  pack.zip.bak-2026-12-23
+         2020040  2026-12-22T20:03  pack.zip.bak-2026-12-22-style
+         2240857  2026-12-22T22:39  pack.zip.bak-2026-12-22-neues-design
+         1961673  2026-12-20T17:54  pack.zip.bak-2026-12-22-ah
+         1760540  2026-12-18T22:27  pack.zip.bak-2026-12-20-merge
+         1730809  2026-12-13T17:25  pack.zip.bak-2026-12-13b
+         1756983  2026-12-13T18:12  pack.zip.bak-2026-12-13-3d
+         1703624  2026-12-13T16:04  pack.zip.bak-2026-12-13
+         7906269  2026-12-24T12:57  pack.zip
+         1734938  2026-12-13T17:24  pack-cosmetics.zip.wip
+             477  2026-12-13T16:06  config.yml
