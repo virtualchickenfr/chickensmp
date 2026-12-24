@@ -1,7 +1,37 @@
-run 51648434824 – upload test from the private repo
+run 51666743961 – bedrock port check
 
-[18:58:31] server state: running, ram 5.8 GB, disk 64.7 GB
-[18:58:32] sha1 /plugins/PlaceholderAPI/expansions/ChickenRelicEnchantExpansion.jar.disabled ce656d0f47ce1c4590a7fcc594fda9eac9f9369a 6001
-[18:58:34] /plugins/PlaceholderAPI/expansions/ChickenRelicEnchantExpansion.jar.disabled: 6001 bytes, arrived unchanged
-[18:58:34] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/plugin-dist/ChickenRelicEnchantExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenRelicEnchantExpansion.jar.disabled
-[18:58:35] sha1 /plugins/PlaceholderAPI/expansions/ChickenRelicEnchantExpansion.jar.disabled ce656d0f47ce1c4590a7fcc594fda9eac9f9369a 6001
+[21:04:49] server state: running, ram 3.3 GB, disk 64.7 GB
+[21:04:51] > geyser version
+    geyser version
+    [22:04:50 INFO]: This server is running Geyser version 2.12.2-b1333 (git-master-52e8a8a) (Java: 26.3, Bedrock: 26.40 - 26.70)
+    [22:04:50 INFO]: Checking version, please wait...
+    [22:04:50 INFO]: You are 19 versions behind; download the latest build from https://geysermc.org/download
+[21:04:53] > chickenfarms
+    chickenfarms
+    [22:04:51 INFO]: FARMS » Plants grow 20x faster.
+    [22:04:51 INFO]:   world: 28618 plants
+    [22:04:51 INFO]:   world_nether: 971 plants
+    [22:04:51 INFO]:   Spawn1: 5 plants
+    [22:04:51 INFO]:   Extra growth ticks: 293/s, 63797 since start
+    [22:04:51 INFO]:   Hoppers: 12 fast hoppers, 0 in item sorters, 34 stack moves in the last second
+[21:04:55] > plugins
+    plugins
+    [22:04:53 INFO]: ℹ Server Plugins (87):
+    [22:04:53 INFO]: Paper Plugins (3):
+    [22:04:53 INFO]:  - AdvancedServerList, FancyHolograms, FancyNpcs
+    [22:04:53 INFO]: Bukkit Plugins (84):
+    [22:04:53 INFO]:  - AntiFlood, AttributeSwapFixer, Auction, AuraOwner, AxiomPaper, CheatGuard, ChickenQuests, ChickenSMPAC, ChickenSMPAC-plus, ChickenSMPAdmin
+    [22:04:53 INFO]:  ChickenSMPAntiLag, ChickenSMPAntiXray, ChickenSMPApp, ChickenSMPAuth, ChickenSMPAutoFish, ChickenSMPBoards, ChickenSMPBorderFix, ChickenSMPBoss, ChickenSMPChat, ChickenSMPChickenRun
+    [22:04:53 INFO]:  ChickenSMPCodes, ChickenSMPDaily, ChickenSMPDuels, ChickenSMPDungeons, ChickenSMPEnderchest, ChickenSMPEvents, ChickenSMPExtras, ChickenSMPFarms, ChickenSMPGifts, ChickenSMPGuiClean
+    [22:04:53 INFO]:  ChickenSMPInput, ChickenSMPJoinAlert, ChickenSMPKeyAll, ChickenSMPKillEffects, ChickenSMPLagGuard, ChickenSMPLogo, ChickenSMPMiniGames, ChickenSMPMoneyBat, ChickenSMPNick, ChickenSMPNpcFX
+    [22:04:53 INFO]:  ChickenSMPPackHost, ChickenSMPPayHistory, ChickenSMPReferral, ChickenSMPRestart, ChickenSMPShield, ChickenSMPSign, ChickenSMPSpawn, ChickenSMPStocks, ChickenSMPTotemPop, ChickenSMPTpAll
+    [22:04:53 INFO]:  ChickenSMPWebAdmin, ChickenSMPWinter, ChickenSMPWorldLoader, Chunky, CoinFlip, CookieClicker, Crates, EconomyCore, FakeMaxPlayers, floodgate
+    [22:04:53 INFO]:  Geyser-Spigot, GrimAC, LowestPrefix, LuckPerms, Maintenance, mongodb-driver, Multiverse-Core, Multiverse-Inventories, Multiverse-Portals, Order
+    [22:04:53 INFO]:  packetevents, PlaceholderAPI, RayGuard, RtpLock, SimpleScore, TAB, Tidal, Vault, ViaBackwards, ViaRewind
+    [22:04:53 INFO]:  ViaVersion, voicechat, WorldEdit, WorldGuard
+[21:04:55] found /plugins/Geyser-Spigot/config.yml:22  port: 4177
+[21:04:55] found /plugins/Geyser-Spigot/config.yml:27  webrtc-port: 0
+[21:04:55] found /plugins/Geyser-Spigot/config.yml:32  transport: nethernet
+[21:04:55] found /plugins/Geyser-Spigot/config.yml:37  clone-remote-port: false
+[21:04:55] found /plugins/Geyser-Spigot/config.yml:269  broadcast-port: 0
+[21:04:55] find done: 1 files read, 5 lines
