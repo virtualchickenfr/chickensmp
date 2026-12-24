@@ -44,3 +44,14 @@ Wieder locker, wie bei Video 1.
 4. This one has a laser.
 5. Beat them, and they drop weapons that throw black holes.
 6. It's chicken S M P dot net. Free to join, on Java and on Bedrock.
+
+## Video 4: TikTok und Shorts, Geschenke am Spawn, etwa 22 Sekunden
+
+Locker und schnell, wie bei Video 1.
+
+1. I hid twenty presents at the spawn of my Minecraft server.
+2. Some have five hundred thousand dollars.
+3. Some have shards.
+4. And two of them have five million.
+5. Find all twenty, and you get a tag you can only get this year.
+6. It's chicken S M P dot net. Three days only.
