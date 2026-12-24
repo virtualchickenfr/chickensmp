@@ -152,6 +152,10 @@ enum Relic {
         Map<Enchantment, Integer> m = new LinkedHashMap<>();
         if (helmet()) {
             m.put(Enchantment.PROTECTION, 4);
+            // the other protections stack on top (owner: "smite and so on")
+            m.put(Enchantment.FIRE_PROTECTION, 4);
+            m.put(Enchantment.BLAST_PROTECTION, 4);
+            m.put(Enchantment.PROJECTILE_PROTECTION, 4);
             m.put(Enchantment.RESPIRATION, 3);
             m.put(Enchantment.AQUA_AFFINITY, 1);
         } else if (base == Material.BOW) {
@@ -160,6 +164,9 @@ enum Relic {
             m.put(Enchantment.INFINITY, 1);
         } else {
             m.put(Enchantment.SHARPNESS, 5);
+            // normally only one of these three, relics get all of them (owner: "smite and so on")
+            m.put(Enchantment.SMITE, 5);
+            m.put(Enchantment.BANE_OF_ARTHROPODS, 5);
             if (base == Material.NETHERITE_AXE) {
                 m.put(Enchantment.EFFICIENCY, 5);
                 m.put(Enchantment.FORTUNE, 3);

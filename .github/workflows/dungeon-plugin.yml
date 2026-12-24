@@ -83,6 +83,7 @@ jobs:
             [{"ls":"/plugins"},
              {"replace":"/plugins/ChickenSMPDungeons/config.yml","from":"^  url: .*dungeons-gui-.*$","to":"  url: \"https://store.chickensmp.net/pack/dungeons-gui-c8cc6c49.zip\""},
              {"pull":{"url":"https://raw.githubusercontent.com/virtualchickenfr/chickensmp/plugin-dist/ChickenSMPDungeons.jar","dir":"/plugins","name":"ChickenSMPDungeons.jar"}},
+             {"replace": "/plugins/ChickenSMPExtras/updates.yml", "from": "^updates:\\n(?!  - id: \"2026-12-24a\")", "to": "updates:\n  - id: \"2026-12-24a\"\n    title: \"RELIC UPDATE\"\n    date: \"24 December 2026\"\n    entries:\n      - icon: relic/emberreaper\n        name: \"EVEN MORE ENCHANTED\"\n        text:\n          - \"All relic weapons now have Smite V and\"\n          - \"Bane of Arthropods V on top of Sharpness V.\"\n          - \"Relic helmets get every protection.\"\n          - \"&#FCE300/dungeon relics &7shows them all\"\n"},
              {"cmd":"save-all flush"},
              {"wait":5},
              {"restart":true},
