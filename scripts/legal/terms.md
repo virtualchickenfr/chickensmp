@@ -15,7 +15,7 @@ ChickenSMP is a fan-run community server. It is not an official Minecraft produc
 - You are responsible for everything done with your account.
 
 ## Store purchases
-- Ranks and crate keys are digital items for use on ChickenSMP. They have no real-world value and cannot be exchanged for money.
+- Ranks, crate keys, shards and bundles are digital items for use on ChickenSMP. They have no real-world value and cannot be exchanged for money.
 - Purchases are made through a support ticket. The price and payment method are confirmed in the ticket before you pay.
 - Ranks are permanent for as long as ChickenSMP runs. We may change, balance or replace perks, for example after an update; if a rank is replaced you get an equal or better one.
 - Items are delivered to the Minecraft name you give us. Check the name before you pay.

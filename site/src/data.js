@@ -1,7 +1,7 @@
 // Facts about the server used on the website. Prices, ranks, rules and news come from the shared ../../src/content.js.
-import { RANKS, KEYS, EXTRAS, COMPARE, RULES, TEAM, NEWS, IP, BEDROCK_PORT, DISCORD, DISCORD_INVITE_API, TIKTOK, YOUTUBE, STATUS_API, STATUS_API_BACKUP } from '../../src/content.js';
+import { RANKS, KEYS, SHARDS, BUNDLES, EXTRAS, COMPARE, RULES, TEAM, NEWS, IP, BEDROCK_PORT, DISCORD, DISCORD_INVITE_API, TIKTOK, YOUTUBE, STATUS_API, STATUS_API_BACKUP } from '../../src/content.js';
 
-export { RANKS, KEYS, EXTRAS, COMPARE, RULES, TEAM, NEWS, IP, BEDROCK_PORT, DISCORD, DISCORD_INVITE_API, TIKTOK, YOUTUBE, STATUS_API, STATUS_API_BACKUP };
+export { RANKS, KEYS, SHARDS, BUNDLES, EXTRAS, COMPARE, RULES, TEAM, NEWS, IP, BEDROCK_PORT, DISCORD, DISCORD_INVITE_API, TIKTOK, YOUTUBE, STATUS_API, STATUS_API_BACKUP };
 export const SITE = 'https://store.chickensmp.net';
 export const PENGU = 'https://penguhost.com/?ref=CHICKEN';
 
@@ -9,6 +9,8 @@ export { SALE, saleOn } from './const.js';
 import { SALE } from './const.js';
 export const euro = (n) => `€${n.toFixed(2)}`;
 export const num = (s) => Number(String(s).replace(/[^0-9.]/g, ''));
+const single = (b) => (b.rank ? num(RANKS.find((r) => r.name === b.rank).price) : 0) + b.keys.reduce((n, [k, x]) => { const key = KEYS.find((y) => y.name === k); return n + (x === 5 ? num(key.perks[1].slice(6)) : x * num(key.price)); }, 0) + (b.shards ? num(SHARDS.find((x) => x[0] === b.shards)[1]) : 0);
+export const saves = (b) => Math.floor((1 - num(b.price) / single(b)) * 100); // percent less than buying every part on its own
 export const salePrice = (s) => euro(Math.round(num(s) * (1 - SALE.off) * 100) / 100);
 
 export const RELICS = [

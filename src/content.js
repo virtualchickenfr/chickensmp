@@ -9,6 +9,8 @@ export const TIKTOK = 'https://www.tiktok.com/@chickensmpnet';
 export const YOUTUBE = 'https://www.youtube.com/channel/UCK05N8LXaqojGe14Kd0dBmw';
 // Home page news, newest first: date, title, points.
 export const NEWS = [
+  { date: '2026-12-24', en: ['Bundles in the store and a new murder map', ['Five bundles: a rank with keys and shards, or one key for every crate', 'Shards can be bought on their own too', 'Murder Mystery is now played in Blackwood Manor']],
+    de: ['Bundles im Shop und eine neue Murder-Map', ['Fünf Bundles: ein Rang mit Keys und Shards oder ein Key für jede Crate', 'Shards gibt es auch einzeln', 'Murder Mystery spielt jetzt in Blackwood Manor']] },
   { date: '2026-12-23', en: ['Better relic attacks, no party limit', ['Relic attacks reach farther, hit again at the end and are ready sooner', 'All relics are fully enchanted, also the ones you already own', 'Dungeon parties have no player limit any more: /dungeon invite']],
     de: ['Bessere Relikt-Angriffe, kein Gruppenlimit', ['Relikt-Angriffe reichen weiter, treffen am Ende noch mal und sind schneller wieder bereit', 'Alle Relikte sind voll verzaubert, auch die, die du schon hast', 'Dungeon-Gruppen haben kein Spielerlimit mehr: /dungeon invite']] },
   { date: '2026-12-23', en: ['Christmas sale and a new website', ['30% off every rank and crate key until 12 January', 'This website is completely new: turn the 13 relics in 3D, watch the kill effects and see who is playing right now']],
@@ -324,6 +326,18 @@ export const KEYS = [
   ['Basic Key', '#b8b8b8', '€0.29', '€0.99'], ['Plus Key', C.green, '€0.49', '€1.99'], ['Core Key', C.sky, '€0.79', '€2.99'],
   ['Supreme Key', C.gold, '€1.29', '€4.99'], ['Crimson Key', '#e0364a', '€1.79', '€6.99'], ['Cherry Key', '#ff8fc8', '€2.49', '€9.99'],
 ].map(([name, color, price, pack]) => ({ name, color, price, per: 'perKey', desc: 'pKey', perks: ['kCrate', `pack5:${pack}`], art: 'key' }));
+
+// Shards for the shard shop in game (/shop): amount, price.
+export const SHARDS = [[500, '€0.49'], [1000, '€0.69'], [2500, '€1.49'], [5000, '€2.79'], [10000, '€4.99']];
+
+// Bundles: rank (name) + keys [name, amount: 1 = single price, 5 = pack price] + shards. The website works out what you save.
+export const BUNDLES = [
+  { name: 'Hero Bundle', color: '#3db8ff', price: '€2.79', rank: 'Hero', keys: [['Basic Key', 5]], shards: 500 },
+  { name: 'Titan Bundle', color: '#43e06b', price: '€5.29', rank: 'Titan', keys: [['Plus Key', 5]], shards: 1000 },
+  { name: 'Mythic Bundle', color: '#c27bff', price: '€8.29', rank: 'Mythic', keys: [['Core Key', 5]], shards: 2500 },
+  { name: 'Immortal Bundle', color: '#ff9440', price: '€13.99', rank: 'Immortal', keys: [['Supreme Key', 5]], shards: 5000 },
+  { name: 'Key Mix', color: '#ff8fc8', price: '€5.49', keys: KEYS.map((k) => [k.name, 1]) },
+];
 
 export const EXTRAS = [
   { name: 'Booster', tag: '[BOOSTER]', color: C.pink, price: 'free', desc: 'pBoost', perks: ['kAllElite', 'kBoostPrefix'], art: 'gem', claim: true },

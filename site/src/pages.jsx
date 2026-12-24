@@ -1,4 +1,4 @@
-import { BEDROCK_PORT, COMPARE, DISCORD, EXTRAS, IP, KEYS, RANKS, RULES, TEAM } from './data.js';
+import { BEDROCK_PORT, BUNDLES, COMPARE, DISCORD, EXTRAS, IP, KEYS, RANKS, RULES, saves, SHARDS, TEAM } from './data.js';
 import { CopyIp, href, Ico, Live, Pic } from './ui.jsx';
 import { Board, Price } from './home.jsx';
 
@@ -35,7 +35,14 @@ export function Join({ t }) {
 
 const Buy = ({ t, k, children, cls = 'btn line' }) => <a class={cls} href={DISCORD} target="_blank" rel="noopener" data-track={`buy_${k.toLowerCase().replace(/[^a-z]+/g, '_')}`}>{children}</a>;
 
-export function Store({ t }) {
+const amount = (n, lang) => n.toLocaleString(lang === 'de' ? 'de-DE' : 'en-US');
+
+export function Store({ lang, t }) {
+  const parts = (b) => [
+    ...(b.rank ? [t('bRank', { n: b.rank })] : []),
+    ...(b.keys.length > 1 ? [t('bEvery')] : b.keys.map(([k, n]) => `${n} ${t('bKeys', { n: k.replace(' Key', '') })}`)),
+    ...(b.shards ? [`${amount(b.shards, lang)} Shards`] : []),
+  ];
   const cell = (v) => (v === true ? <span class="yes"><Ico n="check" s={18} /><span class="vh">{t('included')}</span></span> : v === false ? <span class="no"><span class="vh">{t('notIncluded')}</span></span> : /^c[A-Z]/.test(v) ? t(v) : v);
   return (
     <>
@@ -52,10 +59,22 @@ export function Store({ t }) {
         </table></div>
         <div class="rankcards">{RANKS.map((r, i) => <article style={`--c:${r.color}`}><header><h3>{r.name}</h3><Price p={r.price} /></header><p>{t(r.desc)}</p><dl>{COMPARE.filter((c) => c[i + 1] !== false).map((c) => <div><dt>{t(c[0])}</dt><dd>{cell(c[i + 1])}</dd></div>)}</dl><Buy t={t} k={r.name} cls="btn fire">{t('buy', { n: r.name })}</Buy></article>)}</div>
       </div></section>
+      <section class="pad bund" id="bundles"><div class="wrap">
+        <div class="sec"><h2>{t('bunH')}</h2><p>{t('bunP')}</p></div>
+        <ul class="bundles">{BUNDLES.map((b) => <li style={`--c:${b.color}`}>
+          <h3>{b.name}</h3>
+          <ul>{parts(b).map((x) => <li>{x}</li>)}</ul>
+          <p><Price p={b.price} /><small>{t('bSave', { n: saves(b) })}</small></p>
+          <Buy t={t} k={b.name} cls="btn fire">{t('buyKey')}<span class="vh"> {b.name}</span></Buy>
+        </li>)}</ul>
+      </div></section>
       <section class="pad snow" id="keys"><div class="wrap cols">
         <div class="sec"><h2>{t('keyH')}</h2><p>{t('keyP')}</p></div>
         <table class="keys"><thead><tr><th scope="col"><span class="vh">Key</span></th><th scope="col">{t('key1')}</th><th scope="col">{t('key5')}</th><th><span class="vh">{t('buyKey')}</span></th></tr></thead>
           <tbody>{KEYS.map((k) => <tr style={`--c:${k.color}`}><th scope="row"><i />{k.name}</th><td><Price p={k.price} /></td><td><Price p={k.perks[1].split(':')[1]} /></td><td><Buy t={t} k={k.name}>{t('buyKey')}</Buy></td></tr>)}</tbody></table>
+        <div class="sec" id="shards"><h2>{t('shH')}</h2><p>{t('shP')}</p></div>
+        <table class="keys"><thead><tr><th scope="col">Shards</th><th scope="col">{t('shPrice')}</th><th><span class="vh">{t('buyKey')}</span></th></tr></thead>
+          <tbody>{SHARDS.map(([n, p]) => <tr style="--c:#a303f9"><th scope="row"><i />{amount(n, lang)}</th><td><Price p={p} /></td><td><Buy t={t} k={`shards_${'abcde'[SHARDS.findIndex((x) => x[0] === n)]}`}>{t('buyKey')}</Buy></td></tr>)}</tbody></table>
       </div></section>
       <section class="pad"><div class="wrap cols">
         <div class="sec"><h2>{t('freeH')}</h2><p>{t('freeP')}</p></div>
