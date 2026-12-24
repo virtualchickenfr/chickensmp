@@ -14,9 +14,13 @@
 //      {"cfg":{"url":"https://raw.../cfg-<day>.json","stamp":"bak-<day>","write":false,"skip":[]}}  compare / write prepared configs;
 //          lines marked REDACTED are filled from the live file, contents are never logged (the log branch can be public)
 //      {"follow":{"cmd":"lp bulkupdate users delete ...","match":"(lp bulkupdate confirm \\d+)"}}  run a command, then the command found in its answer
-//      {"idle":600}  wait up to N seconds until nobody is online, otherwise stop the run here
+//      {"idle":600,"max":1}  wait up to N seconds until nobody (or at most max players, two checks in a row) is online, otherwise stop the run here
+//      {"recv":300}  private files for the server although this repo is public: the run makes a one-time key pair, puts the public key on
+//          branch xfer-key and waits up to N seconds for the encrypted files on branch xfer-data (made by scripts/panel-send.py)
 import fs from 'node:fs';
 import crypto from 'node:crypto';
+import zlib from 'node:zlib';
+import { execFileSync } from 'node:child_process';
 import WebSocket from 'ws';
 
 const HOST = process.env.PANEL_HOST || 'https://panel.penguhost.com';
@@ -132,6 +136,40 @@ async function runCfg(o) {
   log('cfg ' + JSON.stringify(count));
 }
 
+const git = (args, input) => execFileSync('git', args, { input, maxBuffer: 1 << 28, stdio: ['pipe', 'pipe', 'ignore'], env: { ...process.env, GIT_AUTHOR_NAME: 'panel-bot', GIT_AUTHOR_EMAIL: 'panel-bot@users.noreply.github.com', GIT_COMMITTER_NAME: 'panel-bot', GIT_COMMITTER_EMAIL: 'panel-bot@users.noreply.github.com' } });
+async function recv(seconds) {
+  const { publicKey, privateKey } = crypto.generateKeyPairSync('rsa', { modulusLength: 4096 }); // lives only in this run
+  const pem = publicKey.export({ type: 'spki', format: 'pem' });
+  const id = crypto.createHash('sha256').update(pem).digest('hex').slice(0, 16);
+  const line = (args, input) => git(args, input).toString().trim();
+  const tree = line(['mktree'], `100644 blob ${line(['hash-object', '-w', '--stdin'], pem)}\tkey.pem\n`);
+  line(['push', '-q', '-f', 'origin', line(['commit-tree', tree, '-m', 'key ' + id]) + ':refs/heads/xfer-key']);
+  log('waiting for files, key ' + id);
+  for (const end = Date.now() + seconds * 1000; ;) {
+    if (Date.now() > end) throw new Error('no files came');
+    await sleep(5000);
+    try { git(['fetch', '-q', '--depth=1', 'origin', 'xfer-data']); if (line(['log', '-1', '--format=%s', 'FETCH_HEAD']) === 'data ' + id) break; } catch {}
+  }
+  const b = git(['show', 'FETCH_HEAD:data.bin']);
+  const key = crypto.privateDecrypt({ key: privateKey, padding: crypto.constants.RSA_PKCS1_OAEP_PADDING, oaepHash: 'sha256' }, b.subarray(0, 512));
+  const d = crypto.createDecipheriv('aes-256-gcm', key, b.subarray(512, 524));
+  d.setAAD(Buffer.from(id)); d.setAuthTag(b.subarray(b.length - 16));
+  const files = JSON.parse(zlib.gunzipSync(Buffer.concat([d.update(b.subarray(524, b.length - 16)), d.final()])));
+  for (const f of files) {
+    const buf = Buffer.from(f.data, 'base64');
+    if (f.text) await api('/files/write?file=' + enc(f.dir + '/' + f.name), { method: 'POST', body: buf.toString('utf8'), raw: true });
+    else {
+      const url = JSON.parse(await api('/files/upload')).attributes.url;
+      const form = new FormData(); form.append('files', new Blob([buf]), f.name);
+      const r = await fetch(url + '&directory=' + enc(f.dir), { method: 'POST', body: form });
+      if (!r.ok) throw new Error(`upload ${f.name}: ${r.status}`);
+    }
+    const u = JSON.parse(await api('/files/download?file=' + enc(f.dir + '/' + f.name))).attributes.url;
+    const back = Buffer.from(await (await fetch(u)).arrayBuffer());
+    log(`${f.dir}/${f.name}: ${back.length} bytes, ${sha1(back) === sha1(buf) ? 'arrived unchanged' : 'DIFFERENT ON THE SERVER'}`);
+  }
+}
+
 const enc = (p) => encodeURIComponent(p);
 const ops = JSON.parse(process.env.OPS || '[]');
 let failed = false;
@@ -193,11 +231,17 @@ try {
       const buf = Buffer.from(await (await fetch(u)).arrayBuffer());
       log(`sha1 ${op.sha} ${sha1(buf)} ${buf.length}`);
     } else if (op.idle) {
-      const end = Date.now() + op.idle * 1000;
-      let o;
-      while (!(o = await online()) || o.n > 0) { if (Date.now() > end) throw new Error('still players online: ' + (o ? o.line : 'unknown')); await sleep(15000); }
-      log('nobody online');
-    } else if (op.api) {
+      const end = Date.now() + op.idle * 1000, max = op.max || 0;
+      for (let ok = 0; ok < (max ? 2 : 1);) {
+        const o = await online().catch(() => null);
+        ok = o && o.n <= max ? ok + 1 : 0;
+        if (!ok && Date.now() > end) throw new Error('still players online: ' + (o ? o.n : 'unknown'));
+        if (ok < (max ? 2 : 1)) await sleep(ok ? 10000 : 20000);
+        if (console_.length > 20000) console_.splice(0, 10000);
+      }
+      log(max ? `at most ${max} online` : 'nobody online');
+    } else if (op.recv) await recv(op.recv);
+    else if (op.api) {
       // raw client API call: {api:{method:'GET',path:'/backups',body:{...}}} (path relative to the server)
       const r = await api(op.api.path, op.api.body ? { method: op.api.method || 'POST', body: JSON.stringify(op.api.body) } : { method: op.api.method || 'GET' });
       log(`api ${op.api.method || 'GET'} ${op.api.path}`); out.push(r.slice(0, 20000));

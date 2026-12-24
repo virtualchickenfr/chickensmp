@@ -1,0 +1,34 @@
+name: Restart when quiet
+# Waits (up to about 5.7 hours) until at most "max" players are online, then restarts with the 10 s countdown of ChickenSMPRestart.
+# Own concurrency group, so "Server panel" keeps working meanwhile. Cancel the run to call it off.
+on:
+  workflow_dispatch:
+    inputs:
+      max:
+        description: 'Restart when at most this many players are online'
+        required: true
+        default: '1'
+
+concurrency:
+  group: restart-when-quiet
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --prefix /tmp/p ws@8 && ln -s /tmp/p/node_modules node_modules
+      - env:
+          PANEL_KEY: ${{ secrets.PANEL_KEY || secrets.PANNEL_KEY }}
+          MAX: ${{ inputs.max }}
+        run: |
+          export OPS=$(node -e 'console.log(JSON.stringify([{idle:20400,max:Math.max(0,parseInt(process.env.MAX)||0)},{cmd:"sr now"},{until:"Done (",timeout:300}]))')
+          node scripts/panel.mjs
