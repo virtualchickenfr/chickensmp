@@ -3,6 +3,7 @@ import { RANKS, KEYS, SHARDS, BUNDLES, EXTRAS, COMPARE, RULES, TEAM, NEWS, IP, B
 
 export { RANKS, KEYS, SHARDS, BUNDLES, EXTRAS, COMPARE, RULES, TEAM, NEWS, IP, BEDROCK_PORT, DISCORD, DISCORD_INVITE_API, TIKTOK, YOUTUBE, STATUS_API, STATUS_API_BACKUP };
 export const SITE = 'https://store.chickensmp.net';
+export const GOAL = 30; // euros a month, start value until /api/goal answers (owners change it on /stats)
 export const PENGU = 'https://penguhost.com/?ref=CHICKEN';
 
 export { SALE, saleOn } from './const.js';

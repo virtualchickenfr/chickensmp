@@ -140,6 +140,20 @@ function Days({ days }) {
       </svg></section>
   );
 }
+/** Owners enter the sales of the Discord tickets here, the goal on the website shows the sum. */
+function Sales({ tok }) {
+  const [g, setG] = useState(null); const [amount, setAmount] = useState(''); const [goal, setGoal] = useState(''); const [busy, setBusy] = useState(false);
+  const go = (body) => { setBusy(true); return call('/api/goal', tok, body).then(async (r) => { if (!r.ok) { toast(t('noConnection')); return; } const d = await r.json(); setG(d); setGoal(String(d.goal)); setAmount(''); }).catch(() => toast(t('noConnection'))).finally(() => setBusy(false)); };
+  useEffect(() => { go({}); }, []);
+  if (!g) return null;
+  return (
+    <section class="saleform"><h2>{t('goEnter')}</h2><p class="lead">{t('goalOf', { a: nf.format(g.sum), n: nf.format(g.goal) })}, {t('goSales', { n: g.sales })}</p><p>{t('goHelp')}</p>
+      <form onSubmit={(e) => { e.preventDefault(); if (amount.trim()) go({ add: amount }); }}><label>{t('goAmount')}<input inputMode="decimal" autoComplete="off" value={amount} onInput={(e) => setAmount(e.currentTarget.value)} placeholder="9.79" /></label><button class="btn fire" disabled={busy}>{t('goAdd')}</button></form>
+      <form onSubmit={(e) => { e.preventDefault(); if (goal.trim()) go({ goal }); }}><label>{t('goTarget')}<input inputMode="decimal" autoComplete="off" value={goal} onInput={(e) => setGoal(e.currentTarget.value)} /></label><button class="btn line" disabled={busy}>{t('goSet')}</button></form>
+      {g.last ? <button class="textbtn" disabled={busy} onClick={() => go({ undo: true })}>{t('goUndo', { n: nf.format(g.last) })}</button> : null}
+    </section>
+  );
+}
 function Stats() {
   const [tok, setTok] = useState(() => store.get(KEY)); const [n, setN] = useState(7); const [d, setD] = useState(null); const [err, setErr] = useState('');
   useEffect(() => { if (!tok) return undefined; const go = () => call(`/api/stats?days=${n}`, tok).then(async (r) => { if (r.status === 401) { store.del(KEY); setTok(null); } else if (r.status === 403) setErr(t('stOwner')); else if (r.ok) { setErr(''); setD(await r.json()); } else setErr(t('noConnection')); }).catch(() => setErr(t('noConnection'))); go(); const i = setInterval(go, 30000); return () => clearInterval(i); }, [tok, n]);
@@ -155,6 +169,7 @@ function Stats() {
       <header><div><h1>{t('statsH')}</h1><p>{t('statsP')}</p></div><div class="tabs" role="group">{[7, 30, 90].map((x) => <button aria-pressed={n === x ? 'true' : 'false'} onClick={() => setN(x)}>{t('stDays', { n: x })}</button>)}</div></header>
       <dl class="bignums"><div class="now"><dt>{t('stLive')}</dt><dd>{nf.format(d.live)}</dd></div>{big.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
       {d.visitors ? <p class="lead">{t('stRate', { n: Math.min(100, Math.round((copies / d.visitors) * 100)) })}</p> : null}
+      <Sales tok={tok} />
       <Days days={d.days} />
       <div class="split"><Bars title={t('stWhat')} rows={pick('c:').map(([k, v]) => [L(CLICK, k), v])} /><Bars title={t('stPages')} rows={pick('p:').map(([k, v]) => [L(PAGE, k), v])} /><Bars title={t('stFrom')} rows={pick('r:').map(([k, v]) => [k === 'direct' ? t('stDirect') : k, v])} /><Bars title={t('stCountry')} rows={pick('co:').map(([k, v]) => [country(k), v])} />
         <section class="hours"><h2>{t('stHour')}</h2><div>{hours.map((v, h) => <i style={`--v:${v / hm}`} title={`${h}:00  ${nf.format(v)}`} />)}</div><p><span>0</span><span>6</span><span>12</span><span>18</span><span>24</span></p></section>

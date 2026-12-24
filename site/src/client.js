@@ -26,6 +26,21 @@ document.addEventListener('click', (e) => {
 $('#menu')?.addEventListener('close', () => $('[data-menu]').setAttribute('aria-expanded', 'false'));
 try { if (localStorage.getItem('csmp-token')) for (const a of $$('[data-acc]')) $('span', a).textContent = a.dataset.in; } catch { /* private mode */ }
 
+// ---- monthly goal
+const goals = $$('[data-goal]');
+if (goals.length) {
+  const eur = (v) => nf.format(Math.round(v * 100) / 100);
+  fetch('/api/goal').then((r) => (r.ok ? r.json() : null)).then((g) => {
+    if (!g || !(g.goal > 0)) return;
+    for (const el of goals) {
+      const d = el.dataset; $('h3', el).textContent = $('h3', el).textContent.replace(d.goal, eur(g.goal));
+      const bar = $('.goalbar', el); bar.style.setProperty('--n', Math.min(40, Math.round(g.goal))); bar.style.setProperty('--v', Math.min(1, g.sum / g.goal));
+      const txt = d.of.replace('{a}', eur(g.sum)).replace('{n}', eur(g.goal)); bar.setAttribute('aria-label', txt); $('.goaltxt b', el).textContent = txt;
+      $('.goaltxt span', el).textContent = g.sum <= 0 ? d.zero : g.sum >= g.goal ? d.full : d.more.replace('{n}', eur(g.goal - g.sum));
+    }
+  }).catch(() => {});
+}
+
 // ---- scroll: header, hero depth, dungeon stage
 const top = $('[data-top]'); const hero = $('[data-hero]'); const stage = $('[data-stage]'); const mouse = { x: 0, y: 0, tx: 0, ty: 0 };
 let vh = innerHeight; addEventListener('resize', () => { vh = innerHeight; kick(); });

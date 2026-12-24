@@ -1,6 +1,6 @@
 import { BEDROCK_PORT, BUNDLES, COMPARE, DISCORD, EXTRAS, IP, KEYS, RANKS, RULES, saves, SHARDS, TEAM } from './data.js';
 import { CopyIp, href, Ico, Live, Pic } from './ui.jsx';
-import { Board, Price } from './home.jsx';
+import { Board, Goal, LaunchPrice, Price } from './home.jsx';
 
 export const Head = ({ art, h, p, children, m = true }) => (
   <section class={`head a-${art}`}>
@@ -52,6 +52,7 @@ export function Store({ lang, t }) {
         <p class="off"><b>−30%</b><span data-countdown data-many={t('saleDays')} data-one={t('saleDay')} /></p>
       </div></section>
       <section class="pad" id="ranks"><div class="wrap">
+        <Goal t={t} />
         <div class="sec"><h2>{t('cat')[0]}</h2><p>{t('rankP')}</p></div>
         <div class="scroll"><table class="cmp">
           <thead><tr><th><span class="vh">{t('perk')}</span></th>{RANKS.map((r) => <th scope="col" style={`--c:${r.color}`}><b>{r.name}</b><Price p={r.price} /><small>{t('once')}</small><Buy t={t} k={r.name}>{t('buy', { n: r.name })}</Buy></th>)}</tr></thead>
@@ -64,7 +65,7 @@ export function Store({ lang, t }) {
         <ul class="bundles">{BUNDLES.map((b) => <li style={`--c:${b.color}`}>
           <h3>{b.name}</h3>
           <ul>{parts(b).map((x) => <li>{x}</li>)}</ul>
-          <p><Price p={b.price} /><small>{t('bSave', { n: saves(b) })}</small></p>
+          <p><LaunchPrice t={t} p={b.price} /><small>{t('bSave', { n: saves(b) })}</small></p>
           <Buy t={t} k={b.name} cls="btn fire">{t('buyKey')}<span class="vh"> {b.name}</span></Buy>
         </li>)}</ul>
       </div></section>
@@ -74,7 +75,7 @@ export function Store({ lang, t }) {
           <tbody>{KEYS.map((k) => <tr style={`--c:${k.color}`}><th scope="row"><i />{k.name}</th><td><Price p={k.price} /></td><td><Price p={k.perks[1].split(':')[1]} /></td><td><Buy t={t} k={k.name}>{t('buyKey')}</Buy></td></tr>)}</tbody></table>
         <div class="sec" id="shards"><h2>{t('shH')}</h2><p>{t('shP')}</p></div>
         <table class="keys"><thead><tr><th scope="col">Shards</th><th scope="col">{t('shPrice')}</th><th><span class="vh">{t('buyKey')}</span></th></tr></thead>
-          <tbody>{SHARDS.map(([n, p]) => <tr style="--c:#a303f9"><th scope="row"><i />{amount(n, lang)}</th><td><Price p={p} /></td><td><Buy t={t} k={`shards_${'abcde'[SHARDS.findIndex((x) => x[0] === n)]}`}>{t('buyKey')}</Buy></td></tr>)}</tbody></table>
+          <tbody>{SHARDS.map(([n, p]) => <tr style="--c:#a303f9"><th scope="row"><i />{amount(n, lang)}</th><td><LaunchPrice t={t} p={p} /></td><td><Buy t={t} k={`shards_${'abcde'[SHARDS.findIndex((x) => x[0] === n)]}`}>{t('buyKey')}</Buy></td></tr>)}</tbody></table>
       </div></section>
       <section class="pad"><div class="wrap cols">
         <div class="sec"><h2>{t('freeH')}</h2><p>{t('freeP')}</p></div>

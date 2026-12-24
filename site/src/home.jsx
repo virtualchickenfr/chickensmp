@@ -1,6 +1,16 @@
-import { BOSSES, DAYS, DISCORD, EFFECTS, NEWS, RANKS, RELICS, salePrice } from './data.js';
+import { BOSSES, DAYS, DISCORD, EFFECTS, GOAL, NEWS, RANKS, RELICS, salePrice } from './data.js';
 import { Cmd, CopyIp, href, Ico, Live, Pic } from './ui.jsx';
 
+/** New in the store during the sale: these prices were never higher, so nothing is crossed out (that would be misleading). */
+export const LaunchPrice = ({ t, p }) => <span class="price launch"><b data-sale>{salePrice(p)}</b><b data-nosale>{p}</b><small data-sale>{t('launch', { p })}</small></span>;
+/** Monthly goal: every block is one euro. Amounts come from /api/goal, without it only the goal is shown. */
+export const Goal = ({ t }) => (
+  <div class="goal" data-goal={GOAL} data-of={t('goalOf')} data-zero={t('goalZero')} data-more={t('goalMore')} data-full={t('goalFull')}>
+    <div><h3>{t('goalH', { n: GOAL })}</h3><p>{t('goalP')}</p></div>
+    <div class="goalbar" role="img" aria-label={t('goalH', { n: GOAL })}><i /></div>
+    <p class="goaltxt" aria-live="polite"><b /><span /></p>
+  </div>
+);
 export const Price = ({ p }) => <span class="price"><s data-sale>{p}</s> <b data-sale>{salePrice(p)}</b><b data-nosale>{p}</b></span>;
 const Relic = ({ id, s = 96 }) => <img src={`/img/relics/${id}.webp`} alt="" width={s} height={s} loading="lazy" />;
 
@@ -159,6 +169,7 @@ const Ranks = ({ lang, t }) => (
       <div class="sec"><h2>{t('rankH')}</h2><p>{t('rankP')}</p></div>
       <ul class="ranklist">{RANKS.map((r) => <li style={`--c:${r.color}`}><a href={href(lang, '/store')} data-track="compare"><h3>{r.name}</h3><Price p={r.price} /><span>{t('once')}</span></a></li>)}</ul>
       <a class="quiet" href={href(lang, '/store')} data-track="compare">{t('rankGo')}</a>
+      <Goal t={t} />
     </div>
   </section>
 );
