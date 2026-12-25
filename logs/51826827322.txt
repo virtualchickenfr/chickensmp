@@ -1,0 +1,103 @@
+run 51826827322 – test world for the new spawn
+
+[18:08:50] server state: running, ram 3.7 GB, disk 64.8 GB
+[18:08:54] //spawn2-world.zip: 1924653 bytes, arrived unchanged
+[18:08:54] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/spawn2-world.zip -> //spawn2-world.zip
+[18:08:54] api POST /files/decompress
+
+[18:08:55] ls /Spawn2
+             326  2026-12-25T19:07  paper-world.yml
+            1562  2026-12-25T19:07  level.dat
+    d       4096  2026-12-25T19:08  data
+    d       4096  2026-12-25T19:08  poi
+    d       4096  2026-12-25T19:08  region
+[18:08:55] ls /Spawn2/region
+         2625536  2026-12-25T19:07  r.0.0.mca
+         2502656  2026-12-25T19:07  r.0.-1.mca
+         2502656  2026-12-25T19:07  r.-1.0.mca
+         2441216  2026-12-25T19:07  r.-1.-1.mca
+[18:08:57] > mv import Spawn2 normal
+    mv import Spawn2 normal
+    [19:08:55 INFO]: Starting import of world 'Spawn2'...
+    [19:08:55 ERROR]: [Multiverse-Core] Failed to create bukkit world: Spawn2
+    [19:08:55 WARN]: java.lang.RuntimeException: java.nio.file.AccessDeniedException: ./Spawn2/session.lock
+    [19:08:55 WARN]: 	at org.bukkit.craftbukkit.CraftServer.createWorld(CraftServer.java:1219)
+    [19:08:55 WARN]: 	at org.bukkit.Bukkit.createWorld(Bukkit.java:828)
+    [19:08:55 WARN]: 	at org.bukkit.WorldCreator.createWorld(WorldCreator.java:494)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.core.world.WorldManager.lambda$createBukkitWorld$9f2048fa$1(WorldManager.java:1003)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.external.vavr.control.Try.of(Try.java:81)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.core.world.WorldManager.createBukkitWorld(WorldManager.java:1001)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.core.utils.result.Attempt$Success.mapAttempt(Attempt.java:425)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.core.world.WorldManager.doImportWorld(WorldManager.java:385)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.core.utils.result.Attempt$Success.mapAttempt(Attempt.java:425)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.core.world.WorldManager.lambda$importWorld$45(WorldManager.java:349)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.external.vavr.control.Option.getOrElse(Option.java:340)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.core.world.WorldManager.lambda$importWorld$46(WorldManager.java:349)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.core.utils.result.Attempt$Success.mapAttempt(Attempt.java:425)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.core.world.WorldManager.importWorld(WorldManager.java:347)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.core.commands.ImportCommand.onImportCommand(ImportCommand.java:69)
+    [19:08:55 WARN]: 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+    [19:08:55 WARN]: 	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.external.acf.commands.RegisteredCommand.invoke(RegisteredCommand.java:152)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.external.acf.commands.BaseCommand.executeCommand(BaseCommand.java:583)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.external.acf.commands.BaseCommand.execute(BaseCommand.java:518)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.external.acf.commands.RootCommand.execute(RootCommand.java:101)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.core.command.MVRootCommand.execute(MVRootCommand.java:19)
+    [19:08:55 WARN]: 	at multiverse-core-5.8.1.jar//org.mvplugins.multiverse.external.acf.commands.BukkitRootCommand.execute(BukkitRootCommand.java:84)
+    [19:08:55 WARN]: 	at io.papermc.paper.command.brigadier.bukkit.BukkitCommandNode$BukkitBrigCommand.run(BukkitCommandNode.java:83)
+    [19:08:55 WARN]: 	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73)
+    [19:08:55 WARN]: 	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30)
+    [19:08:55 WARN]: 	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13)
+    [19:08:55 WARN]: 	at net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8)
+    [19:08:55 WARN]: 	at net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5)
+    [19:08:55 WARN]: 	at net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:104)
+    [19:08:55 WARN]: 	at net.minecraft.commands.Commands.executeCommandInContext(Commands.java:469)
+    [19:08:55 WARN]: 	at net.minecraft.commands.Commands.performCommand(Commands.java:374)
+    [19:08:55 WARN]: 	at net.minecraft.commands.Commands.performCommand(Commands.java:362)
+    [19:08:55 WARN]: 	at net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:353)
+    [19:08:55 WARN]: 	at net.minecraft.server.dedicated.DedicatedServer.handleConsoleInputs(DedicatedServer.java:594)
+    [19:08:55 WARN]: 	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:550)
+    [19:08:55 WARN]: 	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1833)
+    [19:08:55 WARN]: 	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1611)
+    [19:08:55 WARN]: 	at net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427)
+    [19:08:55 WARN]: 	at net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667)
+    [19:08:55 WARN]: 	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335)
+    [19:08:55 WARN]: 	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
+    [19:08:55 WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1474)
+    [19:08:55 WARN]: Caused by: java.nio.file.AccessDeniedException: ./Spawn2/session.lock
+    [19:08:55 WARN]: 	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:90)
+    [19:08:55 WARN]: 	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106)
+    [19:08:55 WARN]: 	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111)
+    [19:08:55 WARN]: 	at java.base/sun.nio.fs.UnixFileSystemProvider.newFileChannel(UnixFileSystemProvider.java:213)
+    [19:08:55 WARN]: 	at java.base/java.nio.channels.FileChannel.open(FileChannel.java:301)
+    [19:08:55 WARN]: 	at java.base/java.nio.channels.FileChannel.open(FileChannel.java:353)
+    [19:08:55 WARN]: 	at net.minecraft.util.DirectoryLock.create(DirectoryLock.java:22)
+    [19:08:55 WARN]: 	at net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.<init>(LevelStorageSource.java:431)
+    [19:08:55 WARN]: 	at net.minecraft.world.level.storage.LevelStorageSource.validateAndCreateAccess(LevelStorageSource.java:346)
+    [19:08:55 WARN]: 	at org.bukkit.craftbukkit.CraftServer.createWorld(CraftServer.java:1217)
+    [19:08:55 WARN]: 	... 42 more
+    [19:08:55 INFO]: Bukkit failed to create world 'Spawn2': java.nio.file.AccessDeniedException: ./Spawn2/session.lock
+    [19:08:55 INFO]: See console for more details.
+[18:09:03] waited 6s
+[18:09:05] > mv modify Spawn2 set allow-flight true
+    mv modify Spawn2 set allow-flight true
+    [19:09:03 INFO]: Error: World Spawn2 is not a multiverse world.
+    [19:09:03 INFO]: Usage: mv modify [world] <set|add|remove|reset> <property> [value]
+[18:09:06] > mv modify Spawn2 set alias NewSpawn
+    mv modify Spawn2 set alias NewSpawn
+    [19:09:05 INFO]: Error: World Spawn2 is not a multiverse world.
+    [19:09:05 INFO]: Usage: mv modify [world] <set|add|remove|reset> <property> [value]
+    [19:09:06 INFO]: Medium10 issued server command: /shop
+[18:09:08] > rg flag __global__ -w Spawn2 build deny
+    rg flag __global__ -w Spawn2 build deny
+    [19:09:06 INFO]: No world by that exact name found.
+[18:09:10] > rg flag __global__ -w Spawn2 mob-spawning deny
+    rg flag __global__ -w Spawn2 mob-spawning deny
+    [19:09:08 INFO]: No world by that exact name found.
+[18:09:11] > mv info Spawn2
+    mv info Spawn2
+    [19:09:10 INFO]: Error: World Spawn2 is not a loaded multiverse world.
+    [19:09:10 INFO]: Usage: mv info [world] [--page <page>] [--filter <filter>]
+[18:09:13] > tps
+    tps
+    [19:09:12 INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 20.0
