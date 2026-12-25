@@ -1,104 +1,91 @@
-run 51831302149 – spawn setup: read 7
+run 51831436614 – spawn setup: read 8
 
-[18:45:22] server state: running, ram 4.7 GB, disk 64.8 GB
-[18:45:23] sha1 /plugins/ChickenSMPAC-plus.jar c86c2b783ba2cc1754c5af585c78efebf0c32eda 141079
-[18:45:25] > execute in minecraft:spawn1 run data get block -203 -51 413
-    execute in minecraft:spawn1 run data get block -203 -51 413
-    [19:45:23 INFO]: -203, -51, 413 has the following block data: {z: 413, id: "minecraft:shulker_box", y: -51, x: -203, components: {}}
-[18:45:26] > execute in minecraft:spawn1 run data get block -198 -51 405
-    execute in minecraft:spawn1 run data get block -198 -51 405
-    [19:45:25 INFO]: -198, -51, 405 has the following block data: {z: 405, id: "minecraft:shulker_box", y: -51, x: -198, components: {}}
-[18:45:28] > execute in minecraft:spawn1 run data get block -192 -51 404
-    execute in minecraft:spawn1 run data get block -192 -51 404
-    [19:45:26 INFO]: -192, -51, 404 has the following block data: {z: 404, id: "minecraft:shulker_box", y: -51, x: -192, components: {}}
-[18:45:30] > execute in minecraft:spawn1 if block -203 -51 413 minecraft:chest
-    execute in minecraft:spawn1 if block -203 -51 413 minecraft:chest
-    [19:45:28 INFO]: Test failed
-[18:45:31] > execute in minecraft:spawn1 if block -203 -51 413 minecraft:ender_chest
-    execute in minecraft:spawn1 if block -203 -51 413 minecraft:ender_chest
-    [19:45:30 INFO]: Test failed
-[18:45:33] > execute in minecraft:spawn1 if block -203 -51 413 minecraft:barrier
-    execute in minecraft:spawn1 if block -203 -51 413 minecraft:barrier
-    [19:45:31 INFO]: Test failed
-[18:45:35] > execute in minecraft:spawn1 if block -203 -51 413 minecraft:player_head
-    execute in minecraft:spawn1 if block -203 -51 413 minecraft:player_head
-    [19:45:33 INFO]: Test failed
-[18:45:36] > execute in minecraft:spawn1 run execute as @e[type=item_display,tag=rtp_globe,limit=1] run data get entity @s
-    execute in minecraft:spawn1 run execute as @e[type=item_display,tag=rtp_globe,limit=1] run data get entity @s
-[18:45:36] ls /world/datapacks/rtpglobe/data/rtpglobe/function
-             792  2026-10-31T01:52  step.mcfunction
-             128  2026-10-31T01:52  loop.mcfunction
-              85  2026-10-31T01:52  load.mcfunction.bak-2026-12-22-fps
-             135  2026-12-22T20:53  load.mcfunction
-    d       4096  2026-12-22T20:53  crates
-[18:45:38] > rg flags -w Spawn2 __global__
-    rg flags -w Spawn2 __global__
-    [19:45:37 INFO]: ------------ Flags for __global__ ------------
-    passthrough* ............................................Allow Deny 
-    nonplayer-protection-domains ............................String 
-    build* ..................................................Allow Deny 
-    block-break .............................................Allow Deny 
-    block-place .............................................Allow Deny 
-    use .....................................................Allow Deny 
-    interact ................................................Allow Deny 
-    damage-animals ..........................................Allow Deny 
-    pvp .....................................................Allow Deny 
-    sleep ...................................................Allow Deny 
-    respawn-anchors .........................................Allow Deny 
-    tnt .....................................................Allow Deny 
-    chest-access ............................................Allow Deny 
-    vehicle-place ...........................................Allow Deny 
-    vehicle-destroy .........................................Allow Deny 
-    lighter .................................................Allow Deny 
-    ride ....................................................Allow Deny 
-    potion-splash ...........................................Allow Deny 
-    --------------- Page 1 of 6 >>> ---------------
-[18:45:40] > lp group hero meta info
-    lp group hero meta info
-    [19:45:38 INFO]: [LP] hero (Plus)'s Prefixes
-    [19:45:38 INFO]: [LP] -> 2 - 'PLUS ✦ ' (inherited from self) 
-    [19:45:38 INFO]: [LP] -> 1 - '' (inherited from default) 
-    [19:45:38 INFO]: [LP] hero (Plus)'s Suffixes
-    [19:45:39 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from default) 
-    [19:45:39 INFO]: [LP] hero (Plus)'s Meta
-    [19:45:39 INFO]: [LP] -> npcrank = 'PLUS ✦ ' (inherited from self) 
-    [19:45:39 INFO]: [LP] -> scorerank = 'PLUS ✦' (inherited from self) 
-    [19:45:39 INFO]: [LP] -> default = 'true' (inherited from default) 
-    [19:45:39 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from default) 
-    [19:45:39 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from default) 
-    [19:45:39 INFO]: Klopps_der_Mops issued server command: /afk
-[18:45:42] > mv info Spawn2
-    mv info Spawn2
-    [19:45:40 INFO]: ---- World Info: Spawn2 ----
-    [19:45:40 INFO]: World Key: minecraft:spawn2
-    [19:45:40 INFO]: World Name: Spawn2
-    [19:45:40 INFO]: World Alias: empty
-    [19:45:40 INFO]: World UID: 7dd10f72-e869-43b8-9575-08e5b6773d74
-    [19:45:40 INFO]: Game Mode: SURVIVAL
-    [19:45:40 INFO]: Difficulty: EASY
-    [19:45:40 INFO]: Spawn Location: X: 0 Y: 65 Z: 14 P: 0 Y: -180
-    [19:45:40 INFO]: Respawn World: empty
-    [19:45:40 INFO]: Bed Respawn: true
-    [19:45:40 INFO]: Anchor Respawn: true
-    [19:45:40 INFO]: Seed: -6368977799475055518
-    [19:45:40 INFO]: Environment: NORMAL
-    [19:45:40 INFO]: World Type: FLAT
-    [19:45:40 INFO]: Biome: empty
-    [19:45:40 INFO]: Generator: empty
-    [19:45:40 INFO]: Generator Settings: empty
-    [19:45:40 INFO]: Generate Structures: false
-    [19:45:40 INFO]: Auto Load: true
-    [19:45:40 INFO]: Keep Spawn In Memory: false
-    [19:45:40 INFO]: Entry Fee: FREE!
-    [19:45:40 INFO]: World Scale: 1.0
-    [19:45:40 INFO]: Weather Enabled: true
-    [19:45:40 INFO]: Allow Flight: true
-    [19:45:40 INFO]: Grant Advancements: true
-    [19:45:40 INFO]: Auto Heal: true
-    [19:45:40 INFO]: Hunger Depletes: true
-    [19:45:40 INFO]: PVP Enabled: true
-    [19:45:40 INFO]: Portal Form: ALL
-    [19:45:40 INFO]: Player Limit: -1
-    [19:45:40 INFO]: World Blacklist: empty
-[18:45:44] waited 2s
-    [19:45:42 INFO]: Klopps_der_Mops issued server command: /afkmenu
+[18:46:24] server state: running, ram 4.7 GB, disk 64.8 GB
+[18:46:24] ls /world/datapacks/rtpglobe/data/rtpglobe/function/crates
+             176  2026-12-20T19:49  tick.mcfunction.bak-2026-12-22-fps
+              88  2026-12-20T19:49  tick.mcfunction.bak-2026-12-20-opt
+             176  2026-12-22T20:53  tick.mcfunction
+              80  2026-12-22T20:53  loop.mcfunction
+             511  2026-10-31T02:09  fx.mcfunction.bak-2026-12-22-fps
+             512  2026-12-22T20:53  fx.mcfunction
+             491  2026-10-31T02:09  c_supreme.mcfunction
+             486  2026-10-31T02:09  c_plus.mcfunction
+             493  2026-10-31T02:09  c_crimson.mcfunction
+             489  2026-10-31T02:09  c_core.mcfunction
+             493  2026-10-31T02:09  c_cherry.mcfunction
+             497  2026-10-31T02:09  c_basic.mcfunction
+[18:46:24] read /world/datapacks/rtpglobe/data/rtpglobe/function/step.mcfunction (792 chars)
+-----8<-----
+scoreboard players add @s rtp_spin 1
+execute if score @s rtp_spin matches 4.. run scoreboard players set @s rtp_spin 0
+execute if score @s rtp_spin matches 0 run data merge entity @s {start_interpolation:0,interpolation_duration:20,transformation:{left_rotation:[0f,0f,0f,1f]}}
+execute if score @s rtp_spin matches 1 run data merge entity @s {start_interpolation:0,interpolation_duration:20,transformation:{left_rotation:[0f,0.70710677f,0f,0.70710677f]}}
+execute if score @s rtp_spin matches 2 run data merge entity @s {start_interpolation:0,interpolation_duration:20,transformation:{left_rotation:[0f,1f,0f,0f]}}
+execute if score @s rtp_spin matches 3 run data merge entity @s {start_interpolation:0,interpolation_duration:20,transformation:{left_rotation:[0f,0.70710677f,0f,-0.70710677f]}}
+
+-----8<-----
+[18:46:25] read /world/datapacks/rtpglobe/data/rtpglobe/function/loop.mcfunction (128 chars)
+-----8<-----
+execute as @e[type=minecraft:item_display,tag=rtp_globe] run function rtpglobe:step
+schedule function rtpglobe:loop 20t replace
+
+-----8<-----
+[18:46:25] read /world/datapacks/rtpglobe/data/rtpglobe/function/load.mcfunction (135 chars)
+-----8<-----
+scoreboard objectives add rtp_spin dummy
+schedule function rtpglobe:loop 20t replace
+schedule function rtpglobe:crates/loop 2t replace
+
+-----8<-----
+[18:46:25] ls /Spawn1/region
+          438272  2026-09-29T14:35  r.1.2.mca
+         2764800  2026-09-29T14:35  r.1.1.mca
+         2408448  2026-09-29T14:35  r.1.0.mca
+          696320  2026-09-29T14:35  r.1.-2.mca
+         2777088  2026-09-29T14:35  r.1.-1.mca
+          405504  2026-12-24T12:10  r.0.5.mca
+         4206592  2026-12-24T12:10  r.0.4.mca
+         1159168  2026-12-24T12:10  r.0.3.mca
+          974848  2026-12-23T13:23  r.0.2.mca
+         4210688  2026-12-25T19:32  r.0.1.mca
+         4243456  2026-12-25T19:33  r.0.0.mca
+          966656  2026-09-29T14:34  r.0.-2.mca
+         4227072  2026-12-20T14:18  r.0.-1.mca
+         1511424  2026-12-24T21:59  r.-9.1.mca
+         3379200  2026-12-24T21:59  r.-9.0.mca
+         1585152  2026-12-24T21:59  r.-8.1.mca
+         3284992  2026-12-24T21:59  r.-8.0.mca
+         1568768  2026-12-24T21:59  r.-7.1.mca
+         3293184  2026-12-24T21:59  r.-7.0.mca
+         1556480  2026-12-24T21:59  r.-6.1.mca
+         3284992  2026-12-24T21:59  r.-6.0.mca
+         1585152  2026-12-24T21:59  r.-5.1.mca
+         3284992  2026-12-24T21:59  r.-5.0.mca
+          745472  2026-12-21T19:29  r.-40.71.mca
+          118784  2026-12-21T19:29  r.-40.70.mca
+         1957888  2026-12-24T21:59  r.-4.1.mca
+         3665920  2026-12-24T21:59  r.-4.0.mca
+         1236992  2026-12-21T19:29  r.-39.71.mca
+          192512  2026-12-21T19:29  r.-39.70.mca
+         1884160  2026-12-24T21:59  r.-3.1.mca
+         4042752  2026-12-24T21:59  r.-3.0.mca
+          360448  2026-12-20T00:10  r.-3.-2.mca
+         2891776  2026-12-20T00:10  r.-3.-1.mca
+         1007616  2026-12-23T13:23  r.-2.2.mca
+         3035136  2026-12-24T21:59  r.-2.1.mca
+         4210688  2026-12-24T21:59  r.-2.0.mca
+          929792  2026-12-20T00:10  r.-2.-2.mca
+         4206592  2026-12-20T00:10  r.-2.-1.mca
+         1585152  2026-12-25T13:23  r.-11.1.mca
+         2957312  2026-12-25T13:23  r.-11.0.mca
+         1908736  2026-12-25T13:23  r.-10.1.mca
+         3756032  2026-12-25T13:23  r.-10.0.mca
+          167936  2026-12-24T12:10  r.-1.5.mca
+         1712128  2026-12-24T12:10  r.-1.4.mca
+          458752  2026-12-24T12:10  r.-1.3.mca
+         2371584  2026-12-23T13:12  r.-1.2.mca
+         4222976  2026-12-25T19:32  r.-1.1.mca
+         4358144  2026-12-25T19:44  r.-1.0.mca
+          786432  2026-09-29T14:32  r.-1.-2.mca
+         4198400  2026-12-20T14:18  r.-1.-1.mca
+[18:46:27] saved /Spawn1/region/r.-1.0.mca (4358144 bytes) -> files/s2-r.-1.0.mca
