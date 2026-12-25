@@ -1,58 +1,672 @@
-run 51802706886 – sus compare
+run 51802800587 – cheatguard context
 
-[14:52:56] server state: running, ram 4.4 GB, disk 64.8 GB
-[14:52:58] > sus Z4QO
-    sus Z4QO
-    [15:52:57 INFO]: SUS » No flags recorded for Z4QO.
-[14:53:00] > sus kyngzx2
-    sus kyngzx2
-    [15:52:58 INFO]: SUS » kyngzx2 SUSPICIOUS offline
-    [15:52:58 INFO]: Score: 1718 / 40 (2214 flags, never expires)
-    [15:52:58 INFO]: Sus alerts: 4x, first flag 24.12.2026 16:19, last 25.12.2026 09:59
-    [15:52:58 INFO]: Top checks: Simulation (A) x1494, AntiKB (A) x325, GroundSpoof (A) x169, Post (A) x158, MultiActions (C) x19
-    [15:52:58 INFO]: Last flags:
-    [15:52:58 INFO]:  - Simulation (A) VL 3, 5h ago .420000
-    [15:52:58 INFO]:  - AntiKB (A) VL 1, 5h ago o: .420000
-    [15:52:58 INFO]:  - Simulation (A) VL 2, 5h ago .412891
-    [15:52:58 INFO]:  - Simulation (A) VL 1, 5h ago .412025
-    [15:52:58 INFO]:  - Simulation (A) VL 0, 5h ago .421397
-    [15:52:58 INFO]: [History] [Punish] [Delete]
-[14:53:01] > sus Medium10
-    sus Medium10
-    [15:53:00 INFO]: SUS » Medium10 SUSPICIOUS ● online
-    [15:53:00 INFO]: Score: 1555.5 / 40 (2265 flags, never expires)
-    [15:53:00 INFO]: Sus alerts: 26x, first flag 19.12.2026 18:24, last 25.12.2026 15:52
-    [15:53:00 INFO]: Top checks: Simulation (A) x1592, FastBreak (A) x210, Phase (A) x146, AirLiquidPlace (A) x108, GroundSpoof (A) x90
-    [15:53:00 INFO]: Last flags:
-    [15:53:00 INFO]:  - AirLiquidPlace (A) VL 83, 10s ago 
-    [15:53:00 INFO]:  - AirLiquidPlace (A) VL 82, 10s ago 
-    [15:53:00 INFO]:  - AirLiquidPlace (A) VL 81, 10s ago 
-    [15:53:00 INFO]:  - AirLiquidPlace (A) VL 80, 10s ago 
-    [15:53:00 INFO]:  - AirLiquidPlace (A) VL 79, 10s ago 
-    [15:53:00 INFO]: [TP] [Watch] [History] [Punish] [Delete]
-[14:53:03] > sus Leogaus123
-    sus Leogaus123
-    [15:53:02 INFO]: SUS » Leogaus123 SUSPICIOUS offline
-    [15:53:02 INFO]: Score: 489.5 / 40 (851 flags, never expires)
-    [15:53:02 INFO]: Sus alerts: 11x, first flag 20.12.2026 18:14, last 25.12.2026 14:50
-    [15:53:02 INFO]: Top checks: Simulation (A) x754, AirLiquidBreak (A) x30, AntiKB (A) x20, GroundSpoof (A) x15, BadPackets (J) x12
-    [15:53:02 INFO]: Last flags:
-    [15:53:02 INFO]:  - Simulation (A) VL 37, 1h ago .334367
-    [15:53:02 INFO]:  - Phase (A) VL 0, 1h ago 
-    [15:53:02 INFO]:  - AntiKB (A) VL 3, 1h ago o: .007437
-    [15:53:02 INFO]:  - Simulation (A) VL 36, 1h ago .002261
-    [15:53:02 INFO]:  - Simulation (A) VL 35, 1h ago .014588
-    [15:53:02 INFO]: [History] [Punish] [Delete]
-[14:53:05] > sus BanPending
-    sus BanPending
-    [15:53:03 INFO]: SUS » BanPending SUSPICIOUS offline
-    [15:53:03 INFO]: Score: 1039 / 40 (1830 flags, never expires)
-    [15:53:03 INFO]: Sus alerts: 15x, first flag 20.12.2026 15:38, last 25.12.2026 15:41
-    [15:53:03 INFO]: Top checks: Simulation (A) x1530, AirLiquidBreak (A) x118, NoSlow (A) x66, AntiKB (A) x25, GroundSpoof (A) x18
-    [15:53:03 INFO]: Last flags:
-    [15:53:03 INFO]:  - PositionBreak (A) VL 2, 11m ago action=START_DIGGING, face=SOUTH
-    [15:53:03 INFO]:  - AirLiquidBreak (A) VL 2, 11m ago block=air, type=START_DIGGING
-    [15:53:03 INFO]:  - Simulation (A) VL 13, 16m ago .004472
-    [15:53:03 INFO]:  - Simulation (A) VL 12, 16m ago .004914
-    [15:53:03 INFO]:  - Simulation (A) VL 11, 16m ago .005400
-    [15:53:03 INFO]: [History] [Punish] [Delete]
+[14:53:45] server state: running, ram 4.4 GB, disk 64.8 GB
+[14:53:46] log /logs/2026-12-25-5.log.gz (18813 chars, grep Z4QO|cheat|meteor|clientside|Leogaus123 (issued|joined|left))
+-----8<-----
+ - AntiFlood (1.0.0), AttributeSwapFixer (1.0), Auction (1.0.22), AuraOwner (1.0.0), AxiomPaper (6.0.1+1.21.11), CheatGuard (1.2.2), ChickenQuests (1.0.0), ChickenSMPAC (2.1.2), ChickenSMPAC-plus (1.10.0), ChickenSMPAdmin (1.0.0), ChickenSMPAirdrop (1.0.0), ChickenSMPAntiLag (1.0.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPAutoFish (1.0.0), ChickenSMPBoards (1.25.2), ChickenSMPBorderFix (1.1.0), ChickenSMPBoss (1.0.4), ChickenSMPCPvP (1.0.1), ChickenSMPChat (1.0.0), ChickenSMPChickenRun (1.0.0), ChickenSMPCodes (1.0.0), ChickenSMPDaily (1.2.0), ChickenSMPDuels (1.0.0), ChickenSMPDungeons (1.10.0), ChickenSMPEnderchest (1.0.0), ChickenSMPEvents (1.16.0), ChickenSMPExtras (1.8.0), ChickenSMPFarms (1.1.0), ChickenSMPGifts (1.1.1), ChickenSMPGuiClean (1.2.0), ChickenSMPInput (1.0.0), ChickenSMPJoinAlert (1.0.0), ChickenSMPKeyAll (1.2.2), ChickenSMPKillEffects (5.0.0), ChickenSMPLagGuard (1.0.0), ChickenSMPLogo (1.0.1), ChickenSMPMiniGames (1.0.0), ChickenSMPMoneyBat (1.0.1), ChickenSMPNewYear (1.0.0), ChickenSMPNick (1.2.3), ChickenSMPNpcFX (1.4.0), ChickenSMPPackHost (1.3.0), ChickenSMPPayHistory (1.0.0), ChickenSMPReferral (1.0.0), ChickenSMPRestart (1.0.0), ChickenSMPShield (1.1.0), ChickenSMPSign (1.3.0), ChickenSMPSpawn (1.0.0), ChickenSMPStocks (4.0.0), ChickenSMPTotemPop (1.0.0), ChickenSMPTpAll (1.0.0), ChickenSMPWebAdmin (1.0.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.0.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.1), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LowestPrefix (1.1.0), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), RtpLock (1.0.1), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
+[14:13:06] [Server thread/INFO]: [CheatGuard] Loading server plugin CheatGuard v1.2.2
+[14:13:18] [Server thread/INFO]: [CheatGuard] Enabling CheatGuard v1.2.2
+[14:13:18] [Server thread/INFO]: [CheatGuard] Bedrock players are recognised by: GeyserApiBase + FloodgateApi
+[14:13:18] [Server thread/INFO]: [CheatGuard] ModDetector is not used.
+[14:13:18] [Server thread/INFO]: [CheatGuard] observe-only is on: nobody is set back or punished.
+[14:13:34] [Netty Epoll IO #3/INFO]: [ChickenSMPAuth] Premium account verified: Z4QO (18520739-7622-4132-a4ae-a1b33716ad78)
+[14:13:34] [User Authenticator #0/INFO]: UUID of player Z4QO is 18520739-7622-4132-a4ae-a1b33716ad78
+[14:13:50] [Server thread/INFO]: Leogaus123 issued server command: /shop
+[14:17:08] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "" for player Z4QO, which is not a valid number.
+[14:17:08] [Server thread/INFO]: [+] Z4QO
+[14:17:08] [Server thread/INFO]: Z4QO[/x.x.x.x:52437] logged in with entity id 931 at ([world]239.5335276964463, 61.6875, -623.5171166708737)
+[14:17:17] [Server thread/INFO]: Z4QO issued server command: /home 2
+[14:17:25] [Server thread/INFO]: Z4QO issued server command: /home 1
+[14:18:28] [Server thread/INFO]: Leogaus123 issued server command: /spawn
+[14:18:30] [Server thread/INFO]: Z4QO issued server command: /sell
+[14:18:32] [Server thread/INFO]: Leogaus123 issued server command: /spawn
+[14:18:34] [Server thread/INFO]: Leogaus123 issued server command: /spawn
+[14:18:36] [Server thread/INFO]: Leogaus123 issued server command: /spawn
+[14:18:58] [Server thread/INFO]: Leogaus123 issued server command: /rtp
+[14:18:58] [Server thread/INFO]: Z4QO issued server command: /sell
+[14:18:58] [Server thread/INFO]: Leogaus123 issued server command: /rtp world
+[14:19:08] [Server thread/INFO]: Z4QO issued server command: /shop
+[14:20:13] [Server thread/INFO]: Z4QO issued server command: /shop
+[14:20:26] [Server thread/INFO]: SUS » Z4QO looks suspicious: 1581.5 points (Post (A) x879, Simulation (A) x537, BadPackets (J) x201) [Info] [TP] [Watch]
+[14:21:20] [Async Chat Thread - #4/INFO]: Z4QO: WE
+[14:21:21] [Server thread/INFO]: ADMIN » Added $100K to Z4QO. New balance: $42.72M.
+[14:22:06] [Server thread/INFO]: Z4QO issued server command: /sell
+[14:22:09] [Server thread/INFO]: CarbonCPVP issued server command: /cheatguard check Z4QO
+[14:22:10] [Server thread/INFO]: Z4QO issued server command: /rtp
+[14:22:12] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[14:22:12] [Server thread/INFO]: Leogaus123 issued server command: /shop
+[14:22:19] [Server thread/INFO]: CarbonCPVP issued server command: /cheatguard mod Z4QO
+[14:22:28] [Server thread/INFO]: CarbonCPVP issued server command: /cheatguard mod Z4QO meteor
+[14:22:28] [Folia Async Scheduler Thread #33/INFO]: [CheatGuard] Z4QO failed Mods x1 (cheat: meteor)
+[14:22:50] [Server thread/INFO]: Z4QO issued server command: /afk
+[14:23:07] [Server thread/INFO]: Z4QO issued server command: /shop
+[14:23:57] [Server thread/INFO]: CarbonCPVP issued server command: /tp Z4QO
+[14:24:54] [Server thread/INFO]: Z4QO issued server command: /rtp
+[14:24:54] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[14:24:59] [Server thread/INFO]: ANTIXRAY » Player Z4QO:
+[14:25:00] [Server thread/INFO]: CHEATGUARD » Z4QO (Java 1.21.11, 22ms, mods: meteor)
+[14:25:02] [Server thread/INFO]: Grim » Showing session history for Z4QO [1/3]
+[14:25:05] [Server thread/INFO]: CarbonCPVP issued server command: /tp Z4QO
+[14:25:30] [Server thread/INFO]: SUS » Z4QO SUSPICIOUS ● online
+[14:25:32] [Server thread/INFO]: CHICKENSMP AC » Z4QO has a clean record.
+[14:25:51] [Server thread/INFO]: Grim » Showing Z4QO's session 33 details:
+[14:25:51] [Server thread/INFO]: SUS » Z4QO looks suspicious: 1589.5 points (Post (A) x884, Simulation (A) x543, BadPackets (J) x201) [Info] [TP] [Watch]
+[14:25:53] [Server thread/INFO]: Grim » Showing Z4QO's session 35 details:
+[14:25:55] [Server thread/INFO]: 2acceike issued server command: /sus tp Z4QO
+[14:25:56] [Server thread/INFO]: Grim » Showing Z4QO's session 29 details:
+[14:25:58] [Server thread/INFO]: 3. Z4QO - 1589.5 pts | Post (A) x884, Simulation (A) x543 ● [x]
+[14:26:18] [Async Chat Thread - #5/INFO]: Z4QO: Medium10 ich warte btw immer noch
+[14:26:27] [Server thread/INFO]: CarbonCPVP issued server command: /tp Z4QO
+[14:26:33] [Server thread/INFO]: Medium10 issued server command: /tp Z4QO
+[14:26:45] [Async Chat Thread - #5/INFO]: Z4QO: warum hat trident jetzt cooldown?
+[14:26:48] [Server thread/INFO]: Leogaus123 issued server command: /spawn
+[14:26:50] [Server thread/INFO]: Leogaus123 issued server command: /spawn
+[14:26:52] [Server thread/INFO]: Leogaus123 issued server command: /spawn
+[14:26:54] [Server thread/INFO]: Medium10 issued server command: /tp Z4QO
+[14:27:30] [Server thread/INFO]: CarbonCPVP issued server command: /tp Z4QO
+[14:27:41] [Server thread/INFO]: ADMIN » Added $8.5K to Z4QO. New balance: $42.91M.
+[14:27:41] [Server thread/INFO]: ADMIN » Added 25 shards to Z4QO. New total: 2.24K.
+[14:27:41] [Folia Async Scheduler Thread #42/INFO]: KEYS » add 1 basic key(s) for Z4QO. Balance: 12.
+[14:27:50] [Server thread/INFO]: Medium10 issued server command: /tp Z4QO
+[14:27:53] [Server thread/INFO]: CarbonCPVP issued server command: /tp Z4QO
+[14:28:20] [Server thread/INFO]: CarbonCPVP issued server command: /ban Z4QO 4d @hacking
+[14:28:20] [Server thread/INFO]: [ChickenSMPAC-plus] Ban animation: CarbonCPVP -> /ban Z4QO 4d @hacking
+[14:28:21] [Server thread/INFO]: CarbonCPVP issued server command: /tp Z4QO
+[14:28:23] [Server thread/INFO]: Z4QO lost connection: CHICKENSMP
+[14:28:23] [Server thread/INFO]: [voicechat] Disconnecting client Z4QO
+[14:28:23] [Server thread/INFO]: [-] Z4QO
+[14:28:23] [Server thread/INFO]: CHICKENSMP AC » Z4QO was banned for 1mo by CarbonCPVP. (Unfair advantage (hacked client)) #U2PDL7
+[14:28:23] [Server thread/INFO]: [ChickenSMPAC-plus] Removed Z4QO from /sus (banned).
+[14:28:56] [Server thread/INFO]: CarbonCPVP issued server command: /tp Z4QO
+[14:31:53] [Netty Epoll IO #2/INFO]: [ChickenSMPAuth] Premium account verified: Z4QO (18520739-7622-4132-a4ae-a1b33716ad78)
+[14:31:53] [User Authenticator #4/INFO]: Disconnecting Z4QO (/x.x.x.x:50979): CHICKENSMP
+[14:31:53] [User Authenticator #4/INFO]: UUID of player Z4QO is 18520739-7622-4132-a4ae-a1b33716ad78
+[14:31:53] [Server thread/INFO]: CHICKENSMP AC » Z4QO tried to join but is banned. #U2PDL7
+[14:31:53] [Server thread/INFO]: Z4QO (/x.x.x.x:50979) lost connection: CHICKENSMP
+[14:31:57] [Server thread/INFO]: Leogaus123 issued server command: /rtp
+[14:31:58] [Server thread/INFO]: Leogaus123 issued server command: /rtp world
+[14:32:37] [Server thread/INFO]: CarbonCPVP issued server command: /unban z4qo
+[14:32:37] [Server thread/INFO]: CHICKENSMP AC » Z4QO was unbanned by CarbonCPVP. (No reason given)
+[14:32:49] [Server thread/INFO]: CarbonCPVP issued server command: /ban z4qo 1d
+[14:32:49] [Server thread/INFO]: CHICKENSMP AC » Z4QO was banned for 1d by CarbonCPVP. (Breaking the server rules) #44RCMW
+[14:33:37] [Netty Epoll IO #3/INFO]: [ChickenSMPAuth] Premium account verified: Z4QO (18520739-7622-4132-a4ae-a1b33716ad78)
+[14:33:37] [User Authenticator #5/INFO]: Disconnecting Z4QO (/x.x.x.x:50811): CHICKENSMP
+[14:33:37] [User Authenticator #5/INFO]: UUID of player Z4QO is 18520739-7622-4132-a4ae-a1b33716ad78
+[14:33:37] [Server thread/INFO]: CHICKENSMP AC » Z4QO tried to join but is banned. #44RCMW
+[14:33:37] [Server thread/INFO]: Z4QO (/x.x.x.x:50811) lost connection: CHICKENSMP
+[14:33:48] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: Z4QO (18520739-7622-4132-a4ae-a1b33716ad78)
+[14:33:48] [User Authenticator #5/INFO]: Disconnecting Z4QO (/x.x.x.x:51819): CHICKENSMP
+[14:33:48] [User Authenticator #5/INFO]: UUID of player Z4QO is 18520739-7622-4132-a4ae-a1b33716ad78
+[14:33:48] [Server thread/INFO]: CHICKENSMP AC » Z4QO tried to join but is banned. #44RCMW
+[14:33:48] [Server thread/INFO]: Z4QO (/x.x.x.x:51819) lost connection: CHICKENSMP
+[14:33:52] [Server thread/INFO]: CarbonCPVP issued server command: /unban z4qo
+[14:33:52] [Server thread/INFO]: CHICKENSMP AC » Z4QO was unbanned by CarbonCPVP. (No reason given)
+[14:34:00] [Server thread/INFO]: CarbonCPVP issued server command: /ban z4qo 10s
+[14:34:01] [Server thread/INFO]: CHICKENSMP AC » Z4QO was banned for 10s by CarbonCPVP. (Breaking the server rules) #ASDCWD
+[14:34:06] [Server thread/INFO]: CarbonCPVP issued server command: /ban z4qo 10h
+[14:34:09] [Server thread/INFO]: CarbonCPVP issued server command: /ban z4qo 10h
+[14:34:10] [Server thread/INFO]: CarbonCPVP issued server command: /ban z4qo 10h
+[14:34:11] [Server thread/INFO]: CarbonCPVP issued server command: /ban z4qo 10h
+[14:34:11] [Server thread/INFO]: CHICKENSMP AC » Z4QO was banned for 10h by CarbonCPVP. (Breaking the server rules) #JGUFCS
+[14:36:17] [Server thread/INFO]: Leogaus123 issued server command: /shop
+[14:36:42] [Server thread/INFO]: Leogaus123 issued server command: /shop
+[14:37:17] [Server thread/INFO]: Leogaus123 issued server command: /shop
+[14:39:07] [Folia Async Scheduler Thread #51/INFO]: [CheatGuard] ySnqwy failed Scaffold x1 (looked 0.35 blocks past the block)
+[14:39:08] [Folia Async Scheduler Thread #51/INFO]: [CheatGuard] ySnqwy failed Scaffold x2.9 (looked 0.25 blocks past the block)
+[14:39:08] [Folia Async Scheduler Thread #51/INFO]: [CheatGuard] ySnqwy failed AutoCrystal x1 (hit a crystal 0 ticks after it appeared)
+[14:39:10] [Folia Async Scheduler Thread #54/INFO]: [CheatGuard] ySnqwy failed Scaffold x6.9 (looked 0.21 blocks past the block)
+[14:39:11] [Folia Async Scheduler Thread #51/INFO]: [CheatGuard] ySnqwy failed AutoCrystal x2.9 (hit a crystal 0 ticks after it appeared)
+[14:39:12] [Folia Async Scheduler Thread #51/INFO]: [CheatGuard] ySnqwy failed Scaffold x9.8 (looked 0.54 blocks past the block)
+[14:39:13] [Folia Async Scheduler Thread #56/INFO]: [CheatGuard] ySnqwy failed Scaffold x12.8 (looked 0.15 blocks past the block)
+[14:39:13] [Folia Async Scheduler Thread #54/INFO]: [CheatGuard] ySnqwy failed AutoCrystal x3.8 (hit a crystal 1 ticks after it appeared)
+[14:39:41] [Server thread/INFO]: Leogaus123 issued server command: /support owner
+[14:39:52] [Server thread/INFO]: Leogaus123 issued server command: /support owner
+[14:41:30] [Folia Async Scheduler Thread #51/INFO]: [CheatGuard] Medium10 failed AutoCrystal x1 (hit a crystal 0 ticks after it appeared)
+[14:41:54] [Folia Async Scheduler Thread #61/INFO]: [CheatGuard] Medium10 failed AutoCrystal x1.2 (hit a crystal 0 ticks after it appeared)
+[14:41:56] [Folia Async Scheduler Thread #60/INFO]: [CheatGuard] Medium10 failed AutoCrystal x3.1 (hit a crystal 0 ticks after it appeared)
+[14:41:57] [Folia Async Scheduler Thread #60/INFO]: [CheatGuard] Medium10 failed AutoCrystal x4.1 (hit a crystal 0 ticks after it appeared)
+[14:42:00] [Folia Async Scheduler Thread #61/INFO]: [CheatGuard] Medium10 failed AutoCrystal x7.0 (hit a crystal 0 ticks after it appeared)
+[14:42:14] [Folia Async Scheduler Thread #61/INFO]: [CheatGuard] Medium10 failed AutoCrystal x7.5 (hit a crystal 1 ticks after it appeared)
+[14:42:30] [Folia Async Scheduler Thread #60/INFO]: [CheatGuard] Medium10 failed AutoCrystal x8 (hit a crystal 0 ticks after it appeared)
+[14:42:46] [Folia Async Scheduler Thread #60/INFO]: [CheatGuard] Medium10 failed AutoCrystal x8.5 (hit a crystal 1 ticks after it appeared)
+[14:44:10] [Server thread/INFO]: Leogaus123 issued server command: /ffa
+[14:44:20] [Server thread/INFO]: Leogaus123 issued server command: /ffa
+[14:44:45] [Folia Async Scheduler Thread #69/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x1 (hit a crystal 1 ticks after it appeared)
+[14:45:03] [Folia Async Scheduler Thread #69/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x1.4 (hit a crystal 0 ticks after it appeared)
+[14:45:12] [Folia Async Scheduler Thread #66/INFO]: [CheatGuard] Globetroper42 failed Fly x1 (2.099 blocks too high, 44 ticks in the air)
+[14:45:20] [Folia Async Scheduler Thread #69/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x1.8 (hit a crystal 0 ticks after it appeared)
+[14:45:23] [Folia Async Scheduler Thread #66/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x2.7 (hit a crystal 0 ticks after it appeared)
+[14:45:28] [Folia Async Scheduler Thread #69/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x3.6 (hit a crystal 1 ticks after it appeared)
+[14:45:32] [Folia Async Scheduler Thread #66/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x4.4 (hit a crystal 1 ticks after it appeared)
+[14:45:33] [Folia Async Scheduler Thread #66/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x5.4 (hit a crystal 1 ticks after it appeared)
+[14:45:40] [Folia Async Scheduler Thread #66/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x6.2 (hit a crystal 0 ticks after it appeared)
+[14:45:41] [Folia Async Scheduler Thread #66/INFO]: [CheatGuard] Globetroper42 failed Fly x1.1 (0.078 blocks too high, 19 ticks in the air)
+[14:46:14] [Folia Async Scheduler Thread #69/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x6 (hit a crystal 1 ticks after it appeared)
+[14:46:18] [Folia Async Scheduler Thread #69/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x6.9 (hit a crystal 0 ticks after it appeared)
+[14:46:23] [Folia Async Scheduler Thread #66/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x7.7 (hit a crystal 1 ticks after it appeared)
+[14:46:54] [Folia Async Scheduler Thread #69/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x7.7 (hit a crystal 1 ticks after it appeared)
+[14:47:08] [Server thread/INFO]: CarbonCPVP issued server command: /cheatguard mod Leogaus123+
+[14:47:10] [Server thread/INFO]: CarbonCPVP issued server command: /cheatguard mod Leogaus123
+[14:47:17] [Server thread/INFO]: CarbonCPVP issued server command: /cheatguard mod Leogaus123 clientsidecrystal
+[14:47:17] [Folia Async Scheduler Thread #69/INFO]: [CheatGuard] Leogaus123 failed Mods x1 (cheat: clientsidecrystal)
+[14:47:27] [Server thread/INFO]: CarbonCPVP issued server command: /cheatguard check Leogaus123
+[14:47:29] [Folia Async Scheduler Thread #69/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x7.5 (hit a crystal 1 ticks after it appeared)
+[14:47:50] [Folia Async Scheduler Thread #69/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x8.8 (hit a crystal 0 ticks after it appeared)
+[14:48:03] [Server thread/INFO]: CarbonCPVP issued server command: /cheatguard check Leogaus123
+[14:48:22] [Folia Async Scheduler Thread #70/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x8.8 (hit a crystal 0 ticks after it appeared)
+[14:48:24] [Folia Async Scheduler Thread #70/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x9.7 (hit a crystal 1 ticks after it appeared)
+[14:49:18] [Server thread/INFO]: Leogaus123 issued server command: /tpa Noa
+[14:49:37] [Server thread/INFO]: Leogaus123 issued server command: /shop
+[14:49:48] [Server thread/INFO]: Leogaus123 issued server command: /tpa Noa
+[14:50:27] [Server thread/INFO]: Leogaus123 issued server command: /shop
+[14:51:30] [Server thread/INFO]: Leogaus123 issued server command: /support owner
+[14:53:30] [Folia Async Scheduler Thread #71/INFO]: [CheatGuard] ySnqwy failed AirPlace x1 (clicked on air)
+[14:54:27] [Folia Async Scheduler Thread #76/INFO]: [CheatGuard] BanPending failed Timer x1 (runs 127 ms ahead of the server)
+[14:58:12] [Server thread/INFO]: Leogaus123 issued server command: /tpaccept _EMK4_
+[15:01:17] [Folia Async Scheduler Thread #75/INFO]: [CheatGuard] BanPending failed BadPackets x1 (moved more than once in a tick)
+[15:02:45] [Server thread/INFO]: Leogaus123 issued server command: /shop
+[15:03:59] [Server thread/INFO]: Leogaus123 issued server command: /home 4
+[15:04:47] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[15:04:54] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[15:05:05] [Folia Async Scheduler Thread #83/INFO]: [CheatGuard] BanPending failed Fly x1 (0.231 blocks too high, 8 ticks in the air)
+[15:05:05] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[15:08:56] [Folia Async Scheduler Thread #88/INFO]: [CheatGuard] 2acceike failed AutoClicker x1 (23 clicks per second)
+[15:08:57] [Folia Async Scheduler Thread #90/INFO]: [CheatGuard] 2acceike failed AutoClicker x4.9 (21 clicks per second)
+[15:15:25] [Folia Async Scheduler Thread #106/INFO]: [CheatGuard] _EMK4_ failed BadPackets x1 (moved more than once in a tick)
+[15:19:14] [Server thread/INFO]: [CheatGuard] Disabling CheatGuard v1.2.2
+-----8<-----
+[14:53:46] log /logs/2026-12-25-4.log.gz (4329 chars, grep Z4QO)
+-----8<-----
+[13:48:56] [Netty Epoll IO #0/INFO]: [ChickenSMPAuth] Premium account verified: Z4QO (18520739-7622-4132-a4ae-a1b33716ad78)
+[13:48:56] [User Authenticator #12/INFO]: UUID of player Z4QO is 18520739-7622-4132-a4ae-a1b33716ad78
+[13:52:56] [Server thread/INFO]: [+] Z4QO
+[13:52:56] [Server thread/INFO]: Z4QO[/x.x.x.x:61880] logged in with entity id 343195 at ([world]-1547.300000011921, 60.9687327032349, -7155.384823686011)
+[13:55:28] [Async Chat Thread - #30/INFO]: Z4QO: ticket
+[13:56:09] [Async Chat Thread - #30/INFO]: Z4QO: im dc ticket öffnen
+[13:56:57] [Async Chat Thread - #30/INFO]: Z4QO: das du es möchtest
+[13:57:38] [Server thread/INFO]: SUS » Z4QO looks suspicious: 1557 points (Post (A) x861, Simulation (A) x527, BadPackets (J) x201) [Info] [TP] [Watch]
+[13:57:44] [Server thread/INFO]: 2acceike issued server command: /sus tp Z4QO
+[13:59:58] [Server thread/INFO]: 2acceike issued server command: /sus tp Z4QO
+[14:00:09] [Async Chat Thread - #32/INFO]: Z4QO: w
+[14:00:09] [Folia Async Scheduler Thread #140/INFO]: KEYS » add 1 supreme key(s) for Z4QO. Balance: 7.
+[14:00:43] [Server thread/INFO]: 2acceike issued server command: /sus tp Z4QO
+[14:01:29] [Server thread/INFO]: Medium10 issued server command: /tp Z4QO
+[14:01:38] [Server thread/INFO]: Medium10 issued server command: /freeze Z4QO
+[14:01:38] [Server thread/INFO]: CHICKENSMP AC » Z4QO was frozen by Medium10. (Staff check - join our Discord voice)
+[14:01:40] [Server thread/INFO]: Medium10 issued server command: /tp Z4QO
+[14:01:53] [Folia Async Scheduler Thread #140/INFO]: [CheatGuard] Z4QO failed Timer x1 (runs 150 ms ahead of the server)
+[14:01:53] [Folia Async Scheduler Thread #140/INFO]: [CheatGuard] Z4QO failed BadPackets x1 (moved more than once in a tick)
+[14:02:02] [Async Chat Thread - #32/INFO]: Z4QO: ich?
+[14:02:13] [Async Chat Thread - #32/INFO]: Z4QO: nein warum?
+[14:02:18] [Async Chat Thread - #32/INFO]: Z4QO: ja
+[14:02:38] [Async Chat Thread - #32/INFO]: Z4QO: ich erkunde einfach bischen
+[14:02:42] [Async Chat Thread - #32/INFO]: Z4QO: und suche dörfer
+[14:02:50] [Server thread/INFO]: Medium10 issued server command: /freeze Z4QO
+[14:02:50] [Server thread/INFO]: CHICKENSMP AC » Z4QO was unfrozen by Medium10.
+[14:04:35] [Server thread/INFO]: 2acceike issued server command: /sus tp Z4QO
+[14:04:36] [Async Chat Thread - #34/INFO]: Z4QO: warum kommt ihr aber drauf das ich cheaten sollte? wenn ich nur mit trident am rotieren bin?
+[14:05:09] [Server thread/INFO]: Z4QO issued server command: /rtp
+[14:05:10] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[14:05:31] [Server thread/INFO]: Z4QO issued server command: /sethome
+[14:05:33] [Server thread/INFO]: Z4QO issued server command: /delhome 1
+[14:05:34] [Server thread/INFO]: Z4QO issued server command: /sethome
+[14:06:56] [Server thread/INFO]: SUS » Z4QO looks suspicious: 1561.5 points (Post (A) x861, Simulation (A) x535, BadPackets (J) x201) [Info] [TP] [Watch]
+[14:08:06] [Async Chat Thread - #37/INFO]: Z4QO: seid ihr meine fans oder so?
+[14:08:17] [Server thread/INFO]: Z4QO issued server command: /ah
+[14:08:35] [Async Chat Thread - #37/INFO]: Z4QO: hab btw rtp gemacht
+[14:08:57] [Async Chat Thread - #37/INFO]: Z4QO: vielleicht solltet ihr in eure chat logs gucken xD
+[14:09:21] [Async Chat Thread - #37/INFO]: Z4QO: ja
+[14:09:24] [Async Chat Thread - #37/INFO]: Z4QO: habe ich doch gerade eben gesagt
+[14:09:37] [Async Chat Thread - #38/INFO]: Z4QO: ja rtp btw
+[14:09:45] [Async Chat Thread - #38/INFO]: Z4QO: das ist random teleport mein bester
+[14:09:49] [Async Chat Thread - #38/INFO]: Z4QO: sicher
+[14:10:01] [Async Chat Thread - #38/INFO]: Z4QO: man kann öfter rtpn
+[14:10:31] [Async Chat Thread - #38/INFO]: Z4QO: wir sind nicht bei 5k?
+[14:11:19] [Async Chat Thread - #38/INFO]: Z4QO: wir sind auch nicht bei 45k
+[14:11:34] [Async Chat Thread - #38/INFO]: Z4QO: wir sind btw bei 235 73 und -624
+[14:12:22] [Async Chat Thread - #38/INFO]: Z4QO: bannt mich halt wenn ihr denkt das ich cheate. Ich denke aber mal ihr habt ein anti fly plugin oder sonst was auf dem server, wenn nicht wäre es nicht so schlau
+[14:12:42] [Server thread/INFO]: Z4QO lost connection: CHICKENSMP
+[14:12:42] [Server thread/INFO]: ☠ Z4QO was slain.
+[14:12:42] [Server thread/INFO]: [voicechat] Disconnecting client Z4QO
+[14:12:42] [Server thread/INFO]: [-] Z4QO
+-----8<-----
+[14:53:46] log /logs/2026-12-25-3.log.gz (34197 chars, grep ^\[03:(3|4|5).*(Medium10|Leogaus123)|Z4QO.*(issued|joined|left|slain|blown))
+-----8<-----
+[03:30:10] [Server thread/INFO]: Medium10 issued server command: /sell
+[03:32:13] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:32:21] [Server thread/INFO]: Medium10 issued server command: /hub
+[03:32:26] [Server thread/INFO]: Medium10 issued server command: /hub
+[03:32:33] [Server thread/INFO]: Medium10 issued server command: /ffa
+[03:32:52] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:32:53] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:32:55] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:32:55] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:33:01] [Server thread/INFO]: Leogaus123 issued server command: /ffa
+[03:33:04] [Server thread/INFO]: Leogaus123 issued server command: /ffa
+[03:33:06] [Server thread/INFO]: Leogaus123 issued server command: /ffa
+[03:33:15] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Medium10 failed AutoCrystal x1 (hit a crystal 1 ticks after it appeared)
+[03:33:17] [Folia Async Scheduler Thread #180/INFO]: [CheatGuard] Medium10 failed AutoCrystal x3.9 (hit a crystal 1 ticks after it appeared)
+[03:33:22] [Folia Async Scheduler Thread #180/INFO]: [CheatGuard] Medium10 failed AutoCrystal x4.7 (hit a crystal 0 ticks after it appeared)
+[03:33:35] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Medium10 failed AutoCrystal x6.3 (hit a crystal 0 ticks after it appeared)
+[03:33:37] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Medium10 failed AutoCrystal x8.3 (hit a crystal 1 ticks after it appeared)
+[03:33:40] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Medium10 failed AutoCrystal x10.2 (hit a crystal 1 ticks after it appeared)
+[03:33:41] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Medium10 failed AutoCrystal x11.1 (hit a crystal 1 ticks after it appeared)
+[03:33:50] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Medium10 failed AutoCrystal x11.8 (hit a crystal 0 ticks after it appeared)
+[03:33:53] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Medium10 failed AutoCrystal x12.7 (hit a crystal 0 ticks after it appeared)
+[03:33:55] [Folia Async Scheduler Thread #180/INFO]: [CheatGuard] Medium10 failed AutoCrystal x13.7 (hit a crystal 0 ticks after it appeared)
+[03:33:57] [Folia Async Scheduler Thread #182/INFO]: [CheatGuard] Medium10 failed AutoCrystal x14.6 (hit a crystal 0 ticks after it appeared)
+[03:34:00] [Folia Async Scheduler Thread #182/INFO]: [CheatGuard] Medium10 failed AutoCrystal x15.5 (hit a crystal 0 ticks after it appeared)
+[03:34:02] [Folia Async Scheduler Thread #180/INFO]: [CheatGuard] Medium10 failed AutoCrystal x16.4 (hit a crystal 0 ticks after it appeared)
+[03:34:03] [Server thread/INFO]: Leogaus123 issued server command: /k1
+[03:34:14] [Folia Async Scheduler Thread #180/INFO]: [CheatGuard] Medium10 failed AutoCrystal x17 (hit a crystal 1 ticks after it appeared)
+[03:34:42] [Server thread/INFO]: SUS » Leogaus123 looks suspicious: 460 points (Simulation (A) x712, AirLiquidBreak (A) x30, AntiKB (A) x16) [Info] [TP] [Watch]
+[03:34:44] [Folia Async Scheduler Thread #180/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x1 (hit a crystal 0 ticks after it appeared)
+[03:34:48] [Folia Async Scheduler Thread #182/INFO]: [CheatGuard] Medium10 failed AutoCrystal x16.9 (hit a crystal 0 ticks after it appeared)
+[03:34:52] [Folia Async Scheduler Thread #180/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x1.7 (hit a crystal 1 ticks after it appeared)
+[03:35:03] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x3.4 (hit a crystal 0 ticks after it appeared)
+[03:35:13] [Folia Async Scheduler Thread #180/INFO]: [CheatGuard] Medium10 failed AutoCrystal x17.1 (hit a crystal 0 ticks after it appeared)
+[03:35:35] [Folia Async Scheduler Thread #182/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x3.3 (hit a crystal 0 ticks after it appeared)
+[03:35:43] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Medium10 failed AutoCrystal x17.1 (hit a crystal 0 ticks after it appeared)
+[03:35:49] [Folia Async Scheduler Thread #182/INFO]: [CheatGuard] Medium10 failed AutoCrystal x17.9 (hit a crystal 0 ticks after it appeared)
+[03:35:49] [Server thread/INFO]: SUS » Medium10 looks suspicious: 1395 points (Simulation (A) x1507, FastBreak (A) x210, Phase (A) x138) [Info] [TP] [Watch]
+[03:35:59] [Folia Async Scheduler Thread #180/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x3.5 (hit a crystal 0 ticks after it appeared)
+[03:36:37] [Folia Async Scheduler Thread #184/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x3.2 (hit a crystal 0 ticks after it appeared)
+[03:36:41] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Medium10 failed AutoCrystal x17.1 (hit a crystal 0 ticks after it appeared)
+[03:37:28] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x4.5 (hit a crystal 1 ticks after it appeared)
+[03:37:35] [Server thread/INFO]: Medium10 issued server command: /fly
+[03:37:56] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Medium10 failed AutoCrystal x16.6 (hit a crystal 0 ticks after it appeared)
+[03:38:05] [Folia Async Scheduler Thread #184/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x4.3 (hit a crystal 0 ticks after it appeared)
+[03:38:12] [Folia Async Scheduler Thread #184/INFO]: [CheatGuard] Medium10 failed AutoCrystal x17.1 (hit a crystal 0 ticks after it appeared)
+[03:38:28] [Folia Async Scheduler Thread #181/INFO]: [CheatGuard] Medium10 failed AutoCrystal x17.6 (hit a crystal 0 ticks after it appeared)
+[03:38:38] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x4.2 (hit a crystal 1 ticks after it appeared)
+[03:38:42] [Folia Async Scheduler Thread #181/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x5.1 (hit a crystal 0 ticks after it appeared)
+[03:38:46] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Medium10 failed AutoCrystal x18.0 (hit a crystal 0 ticks after it appeared)
+[03:39:01] [Folia Async Scheduler Thread #181/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x5.4 (hit a crystal 1 ticks after it appeared)
+[03:39:05] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x6.3 (hit a crystal 0 ticks after it appeared)
+[03:39:35] [Folia Async Scheduler Thread #181/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x6.3 (hit a crystal 0 ticks after it appeared)
+[03:39:36] [Folia Async Scheduler Thread #181/INFO]: [CheatGuard] Medium10 failed AutoCrystal x17.3 (hit a crystal 0 ticks after it appeared)
+[03:39:40] [Folia Async Scheduler Thread #181/INFO]: [CheatGuard] Medium10 failed AutoCrystal x18.2 (hit a crystal 0 ticks after it appeared)
+[03:40:08] [Folia Async Scheduler Thread #184/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x6.2 (hit a crystal 0 ticks after it appeared)
+[03:40:15] [Folia Async Scheduler Thread #184/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x7.0 (hit a crystal 1 ticks after it appeared)
+[03:40:16] [Folia Async Scheduler Thread #184/INFO]: [CheatGuard] Medium10 failed AutoCrystal x18.0 (hit a crystal 1 ticks after it appeared)
+[03:40:23] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Medium10 failed AutoCrystal x18.7 (hit a crystal 1 ticks after it appeared)
+[03:40:25] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Medium10 failed AutoCrystal x19.7 (hit a crystal 0 ticks after it appeared)
+[03:40:30] [Folia Async Scheduler Thread #184/INFO]: [CheatGuard] Medium10 failed AutoCrystal x20.5 (hit a crystal 0 ticks after it appeared)
+[03:40:40] [Folia Async Scheduler Thread #181/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x7.1 (hit a crystal 0 ticks after it appeared)
+[03:40:43] [Server thread/INFO]: Medium10 issued server command: /spawn
+[03:40:43] [Folia Async Scheduler Thread #184/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x8 (hit a crystal 1 ticks after it appeared)
+[03:40:46] [Server thread/INFO]: ADMIN » Added $1.1K to Medium10. New balance: $23.85M.
+[03:40:46] [Server thread/INFO]: ADMIN » Added 5 shards to Medium10. New total: 315.
+[03:40:46] [Folia Async Scheduler Thread #181/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x8.9 (hit a crystal 0 ticks after it appeared)
+[03:40:52] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x9.7 (hit a crystal 1 ticks after it appeared)
+[03:40:57] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x11.6 (hit a crystal 1 ticks after it appeared)
+[03:41:01] [Folia Async Scheduler Thread #181/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x12.4 (hit a crystal 1 ticks after it appeared)
+[03:41:04] [Folia Async Scheduler Thread #183/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x13.3 (hit a crystal 1 ticks after it appeared)
+[03:41:07] [Server thread/INFO]: Medium10 issued server command: /ec
+[03:41:41] [Server thread/INFO]: Leogaus123 issued server command: /spawn
+[03:41:50] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:42:20] [Server thread/INFO]: Medium10 issued server command: /ec
+[03:42:22] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:42:31] [Server thread/INFO]: Medium10 issued server command: /shop
+[03:42:59] [Server thread/INFO]: Leogaus123 issued server command: /shop
+[03:43:05] [Server thread/INFO]: Medium10 issued server command: /shop
+[03:43:13] [Server thread/INFO]: Medium10 issued server command: /shop
+[03:43:17] [Server thread/INFO]: Leogaus123 issued server command: /shop
+[03:43:31] [Server thread/INFO]: Medium10 issued server command: /shop
+[03:44:29] [Folia Async Scheduler Thread #186/INFO]: [CheatGuard] Medium10 failed AutoCrystal x13.5 (hit a crystal 0 ticks after it appeared)
+[03:44:40] [Server thread/INFO]: Leogaus123 issued server command: /team
+[03:44:44] [Server thread/INFO]: Medium10 issued server command: /team pvp
+[03:44:54] [Server thread/INFO]: Leogaus123 issued server command: /team
+[03:45:02] [Server thread/INFO]: Medium10 issued server command: /team
+[03:45:25] [Folia Async Scheduler Thread #186/INFO]: [CheatGuard] Medium10 failed AutoCrystal x12.7 (hit a crystal 0 ticks after it appeared)
+[03:45:28] [Server thread/INFO]: Medium10 issued server command: /ec
+[03:45:32] [Folia Async Scheduler Thread #186/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x5.4 (hit a crystal 0 ticks after it appeared)
+[03:46:05] [Folia Async Scheduler Thread #186/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x5.3 (hit a crystal 1 ticks after it appeared)
+[03:46:07] [Folia Async Scheduler Thread #184/INFO]: [CheatGuard] Medium10 failed AutoCrystal x12.3 (hit a crystal 0 ticks after it appeared)
+[03:46:33] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x5.4 (hit a crystal 0 ticks after it appeared)
+[03:46:33] [Folia Async Scheduler Thread #188/INFO]: [CheatGuard] Medium10 failed AutoCrystal x12.4 (hit a crystal 0 ticks after it appeared)
+[03:46:46] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x5.9 (hit a crystal 0 ticks after it appeared)
+[03:46:55] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Leogaus123 failed AutoCrystal x6.6 (hit a crystal 0 ticks after it appeared)
+[03:46:55] [Server thread/INFO]: ADMIN » Added 75 shards to Leogaus123. New total: 3.48K.
+[03:46:55] [Server thread/INFO]: ☠ Noa was blown up by Leogaus123.
+[03:47:08] [Server thread/INFO]: Medium10 issued server command: /fly
+[03:47:36] [Server thread/INFO]: Leogaus123 issued server command: /shop
+[03:47:57] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x1 (30 clicks per second)
+[03:47:58] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x5.9 (38 clicks per second)
+[03:48:00] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x10.9 (45 clicks per second)
+[03:48:04] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x14.8 (25 clicks per second)
+[03:48:06] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x15.7 (26 clicks per second)
+[03:48:07] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x20.6 (44 clicks per second)
+[03:48:11] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x24.5 (23 clicks per second)
+[03:48:16] [Server thread/INFO]: Medium10 issued server command: /shop
+[03:48:33] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x24.8 (24 clicks per second)
+[03:48:34] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x29.7 (46 clicks per second)
+[03:48:36] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x34.7 (44 clicks per second)
+[03:48:37] [Server thread/INFO]: Leogaus123 issued server command: /rtp
+[03:48:38] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x39.6 (35 clicks per second)
+[03:48:38] [Server thread/INFO]: Leogaus123 issued server command: /rtp world
+[03:48:39] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x44.6 (46 clicks per second)
+[03:48:41] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x49.5 (44 clicks per second)
+[03:48:43] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x55.5 (47 clicks per second)
+[03:48:44] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x60.4 (45 clicks per second)
+[03:48:46] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x64.4 (27 clicks per second)
+[03:48:47] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x69.3 (45 clicks per second)
+[03:48:49] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x74.3 (46 clicks per second)
+[03:48:50] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x79.2 (45 clicks per second)
+[03:48:52] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x85.2 (40 clicks per second)
+[03:48:54] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x90.1 (46 clicks per second)
+[03:48:55] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x95 (45 clicks per second)
+[03:48:57] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x100.0 (43 clicks per second)
+[03:48:59] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x104.9 (45 clicks per second)
+[03:49:00] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x109.9 (34 clicks per second)
+[03:49:02] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x114.8 (45 clicks per second)
+[03:49:03] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x119.8 (41 clicks per second)
+[03:49:05] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x124.7 (44 clicks per second)
+[03:49:07] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x128.7 (27 clicks per second)
+[03:49:09] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x133.6 (45 clicks per second)
+[03:49:10] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x138.6 (45 clicks per second)
+[03:49:12] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x144.5 (45 clicks per second)
+[03:49:12] [Server thread/INFO]: Leogaus123 issued server command: /tpahere Medium10
+[03:49:22] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x150.2 (25 clicks per second)
+[03:49:24] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x155.1 (46 clicks per second)
+[03:49:25] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x160.1 (46 clicks per second)
+[03:49:27] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x165.0 (38 clicks per second)
+[03:49:28] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x170.9 (46 clicks per second)
+[03:49:30] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x176.9 (45 clicks per second)
+[03:49:32] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x181.8 (46 clicks per second)
+[03:49:33] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x186.8 (45 clicks per second)
+[03:49:35] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Medium10 failed AutoClicker x191.7 (46 clicks per second)
+[03:49:37] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x196.7 (45 clicks per second)
+[03:49:38] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x201.6 (46 clicks per second)
+[03:49:40] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x207.6 (45 clicks per second)
+[03:49:42] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x213.5 (45 clicks per second)
+[03:49:43] [Folia Async Scheduler Thread #185/INFO]: [CheatGuard] Medium10 failed AutoClicker x218.4 (46 clicks per second)
+[03:49:44] [Server thread/INFO]: Medium10 lost connection: You are sending too many packets, :(
+[03:49:44] [Server thread/INFO]: [voicechat] Disconnecting client Medium10
+[03:49:46] [Server thread/INFO]: Leogaus123 issued server command: /spawn
+[03:49:57] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: Medium10 (30a15720-6a97-466d-b7ed-d9a64dbbc5b1)
+[03:49:57] [User Authenticator #13/INFO]: UUID of player Medium10 is 30a15720-6a97-466d-b7ed-d9a64dbbc5b1
+[03:50:04] [Server thread/INFO]: Medium10[/x.x.x.x:1863] logged in with entity id 663253 at ([Spawn1]-158.45437224763737, -52.0, 413.3106815357096)
+[03:50:04] [Server thread/INFO]: [voicechat] Received secret request of Medium10 (20)
+[03:50:04] [Server thread/INFO]: [voicechat] Sent secret to Medium10
+[03:50:05] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Medium10 (30a15720-6a97-466d-b7ed-d9a64dbbc5b1) successfully connected to voice chat
+[03:50:05] [Folia Async Scheduler Thread #190/INFO]: [CheatGuard] Medium10 failed AutoClicker x1 (30 clicks per second)
+[03:50:06] [Folia Async Scheduler Thread #195/INFO]: [CheatGuard] Medium10 failed AutoClicker x5.9 (44 clicks per second)
+[03:50:08] [Folia Async Scheduler Thread #190/INFO]: [CheatGuard] Medium10 failed AutoClicker x11.9 (46 clicks per second)
+[03:50:10] [Folia Async Scheduler Thread #190/INFO]: [CheatGuard] Medium10 failed AutoClicker x17.8 (44 clicks per second)
+[03:50:19] [Folia Async Scheduler Thread #195/INFO]: [CheatGuard] Medium10 failed AutoClicker x21.5 (26 clicks per second)
+[03:50:20] [Folia Async Scheduler Thread #195/INFO]: [CheatGuard] Medium10 failed AutoClicker x26.5 (33 clicks per second)
+[03:50:35] [Server thread/INFO]: [ChickenSMPAntiXray] Medium10: MODCHECK no answer
+[03:51:09] [Folia Async Scheduler Thread #187/INFO]: [CheatGuard] Leogaus123 failed AutoClicker x1 (30 clicks per second)
+[03:51:11] [Folia Async Scheduler Thread #195/INFO]: [CheatGuard] Leogaus123 failed AutoClicker x5.9 (47 clicks per second)
+[03:51:16] [Folia Async Scheduler Thread #195/INFO]: [CheatGuard] Leogaus123 failed AutoClicker x6.8 (25 clicks per second)
+[03:51:36] [Server thread/INFO]: Leogaus123 issued server command: /shop
+[03:51:44] [Server thread/INFO]: Leogaus123 issued server command: /shop
+[03:52:13] [Server thread/INFO]: Medium10 issued server command: /home 10
+[03:52:19] [Server thread/INFO]: Medium10 issued server command: /home 9
+[03:52:25] [Server thread/INFO]: Medium10 issued server command: /sell
+[03:52:29] [Server thread/INFO]: Leogaus123 issued server command: /tpa Medium10
+[03:52:30] [Server thread/INFO]: Medium10 issued server command: /ec
+[03:52:33] [Server thread/INFO]: Leogaus123 issued server command: /shop
+[03:52:34] [Server thread/INFO]: Medium10 issued server command: /tpaccept Leogaus123
+[03:52:39] [Server thread/INFO]: Leogaus123 issued server command: /shop
+[03:52:40] [Server thread/INFO]: Medium10 issued server command: /fly
+[03:53:10] [Server thread/INFO]: SUS » Medium10 looks suspicious: 1397.5 points (Simulation (A) x1512, FastBreak (A) x210, Phase (A) x138) [Info] [TP] [Watch]
+[03:53:48] [Server thread/INFO]: Medium10 issued server command: /sell
+[03:53:51] [Server thread/WARN]: Leogaus123 moved wrongly!
+[03:53:54] [Server thread/INFO]: Medium10 issued server command: /team se
+[03:53:56] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:53:57] [Server thread/INFO]: Medium10 issued server command: /team sethome
+[03:54:07] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:54:13] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:54:21] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:54:28] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:54:34] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:54:42] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:54:56] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:55:01] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:55:09] [Server thread/WARN]: Medium10 moved wrongly!
+[03:55:21] [Server thread/WARN]: Leogaus123 moved wrongly!
+[03:55:29] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:55:59] [Server thread/INFO]: Medium10 issued server command: /sell
+[03:56:18] [Server thread/INFO]: Medium10 issued server command: /home 9
+[03:56:30] [Server thread/INFO]: Medium10 issued server command: /home 10
+[03:57:23] [Server thread/WARN]: Leogaus123 moved wrongly!
+[03:57:27] [Server thread/INFO]: SUS » Leogaus123 looks suspicious: 461 points (Simulation (A) x714, AirLiquidBreak (A) x30, AntiKB (A) x16) [Info] [TP] [Watch]
+[03:57:30] [Server thread/WARN]: Leogaus123 moved wrongly!
+[03:57:38] [Server thread/INFO]: Medium10 issued server command: /shop
+[03:57:40] [Server thread/INFO]: Medium10 issued server command: /ec
+[03:57:46] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:57:55] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:58:00] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:58:03] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:58:09] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:58:29] [Server thread/WARN]: Leogaus123 moved wrongly!
+[03:58:37] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:58:44] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:58:48] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:58:56] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:59:01] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:59:05] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:59:10] [Server thread/INFO]: Medium10 issued server command: /sell
+[03:59:12] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:59:15] [Server thread/INFO]: Medium10 issued server command: /shop
+[03:59:18] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:59:22] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:59:32] [Server thread/INFO]: Medium10 issued server command: /shop
+[03:59:32] [Server thread/INFO]: Leogaus123 issued server command: /sell
+[03:59:39] [Server thread/INFO]: Medium10 issued server command: /rtp
+[03:59:39] [Server thread/INFO]: Leogaus123 issued server command: /home 2
+[03:59:40] [Server thread/INFO]: Medium10 issued server command: /rtp world
+[03:59:43] [Server thread/INFO]: Leogaus123 issued server command: /home 2
+[03:59:56] [Server thread/INFO]: Leogaus123 issued server command: /home 2
+[03:59:59] [Server thread/INFO]: Leogaus123 issued server command: /home 2
+[09:47:35] [Server thread/INFO]: Z4QO issued server command: /daily
+[09:47:38] [Server thread/INFO]: Z4QO issued server command: /ah
+[09:51:37] [Server thread/INFO]: Z4QO issued server command: /rtp
+[09:51:38] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[09:53:49] [Server thread/INFO]: Z4QO issued server command: /rtp
+[09:53:50] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[09:53:57] [Server thread/INFO]: Z4QO issued server command: /ah
+[09:54:03] [Server thread/INFO]: Z4QO issued server command: /ah
+[09:54:34] [Server thread/INFO]: Z4QO issued server command: /worth crops
+[09:54:35] [Server thread/INFO]: Z4QO issued server command: /worth
+[09:55:57] [Server thread/INFO]: Z4QO issued server command: /rtp
+[09:55:57] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[09:56:23] [Server thread/INFO]: Z4QO issued server command: /rtp
+[09:56:23] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[09:56:32] [Server thread/INFO]: Z4QO issued server command: /rtp
+[09:56:33] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[09:57:08] [Server thread/INFO]: Z4QO issued server command: /rtp
+[09:57:09] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[09:58:15] [Server thread/INFO]: Z4QO issued server command: /rtp
+[09:58:16] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[09:59:12] [Server thread/INFO]: Z4QO issued server command: /sethome
+[10:01:15] [Server thread/INFO]: Z4QO issued server command: /home 1
+[10:01:17] [Server thread/INFO]: Z4QO issued server command: /home 2
+[10:01:21] [Server thread/INFO]: Z4QO issued server command: /home 2
+[10:03:15] [Server thread/INFO]: Z4QO issued server command: /rtp
+[10:03:16] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[10:09:57] [Server thread/INFO]: Z4QO issued server command: /rtp
+[10:09:58] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[10:10:56] [Server thread/INFO]: Z4QO issued server command: /rtp
+[10:10:57] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[10:12:15] [Server thread/INFO]: Z4QO issued server command: /delhome 1
+[10:12:17] [Server thread/INFO]: Z4QO issued server command: /delhome 2
+[10:12:19] [Server thread/INFO]: Z4QO issued server command: /sethome
+[10:13:25] [Server thread/INFO]: Z4QO issued server command: /home 1
+[10:14:32] [Server thread/INFO]: Z4QO issued server command: /rtp
+[10:14:33] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[10:22:30] [Server thread/INFO]: Z4QO issued server command: /msg KinqV1 ?
+[10:25:14] [Server thread/INFO]: Z4QO issued server command: /quest
+[10:30:13] [Server thread/INFO]: Z4QO issued server command: /shop
+[10:30:16] [Server thread/INFO]: Z4QO issued server command: /rtp
+[10:30:17] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[10:31:21] [Server thread/INFO]: Z4QO issued server command: /rtp
+[10:31:22] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[10:31:42] [Server thread/INFO]: Z4QO issued server command: /rtp
+[10:31:43] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[10:31:57] [Server thread/INFO]: Z4QO issued server command: /rtp
+[10:31:58] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[10:32:28] [Server thread/INFO]: Z4QO issued server command: /ah
+[10:39:15] [Server thread/INFO]: Z4QO issued server command: /rtp
+[10:39:16] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[10:40:35] [Server thread/INFO]: Z4QO issued server command: /spawn
+[10:42:49] [Server thread/INFO]: Z4QO issued server command: /shop
+[10:43:26] [Server thread/INFO]: Z4QO issued server command: /rtp
+[10:43:27] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[10:46:03] [Server thread/INFO]: Z4QO issued server command: /rtp
+[10:46:03] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[10:48:28] [Server thread/INFO]: Z4QO issued server command: /Rtp
+[10:48:29] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[10:49:11] [Server thread/INFO]: Z4QO issued server command: /rtp
+[10:49:11] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[10:49:28] [Server thread/INFO]: Z4QO issued server command: /msg KinqV1 which farm is currently the best?
+[10:49:45] [Server thread/INFO]: Z4QO issued server command: /spawn
+[10:50:08] [Server thread/INFO]: Z4QO issued server command: /msg sushiguy1 which farm is currently the best?
+[10:52:35] [Server thread/INFO]: Z4QO issued server command: /rtp
+[10:52:36] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[10:58:09] [Server thread/INFO]: Z4QO issued server command: /delhome 1
+[10:58:10] [Server thread/INFO]: Z4QO issued server command: /sethome
+[10:58:33] [Server thread/INFO]: Z4QO issued server command: /delhome
+[10:58:34] [Server thread/INFO]: Z4QO issued server command: /delhome 1
+[10:58:35] [Server thread/INFO]: Z4QO issued server command: /sethome
+[10:58:39] [Server thread/INFO]: Z4QO issued server command: /adminmenu
+[10:59:33] [Server thread/INFO]: Z4QO issued server command: /rtp
+[10:59:33] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[11:01:21] [Server thread/INFO]: Z4QO issued server command: /rtp
+[11:01:22] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[11:01:24] [Server thread/INFO]: Z4QO issued server command: /rtp
+[11:01:25] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[11:01:39] [Server thread/INFO]: Z4QO issued server command: /rtp
+[11:01:39] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[11:01:47] [Server thread/INFO]: Z4QO issued server command: /rtp
+[11:01:47] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[11:01:54] [Server thread/INFO]: Z4QO issued server command: /spawn
+[11:01:55] [Server thread/INFO]: Z4QO issued server command: /ffa
+[11:01:59] [Server thread/INFO]: Z4QO issued server command: /ffa
+[11:02:10] [Server thread/INFO]: Z4QO issued server command: /practice
+[11:02:12] [Server thread/INFO]: Z4QO issued server command: /ffa
+[11:02:14] [Server thread/INFO]: Z4QO issued server command: /practice
+[11:04:28] [Server thread/INFO]: Z4QO issued server command: /practice
+[11:05:16] [Server thread/INFO]: Z4QO issued server command: /practice
+[11:05:33] [Server thread/INFO]: Z4QO issued server command: /ffa
+[11:06:06] [Server thread/INFO]: Z4QO issued server command: /ec
+[11:06:10] [Server thread/INFO]: Z4QO issued server command: /spawn
+[11:08:44] [Server thread/INFO]: Z4QO issued server command: /stocks
+[11:09:33] [Server thread/INFO]: Z4QO issued server command: /rtp
+[11:09:34] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[11:10:19] [Server thread/INFO]: Z4QO issued server command: /rtp
+[11:10:19] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[11:10:36] [Server thread/INFO]: Z4QO issued server command: /rtp
+[11:10:37] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[11:10:39] [Server thread/INFO]: Z4QO issued server command: /spawn
+[11:10:47] [Server thread/INFO]: Z4QO issued server command: /shop
+[11:28:27] [Server thread/INFO]: ☠ Z4QO was slain.
+[11:28:38] [Server thread/INFO]: Z4QO issued server command: /shop
+[11:28:48] [Server thread/INFO]: Z4QO issued server command: /dungeon leave
+[11:28:58] [Server thread/INFO]: Z4QO issued server command: /spawn
+[11:29:12] [Server thread/INFO]: Z4QO issued server command: /shopo
+[11:29:15] [Server thread/INFO]: Z4QO issued server command: /shop
+[11:29:29] [Server thread/INFO]: Z4QO issued server command: /shop
+[11:29:51] [Server thread/INFO]: Z4QO issued server command: /shop
+[11:30:32] [Server thread/INFO]: Z4QO issued server command: /msg sushiguy1 do /ffa
+[11:30:33] [Server thread/INFO]: Z4QO issued server command: /ffa
+[11:32:24] [Server thread/INFO]: Z4QO issued server command: /ffa
+[11:33:34] [Server thread/INFO]: Z4QO issued server command: /ffa
+[11:33:37] [Server thread/INFO]: Z4QO issued server command: /ffa
+[11:35:21] [Server thread/INFO]: Z4QO issued server command: /ffa
+[11:37:15] [Server thread/INFO]: Z4QO issued server command: /ffa
+[11:43:30] [Server thread/INFO]: Z4QO issued server command: /spawn
+[11:44:18] [Server thread/INFO]: Z4QO issued server command: /rtp
+[11:44:19] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[11:46:41] [Server thread/INFO]: Z4QO issued server command: /spawn
+[11:52:49] [Server thread/INFO]: Z4QO issued server command: /help
+[11:55:13] [Server thread/INFO]: Z4QO issued server command: /stocks
+[11:55:19] [Server thread/INFO]: Z4QO issued server command: /rtp
+[11:55:19] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[11:59:24] [Server thread/INFO]: Z4QO issued server command: /rtp
+[11:59:24] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[12:01:54] [Server thread/INFO]: Z4QO issued server command: /rtp
+[12:01:55] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[12:02:45] [Server thread/INFO]: Z4QO issued server command: /rtp
+[12:02:46] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[12:03:07] [Server thread/INFO]: Z4QO issued server command: /rtp
+[12:03:08] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[12:03:29] [Server thread/INFO]: Z4QO issued server command: /rtp
+[12:03:29] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[12:03:38] [Server thread/INFO]: Z4QO issued server command: /order
+[12:04:51] [Server thread/INFO]: Z4QO issued server command: /rtp
+[12:04:52] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[12:05:18] [Server thread/INFO]: Z4QO issued server command: /rtp
+[12:05:19] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[12:05:28] [Server thread/INFO]: Z4QO issued server command: /rtp
+[12:05:28] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[12:07:34] [Server thread/INFO]: Z4QO issued server command: /rtp
+[12:07:35] [Server thread/INFO]: Z4QO issued server command: /rtp world
+[12:09:12] [Server thread/INFO]: Z4QO issued server command: /sethome
+-----8<-----
+[14:53:47] log /logs/2026-12-25-2.log.gz (4461 chars, grep ^\[00:(1[5-9]|2).*Medium10)
+-----8<-----
+[00:16:57] [Server thread/INFO]: Medium10 issued server command: /ec
+[00:17:10] [Server thread/INFO]: Medium10 issued server command: /shop
+[00:17:33] [Server thread/INFO]: Medium10 issued server command: /shop
+[00:17:36] [Server thread/INFO]: Medium10 issued server command: /shop
+[00:19:27] [Server thread/INFO]: Medium10 issued server command: /shop
+[00:20:42] [Server thread/INFO]: Medium10 issued server command: /shop
+[00:21:00] [Server thread/INFO]: There are 3 of a max of 500 players online: Leogaus123, CarbonCPVP, Medium10
+[00:21:26] [Folia Async Scheduler Thread #13/INFO]: [CheatGuard] Medium10 failed AutoClicker x1 (clicks too evenly, deviation 0.00 ticks)
+[00:21:29] [Folia Async Scheduler Thread #14/INFO]: [CheatGuard] Medium10 failed AutoClicker x1.9 (21 clicks per second)
+[00:21:30] [Folia Async Scheduler Thread #16/INFO]: [CheatGuard] Medium10 failed AutoClicker x5.8 (24 clicks per second)
+[00:21:32] [Folia Async Scheduler Thread #16/INFO]: [CheatGuard] Medium10 failed AutoClicker x8.8 (21 clicks per second)
+[00:21:34] [Folia Async Scheduler Thread #14/INFO]: [CheatGuard] Medium10 failed AutoClicker x12.7 (21 clicks per second)
+[00:21:35] [Folia Async Scheduler Thread #16/INFO]: [CheatGuard] Medium10 failed AutoClicker x16.7 (22 clicks per second)
+[00:21:37] [Folia Async Scheduler Thread #16/INFO]: [CheatGuard] Medium10 failed AutoClicker x21.6 (23 clicks per second)
+[00:21:39] [Folia Async Scheduler Thread #14/INFO]: [CheatGuard] Medium10 failed AutoClicker x25.6 (22 clicks per second)
+[00:21:41] [Folia Async Scheduler Thread #14/INFO]: [CheatGuard] Medium10 failed AutoClicker x26.5 (22 clicks per second)
+[00:21:42] [Folia Async Scheduler Thread #14/INFO]: [CheatGuard] Medium10 failed AutoClicker x30.4 (24 clicks per second)
+[00:21:46] [Server thread/INFO]: CarbonCPVP issued server command: /msg Medium10 /lagbar
+[00:21:50] [Folia Async Scheduler Thread #14/INFO]: [CheatGuard] Medium10 failed AutoClicker x34.2 (24 clicks per second)
+[00:21:58] [Folia Async Scheduler Thread #14/INFO]: [CheatGuard] Medium10 failed AutoClicker x35.9 (25 clicks per second)
+[00:22:00] [Folia Async Scheduler Thread #14/INFO]: [CheatGuard] Medium10 failed AutoClicker x39.9 (24 clicks per second)
+[00:22:09] [Folia Async Scheduler Thread #16/INFO]: [CheatGuard] Medium10 failed AutoClicker x43.6 (22 clicks per second)
+[00:22:13] [Server thread/INFO]: Medium10 issued server command: /lagbar
+[00:22:46] [Server thread/INFO]: Medium10 issued server command: /alts _emk4_
+[00:23:20] [Server thread/INFO]: Medium10 issued server command: /alts
+[00:23:28] [Server thread/INFO]: Medium10 issued server command: /ec
+[00:23:34] [Server thread/INFO]: Medium10 issued server command: /shop
+[00:24:09] [Server thread/INFO]: Medium10 issued server command: /sell
+[00:24:17] [Folia Async Scheduler Thread #23/INFO]: [CheatGuard] Medium10 failed AutoClicker x41.3 (26 clicks per second)
+[00:24:19] [Folia Async Scheduler Thread #23/INFO]: [CheatGuard] Medium10 failed AutoClicker x45.2 (25 clicks per second)
+[00:24:20] [Folia Async Scheduler Thread #23/INFO]: [CheatGuard] Medium10 failed AutoClicker x49.2 (25 clicks per second)
+[00:24:22] [Folia Async Scheduler Thread #23/INFO]: [CheatGuard] Medium10 failed AutoClicker x54.1 (30 clicks per second)
+[00:24:23] [Folia Async Scheduler Thread #23/INFO]: [CheatGuard] Medium10 failed AutoClicker x58.1 (26 clicks per second)
+[00:24:25] [Folia Async Scheduler Thread #23/INFO]: [CheatGuard] Medium10 failed AutoClicker x62 (24 clicks per second)
+[00:24:58] [Server thread/INFO]: Medium10 issued server command: /spawn
+[00:25:16] [Server thread/INFO]: Medium10 issued server command: /home 4
+[00:25:42] [Server thread/INFO]: Medium10 issued server command: /sell
+[00:25:47] [Server thread/INFO]: Medium10 issued server command: /sell
+[00:25:51] [Server thread/INFO]: Medium10 issued server command: /sell-
+[00:25:53] [Server thread/INFO]: Medium10 issued server command: /sell
+[00:26:03] [Server thread/INFO]: Medium10 issued server command: /sell
+[00:26:09] [Server thread/INFO]: Medium10 issued server command: /sell
+[00:26:13] [Server thread/INFO]: Medium10 issued server command: /home 7
+[00:27:40] [Server thread/INFO]: Medium10 issued server command: /sell
+[00:27:54] [Server thread/INFO]: Medium10 issued server command: /ecsee CarbonCPVP
+[00:28:11] [Server thread/INFO]: Medium10 issued server command: /ecsee kinq
+[00:28:30] [Server thread/INFO]: Medium10 issued server command: /ecsee kinqv1
+-----8<-----
+[14:53:48] > history Z4QO
+    history Z4QO
+    [15:53:47 INFO]:            HISTORY » Z4QO (4 total, page 1/1)           
+    [15:53:47 INFO]:  #JGUFCS Temp-Ban 10h | Breaking the server rules | by CarbonCPVP | Dec 25, 2026 14:34 ● Active
+    [15:53:47 INFO]:  #ASDCWD Temp-Ban 10s | Breaking the server rules | by CarbonCPVP | Dec 25, 2026 14:34 ● Expired
+    [15:53:47 INFO]:  #44RCMW Temp-Ban 1d | Breaking the server rules | by CarbonCPVP | Dec 25, 2026 14:32 ● Revoked by CarbonCPVP
+    [15:53:47 INFO]:  #U2PDL7 Temp-Ban 1mo | Unfair advantage (hacked client) | by CarbonCPVP | Dec 25, 2026 14:28 ● Revoked by CarbonCPVP
+    [15:53:47 INFO]: CHICKEN RUN » A GOLDEN CHICKEN spawns at spawn in 3s. Use /spawn.
+    [15:53:48 INFO]: CHICKEN RUN » A GOLDEN CHICKEN spawns at spawn in 2s. Use /spawn.
+[14:53:50] > lp user Z4QO parent info
+    lp user Z4QO parent info
+    [15:53:48 INFO]: [LP] z4qo's Parents:  (page 1 of 1 - 1 entries)
+    [15:53:48 INFO]: > default 
+    [15:53:49 INFO]: CHICKEN RUN » A GOLDEN CHICKEN spawns at spawn in 1s. Use /spawn.
