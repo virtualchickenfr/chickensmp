@@ -1,0 +1,41 @@
+run 51844436563 – check player
+
+[20:35:48] server state: running, ram 4.6 GB, disk 64.9 GB
+[20:35:50] > list
+    list
+    [21:35:48 INFO]: There are 9 of a max of 500 players online: 2acceike, .SixBeatle8346, Medium10, Gurkibroky17, _EMK4_, Speer1, Fuzed_d, CarbonCPVP, LukiTheWall
+[20:35:51] > lp user speer1 info
+    lp user speer1 info
+    [21:35:50 INFO]: [LP] > User Info: speer1
+    [21:35:50 INFO]: [LP] - UUID: be1aa3ac-6f11-49fc-921f-c359040d2cc7
+    [21:35:50 INFO]: [LP]     (type: official)
+    [21:35:50 INFO]: [LP] - Status: Online
+    [21:35:50 INFO]: [LP] - Parent Groups:
+    [21:35:50 INFO]: [LP]     > default 
+    [21:35:50 INFO]: [LP] - Contextual Data: (mode: active player)
+    [21:35:50 INFO]: [LP]     Contexts: (dimension-type=overworld) (gamemode=survival) (mvinv:worldgroup=default) (world=spawn1)
+    [21:35:50 INFO]: [LP]     Prefix: ""
+    [21:35:50 INFO]: [LP]     Suffix: "%economy_tag%"
+    [21:35:50 INFO]: [LP]     Primary Group: default
+    [21:35:50 INFO]: [LP]     Meta: (default=true) (npcrank=MEMBER ) (primarygroup=default) (scorerank=MEMBER)
+[20:35:51] ls /plugins/Tidal
+               0  2026-12-10T20:36  tidal.db-wal.stale-2026-12-10
+          593312  2026-12-25T21:33  tidal.db-wal
+           32768  2026-12-10T20:36  tidal.db-shm.stale-2026-12-10
+           32768  2026-12-25T21:33  tidal.db-shm
+          606208  2026-12-25T18:17  tidal.db
+            1954  2026-12-22T22:38  rods.yml.bak-2026-12-22-style
+            2014  2026-12-22T22:38  rods.yml
+             123  2026-12-25T19:56  regions.yml.bak-2026-12-25
+             232  2026-12-25T19:56  regions.yml
+             624  2026-12-25T13:14  free-rods.yml
+           12279  2026-10-10T18:24  fish.yml
+           17052  2026-12-22T22:38  config.yml.bak-2026-12-22-style
+           17054  2026-12-21T15:53  config.yml.bak-2026-12-21b
+           17052  2026-12-21T14:58  config.yml.bak-2026-12-21
+           16873  2026-11-24T17:48  config.yml.bak-2026-11-24
+           16735  2026-11-22T14:23  config.yml.bak-2026-11-22
+           16361  2026-11-20T17:34  config.yml.bak-2026-11-20
+           16357  2026-10-30T21:57  config.yml.bak
+           18018  2026-12-22T22:38  config.yml
+[20:35:52] ERROR op.log.endsWith is not a function
