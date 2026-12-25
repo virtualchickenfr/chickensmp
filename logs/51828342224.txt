@@ -1,0 +1,85 @@
+run 51828342224 – spawn setup: read
+
+[18:21:06] server state: running, ram 4.2 GB, disk 64.8 GB
+[18:21:07] saved /plugins/FancyNpcs/npcs.yml (26964 bytes) -> files/s2-npcs.yml
+[18:21:07] saved /plugins/ChickenSMPBoards/config.yml (35152 bytes) -> files/s2-boards.yml
+[18:21:08] saved /plugins/WorldGuard/worlds/Spawn1/regions.yml (1038 bytes) -> files/s2-regions.yml
+[18:21:08] ls /plugins/FancyHolograms
+            8669  2026-12-12T22:07  holograms.yml.bak-2026-12-12
+           13622  2026-10-30T16:45  holograms.yml.bak
+            8498  2026-12-25T19:19  holograms.yml
+             105  2026-12-25T18:19  featureFlags.yml
+              18  2026-10-04T23:21  config_old.yml
+            1049  2026-12-25T18:19  config.yml
+    d       4096  2026-12-25T00:10  logs
+[18:21:08] ls /plugins/Crates
+             302  2026-09-29T23:55  sounds.yml
+            3501  2026-09-29T23:55  messages.yml
+             357  2026-12-24T18:27  database.yml.bak-2026-12-24
+             384  2026-12-24T18:27  database.yml
+           45352  2026-12-25T19:20  database.db-wal
+           32768  2026-12-25T19:20  database.db-shm
+           69632  2026-12-25T19:18  database.db
+             620  2026-10-02T18:53  config.yml
+    d       4096  2026-12-22T22:38  crates
+    d       4096  2026-12-10T20:36  gui
+    d      32768  2026-12-25T18:19  logs
+[18:21:08] ls /plugins/ChickenSMPNpcFX
+            3479  2026-12-13T17:27  config.yml.bak-wings
+            3082  2026-12-20T19:59  config.yml.bak-2026-12-20-lag
+            2088  2026-12-13T18:12  config.yml.bak-1.3.0
+            1613  2026-12-13T18:04  config.yml.bak-1.2.0
+            1285  2026-12-13T17:35  config.yml.bak-1.1.0
+            5286  2026-12-13T17:25  config.yml.bak-1.0.0
+            1085  2026-12-20T19:59  config.yml
+[18:21:08] ls /plugins/Tidal
+               0  2026-12-10T20:36  tidal.db-wal.stale-2026-12-10
+            8272  2026-12-25T18:51  tidal.db-wal
+           32768  2026-12-10T20:36  tidal.db-shm.stale-2026-12-10
+           32768  2026-12-25T18:51  tidal.db-shm
+          606208  2026-12-25T18:17  tidal.db
+            1954  2026-12-22T22:38  rods.yml.bak-2026-12-22-style
+            2014  2026-12-22T22:38  rods.yml
+             123  2026-10-10T18:26  regions.yml
+             624  2026-12-25T13:14  free-rods.yml
+           12279  2026-10-10T18:24  fish.yml
+           17052  2026-12-22T22:38  config.yml.bak-2026-12-22-style
+           17054  2026-12-21T15:53  config.yml.bak-2026-12-21b
+           17052  2026-12-21T14:58  config.yml.bak-2026-12-21
+           16873  2026-11-24T17:48  config.yml.bak-2026-11-24
+           16735  2026-11-22T14:23  config.yml.bak-2026-11-22
+           16361  2026-11-20T17:34  config.yml.bak-2026-11-20
+           16357  2026-10-30T21:57  config.yml.bak
+           18018  2026-12-22T22:38  config.yml
+[18:21:08] ls /plugins/ChickenSMPAC-plus
+          415643  2026-12-25T19:19  data.yml
+            8725  2026-12-23T13:49  config.yml.bak-2026-12-23
+            8613  2026-12-20T20:22  config.yml.bak-2026-12-20-autofish
+            7820  2026-11-25T15:04  config.yml.bak-2026-11-25
+            7824  2026-11-22T14:23  config.yml.bak-2026-11-22
+            7722  2026-11-20T17:34  config.yml.bak-2026-11-20
+            6846  2026-11-13T18:13  config.yml.bak-2026-11-13c
+            5841  2026-11-13T17:47  config.yml.bak-2026-11-13b
+            5494  2026-11-13T17:38  config.yml.bak-2026-11-13
+            8726  2026-12-23T13:49  config.yml
+           72674  2026-12-10T14:50  commands-default.txt
+[18:21:09] ls /plugins/ChickenSMPLogo
+            1048  2026-12-04T19:37  config.yml
+[18:21:09] ls /plugins/ChickenSMPSpawn
+              95  2026-12-25T18:51  data.yml
+            2342  2026-12-22T22:39  config.yml.bak-2026-12-22-style
+            2306  2026-11-22T14:23  config.yml.bak-2026-11-22
+            2303  2026-11-20T17:34  config.yml.bak-2026-11-20
+            2223  2026-11-18T16:01  config.yml.bak-2026-11-18
+            2321  2026-12-22T22:39  config.yml
+[18:21:10] > mv list
+    [19:21:09 INFO]: Gurkibroky17 issued server command: /rtp overworld
+    mv list
+    [19:21:09 INFO]: ====[ Multiverse World List ]====
+    [19:21:09 INFO]: Spawn1 - NORMAL
+    [19:21:09 INFO]: Spawn2 - NORMAL
+    [19:21:09 INFO]: afk - NORMAL
+    [19:21:09 INFO]: event_lobby - NORMAL
+    [19:21:09 INFO]: world - NORMAL
+    [19:21:09 INFO]: world_nether - NETHER
+    [19:21:09 INFO]: world_the_end - THE_END

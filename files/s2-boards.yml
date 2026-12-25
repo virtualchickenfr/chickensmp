@@ -1,0 +1,1252 @@
+# ============================================================
+#  ChickenSMPBoards - interactive leaderboard holograms
+#
+#  Put these placeholders into a FancyHolograms text hologram,
+#  one per line (15 lines):
+#    %chickenboard_<board>_1%  ...  %chickenboard_<board>_15%
+#
+#  Right-click a board  -> next category
+#  Left-click a board   -> previous category
+#  Shift + right-click  -> shift-click-command
+#  The selection is per player and per board.
+# ============================================================
+
+shift-click-command: leaderboard
+actionbar: '&7Leaderboard &8» {color}&l{label}'
+hint: ''
+
+# Resource-pack glyphs (ChickenSMP pack, font/chickensmp_holo)
+glyphs:
+  medal-1: 
+  medal-2: 
+  medal-3: 
+  divider: 
+  dot-on: 
+  dot-off: 
+  # Border around the board (tinted with the category colour). Empty = no border.
+  frame: 
+
+# The frame is shown on its own text display just behind each board, so it never flickers with the text.
+backdrop:
+  offset: 0.03 # blocks behind the board (negative if it ends up in front)
+  lines: 14 # must match the number of lines in the hologram
+  view-range: 4.0
+
+# Click order. placeholder = EconomyCore leaderboard prefix
+# (%<placeholder>_<rank>_name%, _value, _position).
+categories:
+  kills:
+    label: Kills
+    color: '&#FC0000'
+    glyph: 
+    placeholder: economy_lb_kills
+    your-value: '%economy_kills%'
+  deaths:
+    label: Deaths
+    color: '&#F97603'
+    glyph: 
+    placeholder: economy_lb_deaths
+    your-value: '%economy_deaths%'
+  playtime:
+    label: Playtime
+    color: '&#FCE300'
+    glyph: 
+    placeholder: economy_lb_playtime
+    your-value: '%economy_playtime%'
+  shards:
+    label: Shards
+    color: '&#A303F9'
+    glyph: 
+    placeholder: economy_lb_shards
+    your-value: '%economy_shards%'
+  balance:
+    label: Balance
+    color: '&#00FC00'
+    glyph: 
+    placeholder: economy_lb_balance
+    your-value: '%economy_money%'
+
+# One entry per hologram. Location = the FancyHolograms hologram location.
+# width/height = size of the invisible click area (blocks).
+boards:
+  playtime:
+    category: playtime
+    world: Spawn1
+    x: -170.5
+    y: -50.0
+    z: 441.5
+    width: 4.6
+    height: 4.0
+  shards:
+    category: shards
+    world: Spawn1
+    x: -165.10000610351562
+    y: -52.0
+    z: 405.69268798828125
+    width: 4.6
+    height: 4.0
+  balance:
+    category: balance
+    world: Spawn1
+    x: -180.2506103515625
+    y: -52.0
+    z: 415.81866455078125
+    width: 4.6
+    height: 4.0
+
+# Animated FancyNpcs NPCs (key = FancyNpcs NPC name). The NPC waves its arm now and then,
+# and a shimmering label floats above it (hide the NPC's own name: /npc displayname <npc> <empty>).
+npc-animations:
+  discord:
+    wave-every-ticks: 100000000 # waving disabled
+    title: DISCORD
+    title-style: '&l'
+    color: '&#5865F2'
+    light-color: '&#5865F2'
+    shine-color: '&#FFFFFF'
+    subtitle: |-
+      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
+
+      &#5865F2Information
+      &f⚑ Command: &#5865F2/discord
+
+      &#5865F2&l▶ &n&lCLICK&r &#5865F2&l◀
+    label-height: 1.55 # blocks above the NPC location
+    label-bob: 0 # float up/down amplitude
+    label-scale: 1.25
+    label-background-alpha: 0 # 0-255
+    look: # per player: grows + glows while you look at it
+      enabled: false
+      range: 8.0 # max distance in blocks
+      grow: 1.05 # calm: only a tiny size change
+      grow-ticks: 14 # ticks to grow (20 = 1s)
+      shrink-ticks: 16 # ticks to shrink back
+      radius: 0.7 # how close to the NPC your crosshair has to be
+      center-height: 0.75
+      glow: true
+      glow-color: blue # minecraft color name
+      particles: false
+      sound: true
+      sound-volume: 0.35
+      particle-amount: 8
+      wave: false # no arm waving
+  
+  media:
+    wave-every-ticks: 100000000 # waving disabled
+    title: MEDIA
+    title-style: '&l'
+    color: '&#FC00E3'
+    light-color: '&#FC00E3'
+    shine-color: '&#FFFFFF'
+    subtitle: |-
+      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
+
+      &#FC00E3Information
+      &f⚑ Command: &#FC00E3/media
+
+      &#FC00E3&l▶ &n&lCLICK&r &#FC00E3&l◀
+    label-height: 2.35 # blocks above the NPC location (standing NPC)
+    label-bob: 0
+    label-scale: 1.3
+    label-background-alpha: 0
+    look:
+      enabled: false
+      range: 8.0
+      grow: 1.05 # calm: only a tiny size change
+      grow-ticks: 14
+      shrink-ticks: 16
+      radius: 0.7
+      center-height: 1.0
+      glow: true
+      glow-color: light_purple
+      particle-color: '#FC00E3'
+      particles: false
+      sound: true
+      sound-volume: 0.35
+      particle-amount: 8
+      wave: false # no arm waving
+  settings:
+    wave-every-ticks: 100000000 # waving disabled
+    title: SETTINGS
+    title-style: '&l'
+    color: '&#00A4FC'
+    light-color: '&#00A4FC'
+    shine-color: '&#FFFFFF'
+    subtitle: |-
+      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
+
+      &#00A4FCInformation
+      &f⚑ Command: &#00A4FC/settings
+
+      &#00A4FC&l▶ &n&lCLICK&r &#00A4FC&l◀
+    label-height: 2.35 # blocks above the NPC location (standing NPC)
+    label-bob: 0
+    label-scale: 1.3
+    label-background-alpha: 0
+    look:
+      enabled: false
+      range: 8.0
+      grow: 1.05 # calm: only a tiny size change
+      grow-ticks: 14
+      shrink-ticks: 16
+      radius: 0.7
+      center-height: 1.0
+      glow: true
+      glow-color: aqua
+      particle-color: '#00A4FC'
+      particles: false
+      sound: true
+      sound-volume: 0.35
+      particle-amount: 8
+      wave: false # no arm waving
+  
+  shop:
+    wave-every-ticks: 100000000 # waving disabled
+    title: SHOP
+    title-style: '&l'
+    color: '&#00FC00'
+    light-color: '&#00FC00'
+    shine-color: '&#FFFFFF'
+    subtitle: |-
+      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
+
+      &#00FC00Information
+      &f⚑ Command: &#00FC00/shop
+
+      &#00FC00&l▶ &n&lCLICK&r &#00FC00&l◀
+    label-height: 2.35 # blocks above the NPC location (standing NPC)
+    label-bob: 0
+    label-scale: 1.3
+    label-background-alpha: 0
+    look:
+      enabled: false
+      range: 8.0
+      grow: 1.05 # calm: only a tiny size change
+      grow-ticks: 14
+      shrink-ticks: 16
+      radius: 0.7
+      center-height: 1.0
+      glow: true
+      glow-color: green
+      particle-color: '#00FC00'
+      particles: false
+      sound: true
+      sound-volume: 0.35
+      particle-amount: 8
+      wave: false # no arm waving
+  
+  ah:
+    wave-every-ticks: 100000000 # waving disabled
+    title: AUCTION HOUSE
+    title-style: '&l'
+    color: '&#00A4FC'
+    light-color: '&#00A4FC'
+    shine-color: '&#FFFFFF'
+    subtitle: |-
+      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
+
+      &#00A4FCInformation
+      &f⚑ Command: &#00A4FC/ah
+
+      &#00A4FC&l▶ &n&lCLICK&r &#00A4FC&l◀
+    label-height: 2.35 # blocks above the NPC location (standing NPC)
+    label-bob: 0
+    label-scale: 1.3
+    label-background-alpha: 0
+    look:
+      enabled: false
+      range: 8.0
+      grow: 1.05 # calm: only a tiny size change
+      grow-ticks: 14
+      shrink-ticks: 16
+      radius: 0.7
+      center-height: 1.0
+      glow: true
+      glow-color: gold
+      particle-color: '#00A4FC'
+      particles: false
+      sound: true
+      sound-volume: 0.35
+      particle-amount: 8
+      wave: false # no arm waving
+  
+  daily:
+    wave-every-ticks: 100000000 # waving disabled
+    title: DAILY REWARD
+    title-style: '&l'
+    color: '&#FCE300'
+    light-color: '&#FCE300'
+    shine-color: '&#FFFFFF'
+    subtitle: |-
+      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
+
+      &#FCE300Information
+      &f⚑ Command: &#FCE300/daily
+
+      &#FCE300&l▶ &n&lCLICK&r &#FCE300&l◀
+    label-height: 2.35 # blocks above the NPC location (standing NPC)
+    label-bob: 0
+    label-scale: 1.3
+    label-background-alpha: 0
+    look:
+      enabled: false
+      range: 8.0
+      grow: 1.05 # calm: only a tiny size change
+      grow-ticks: 14
+      shrink-ticks: 16
+      radius: 0.7
+      center-height: 1.0
+      glow: true
+      glow-color: dark_purple
+      particle-color: '#FCE300'
+      particles: false
+      sound: true
+      sound-volume: 0.35
+      particle-amount: 8
+      wave: false # no arm waving
+  
+  orders:
+    wave-every-ticks: 100000000 # waving disabled
+    title: ORDERS
+    title-style: '&l'
+    color: '&#00A4FC'
+    light-color: '&#00A4FC'
+    shine-color: '&#FFFFFF'
+    subtitle: |-
+      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
+
+      &#00A4FCInformation
+      &f⚑ Command: &#00A4FC/orders
+
+      &#00A4FC&l▶ &n&lCLICK&r &#00A4FC&l◀
+    label-height: 2.35 # blocks above the NPC location (standing NPC)
+    label-bob: 0
+    label-scale: 1.3
+    label-background-alpha: 0
+    look:
+      enabled: false
+      range: 8.0
+      grow: 1.05 # calm: only a tiny size change
+      grow-ticks: 14
+      shrink-ticks: 16
+      radius: 0.7
+      center-height: 1.0
+      glow: true
+      glow-color: yellow
+      particle-color: '#00A4FC'
+      particles: false
+      sound: true
+      sound-volume: 0.35
+      particle-amount: 8
+      wave: false # no arm waving
+  
+  rtp:
+    wave-every-ticks: 100000000 # waving disabled
+    title: RANDOM TELEPORT
+    title-style: '&l'
+    color: '&#00A4FC'
+    light-color: '&#00A4FC'
+    shine-color: '&#FFFFFF'
+    subtitle: |-
+      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
+
+      &#00A4FCInformation
+      &f⚑ Command: &#00A4FC/rtp
+
+      &#00A4FC&l▶ &n&lCLICK&r &#00A4FC&l◀
+    label-height: 2.6 # NPC is a click area at the bottom of the globe (y -51.2), globe top is ~2 blocks above it
+    label-bob: 0
+    label-scale: 1.3
+    label-background-alpha: 0
+    look:
+      enabled: false
+      range: 10.0
+      grow: 1.05 # calm: only a tiny size change
+      grow-ticks: 14
+      shrink-ticks: 16
+      radius: 1.2
+      center-height: 6.9
+      glow: false
+      particle-color: '#00A4FC'
+      particles: false
+      sound: true
+      sound-volume: 0.35
+      particle-amount: 8
+      wave: false # no arm waving
+  
+  help:
+    wave-every-ticks: 100000000 # waving disabled
+    title: HELP
+    title-style: '&l'
+    color: '&#00A4FC'
+    light-color: '&#00A4FC'
+    shine-color: '&#FFFFFF'
+    subtitle: |-
+      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
+
+      &#00A4FCInformation
+      &f⚑ Command: &#00A4FC/help
+
+      &#00A4FC&l▶ &n&lCLICK&r &#00A4FC&l◀
+    label-height: 2.35 # blocks above the NPC location (standing NPC)
+    label-bob: 0
+    label-scale: 1.3
+    label-background-alpha: 0
+    look:
+      enabled: false
+      range: 8.0
+      grow: 1.05 # calm: only a tiny size change
+      grow-ticks: 14
+      shrink-ticks: 16
+      radius: 0.7
+      center-height: 1.0
+      glow: true
+      glow-color: red
+      particle-color: '#00A4FC'
+      particles: false
+      sound: true
+      sound-volume: 0.35
+      particle-amount: 8
+      wave: false # no arm waving
+  
+  store:
+    wave-every-ticks: 100000000 # waving disabled
+    title: STORE
+    title-style: '&l'
+    color: '&#00FC00'
+    light-color: '&#00FC00'
+    shine-color: '&#FFFFFF'
+    subtitle: |-
+      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
+
+      &#00FC00Information
+      &f⚑ Command: &#00FC00/store
+
+      &#00FC00&l▶ &n&lCLICK&r &#00FC00&l◀
+    label-height: 2.35 # blocks above the NPC location (standing NPC)
+    label-bob: 0
+    label-scale: 1.3
+    label-background-alpha: 0
+    look:
+      enabled: false
+      range: 8.0
+      grow: 1.05 # calm: only a tiny size change
+      grow-ticks: 14
+      shrink-ticks: 16
+      radius: 0.7
+      center-height: 1.0
+      glow: true
+      glow-color: yellow
+      particle-color: '#00FC00'
+      particles: false
+      sound: true
+      sound-volume: 0.35
+      particle-amount: 8
+      wave: false # no arm waving
+  
+  quests:
+    wave-every-ticks: 100000000 # waving disabled
+    title: QUESTS
+    title-style: '&l'
+    color: '&#00A4FC'
+    light-color: '&#00A4FC'
+    shine-color: '&#FFFFFF'
+    subtitle: |-
+      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
+
+      &#00A4FCInformation
+      &f⚑ Command: &#00A4FC/quests
+
+      &#00A4FC&l▶ &n&lCLICK&r &#00A4FC&l◀
+    label-height: 2.35 # blocks above the NPC location (standing NPC)
+    label-bob: 0
+    label-scale: 1.3
+    label-background-alpha: 0
+    look:
+      enabled: false
+      range: 8.0
+      grow: 1.05 # calm: only a tiny size change
+      grow-ticks: 14
+      shrink-ticks: 16
+      radius: 0.7
+      center-height: 1.0
+      glow: true
+      glow-color: aqua
+      particle-color: '#00A4FC'
+      particles: false
+      sound: true
+      sound-volume: 0.35
+      particle-amount: 8
+      wave: false # no arm waving
+  
+  killeffects:
+    wave-every-ticks: 100000000 # waving disabled
+    title: KILL EFFECTS
+    title-style: '&l'
+    color: '&#FC0000'
+    light-color: '&#FC0000'
+    shine-color: '&#FFFFFF'
+    subtitle: |-
+      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
+
+      &#FC0000Information
+      &f⚑ Command: &#FC0000/ke
+
+      &#FC0000&l▶ &n&lCLICK&r &#FC0000&l◀
+    label-height: 2.35 # blocks above the NPC location (standing NPC)
+    label-bob: 0
+    label-scale: 1.3
+    label-background-alpha: 0
+    look:
+      enabled: false
+      range: 8.0
+      grow: 1.05 # calm: only a tiny size change
+      grow-ticks: 14
+      shrink-ticks: 16
+      radius: 0.7
+      center-height: 1.0
+      glow: true
+      glow-color: dark_purple
+      particle-color: '#FC0000'
+      particles: false
+      sound: true
+      sound-volume: 0.35
+      particle-amount: 8
+      wave: false # no arm waving
+  eventhost:
+    wave-every-ticks: 100000000 # waving disabled
+    title: EVENT HOST
+    title-style: '&l'
+    color: '&#FCE300'
+    light-color: '&#FCE300'
+    shine-color: '&#FFFFFF'
+    subtitle: |-
+      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
+
+      &#FCE300Information
+      &f⚑ Command: &#FCE300/event host
+
+      &#FCE300&l▶ &n&lCLICK&r &#FCE300&l◀
+    label-height: 2.35 # blocks above the NPC location (standing NPC)
+    label-bob: 0
+    label-scale: 1.3
+    label-background-alpha: 0
+    look:
+      enabled: false
+      range: 8.0
+      grow: 1.05 # calm: only a tiny size change
+      grow-ticks: 14
+      shrink-ticks: 16
+      radius: 0.7
+      center-height: 1.0
+      glow: true
+      glow-color: gold
+      particle-color: '#FCE300'
+      particles: false
+      sound: true
+      sound-volume: 0.35
+      particle-amount: 8
+      wave: false # no arm waving
+
+# GUI textures animated by cycling title glyphs (resource pack frames are consecutive chars)
+animated-guis: {} # off since 2026-12-22: calm menus, no title refresh
+
+# Effects for the Crates plugin, recognised by its GUI texture glyphs
+crate-effects:
+  enabled: true
+  confirm-glyph: EA1E # reward confirm menu
+  confirm-slot: 15 # green check
+  reward-slot: 13 # the reward shown in the confirm menu
+  crates: # crate menu glyph -> particle colour
+    EA18: '#00FC00' # basic
+    EA19: '#00A4FC' # plus
+    EA1A: '#00FC99' # core
+    EA1B: '#FCE300' # supreme
+    EA1C: '#FC0000' # crimson
+    EA1D: '#FC00E3' # cherry
+
+# Resource pack skins for plugins whose menus are hard-coded (matched by their InventoryHolder class)
+gui-skins:
+  quests:
+    holder: net.chickensmp.quests.ChickenQuests$QuestGui
+    title: '&f'
+    hide-panes:
+    - BLACK_STAINED_GLASS_PANE
+    - GRAY_STAINED_GLASS_PANE
+
+# Animated items in empty menu slots: rows = first slot of a row of 9 -> item model prefix (+ column 0-8)
+slot-models: {} # off since 2026-12-22 (fish lanes behind the fishing menu)
+
+# Own /rtp menu with big picture tiles (EconomyCore's selector is a packet menu and can't be restyled).
+# Typing the bare command opens it; every slot of a tile runs the tile's command, so EconomyCore teleports
+# and RtpLock checks it. Bedrock players keep EconomyCore's normal menu.
+rtp-menu:
+  enabled: true
+  commands:
+  - rtp
+  permission: economycore.rtp
+  title: '&f'
+  rtplock-config: RtpLock/config.yml
+  tiles:
+    overworld:
+      slots:
+      - 0
+      - 1
+      - 2
+      - 9
+      - 10
+      - 11
+      - 18
+      - 19
+      - 20
+      center: 10
+      command: rtp world
+      name: '&#00FC00&lOVERWORLD'
+      lore:
+      - '&7Overworld'
+      - ''
+      - '&#00FC00Information'
+      - '&fTeleport to a random'
+      - '&flocation in the Overworld'
+      - ''
+      - '&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Teleport'
+    nether:
+      slots:
+      - 3
+      - 4
+      - 5
+      - 12
+      - 13
+      - 14
+      - 21
+      - 22
+      - 23
+      center: 13
+      command: rtp world_nether
+      lock-key: nether
+      name: '&#FC0000&lNETHER'
+      locked-name: '&#FC0000&lNETHER &8- &#FC0000&lLOCKED'
+      lore:
+      - '&7Nether'
+      - ''
+      - '&#FC0000Information'
+      - '&fTeleport to a random'
+      - '&flocation in the Nether'
+      - ''
+      - '&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to Teleport'
+      locked-lore:
+      - '&7This dimension is'
+      - '&7currently &#FC0000&llocked&7.'
+      - ''
+      - '&c✖ RTP not available'
+    end:
+      slots:
+      - 6
+      - 7
+      - 8
+      - 15
+      - 16
+      - 17
+      - 24
+      - 25
+      - 26
+      center: 16
+      command: rtp world_the_end
+      lock-key: end
+      name: '&#CC99FF&lTHE END'
+      locked-name: '&#CC99FF&lTHE END &8- &#FC0000&lLOCKED'
+      lore:
+      - '&7The End'
+      - ''
+      - '&#CC99FFInformation'
+      - '&fTeleport to a random'
+      - '&flocation in The End'
+      - ''
+      - '&#CC99FF▶ &#CC99FF&l&nCLICK&r &#CC99FFto Teleport'
+      locked-lore:
+      - '&7This dimension is'
+      - '&7currently &#FC0000&llocked&7.'
+      - ''
+      - '&c✖ RTP not available'
+
+# Coloured particle spirals around the crate blocks at spawn (location = centre of the crate block)
+crate-idle:
+  enabled: false
+  radius: 0.75
+  crates:
+    basic:
+      location: Spawn1,-202.5,-50.5,413.5
+      color: '#00FC00'
+    plus:
+      location: Spawn1,-201.5,-50.5,410.5
+      color: '#00A4FC'
+    elite:
+      location: Spawn1,-200.5,-50.5,407.5
+      color: '#00FC99'
+    supreme:
+      location: Spawn1,-197.5,-50.5,405.5
+      color: '#FCE300'
+    crimson:
+      location: Spawn1,-194.5,-50.5,405.5
+      color: '#FC0000'
+    cherry:
+      location: Spawn1,-191.5,-50.5,404.5
+      color: '#FC00E3'
+
+# AFK / shards menu (/afkmenu, opened by the AFK NPC). Text goes through PlaceholderAPI; {interval}, {amount},
+# {per-hour}, {kill-amount}, {kill-cooldown} and {status} come from EconomyCore/economy/afk/config.yml.
+afk-menu:
+  enabled: true
+  title: '&f'
+  bedrock-title: '&8AFK Zone'
+  rows: 3
+  refresh-ticks: 20
+  open-sound: minecraft:block.amethyst_block.chime
+  status-on: '&#00FC00Active'
+  status-off: '&#FC0000Paused'
+  items:
+    shards:
+      slot: 11
+      material: AMETHYST_CLUSTER
+      name: '&#A303F9&lYOUR SHARDS'
+      lore:
+      - '&7Balance'
+      - ''
+      - '&#A303F9Information'
+      - '&fYou have &#A303F9%economy_shards% shards&f.'
+      - '&fAFK zone: &#A303F9{amount} &fevery &#A303F9{interval}'
+      - '&fPlayer kill: &#A303F9{kill-amount} shards'
+      - '&7Same player once every {kill-cooldown}'
+    zone:
+      slot: 13
+      material: ENDER_PEARL
+      glint: true
+      command: afk
+      name: '&#A303F9&lAFK ZONE'
+      lore:
+      - '&7Teleport'
+      - ''
+      - '&#A303F9Information'
+      - '&fStand in the &#A303F9AFK zone &fand earn'
+      - '&#A303F9{per-hour} shards per hour &fwithout playing.'
+      - ''
+      - '&#A303F9▶ &fStatus: {status}'
+      - ''
+      - '&#A303F9▶ &#A303F9&l&nCLICK&r &#A303F9to Teleport'
+    shop:
+      slot: 15
+      material: AMETHYST_SHARD
+      command: shop
+      name: '&#A303F9&lSHARD SHOP'
+      lore:
+      - '&7Shop'
+      - ''
+      - '&#A303F9Information'
+      - '&fSpend your shards on special'
+      - '&ftools in the &#A303F9Shard Shop&f.'
+      - ''
+      - '&#A303F9▶ &#A303F9&l&nCLICK&r &#A303F9to Open'
+    info:
+      slot: 22
+      material: BOOK
+      name: '&#00A4FC&lHOW IT WORKS'
+      lore:
+      - '&7Help'
+      - ''
+      - '&#00A4FCInformation'
+      - '&fClick the &#A303F9AFK zone &fabove'
+      - '&fStay inside the zone'
+      - '&fGet &#A303F9{amount} &fshard every &#A303F9{interval}'
+      - '&fThe action bar shows the'
+      - '&ftime until your next shard.'
+
+# Model NPCs: custom 3D models (resource pack item models) shown with item displays, no player entity.
+# Place one with /chickenboards setmodel <name> where you stand (it faces the way you look).
+model-npcs:
+  shardy:
+    location: afk,-30.50,-59.00,12.50,-30.5 # set in game with /chickenboards setmodel shardy
+    command: afkmenu # run by the player on click
+    view-range: 48
+    wake-range: 6.0 # wakes up (eyes open, glows, turns to you) when someone is this close
+    pedestal-model: chickensmp:shardy_pedestal
+    sleep-model: chickensmp:shardy_sleep
+    awake-model: chickensmp:shardy_awake
+    shard-model: chickensmp:shardy_shard
+    fallback-item: AMETHYST_CLUSTER # what Bedrock players (no resource pack) see instead
+    pedestal-scale: 1.2
+    body-scale: 1.6
+    hover: 0.25
+    bob: 0.1
+    shards: 3
+    shard-scale: 0.6
+    shard-radius: 1.15
+    shard-speed: 0.045
+    glow: true
+    glow-color: '#A303F9'
+    particle-color: '#A303F9'
+    face-yaw-offset: 0 # set to 180 if the face ever points away from players
+    hitbox-width: 1.4
+    title: AFK ZONE
+    title-style: '&l'
+    color: '&#A303F9'
+    light-color: '&#A303F9'
+    shine-color: '&#FFFFFF'
+    subtitle: |-
+      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
+
+      &#A303F9Information
+      &f⚑ Command: &#A303F9/afkmenu
+
+      &#A303F9&l▶ &n&lCLICK&r &#A303F9&l◀
+    label-scale: 1.3
+    label-background-alpha: 0
+
+# Commands that two plugins register: the typed command is rewritten to the plugin that should handle it
+# (players and console, arguments kept). The other plugin's version stays reachable with its prefix.
+command-redirects:
+  announce: chickensmpac:announce # title + chat + sound; EconomyCore's is /economycore:announce
+  heal: chickensmpac:heal # WorldGuard's is /worldguard:heal
+
+# Tag shop (/tagshop): buy EconomyCore tags with shards. Every tag of tags.yml not in "exclude" is for sale.
+# A tag not listed under "tags" gets default-rarity. Prices are in shards (AFK zone gives 60 per hour).
+tag-shop:
+  enabled: true
+  title: '&8ᴛᴀɢ ꜱʜᴏᴘ'
+  confirm-title: '&8ᴄᴏɴꜰɪʀᴍ ᴘᴜʀᴄʜᴀꜱᴇ'
+  economycore-tags: EconomyCore/economy/tags/tags.yml
+  # rank tags (LuckPerms groups) and special tags are never sold
+  exclude:
+  - dragon
+  - galaxy
+  - king
+  - legend
+  - fire
+  - gold
+  - ocean
+  - verified
+  - xmas26
+  - year2027
+  default-rarity: common
+  rarities:
+    common:
+      name: '&#AAAAAA&lCOMMON'
+      price: 300
+      tab-item: LIGHT_GRAY_DYE
+    rare:
+      name: '&#00A4FC&lRARE'
+      price: 900
+      tab-item: LIGHT_BLUE_DYE
+    epic:
+      name: '&#A303F9&lEPIC'
+      price: 2000
+      tab-item: PURPLE_DYE
+      announce: true
+    legendary:
+      name: '&#FCE300&lLEGENDARY'
+      price: 4500
+      tab-item: GOLD_INGOT
+      announce: true
+  tags:
+    rare:
+    - seawater
+    - hacker
+    - ghost
+    - lava
+    - frost
+    - toxic
+    - sunset
+    - nature
+    - blood
+    - neon
+    - candy
+    - emerald
+    - ruby
+    - arctic
+    - magma
+    - pirate
+    - ninja
+    - sniper
+    - chill
+    - hunter
+    - sakura
+    - cyber
+    - rooster
+    - pro
+    - tryhard
+    - clutch
+    - rizz
+    - sigma
+    - slay
+    - feral
+    - wolf
+    - fox
+    - shark
+    - viper
+    - raven
+    - tiger
+    - lion
+    - wizard
+    - knight
+    - archer
+    - rogue
+    - comet
+    - meteor
+    - thunder
+    - blizzard
+    - aurora
+    - glacier
+    - crystal
+    - amethyst
+    - sapphire
+    - topaz
+    - jade
+    - pearl
+    - copper
+    - glitch
+    - laser
+    - nitro
+    epic:
+    - void
+    - royal
+    - demon
+    - angel
+    - storm
+    - shadow
+    - diamond
+    - venom
+    - titan
+    - wither
+    - nether
+    - ender
+    - og
+    - goated
+    - menace
+    - chaos
+    - savage
+    - beast
+    - samurai
+    - viking
+    - ronin
+    - paladin
+    - mage
+    - assassin
+    - nebula
+    - eclipse
+    - solar
+    - lunar
+    - stellar
+    - quasar
+    - tsunami
+    - tornado
+    - volcano
+    - obsidian
+    - netherite
+    - matrix
+    - turbo
+    legendary:
+    - mythic
+    - phoenix
+    - rainbow
+    - cosmic
+    - chicken
+
+# Server goal: a shared playtime goal shown as a hologram. Every online player adds 1 minute per minute.
+# When goal-hours is reached the reward commands run, then the next goal is goal-hours + next-goal-increase.
+# Place it with /chickenboards goal place (stand where it should float). Progress is in goal.yml.
+server-goal:
+  enabled: true
+  goal-hours: 500
+  next-goal-increase: 250
+  location: Spawn1,-189.50,-46.80,445.50
+  view-range: 48
+  scale: 1.0
+  star-height: 3.1
+  background-alpha: 0
+  bar-length: 42
+  # {banner} {bar} {key} {clock} {trophy} are resource-pack images; {hours} {goal} {percent} {completed} {online}
+  lines:
+  - '{banner}'
+  - ''
+  - ''
+  - '{key} &7Play together to unlock a &#00FC00&lKEY ALL &7for everyone {key}'
+  - ''
+  - '{bar}'
+  - ''
+  - '{clock} &f&l{hours}&7 / &f{goal} &7hours played &8| &#00FC00&l{percent}%'
+  - '{trophy} &7Goals reached: &#FCE300{completed}'
+  # shown while closed (/chickenboards goal close), nothing counts then
+  locked-lines:
+  - '{banner}'
+  - ''
+  - ''
+  - '&#FC0000&lLOCKED'
+  - '&7The server goal opens at the &#FCE300&lserver release&7.'
+  - ''
+  - '{bar}'
+  - ''
+  - '&7Play together to unlock a Key All for everyone'
+  title-done: '&#FCE300&lSERVER GOAL REACHED'
+  subtitle-done: '&fKey all for everyone.'
+  broadcast:
+  - ''
+  - '&#FCE300&lSERVER GOAL REACHED'
+  - '&fTogether you played &#FCE300{hours} hours&f. Everyone gets a &#00FC00Key All&f.'
+  - '&7Next goal: &f{next} hours'
+  - ''
+  reward-commands:
+  - chickenkeyall random 1
+
+# /profile [player]: resource-pack GUI EB51 (use "&8Profile" without the pack)
+profile:
+  title: '&f'
+
+# Release countdown: hologram (place with /chickenboards release place) + boss bar for everyone.
+# Set the time with /chickenboards release set 2026-12-24 18:00 (timezone below). At zero the commands run once.
+release:
+  enabled: true
+  timezone: Europe/Berlin
+  location: Spawn1,-176.50,-44.51,425.50
+  scale: 1.6
+  keep-minutes: 60
+  show-bossbar: true
+  bossbar: '&#FCE300&lSERVER RELEASE &7in &f{time}'
+  lines:
+  - '&#FCE300&lSERVER RELEASE'
+  - ''
+  - '&f&l{time}'
+  - ''
+  - '&7{date}'
+  - '&7Be online for the Key All.'
+  lines-released:
+  - '&#00FC00&lWE ARE LIVE'
+  - ''
+  - '&fWelcome to &#00A4FC&lChickenSMP&f.'
+  title: '&#00FC00&lWE ARE LIVE'
+  subtitle: '&fWelcome to ChickenSMP'
+  broadcast:
+  - ''
+  - '&#00FC00&lCHICKENSMP IS LIVE'
+  - '&fThe server goal is open and everyone gets a &#00FC00Key All&f.'
+  - ''
+  on-release-commands:
+  - chickenboards goal open
+  - chickenkeyall random 1
+
+# Mystery box: every interval-minutes a glowing box appears at a random spot; the first click wins a random reward.
+# Add spots with /chickenboards mysterybox addspot <name> (stand where it should appear).
+mystery-box:
+  enabled: true
+  interval-minutes: 60
+  min-players: 2
+  despawn-minutes: 10
+  item: ENDER_CHEST
+  prefix: '&#00A4FC&lMYSTERY BOX &r&7» &f'
+  label: |-
+    &#00A4FC&lMYSTERY BOX
+    &fClick to open
+  msg-spawn:
+  - '&fA mystery box appeared &#FCE300{spot}&f. The first one to find it wins.'
+  msg-despawn: '&fNobody found the mystery box this time.'
+  msg-won: '&#00FC99{player} &ffound the box and won {reward}&f.'
+  spots: []
+  rewards:
+    money_small:
+      weight: 30
+      name: '&#00FC00$5,000'
+      commands:
+      - moneymanager add %player% 5000
+    money_big:
+      weight: 12
+      name: '&#00FC00$25,000'
+      commands:
+      - moneymanager add %player% 25000
+    shards_small:
+      weight: 20
+      name: '&#A303F9100 Shards'
+      commands:
+      - shardmanager add %player% 100
+    shards_big:
+      weight: 6
+      name: '&#A303F9500 Shards'
+      commands:
+      - shardmanager add %player% 500
+    key_basic:
+      weight: 15
+      name: '&#00FC00a Basic Key'
+      commands:
+      - keymanager add %player% basic 1
+    key_plus:
+      weight: 10
+      name: '&#00A4FCa Plus Key'
+      commands:
+      - keymanager add %player% plus 1
+    key_core:
+      weight: 5
+      name: '&#00FC99an Elite Key'
+      commands:
+      - keymanager add %player% core 1
+    key_supreme:
+      weight: 2
+      name: '&#FCE300a Supreme Key'
+      commands:
+      - keymanager add %player% supreme 1
+
+# Kill streaks: kills in a row without dying. Milestones at first, then every N kills: 3D animation, broadcast, bounty.
+kill-streaks:
+  enabled: true
+  first: 5
+  every: 5
+  shutdown-min: 5
+  reset-on-quit: true
+  bounty-per-milestone: 2500
+  commands:
+  - bountymanager add %player% %bounty%
+  # worlds whose name starts with one of these don't count (events, afk)
+  ignore-worlds:
+  - chickensmp_event_
+  - event_lobby
+  - afk
+  prefix: '&#FC0000&lKILLSTREAK &r&7» &f'
+  actionbar: '&fKillstreak: &#FC0000{streak}'
+  msg-milestone: '&#FC0000{player} &fis on a &#FC0000{streak} killstreak&f. &7Bounty
+    +&#00FC00${bounty}'
+  msg-shutdown: '&#00FC99{killer} &fended the &#FC0000{streak} killstreak &fof &#FC0000{player}&f.'
+
+# Shared by pets and trails. Owned/active cosmetics are saved in cosmetics.yml.
+cosmetics:
+  blank-model: "chickensmp:blank"
+  rarities:
+    common: "&#AAAAAA&lCOMMON"
+    rare: "&#00A4FC&lRARE"
+    epic: "&#A303F9&lEPIC"
+    legendary: "&#FCE300&lLEGENDARY"
+
+# /pets: 3D pets that follow you (models chickensmp:pet_<id>_a/_b in the resource pack).
+# price 0 = not for sale (only /chickenboards pet give <player> <id>, e.g. from crates).
+pets:
+  enabled: true
+  title: "&f\uEAF0\uEB56"
+  prefix: "&#00A4FC&lPETS &r&7» &f"
+  scale: 0.55
+  list:
+    # commons (slots 10-11)
+    chick:
+      name: "&#AAAAAA&lCHICK"
+      rarity: common
+      price: 500
+      slot: 10
+      lore: ["&7A fluffy little chick.", "&7Hops after you everywhere."]
+    bee:
+      name: "&#AAAAAA&lBUZZY"
+      rarity: common
+      price: 600
+      slot: 11
+      flying: true
+      particle: WAX_ON
+      lore: ["&7A round little bumblebee.", "&7Buzzes around your head."]
+    # rares (slots 13-16)
+    ghost:
+      name: "&#00A4FC&lBOO"
+      rarity: rare
+      price: 1200
+      slot: 13
+      flying: true
+      particle: WHITE_ASH
+      lore: ["&7A friendly little ghost.", "&7Floats at your shoulder."]
+    shardy:
+      name: "&#00A4FC&lMINI SHARDY"
+      rarity: rare
+      price: 2000
+      slot: 14
+      flying: true
+      particle: END_ROD
+      lore: ["&7The AFK crystal's little twin."]
+    penguin:
+      name: "&#00A4FC&lWADDLES"
+      rarity: rare
+      price: 1500
+      slot: 15
+      particle: SNOWFLAKE
+      lore: ["&7A tiny penguin in a cosy scarf.", "&7Waddles after you, leaving snow."]
+    axolotl:
+      name: "&#00A4FC&lLOTL"
+      rarity: rare
+      price: 1500
+      slot: 16
+      lore: ["&7A happy pink axolotl.", "&7Always smiling, always wiggling."]
+    # epics (slots 28-29)
+    dragon:
+      name: "&#A303F9&lBABY DRAGON"
+      rarity: epic
+      price: 4000
+      slot: 28
+      flying: true
+      particle: DRAGON_BREATH
+      lore: ["&7Small, but already flies!"]
+    fox:
+      name: "&#A303F9&lEMBER"
+      rarity: epic
+      price: 4500
+      slot: 29
+      particle: SMALL_FLAME
+      lore: ["&7A fox kit with a burning tail.", "&7Leaves little flames behind."]
+    # legendaries (slots 33-34)
+    king:
+      name: "&#FCE300&lKING CLUCK"
+      rarity: legendary
+      price: 8000
+      slot: 33
+      lore: ["&7The ruler of ChickenSMP.", "&7Wears a real gold crown."]
+    phoenix:
+      name: "&#FCE300&lPHOENIX"
+      rarity: legendary
+      price: 10000
+      slot: 34
+      flying: true
+      particle: FLAME
+      lore: ["&7Born from fire, never fades.", "&7Golden wings and a blazing tail."]
+
+# /trails: particle trails behind you while you walk, and a ring around your feet while you stand (bought with shards).
+# Only players with the permission below can use them. Players can hide other people's trails in /settings.
+trails:
+  enabled: true
+  permission: "chickenboards.admin"
+  title: "&f\uEAF0\uEB57"
+  prefix: "&#00A4FC&lTRAILS &r&7» &f"
+  list:
+    flame:   { name: "&#AAAAAA&lFLAME TRAIL",   rarity: common,    price: 750,  slot: 10, icon: BLAZE_POWDER,    lore: ["&7Leave fire in your footsteps."] }
+    love:    { name: "&#AAAAAA&lLOVE TRAIL",    rarity: common,    price: 750,  slot: 11, icon: PINK_DYE,        lore: ["&7Hearts wherever you go."] }
+    frost:   { name: "&#AAAAAA&lFROST TRAIL",   rarity: common,    price: 1000, slot: 12, icon: SNOWBALL,        lore: ["&7Snowflakes and icy sparkles."] }
+    music:   { name: "&#00A4FC&lMUSIC TRAIL",   rarity: rare,      price: 1500, slot: 13, icon: NOTE_BLOCK,      lore: ["&7Colourful notes dance around you."] }
+    cherry:  { name: "&#00A4FC&lSAKURA TRAIL",  rarity: rare,      price: 1500, slot: 14, icon: CHERRY_SAPLING,  lore: ["&7Cherry petals float down behind you."] }
+    ocean:   { name: "&#00A4FC&lOCEAN TRAIL",   rarity: rare,      price: 1500, slot: 15, icon: HEART_OF_THE_SEA, lore: ["&7Bubbles and a deep blue wake."] }
+    fortune: { name: "&#00A4FC&lFORTUNE TRAIL", rarity: rare,      price: 2000, slot: 16, icon: GOLD_NUGGET,     lore: ["&7Gold nuggets pop from your steps."] }
+    cosmic:  { name: "&#A303F9&lCOSMIC TRAIL",  rarity: epic,      price: 3000, slot: 20, icon: AMETHYST_SHARD,  lore: ["&7A swirl of purple and blue stars."] }
+    soul:    { name: "&#A303F9&lSOUL TRAIL",    rarity: epic,      price: 3000, slot: 21, icon: SOUL_LANTERN,    lore: ["&7Blue soul fire and wandering souls."] }
+    ender:   { name: "&#A303F9&lENDER TRAIL",   rarity: epic,      price: 3500, slot: 22, icon: ENDER_EYE,       lore: ["&7Portal energy swirls around you."] }
+    thunder: { name: "&#A303F9&lTHUNDER TRAIL", rarity: epic,      price: 3500, slot: 23, icon: LIGHTNING_ROD,   lore: ["&7A crackling lightning bolt", "&7follows every step."] }
+    rainbow: { name: "&#A303F9&lRAINBOW TRAIL", rarity: epic, price: 4000, slot: 24, icon: PRISMARINE_CRYSTALS, lore: ["&7A shimmering rainbow ribbon."] }
+    celestial: { name: "&#FCE300&lCELESTIAL TRAIL", rarity: legendary, price: 7500, slot: 31, icon: NETHER_STAR, lore: ["&7Golden strands spiral around you,", "&7with a halo while you stand still."] }
+
+# Extra switches added to the EconomyCore /settings menu (its title glyph is menu-char). Saved in cosmetics.yml.
+player-settings:
+  enabled: true
+  menu-char: "EA47"
+  # the live pack has no switch pictures (EB60-EB63) any more, so keep the plain /settings texture
+  texture-switches: false
+  items:
+    customgui:
+      slot: 37
+      material: ITEM_FRAME
+      name: "&#00A4FC&lCUSTOM MENUS"
+      lore: ["&7Display", "", "&#00A4FCInformation", "&fShow the custom menu", "&ftextures (off = plain menus)", "", "&#00A4FC▶ &fStatus: %status%", "", "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Toggle"]
+    pets:
+      slot: 38
+      material: EGG
+      name: "&#00A4FC&lPETS"
+      lore: ["&7Visual", "", "&#00A4FCInformation", "&fSee other players'", "&fpets", "", "&#00A4FC▶ &fStatus: %status%", "", "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Toggle"]
+    trails:
+      slot: 39
+      material: BLAZE_POWDER
+      name: "&#00A4FC&lTRAILS"
+      lore: ["&7Visual", "", "&#00A4FCInformation", "&fSee other players'", "&fparticle trails", "", "&#00A4FC▶ &fStatus: %status%", "", "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Toggle"]
