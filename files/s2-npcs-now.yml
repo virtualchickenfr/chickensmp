@@ -1,0 +1,1690 @@
+npcs:
+  23c46521-66e0-4927-b5fd-4d510f703f89:
+    name: discord
+    creator: 8aae6529-3b81-4583-b85a-dc5da92c6ddd
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn1
+      x: -175.52646605502716
+      y: -48.0
+      z: 440.4971424074838
+      yaw: -143.74023
+      pitch: 35.39945
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: blue
+    turnToPlayer: true
+    turnToPlayerDistance: 6
+    interactionCooldown: 0.0
+    scale: 0.7
+    visibility_distance: 2147483647
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+      identifier: Fuzed_d
+      variant: AUTO
+    attributes:
+      pose: sitting
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: discord
+  d105766e-8253-4fd7-b87b-487a3cec21db:
+    name: media
+    creator: 8aae6529-3b81-4583-b85a-dc5da92c6ddd
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn1
+      x: -168.5
+      y: -51.0
+      z: 406.5
+      yaw: -0.59399414
+      pitch: -4.5003996
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: light_purple
+    turnToPlayer: true
+    turnToPlayerDistance: 6
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    visibility: ALL
+    skin:
+      identifier: claxsin
+      variant: AUTO
+      mirrorSkin: false
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: media
+  f07f7b7d-8972-4d36-8880-6c6c1342bfbc:
+    name: settings
+    creator: 8aae6529-3b81-4583-b85a-dc5da92c6ddd
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn1
+      x: -203.33391783239514
+      y: -52.0
+      z: 416.66746433038213
+      yaw: -70.65109
+      pitch: -1.6498123
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: aqua
+    turnToPlayer: true
+    turnToPlayerDistance: 6
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    visibility: ALL
+    skin:
+      identifier: tarukino
+      variant: AUTO
+      mirrorSkin: false
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: settings
+  ccfe1d2f-109a-4915-a864-01d257c4fd66:
+    name: shop
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn1
+      x: -183.33064645874555
+      y: -52.0
+      z: 416.99591144312575
+      yaw: -25.318726
+      pitch: -2.9382372
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: green
+    turnToPlayer: true
+    turnToPlayerDistance: 6
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 512
+    visibility: ALL
+    skin:
+      identifier: shopify
+      variant: AUTO
+      mirrorSkin: false
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: shop
+  d7961537-b766-4fa5-bd0c-a232c0ebebe9:
+    name: daily
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn1
+      x: -175.08385432286659
+      y: -52.0
+      z: 413.5118355343991
+      yaw: -28.949738
+      pitch: -1.1342471
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: dark_purple
+    turnToPlayer: true
+    turnToPlayerDistance: 6
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 512
+    visibility: ALL
+    skin:
+      identifier: tigaud
+      variant: AUTO
+      mirrorSkin: false
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: daily
+  5bfdaf27-b05b-41ba-a586-7af358e3beb2:
+    name: ah
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn1
+      x: -161.51562072694418
+      y: -52.0
+      z: 437.4894656013025
+      yaw: -151.10992
+      pitch: 18.533413
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: gold
+    turnToPlayer: true
+    turnToPlayerDistance: 6
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 512
+    visibility: ALL
+    skin:
+      identifier: eryqz
+      variant: AUTO
+      mirrorSkin: false
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: ah
+  0023e217-034c-4908-8bc9-6f1763d91d5a:
+    name: orders
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn1
+      x: -159.41025354435294
+      y: -52.0
+      z: 438.50992681280024
+      yaw: -164.91058
+      pitch: 5.3334007
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: yellow
+    turnToPlayer: true
+    turnToPlayerDistance: 6
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 512
+    visibility: ALL
+    skin:
+      identifier: pker5
+      variant: AUTO
+      mirrorSkin: false
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: orders
+  d9da868a-8aea-41a4-8df6-aa9b293bbe1d:
+    name: rtp
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: INTERACTION
+    location:
+      world: Spawn1
+      x: -175.63
+      y: -51.2
+      z: 434.25
+      yaw: 0.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 512
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+    attributes:
+      height: '2.5'
+      width: '2.8'
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: rtp
+  e9abf35f-cf88-4661-be79-3faea27948ac:
+    name: help
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn1
+      x: -196.5
+      y: -50.9375
+      z: 431.5
+      yaw: -113.928505
+      pitch: -5.8265347
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: red
+    turnToPlayer: false
+    turnToPlayerDistance: 6
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      identifier: help_whiteeyes.png
+      variant: AUTO
+      mirrorSkin: false
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: help
+  f5f51601-f1c1-4a2f-baa1-3614c84f98ce:
+    name: store
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn1
+      x: -156.58636229324676
+      y: -52.0
+      z: 439.69999998807907
+      yaw: -164.91058
+      pitch: 5.3334007
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: yellow
+    turnToPlayer: true
+    turnToPlayerDistance: 6
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      identifier: GlazeMeRq
+      variant: AUTO
+      mirrorSkin: false
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: store
+  640ad552-c8c3-41d8-86c4-e2ba5877b452:
+    name: quests
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn1
+      x: -194.0092051866715
+      y: -51.0
+      z: 436.9993562066665
+      yaw: -143.2442
+      pitch: 18.599857
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: aqua
+    turnToPlayer: true
+    turnToPlayerDistance: 6
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      identifier: CarbonCPVP
+      variant: AUTO
+      mirrorSkin: false
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: quests
+  d1410e7a-7422-467f-b60a-9a785fa2edc3:
+    name: rank_core
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <b><#00FC00>TITAN ❖</b> <white>%player_name%
+    type: PLAYER
+    location:
+      world: Spawn1
+      x: -186.6545754595281
+      y: -52.0
+      z: 408.14135987106584
+      yaw: 44.695496
+      pitch: 7.6335254
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: true
+    glowingColor: green
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: true
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: rankelite
+  b0c2a9db-038a-49e3-b3f6-64ee3a19f54f:
+    name: rank_plus
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <b><#00A4FC>PLUS ✦</b> <white>%player_name%
+    type: PLAYER
+    location:
+      world: Spawn1
+      x: -188.09909344076326
+      y: -52.0
+      z: 407.04305286597577
+      yaw: 43.49539
+      pitch: 10.78353
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: true
+    glowingColor: aqua
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: true
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: rankplus
+  ac460d4d-fc9e-4de8-944d-973a46690ea4:
+    name: rank_supreme
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <b><#A303F9>MYTHIC ✺</b> <white>%player_name%
+    type: PLAYER
+    location:
+      world: Spawn1
+      x: -185.05453118980589
+      y: -52.0
+      z: 409.7243146319597
+      yaw: 44.695496
+      pitch: 7.6335254
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: true
+    glowingColor: dark_purple
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: true
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: ranksupreme
+  99b7408b-a661-409d-8d7a-894691dc8331:
+    name: rank_your
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <white><b>YOUR RANK</b></white> <gray>»</gray> %luckperms_meta_npcrank%<white>%player_name%
+    type: PLAYER
+    location:
+      world: Spawn1
+      x: -189.70009571234863
+      y: -52.0
+      z: 405.95335935095585
+      yaw: 43.49539
+      pitch: 10.78353
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: true
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: true
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: rank
+  2cab842a-1b85-467f-8af3-624578f444f5:
+    name: rank_prestige
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <b><#F97603>IMMORTAL ♛</b> <white>%player_name%
+    type: PLAYER
+    location:
+      world: Spawn1
+      x: -183.45
+      y: -52.0
+      z: 410.85
+      yaw: 0.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: true
+    glowingColor: gold
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: true
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: rankprestige
+  fa674583-fd89-4100-9867-ade5f57a5ee3:
+    name: killeffects
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn1
+      x: -209.82
+      y: -50.94
+      z: 428.25
+      yaw: 0.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: dark_purple
+    turnToPlayer: true
+    turnToPlayerDistance: 6
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: true
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: ke
+  3c6da1a1-1be9-42eb-ad16-6509e3c33318:
+    name: eventhost
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: event_lobby
+      x: -14.5
+      y: -43.0
+      z: 92.5
+      yaw: 0.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: gold
+    turnToPlayer: true
+    turnToPlayerDistance: 6
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: true
+    equipment:
+      MAINHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      OFFHAND:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      CHEST:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      FEET:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      HEAD:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+      LEGS:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 4671
+        id: minecraft:air
+        schema_version: 1
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: event host
+  73a5368b-5af5-4b23-98c8-10f8fba11825:
+    name: daily2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: 48.5
+      y: 65.0
+      z: 23.5
+      yaw: 180.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      identifier: tigaud
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: daily
+  352c7bb0-56e7-48f9-a3c7-e4339afdae3d:
+    name: rankprestige2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: -20.5
+      y: 65.0
+      z: 31.5
+      yaw: 180.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: true
+    glowingColor: gold
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: true
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: rankprestige
+  b3d6f374-6244-4a01-87da-fac2ba9f62da:
+    name: shop2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: 33.5
+      y: 65.0
+      z: 5.5
+      yaw: 0.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      identifier: shopify
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: shop
+  6f3dac29-9896-4fcc-9b24-b1827dc02d05:
+    name: killeffects2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: 78.5
+      y: 65.0
+      z: 5.5
+      yaw: 0.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: true
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: ke
+  2130e53e-b7fa-473f-8165-0b549e9ed8a2:
+    name: stocks2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: 78.5
+      y: 65.0
+      z: 23.5
+      yaw: 180.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      identifier: ChickenSMP_
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: stocks
+  3db15f41-d75b-44a3-9002-0cc8339690e7:
+    name: help2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: 21.5
+      y: 65.0
+      z: 31.5
+      yaw: 180.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      identifier: help_whiteeyes.png
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: help
+  e009507a-5be6-4393-b043-d6f78c8b0daa:
+    name: ah2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: 33.5
+      y: 65.0
+      z: 23.5
+      yaw: 180.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      identifier: eryqz
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: ah
+  06c4b5ec-0742-4ea3-9cb7-f37539791e03:
+    name: quests2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: 63.5
+      y: 65.0
+      z: 5.5
+      yaw: 0.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      identifier: CarbonCPVP
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: quests
+  553ab936-73b0-4876-9204-3d753991238b:
+    name: fish2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: VILLAGER
+    location:
+      world: Spawn2
+      x: -20.5
+      y: 65.0
+      z: 55.5
+      yaw: 0.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+    attributes:
+      profession: fisherman
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: fish
+  2bf8f6a2-887f-4fb0-9d31-e002dd37bf94:
+    name: settings2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: 17.5
+      y: 65.0
+      z: 31.5
+      yaw: 180.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      identifier: tarukino
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: settings
+  81f521a5-179e-49a9-abbe-60dc6b234e40:
+    name: rankplus2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: -8.5
+      y: 65.0
+      z: 31.5
+      yaw: 180.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: true
+    glowingColor: aqua
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: true
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: rankplus
+  34c0165d-e321-474a-b1ff-4eb5d1a4cba5:
+    name: orders2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: 48.5
+      y: 65.0
+      z: 5.5
+      yaw: 0.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      identifier: pker5
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: orders
+  0100de8c-4a6b-4550-8fc1-9d9e58b0b0b4:
+    name: rankcore2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: -12.5
+      y: 65.0
+      z: 31.5
+      yaw: 180.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: true
+    glowingColor: green
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: true
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: rankelite
+  8330b7e8-2be4-47b8-b466-0d5930169d7c:
+    name: rtp2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: INTERACTION
+    location:
+      world: Spawn2
+      x: 0.5
+      y: 68.3
+      z: 62.5
+      yaw: 0.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+    attributes:
+      height: '4.6'
+      width: '4.4'
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: rtp
+  38317031-6fba-4b5a-8233-ad32fda4cffb:
+    name: store2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: 63.5
+      y: 65.0
+      z: 23.5
+      yaw: 180.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      identifier: GlazeMeRq
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: store
+  cc73aadf-f8ef-446e-a570-dbd256e8c002:
+    name: ranksupreme2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: -16.5
+      y: 65.0
+      z: 31.5
+      yaw: 180.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: true
+    glowingColor: dark_purple
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: true
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: ranksupreme
+  eeedf5e8-d4a6-49d4-9b0c-7e5dbcb146bc:
+    name: duel2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: 11.5
+      y: 65.0
+      z: 71.5
+      yaw: 180.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: true
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: duel
+  74b2fd81-0ba6-43b5-9ac4-a3371afdeb68:
+    name: discord2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: 13.5
+      y: 65.0
+      z: 31.5
+      yaw: 180.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      identifier: Fuzed_d
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: discord
+  a7f859ab-618c-4348-b533-28488b3dddd3:
+    name: media2
+    creator: 00000000-0000-0000-0000-000000000000
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: Spawn2
+      x: 9.5
+      y: 65.0
+      z: 31.5
+      yaw: 180.0
+      pitch: 0.0
+    showInTab: false
+    spawnEntity: true
+    collidable: false
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      identifier: claxsin
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: media

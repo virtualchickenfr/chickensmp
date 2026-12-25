@@ -1,115 +1,190 @@
-run 51841177420 – Spawn2: overhauled world
+run 51841389507 – npc check
 
-[20:08:24] server state: running, ram 4.5 GB, disk 64.8 GB
-[20:08:26] > mv who Spawn2
-    mv who Spawn2
-    [21:08:24 INFO]: ====[ Multiverse World Players List ]====
-    [21:08:24 INFO]: Spawn2: empty
-    [21:08:25 INFO]: Medium10 issued server command: /shop
-[20:08:28] > mv unload Spawn2
-    mv unload Spawn2
-    [21:08:26 INFO]: Unloading world 'Spawn2'...
-    [21:08:26 INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Unloading holograms for world Spawn2
-    [21:08:26 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'Spawn2'
-    [21:08:26 INFO]: [ChunkHolderManager] Halted chunk system for world 'Spawn2'
-    [21:08:26 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'Spawn2'
-    [21:08:26 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'Spawn2' in 0.00s
-    [21:08:26 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'Spawn2'
-    [21:08:26 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'Spawn2'
-    [21:08:26 INFO]: World 'Spawn2' unloaded!
-[20:08:32] waited 4s
-[20:08:32] renamed /Spawn2/region -> region-bak-2026-12-25b
-[20:08:33] api POST /files/create-folder
-
-[20:08:37] /Spawn2/region/r.-1.-1.mca: 2473984 bytes, arrived unchanged
-[20:08:37] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.-1.-1.mca -> /Spawn2/region/r.-1.-1.mca
-[20:08:39] /Spawn2/region/r.-1.0.mca: 2510848 bytes, arrived unchanged
-[20:08:39] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.-1.0.mca -> /Spawn2/region/r.-1.0.mca
-[20:08:42] /Spawn2/region/r.0.-1.mca: 2510848 bytes, arrived unchanged
-[20:08:42] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.0.-1.mca -> /Spawn2/region/r.0.-1.mca
-[20:08:45] /Spawn2/region/r.0.0.mca: 2666496 bytes, arrived unchanged
-[20:08:45] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.0.0.mca -> /Spawn2/region/r.0.0.mca
-[20:08:46] /Spawn2/poi/r.-1.-1.mca: 45056 bytes, arrived unchanged
-[20:08:46] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.-1.-1.mca -> /Spawn2/poi/r.-1.-1.mca
-[20:08:46] /Spawn2/poi/r.-1.0.mca: 16384 bytes, arrived unchanged
-[20:08:46] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.-1.0.mca -> /Spawn2/poi/r.-1.0.mca
-[20:08:47] /Spawn2/poi/r.0.-1.mca: 40960 bytes, arrived unchanged
-[20:08:47] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.0.-1.mca -> /Spawn2/poi/r.0.-1.mca
-[20:08:49] /Spawn2/poi/r.0.0.mca: 65536 bytes, arrived unchanged
-[20:08:49] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.0.0.mca -> /Spawn2/poi/r.0.0.mca
-[20:08:49] api POST /files/chmod
-
-[20:08:49] api POST /files/chmod
-
-[20:08:50] api POST /files/chmod
-
-[20:08:50] wrote server-config/spawn2/setup/regions.yml -> /plugins/WorldGuard/worlds/Spawn2/regions.yml (761 chars)
-[20:08:51] > mv load Spawn2
-    mv load Spawn2
-    [21:08:50 INFO]: Loading world 'Spawn2'...
-    [21:08:50 INFO]: Loading 0 persistent chunks for world 'minecraft:spawn2'...
-    [21:08:50 INFO]: Prepared spawn area in 0 ms
-    [21:08:50 INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world Spawn2
-    [21:08:50 INFO]: World 'Spawn2' loaded!
-[20:08:56] waited 5s
-    [21:08:54 INFO]: Medium10 issued server command: /sell
-[20:08:58] > rg load -w Spawn2
-    rg load -w Spawn2
-    [21:08:57 INFO]: Loaded region data for 'Spawn2'
-[20:08:59] saved /plugins/FancyHolograms/holograms.yml (62497 bytes) -> files/s2-holo-now.yml
-[20:09:01] > npc move_to shop2 33.5 65 4.5 Spawn2
-    npc move_to shop2 33.5 65 4.5 Spawn2
-    [21:09:00 INFO]: [FancyNpcs] NPC shop2 has been moved to 33.5, 65, 4.5 in Spawn2.
-[20:09:03] > npc move_to orders2 48.5 65 4.5 Spawn2
-    npc move_to orders2 48.5 65 4.5 Spawn2
-    [21:09:01 INFO]: [FancyNpcs] NPC orders2 has been moved to 48.5, 65, 4.5 in Spawn2.
-[20:09:04] > npc move_to quests2 63.5 65 4.5 Spawn2
-    npc move_to quests2 63.5 65 4.5 Spawn2
-    [21:09:03 INFO]: [FancyNpcs] NPC quests2 has been moved to 63.5, 65, 4.5 in Spawn2.
-[20:09:06] > npc move_to killeffects2 78.5 65 4.5 Spawn2
-    npc move_to killeffects2 78.5 65 4.5 Spawn2
-    [21:09:05 INFO]: [FancyNpcs] NPC killeffects2 has been moved to 78.5, 65, 4.5 in Spawn2.
-[20:09:08] > npc move_to ah2 33.5 65 24.5 Spawn2
-    npc move_to ah2 33.5 65 24.5 Spawn2
-    [21:09:06 INFO]: [FancyNpcs] NPC ah2 has been moved to 33.5, 65, 24.5 in Spawn2.
-[20:09:10] > npc move_to daily2 48.5 65 24.5 Spawn2
-    npc move_to daily2 48.5 65 24.5 Spawn2
-    [21:09:08 INFO]: [FancyNpcs] NPC daily2 has been moved to 48.5, 65, 24.5 in Spawn2.
-[20:09:11] > npc move_to store2 63.5 65 24.5 Spawn2
-    npc move_to store2 63.5 65 24.5 Spawn2
-    [21:09:10 INFO]: [FancyNpcs] NPC store2 has been moved to 63.5, 65, 24.5 in Spawn2.
-[20:09:13] > npc move_to stocks2 78.5 65 24.5 Spawn2
-    npc move_to stocks2 78.5 65 24.5 Spawn2
-    [21:09:11 INFO]: [FancyNpcs] NPC stocks2 has been moved to 78.5, 65, 24.5 in Spawn2.
-[20:09:15] > fancynpcs save
-    fancynpcs save
-    [21:09:13 INFO]: [FancyNpcs] An unexpected error occurred! Check the console for more details.
-    [21:09:13 INFO]: [FancyNpcs] (Server thread) ERROR: An unexpected error occurred while executing a command! | Exception: de.oliver.cloud.exception.CommandExecutionException: java.lang.IllegalArgumentException: World unloaded
-[20:09:16] > execute in minecraft:spawn2 run forceload add 0 0 80 80
-    execute in minecraft:spawn2 run forceload add 0 0 80 80
-    [21:09:15 INFO]: Marked 36 chunks in minecraft:spawn2 from [0, 0] to [5, 5] to be force loaded
-[20:09:20] waited 4s
-[20:09:22] > execute in minecraft:spawn2 if block 58 67 50 minecraft:lime_stained_glass
-    execute in minecraft:spawn2 if block 58 67 50 minecraft:lime_stained_glass
-    [21:09:21 INFO]: Test passed
-[20:09:24] > execute in minecraft:spawn2 if block 58 68 58 minecraft:cyan_shulker_box
-    execute in minecraft:spawn2 if block 58 68 58 minecraft:cyan_shulker_box
-    [21:09:22 INFO]: Test passed
-[20:09:26] > execute in minecraft:spawn2 as @e[type=item_display,tag=s2] run data get entity @s Pos
-    execute in minecraft:spawn2 as @e[type=item_display,tag=s2] run data get entity @s Pos
-    [21:09:24 INFO]: Item Display has the following entity data: [0.5d, 68.5d, 62.5d]
-[20:09:27] > execute in minecraft:spawn2 run forceload remove all
-    execute in minecraft:spawn2 run forceload remove all
-    [21:09:26 INFO]: Unmarked all force loaded chunks in minecraft:spawn2
-[20:09:29] > spark tps
-    spark tps
-    [21:09:28 INFO]: [⚡] TPS from last 5s, 10s, 1m, 5m, 15m:
-    [21:09:28 INFO]: [⚡]  *20.0, *20.0, *20.0, 19.95, 19.98
-    [21:09:28 INFO]: [⚡] 
-    [21:09:28 INFO]: [⚡] Tick durations (min/med/95%ile/max ms) from last 10s, 1m:
-    [21:09:28 INFO]: [⚡]  5.1/7.7/13.6/18.9;  5.0/7.6/14.1/55.8
-    [21:09:28 INFO]: [⚡] 
-    [21:09:28 INFO]: [⚡] CPU usage from last 10s, 1m, 15m:
-    [21:09:28 INFO]: [⚡]  6%, 8%, 6%  (system)
-    [21:09:28 INFO]: [⚡]  6%, 8%, 6%  (process)
-[20:09:32] waited 3s
+[20:10:14] server state: running, ram 4.5 GB, disk 64.8 GB
+[20:10:18] log /logs/latest.log (16578 chars, grep World unloaded|FancyNpcs|FancyHolograms)
+-----8<-----
+ - AdvancedServerList (5.9.0), FancyHolograms (2.12.0), FancyNpcs (2.12.1)
+[18:19:07] [Server thread/INFO]: [FancyNpcs] Loading server plugin FancyNpcs v2.12.1
+[18:19:07] [Server thread/INFO]: [FancyHolograms] Loading server plugin FancyHolograms v2.12.0
+[18:19:07] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully loaded FancyHolograms version 2.12.0
+[18:19:12] [Server thread/INFO]: [FancyNpcs] Enabling FancyNpcs v2.12.1
+[18:19:12] [ForkJoinPool.commonPool-worker-1/WARN]: [FancyNpcs] 
+You are not using the latest version of the FancyNpcs plugin.
+https://modrinth.com/plugin/FancyNpcs
+[18:19:12] [FancyLogger/INFO]: [FancyNpcs] (ForkJoinPool.commonPool-worker-1) WARN: You are not using the latest version of the FancyNpcs plugin.
+[18:19:12] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: FancyNpcs (2.12.1) has been enabled.
+[18:19:14] [Server thread/INFO]: [FancyHolograms] Enabling FancyHolograms v2.12.0
+[18:19:14] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully enabled FancyHolograms version 2.12.0
+[18:19:15] [FancyLogger/INFO]: [FancyHolograms] (ForkJoinPool.commonPool-worker-1) WARN: 
+[18:19:15] [FancyLogger/INFO]: You are not using the latest version of the FancyHolograms plugin.
+[18:19:15] [FancyLogger/INFO]: https://modrinth.com/plugin/FancyHolograms
+[18:19:15] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world chickensmp_duels
+[18:19:15] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world chickenauth_limbo
+[18:19:16] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world chickensmp_cpvp
+[18:19:17] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world chickensmp_dungeons
+[18:19:23] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world chickensmp_event_smy399e47
+[19:11:12] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world Spawn2
+[19:28:00] [Server thread/INFO]: -------------  FancyNpcs Commands (1/7)  --------------
+[19:28:01] [Server thread/INFO]: FancyHolograms commands help:
+[19:28:03] [Server thread/INFO]: /fancyholograms <save|reload|version|convert>
+[19:54:34] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Unloading holograms for world Spawn2
+[19:55:01] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world Spawn2
+[19:57:03] [Server thread/INFO]: [FancyNpcs] NPC shop2 has been created.
+[19:57:05] [Server thread/INFO]: [FancyNpcs] NPC shop2 is no longer showing display name.
+[19:57:07] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:57:08] [Server thread/INFO]: [FancyNpcs] NPC shop2 is now using the shopify skin.
+[19:57:10] [Server thread/INFO]: [FancyNpcs] NPC shop2 has been rotated to yaw 0.0 and pitch 0.0.
+[19:57:12] [Server thread/INFO]: [FancyNpcs] NPC shop2 is now turning to player.
+[19:57:13] [Server thread/INFO]: [FancyNpcs] NPC shop2 is no longer collidable.
+[19:57:15] [Server thread/INFO]: [FancyNpcs] NPC rtp2 has been created.
+[19:57:17] [Server thread/INFO]: [FancyNpcs] NPC rtp2 is no longer showing display name.
+[19:57:18] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:57:20] [Server thread/INFO]: [FancyNpcs] Attribute width has been set to 4.4.
+[19:57:22] [Server thread/INFO]: [FancyNpcs] Attribute height has been set to 4.6.
+[19:57:23] [Server thread/INFO]: [FancyNpcs] NPC fish2 has been created.
+[19:57:25] [Server thread/INFO]: [FancyNpcs] NPC fish2 is no longer showing display name.
+[19:57:27] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:57:29] [Server thread/INFO]: [FancyNpcs] Attribute profession has been set to fisherman.
+[19:57:30] [Server thread/INFO]: [FancyNpcs] NPC fish2 has been rotated to yaw 180.0 and pitch 0.0.
+[19:57:32] [Server thread/INFO]: [FancyNpcs] NPC fish2 is now turning to player.
+[19:57:34] [Server thread/INFO]: [FancyNpcs] NPC fish2 is no longer collidable.
+[19:58:13] [Server thread/INFO]: [FancyNpcs] NPC rankplus2 has been created.
+[19:58:15] [Server thread/INFO]: [FancyNpcs] NPC rankplus2 is no longer showing display name.
+[19:58:16] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:58:18] [Server thread/INFO]: [FancyNpcs] NPC rankplus2 is now mirroring player skin.
+[19:58:20] [Server thread/INFO]: [FancyNpcs] NPC rankplus2 has been rotated to yaw 180.0 and pitch 0.0.
+[19:58:21] [Server thread/INFO]: [FancyNpcs] NPC rankplus2 is now turning to player.
+[19:58:23] [Server thread/INFO]: [FancyNpcs] NPC rankplus2 is no longer collidable.
+[19:58:25] [Server thread/INFO]: [FancyNpcs] NPC rankplus2 is now glowing in Aqua.
+[19:58:26] [Server thread/INFO]: [FancyNpcs] NPC rankcore2 has been created.
+[19:58:28] [Server thread/INFO]: [FancyNpcs] NPC rankcore2 is no longer showing display name.
+[19:58:30] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:58:32] [Server thread/INFO]: [FancyNpcs] NPC rankcore2 is now mirroring player skin.
+[19:58:33] [Server thread/INFO]: [FancyNpcs] NPC rankcore2 has been rotated to yaw 180.0 and pitch 0.0.
+[19:58:35] [Server thread/INFO]: [FancyNpcs] NPC rankcore2 is now turning to player.
+[19:58:37] [Server thread/INFO]: [FancyNpcs] NPC rankcore2 is no longer collidable.
+[19:58:38] [Server thread/INFO]: [FancyNpcs] NPC rankcore2 is now glowing in Green.
+[19:58:40] [Server thread/INFO]: [FancyNpcs] NPC ranksupreme2 has been created.
+[19:58:42] [Server thread/INFO]: [FancyNpcs] NPC ranksupreme2 is no longer showing display name.
+[19:58:43] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:58:45] [Server thread/INFO]: [FancyNpcs] NPC ranksupreme2 is now mirroring player skin.
+[19:58:47] [Server thread/INFO]: [FancyNpcs] NPC ranksupreme2 has been rotated to yaw 180.0 and pitch 0.0.
+[19:58:48] [Server thread/INFO]: [FancyNpcs] NPC ranksupreme2 is now turning to player.
+[19:58:50] [Server thread/INFO]: [FancyNpcs] NPC ranksupreme2 is no longer collidable.
+[19:58:52] [Server thread/INFO]: [FancyNpcs] NPC ranksupreme2 is now glowing in Dark Purple.
+[19:58:53] [Server thread/INFO]: [FancyNpcs] NPC rankprestige2 has been created.
+[19:58:55] [Server thread/INFO]: [FancyNpcs] NPC rankprestige2 is no longer showing display name.
+[19:58:57] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:58:59] [Server thread/INFO]: [FancyNpcs] NPC rankprestige2 is now mirroring player skin.
+[19:59:00] [Server thread/INFO]: [FancyNpcs] NPC rankprestige2 has been rotated to yaw 180.0 and pitch 0.0.
+[19:59:02] [Server thread/INFO]: [FancyNpcs] NPC rankprestige2 is now turning to player.
+[19:59:04] [Server thread/INFO]: [FancyNpcs] NPC rankprestige2 is no longer collidable.
+[19:59:05] [Server thread/INFO]: [FancyNpcs] NPC rankprestige2 is now glowing in Gold.
+[19:59:07] [Server thread/INFO]: [FancyNpcs] NPC help2 has been created.
+[19:59:09] [Server thread/INFO]: [FancyNpcs] NPC help2 is no longer showing display name.
+[19:59:10] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:59:12] [Server thread/INFO]: [FancyNpcs] NPC help2 is now using the help_whiteeyes.png skin.
+[19:59:14] [Server thread/INFO]: [FancyNpcs] NPC help2 has been rotated to yaw 180.0 and pitch 0.0.
+[19:59:15] [Server thread/INFO]: [FancyNpcs] NPC help2 is now turning to player.
+[19:59:17] [Server thread/INFO]: [FancyNpcs] NPC help2 is no longer collidable.
+[19:59:19] [Server thread/INFO]: [FancyNpcs] NPC settings2 has been created.
+[19:59:20] [Server thread/INFO]: [FancyNpcs] NPC settings2 is no longer showing display name.
+[19:59:22] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:59:24] [Server thread/INFO]: [FancyNpcs] NPC settings2 is now using the tarukino skin.
+[19:59:25] [Server thread/INFO]: [FancyNpcs] NPC settings2 has been rotated to yaw 180.0 and pitch 0.0.
+[19:59:27] [Server thread/INFO]: [FancyNpcs] NPC settings2 is now turning to player.
+[19:59:29] [Server thread/INFO]: [FancyNpcs] NPC settings2 is no longer collidable.
+[19:59:31] [Server thread/INFO]: [FancyNpcs] NPC discord2 has been created.
+[19:59:32] [Server thread/INFO]: [FancyNpcs] NPC discord2 is no longer showing display name.
+[19:59:34] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:59:36] [Server thread/INFO]: [FancyNpcs] NPC discord2 is now using the Fuzed_d skin.
+[19:59:37] [Server thread/INFO]: [FancyNpcs] NPC discord2 has been rotated to yaw 180.0 and pitch 0.0.
+[19:59:39] [Server thread/INFO]: [FancyNpcs] NPC discord2 is now turning to player.
+[19:59:41] [Server thread/INFO]: [FancyNpcs] NPC discord2 is no longer collidable.
+[19:59:42] [Server thread/INFO]: [FancyNpcs] NPC media2 has been created.
+[19:59:44] [Server thread/INFO]: [FancyNpcs] NPC media2 is no longer showing display name.
+[19:59:46] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:59:47] [Server thread/INFO]: [FancyNpcs] NPC media2 is now using the claxsin skin.
+[19:59:49] [Server thread/INFO]: [FancyNpcs] NPC media2 has been rotated to yaw 180.0 and pitch 0.0.
+[19:59:51] [Server thread/INFO]: [FancyNpcs] NPC media2 is now turning to player.
+[19:59:52] [Server thread/INFO]: [FancyNpcs] NPC media2 is no longer collidable.
+[19:59:54] [Server thread/INFO]: [FancyNpcs] NPC orders2 has been created.
+[19:59:56] [Server thread/INFO]: [FancyNpcs] NPC orders2 is no longer showing display name.
+[19:59:58] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:59:59] [Server thread/INFO]: [FancyNpcs] NPC orders2 is now using the pker5 skin.
+[20:00:01] [Server thread/INFO]: [FancyNpcs] NPC orders2 has been rotated to yaw 0.0 and pitch 0.0.
+[20:00:03] [Server thread/INFO]: [FancyNpcs] NPC orders2 is now turning to player.
+[20:00:04] [Server thread/INFO]: [FancyNpcs] NPC orders2 is no longer collidable.
+[20:00:06] [Server thread/INFO]: [FancyNpcs] NPC quests2 has been created.
+[20:00:08] [Server thread/INFO]: [FancyNpcs] NPC quests2 is no longer showing display name.
+[20:00:09] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[20:00:11] [Server thread/INFO]: [FancyNpcs] NPC quests2 is now using the CarbonCPVP skin.
+[20:00:13] [Server thread/INFO]: [FancyNpcs] NPC quests2 has been rotated to yaw 0.0 and pitch 0.0.
+[20:00:14] [Server thread/INFO]: [FancyNpcs] NPC quests2 is now turning to player.
+[20:00:16] [Server thread/INFO]: [FancyNpcs] NPC quests2 is no longer collidable.
+[20:00:18] [Server thread/INFO]: [FancyNpcs] NPC killeffects2 has been created.
+[20:00:20] [Server thread/INFO]: [FancyNpcs] NPC killeffects2 is no longer showing display name.
+[20:00:21] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[20:00:23] [Server thread/INFO]: [FancyNpcs] NPC killeffects2 is now mirroring player skin.
+[20:00:25] [Server thread/INFO]: [FancyNpcs] NPC killeffects2 has been rotated to yaw 0.0 and pitch 0.0.
+[20:00:26] [Server thread/INFO]: [FancyNpcs] NPC killeffects2 is now turning to player.
+[20:00:28] [Server thread/INFO]: [FancyNpcs] NPC killeffects2 is no longer collidable.
+[20:00:30] [Server thread/INFO]: [FancyNpcs] NPC ah2 has been created.
+[20:00:31] [Server thread/INFO]: [FancyNpcs] NPC ah2 is no longer showing display name.
+[20:00:33] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[20:00:35] [Server thread/INFO]: [FancyNpcs] NPC ah2 is now using the eryqz skin.
+[20:00:37] [Server thread/INFO]: [FancyNpcs] NPC ah2 has been rotated to yaw 180.0 and pitch 0.0.
+[20:00:38] [Server thread/INFO]: [FancyNpcs] NPC ah2 is now turning to player.
+[20:00:40] [Server thread/INFO]: [FancyNpcs] NPC ah2 is no longer collidable.
+[20:00:42] [Server thread/INFO]: [FancyNpcs] NPC daily2 has been created.
+[20:00:43] [Server thread/INFO]: [FancyNpcs] NPC daily2 is no longer showing display name.
+[20:00:45] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[20:00:47] [Server thread/INFO]: [FancyNpcs] NPC daily2 is now using the tigaud skin.
+[20:00:48] [Server thread/INFO]: [FancyNpcs] NPC daily2 has been rotated to yaw 180.0 and pitch 0.0.
+[20:00:50] [Server thread/INFO]: [FancyNpcs] NPC daily2 is now turning to player.
+[20:00:52] [Server thread/INFO]: [FancyNpcs] NPC daily2 is no longer collidable.
+[20:00:53] [Server thread/INFO]: [FancyNpcs] NPC store2 has been created.
+[20:00:55] [Server thread/INFO]: [FancyNpcs] NPC store2 is no longer showing display name.
+[20:00:57] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[20:00:59] [Server thread/INFO]: [FancyNpcs] NPC store2 is now using the GlazeMeRq skin.
+[20:01:00] [Server thread/INFO]: [FancyNpcs] NPC store2 has been rotated to yaw 180.0 and pitch 0.0.
+[20:01:02] [Server thread/INFO]: [FancyNpcs] NPC store2 is now turning to player.
+[20:01:04] [Server thread/INFO]: [FancyNpcs] NPC store2 is no longer collidable.
+[20:01:05] [Server thread/INFO]: [FancyNpcs] NPC stocks2 has been created.
+[20:01:07] [Server thread/INFO]: [FancyNpcs] NPC stocks2 is no longer showing display name.
+[20:01:09] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[20:01:11] [Server thread/INFO]: [FancyNpcs] NPC stocks2 is now using the ChickenSMP_ skin.
+[20:01:11] [Server thread/INFO]: [FancyNpcs] Skin should be applied in a few seconds... ℹ
+[20:01:11] [FancyLogger/INFO]: [FancyNpcs] (FancyNpcs-Skins-0) INFO: Updated skin for NPC: stocks2
+[20:01:12] [Server thread/INFO]: [FancyNpcs] NPC stocks2 has been rotated to yaw 180.0 and pitch 0.0.
+[20:01:14] [Server thread/INFO]: [FancyNpcs] NPC stocks2 is now turning to player.
+[20:01:15] [Server thread/INFO]: [FancyNpcs] NPC stocks2 is no longer collidable.
+[20:01:17] [Server thread/INFO]: [FancyNpcs] NPC duel2 has been created.
+[20:01:19] [Server thread/INFO]: [FancyNpcs] NPC duel2 is no longer showing display name.
+[20:01:20] [Server thread/INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[20:01:22] [Server thread/INFO]: [FancyNpcs] NPC duel2 is now mirroring player skin.
+[20:01:24] [Server thread/INFO]: [FancyNpcs] NPC duel2 has been rotated to yaw 180.0 and pitch 0.0.
+[20:01:26] [Server thread/INFO]: [FancyNpcs] NPC duel2 is now turning to player.
+[20:01:27] [Server thread/INFO]: [FancyNpcs] NPC duel2 is no longer collidable.
+[20:01:29] [Server thread/INFO]: [FancyNpcs] NPCs have been saved.
+[20:02:27] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Unloading holograms for world Spawn2
+[20:02:51] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world Spawn2
+[20:03:02] [Server thread/INFO]: [FancyNpcs] NPC fish2 has been moved to -20.5, 65, 55.5 in Spawn2.
+[20:03:04] [Server thread/INFO]: [FancyNpcs] NPCs have been saved.
+[21:08:26] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Unloading holograms for world Spawn2
+[21:08:50] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world Spawn2
+[21:09:00] [Server thread/INFO]: [FancyNpcs] NPC shop2 has been moved to 33.5, 65, 4.5 in Spawn2.
+[21:09:01] [Server thread/INFO]: [FancyNpcs] NPC orders2 has been moved to 48.5, 65, 4.5 in Spawn2.
+[21:09:03] [Server thread/INFO]: [FancyNpcs] NPC quests2 has been moved to 63.5, 65, 4.5 in Spawn2.
+[21:09:05] [Server thread/INFO]: [FancyNpcs] NPC killeffects2 has been moved to 78.5, 65, 4.5 in Spawn2.
+[21:09:06] [Server thread/INFO]: [FancyNpcs] NPC ah2 has been moved to 33.5, 65, 24.5 in Spawn2.
+[21:09:08] [Server thread/INFO]: [FancyNpcs] NPC daily2 has been moved to 48.5, 65, 24.5 in Spawn2.
+[21:09:10] [Server thread/INFO]: [FancyNpcs] NPC store2 has been moved to 63.5, 65, 24.5 in Spawn2.
+[21:09:11] [Server thread/INFO]: [FancyNpcs] NPC stocks2 has been moved to 78.5, 65, 24.5 in Spawn2.
+[21:09:13] [Server thread/INFO]: [FancyNpcs] An unexpected error occurred! Check the console for more details.
+[21:09:13] [FancyLogger/INFO]: [FancyNpcs] (Server thread) ERROR: An unexpected error occurred while executing a command! | Exception: de.oliver.cloud.exception.CommandExecutionException: java.lang.IllegalArgumentException: World unloaded
+-----8<-----
+[20:10:18] saved /plugins/FancyNpcs/npcs.yml (39848 bytes) -> files/s2-npcs-now.yml
+[20:10:20] > list
+    list
+    [21:10:18 INFO]: There are 7 of a max of 500 players online: 2acceike, .SixBeatle8346, Medium10, Gurkibroky17, _EMK4_, Speer1, Fuzed_d
