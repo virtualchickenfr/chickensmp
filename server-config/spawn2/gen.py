@@ -315,4 +315,11 @@ for a, b in np.argwhere(T.isl & (T.mt >= .02) & (T.DW > 1) & (T.mpd > 2.2) & (T.
     q = Q(x, y, z)
     if q == 'snow_block' and fr_ > .12: P(x, y + 1, z, f'snow[layers={max(1, min(7, round(fr_ * 8)))}]')
     elif q in ('stone', 'andesite', 'tuff', 'cobbled_deepslate') and fr_ > .5: P(x, y + 1, z, q + '_slab[type=bottom]')
-finish(); save(); json.dump(dict(signs=SIGNS, npcs=NPCS), open('/home/claude/spawn2/out/setup.json', 'w'), ensure_ascii=False, indent=0); log('saved', len(V.palette), int((V.v > 0).sum()))
+finish()
+# hand-made changes of the builders (Globetroper42 on the test server, 25 Dec: main torii and market torii)
+bad_ = 0
+for x, y, z, old_, new_ in json.load(open('/home/claude/spawn2/builder.json')):
+    if base(Q(x, y, z)) != base(old_): bad_ += 1
+    P(x, y, z, new_)
+log('builders', bad_, 'blocks were different before')
+save(); json.dump(dict(signs=SIGNS, npcs=NPCS), open('/home/claude/spawn2/out/setup.json', 'w'), ensure_ascii=False, indent=0); log('saved', len(V.palette), int((V.v > 0).sum()))

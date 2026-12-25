@@ -51,6 +51,10 @@ lipw = (X >= FX + 1) & (X <= FX + 2) & (fb_ > 1.5) & (fb_ <= 4); hh = np.where(l
 PAG = (-64, -34); hh += INN * 9 * bump(*PAG, 13, 27)
 hh += INN * 1.0 * sm(.3, 1.2, n4) * (1 - bump(0, 14, 24, 34)) * (np.abs(Z - 14) > 9) * (np.abs(X) > 9)
 hh -= np.where(DW > 0, 5 * (1 - sm(0, 12, EDGE)) , 0)
+# level ground for the places outside the wall
+SITES = dict(camp=(-24, 147, 17, 9), temple=(-140, -12, 14, 9), graves=(-112, -120, 17, 8), arena=(138, -50, 21, 8), grove=(124, 116, 7, 6), farm=(122, 78, 13, 6), view=(-56, -158, 6, 7), mill=(-121, 128, 8, 6)); SY = {}
+for n_, (a, b, r, w) in SITES.items():
+    d = np.hypot(X - a, Z - b); v_ = round(float(hh[(d < r) & isl].mean())); SY[n_] = v_; w_ = 1 - sm(r, r + w, d); hh = np.where(isl & (DW > 2), hh * (1 - w_) + v_ * w_, hh)
 HT = np.round(hh).astype(int)
 # castle terrace: flat, with retaining walls
 TX, TZ0, TZ1, TH_ = 41, -89, -39, 6
@@ -121,7 +125,7 @@ idx = np.argwhere(grass)
 rn = np.random.default_rng(8).random((W, L))
 for a, b in idx:
     h = HT[a, b] + G; g = n2[a, b] + .6 * n4[a, b]
-    s = 'grass_block' if g < 1.9 or INN[a, b] else 'moss_block' if g < 2.3 else 'podzol'
+    s = 'grass_block' if g < 2.0 or INN[a, b] else 'moss_block'
     V.v[a, h, b] = V.id(s); V.v[a, h - 1, b] = V.id('dirt')
 # mountain skin: the rock follows the shape (dark gullies, light ridges), grass on the low shoulders, snow on flat places high up
 hf = np.where(isl, hh, 0)
