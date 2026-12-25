@@ -1,0 +1,27 @@
+run 51855299264 – compare test world 2
+
+[22:09:27] server state: running, ram 5.7 GB, disk 64.9 GB
+[22:09:29] > mv who Spawn2
+    mv who Spawn2
+    [23:09:28 INFO]: ====[ Multiverse World Players List ]====
+    [23:09:28 INFO]: Spawn2: empty
+    [23:09:29 INFO]: Z4QO issued server command: /home 1
+[22:09:31] > save-all
+    save-all
+    [23:09:29 INFO]: Saving the game (this may take a moment!)
+    [23:09:29 INFO]: Saved the game
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[22:09:41] waited 10s
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    [23:09:33 INFO]: ANTILAG » Removed 68 entities above the limit at world -3480, 7128 [TP]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[22:09:42] saved /Spawn2/region/r.-1.-1.mca (2520045 bytes) -> files/s2l_-1.-1.mca
+[22:09:43] saved /Spawn2/region/r.-1.0.mca (2535595 bytes) -> files/s2l_-1.0.mca
+[22:09:44] saved /Spawn2/region/r.0.-1.mca (2667843 bytes) -> files/s2l_0.-1.mca
+[22:09:44] saved /Spawn2/region/r.0.0.mca (2699384 bytes) -> files/s2l_0.0.mca
+[22:09:45] sha1 /plugins/FancyNpcs/npcs.yml 23569df888842e46a532527384d16d9e6fe1c1b0 39848
