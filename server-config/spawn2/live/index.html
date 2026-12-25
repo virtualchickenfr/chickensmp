@@ -58,7 +58,7 @@ const $=i=>document.getElementById(i),PL=[
 ['Kistenhalle',[18,14,58],[54,8,60],'Tempel im Steingarten. Sechs Kisten auf Podesten in ihrer Farbe.'],
 ['Portale',[0,6,-16],[-27,5,-44],'Links geht es zu den Dungeons, rechts zu den Events.'],
 ['Onsen',[66,18,-26],[66,2,-62],'Heiße Quelle mit Badehaus, gedacht als AFK-Bereich.'],
-['Berg',[128,60,-30],[46,28,-136],'Man kann bis zum Gipfel hochlaufen. Er gehört schon zur PvP-Zone.'],
+['Berg',[128,60,-30],[46,28,-136],'Ein Weg mit Laternen führt über den Wasserfall hoch zum Schrein. Der Berg gehört schon zur PvP-Zone.'],
 ['PvP-Zone',[8,34,176],[-10,2,110],'Alles außerhalb der Mauer: Kampflager, Sumo-Ring, Bambuswald, Ruine, Reisfelder und Flüsse.']],
 LB=[['Burg',0,72,-66],['Pagode',-64,62,-34],['Markt',56,20,14],['Angelsee',-50,12,50],['Kistenhalle',53,30,60],['RTP',0,14,62],['Onsen',66,18,-60],['Berg',46,66,-136],['Bambuswald',118,22,112],['Reisfelder',134,14,28],['Sumo-Ring',48,20,142],['Kampflager',-26,16,146],['Schrein-Ruine',-140,18,-12]];
 let cam={p:[...PL[0][1]],y:0,x:0},fly=null,sel=0;const look=(e,t)=>{const d=t.map((v,i)=>v-e[i]);return[Math.atan2(d[0],-d[2]),Math.atan2(d[1],Math.hypot(d[0],d[2]))]};[cam.y,cam.x]=look(PL[0][1],PL[0][2]);
