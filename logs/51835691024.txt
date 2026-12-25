@@ -1,0 +1,9 @@
+run 51835691024 – find Hero
+
+[19:21:47] server state: running, ram 4.6 GB, disk 64.8 GB
+[19:21:55] found /plugins/EconomyCore/economy/chat/chat.yml:75  "hero":
+[19:22:48] found /plugins/ChickenSMPAdmin/config.yml:18  hero:     { name: "Plus",     colors: "1EB8E9:00A4FC", symbol: "✦", item: DIAMOND }
+[19:22:50] found /plugins/ChickenSMPSign/config.yml:47  - {group: hero, colors: "#00A4FC"}
+[19:23:29] found /plugins/ChickenSMPTabGroups/config.yml:26  hero: ''
+[19:23:29] found /plugins/ChickenSMPTabGroups/config.yml:32  '+': hero
+[19:23:32] find done: 230 files read, 5 lines
