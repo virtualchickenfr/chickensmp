@@ -128,7 +128,7 @@ occ(-25, 25, -11, 39)
 for i in range(12):
     if i in (0, 1, 2, 3, 4, 5, 6, 7, 10, 11): continue        # the notice boards and the beds stand there
     an = math.radians(i * 30 + 15); toro(round(math.cos(an) * 21.5), 1, 14 + round(math.sin(an) * 21.5), True)
-ft = Fr(0, 1, -8); torii(ft, 6, 12, 2, plaque=False); plate(ft, 4, 9, 11, 1); plate(ft, 4, 9, 11, 0); label('main', ft, 0, 9, 1, '&#00A4FC&lCHICKENSMP', '&fchickensmp.net', 4.1, 1.5, 3)
+ft = Fr(0, 1, -8); torii(ft, 6, 12, 2, plaque=False); plate(ft, 4, 9, 11, 1); plate(ft, 4, 9, 11, 0); label('main', ft, 0, 9, 1, '&#0B1E4B&lCHICKENSMP', '&#0B1E4Bchickensmp.net', 4.1, 1.7, 3)
 # notice boards: leaderboards north, ranks and info south
 LB = [('balance', '&#00FC00&lTOP MONEY'), ('playtime', '&#FCE300&lTOP PLAYTIME'), ('shards', '&#A303F9&lTOP SHARDS'), ('kills', '&#FC0000&lTOP KILLS')]
 for bx, pair in ((-15, LB[:2]), (15, LB[2:])):
@@ -181,7 +181,7 @@ for x in (40, 55, 70, 86):
     for z in (9, 11, 13, 15, 17, 19): lan(x, 6, z)
 for x in range(29, 84, 15):
     for z, f in ((7, 'north'), (21, 'south')): andon(x - 2, 1, z)
-ft = Fr(25, 1, 14, 1); torii(ft, 5, 9, 1, plaque=False); plate(ft, 4, 7, 8); label('market', ft, 0, 7, 0, '&#00FC00&lMARKET', '&fShop, auctions, orders and more', 3.1, 1.2)
+ft = Fr(25, 1, 14, 1); torii(ft, 5, 9, 1, plaque=False); plate(ft, 4, 7, 8); label('market', ft, 0, 7, 0, '&#0B1E4B&lMARKET', '&#0B1E4BShop, auctions, orders and more', 3.1, 1.25)
 stall(-10, 1, 44, 3, 'red'); stall(10, 1, 44, 1, 'blue')
 # ================================================================ west: brook bridge, torii path, pagoda hill with the rank shrine
 for x in range(-92, -24):
