@@ -1,0 +1,129 @@
+run 51826696746 – look before the test world
+
+[18:07:46] server state: running, ram 3.7 GB, disk 64.8 GB
+[18:07:48] > list
+    list
+    [19:07:47 INFO]: There are 5 of a max of 500 players online: 2acceike, .SixBeatle8346, KinqV1, Medium10, Gurkibroky17
+[18:07:49] ls /
+              89  2026-12-12T21:34  whitelist.json
+            1458  2026-09-29T14:44  wepif.yml
+             103  2026-09-29T14:29  version_history.json
+           34870  2026-12-25T18:59  usercache.json
+       316527165  2026-12-10T19:56  transfer-delta.tar.gz
+      24590250989  2026-12-10T20:16  transfer-backup.tar.gz
+            4946  2026-12-24T17:25  spigot.yml.bak-2026-12-24
+            4947  2026-12-20T12:35  spigot.yml.bak-2026-12-20-lag
+            4946  2026-12-25T18:19  spigot.yml
+            1897  2026-10-31T00:41  server.properties.bak9
+            1897  2026-10-31T00:13  server.properties.bak8
+            1897  2026-10-30T22:14  server.properties.bak7
+            1897  2026-10-30T22:01  server.properties.bak6
+            1897  2026-10-30T21:50  server.properties.bak5
+            1897  2026-10-30T21:42  server.properties.bak4
+            1897  2026-10-30T21:18  server.properties.bak3
+            1883  2026-10-30T21:00  server.properties.bak2
+            1883  2026-11-12T15:05  server.properties.bak12
+            1897  2026-10-31T03:00  server.properties.bak11
+            1897  2026-10-31T00:58  server.properties.bak10
+            1885  2026-11-23T11:18  server.properties.bak-tags2
+            1883  2026-11-22T19:13  server.properties.bak-tags
+            1885  2026-11-22T20:21  server.properties.bak-stocks6
+            1885  2026-11-22T20:07  server.properties.bak-stocks5
+            1885  2026-11-22T20:00  server.properties.bak-stocks4
+            1885  2026-11-22T19:52  server.properties.bak-stocks3
+            1885  2026-11-22T19:43  server.properties.bak-stocks2
+            1899  2026-11-22T19:36  server.properties.bak-stocks
+            1885  2026-11-23T11:41  server.properties.bak-rtp
+            1885  2026-11-23T12:17  server.properties.bak-ranks
+            1895  2026-12-25T18:09  server.properties.bak-packhost
+            1885  2026-11-23T11:27  server.properties.bak-fish
+            1885  2026-11-23T12:09  server.properties.bak-elite
+            1885  2026-11-23T12:05  server.properties.bak-crates
+            1894  2026-12-22T22:40  server.properties.bak-2026-12-22-open
+            1895  2026-12-22T14:08  server.properties.bak-2026-12-22
+            1894  2026-12-20T18:40  server.properties.bak-2026-12-20-pack
+            1894  2026-12-20T20:55  server.properties.bak-2026-12-20-compression
+            1896  2026-12-18T22:27  server.properties.bak-2026-12-18-plus
+            1896  2026-12-13T17:35  server.properties.bak-2026-12-13-seraph
+            1920  2026-12-13T13:50  server.properties.bak-2026-12-13-perf
+            1997  2026-12-13T16:04  server.properties.bak-2026-12-13-packhost
+            1896  2026-12-13T22:39  server.properties.bak-2026-12-13-ecken
+            1896  2026-12-13T18:12  server.properties.bak-2026-12-13-discord
+            1896  2026-12-13T17:25  server.properties.bak-2026-12-13-cosmetics
+            1921  2026-12-13T15:18  server.properties.bak-2026-12-13-compression
+            1896  2026-12-13T18:04  server.properties.bak-2026-12-13-aurafx
+            1920  2026-12-13T15:32  server.properties.bak-2026-12-13
+            1920  2026-12-12T21:51  server.properties.bak-2026-12-12-trails13
+            1920  2026-12-12T17:07  server.properties.bak-2026-12-12-tags
+            1920  2026-12-12T18:07  server.properties.bak-2026-12-12-streak
+            1920  2026-12-12T19:44  server.properties.bak-2026-12-12-pets
+            1997  2026-12-12T22:20  server.properties.bak-2026-12-12-komplett
+            1920  2026-12-12T17:46  server.properties.bak-2026-12-12-goalart
+            1920  2026-12-12T18:17  server.properties.bak-2026-12-12-daily2
+            1920  2026-12-12T22:04  server.properties.bak-2026-12-12
+            1884  2026-12-10T14:54  server.properties.bak-2026-12-10
+            1884  2026-12-04T15:27  server.properties.bak-2026-12-04-ahorder
+            1884  2026-12-04T19:00  server.properties.bak-2026-12-04
+            1884  2026-12-01T23:06  server.properties.bak-2026-12-01-pack
+            1884  2026-12-01T21:14  server.properties.bak-2026-12-01-afk
+            1885  2026-11-26T17:17  server.properties.bak-2026-11-26
+            1897  2026-11-22T19:31  server.properties.bak-2026-11-22
+            1883  2026-10-30T00:17  server.properties.bak
+            1895  2026-12-25T18:19  server.properties
+            5353  2026-12-10T20:29  server.jar.upload-broken
+        54846016  2026-09-29T14:52  server.jar
+            3299  2026-10-31T17:10  server-icon.png
+           60441  2026-09-29T14:24  purpur.yml
+               0  2026-09-29T14:24  permissions.yml
+             546  2026-12-25T18:19  ops.json
+            2868  2026-12-25T18:19  help.yml
+              45  2026-12-10T20:28  extract.txt
+              33  2026-12-10T20:36  extract.done
+              10  2026-09-29T14:24  eula.txt
+             593  2026-12-13T13:58  commands.yml.bak-2026-12-13-spawn
+             491  2026-11-26T14:08  commands.yml.bak-2026-11-26
+             703  2026-12-25T18:19  commands.yml
+            3024  2026-10-27T20:33  carbonanouce-1.0.0.jar
+            1148  2026-12-20T12:35  bukkit.yml.bak-2026-12-20-lag
+            1152  2026-12-25T18:19  bukkit.yml
+               2  2026-12-25T18:19  banned-players.json
+               2  2026-12-25T18:19  banned-ips.json
+             259  2026-12-10T16:32  .pteroignore
+    d       4096  2026-12-10T20:37  .cache
+    d       4096  2026-12-10T20:36  .hyper
+    d       4096  2026-12-10T20:36  .hyper-file-history
+    d       4096  2026-12-19T19:02  .kowalski
+    d       4096  2026-12-25T19:04  Spawn1
+    d       4096  2026-12-25T19:04  afk
+    d       4096  2026-12-10T20:36  cache
+    d       4096  2026-12-25T19:04  chickenauth_limbo
+    d       4096  2026-12-25T19:04  chickensmp_cpvp
+    d       4096  2026-12-25T19:04  chickensmp_duels
+    d       4096  2026-12-25T19:04  chickensmp_dungeons
+    d       4096  2026-12-25T19:04  chickensmp_event_smy399e47
+    d       4096  2026-12-25T18:19  config
+    d       4096  2026-12-20T14:18  crash-reports
+    d       4096  2026-12-25T19:04  event_lobby
+    d       4096  2026-12-10T20:36  event_lobby.bak-2026-12-04
+    d       4096  2026-12-10T20:37  libraries
+    d      12288  2026-12-25T18:18  logs
+    d      20480  2026-12-25T18:24  plugins
+    d       4096  2026-12-12T21:51  transfer
+    d       4096  2026-12-10T20:37  versions
+    d       4096  2026-12-25T19:04  world
+    d       4096  2026-12-25T19:04  world_nether
+    d       4096  2026-12-25T19:04  world_the_end
+[18:07:50] > mv list
+    mv list
+    [19:07:49 INFO]: ====[ Multiverse World List ]====
+    [19:07:49 INFO]: Spawn1 - NORMAL
+    [19:07:49 INFO]: afk - NORMAL
+    [19:07:49 INFO]: event_lobby - NORMAL
+    [19:07:49 INFO]: world - NORMAL
+    [19:07:49 INFO]: world_nether - NETHER
+    [19:07:49 INFO]: world_the_end - THE_END
+[18:07:52] > rg list -w Spawn1
+    rg list -w Spawn1
+    [19:07:51 INFO]: ------------------- Regions -------------------
+    1. __global__
+    2. spawn
