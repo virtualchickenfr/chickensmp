@@ -1,0 +1,87 @@
+run 51841494634 – FancyNpcs reload after the world swap
+
+[20:11:04] server state: running, ram 4.5 GB, disk 64.8 GB
+[20:11:05] backup /plugins/FancyNpcs/npcs.yml -> /plugins/FancyNpcs/npcs.yml.bak-2026-12-25b
+[20:11:06] wrote server-config/spawn2/setup/npcs-live.yml -> /plugins/FancyNpcs/npcs.yml (39839 chars)
+[20:11:07] > fancynpcs reload
+    fancynpcs reload
+    [21:11:06 INFO]: [FancyNpcs] Plugin has been reloaded.
+[20:11:11] waited 4s
+[20:11:13] > npc info shop2
+    [21:11:12 INFO]: Medium10 issued server command: /craft
+    npc info shop2
+    [21:11:12 INFO]: 
+    Identifier: b3d6f374-6244-4a01-87da-fac2ba9f62da
+    Creator: 00000000-0000 (Unknown)
+    Name: shop2
+    Display Name: <empty>
+    Type: Player
+    Location: 33.5, 65, 4.5 in Spawn2
+    Glow: Disabled
+    Turns to Player: True
+    Shown in TAB: False
+    Collidable: False
+    Skin Mirroring: False
+    Interaction Cooldown: Disabled
+    Scale: x1.0
+    Visibility Distance: Default (512)
+    Equipment: [Click Here]
+    Attributes: [Click Here]
+    There are 1 actions associated with this NPC.
+    Can't find what you're looking for?
+    Open the chat window to see all information.
+    
+[20:11:15] > fancynpcs save
+    fancynpcs save
+    [21:11:14 INFO]: [FancyNpcs] NPCs have been saved.
+    [21:11:14 INFO]: Gurkibroky17 issued server command: /rtp
+[20:11:17] waited 2s
+    [21:11:15 INFO]: Gurkibroky17 issued server command: /rtp world
+[20:11:19] > npc list
+    npc list
+    [21:11:17 INFO]: ------------------  List Query Result  ------------------
+    
+    [21:11:17 INFO]:  1. ah (-161.52, -52.00, 437.49 in Spawn1)
+    [21:11:17 INFO]:  2. ah2 (33.50, 65.00, 24.50 in Spawn2)
+    [21:11:17 INFO]:  3. daily (-175.08, -52.00, 413.51 in Spawn1)
+    [21:11:17 INFO]:  4. daily2 (48.50, 65.00, 24.50 in Spawn2)
+    [21:11:17 INFO]:  5. discord (-175.53, -48.00, 440.50 in Spawn1)
+    [21:11:17 INFO]:  6. discord2 (13.50, 65.00, 31.50 in Spawn2)
+    [21:11:17 INFO]:  7. duel2 (11.50, 65.00, 71.50 in Spawn2)
+    [21:11:17 INFO]:  8. eventhost (-14.50, -43.00, 92.50 in event_lobby)
+    [21:11:17 INFO]:  9. fish2 (-20.50, 65.00, 55.50 in Spawn2)
+    [21:11:17 INFO]:  10. help (-196.50, -50.94, 431.50 in Spawn1)
+    [21:11:17 INFO]:  11. help2 (21.50, 65.00, 31.50 in Spawn2)
+    [21:11:17 INFO]:  12. killeffects (-209.82, -50.94, 428.25 in Spawn1)
+    [21:11:17 INFO]:  13. killeffects2 (78.50, 65.00, 4.50 in Spawn2)
+    [21:11:17 INFO]:  14. media (-168.50, -51.00, 406.50 in Spawn1)
+    [21:11:17 INFO]:  15. media2 (9.50, 65.00, 31.50 in Spawn2)
+    [21:11:17 INFO]:  16. orders (-159.41, -52.00, 438.51 in Spawn1)
+    [21:11:17 INFO]:  17. orders2 (48.50, 65.00, 4.50 in Spawn2)
+    [21:11:17 INFO]:  18. quests (-194.01, -51.00, 437.00 in Spawn1)
+    [21:11:17 INFO]:  19. quests2 (63.50, 65.00, 4.50 in Spawn2)
+    [21:11:17 INFO]:  20. rank_core (-186.65, -52.00, 408.14 in Spawn1)
+    [21:11:17 INFO]:  21. rank_plus (-188.10, -52.00, 407.04 in Spawn1)
+    [21:11:17 INFO]:  22. rank_prestige (-183.45, -52.00, 410.85 in Spawn1)
+    [21:11:17 INFO]:  23. rank_supreme (-185.05, -52.00, 409.72 in Spawn1)
+    [21:11:17 INFO]:  24. rank_your (-189.70, -52.00, 405.95 in Spawn1)
+    [21:11:17 INFO]:  25. rankcore2 (-12.50, 65.00, 31.50 in Spawn2)
+    [21:11:17 INFO]:  26. rankplus2 (-8.50, 65.00, 31.50 in Spawn2)
+    [21:11:17 INFO]:  27. rankprestige2 (-20.50, 65.00, 31.50 in Spawn2)
+    [21:11:17 INFO]:  28. ranksupreme2 (-16.50, 65.00, 31.50 in Spawn2)
+    [21:11:17 INFO]:  29. rtp (-175.63, -51.20, 434.25 in Spawn1)
+    [21:11:17 INFO]:  30. rtp2 (0.50, 68.30, 62.50 in Spawn2)
+    [21:11:17 INFO]:  31. settings (-203.33, -52.00, 416.67 in Spawn1)
+    [21:11:17 INFO]:  32. settings2 (17.50, 65.00, 31.50 in Spawn2)
+    [21:11:17 INFO]:  33. shop (-183.33, -52.00, 417.00 in Spawn1)
+    [21:11:17 INFO]:  34. shop2 (33.50, 65.00, 4.50 in Spawn2)
+    [21:11:17 INFO]:  35. stocks2 (78.50, 65.00, 24.50 in Spawn2)
+    [21:11:17 INFO]:  36. store (-156.59, -52.00, 439.70 in Spawn1)
+    [21:11:17 INFO]:  37. store2 (63.50, 65.00, 24.50 in Spawn2)
+    [21:11:17 INFO]: 
+    ----------  Showing · 37 out of total · 37 entries  ----------
+[20:11:21] > mv who Spawn2
+    mv who Spawn2
+    [21:11:19 INFO]: ====[ Multiverse World Players List ]====
+    [21:11:19 INFO]: Spawn2: empty
+[20:11:23] waited 2s
