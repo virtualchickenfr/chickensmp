@@ -270,5 +270,12 @@ sz_ = lambda: int(RN.choice(4, p=(.2, .4, .3, .1)))
 scatter(I2 & (T.X < 0), 14, 12, lambda x, z: cherry(x, z, sz_()), 4); scatter(I2 & (T.X > 0), 12, 12, lambda x, z: cherry(x, z, sz_()), 4)
 scatter(I2, 14, 11, lambda x, z: pine(x, z, 1), 3); scatter(I2, 16, 12, lambda x, z: rock(x, z, 1.3 + RN.random()), 2); scatter(I2, 22, 12, lambda x, z: toro(x, h(x, z) + 1, z), 1)
 green(I2 & ~OCC, .10, .02)
+# nothing grows in front of the boards
+for bx, bz, r_, w_b in ((-15, -4, 0, 5), (15, -4, 0, 5), (-15, 33, 2, 7), (15, 33, 2, 7), (-11, 73, 2, 4), (11, 73, 2, 4), (-18, 57, 2, 4)):
+    fb = Fr(bx, 0, bz, r_)
+    for a in range(-w_b - 1, w_b + 2):
+        for b in range(1, 11):
+            for q in range(1, 9):
+                if 'leaves' in fb.q(a, q, b): fb.p(a, q, b, 'air')
 log('green')
 resolve(T); finish(); save(); json.dump(dict(signs=SIGNS, npcs=NPCS), open('/home/claude/spawn2/out/setup.json', 'w'), ensure_ascii=False, indent=0); log('saved', len(V.palette), int((V.v > 0).sum()))
