@@ -36,7 +36,8 @@ final class Arena implements Listener {
     private final Map<String, Placed> placed = new LinkedHashMap<>();
     private final Map<UUID, Boolean> lastInArena = new HashMap<>();
     private boolean enabled;
-    private String worldName, region;
+    private final Set<String> worlds = new HashSet<>();
+    private String region;
     private int[] min, max;
     private long lifetimeMs;
     private boolean wg;
@@ -51,7 +52,10 @@ final class Arena implements Listener {
         ConfigurationSection c = plugin.getConfig().getConfigurationSection("arena");
         if (c == null) c = plugin.getConfig().createSection("arena");
         enabled = c.getBoolean("enabled", true);
-        worldName = c.getString("world", "Spawn1");
+        worlds.clear();
+        worlds.add(c.getString("world", "Spawn1").toLowerCase(Locale.ROOT));
+        // more worlds with the same rules (a WorldGuard region with the safe-region name must exist there)
+        for (String w : c.contains("worlds", true) ? c.getStringList("worlds") : List.of("Spawn2")) worlds.add(w.toLowerCase(Locale.ROOT));
         region = c.getString("safe-region", "spawn");
         min = toArr(c.getIntegerList("safe-min"), new int[]{-213, -64, 385});
         max = toArr(c.getIntegerList("safe-max"), new int[]{-134, 319, 464});
@@ -74,7 +78,7 @@ final class Arena implements Listener {
     }
 
     boolean inArena(World w, int x, int y, int z) {
-        if (!enabled || w == null || !w.getName().equalsIgnoreCase(worldName)) return false;
+        if (!enabled || w == null || !worlds.contains(w.getName().toLowerCase(Locale.ROOT))) return false;
         if (wg) {
             try {
                 Boolean in = WgHook.inRegion(w, region, x, y, z);

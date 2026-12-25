@@ -1,0 +1,33 @@
+portals:
+  spawn2_dungeon:
+    action:
+      type: command
+      value: dungeon
+    check-destination-safety: false
+    entry-fee:
+      currency: AIR
+      price: 0.0
+    location: Spawn2:-28.0,65.0,-43.0:-24.0,69.0,-42.0
+    message:
+      action-success: '@disabled'
+      no-permission: '@default'
+    owner: ''
+    safe-teleport: false
+    teleport-non-players: false
+    version: 1.3
+  spawn2_event:
+    action:
+      type: command
+      value: event
+    check-destination-safety: false
+    entry-fee:
+      currency: AIR
+      price: 0.0
+    location: Spawn2:24.0,65.0,-43.0:28.0,69.0,-42.0
+    message:
+      action-success: '@disabled'
+      no-permission: '@default'
+    owner: ''
+    safe-teleport: false
+    teleport-non-players: false
+    version: 1.3

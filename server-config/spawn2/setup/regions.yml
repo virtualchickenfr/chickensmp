@@ -1,0 +1,19 @@
+# WorldGuard regions of the new spawn (world Spawn2). "spawn" = safe zone inside the wall, everything outside is the PvP area.
+regions:
+    spawn:
+        min: {x: -93, y: -64, z: -93}
+        max: {x: 93, y: 319, z: 93}
+        members: {}
+        flags: {use: allow, invincible: allow, lighter: deny, enderman-grief: deny,
+            chest-access: allow, pvp: deny, ride: deny, sleep: deny, vehicle-place: deny,
+            wind-charge-burst: deny, fall-damage: deny, potion-splash: allow, tnt: deny,
+            respawn-anchors: deny}
+        owners: {}
+        type: cuboid
+        priority: 0
+    __global__:
+        members: {}
+        flags: {build: deny, mob-spawning: deny}
+        owners: {}
+        type: global
+        priority: 0

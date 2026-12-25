@@ -53,7 +53,7 @@ for s in (-1, 1):
     path([(s * 8, -44), (s * 25, -44), (s * 34, -60), (s * 30, -82)], 1.6, 'gravel')
 log('castle')
 # ================================================================ dungeon and event portal in the terrace wall
-def portal(cx, blk, lamp, col):
+def portal(cx, blk, lamp, col, nm, title, sub):
     for x in range(cx - 3, cx + 4):
         for y in range(1, 6):
             for z in range(Z1 - 7, Z1 + 3):
@@ -61,22 +61,30 @@ def portal(cx, blk, lamp, col):
                 elif Q(x, y, z) != 'air': P(x, y, z, mix('polished_blackstone_bricks', 4, 'cracked_polished_blackstone_bricks', 1, 'deepslate_bricks', 2))
     F(cx - 2, 0, Z1 - 7, cx + 2, 0, Z1 + 2, 'polished_deepslate'); F(cx - 3, 0, Z1 - 8, cx + 3, 6, Z1 - 8, col); F(cx - 2, 1, Z1 - 7, cx + 2, 5, Z1 - 7, 'crying_obsidian' if col == 'obsidian' else col)
     F(cx - 2, 1, Z1 - 6, cx + 2, 5, Z1 - 6, blk)
+    if 'portal' in blk: F(cx - 2, 1, Z1 - 5, cx + 2, 5, Z1 - 5, 'barrier')      # nobody touches the real portal blocks; the trigger is in front
     for x in range(cx - 3, cx + 4):
         for s in (0, 1, 2): PA(x, 7 + 0, Z1 - s - 1, 'air')
     lan(cx - 2, 4, Z1 - 1, 0, lamp); lan(cx + 2, 4, Z1 - 1, 0, lamp)
-    torii(Fr(cx, 1, Z1 + 5), 4, 7, 1); occ(cx - 8, cx + 8, Z1, Z1 + 7)
+    ft = Fr(cx, 1, Z1 + 5); torii(ft, 4, 7, 1, plaque=False); plate(ft, 3, 5, 6); occ(cx - 8, cx + 8, Z1, Z1 + 7)
+    label(*sg, s=2.9, s2=1.1) if (sg := (nm, ft, 0, 5, 0, title, sub)) else None
     for s in (-1, 1): toro(cx + s * 3, 1, Z1 + 8)
-portal(-26, 'nether_portal[axis=x]', 'soul_lantern', 'obsidian'); portal(26, 'orange_stained_glass', 'lantern', 'red_concrete')
+portal(-26, 'nether_portal[axis=x]', 'soul_lantern', 'obsidian', 'dungeons', '&#A303F9&lDUNGEONS', '&fWalk in or type &#FCE300/dungeon'); portal(26, 'orange_stained_glass', 'lantern', 'red_concrete', 'events', '&#FCE300&lEVENTS', '&fWalk in or type &#FCE300/event')
 path([(-26, -34), (-26, -30), (-14, -29.5), (0, -30)], 2.2, 'stone'); path([(26, -34), (26, -30), (14, -29.5), (0, -30)], 2.2, 'stone')
 arched(0, -29, 0, -11, 4, 3)
-# ================================================================ main square with the ChickenSMP crest
-MON = ['...............', '......R.R.R....', '......RRRRR....', '.....WWWWW.....', '....WWWWWWW....', '....WWKWWWW....', '..OOOWWWWWW....', '...OOWWWWWWW...', '.....RWWWWWWW..', '.....RWWWWWWW..', '......WWWWWWW..', '......WWWWWWW..', '.....WWWWWWWW..', '......WWWWWW...', '...............']
+# ================================================================ main square
+def sakura(x, z):
+    """cherry blossom, five notched petals"""
+    d = math.hypot(x, z); an = math.degrees(math.atan2(x, -z)) % 72; q = math.radians(min(an, 72 - an)); u, w = d * math.cos(q), d * math.sin(q)
+    if d < .8: return 'gold_block'
+    if d < 2.3: return 'smooth_quartz'
+    e = ((u - 4.1) / 3.1) ** 2 + (w / 2.15) ** 2
+    return 'polished_blackstone' if e > 1 or u > 6.1 and w < .8 else 'cherry_planks' if e < .55 else 'pink_concrete'
 for x in range(-25, 26):
     for z in range(-25, 26):
         d = math.hypot(x, z)
         if d > 24.4: continue
         a = math.degrees(math.atan2(z, x)) % 30; s = mix(*SETS['stone'])
-        if d < 7.3: s = {'.': 'blue_concrete', 'W': 'smooth_quartz', 'R': 'red_concrete', 'K': 'black_concrete', 'O': 'orange_concrete'}[MON[z + 7][x + 7]]
+        if d < 7.3: s = sakura(x, z)
         elif d < 8.4: s = 'smooth_quartz'
         elif d < 9.4: s = 'polished_blackstone'
         elif d < 10.4 or 17 < d < 18.2: s = 'polished_deepslate' if d < 11 else 'stone_bricks'
@@ -87,8 +95,21 @@ for x in range(-25, 26):
         P(x, 0, z + 14, s)
 occ(-25, 25, -11, 39)
 for i in range(12):
+    if i in (1, 2, 3, 4, 7, 10): continue        # the notice boards stand there
     an = math.radians(i * 30 + 15); toro(round(math.cos(an) * 21.5), 1, 14 + round(math.sin(an) * 21.5), True)
-torii(Fr(0, 1, -8), 6, 12, 2)
+ft = Fr(0, 1, -8); torii(ft, 6, 12, 2, plaque=False); plate(ft, 4, 9, 11, 1); plate(ft, 4, 9, 11, 0); label('main', ft, 0, 9, 1, '&#00A4FC&lCHICKENSMP', '&fchickensmp.net', 4.1, 1.5, 3)
+# notice boards: leaderboards north, ranks and info south
+LB = [('balance', '&#00FC00&lTOP MONEY'), ('playtime', '&#FCE300&lTOP PLAYTIME'), ('shards', '&#A303F9&lTOP SHARDS'), ('kills', '&#FC0000&lTOP KILLS')]
+for bx, pair in ((-15, LB[:2]), (15, LB[2:])):
+    fb = board(bx, -4, 0, 5, 2, 6, (0,))
+    for lx, (k_, t_) in zip((-3, 3), pair):
+        text('top_' + k_, fb, lx, 6.12, 0, t_, 2.1); text('top_' + k_ + '_list', fb, lx, 2.14, 0, [f'%chickenboard_{k_}_{i}%' for i in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14)], 1.24, 5000)
+fb = board(-15, 33, 2, 7, 3, 6, (-4, 0, 4), True); text('ranks', fb, 0, 6.2, 0, '&7Your rank &8» %luckperms_meta_npcrank%&f%player_name%', 2.1, 5000)
+for lx, (nm, col, t_, cmd) in zip((-6, -2, 2, 6), (('rank_plus', '00A4FC', 'PLUS ✦', 'rankplus'), ('rank_core', '00FC00', 'TITAN ❖', 'rankelite'), ('rank_supreme', 'A303F9', 'MYTHIC ✺', 'ranksupreme'), ('rank_prestige', 'F97603', 'IMMORTAL ♛', 'rankprestige'))):
+    label(nm, fb, lx, 3, 0, f'&#{col}&l{t_}', f'&#{col}&l▶ &fClick for perks', 1.6, .95, 3); npc(nm, fb, lx, 1, 2, cmd=cmd, like=nm)
+fb = board(15, 33, 2, 7, 3, 6, (-4, 0, 4), True); text('info', fb, 0, 6.2, 0, '&fWelcome to &#00A4FC&lChickenSMP', 2.1)
+for lx, (nm, col, t_, s_) in zip((-6, -2, 2, 6), (('help', '00A4FC', 'HELP', '/help'), ('settings', '00A4FC', 'SETTINGS', '/settings'), ('discord', '5865F2', 'DISCORD', '/discord'), ('media', 'FC00E3', 'MEDIA', '/media'))):
+    label(nm, fb, lx, 3, 0, f'&#{col}&l{t_}', f'&fClick or type &#FCE300{s_}', 2.1, .95, 3); npc(nm, fb, lx, 1, 2, cmd=s_[1:], like=nm)
 def koi(x, z, cols, r):
     """pole with carp streamers"""
     y = h(x, z) + 1; F(x, y, z, x, y + 13, z, 'stripped_spruce_log[axis=y]'); P(x, y - 1, z, 'polished_andesite'); P(x, y + 14, z, 'gold_block'); dx, dz = [(1, 0), (0, 1), (-1, 0), (0, -1)][r]
@@ -99,7 +120,7 @@ def koi(x, z, cols, r):
                 s = 'white_wool' if k == 2 or (k + q) % 3 == 0 and k > 2 else c + '_wool'
                 if not (k == 6 and q == 0): P(x + dx * k, yy + q - (k > 3), z + dz * k, s)
         P(x + dx, yy + 1, z + dz, 'black_wool')
-for x, z, r in ((-18, 33, 2), (18, 33, 0)): koi(x, z, ('blue', 'red', 'orange'), r); occ(x - 2, x + 2, z - 2, z + 2)
+for x, z, r in ((-29, 5, 2), (-29, 23, 2)): koi(x, z, ('blue', 'red', 'orange'), r); occ(x - 2, x + 2, z - 2, z + 2)
 log('square')
 # ================================================================ market street (east)
 def paved(x0, x1, z0, z1):
@@ -111,8 +132,10 @@ for x in range(23, 87):
     for z in list(range(-6, 6)) + list(range(23, 35)):
         if Q(x, 0, z) == 'grass_block' and RN.random() < .8: P(x, 0, z, mix(*SETS['gravel']))
 row = [(33, 2, 'blue', TILE, 0), (48, 1, 'red', THATCH, 1), (63, 2, 'cyan', TILE, 0), (78, 2, 'red', COPPER, 1)]; row2 = [(33, 1, 'red', THATCH, 1), (48, 2, 'blue', TILE, 0), (63, 1, 'orange', COPPER, 2), (78, 2, 'blue', TILE, 0)]
-for x, f, c, m, k_ in row: house(x, 0, 5, 0, 5, 9 if f == 2 else 8, f, c, m, k_)
-for x, f, c, m, k_ in row2: house(x, 0, 23, 2, 5, 9 if f == 2 else 8, f, c, m, k_)
+SH = [('shop', '00FC00', 'SHOP', '/shop'), ('orders', '00A4FC', 'ORDERS', '/orders'), ('quests', '00A4FC', 'QUESTS', '/quests'), ('killeffects', 'FC0000', 'KILL EFFECTS', '/ke')]
+SH2 = [('ah', '00A4FC', 'AUCTION HOUSE', '/ah'), ('daily', 'FCE300', 'DAILY REWARDS', '/daily'), ('store', '00FC00', 'STORE', '/store'), ('stocks', '00FC00', 'STOCKS', '/stocks')]
+for (x, f, c, m, k_), sg, zz, r_ in [(a, b, 5, 0) for a, b in zip(row, SH)] + [(a, b, 23, 2) for a, b in zip(row2, SH2)]:
+    fh = house(x, 0, zz, r_, 5, 9 if f == 2 else 8, f, c, m, k_); label(sg[0], fh, 0, 4, 0, f'&#{sg[1]}&l{sg[2]}', f'&fClick or type &#FCE300{sg[3]}', 3.1 if len(sg[2]) < 13 else 2.9, 1.2); npc(sg[0], fh, 0, 1, 0, cmd=sg[3][1:], like=sg[0])
 for x in (40, 41, 55, 56, 70, 71):       # alleys: barrels, bamboo, lanterns
     for z in range(-3, 6):
         if RN.random() < .25: P(x, 1, z, pick('barrel[facing=up]', 'spruce_slab[type=bottom]', 'composter[level=0]', 'potted_bamboo', 'potted_cherry_sapling'))
@@ -124,8 +147,8 @@ for x in (40, 55, 70, 86):
     for z in (9, 11, 13, 15, 17, 19): lan(x, 6, z)
 for x in range(29, 84, 15):
     for z, f in ((7, 'north'), (21, 'south')): andon(x - 2, 1, z)
-torii(Fr(25, 1, 14, 3), 5, 9, 1)
-stall(-13, 1, 29, 1, 'red'); stall(13, 1, 29, 3, 'blue')
+ft = Fr(25, 1, 14, 1); torii(ft, 5, 9, 1, plaque=False); plate(ft, 4, 7, 8); label('market', ft, 0, 7, 0, '&#00FC00&lMARKET', '&fShop, auctions, orders and more', 3.1, 1.2)
+stall(-10, 1, 44, 3, 'red'); stall(10, 1, 44, 1, 'blue')
 # ================================================================ west: brook bridge, torii path, pagoda hill with the rank shrine
 for x in range(-92, -24):
     for z in range(11, 18):
@@ -153,10 +176,16 @@ for x in range(-13, 14):
         if d < 5.4: P(x, 2, z + 62, 'smooth_quartz' if d > 4.4 else 'blue_concrete' if int(d + math.degrees(math.atan2(z, x)) / 30) % 2 else 'light_blue_concrete')
         if d < 2.3: P(x, 2, z + 62, 'sea_lantern')
 occ(-13, 13, 49, 75)
-for a in range(4):
+for a in (2, 3):
     an = a * 90 + 45; x, z = round(math.cos(math.radians(an)) * 10), 62 + round(math.sin(math.radians(an)) * 10); F(x, 1, z, x, 6, z, RED); P(x, 1, z, 'polished_blackstone'); P(x, 7, z, 'polished_blackstone'); P(x, 8, z, 'lantern[hanging=false]')
+for bx, nm, t_, s_ in ((-11, 'rtp', '&#00A4FC&lRANDOM TELEPORT', '&fClick the globe or type &#FCE300/rtp'), (11, 'duel', '&#FC0000&lDUELS', '&fClick or type &#FCE300/duel')):
+    fb = board(bx, 73, 2, 4, 3, 5); label(nm, fb, 0, 3, 0, t_, s_, 2.15 if len(t_) > 20 else 3.1, 1.15, 3)
+    if nm == 'duel': npc('duel', fb, 0, 1, 2, cmd='duel', like='mirror')
+NPCS.append(dict(name='rtp', x=.5, y=68.3, z=62.5, yaw=0, cmd='rtp', like='rtp'))        # click box around the globe
 # ================================================================ south-east: crates hall in a zen garden
-hall(53, 60, 0, 1)
+hall(53, 60, 0, 1); fh = Fr(53, 0, 60, 1)
+for lx, (k_, c_, t_) in zip((-10, -6, -2, 2, 6, 10), (('basic', '00FC00', 'BASIC'), ('Plus', '00A4FC', 'PLUS'), ('core', '00FC99', 'ELITE'), ('Supreme', 'FCE300', 'SUPREME'), ('crimson', 'FC0000', 'CRIMSON'), ('cherry', 'FC00E3', 'CHERRY'))):
+    fh.p(lx, 4, -5, {'basic': 'lime', 'Plus': 'light_blue', 'core': 'lime', 'Supreme': 'yellow', 'crimson': 'red', 'cherry': 'pink'}[k_] + '_shulker_box[facing=up]'); label('crate_' + k_.lower(), fh, lx, 6, -9, f'&#{c_}&l{t_}', f'&fYour keys &8» &#FCE300%crate_keys_{k_}%', 2.2, 1.15, 3, 1000)
 ZX0, ZX1, ZZ0, ZZ1 = 32, 74, 37, 83
 for x in range(ZX0, ZX1 + 1):
     for z in range(ZZ0, ZZ1 + 1):
@@ -177,11 +206,12 @@ for z in range(56, 65):
     for x in range(12, 33): P(x, 0, z, mix(*SETS['stone'])) if Q(x, 0, z) == 'grass_block' else None
 occ(12, 40, 55, 65)
 sk = lambda x, z: x == ZX0 and 56 <= z <= 64
-lowwall(ZX0, ZZ0, ZX1, ZZ0, 1); lowwall(ZX0, ZZ1, ZX1, ZZ1, 1); lowwall(ZX0, ZZ0, ZX0, ZZ1, 1, sk); lowwall(ZX1, ZZ0, ZX1, ZZ1, 1); occ(ZX0 - 2, ZX1 + 2, ZZ0 - 2, ZZ1 + 2); torii(Fr(ZX0, 1, 60, 1), 5, 8, 1)
+lowwall(ZX0, ZZ0, ZX1, ZZ0, 1); lowwall(ZX0, ZZ1, ZX1, ZZ1, 1); lowwall(ZX0, ZZ0, ZX0, ZZ1, 1, sk); lowwall(ZX1, ZZ0, ZX1, ZZ1, 1); occ(ZX0 - 2, ZX1 + 2, ZZ0 - 2, ZZ1 + 2); ft = Fr(ZX0, 1, 60, 1); torii(ft, 5, 8, 1, plaque=False); plate(ft, 4, 6, 7); label('crates', ft, 0, 6, 0, '&#FCE300&lCRATES', '&fRight click a crate with your key', 3.1, 1.2)
 for x, z in ((36, 50), (36, 71)): P(x, 0, z, 'grass_block'); pine(x, z, 1, 1)
 log('hall')
 # ================================================================ south-west: fishing lake
-teahouse(-42, 74, 1, 1); 
+teahouse(-42, 74, 1, 1);
+fb = board(-17, 57, 2, 5, 2, 5); label('fishing', fb, 0, 3.55, 0, '&#00A4FC&lFISHING', None, 3.3, 1, 1.5); text('fishing_sub', fb, 0, 2.3, 0, ['&fCatch fish in the lake', '&fand sell them for &#00FC00money', '&fClick or type &#FCE300/fish'], 1.35); npc('fish', fb, 4, 1, 2, cmd='fish', like='fisherman')
 pier(-24, 52, -38, 52); pier(-38, 48, -38, 56); pier(-60, 82, -60, 74); boat(-52, 45, 1); boat(-46, 60, 0)
 path([(-6, 50), (-14, 50), (-23, 52)], 2, 'gravel', 'spruce_slab'); path([(-6, 80), (-20, 84), (-33, 77)], 2, 'gravel', 'spruce_slab'); arched(-88, 60, -75, 60, 2, 2, cap=None); path([(-78, 18), (-86, 34), (-89, 50), (-89, 60)], 1.8, 'gravel', 'spruce_slab')
 for x in range(-38, -34): P(x, 1, 74, 'spruce_planks') if Q(x, 1, 74) == 'air' and wet(x, 74) else None
@@ -201,7 +231,7 @@ for a, b in np.argwhere(rim_):
     x, z = a - C, b - C; P(x, 0, z, mix('andesite', 3, 'stone', 2, 'mossy_cobblestone', 2)); 
     if RN.random() < .5 and not (abs(x - 66) < 3): P(x, 1, z, mix('andesite_slab[type=bottom]', 2, 'cobblestone_slab[type=bottom]', 1, 'stone', 1))
 for x, z in ((60, -58), (70, -53), (66, -60)): P(x, -2, z, 'campfire[lit=false]') if False else None
-lowwall(52, -78, 52, -42, 1); lowwall(80, -78, 80, -42, 1); lowwall(52, -42, 80, -42, 1, lambda x, z: 63 <= x <= 69); occ(50, 82, -84, -40); torii(Fr(66, 1, -42), 3, 6, 1, plaque=False)
+lowwall(52, -78, 52, -42, 1); lowwall(80, -78, 80, -42, 1); lowwall(52, -42, 80, -42, 1, lambda x, z: 63 <= x <= 69); occ(50, 82, -84, -40); ft = Fr(66, 1, -42); torii(ft, 3, 6, 1, plaque=False); plate(ft, 2, 4, 5); label('onsen', ft, 0, 4, 0, '&#00FC99&lONSEN', '&fTake a break', 2.4, 1.1)
 for x, z in ((56, -49), (76, -64)): cherry(x, z, 1)
 toro(56, 1, -62); toro(76, 1, -48)
 log('onsen')
@@ -210,6 +240,8 @@ bigwall()
 for a in (-1, 1):
     for b in (-1, 1): yagura(a * 92, b * 92)
 gate(0, 92, 0); gate(-92, 14, 1); gate(92, 14, 3)
+for nm, gx, gz, gr in (('s', 0, 92, 0), ('w', -92, 14, 1), ('e', 92, 14, 3)):
+    label('gate_' + nm + '_in', Fr(gx, 0, gz, gr + 2), 0, 7, 5, '&#FC0000&lPVP AREA', '&fPlayers can fight you behind this gate', 3.1, 1.2); label('gate_' + nm + '_out', Fr(gx, 0, gz, gr), 0, 7, 5, '&#00FC00&lSPAWN', '&fSafe zone', 3.1, 1.2)
 log('walls')
 exec(open('/home/claude/spawn2/ring.py').read())
 # ================================================================ green inside
@@ -218,4 +250,4 @@ scatter(I2 & (T.X < 0), 13, 13, lambda x, z: cherry(x, z, 2 if RN.random() < .5 
 scatter(I2, 14, 11, lambda x, z: pine(x, z, 1), 3); scatter(I2, 16, 12, lambda x, z: rock(x, z, 1.3 + RN.random()), 2); scatter(I2, 22, 12, lambda x, z: toro(x, h(x, z) + 1, z), 1)
 green(I2 & ~OCC, .10, .02)
 log('green')
-finish(); save(); log('saved', len(V.palette), int((V.v > 0).sum()))
+finish(); save(); json.dump(dict(signs=SIGNS, npcs=NPCS), open('/home/claude/spawn2/out/setup.json', 'w'), ensure_ascii=False, indent=0); log('saved', len(V.palette), int((V.v > 0).sum()))

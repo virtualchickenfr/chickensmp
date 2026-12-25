@@ -203,18 +203,52 @@ def pagoda(cx, cz, y):
     P(cx, yy + 9, cz, 'lightning_rod[facing=up]')
     return yy + 9
 
+
+# -------------------------------------------------------------------------------- display boards: black panel in the blocks, text = fixed holograms 0.04 in front of it
+SIGNS, NPCS = [], []; PANEL = 'black_concrete'; YAW = {0: 0, 1: 90, 2: 180, 3: -90}
+def text(name, fr, x, y, z, lines, scale=1., every=-1, shadow=False):
+    """fixed text on the front face of the block row z (y = lower edge of the text)"""
+    a, b = fr.m(x, z + .54); SIGNS.append(dict(name=name, x=round(a + .5, 3), y=round(fr.y + y + 64, 3), z=round(b + .5, 3), yaw=YAW[fr.r], lines=[lines] if isinstance(lines, str) else lines, scale=scale, every=every, shadow=shadow))
+def npc(name, fr, x, y, z, **k):
+    a, b = fr.m(x, z); NPCS.append(dict(name=name, x=a + .5, y=fr.y + y + 64, z=b + .5, yaw=YAW[fr.r], **k))
+def label(name, fr, x, y, z, title, sub=None, s=3.2, s2=1.15, h_=2, every=-1):
+    """title and one small line, centred in a panel of h_ blocks that starts at y"""
+    hh = .25 * s + (.25 * s2 + .12 if sub else 0); y0 = y + (h_ - hh) / 2 + (.02 if sub else .03 * s)
+    if sub: text(name + '_sub', fr, x, y0, z, sub, s2, every)
+    text(name, fr, x, y0 + (.25 * s2 + .12 if sub else 0), z, title, s, every)
+def board(x, z, r, w, y0, y1, div=(), head=False, y=0, post='dark_oak_log[axis=y]'):
+    """free standing notice board (kosatsu): panel -w..w, y0..y1, tiled roof; div = divider columns"""
+    fr = Fr(x, y, z, r); fr.occ(-w - 3, w + 3, -3, 5)
+    for a in range(-w - 2, w + 3):
+        for b in range(-2, 2):
+            if fr.q(a, 0, b).split('[')[0] in ('grass_block', 'dirt', 'moss_block', 'air', 'short_grass'): fr.p(a, 0, b, 'polished_andesite')
+            for q in range(1, y1 + 5): fr.p(a, q, b, 'air')
+    fr.f(-w - 1, 1, -1, w + 1, 1, 0, 'polished_blackstone_bricks')
+    if y0 > 2: fr.f(-w, 2, 0, w, y0 - 1, 0, 'dark_oak_planks')
+    fr.f(-w, 2, -1, w, y1, -1, 'dark_oak_planks'); fr.f(-w, y0, 0, w, y1, 0, PANEL)
+    for d in div: fr.f(d, 2, 0, d, y1 - (1 if head else 0), 0, post)
+    for s in (-1, 1): fr.f(s * (w + 1), 1, 0, s * (w + 1), y1 + 1, 0, post); fr.f(s * (w + 1), 1, -1, s * (w + 1), y1 + 1, -1, post); fr.p(s * (w + 1), 1, 0, 'polished_blackstone'); fr.p(s * (w + 1), 1, -1, 'polished_blackstone')
+    fr.f(-w - 1, y1 + 1, -1, w + 1, y1 + 1, 0, 'dark_oak_planks')
+    for a in range(-w - 2, w + 3):
+        e = abs(a) == w + 2
+        fr.p(a, y1 + 1, 1, 'deepslate_tile_slab[type=top]'); fr.p(a, y1 + 2, 1, 'air'); fr.p(a, y1 + 2, 0, 'deepslate_tile_stairs[facing=north,half=bottom]'); fr.p(a, y1 + 2, -1, 'deepslate_tile_stairs[facing=south,half=bottom]'); fr.p(a, y1 + 1, -2, 'deepslate_tile_slab[type=top]')
+        fr.p(a, y1 + 3, 0, 'polished_blackstone_slab[type=bottom]'); fr.p(a, y1 + 3, -1, 'polished_blackstone_slab[type=bottom]')
+        if e: fr.p(a, y1 + 3, 0, 'polished_blackstone'); fr.p(a, y1 + 3, -1, 'polished_blackstone')
+    for s in (-1, 1): fr.p(s * (w + 2), y1, 1, 'lantern[hanging=true]')
+    return fr
+def plate(fr, w, y0, y1, z=0, back=True):
+    """sign plate between the beams of a torii"""
+    fr.f(-w, y0, z, w, y1, z, PANEL)
 # -------------------------------------------------------------------------------- town houses, stalls, gates, walls
 def house(x, y, z, r, w=5, d=9, floors=2, cloth='blue', roofm=TILE, kind=0, shop=True):
     """machiya: front at local z=0 looking to +z; half width w; body behind the front"""
     fr = Fr(x, y, z, r); fr.occ(-w - 1, w + 1, -d - 1, 2)
     fr.f(-w, 0, -d, w, 0, 0, 'polished_andesite'); fr.f(-w + 1, 0, -d + 1, w - 1, 0, -1, 'spruce_planks')
-    hgt = 5; wood = ('dark_oak_log[axis=y]', 'dark_oak_planks') if kind != 1 else ('spruce_log[axis=y]', 'spruce_planks')
+    hgt = 6 if shop else 5; wood = ('dark_oak_log[axis=y]', 'dark_oak_planks') if kind != 1 else ('spruce_log[axis=y]', 'spruce_planks')
     walls(fr, -w, w, -d, 0, 1, hgt, post=wood[0], beam=wood[1], step=max(2, w // 2 + 1) if w % 2 else 3, win='white_stained_glass_pane', winh=(2, 3), low=wood[1], winw=3 if w % 2 else 9)
     fr.f(-w + 1, 1, -d + 1, w - 1, hgt, -1, 'air')
     if shop:
-        fr.f(-w + 1, 1, 0, w - 1, hgt - 1, 0, 'air'); fr.f(-w + 1, hgt - 1, 0, w - 1, hgt - 1, 0, f'{cloth}_wool')
-        for x_ in range(-w + 1, w): 
-            if x_ % 3 == 0: fr.p(x_, hgt - 1, 0, 'white_wool')
+        fr.f(-w + 1, 1, 0, w - 1, 3, 0, 'air'); fr.f(-w + 1, 4, 0, w - 1, 5, 0, PANEL); fr.f(-w + 1, 4, -1, w - 1, 5, -1, wood[1])
         fr.f(-w + 1, 1, -3, w - 3, 1, -3, wood[1].replace('planks', 'slab') + '[type=top]')
         for x_ in range(-w + 1, w):
             fr.p(x_, 1, -d + 1, pick('barrel[facing=south]', 'barrel[facing=up]', 'chiseled_bookshelf[facing=south]' if False else 'bookshelf', 'barrel[facing=south]')); 
@@ -267,7 +301,7 @@ def gate(cx, cz, r, y=0):
         for zz in (-2, 2): fr.p(s * 6, 1, zz, 'polished_andesite'); fr.p(s * 6, 2, zz, 'andesite_wall'); fr.p(s * 6, 3, zz, 'ochre_froglight'); fr.p(s * 6, 4, zz, 'polished_blackstone_slab[type=bottom]')
         for zz in (-3, 3): fr.f(s * 5, 1, zz, s * 7, 1, zz, 'mangrove_fence')
     fr.f(-9, 7, -4, 9, 7, 4, RED); fr.f(-10, 8, -5, 10, 8, 5, 'dark_oak_planks'); rail(fr, -10, 10, -5, 5, 9)
-    fr.f(-3, 6, -3, 3, 6, -3, RED); fr.f(-3, 6, 3, 3, 6, 3, RED); fr.f(-2, 7, 5, 2, 8, 5, 'black_concrete'); fr.f(-1, 7, 5, 1, 8, 5, 'gold_block'); fr.f(-2, 7, -5, 2, 8, -5, 'black_concrete'); fr.f(-1, 7, -5, 1, 8, -5, 'gold_block')
+    fr.f(-3, 6, -3, 3, 6, -3, RED); fr.f(-3, 6, 3, 3, 6, 3, RED); fr.f(-4, 7, 5, 4, 8, 5, PANEL); fr.f(-4, 7, -5, 4, 8, -5, PANEL)
     walls(fr, -8, 8, -3, 3, 9, 5, post=RED, beam=RED, step=4, win='white_stained_glass_pane', winh=(1, 2))
     for q in range(-9, 10):
         for zz in (-4, 4): fr.pa(q, 13, zz, 'dark_oak_stairs[facing=%s,half=top]' % ('north' if zz > 0 else 'south'))
@@ -349,8 +383,10 @@ def hall(cx, cz, y, r=0):
     fr.roof(-18, 18, -14, 14, 9, TILE, 'irimoya', 'x', gable=6, pk='temple', lift=5, ridge='polished_deepslate', orn='gold_block', cap='deepslate_tile_wall', beam=RED)
     for x in (-9, 0, 9):
         for zz in (-5, 5): lan(*(lambda q: (q[0], fr.y + 9, q[1]))(fr.m(x, zz)), 2)
-    # seven crate plinths
-    for i, x in enumerate((-10, -6, -2, 2, 6, 10)): fr.p(x, 3, -5, 'polished_blackstone'); fr.p(x, 4, -5, 'chiseled_polished_blackstone' if False else 'polished_blackstone_slab[type=bottom]'); 
+    fr.f(-12, 6, -9, 12, 8, -9, PANEL)
+    for x in range(-12, 13, 4): fr.f(x, 6, -9, x, 8, -9, RED)
+    # crate plinths
+    for i, x in enumerate((-10, -6, -2, 2, 6, 10)): fr.p(x, 3, -5, 'polished_blackstone')
     fr.f(-1, 3, -8, 1, 3, -8, 'gold_block'); fr.f(-2, 3, -8, -2, 5, -8, RED); fr.f(2, 3, -8, 2, 5, -8, RED); fr.p(0, 4, -8, 'lantern[hanging=false]')
 def teahouse(cx, cz, y, r=0):
     """on stilts over the water, thatched"""

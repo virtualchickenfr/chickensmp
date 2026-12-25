@@ -1,0 +1,19 @@
+regions:
+  Fish:
+    world: Spawn1
+    x1: -173
+    y1: -54
+    z1: 382
+    x2: -135
+    y2: -30
+    z2: 418
+    luck: 1.0
+  Fish2:
+    world: Spawn2
+    x1: -90
+    y1: 50
+    z1: 28
+    x2: -20
+    y2: 95
+    z2: 88
+    luck: 1.0
