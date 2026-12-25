@@ -1,0 +1,58 @@
+run 51802706886 – sus compare
+
+[14:52:56] server state: running, ram 4.4 GB, disk 64.8 GB
+[14:52:58] > sus Z4QO
+    sus Z4QO
+    [15:52:57 INFO]: SUS » No flags recorded for Z4QO.
+[14:53:00] > sus kyngzx2
+    sus kyngzx2
+    [15:52:58 INFO]: SUS » kyngzx2 SUSPICIOUS offline
+    [15:52:58 INFO]: Score: 1718 / 40 (2214 flags, never expires)
+    [15:52:58 INFO]: Sus alerts: 4x, first flag 24.12.2026 16:19, last 25.12.2026 09:59
+    [15:52:58 INFO]: Top checks: Simulation (A) x1494, AntiKB (A) x325, GroundSpoof (A) x169, Post (A) x158, MultiActions (C) x19
+    [15:52:58 INFO]: Last flags:
+    [15:52:58 INFO]:  - Simulation (A) VL 3, 5h ago .420000
+    [15:52:58 INFO]:  - AntiKB (A) VL 1, 5h ago o: .420000
+    [15:52:58 INFO]:  - Simulation (A) VL 2, 5h ago .412891
+    [15:52:58 INFO]:  - Simulation (A) VL 1, 5h ago .412025
+    [15:52:58 INFO]:  - Simulation (A) VL 0, 5h ago .421397
+    [15:52:58 INFO]: [History] [Punish] [Delete]
+[14:53:01] > sus Medium10
+    sus Medium10
+    [15:53:00 INFO]: SUS » Medium10 SUSPICIOUS ● online
+    [15:53:00 INFO]: Score: 1555.5 / 40 (2265 flags, never expires)
+    [15:53:00 INFO]: Sus alerts: 26x, first flag 19.12.2026 18:24, last 25.12.2026 15:52
+    [15:53:00 INFO]: Top checks: Simulation (A) x1592, FastBreak (A) x210, Phase (A) x146, AirLiquidPlace (A) x108, GroundSpoof (A) x90
+    [15:53:00 INFO]: Last flags:
+    [15:53:00 INFO]:  - AirLiquidPlace (A) VL 83, 10s ago 
+    [15:53:00 INFO]:  - AirLiquidPlace (A) VL 82, 10s ago 
+    [15:53:00 INFO]:  - AirLiquidPlace (A) VL 81, 10s ago 
+    [15:53:00 INFO]:  - AirLiquidPlace (A) VL 80, 10s ago 
+    [15:53:00 INFO]:  - AirLiquidPlace (A) VL 79, 10s ago 
+    [15:53:00 INFO]: [TP] [Watch] [History] [Punish] [Delete]
+[14:53:03] > sus Leogaus123
+    sus Leogaus123
+    [15:53:02 INFO]: SUS » Leogaus123 SUSPICIOUS offline
+    [15:53:02 INFO]: Score: 489.5 / 40 (851 flags, never expires)
+    [15:53:02 INFO]: Sus alerts: 11x, first flag 20.12.2026 18:14, last 25.12.2026 14:50
+    [15:53:02 INFO]: Top checks: Simulation (A) x754, AirLiquidBreak (A) x30, AntiKB (A) x20, GroundSpoof (A) x15, BadPackets (J) x12
+    [15:53:02 INFO]: Last flags:
+    [15:53:02 INFO]:  - Simulation (A) VL 37, 1h ago .334367
+    [15:53:02 INFO]:  - Phase (A) VL 0, 1h ago 
+    [15:53:02 INFO]:  - AntiKB (A) VL 3, 1h ago o: .007437
+    [15:53:02 INFO]:  - Simulation (A) VL 36, 1h ago .002261
+    [15:53:02 INFO]:  - Simulation (A) VL 35, 1h ago .014588
+    [15:53:02 INFO]: [History] [Punish] [Delete]
+[14:53:05] > sus BanPending
+    sus BanPending
+    [15:53:03 INFO]: SUS » BanPending SUSPICIOUS offline
+    [15:53:03 INFO]: Score: 1039 / 40 (1830 flags, never expires)
+    [15:53:03 INFO]: Sus alerts: 15x, first flag 20.12.2026 15:38, last 25.12.2026 15:41
+    [15:53:03 INFO]: Top checks: Simulation (A) x1530, AirLiquidBreak (A) x118, NoSlow (A) x66, AntiKB (A) x25, GroundSpoof (A) x18
+    [15:53:03 INFO]: Last flags:
+    [15:53:03 INFO]:  - PositionBreak (A) VL 2, 11m ago action=START_DIGGING, face=SOUTH
+    [15:53:03 INFO]:  - AirLiquidBreak (A) VL 2, 11m ago block=air, type=START_DIGGING
+    [15:53:03 INFO]:  - Simulation (A) VL 13, 16m ago .004472
+    [15:53:03 INFO]:  - Simulation (A) VL 12, 16m ago .004914
+    [15:53:03 INFO]:  - Simulation (A) VL 11, 16m ago .005400
+    [15:53:03 INFO]: [History] [Punish] [Delete]
