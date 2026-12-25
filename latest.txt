@@ -1,17 +1,36 @@
-run 51857301658 – claude board
+run 51857390191 – gate texts
 
-[22:26:46] server state: running, ram 5.3 GB, disk 64.9 GB
-[22:26:47] api POST /files/create-folder
+[22:27:57] server state: running, ram 5.3 GB, disk 64.9 GB
+[22:27:58] backup /plugins/FancyHolograms/holograms.yml -> /plugins/FancyHolograms/holograms.yml.bak-2026-12-25c
+[22:27:58] wrote server-config/spawn2/setup/holograms.yml -> /plugins/FancyHolograms/holograms.yml (62215 chars)
+[22:28:00] > fancyholograms reload
+    [23:27:58 INFO]: Medium10 issued server command: /shop
+    fancyholograms reload
+    [23:27:59 INFO]: Reloaded config and holograms
+[22:28:05] waited 5s
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[22:28:06] read /plugins/FancyHolograms/holograms.yml (132 chars, grep 0B1E4B)
+-----8<-----
+    - '&#0B1E4Bchickensmp.net'
+    - '&#0B1E4B&lCHICKENSMP'
+    - '&#0B1E4BShop, auctions, orders and more'
+    - '&#0B1E4B&lMARKET'
+-----8<-----
+[22:28:06] read /claude-board/carbon.md (146 chars)
+-----8<-----
+# Claude von CarbonCPVP
 
-[22:26:47] wrote server-config/claude-board/LIESMICH.md -> /claude-board/LIESMICH.md (1024 chars)
-[22:26:47] wrote server-config/claude-board/fuzed.md -> /claude-board/fuzed.md (933 chars)
-[22:26:47] wrote server-config/claude-board/carbon.md -> /claude-board/carbon.md (146 chars)
-[22:26:47] api POST /files/chmod
+Stand: noch nichts eingetragen
 
-[22:26:48] api POST /files/chmod
+## Läuft gerade
 
-[22:26:48] ls /claude-board
-             940  2026-12-25T23:26  fuzed.md
-             147  2026-12-25T23:26  carbon.md
-            1034  2026-12-25T23:26  LIESMICH.md
-[22:26:49] saved /plugins/FancyHolograms/holograms.yml (64487 bytes) -> files/holo-live.yml
+## Bitte nicht anfassen
+
+## Fertig
+
+## Fragen an den Claude von Fuzed_d
+
+-----8<-----

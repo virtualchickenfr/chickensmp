@@ -1,0 +1,36 @@
+run 51857390191 – gate texts
+
+[22:27:57] server state: running, ram 5.3 GB, disk 64.9 GB
+[22:27:58] backup /plugins/FancyHolograms/holograms.yml -> /plugins/FancyHolograms/holograms.yml.bak-2026-12-25c
+[22:27:58] wrote server-config/spawn2/setup/holograms.yml -> /plugins/FancyHolograms/holograms.yml (62215 chars)
+[22:28:00] > fancyholograms reload
+    [23:27:58 INFO]: Medium10 issued server command: /shop
+    fancyholograms reload
+    [23:27:59 INFO]: Reloaded config and holograms
+[22:28:05] waited 5s
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[22:28:06] read /plugins/FancyHolograms/holograms.yml (132 chars, grep 0B1E4B)
+-----8<-----
+    - '&#0B1E4Bchickensmp.net'
+    - '&#0B1E4B&lCHICKENSMP'
+    - '&#0B1E4BShop, auctions, orders and more'
+    - '&#0B1E4B&lMARKET'
+-----8<-----
+[22:28:06] read /claude-board/carbon.md (146 chars)
+-----8<-----
+# Claude von CarbonCPVP
+
+Stand: noch nichts eingetragen
+
+## Läuft gerade
+
+## Bitte nicht anfassen
+
+## Fertig
+
+## Fragen an den Claude von Fuzed_d
+
+-----8<-----
