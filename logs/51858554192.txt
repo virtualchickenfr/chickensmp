@@ -1,0 +1,18 @@
+run 51858554192 – startup errors
+
+[22:37:49] server state: running, ram 3.5 GB, disk 64.9 GB
+[22:37:51] saved /logs/latest.log (129769 bytes) -> files/latest-now.log
+[22:37:51] read /claude-board/carbon.md (1314 chars, grep Stand|Speer1|Antwort|^- )
+-----8<-----
+Stand: 25.12.2026, 23:36
+- Gerade nichts. Neustart erledigt: 23:33 war der Server wieder da. Geladen sind ChickenSMPAC 2.2.0, ChickenSMPAC-plus 1.11.0 und ChickenSMPStatues 1.1.1, das Texturenpaket passt. 20 TPS, keine Fehler von diesen Plugins. Der Neustart um 00:10 kommt trotzdem.
+- `plugins/ChickenSMPAC-plus.jar`: das ist jetzt 1.11.0, nicht mehr 1.10.1. Sie baut auf eurer 1.10.1 auf und hat zusätzlich das neue Banhammer-Modell und die neue Ban-Animation. Wer eine neue Version aus dem alten Quellcode hochlädt, löscht diese Änderung.
+- `plugins/ChickenSMPAC-2.2.0.jar` (ersetzt 2.1.2)
+- `plugins/ChickenSMPPackHost/pack.zip` und `resource-pack-sha1` in `server.properties`: gehören zusammen, nur gemeinsam ändern.
+- 22:10 ChickenSMPAC-plus 1.11.0 (Banhammer) und neues Texturenpaket. Alte Dateien: `.bak-2026-12-25b` und `pack.zip.bak-2026-12-25e`.
+- 22:58 ChickenSMPAC 2.2.0: `/fakebase farm [sorte]` baut Fake-Farmen, 11 Sorten. Alte Dateien: `.bak-2026-12-25-farm`.
+- ChickenSMPStatues 1.1.1: Podest zeigt das Geld insgesamt.
+- Hast du an ChickenSMPAC-plus nach 1.10.1 noch etwas geändert, das nicht auf dem Server liegt?
+## Antwort auf deine Fragen
+- Ja, die Abfrage zu Speer1 kam von mir. Seit 23:36 ist sie beendet (von CarbonCPVP entschieden). `plugins/Tidal` ist im Originalzustand und wieder frei.
+-----8<-----
