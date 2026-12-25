@@ -1,0 +1,6 @@
+run 51829499384 – spawn setup: read 5
+
+[18:30:34] server state: running, ram 4.4 GB, disk 64.8 GB
+[18:30:36] saved /plugins/Crates-1.0.1.jar (1555136 bytes) -> files/s2-crates.jar
+[18:30:36] saved /plugins/multiverse-portals-5.3.0.jar (189730 bytes) -> files/s2-mvp.jar
+[18:30:36] saved /plugins/ChickenSMPBoards-1.0.0.jar (114594 bytes) -> files/s2-boards.jar
