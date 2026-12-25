@@ -1,0 +1,28 @@
+run 51810894730 – event scoreboard logo
+
+[15:59:09] server state: running, ram 5.5 GB, disk 64.8 GB
+[15:59:10] sha1 /plugins/SimpleScore/scoreboards.yml 5d5751551954caf6a0c7c50c882d3e5da7368e78 15680
+[15:59:11] sha1 /plugins/SimpleScore/config.yml 9ee71e6fb88f88bb4f4af1e12eb4e49995cd5716 2137
+[15:59:11] backup /plugins/SimpleScore/scoreboards.yml -> /plugins/SimpleScore/scoreboards.yml.bak-2026-12-25
+[15:59:12] backup /plugins/SimpleScore/config.yml -> /plugins/SimpleScore/config.yml.bak-2026-12-25
+[15:59:12] wrote server-config/SimpleScore/scoreboards.yml -> /plugins/SimpleScore/scoreboards.yml (14863 chars)
+[15:59:12] wrote server-config/SimpleScore/config.yml -> /plugins/SimpleScore/config.yml (2154 chars)
+[15:59:14] > simplescore reload
+    simplescore reload
+    [16:59:12 INFO]: [SimpleScore] Reloading plugin...
+    [16:59:12 INFO]: [SimpleScore] Plugin reloaded.
+[15:59:18] waited 4s
+[15:59:19] sha1 /plugins/SimpleScore/scoreboards.yml 59579dbc7d10b16705af80af39ee3e39ce268f3e 16199
+[15:59:21] > data get entity Fuzed_d Dimension
+    [16:59:19 INFO]: Globetroper42 issued server command: /msg Fuzed_d ist chocken online`?
+    data get entity Fuzed_d Dimension
+    [16:59:19 INFO]: Fuzed_d has the following entity data: "minecraft:chickensmp_event_my36b905"
+[15:59:22] > mv list
+    mv list
+    [16:59:21 INFO]: ====[ Multiverse World List ]====
+    [16:59:21 INFO]: Spawn1 - NORMAL
+    [16:59:21 INFO]: afk - NORMAL
+    [16:59:21 INFO]: event_lobby - NORMAL
+    [16:59:21 INFO]: world - NORMAL
+    [16:59:21 INFO]: world_nether - NETHER
+    [16:59:21 INFO]: world_the_end - THE_END
