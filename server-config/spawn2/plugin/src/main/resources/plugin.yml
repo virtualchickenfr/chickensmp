@@ -1,0 +1,11 @@
+name: SpawnBuild
+version: 1.0.0
+main: net.chickensmp.spawnbuild.SpawnBuild
+api-version: '1.21'
+load: STARTUP
+commands:
+  spawnbuild:
+    permission: chickensmp.spawnbuild
+permissions:
+  chickensmp.spawnbuild:
+    default: op
