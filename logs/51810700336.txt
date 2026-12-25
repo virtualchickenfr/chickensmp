@@ -1,0 +1,88 @@
+run 51810700336 – scoreboard worlds
+
+[15:57:34] server state: running, ram 5.2 GB, disk 64.8 GB
+[15:57:35] saved /plugins/SimpleScore/config.yml (2137 bytes) -> files/sb-config.yml
+[15:57:36] > mv list
+    mv list
+    [16:57:35 INFO]: ====[ Multiverse World List ]====
+    [16:57:35 INFO]: Spawn1 - NORMAL
+    [16:57:35 INFO]: afk - NORMAL
+    [16:57:35 INFO]: event_lobby - NORMAL
+    [16:57:35 INFO]: world - NORMAL
+    [16:57:35 INFO]: world_nether - NETHER
+    [16:57:35 INFO]: world_the_end - THE_END
+    [16:57:35 INFO]: 2acceike issued server command: /kick noa
+[15:57:38] > data get entity Fuzed_d Dimension
+    data get entity Fuzed_d Dimension
+    [16:57:37 INFO]: Fuzed_d has the following entity data: "minecraft:chickensmp_event_my36b905"
+    [16:57:37 INFO]: Gurkibroky17 issued server command: /event join
+    [16:57:37 INFO]: [ChickenSMPEvents] Saved Gurkibroky17 (29 stacks) before the event.
+    [16:57:37 INFO]: [ChickenSMPEvents] Gurkibroky17 joined the event (5)
+[15:57:40] > data get entity Medium10 Dimension
+    data get entity Medium10 Dimension
+    [16:57:38 INFO]: Medium10 has the following entity data: "minecraft:chickensmp_event_my36b905"
+    [16:57:40 INFO]: Globetroper42 issued server command: /stocks
+[15:57:41] log /logs/latest.log (7011 chars, grep /(hub|ffa|event|spawn|minigames?|duel)|Scoreboard|SimpleScore)
+-----8<-----
+ - AntiFlood (1.0.0), AttributeSwapFixer (1.0), Auction (1.0.22), AuraOwner (1.0.0), AxiomPaper (6.0.1+1.21.11), CheatGuard (1.2.2), ChickenQuests (1.0.0), ChickenSMPAC (2.1.2), ChickenSMPAC-plus (1.10.0), ChickenSMPAdmin (1.0.0), ChickenSMPAirdrop (1.0.0), ChickenSMPAntiLag (1.0.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPAutoFish (1.0.0), ChickenSMPBoards (1.25.2), ChickenSMPBorderFix (1.1.0), ChickenSMPBoss (1.0.4), ChickenSMPCPvP (1.0.1), ChickenSMPChat (1.0.0), ChickenSMPChickenRun (1.0.0), ChickenSMPCodes (1.0.0), ChickenSMPDaily (1.2.0), ChickenSMPDuels (1.0.0), ChickenSMPDungeons (1.10.0), ChickenSMPEnderchest (1.0.0), ChickenSMPEvents (1.16.0), ChickenSMPExtras (1.8.0), ChickenSMPFarms (1.1.0), ChickenSMPGifts (1.1.1), ChickenSMPGuiClean (1.2.0), ChickenSMPInput (1.0.0), ChickenSMPJoinAlert (1.0.0), ChickenSMPKeyAll (1.2.2), ChickenSMPKillEffects (5.0.0), ChickenSMPLagGuard (1.0.0), ChickenSMPLogo (1.0.1), ChickenSMPMiniGames (1.0.0), ChickenSMPMoneyBat (1.0.1), ChickenSMPNewYear (1.0.0), ChickenSMPNick (1.2.3), ChickenSMPNpcFX (1.4.0), ChickenSMPPackHost (1.3.0), ChickenSMPPayHistory (1.0.0), ChickenSMPReferral (1.0.0), ChickenSMPRestart (1.0.0), ChickenSMPShield (1.1.0), ChickenSMPSign (1.3.0), ChickenSMPSpawn (1.0.0), ChickenSMPStocks (4.0.0), ChickenSMPTotemPop (1.0.0), ChickenSMPTpAll (1.0.0), ChickenSMPWebAdmin (1.0.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.0.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.1), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LowestPrefix (1.1.0), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), RtpLock (1.0.1), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
+[15:19:32] [Server thread/INFO]: [SimpleScore] Loading server plugin SimpleScore v4.2.0
+[15:19:43] [Server thread/INFO]: [SimpleScore] Enabling SimpleScore v4.2.0
+[15:19:43] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: SimpleScore [4.2.0]
+[15:19:48] [Craft Scheduler Thread - 5 - SimpleScore/WARN]: [SimpleScore] New version (v4.4.1) available. Download at:
+[15:19:48] [Craft Scheduler Thread - 5 - SimpleScore/WARN]: [SimpleScore] https://modrinth.com/plugin/simplescore
+[15:20:12] [Server thread/INFO]: BanPending issued server command: /spawn
+[15:21:11] [Server thread/INFO]: ySnqwy issued server command: /spawn
+[15:43:18] [Server thread/INFO]: CarbonCPVP issued server command: /spawn
+[15:44:24] [Server thread/INFO]: CarbonCPVP issued server command: /announce /ffa fur crystal ffa
+[15:44:24] [Server thread/INFO]:   /ffa fur crystal ffa
+[15:44:24] [Server thread/INFO]: CarbonCPVP issued server command: /announce /ffa fur crystal ffa
+[15:44:24] [Server thread/INFO]:   /ffa fur crystal ffa
+[15:44:25] [Server thread/INFO]: CarbonCPVP issued server command: /announce /ffa fur crystal ffa
+[15:44:25] [Server thread/INFO]:   /ffa fur crystal ffa
+[15:45:58] [Server thread/INFO]: Globetroper42 issued server command: /spawn
+[15:47:12] [Server thread/INFO]: CarbonCPVP issued server command: /ffa
+[15:51:06] [Server thread/INFO]: Globetroper42 issued server command: /spawn
+[15:53:06] [Server thread/INFO]: CarbonCPVP issued server command: /spawn
+[15:53:40] [Server thread/INFO]: CHICKEN RUN » A GOLDEN CHICKEN spawns at spawn in 10s. Use /spawn.
+[15:53:44] [Server thread/INFO]: 2acceike issued server command: /spawn
+[15:53:45] [Server thread/INFO]: CHICKEN RUN » A GOLDEN CHICKEN spawns at spawn in 5s. Use /spawn.
+[15:53:46] [Server thread/INFO]: CHICKEN RUN » A GOLDEN CHICKEN spawns at spawn in 4s. Use /spawn.
+[15:53:47] [Server thread/INFO]: CHICKEN RUN » A GOLDEN CHICKEN spawns at spawn in 3s. Use /spawn.
+[15:53:48] [Server thread/INFO]: CHICKEN RUN » A GOLDEN CHICKEN spawns at spawn in 2s. Use /spawn.
+[15:53:49] [Server thread/INFO]: CHICKEN RUN » A GOLDEN CHICKEN spawns at spawn in 1s. Use /spawn.
+[15:54:58] [Server thread/INFO]: Medium10 issued server command: /spawn
+[16:03:39] [Server thread/INFO]: Fuzed_d issued server command: /spawn
+[16:08:59] [Server thread/INFO]: Fuzed_d issued server command: /spawn
+[16:17:21] [Server thread/INFO]: 2acceike issued server command: /spawn
+[16:19:43] [Server thread/INFO]: _EMK4_ issued server command: /spawn
+[16:19:50] [Server thread/INFO]: MINIGAMES » LOOT RUSH starts at /spawn in 60s! Run over the gifts! Gold ones count 3.
+[16:20:20] [Server thread/INFO]: MINIGAMES » LOOT RUSH starts at /spawn in 30s! Run over the gifts! Gold ones count 3.
+[16:20:40] [Server thread/INFO]: MINIGAMES » LOOT RUSH starts at /spawn in 10s! Run over the gifts! Gold ones count 3.
+[16:27:37] [Server thread/INFO]: _EMK4_ issued server command: /spawn
+[16:36:48] [Server thread/INFO]: Fuzed_d issued server command: /spawn
+[16:37:42] [Server thread/INFO]: Fuzed_d issued server command: /spawn
+[16:37:57] [Server thread/INFO]: CarbonCPVP issued server command: /spawn
+[16:45:10] [Server thread/INFO]: _EMK4_ issued server command: /spawn
+[16:45:15] [Server thread/INFO]: _EMK4_ issued server command: /spawn
+[16:45:18] [Server thread/INFO]: _EMK4_ issued server command: /spawn
+[16:45:20] [Server thread/INFO]: _EMK4_ issued server command: /spawn
+[16:45:23] [Server thread/INFO]: _EMK4_ issued server command: /spawn
+[16:45:27] [Server thread/INFO]: _EMK4_ issued server command: /spawn
+[16:45:31] [Server thread/INFO]: CarbonCPVP issued server command: /spawn
+[16:49:08] [Server thread/INFO]: Fuzed_d issued server command: /spawn
+[16:51:34] [Server thread/INFO]: ItzTotemHere issued server command: /spawn
+[16:51:46] [Server thread/INFO]: ItzTotemHere issued server command: /spawn
+[16:53:29] [Server thread/INFO]: ySnqwy issued server command: /spawn
+[16:53:34] [Server thread/INFO]: ySnqwy issued server command: /spawn
+[16:55:10] [Server thread/INFO]: Fuzed_d issued server command: /spawn
+[16:55:12] [Server thread/INFO]: dreaaaaammmaaa issued server command: /spawn
+[16:56:47] [Server thread/INFO]: Fuzed_d issued server command: /event
+[16:56:49] [Server thread/INFO]: Fuzed_d issued server command: /event host
+[16:56:51] [Server thread/INFO]:   Starts in 60s • /event join
+[16:56:55] [Server thread/INFO]: Medium10 issued server command: /event join
+[16:57:00] [Server thread/INFO]: 2acceike issued server command: /event join
+[16:57:10] [Server thread/INFO]: _EMK4_ issued server command: /event join
+[16:57:33] [Server thread/INFO]: Fuzed_d issued server command: /event announce
+[16:57:33] [Server thread/INFO]:   Starts in 18s • /event join
+[16:57:37] [Server thread/INFO]: Gurkibroky17 issued server command: /event join
+-----8<-----
