@@ -473,16 +473,16 @@ holograms:
     location:
       world: Spawn2
       x: 0.5
-      y: 74.76
+      y: 74.735
       z: -5.96
       yaw: 0.0
       pitch: 0.0
     visibility_distance: 96
     visibility: ALL
     persistent: true
-    scale_x: 1.5
-    scale_y: 1.5
-    scale_z: 1.5
+    scale_x: 1.7
+    scale_y: 1.7
+    scale_z: 1.7
     translation_x: 0.0
     translation_y: 0.0
     translation_z: 0.0
@@ -492,7 +492,7 @@ holograms:
     sky_brightness: 15
     billboard: fixed
     text:
-    - '&fchickensmp.net'
+    - '&#0B1E4Bchickensmp.net'
     text_shadow: false
     see_through: false
     text_alignment: center
@@ -503,7 +503,7 @@ holograms:
     location:
       world: Spawn2
       x: 0.5
-      y: 75.255
+      y: 75.28
       z: -5.96
       yaw: 0.0
       pitch: 0.0
@@ -522,7 +522,7 @@ holograms:
     sky_brightness: 15
     billboard: fixed
     text:
-    - '&#00A4FC&lCHICKENSMP'
+    - '&#0B1E4B&lCHICKENSMP'
     text_shadow: false
     see_through: false
     text_alignment: center
@@ -1837,16 +1837,16 @@ holograms:
     location:
       world: Spawn2
       x: 24.96
-      y: 72.422
+      y: 72.416
       z: 14.5
       yaw: 90.0
       pitch: 0.0
     visibility_distance: 96
     visibility: ALL
     persistent: true
-    scale_x: 1.2
-    scale_y: 1.2
-    scale_z: 1.2
+    scale_x: 1.25
+    scale_y: 1.25
+    scale_z: 1.25
     translation_x: 0.0
     translation_y: 0.0
     translation_z: 0.0
@@ -1856,7 +1856,7 @@ holograms:
     sky_brightness: 15
     billboard: fixed
     text:
-    - '&fShop, auctions, orders and more'
+    - '&#0B1E4BShop, auctions, orders and more'
     text_shadow: false
     see_through: false
     text_alignment: center
@@ -1867,7 +1867,7 @@ holograms:
     location:
       world: Spawn2
       x: 24.96
-      y: 72.843
+      y: 72.849
       z: 14.5
       yaw: 90.0
       pitch: 0.0
@@ -1886,7 +1886,7 @@ holograms:
     sky_brightness: 15
     billboard: fixed
     text:
-    - '&#00FC00&lMARKET'
+    - '&#0B1E4B&lMARKET'
     text_shadow: false
     see_through: false
     text_alignment: center
