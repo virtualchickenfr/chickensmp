@@ -437,7 +437,7 @@ function NewsList() {
 }
 
 // The three things that differ most between the ranks.
-const RANK_SHORT = { Hero: ['hHomes', 'hRtp', 'hKit'], Titan: ['eHomes', 'eCraft', 'eKit'], Mythic: ['tHomes', 'tGlow', 'tEc'], Immortal: ['xHomes', 'xUtil', 'xTags'] };
+const RANK_SHORT = { Plus: ['hHomes', 'hRtp', 'hKit'], Titan: ['eHomes', 'eCraft', 'eKit'], Mythic: ['tHomes', 'tGlow', 'tEc'], Immortal: ['xHomes', 'xUtil', 'xTags'] };
 function RanksShort({ go }) {
   const { t, desk } = useApp();
   return (

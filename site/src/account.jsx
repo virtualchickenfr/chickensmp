@@ -4,6 +4,8 @@ import { useCallback, useEffect, useRef, useState } from 'preact/hooks';
 import { DISCORD, EXTRAS, RANKS } from './data.js';
 import { make } from './i18n.js';
 import { href, Ico } from './ui.jsx';
+// LuckPerms group name -> rank name in the store (the groups kept their old names)
+const GROUP = { hero: 'plus', elite: 'titan', titan: 'mythic', supreme: 'mythic', prestige: 'immortal' };
 
 const API = '/api/app'; const LOGIN = '/api/login'; const KEY = 'csmp-token';
 const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* private mode */ } }, del: (k) => { try { localStorage.removeItem(k); } catch { /* private mode */ } } };
@@ -60,7 +62,7 @@ function Profile() {
   useEffect(() => { if (!tok) return; call(`${API}?action=me`, tok).then(async (r) => { if (r.status === 401) { store.del(KEY); setTok(null); } else if (r.ok) setMe(await r.json()); }).catch(() => {}); }, [tok]);
   if (!tok) return <Login title={t('profileTitle')} text={t('profileIntro')} onToken={setTok} />;
   if (!me) return <p class="wait">{t('stLoad')}</p>;
-  const s = me.stats || {}; const h = (s.playtime || 0) / 72000; const km = (s.walkCm || 0) / 1e5; const rank = [...RANKS, ...EXTRAS].find((r) => r.name.toLowerCase() === String(s.rank || '').toLowerCase());
+  const s = me.stats || {}; const h = (s.playtime || 0) / 72000; const km = (s.walkCm || 0) / 1e5; const own = String(s.rank || '').toLowerCase(); const rank = [...RANKS, ...EXTRAS].find((r) => r.name.toLowerCase() === (GROUP[own] || own));
   const f = (n) => nf.format(Math.round(n || 0));
   const rows = [['stPlaytime', `${h >= 10 ? f(h) : h.toFixed(1)} h`], ['stKills', f(s.playerKills)], ['stDeaths', f(s.deaths)], ['K/D', s.deaths ? (s.playerKills / s.deaths).toFixed(2) : String(s.playerKills || 0)], ['stMobKills', f(s.mobKills)], ['stDistance', `${f(km)} km`], ['stJumps', f(s.jumps)], ['stJoins', f(s.joins)], ...(s.balance != null ? [['stBalance', `$${new Intl.NumberFormat('en-US').format(Math.round(s.balance))}`]] : [])];
   const badges = [['first', s.joins || 0, 1], ['regular', h, 10], ['veteran', h, 50], ['legend', h, 200], ['fighter', s.playerKills || 0, 10], ['hunter', s.mobKills || 0, 500], ['walker', km, 100], ['jumper', s.jumps || 0, 10000], ['survivor', s.deaths === 0 ? h : 0, 5]];

@@ -152,10 +152,10 @@ const EN = {
   teamTitle: 'Team', website: 'Website', disclaimer: 'Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.',
   pHero: 'A great start to support ChickenSMP.', pElite: 'More perks and a stronger look.', pTitan: 'Serious perks for serious players.', pPrestige: 'The best rank on ChickenSMP. Everything included.',
   pBoost: 'Boost our Discord and get all Titan perks for as long as you boost.', pMedia: 'For creators with 500+ YouTube subscribers, 1,000+ TikTok or 100+ Twitch followers.', pKey: 'One key for the matching crate at spawn.',
-  hPrefix: 'HERO ✦ prefix', hHomes: '4 homes', hRtp: 'No RTP cooldown', hShards: 'Shards everywhere', hKit: 'Hero kit every 24h', hSign: '2 /sign per day', hFx: 'All common kill effects', hEv: 'Host 1 event per month',
-  eAll: 'All Hero perks', ePrefix: 'TITAN ❖ prefix', eHomes: '6 homes', eCraft: '/craft /anvil /smithing & more', eTags: '3 chat tags', eKit: 'Titan kit every 24h', eSign: '4 /sign per day', eFx: 'All uncommon kill effects', eEv: 'Host 2 events per month',
-  tAll: 'All Hero & Titan perks', tPrefix: 'MYTHIC ✺ prefix', tHomes: '8 homes', tGlow: '/glow', tEc: 'Ender chest anywhere', tTags: '4 more chat tags', tKit: 'Mythic kit every 24h', tSign: '6 /sign per day', tFx: 'All rare kill effects', tEv: 'Host 3 events per month',
-  xAll: 'All Hero, Titan & Mythic perks', xPrefix: 'IMMORTAL ♛ prefix', xHomes: '12 homes', xTags: 'Every chat tag', xUtil: 'Every utility command', xSign: 'Unlimited /sign', xFx: 'All epic & legendary kill effects', xEv: 'Host 5 events per month',
+  hPrefix: 'PLUS ✦ prefix', hHomes: '4 homes', hRtp: 'No RTP cooldown', hShards: 'Shards everywhere', hKit: 'Plus kit every 24h', hSign: '2 /sign per day', hFx: 'All common kill effects', hEv: 'Host 1 event per month',
+  eAll: 'All Plus perks', ePrefix: 'TITAN ❖ prefix', eHomes: '6 homes', eCraft: '/craft /anvil /smithing & more', eTags: '3 chat tags', eKit: 'Titan kit every 24h', eSign: '4 /sign per day', eFx: 'All uncommon kill effects', eEv: 'Host 2 events per month',
+  tAll: 'All Plus & Titan perks', tPrefix: 'MYTHIC ✺ prefix', tHomes: '8 homes', tGlow: '/glow', tEc: 'Ender chest anywhere', tTags: '4 more chat tags', tKit: 'Mythic kit every 24h', tSign: '6 /sign per day', tFx: 'All rare kill effects', tEv: 'Host 3 events per month',
+  xAll: 'All Plus, Titan & Mythic perks', xPrefix: 'IMMORTAL ♛ prefix', xHomes: '12 homes', xTags: 'Every chat tag', xUtil: 'Every utility command', xSign: 'Unlimited /sign', xFx: 'All epic & legendary kill effects', xEv: 'Host 5 events per month',
   kAllElite: 'All Titan perks', kAllPrestige: 'All Immortal perks',
   kPrefix: '[+] prefix', kTab: 'Tab priority', kHomes5: '5 homes', kRtp: 'No RTP cooldown', kShards: 'Shards everywhere',
   kAllPlus: 'All Plus perks', kCorePrefix: 'Core prefix', kHomes7: '7 homes', kTags3: '3 random tags', kCraft: '/craft /anvil /smithing & more',
@@ -275,10 +275,10 @@ const DE = {
   teamTitle: 'Team', website: 'Website', disclaimer: 'Kein offizielles Minecraft-Produkt. Nicht von Mojang oder Microsoft genehmigt oder mit ihnen verbunden.',
   pHero: 'Ein guter Einstieg, um ChickenSMP zu unterstützen.', pElite: 'Mehr Vorteile und ein stärkerer Look.', pTitan: 'Starke Vorteile für echte Spieler.', pPrestige: 'Der beste Rang auf ChickenSMP. Alles inklusive.',
   pBoost: 'Booste unseren Discord und hol dir alle Titan-Vorteile, solange du boostest.', pMedia: 'Für Creator ab 500 YouTube-Abos, 1.000 TikTok- oder 100 Twitch-Followern.', pKey: 'Ein Key für die passende Crate am Spawn.',
-  hPrefix: 'HERO ✦ Prefix', hHomes: '4 Homes', hRtp: 'Kein RTP-Cooldown', hShards: 'Shards überall', hKit: 'Hero-Kit alle 24h', hSign: '2× /sign pro Tag', hFx: 'Alle Common Kill Effects', hEv: '1 Event pro Monat hosten',
-  eAll: 'Alle Hero-Vorteile', ePrefix: 'TITAN ❖ Prefix', eHomes: '6 Homes', eCraft: '/craft /anvil /smithing & mehr', eTags: '3 Chat-Tags', eKit: 'Titan-Kit alle 24h', eSign: '4× /sign pro Tag', eFx: 'Alle Uncommon Kill Effects', eEv: '2 Events pro Monat hosten',
-  tAll: 'Alle Hero- & Titan-Vorteile', tPrefix: 'MYTHIC ✺ Prefix', tHomes: '8 Homes', tGlow: '/glow', tEc: 'Endertruhe überall', tTags: '4 weitere Chat-Tags', tKit: 'Mythic-Kit alle 24h', tSign: '6× /sign pro Tag', tFx: 'Alle Rare Kill Effects', tEv: '3 Events pro Monat hosten',
-  xAll: 'Alle Hero-, Titan- & Mythic-Vorteile', xPrefix: 'IMMORTAL ♛ Prefix', xHomes: '12 Homes', xTags: 'Alle Chat-Tags', xUtil: 'Alle Utility-Befehle', xSign: 'Unbegrenzt /sign', xFx: 'Alle Epic & Legendary Kill Effects', xEv: '5 Events pro Monat hosten',
+  hPrefix: 'PLUS ✦ Prefix', hHomes: '4 Homes', hRtp: 'Kein RTP-Cooldown', hShards: 'Shards überall', hKit: 'Plus-Kit alle 24h', hSign: '2× /sign pro Tag', hFx: 'Alle Common Kill Effects', hEv: '1 Event pro Monat hosten',
+  eAll: 'Alle Plus-Vorteile', ePrefix: 'TITAN ❖ Prefix', eHomes: '6 Homes', eCraft: '/craft /anvil /smithing & mehr', eTags: '3 Chat-Tags', eKit: 'Titan-Kit alle 24h', eSign: '4× /sign pro Tag', eFx: 'Alle Uncommon Kill Effects', eEv: '2 Events pro Monat hosten',
+  tAll: 'Alle Plus- & Titan-Vorteile', tPrefix: 'MYTHIC ✺ Prefix', tHomes: '8 Homes', tGlow: '/glow', tEc: 'Endertruhe überall', tTags: '4 weitere Chat-Tags', tKit: 'Mythic-Kit alle 24h', tSign: '6× /sign pro Tag', tFx: 'Alle Rare Kill Effects', tEv: '3 Events pro Monat hosten',
+  xAll: 'Alle Plus-, Titan- & Mythic-Vorteile', xPrefix: 'IMMORTAL ♛ Prefix', xHomes: '12 Homes', xTags: 'Alle Chat-Tags', xUtil: 'Alle Utility-Befehle', xSign: 'Unbegrenzt /sign', xFx: 'Alle Epic & Legendary Kill Effects', xEv: '5 Events pro Monat hosten',
   kAllElite: 'Alle Titan-Vorteile', kAllPrestige: 'Alle Immortal-Vorteile',
   kPrefix: '[+] Prefix', kTab: 'Tab-Priorität', kHomes5: '5 Homes', kRtp: 'Kein RTP-Cooldown', kShards: 'Shards überall',
   kAllPlus: 'Alle Plus-Vorteile', kCorePrefix: 'Core-Prefix', kHomes7: '7 Homes', kTags3: '3 zufällige Tags', kCraft: '/craft /anvil /smithing & mehr',
@@ -299,17 +299,17 @@ const DE = {
 export const STRINGS = { en: EN, de: DE };
 
 export const RANKS = [
-  { name: 'Hero', tag: '[HERO]', color: '#3db8ff', price: '€1.99', per: 'once', desc: 'pHero', perks: ['hPrefix', 'hHomes', 'hRtp', 'hShards', 'hKit', 'hSign', 'hFx', 'hEv'], art: 'crown' },
+  { name: 'Plus', tag: '[PLUS]', color: '#3db8ff', price: '€1.99', per: 'once', desc: 'pHero', perks: ['hPrefix', 'hHomes', 'hRtp', 'hShards', 'hKit', 'hSign', 'hFx', 'hEv'], art: 'crown' },
   { name: 'Titan', tag: '[TITAN]', color: '#43e06b', price: '€3.99', per: 'once', desc: 'pElite', perks: ['eAll', 'ePrefix', 'eHomes', 'eCraft', 'eTags', 'eKit', 'eSign', 'eFx', 'eEv'], art: 'crown' },
   { name: 'Mythic', tag: '[MYTHIC]', color: '#c27bff', price: '€5.99', per: 'once', desc: 'pTitan', popular: true, perks: ['tAll', 'tPrefix', 'tHomes', 'tGlow', 'tEc', 'tTags', 'tKit', 'tSign', 'tFx', 'tEv'], art: 'crown' },
   { name: 'Immortal', tag: '[IMMORTAL]', color: '#ff9440', price: '€9.99', per: 'once', desc: 'pPrestige', perks: ['xAll', 'xPrefix', 'xHomes', 'xTags', 'xUtil', 'xSign', 'xFx', 'xEv'], art: 'crown' },
 ];
 
-// Comparison table in the store: label key, then Hero, Titan, Mythic, Immortal (true = included, false = not, 'key' = text).
+// Comparison table in the store: label key, then Plus, Titan, Mythic, Immortal (true = included, false = not, 'key' = text).
 export const COMPARE = [
-  ['cPrefix', 'HERO ✦', 'TITAN ❖', 'MYTHIC ✺', 'IMMORTAL ♛'],
+  ['cPrefix', 'PLUS ✦', 'TITAN ❖', 'MYTHIC ✺', 'IMMORTAL ♛'],
   ['cHomes', '4', '6', '8', '12'],
-  ['cKit', 'Hero', 'Titan', 'Mythic', 'Immortal'],
+  ['cKit', 'Plus', 'Titan', 'Mythic', 'Immortal'],
   ['cFx', 'cFxC', 'cFxU', 'cFxR', 'cFxA'],
   ['cTags', false, '3', '7', 'cAll'],
   ['cSign', '2', '4', '6', 'cUnlimited'],
@@ -332,7 +332,7 @@ export const SHARDS = [[500, '€0.49'], [1000, '€0.69'], [2500, '€1.49'], [
 
 // Bundles: rank (name) + keys [name, amount: 1 = single price, 5 = pack price] + shards. The website works out what you save.
 export const BUNDLES = [
-  { name: 'Hero Bundle', color: '#3db8ff', price: '€2.79', rank: 'Hero', keys: [['Basic Key', 5]], shards: 500 },
+  { name: 'Plus Bundle', color: '#3db8ff', price: '€2.79', rank: 'Plus', keys: [['Basic Key', 5]], shards: 500 },
   { name: 'Titan Bundle', color: '#43e06b', price: '€5.29', rank: 'Titan', keys: [['Plus Key', 5]], shards: 1000 },
   { name: 'Mythic Bundle', color: '#c27bff', price: '€8.29', rank: 'Mythic', keys: [['Core Key', 5]], shards: 2500 },
   { name: 'Immortal Bundle', color: '#ff9440', price: '€13.99', rank: 'Immortal', keys: [['Supreme Key', 5]], shards: 5000 },
