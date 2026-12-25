@@ -1,178 +1,108 @@
-run 51833341266 – Spawn2: final world, arena plugin, crates
+run 51834107595 – Spawn2: last check
 
-[19:02:25] server state: running, ram 4.6 GB, disk 64.8 GB
-[19:02:27] > mv who Spawn2
-    [20:02:25 INFO]: Klopps_der_Mops issued server command: /shop
-    mv who Spawn2
-    [20:02:25 INFO]: ====[ Multiverse World Players List ]====
-    [20:02:25 INFO]: Spawn2: empty
-[19:02:29] > mv unload Spawn2
-    mv unload Spawn2
-    [20:02:27 INFO]: Unloading world 'Spawn2'...
-    [20:02:27 INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Unloading holograms for world Spawn2
-    [20:02:27 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'Spawn2'
-    [20:02:27 INFO]: [ChunkHolderManager] Halted chunk system for world 'Spawn2'
-    [20:02:27 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'Spawn2'
-    [20:02:27 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'Spawn2' in 0.08s
-    [20:02:27 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'Spawn2'
-    [20:02:27 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'Spawn2'
-    [20:02:27 INFO]: World 'Spawn2' unloaded!
-    [20:02:29 INFO]: Medium10 issued server command: /home 2
-[19:02:33] waited 4s
-[19:02:38] /Spawn2/region/r.-1.-1.mca: 2449408 bytes, arrived unchanged
-[19:02:38] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.-1.-1.mca -> /Spawn2/region/r.-1.-1.mca
-[19:02:41] /Spawn2/region/r.-1.0.mca: 2498560 bytes, arrived unchanged
-[19:02:41] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.-1.0.mca -> /Spawn2/region/r.-1.0.mca
-[19:02:43] /Spawn2/region/r.0.-1.mca: 2498560 bytes, arrived unchanged
-[19:02:43] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.0.-1.mca -> /Spawn2/region/r.0.-1.mca
-[19:02:45] /Spawn2/region/r.0.0.mca: 2629632 bytes, arrived unchanged
-[19:02:45] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.0.0.mca -> /Spawn2/region/r.0.0.mca
-[19:02:46] /Spawn2/poi/r.-1.-1.mca: 20480 bytes, arrived unchanged
-[19:02:46] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.-1.-1.mca -> /Spawn2/poi/r.-1.-1.mca
-[19:02:48] /Spawn2/poi/r.-1.0.mca: 12288 bytes, arrived unchanged
-[19:02:48] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.-1.0.mca -> /Spawn2/poi/r.-1.0.mca
-[19:02:49] /Spawn2/poi/r.0.-1.mca: 32768 bytes, arrived unchanged
-[19:02:49] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.0.-1.mca -> /Spawn2/poi/r.0.-1.mca
-[19:02:50] /Spawn2/poi/r.0.0.mca: 45056 bytes, arrived unchanged
-[19:02:50] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.0.0.mca -> /Spawn2/poi/r.0.0.mca
-[19:02:50] api POST /files/chmod
-
-[19:02:51] api POST /files/chmod
-
-[19:02:53] > mv load Spawn2
-    mv load Spawn2
-    [20:02:51 INFO]: Loading world 'Spawn2'...
-    [20:02:51 INFO]: Loading 0 persistent chunks for world 'minecraft:spawn2'...
-    [20:02:51 INFO]: Prepared spawn area in 1 ms
-    [20:02:51 INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world Spawn2
-    [20:02:51 INFO]: World 'Spawn2' loaded!
-    [20:02:51 INFO]: [CheatGuard] FAKE_Lukas14 failed BlockReach x7.6 (reached 5.19 blocks far, allowed are 4.50)
-[19:02:57] waited 4s
-    [20:02:53 INFO]: Medium10 issued server command: /fly
-[19:02:58] sha1 /plugins/FancyHolograms/holograms.yml 3440c7fef763f7f4f837bd26ae84d3014edb419c 64490
-[19:02:58] wrote server-config/spawn2/setup/holograms.yml -> /plugins/FancyHolograms/holograms.yml (62200 chars)
-[19:03:00] > fancyholograms reload
-    fancyholograms reload
-    [20:02:59 INFO]: Reloaded config and holograms
-    [20:03:00 INFO]: FAKE_Lukas14 issued server command: /shop
-[19:03:02] waited 2s
-[19:03:04] > npc move_to fish2 -20.5 65 55.5 Spawn2
-    npc move_to fish2 -20.5 65 55.5 Spawn2
-    [20:03:02 INFO]: [FancyNpcs] NPC fish2 has been moved to -20.5, 65, 55.5 in Spawn2.
-[19:03:06] > fancynpcs save
-    fancynpcs save
-    [20:03:04 INFO]: [FancyNpcs] NPCs have been saved.
-[19:03:07] > execute in minecraft:spawn2 run forceload add 32 32 80 80
-    execute in minecraft:spawn2 run forceload add 32 32 80 80
-    [20:03:06 INFO]: Marked 16 chunks in minecraft:spawn2 from [2, 2] to [5, 5] to be force loaded
-[19:03:10] waited 3s
-    [20:03:07 INFO]: [ChickenSMPAuth] Premium account verified: KinqV1 (7f230cac-f630-4684-9f08-072d4750abc5)
-    [20:03:07 INFO]: UUID of player KinqV1 is 7f230cac-f630-4684-9f08-072d4750abc5
-    [20:03:09 INFO]: [CheatGuard] FAKE_Lukas14 failed BlockReach x9 (reached 5.84 blocks far, allowed are 4.50)
-    [20:03:10 INFO]: [+] KinqV1
-    [20:03:10 INFO]: KinqV1[/x.x.x.x:65039] logged in with entity id 347439 at ([Spawn1]-159.90562541841103, -52.0, 424.9261177327083)
-    [20:03:10 INFO]: [voicechat] Received secret request of KinqV1 (20)
-    [20:03:10 INFO]: [voicechat] Sent secret to KinqV1
-    [20:03:10 INFO]: [voicechat] Successfully authenticated player 7f230cac-f630-4684-9f08-072d4750abc5
-[19:03:12] > execute in minecraft:spawn2 if block 58 68 50 minecraft:lime_shulker_box
-    execute in minecraft:spawn2 if block 58 68 50 minecraft:lime_shulker_box
-    [20:03:11 INFO]: Test passed
-    [20:03:11 INFO]: [voicechat] Successfully validated connection of player 7f230cac-f630-4684-9f08-072d4750abc5
-    [20:03:11 INFO]: [voicechat] Player KinqV1 (7f230cac-f630-4684-9f08-072d4750abc5) successfully connected to voice chat
-[19:03:14] > execute in minecraft:spawn2 if block 60 72 50 minecraft:light
-    execute in minecraft:spawn2 if block 60 72 50 minecraft:light
-    [20:03:13 INFO]: Test passed
-[19:03:16] > execute in minecraft:spawn2 run forceload remove all
-    [20:03:14 INFO]: Gurkibroky17 issued server command: /shop
-    execute in minecraft:spawn2 run forceload remove all
-    [20:03:14 INFO]: Unmarked all force loaded chunks in minecraft:spawn2
-    [20:03:14 INFO]: PLUS ✦ KinqV1: W
-[19:03:16] renamed /plugins/ChickenSMPAC-plus.jar -> ChickenSMPAC-plus.jar.bak-2026-12-25
-[19:03:20] /plugins/ChickenSMPAC-plus.jar: 141335 bytes, arrived unchanged
-[19:03:20] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/plugin-dist/ChickenSMPAC-plus.jar -> /plugins/ChickenSMPAC-plus.jar
-[19:03:20] sha1 /plugins/ChickenSMPAC-plus.jar 1e9f1fe43ad19c7f058557fdec1a0544d9b6d129 141335
-[19:03:21] /plugins/PlaceholderAPI/expansions/ChickenSpawn2SetupExpansion.jar: 5557 bytes, arrived unchanged
-[19:03:21] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/plugin-dist/ChickenSpawn2SetupExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenSpawn2SetupExpansion.jar
-[19:03:23] > papi reload
-    papi reload
-    [20:03:22 INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
-    [20:03:22 INFO]: [PlaceholderAPI] Fetching available expansion information...
-    [20:03:22 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenfishsell [1.0.0]
-    [20:03:22 INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
-    [20:03:22 WARN]: [PlaceholderAPI] Failed to load external expansion chickenpeak. Identifier is already in use.
-    [20:03:22 WARN]: [PlaceholderAPI] Cannot load expansion chickenpeak due to an unknown issue.
-    [20:03:22 WARN]: [PlaceholderAPI] Failed to load external expansion chickenstats. Identifier is already in use.
-    [20:03:22 WARN]: [PlaceholderAPI] Cannot load expansion chickenstats due to an unknown issue.
-    [20:03:22 INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
-    [20:03:22 INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
-    [20:03:22 INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
-    [20:03:22 INFO]: [PlaceholderAPI] Successfully registered external expansion: spawn2setup [1.0.0]
-    [20:03:22 INFO]: 6 placeholder hook(s) registered!
-    [20:03:22 INFO]: [CheatGuard] FAKE_Lukas14 failed BlockReach x9.6 (reached 4.72 blocks far, allowed are 4.50)
-    [20:03:23 INFO]: SUS » FAKE_Lukas14 looks suspicious: 822 points (Simulation (A) x146, Timer (A) x53, Reach (A) x33) [Info] [TP] [Watch]
-[19:03:29] waited 6s
-    [20:03:25 INFO]: KinqV1 lost connection: Disconnected
-    [20:03:25 INFO]: [voicechat] Disconnecting client KinqV1
-    [20:03:25 INFO]: [-] KinqV1
-[19:03:31] > papi parse --null %spawn2setup_crates%
-    papi parse --null %spawn2setup_crates%
-    [20:03:30 INFO]: 6 added; Spawn1=6 Spawn2=6
-[19:03:33] waited 2s
-[19:03:35] > spark tps
-    spark tps
-    [20:03:33 INFO]: [⚡] TPS from last 5s, 10s, 1m, 5m, 15m:
-    [20:03:33 INFO]: [⚡]  20.0, *20.0, *20.0, *20.0, 19.99
-    [20:03:33 INFO]: [⚡] 
-    [20:03:33 INFO]: [⚡] Tick durations (min/med/95%ile/max ms) from last 10s, 1m:
-    [20:03:33 INFO]: [⚡]  7.0/9.3/16.1/243.8;  5.6/9.4/15.7/243.8
-    [20:03:33 INFO]: [⚡] 
-    [20:03:33 INFO]: [⚡] CPU usage from last 10s, 1m, 15m:
-    [20:03:33 INFO]: [⚡]  7%, 8%, 7%  (system)
-    [20:03:33 INFO]: [⚡]  7%, 8%, 7%  (process)
-[19:03:38] waited 3s
-[19:03:38] ls /Spawn2/entities
-           16384  2026-12-25T20:03  r.0.0.mca
-[19:03:40] > npc list
-    npc list
-    [20:03:39 INFO]: ------------------  List Query Result  ------------------
-    
-    [20:03:39 INFO]:  1. ah (-161.52, -52.00, 437.49 in Spawn1)
-    [20:03:39 INFO]:  2. ah2 (33.50, 65.00, 23.50 in Spawn2)
-    [20:03:39 INFO]:  3. daily (-175.08, -52.00, 413.51 in Spawn1)
-    [20:03:39 INFO]:  4. daily2 (48.50, 65.00, 23.50 in Spawn2)
-    [20:03:39 INFO]:  5. discord (-175.53, -48.00, 440.50 in Spawn1)
-    [20:03:39 INFO]:  6. discord2 (13.50, 65.00, 31.50 in Spawn2)
-    [20:03:39 INFO]:  7. duel2 (11.50, 65.00, 71.50 in Spawn2)
-    [20:03:39 INFO]:  8. eventhost (-14.50, -43.00, 92.50 in event_lobby)
-    [20:03:39 INFO]:  9. fish2 (-20.50, 65.00, 55.50 in Spawn2)
-    [20:03:39 INFO]:  10. help (-196.50, -50.94, 431.50 in Spawn1)
-    [20:03:39 INFO]:  11. help2 (21.50, 65.00, 31.50 in Spawn2)
-    [20:03:39 INFO]:  12. killeffects (-209.82, -50.94, 428.25 in Spawn1)
-    [20:03:39 INFO]:  13. killeffects2 (78.50, 65.00, 5.50 in Spawn2)
-    [20:03:39 INFO]:  14. media (-168.50, -51.00, 406.50 in Spawn1)
-    [20:03:39 INFO]:  15. media2 (9.50, 65.00, 31.50 in Spawn2)
-    [20:03:39 INFO]:  16. orders (-159.41, -52.00, 438.51 in Spawn1)
-    [20:03:39 INFO]:  17. orders2 (48.50, 65.00, 5.50 in Spawn2)
-    [20:03:39 INFO]:  18. quests (-194.01, -51.00, 437.00 in Spawn1)
-    [20:03:39 INFO]:  19. quests2 (63.50, 65.00, 5.50 in Spawn2)
-    [20:03:39 INFO]:  20. rank_core (-186.65, -52.00, 408.14 in Spawn1)
-    [20:03:39 INFO]:  21. rank_plus (-188.10, -52.00, 407.04 in Spawn1)
-    [20:03:39 INFO]:  22. rank_prestige (-183.45, -52.00, 410.85 in Spawn1)
-    [20:03:39 INFO]:  23. rank_supreme (-185.05, -52.00, 409.72 in Spawn1)
-    [20:03:39 INFO]:  24. rank_your (-189.70, -52.00, 405.95 in Spawn1)
-    [20:03:39 INFO]:  25. rankcore2 (-12.50, 65.00, 31.50 in Spawn2)
-    [20:03:39 INFO]:  26. rankplus2 (-8.50, 65.00, 31.50 in Spawn2)
-    [20:03:39 INFO]:  27. rankprestige2 (-20.50, 65.00, 31.50 in Spawn2)
-    [20:03:39 INFO]:  28. ranksupreme2 (-16.50, 65.00, 31.50 in Spawn2)
-    [20:03:39 INFO]:  29. rtp (-175.63, -51.20, 434.25 in Spawn1)
-    [20:03:39 INFO]:  30. rtp2 (0.50, 68.30, 62.50 in Spawn2)
-    [20:03:39 INFO]:  31. settings (-203.33, -52.00, 416.67 in Spawn1)
-    [20:03:39 INFO]:  32. settings2 (17.50, 65.00, 31.50 in Spawn2)
-    [20:03:39 INFO]:  33. shop (-183.33, -52.00, 417.00 in Spawn1)
-    [20:03:39 INFO]:  34. shop2 (33.50, 65.00, 5.50 in Spawn2)
-    [20:03:39 INFO]:  35. stocks2 (78.50, 65.00, 23.50 in Spawn2)
-    [20:03:39 INFO]:  36. store (-156.59, -52.00, 439.70 in Spawn1)
-    [20:03:39 INFO]:  37. store2 (63.50, 65.00, 23.50 in Spawn2)
-    [20:03:39 INFO]: 
-    ----------  Showing · 37 out of total · 37 entries  ----------
-[19:03:42] waited 2s
+[19:08:43] server state: running, ram 4.6 GB, disk 64.8 GB
+[19:08:45] > papi parse --null %economy_lb_balance_1_name%
+    papi parse --null %economy_lb_balance_1_name%
+    [20:08:44 ERROR]: Command exception: /papi parse --null %economy_lb_balance_1_name%
+    org.bukkit.command.CommandException: Unhandled exception executing command 'papi' in plugin PlaceholderAPI v2.12.3
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:47) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	at io.papermc.paper.command.brigadier.bukkit.BukkitCommandNode$BukkitBrigCommand.run(BukkitCommandNode.java:83) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73) ~[brigadier-1.3.10.jar:?]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:104) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.executeCommandInContext(Commands.java:469) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:374) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:362) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:353) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.handleConsoleInputs(DedicatedServer.java:594) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:550) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1833) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1611) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+    Caused by: java.lang.NullPointerException: Cannot invoke "org.bukkit.OfflinePlayer.getUniqueId()" because "<parameter1>" is null
+    	at EconomyCore-1.0.9.jar//l11l1Il11lIIlIIllIIllIlI11lIlIIlII1I1II1lI1I1I1ll1l1lI11111Il1l1l11lll.onRequest(Unknown Source) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.replacer.CharsReplacer.apply(CharsReplacer.java:127) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.PlaceholderAPI.setPlaceholders(PlaceholderAPI.java:68) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluateParseSingular(CommandParse.java:119) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluate(CommandParse.java:58) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.PlaceholderCommandRouter.onCommand(PlaceholderCommandRouter.java:117) ~[?:?]
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	... 20 more
+    [20:08:44 INFO]: An unexpected error occurred trying to execute that command
+    [20:08:45 INFO]: MEDIA ▶ Gurkibroky17: Kaufe Spawner
+[19:08:47] > papi parse --null %economy_lb_shards_1_name%
+    papi parse --null %economy_lb_shards_1_name%
+    [20:08:45 ERROR]: Command exception: /papi parse --null %economy_lb_shards_1_name%
+    org.bukkit.command.CommandException: Unhandled exception executing command 'papi' in plugin PlaceholderAPI v2.12.3
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:47) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	at io.papermc.paper.command.brigadier.bukkit.BukkitCommandNode$BukkitBrigCommand.run(BukkitCommandNode.java:83) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73) ~[brigadier-1.3.10.jar:?]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:104) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.executeCommandInContext(Commands.java:469) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:374) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:362) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:353) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.handleConsoleInputs(DedicatedServer.java:594) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:550) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1833) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1611) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+    Caused by: java.lang.NullPointerException: Cannot invoke "org.bukkit.OfflinePlayer.getUniqueId()" because "<parameter1>" is null
+    	at EconomyCore-1.0.9.jar//l11l1Il11lIIlIIllIIllIlI11lIlIIlII1I1II1lI1I1I1ll1l1lI11111Il1l1l11lll.onRequest(Unknown Source) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.replacer.CharsReplacer.apply(CharsReplacer.java:127) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.PlaceholderAPI.setPlaceholders(PlaceholderAPI.java:68) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluateParseSingular(CommandParse.java:119) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluate(CommandParse.java:58) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.PlaceholderCommandRouter.onCommand(PlaceholderCommandRouter.java:117) ~[?:?]
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	... 20 more
+    [20:08:45 INFO]: An unexpected error occurred trying to execute that command
+[19:08:49] > hologram list
+    hologram list
+    [20:08:47 INFO]: List of holograms:
+    [20:08:47 INFO]: Page 1/1
+    [20:08:47 INFO]:  - Fishing (-153.23/-46.26/403.79 in Spawn1)
+    [20:08:47 INFO]:  - Pluscrate (-201.43/-49.5/410.49 in Spawn1)
+[19:08:50] > mvp list
+    mvp list
+    [20:08:49 INFO]: --- 2 Portals - Page 1/1 ---
+    [20:08:49 INFO]: spawn2_dungeon -> dungeon
+    [20:08:49 INFO]: spawn2_event -> event
+[19:08:52] > rg flags -w Spawn2 spawn
+    rg flags -w Spawn2 spawn
+    [20:08:51 INFO]: --------------- Flags for spawn ---------------
+    passthrough* ............................................Allow Deny 
+    nonplayer-protection-domains ............................String 
+    build* ..................................................Allow Deny 
+    block-break .............................................Allow Deny 
+    block-place .............................................Allow Deny 
+    use .....................................................Allow Deny 
+    interact ................................................Allow Deny 
+    damage-animals ..........................................Allow Deny 
+    pvp .....................................................Allow Deny 
+    sleep ...................................................Allow Deny 
+    respawn-anchors .........................................Allow Deny 
+    tnt .....................................................Allow Deny 
+    chest-access ............................................Allow Deny 
+    vehicle-place ...........................................Allow Deny 
+    vehicle-destroy .........................................Allow Deny 
+    lighter .................................................Allow Deny 
+    ride ....................................................Allow Deny 
+    potion-splash ...........................................Allow Deny 
+    --------------- Page 1 of 6 >>> ---------------
+[19:08:54] waited 2s
