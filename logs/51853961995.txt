@@ -1,0 +1,166 @@
+run 51853961995 – designer group
+
+[21:58:03] server state: running, ram 5.7 GB, disk 64.9 GB
+[21:58:04] > lp group designer info
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    lp group designer info
+    [22:58:03 INFO]: [LP] > Group Info: designer
+    [22:58:03 INFO]: [LP] - Display Name: Designer
+    [22:58:03 INFO]: [LP] - Weight: 10
+    [22:58:03 INFO]: [LP] - Parent Groups:
+    [22:58:03 INFO]: [LP]     > media 
+    [22:58:03 INFO]: [LP] - Contextual Data: (mode: server)
+    [22:58:03 INFO]: [LP]     Prefix: "DESIGNER ✿ "
+    [22:58:03 INFO]: [LP]     Suffix: "%economy_tag%"
+    [22:58:03 INFO]: [LP]     Meta: (default=true) (npcrank=DESIGNER ✿ ) (npcrank=MEDIA ▶ ) (npcrank=TITAN ❖ ) (npcrank=PLUS ✦ ) (npcrank=MEMBER ) (weight=10) (scorerank=DESIGNER ✿) (scorerank=MEDIA ▶) (scorerank=TITAN ❖) (scorerank=PLUS ✦) (scorerank=MEMBER)
+    [22:58:04 INFO]: [+] 8FFA
+    [22:58:04 INFO]: LukiTheWall[/x.x.x.x:56735] logged in with entity id 1204142 at ([world]-7683.041011659671, 64.0, -1895.699999988079)
+[21:58:05] waited 1s
+    [22:58:04 INFO]: [voicechat] Received secret request of LukiTheWall (20)
+    [22:58:04 INFO]: [voicechat] Sent secret to LukiTheWall
+    [22:58:04 INFO]: [voicechat] Successfully authenticated player eb7baefe-50ec-4c08-977b-224cd1063945
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+[21:58:07] > lp group designer permission info
+    [22:58:05 INFO]: [voicechat] Successfully validated connection of player eb7baefe-50ec-4c08-977b-224cd1063945
+    [22:58:05 INFO]: [voicechat] Player LukiTheWall (eb7baefe-50ec-4c08-977b-224cd1063945) successfully connected to voice chat
+    lp group designer permission info
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    [22:58:06 INFO]: [LP] designer (Designer)'s Permissions:  (page 1 of 1 - 9 entries)
+    [22:58:06 INFO]: > economy.util.* 
+    [22:58:06 INFO]: > economycore.tag.* 
+    [22:58:06 INFO]: > chickensmp.sign.unlimited 
+    [22:58:06 INFO]: > chickensmpac.fly 
+    [22:58:06 INFO]: > chickensmpac.vanish 
+    [22:58:06 INFO]: > displayname.Designer 
+    [22:58:06 INFO]: > economy.homes.15 
+    [22:58:06 INFO]: > economy.shards.everywhere.amount.10 
+    [22:58:06 INFO]: > weight.10 
+[21:58:08] waited 1s
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    [22:58:08 INFO]: Medium10 issued server command: /tp _EMK4_
+[21:58:10] > lp group designer meta info
+    lp group designer meta info
+    [22:58:08 INFO]: [LP] designer (Designer)'s Prefixes
+    [22:58:08 INFO]: [LP] -> 10 - 'DESIGNER ✿ ' (inherited from self) 
+    [22:58:08 INFO]: [LP] -> 8 - 'MEDIA ▶ ' (inherited from media) 
+    [22:58:08 INFO]: [LP] -> 3 - 'TITAN ❖ ' (inherited from elite) 
+    [22:58:08 INFO]: [LP] -> 2 - 'PLUS ✦ ' (inherited from hero) 
+    [22:58:08 INFO]: [LP] -> 1 - '' (inherited from default) 
+    [22:58:08 INFO]: [LP] designer (Designer)'s Suffixes
+    [22:58:08 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from default) 
+    [22:58:08 INFO]: [LP] designer (Designer)'s Meta
+    [22:58:08 INFO]: [LP] -> npcrank = 'DESIGNER ✿ ' (inherited from self) 
+    [22:58:08 INFO]: [LP] -> scorerank = 'DESIGNER ✿' (inherited from self) 
+    [22:58:08 INFO]: [LP] -> npcrank = 'MEDIA ▶ ' (inherited from media) 
+    [22:58:08 INFO]: [LP] -> scorerank = 'MEDIA ▶' (inherited from media) 
+    [22:58:08 INFO]: [LP] -> npcrank = 'TITAN ❖ ' (inherited from elite) 
+    [22:58:08 INFO]: [LP] -> scorerank = 'TITAN ❖' (inherited from elite) 
+    [22:58:08 INFO]: [LP] -> npcrank = 'PLUS ✦ ' (inherited from hero) 
+    [22:58:08 INFO]: [LP] -> scorerank = 'PLUS ✦' (inherited from hero) 
+    [22:58:08 INFO]: [LP] -> default = 'true' (inherited from default) 
+    [22:58:08 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from default) 
+    [22:58:08 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from default) 
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[21:58:12] waited 2s
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    [22:58:11 INFO]: LukiTheWall issued server command: /home 1
+[21:58:13] > lp listgroups
+    [22:58:12 INFO]: Medium10 issued server command: /tp .MediumYT7079
+    lp listgroups
+    [22:58:12 INFO]: [LP] Showing group entries:    (page 1 of 3 - 20 entries)
+    [22:58:12 INFO]: [LP] Groups: (name, weight, tracks)
+    [22:58:12 INFO]: [LP] -  owner - 200 - staff
+    [22:58:12 INFO]: [LP] -  chickensmp - 199
+    [22:58:12 INFO]: [LP] -  manager - 24 - staff
+    [22:58:12 INFO]: [LP] -  dev - 23
+    [22:58:12 INFO]: [LP] -  admin - 22 - staff
+    [22:58:12 INFO]: [LP] -  socialmedia (SocialMediaManager) - 21
+    [22:58:12 INFO]: [LP] -  sr.mod - 21 - staff
+    [22:58:12 INFO]: [LP] -  mod - 20 - staff
+[21:58:15] waited 2s
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[21:58:17] > lp group designer listmembers
+    lp group designer listmembers
+    [22:58:16 INFO]: [LP] Searching for users and groups who inherit from designer...
+    [22:58:16 INFO]: [LP] Found 2 entries from 2 users and 0 groups.
+    [22:58:16 INFO]: [LP] Showing user entries:    (page 1 of 1 - 2 entries)
+    [22:58:16 INFO]: > qtqrs 
+    [22:58:16 INFO]: > nullreferenz 
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[21:58:18] waited 1s
+[21:58:18] read /plugins/ChickenSMPTabGroups/config.yml (840 chars)
+-----8<-----
+# Tab list categories. One header per rank, shown only while at least one
+# player of that rank is online (and visible to the viewer).
+refresh-ticks: 20
+# Text of a header. %prefix% = the LuckPerms prefix of the group (or the text below), %count% = players.
+header-format: '%prefix%&7(%count%)'
+# Ranks from top to bottom. Value = header text, '' = use the group's LuckPerms prefix.
+ranks:
+  chickensmp: ''
+  owner: ''
+  manager: ''
+  dev: ''
+  admin: ''
+  sr.mod: ''
+  socialmedia: ''
+  mod: ''
+  helper: ''
+  jr.helper: ''
+  designer: ''
+  servermedia: ''
+  media: ''
+  token: ''
+  booster: ''
+  prestige: ''
+  titan: ''
+  elite: ''
+  hero: ''
+  default: '&#AAAAAA&lMEMBER '
+# Old groups that count as another rank
+aliases:
+  supreme: titan
+  core: elite
+  '+': hero
+# Ping bars shown next to a header
+header-latency: 0
+empty-latency: -1
+
+-----8<-----
+[21:58:19] read /plugins/EconomyCore/economy/chat/chat.yml (1413 chars, grep designer|token|FORMAT)
+-----8<-----
+  # Format of a chat message, per LuckPerms primary group. The section named like the
+  #   %tag%      the tag the player has equipped in /tags, wrapped in placeholder.format
+      FORMAT: "&#00A4FC&lC&#16ABFC&lH&#2CB2FC&lI&#42B9FD&lC&#58C0FD&lK&#6EC7FD&lE&#84CEFD&lN&#8FD3FE&lS&#98D8FE&lM&#A0DCFE&lP &r%name% &8» &f%message%"
+      FORMAT: "&#1EB8E9&lᴏᴡɴᴇʀ &#1EB8E9&l☬ &r%name% &8» &d%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "designer":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "token":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%&7%name% &8» &7%message%"
+-----8<-----
+[21:58:20] found /plugins/ChickenSMPAdmin/config.yml:32  designer:     { name: "Designer",     colors: "FCE300", symbol: "✿", item: BRUSH }
+[21:58:20] found /plugins/ChickenSMPSign/config.yml:40  - {group: designer, colors: "#FCE300"}
+[21:58:23] found /plugins/ChickenSMPTabGroups/config.yml:18  designer: ''
+[21:58:25] find done: 16 files read, 3 lines
