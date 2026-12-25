@@ -1,272 +1,83 @@
-run 51809944615 – scoreboard who
+run 51810614068 – scoreboard who 2
 
-[15:51:05] server state: running, ram 5.1 GB, disk 64.8 GB
-[15:51:07] > list
-    [16:51:05 INFO]: [voicechat] Successfully validated connection of player 1b03cb5d-2607-4382-a8ce-0eb1d530bc21
-    [16:51:05 INFO]: [voicechat] Player Gurkibroky17 (1b03cb5d-2607-4382-a8ce-0eb1d530bc21) successfully connected to voice chat
+[15:56:45] server state: running, ram 5.2 GB, disk 64.8 GB
+[15:56:47] > list
     list
-    [16:51:06 INFO]: There are 10 of a max of 500 players online: Medium10, CarbonCPVP, 2acceike, dreaaaaammmaaa, .SixBeatle8346, Flo29082011, Fuzed_d, _EMK4_, ItzTotemHere, Gurkibroky17
-    [16:51:06 INFO]: Flo29082011 lost connection: Disconnected
-    [16:51:06 INFO]: [voicechat] Disconnecting client Flo29082011
-    [16:51:07 INFO]: [-] Flo29082011
-    [16:51:07 INFO]: Medium10 issued server command: /shop
-[15:51:51] found /plugins/ChickenSMPLogo/config.yml:6  #  SCOREBOARD / TAB / other plugins (PlaceholderAPI):
-[15:51:51] found /plugins/ChickenSMPLogo/config.yml:7  #     %chickensmp_logo_large%   big logo  (scoreboard title)
-[15:52:18] found /plugins/Geyser-Spigot/config.yml:223  # Geyser updates the Scoreboard after every Scoreboard packet, but when Geyser tries to handle
-[15:52:18] found /plugins/Geyser-Spigot/config.yml:224  # a lot of scoreboard packets per second, this can cause serious lag.
-[15:52:18] found /plugins/Geyser-Spigot/config.yml:225  # This option allows you to specify after how many Scoreboard packets per seconds
-[15:52:18] found /plugins/Geyser-Spigot/config.yml:226  # the Scoreboard updates will be limited to four updates per second.
-[15:52:18] found /plugins/Geyser-Spigot/config.yml:227  scoreboard-packet-threshold: 20
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:1  ## Scoreboards (https://github.com/RuiPereiraDev/SimpleScore/wiki/Configuration)
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:2  # This is where you create your scoreboards to be displayed.
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:4  # Create a scoreboard by creating a section with the scoreboard name followed by the required Scoreboard attributes.
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:6  # Scoreboards
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:8  # Each scoreboard must have at least the "titles" and "scores" attributes, everything else is optional:
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:9  #  - titles: a list of Scoreboard Lines (see worldTheEnd Scoreboard), or the following shorthands can be used:
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:10  #    - A simple string is treated as a single StaticLine with text set as the specified value (see default Scoreboard).
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:11  #    - A list of strings is treated as a single AnimatedLine with each list value as a frame, (see pvp Scoreboard).
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:12  #  - scores: a map of Scoreboard Scores Values to a list of Scoreboard Lines (see default Scoreboard), or a list
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:13  #   of Scoreboard Scores (see worldTheEnd Scoreboard).
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:14  #  - conditions: defaults to [ ], a list of condition names the player needs to meet in order to see this scoreboard.
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:15  #  - defaultHideNumber: defaults to false, the default value for the scoreboard scores hideNumber attribute.
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:16  #  - defaultVisibleFor: defaults to 20 ticks, the default value for the scoreboard lines visibleFor attribute.
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:17  #  - defaultRenderEvery: defaults to 10 ticks, the default value for the scoreboard lines renderEvery attribute.
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:19  # Scoreboard Scores
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:21  # Each scoreboard score must have at least the "score" and "lines" attributes, everything else is optional:
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:23  #  - lines: a single Scoreboard Line or a list of Scoreboard Lines.
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:27  # Scoreboard Lines
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:29  # There are 3 types of scoreboard lines, each one with their own attributes, they are as follows.
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:46  # Scoreboard Lines: The order you define lines matters! The FIRST line where the player meets all conditions is the one
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:55  # Compact board for Bedrock players (smaller sidebar)
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:73  # Example of a simple Scoreboard layout.
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:173  # Hide scoreboard score numbers on supported versions.
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:177  # No conditions needed in order to see this scoreboard.
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:180  # Example of a more complex Scoreboard layout.
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:217  # Don't hide scoreboard score numbers by default.
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:219  # No conditions needed in order to see this scoreboard.
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:222  # Example of a Scoreboard that changes layout every 10 seconds.
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:225  - 'PvP Scoreboard'
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:248  # Hide scoreboard score numbers on supported versions.
-[15:52:44] found /plugins/SimpleScore/scoreboards.yml:254  # No conditions needed in order to see this scoreboard.
-[15:52:45] found /plugins/SimpleScore/config.yml:2  # This is where you can customize some plugin settings and the default world scoreboards.
-[15:52:45] found /plugins/SimpleScore/config.yml:15  # Defines the default scoreboards displayed in each world.
-[15:52:45] found /plugins/SimpleScore/config.yml:22  # When multiple scoreboards are listed for a single world, the plugin will display
-[15:52:45] found /plugins/SimpleScore/config.yml:29  # 'survival' scoreboard. If the player doesn't meet its conditions, it will then
-[15:52:45] found /plugins/SimpleScore/config.yml:30  # check and display the 'economy' scoreboard if its conditions are met.
-[15:52:45] found /plugins/SimpleScore/config.yml:33  # Sets the 'worldTheEnd' scoreboard specifically for the default End world.
-[15:52:45] found /plugins/SimpleScore/config.yml:37  # This acts as a fallback to ensure all worlds have the default scoreboard.
-[15:52:45] found /plugins/SimpleScore/config.yml:47  # Controls weather the main scoreboard update task runs asynchronously or not.
-[15:52:45] found /plugins/SimpleScore/config.yml:48  scoreboardTaskAsync: true
-[15:52:45] found /plugins/SimpleScore/conditions.yml:2  # This is where you specify conditions to be used on scoreboards and scores.
-[15:52:54] found /plugins/TAB/messages.yml:14  team-feature-required: "This command requires scoreboard teams feature enabled"
-[15:52:54] found /plugins/TAB/messages.yml:20  scoreboard-feature-not-enabled: "&4This command requires the scoreboard feature to be enabled."
-[15:52:54] found /plugins/TAB/messages.yml:21  scoreboard-announce-command-usage: "Usage: /tab scoreboard announce <scoreboard name> <length>"
-[15:52:54] found /plugins/TAB/messages.yml:22  scoreboard-not-found: "&cNo scoreboard found with the name \"%name%\""
-[15:52:54] found /plugins/TAB/messages.yml:25  scoreboard-toggle-on: "&2Scoreboard enabled"
-[15:52:54] found /plugins/TAB/messages.yml:26  scoreboard-toggle-off: "&7Scoreboard disabled"
-[15:52:54] found /plugins/TAB/messages.yml:29  scoreboard-show-usage: "Usage: /tab scoreboard show <scoreboard> [player]"
-[15:52:54] found /plugins/TAB/messages.yml:55  scoreboard-help-menu:
-[15:52:54] found /plugins/TAB/messages.yml:56  - "/tab scoreboard [on/off/toggle] [player] [options]"
-[15:52:54] found /plugins/TAB/messages.yml:57  - "/tab scoreboard show <name> [player]"
-[15:52:54] found /plugins/TAB/messages.yml:58  - "/tab scoreboard announce <name> <length>"
-[15:52:54] found /plugins/TAB/config.yml:70  scoreboard-teams:
-[15:52:54] found /plugins/TAB/config.yml:124  # https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard
-[15:52:54] found /plugins/TAB/config.yml:125  scoreboard:
-[15:52:54] found /plugins/TAB/config.yml:131  scoreboards:
-[15:52:54] found /plugins/TAB/config.yml:132  scoreboard-1.20.3+:
-[15:52:54] found /plugins/TAB/config.yml:148  scoreboard:
-[15:52:58] found /plugins/ViaBackwards/config.yml:10  # Adds the color of a scoreboard team after its prefix for 1.12 clients on 1.13+ servers.
-[15:52:59] found /plugins/ViaVersion/config.yml:180  # Hides sidebar scoreboard numbers for 1.20.3+ clients on older server versions.
-[15:52:59] found /plugins/ViaVersion/config.yml:181  hide-scoreboard-numbers: false
-[15:53:04] find done: 270 files read, 68 lines
-[15:53:05] log /logs/latest.log (18344 chars, grep Fuzed_d|resource|coreboard|simplescore|WARN|ERROR)
------8<-----
- - AntiFlood (1.0.0), AttributeSwapFixer (1.0), Auction (1.0.22), AuraOwner (1.0.0), AxiomPaper (6.0.1+1.21.11), CheatGuard (1.2.2), ChickenQuests (1.0.0), ChickenSMPAC (2.1.2), ChickenSMPAC-plus (1.10.0), ChickenSMPAdmin (1.0.0), ChickenSMPAirdrop (1.0.0), ChickenSMPAntiLag (1.0.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPAutoFish (1.0.0), ChickenSMPBoards (1.25.2), ChickenSMPBorderFix (1.1.0), ChickenSMPBoss (1.0.4), ChickenSMPCPvP (1.0.1), ChickenSMPChat (1.0.0), ChickenSMPChickenRun (1.0.0), ChickenSMPCodes (1.0.0), ChickenSMPDaily (1.2.0), ChickenSMPDuels (1.0.0), ChickenSMPDungeons (1.10.0), ChickenSMPEnderchest (1.0.0), ChickenSMPEvents (1.16.0), ChickenSMPExtras (1.8.0), ChickenSMPFarms (1.1.0), ChickenSMPGifts (1.1.1), ChickenSMPGuiClean (1.2.0), ChickenSMPInput (1.0.0), ChickenSMPJoinAlert (1.0.0), ChickenSMPKeyAll (1.2.2), ChickenSMPKillEffects (5.0.0), ChickenSMPLagGuard (1.0.0), ChickenSMPLogo (1.0.1), ChickenSMPMiniGames (1.0.0), ChickenSMPMoneyBat (1.0.1), ChickenSMPNewYear (1.0.0), ChickenSMPNick (1.2.3), ChickenSMPNpcFX (1.4.0), ChickenSMPPackHost (1.3.0), ChickenSMPPayHistory (1.0.0), ChickenSMPReferral (1.0.0), ChickenSMPRestart (1.0.0), ChickenSMPShield (1.1.0), ChickenSMPSign (1.3.0), ChickenSMPSpawn (1.0.0), ChickenSMPStocks (4.0.0), ChickenSMPTotemPop (1.0.0), ChickenSMPTpAll (1.0.0), ChickenSMPWebAdmin (1.0.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.0.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.1), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LowestPrefix (1.1.0), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), RtpLock (1.0.1), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
-[15:19:32] [Server thread/INFO]: [SimpleScore] Loading server plugin SimpleScore v4.2.0
-[15:19:35] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[15:19:35] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[15:19:35] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[15:19:35] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[15:19:37] [Server thread/WARN]: [GrimAC] GrimAC has detected that you have installed ViaBackwards on a 1.21.2+ server.
-[15:19:37] [Server thread/WARN]: [GrimAC] This setup is currently unsupported and you will experience issues with older clients using vehicles.
-[15:19:38] [Server thread/WARN]: [org.mineskin.MineSkinClient] Creating MineSkinClient without API key - Please get an API key from https://account.mineskin.org/keys
-[15:19:38] [ForkJoinPool.commonPool-worker-1/WARN]: [FancyNpcs] 
-[15:19:38] [FancyLogger/INFO]: [FancyNpcs] (ForkJoinPool.commonPool-worker-1) WARN: You are not using the latest version of the FancyNpcs plugin.
-[15:19:40] [Server thread/INFO]: [ChickenSMPPackHost] Serving the resource pack on http://node2.penguhost.com:4309/pack.zip
-[15:19:40] [FancyLogger/INFO]: [FancyHolograms] (ForkJoinPool.commonPool-worker-1) WARN: 
-[15:19:40] [Server thread/WARN]: [Multiverse-Inventories] The following worlds for group 'default' does not exist: chickensmp_dungeons
-[15:19:41] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] =======================================================================
-[15:19:41] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] You are running an outdated version of AdvancedServerList!
-[15:19:41] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] 
-[15:19:41] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] Your version: 5.9.0
-[15:19:41] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] Modrinth:     6.0.0-b4
-[15:19:41] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] 
-[15:19:41] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] WARNING!
-[15:19:41] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] This is a beta version and may contain breaking changes and/or bugs!
-[15:19:41] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] 
-[15:19:41] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] Download the latest version from here:
-[15:19:41] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] https://modrinth.com/plugin/advancedserverlist/version/V5nwDcJ4
-[15:19:41] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] =======================================================================
-[15:19:43] [Server thread/INFO]: [SimpleScore] Enabling SimpleScore v4.2.0
-[15:19:43] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: SimpleScore [4.2.0]
-[15:19:48] [MCXboxBroadcast Thread-1/WARN]: [Geyser-Spigot] Extension MCXboxBroadcast loads class reactor.netty.http.client.HttpClient from an external source. This can change at any time and break the extension, additionally to potentially causing unexpected behaviour!
-[15:19:48] [Craft Scheduler Thread - 5 - SimpleScore/WARN]: [SimpleScore] New version (v4.4.1) available. Download at:
-[15:19:48] [Craft Scheduler Thread - 5 - SimpleScore/WARN]: [SimpleScore] https://modrinth.com/plugin/simplescore
-[15:19:48] [Craft Scheduler Thread - 0 - Maintenance/WARN]: [Maintenance] Newest version available: Version 5.1.1, you're on 5.1.0
-[15:19:49] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.13.2, you're on: 5.13.0
-[15:19:49] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
-[15:19:49] [Paper Async Task Handler Thread - 1/WARN]: *** You are running an outdated version of Minecraft, which is 6 release(s) and 1 build(s) behind!
-[15:19:49] [Paper Async Task Handler Thread - 1/WARN]: *** Please update to the latest stable version on https://papermc.io/downloads/paper ***
-[15:24:52] [MCXboxBroadcast Thread-1/WARN]: [Geyser-Spigot] [mcxboxbroadcast] [Auth] Failed to get/refresh auth token
-[15:44:29] [Server thread/WARN]: ySnqwy moved wrongly!
-[15:44:29] [Server thread/WARN]: ySnqwy moved wrongly!
-[15:59:19] [Server thread/WARN]: 2acceike moved wrongly!
-[15:59:19] [Server thread/WARN]: 2acceike moved wrongly!
-[16:03:22] [Netty Epoll IO #2/INFO]: [ChickenSMPAuth] Premium account verified: Fuzed_d (8aae6529-3b81-4583-b85a-dc5da92c6ddd)
-[16:03:22] [User Authenticator #8/INFO]: UUID of player Fuzed_d is 8aae6529-3b81-4583-b85a-dc5da92c6ddd
-[16:03:35] [Server thread/INFO]: [+] Fuzed_d
-[16:03:35] [Server thread/INFO]: Fuzed_d[/x.x.x.x:57462] logged in with entity id 153894 at ([world]8115.796881671682, 65.0, 3707.867168620469)
-[16:03:36] [Server thread/INFO]: [voicechat] Received secret request of Fuzed_d (20)
-[16:03:36] [Server thread/INFO]: [voicechat] Sent secret to Fuzed_d
-[16:03:36] [Server thread/INFO]: AURA » Owner Fuzed_d joined. Write W in chat within 30s to get a reward.
-[16:03:37] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Fuzed_d (8aae6529-3b81-4583-b85a-dc5da92c6ddd) successfully connected to voice chat
-[16:03:37] [Server thread/INFO]:   Fuzed_d just joined! Type W in the next 60s to get 100,000$!
-[16:03:39] [Server thread/INFO]: Fuzed_d issued server command: /spawn
-[16:04:01] [Server thread/INFO]: CarbonCPVP issued server command: /tp Fuzed_d
-[16:04:01] [Server thread/INFO]: Fuzed_d issued server command: /ke
-[16:04:07] [Server thread/INFO]: [ChickenSMPAntiXray] Fuzed_d: MODCHECK no answer
-[16:04:44] [Server thread/INFO]: Fuzed_d issued server command: /airdrop join
-[16:05:45] [Server thread/INFO]: Fuzed_d issued server command: /settings
-ᴏᴡɴᴇʀ ☬ Fuzed_d: w
-ᴏᴡɴᴇʀ ☬ Fuzed_d: haha
-[16:08:59] [Server thread/INFO]: Fuzed_d issued server command: /spawn
-[16:09:27] [Server thread/INFO]: Fuzed_d lost connection: Disconnected
-[16:09:27] [Server thread/INFO]: [voicechat] Disconnecting client Fuzed_d
-[16:09:27] [Server thread/INFO]: [-] Fuzed_d
-[16:15:29] [Server thread/WARN]: Klopps_der_Mops moved wrongly!
-[16:18:23] [Server thread/WARN]: [ChickenSMPAC-plus] Task #105458 for ChickenSMPAC-plus v1.10.0 generated an exception
-[16:18:28] [Server thread/WARN]: Klopps_der_Mops moved wrongly!
-[16:18:56] [Server thread/WARN]: Klopps_der_Mops moved wrongly!
-[16:20:59] [Server thread/WARN]: Medium10 moved wrongly!
-[16:21:05] [Server thread/WARN]: Medium10 moved wrongly!
-[16:21:05] [Server thread/WARN]: Medium10 moved wrongly!
-[16:22:14] [Netty Epoll IO #0/INFO]: [ChickenSMPAuth] Premium account verified: Fuzed_d (8aae6529-3b81-4583-b85a-dc5da92c6ddd)
-[16:22:14] [User Authenticator #10/INFO]: UUID of player Fuzed_d is 8aae6529-3b81-4583-b85a-dc5da92c6ddd
-[16:22:18] [Server thread/INFO]: [+] Fuzed_d
-[16:22:18] [Server thread/INFO]: Fuzed_d[/x.x.x.x:62210] logged in with entity id 195217 at ([Spawn1]-170.64039204715664, -52.0, 430.2470538763773)
-[16:22:18] [Server thread/INFO]: [voicechat] Received secret request of Fuzed_d (20)
-[16:22:18] [Server thread/INFO]: [voicechat] Sent secret to Fuzed_d
-[16:22:19] [Server thread/INFO]: AURA » Owner Fuzed_d joined. Write W in chat within 30s to get a reward.
-[16:22:20] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Fuzed_d (8aae6529-3b81-4583-b85a-dc5da92c6ddd) successfully connected to voice chat
-[16:22:35] [Server thread/INFO]: Fuzed_d issued server command: /v
-[16:22:35] [Server thread/INFO]: CHICKENSMP AC » Fuzed_d vanished.
-[16:22:39] [Server thread/INFO]: Fuzed_d issued server command: /tp Klopps_der_Mops
-[16:22:50] [Server thread/INFO]: [ChickenSMPAntiXray] Fuzed_d: MODCHECK no answer
-[16:23:58] [Server thread/INFO]: Fuzed_d issued server command: /damage Klopps_der_Mops 100 minecraft:arrow
-[16:23:58] [Server thread/INFO]: [Fuzed_d: Applied 100.0 damage to Klopps_der_Mops]
-[16:24:00] [Server thread/INFO]: Fuzed_d issued server command: /damage Klopps_der_Mops 100 minecraft:arrow
-[16:24:00] [Server thread/INFO]: [Fuzed_d: Applied 100.0 damage to Klopps_der_Mops]
-[16:24:27] [Server thread/INFO]: Fuzed_d issued server command: /cheatguard mod Klopps_der_Mops
-[16:24:41] [Server thread/INFO]: Fuzed_d issued server command: /cheatguard mod Klopps_der_Mops
-[16:24:56] [Server thread/INFO]: Fuzed_d issued server command: /fb
-[16:25:20] [Server thread/WARN]: 2acceike moved wrongly!
-[16:25:57] [Server thread/INFO]: Fuzed_d issued server command: /fb
-[16:26:01] [Server thread/INFO]: Fuzed_d issued server command: /fb remove all
-[16:26:09] [Server thread/INFO]: Fuzed_d issued server command: /fb
-[16:27:00] [Server thread/INFO]: Fuzed_d issued server command: /ecsee Klopps_der_Mops
-[16:27:42] [Server thread/INFO]: 2acceike issued server command: /tpahere Fuzed_d
-[16:27:46] [Server thread/INFO]: Fuzed_d issued server command: /tp 2acceike
-[16:27:48] [Server thread/INFO]: Fuzed_d issued server command: /v
-[16:27:48] [Server thread/INFO]: CHICKENSMP AC » Fuzed_d reappeared.
-[16:28:34] [Server thread/INFO]: CarbonCPVP issued server command: /tp Fuzed_d
-[16:28:40] [Server thread/INFO]: Fuzed_d issued server command: /baltop
-[16:29:00] [Server thread/INFO]: Fuzed_d issued server command: /pay Carbon 50m
-[16:29:18] [Server thread/INFO]: _EMK4_ issued server command: /msg Fuzed_d gucktm al ob klops crystal optimizer nutz
-[16:29:24] [Server thread/INFO]: Fuzed_d issued server command: /v
-[16:29:24] [Server thread/INFO]: CHICKENSMP AC » Fuzed_d vanished.
-[16:29:29] [Server thread/INFO]: Fuzed_d issued server command: /tp Klopps_der_Mops
-ᴏᴡɴᴇʀ ☬ Fuzed_d: welcome
-[16:29:37] [Server thread/INFO]: ADMIN » Added 100 shards to Fuzed_d. New total: 457.
-[16:29:48] [Server thread/INFO]: Fuzed_d issued server command: /trails
-[16:30:10] [Server thread/INFO]: Fuzed_d issued server command: /v
-[16:30:10] [Server thread/INFO]: CHICKENSMP AC » Fuzed_d reappeared.
-[16:31:07] [Server thread/INFO]: Fuzed_d issued server command: /v
-[16:31:07] [Server thread/INFO]: CHICKENSMP AC » Fuzed_d vanished.
-[16:31:24] [Server thread/INFO]: Fuzed_d issued server command: /shop
-[16:31:36] [Server thread/INFO]: Fuzed_d issued server command: /tp _EMK4_
-[16:33:15] [Server thread/INFO]: Fuzed_d issued server command: /fb
-ᴏᴡɴᴇʀ ☬ Fuzed_d: der tap
-ᴏᴡɴᴇʀ ☬ Fuzed_d: lmao
-[16:34:50] [Server thread/INFO]: CarbonCPVP issued server command: /tp Fuzed_d
-ᴏᴡɴᴇʀ ☬ Fuzed_d: welcome
-[16:35:04] [Server thread/INFO]: ADMIN » Added 100 shards to Fuzed_d. New total: 557.
-[16:35:21] [Server thread/INFO]: Fuzed_d issued server command: /v
-[16:35:21] [Server thread/INFO]: CHICKENSMP AC » Fuzed_d reappeared.
-[16:35:22] [Server thread/INFO]: Fuzed_d issued server command: /v
-[16:35:22] [Server thread/INFO]: CHICKENSMP AC » Fuzed_d vanished.
-ᴏᴡɴᴇʀ ☬ Fuzed_d: v
-[16:35:41] [Server thread/INFO]: Fuzed_d issued server command: /v
-[16:35:41] [Server thread/INFO]: CHICKENSMP AC » Fuzed_d reappeared.
-[16:36:06] [Server thread/INFO]: Fuzed_d issued server command: /tp dreaaaaammmaaa
-[16:36:10] [Server thread/WARN]: Medium10 moved wrongly!
-[16:36:32] [Server thread/INFO]: Fuzed_d issued server command: /v
-[16:36:32] [Server thread/INFO]: CHICKENSMP AC » Fuzed_d vanished.
-[16:36:34] [Server thread/INFO]: Fuzed_d issued server command: /v
-[16:36:34] [Server thread/INFO]: CHICKENSMP AC » Fuzed_d reappeared.
-[16:36:44] [Server thread/INFO]: Fuzed_d issued server command: /pay dreaaaaammmaaa 600k
-[16:36:48] [Server thread/INFO]: Fuzed_d issued server command: /spawn
-[16:37:14] [Server thread/INFO]: Fuzed_d issued server command: /tp Medium10
-[16:37:42] [Server thread/INFO]: Fuzed_d issued server command: /spawn
-[16:37:59] [Server thread/INFO]: Fuzed_d issued server command: /tp Carbon Fuzed_d
-[16:40:39] [Server thread/INFO]: Fuzed_d issued server command: /v
-[16:40:39] [Server thread/INFO]: CHICKENSMP AC » Fuzed_d vanished.
-[16:40:42] [Server thread/INFO]: Fuzed_d issued server command: /tp dreaaaaammmaaa
-[16:40:46] [Server thread/INFO]: Fuzed_d issued server command: /fb
-[16:40:49] [Server thread/INFO]: CarbonCPVP issued server command: /tp Fuzed_d
-[16:41:23] [Server thread/INFO]: Fuzed_d lost connection: Disconnected
-[16:41:23] [Server thread/INFO]: [voicechat] Disconnecting client Fuzed_d
-[16:43:38] [Netty Epoll IO #0/INFO]: [ChickenSMPAuth] Premium account verified: Fuzed_d (8aae6529-3b81-4583-b85a-dc5da92c6ddd)
-[16:43:38] [User Authenticator #14/INFO]: UUID of player Fuzed_d is 8aae6529-3b81-4583-b85a-dc5da92c6ddd
-[16:43:41] [Server thread/INFO]: CHICKENSMP AC » Fuzed_d joined silently (vanished).
-[16:43:41] [Server thread/INFO]: Fuzed_d[/x.x.x.x:53765] logged in with entity id 245228 at ([world]247.9172113397617, 90.0, 555.2619752858482)
-[16:43:41] [Server thread/INFO]: [voicechat] Received secret request of Fuzed_d (20)
-[16:43:41] [Server thread/INFO]: [voicechat] Sent secret to Fuzed_d
-[16:43:42] [Server thread/INFO]: AURA » Owner Fuzed_d joined. Write W in chat within 30s to get a reward.
-[16:43:42] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Fuzed_d (8aae6529-3b81-4583-b85a-dc5da92c6ddd) successfully connected to voice chat
-[16:43:43] [Server thread/INFO]:   Fuzed_d just joined! Type W in the next 60s to get 100,000$!
-[16:43:51] [Server thread/INFO]: Fuzed_d issued server command: /tp dreaaaaammmaaa
-[16:43:57] [Server thread/INFO]: Fuzed_d issued server command: /fb
-[16:44:10] [Server thread/INFO]: Fuzed_d issued server command: /tp .SixBeatle8346
-[16:44:13] [Server thread/INFO]: [ChickenSMPAntiXray] Fuzed_d: MODCHECK no answer
-[16:44:16] [Server thread/INFO]: Fuzed_d issued server command: /fb
-[16:44:22] [Server thread/INFO]: Fuzed_d issued server command: /tp Klopps_der_Mops
-[16:44:29] [Server thread/INFO]: Fuzed_d issued server command: /fb
-[16:44:44] [Server thread/INFO]: Fuzed_d issued server command: /fb remove all
-[16:44:51] [Server thread/INFO]: Fuzed_d issued server command: /fb
-[16:45:49] [Server thread/INFO]: Fuzed_d issued server command: /ec
-[16:46:47] [Server thread/INFO]: Fuzed_d issued server command: /unban z4qo
-[16:46:47] [Server thread/INFO]: CHICKENSMP AC » Z4QO was unbanned by Fuzed_d. (No reason given)
-[16:47:14] [Server thread/INFO]: Fuzed_d issued server command: /tp .SixBeatle8346
-[16:47:18] [Server thread/INFO]: Fuzed_d issued server command: /tp _EMK4_
-[16:47:26] [Server thread/INFO]: Fuzed_d issued server command: /tp dreaaaaammmaaa
-[16:47:42] [Server thread/INFO]: Medium10 issued server command: /tell Fuzed_d Komm mal
-[16:47:56] [Server thread/INFO]: Medium10 issued server command: /tell Fuzed_d Der denn du entbannt hast
-[16:48:01] [Server thread/INFO]: Fuzed_d issued server command: /tp Medium10
-ᴏᴡɴᴇʀ ☬ Fuzed_d: ja
-ᴏᴡɴᴇʀ ☬ Fuzed_d: ./shop+
-ᴏᴡɴᴇʀ ☬ Fuzed_d: ./shop
-[16:49:08] [Server thread/INFO]: Fuzed_d issued server command: /spawn
-[16:49:17] [Server thread/INFO]: There are 9 of a max of 500 players online: Medium10, Gurkibroky17, CarbonCPVP, 2acceike, dreaaaaammmaaa, .SixBeatle8346, Flo29082011, Fuzed_d, _EMK4_
-[16:49:21] [Server thread/INFO]: Fuzed_d issued server command: /ecsee Flo29082011
-[16:49:30] [Server thread/INFO]: Fuzed_d issued server command: /v
-[16:49:30] [Server thread/INFO]: CHICKENSMP AC » Fuzed_d reappeared.
-[16:49:42] [Server thread/INFO]: Fuzed_d issued server command: /ecsee Flo29082011
-[16:50:09] [Server thread/INFO]: Fuzed_d issued server command: /v
-[16:50:09] [Server thread/INFO]: CHICKENSMP AC » Fuzed_d vanished.
-[16:50:13] [Server thread/INFO]: Fuzed_d issued server command: /tp dreaaaaammmaaa
-[16:51:06] [Server thread/INFO]: There are 10 of a max of 500 players online: Medium10, CarbonCPVP, 2acceike, dreaaaaammmaaa, .SixBeatle8346, Flo29082011, Fuzed_d, _EMK4_, ItzTotemHere, Gurkibroky17
-[16:52:04] [Server thread/INFO]: Fuzed_d issued server command: /ecsee Carbon
-[16:52:09] [Server thread/INFO]: Fuzed_d issued server command: /ecsee Carbon
-[16:52:47] [Server thread/INFO]: Fuzed_d issued server command: /lp user ItzTotemHere parent set media
-[16:52:47] [luckperms-command-executor/INFO]: [LP] LOG > (Fuzed_d) [U] (itztotemhere)
------8<-----
+    [16:56:45 INFO]: There are 10 of a max of 500 players online: Medium10, CarbonCPVP, 2acceike, dreaaaaammmaaa, .SixBeatle8346, Fuzed_d, Gurkibroky17, Klopps_der_Mops, ySnqwy, _EMK4_
+[15:56:48] > papi parse Fuzed_d %player_world%|%player_protocol_version%|%player_ping%|%player_locale%
+    papi parse Fuzed_d %player_world%|%player_protocol_version%|%player_ping%|%player_locale%
+    [16:56:47 WARN]: java.lang.NoSuchFieldException: cO
+    [16:56:47 WARN]: 	at java.base/java.lang.Class.getField(Class.java:2068)
+    [16:56:47 WARN]: 	at com.extendedclip.papi.expansion.player.PlayerUtil$2.cacheReflection(PlayerUtil.java:129)
+    [16:56:47 WARN]: 	at com.extendedclip.papi.expansion.player.PlayerUtil$2.apply(PlayerUtil.java:104)
+    [16:56:47 WARN]: 	at com.extendedclip.papi.expansion.player.PlayerUtil$2.apply(PlayerUtil.java:95)
+    [16:56:47 WARN]: 	at com.extendedclip.papi.expansion.player.PlayerUtil.getLocale(PlayerUtil.java:144)
+    [16:56:47 WARN]: 	at com.extendedclip.papi.expansion.player.PlayerExpansion.onRequest(PlayerExpansion.java:198)
+    [16:56:47 WARN]: 	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.replacer.CharsReplacer.apply(CharsReplacer.java:127)
+    [16:56:47 WARN]: 	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.PlaceholderAPI.setPlaceholders(PlaceholderAPI.java:68)
+    [16:56:47 WARN]: 	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluateParseSingular(CommandParse.java:119)
+    [16:56:47 WARN]: 	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluate(CommandParse.java:58)
+    [16:56:47 WARN]: 	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.PlaceholderCommandRouter.onCommand(PlaceholderCommandRouter.java:117)
+    [16:56:47 WARN]: 	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45)
+    [16:56:47 WARN]: 	at io.papermc.paper.command.brigadier.bukkit.BukkitCommandNode$BukkitBrigCommand.run(BukkitCommandNode.java:83)
+    [16:56:47 WARN]: 	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73)
+    [16:56:47 WARN]: 	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30)
+    [16:56:47 WARN]: 	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13)
+    [16:56:47 WARN]: 	at net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8)
+    [16:56:47 WARN]: 	at net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5)
+    [16:56:47 WARN]: 	at net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:104)
+    [16:56:47 WARN]: 	at net.minecraft.commands.Commands.executeCommandInContext(Commands.java:469)
+    [16:56:47 WARN]: 	at net.minecraft.commands.Commands.performCommand(Commands.java:374)
+    [16:56:47 WARN]: 	at net.minecraft.commands.Commands.performCommand(Commands.java:362)
+    [16:56:47 WARN]: 	at net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:353)
+    [16:56:47 WARN]: 	at net.minecraft.server.dedicated.DedicatedServer.handleConsoleInputs(DedicatedServer.java:594)
+    [16:56:47 WARN]: 	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:550)
+    [16:56:47 WARN]: 	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1833)
+    [16:56:47 WARN]: 	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1611)
+    [16:56:47 WARN]: 	at net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427)
+    [16:56:47 WARN]: 	at net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667)
+    [16:56:47 WARN]: 	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335)
+    [16:56:47 WARN]: 	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
+    [16:56:47 WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1474)
+    [16:56:47 ERROR]: Command exception: /papi parse Fuzed_d %player_world%|%player_protocol_version%|%player_ping%|%player_locale%
+    org.bukkit.command.CommandException: Unhandled exception executing command 'papi' in plugin PlaceholderAPI v2.12.3
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:47) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	at io.papermc.paper.command.brigadier.bukkit.BukkitCommandNode$BukkitBrigCommand.run(BukkitCommandNode.java:83) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73) ~[brigadier-1.3.10.jar:?]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:104) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.executeCommandInContext(Commands.java:469) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:374) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:362) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:353) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.handleConsoleInputs(DedicatedServer.java:594) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:550) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1833) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1611) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+    Caused by: java.lang.NullPointerException: Cannot invoke "java.lang.reflect.Field.get(Object)" because "this.locale" is null
+    	at com.extendedclip.papi.expansion.player.PlayerUtil$2.apply(PlayerUtil.java:112) ~[?:?]
+    	at com.extendedclip.papi.expansion.player.PlayerUtil$2.apply(PlayerUtil.java:95) ~[?:?]
+    	at com.extendedclip.papi.expansion.player.PlayerUtil.getLocale(PlayerUtil.java:144) ~[?:?]
+    	at com.extendedclip.papi.expansion.player.PlayerExpansion.onRequest(PlayerExpansion.java:198) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.replacer.CharsReplacer.apply(CharsReplacer.java:127) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.PlaceholderAPI.setPlaceholders(PlaceholderAPI.java:68) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluateParseSingular(CommandParse.java:119) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluate(CommandParse.java:58) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.PlaceholderCommandRouter.onCommand(PlaceholderCommandRouter.java:117) ~[?:?]
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	... 20 more
+    [16:56:47 INFO]: An unexpected error occurred trying to execute that command
+    [16:56:47 INFO]: Fuzed_d issued server command: /event
+[15:56:50] > data get entity Fuzed_d Dimension
+    data get entity Fuzed_d Dimension
+    [16:56:49 INFO]: Fuzed_d has the following entity data: "minecraft:event_lobby"
+    [16:56:49 INFO]: Fuzed_d issued server command: /event host
+[15:56:51] ERROR terminated
