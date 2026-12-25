@@ -1,41 +1,50 @@
-run 51844436563 – check player
+run 51848192605 – compare test world
 
-[20:35:48] server state: running, ram 4.6 GB, disk 64.9 GB
-[20:35:50] > list
+[21:08:11] server state: running, ram 4.8 GB, disk 64.9 GB
+[21:08:13] > mv who Spawn2
+    mv who Spawn2
+    [22:08:11 INFO]: ====[ Multiverse World Players List ]====
+    [22:08:11 INFO]: Spawn2: empty
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    [22:08:12 INFO]: LukiTheWall issued server command: /shop
+[21:08:14] > list
     list
-    [21:35:48 INFO]: There are 9 of a max of 500 players online: 2acceike, .SixBeatle8346, Medium10, Gurkibroky17, _EMK4_, Speer1, Fuzed_d, CarbonCPVP, LukiTheWall
-[20:35:51] > lp user speer1 info
-    lp user speer1 info
-    [21:35:50 INFO]: [LP] > User Info: speer1
-    [21:35:50 INFO]: [LP] - UUID: be1aa3ac-6f11-49fc-921f-c359040d2cc7
-    [21:35:50 INFO]: [LP]     (type: official)
-    [21:35:50 INFO]: [LP] - Status: Online
-    [21:35:50 INFO]: [LP] - Parent Groups:
-    [21:35:50 INFO]: [LP]     > default 
-    [21:35:50 INFO]: [LP] - Contextual Data: (mode: active player)
-    [21:35:50 INFO]: [LP]     Contexts: (dimension-type=overworld) (gamemode=survival) (mvinv:worldgroup=default) (world=spawn1)
-    [21:35:50 INFO]: [LP]     Prefix: ""
-    [21:35:50 INFO]: [LP]     Suffix: "%economy_tag%"
-    [21:35:50 INFO]: [LP]     Primary Group: default
-    [21:35:50 INFO]: [LP]     Meta: (default=true) (npcrank=MEMBER ) (primarygroup=default) (scorerank=MEMBER)
-[20:35:51] ls /plugins/Tidal
-               0  2026-12-10T20:36  tidal.db-wal.stale-2026-12-10
-          593312  2026-12-25T21:33  tidal.db-wal
-           32768  2026-12-10T20:36  tidal.db-shm.stale-2026-12-10
-           32768  2026-12-25T21:33  tidal.db-shm
-          606208  2026-12-25T18:17  tidal.db
-            1954  2026-12-22T22:38  rods.yml.bak-2026-12-22-style
-            2014  2026-12-22T22:38  rods.yml
-             123  2026-12-25T19:56  regions.yml.bak-2026-12-25
-             232  2026-12-25T19:56  regions.yml
-             624  2026-12-25T13:14  free-rods.yml
-           12279  2026-10-10T18:24  fish.yml
-           17052  2026-12-22T22:38  config.yml.bak-2026-12-22-style
-           17054  2026-12-21T15:53  config.yml.bak-2026-12-21b
-           17052  2026-12-21T14:58  config.yml.bak-2026-12-21
-           16873  2026-11-24T17:48  config.yml.bak-2026-11-24
-           16735  2026-11-22T14:23  config.yml.bak-2026-11-22
-           16361  2026-11-20T17:34  config.yml.bak-2026-11-20
-           16357  2026-10-30T21:57  config.yml.bak
-           18018  2026-12-22T22:38  config.yml
-[20:35:52] ERROR op.log.endsWith is not a function
+    [22:08:13 INFO]: There are 10 of a max of 500 players online: .SixBeatle8346, Gurkibroky17, Medium10, Fuzed_d, Speer1, _EMK4_, 2acceike, Z4QO, LukiTheWall, CarbonCPVP
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+[21:08:16] > save-all flush
+    save-all flush
+    [22:08:14 INFO]: Saving the game (this may take a moment!)
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[21:08:28] waited 12s
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    [22:08:17 INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+    [22:08:17 INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+    [22:08:17 INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+    [22:08:17 INFO]: ThreadedAnvilChunkStorage (afk): All chunks are saved
+    [22:08:17 INFO]: ThreadedAnvilChunkStorage (Spawn1): All chunks are saved
+    [22:08:17 INFO]: ThreadedAnvilChunkStorage (event_lobby): All chunks are saved
+    [22:08:17 INFO]: ThreadedAnvilChunkStorage (chickensmp_duels): All chunks are saved
+    [22:08:17 INFO]: ThreadedAnvilChunkStorage (chickenauth_limbo): All chunks are saved
+    [22:08:17 INFO]: ThreadedAnvilChunkStorage (chickensmp_cpvp): All chunks are saved
+    [22:08:17 INFO]: ThreadedAnvilChunkStorage (chickensmp_dungeons): All chunks are saved
+    [22:08:17 INFO]: ThreadedAnvilChunkStorage (chickensmp_event_smy399e47): All chunks are saved
+    [22:08:17 INFO]: ThreadedAnvilChunkStorage (Spawn2): All chunks are saved
+    [22:08:17 INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+    [22:08:17 INFO]: Saved the game
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    [22:08:19 INFO]: Medium10 issued server command: /home 2
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    [22:08:22 INFO]: Gurkibroky17 issued server command: /tpahere Noa
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    [22:08:26 INFO]: TOKEN ✹ 8FFA: d
+[21:08:30] saved /Spawn2/region/r.-1.-1.mca (4345923 bytes) -> files/s2l_-1.-1.mca
+[21:08:33] saved /Spawn2/region/r.-1.0.mca (4252772 bytes) -> files/s2l_-1.0.mca
+[21:08:36] saved /Spawn2/region/r.0.-1.mca (4275629 bytes) -> files/s2l_0.-1.mca
+[21:08:38] saved /Spawn2/region/r.0.0.mca (4227447 bytes) -> files/s2l_0.0.mca
+[21:08:38] sha1 /plugins/FancyNpcs/npcs.yml 23569df888842e46a532527384d16d9e6fe1c1b0 39848
+[21:08:39] sha1 /plugins/FancyHolograms/holograms.yml bf85d50cbfdaf3812755f1bf4d4d67d5941b69f1 64487
