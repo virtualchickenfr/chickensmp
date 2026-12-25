@@ -1,85 +1,109 @@
-run 51828342224 – spawn setup: read
+run 51828415337 – spawn setup: read 2
 
-[18:21:06] server state: running, ram 4.2 GB, disk 64.8 GB
-[18:21:07] saved /plugins/FancyNpcs/npcs.yml (26964 bytes) -> files/s2-npcs.yml
-[18:21:07] saved /plugins/ChickenSMPBoards/config.yml (35152 bytes) -> files/s2-boards.yml
-[18:21:08] saved /plugins/WorldGuard/worlds/Spawn1/regions.yml (1038 bytes) -> files/s2-regions.yml
-[18:21:08] ls /plugins/FancyHolograms
-            8669  2026-12-12T22:07  holograms.yml.bak-2026-12-12
-           13622  2026-10-30T16:45  holograms.yml.bak
-            8498  2026-12-25T19:19  holograms.yml
-             105  2026-12-25T18:19  featureFlags.yml
-              18  2026-10-04T23:21  config_old.yml
-            1049  2026-12-25T18:19  config.yml
-    d       4096  2026-12-25T00:10  logs
-[18:21:08] ls /plugins/Crates
-             302  2026-09-29T23:55  sounds.yml
-            3501  2026-09-29T23:55  messages.yml
-             357  2026-12-24T18:27  database.yml.bak-2026-12-24
-             384  2026-12-24T18:27  database.yml
-           45352  2026-12-25T19:20  database.db-wal
-           32768  2026-12-25T19:20  database.db-shm
-           69632  2026-12-25T19:18  database.db
-             620  2026-10-02T18:53  config.yml
-    d       4096  2026-12-22T22:38  crates
-    d       4096  2026-12-10T20:36  gui
-    d      32768  2026-12-25T18:19  logs
-[18:21:08] ls /plugins/ChickenSMPNpcFX
-            3479  2026-12-13T17:27  config.yml.bak-wings
-            3082  2026-12-20T19:59  config.yml.bak-2026-12-20-lag
-            2088  2026-12-13T18:12  config.yml.bak-1.3.0
-            1613  2026-12-13T18:04  config.yml.bak-1.2.0
-            1285  2026-12-13T17:35  config.yml.bak-1.1.0
-            5286  2026-12-13T17:25  config.yml.bak-1.0.0
-            1085  2026-12-20T19:59  config.yml
-[18:21:08] ls /plugins/Tidal
-               0  2026-12-10T20:36  tidal.db-wal.stale-2026-12-10
-            8272  2026-12-25T18:51  tidal.db-wal
-           32768  2026-12-10T20:36  tidal.db-shm.stale-2026-12-10
-           32768  2026-12-25T18:51  tidal.db-shm
-          606208  2026-12-25T18:17  tidal.db
-            1954  2026-12-22T22:38  rods.yml.bak-2026-12-22-style
-            2014  2026-12-22T22:38  rods.yml
-             123  2026-10-10T18:26  regions.yml
-             624  2026-12-25T13:14  free-rods.yml
-           12279  2026-10-10T18:24  fish.yml
-           17052  2026-12-22T22:38  config.yml.bak-2026-12-22-style
-           17054  2026-12-21T15:53  config.yml.bak-2026-12-21b
-           17052  2026-12-21T14:58  config.yml.bak-2026-12-21
-           16873  2026-11-24T17:48  config.yml.bak-2026-11-24
-           16735  2026-11-22T14:23  config.yml.bak-2026-11-22
-           16361  2026-11-20T17:34  config.yml.bak-2026-11-20
-           16357  2026-10-30T21:57  config.yml.bak
-           18018  2026-12-22T22:38  config.yml
-[18:21:08] ls /plugins/ChickenSMPAC-plus
-          415643  2026-12-25T19:19  data.yml
-            8725  2026-12-23T13:49  config.yml.bak-2026-12-23
-            8613  2026-12-20T20:22  config.yml.bak-2026-12-20-autofish
-            7820  2026-11-25T15:04  config.yml.bak-2026-11-25
-            7824  2026-11-22T14:23  config.yml.bak-2026-11-22
-            7722  2026-11-20T17:34  config.yml.bak-2026-11-20
-            6846  2026-11-13T18:13  config.yml.bak-2026-11-13c
-            5841  2026-11-13T17:47  config.yml.bak-2026-11-13b
-            5494  2026-11-13T17:38  config.yml.bak-2026-11-13
-            8726  2026-12-23T13:49  config.yml
-           72674  2026-12-10T14:50  commands-default.txt
-[18:21:09] ls /plugins/ChickenSMPLogo
-            1048  2026-12-04T19:37  config.yml
-[18:21:09] ls /plugins/ChickenSMPSpawn
-              95  2026-12-25T18:51  data.yml
-            2342  2026-12-22T22:39  config.yml.bak-2026-12-22-style
-            2306  2026-11-22T14:23  config.yml.bak-2026-11-22
-            2303  2026-11-20T17:34  config.yml.bak-2026-11-20
-            2223  2026-11-18T16:01  config.yml.bak-2026-11-18
-            2321  2026-12-22T22:39  config.yml
-[18:21:10] > mv list
-    [19:21:09 INFO]: Gurkibroky17 issued server command: /rtp overworld
-    mv list
-    [19:21:09 INFO]: ====[ Multiverse World List ]====
-    [19:21:09 INFO]: Spawn1 - NORMAL
-    [19:21:09 INFO]: Spawn2 - NORMAL
-    [19:21:09 INFO]: afk - NORMAL
-    [19:21:09 INFO]: event_lobby - NORMAL
-    [19:21:09 INFO]: world - NORMAL
-    [19:21:09 INFO]: world_nether - NETHER
-    [19:21:09 INFO]: world_the_end - THE_END
+[18:21:41] server state: running, ram 4.3 GB, disk 64.8 GB
+[18:21:42] saved /plugins/FancyHolograms/holograms.yml (8498 bytes) -> files/s2-holo.yml
+[18:21:42] saved /plugins/Tidal/regions.yml (123 bytes) -> files/s2-tidalreg.yml
+[18:21:43] saved /plugins/ChickenSMPAC-plus/config.yml (8726 bytes) -> files/s2-acplus.yml
+[18:21:43] saved /plugins/ChickenSMPLogo/config.yml (1048 bytes) -> files/s2-logo.yml
+[18:21:43] saved /plugins/ChickenSMPSpawn/config.yml (2321 bytes) -> files/s2-spawn.yml
+[18:21:43] saved /plugins/ChickenSMPNpcFX/config.yml (1085 bytes) -> files/s2-npcfx.yml
+[18:21:44] ls /plugins/Crates/crates
+            3421  2026-10-30T17:45  supreme.yml.bak
+            3426  2026-10-30T17:45  supreme.yml
+             884  2026-12-22T22:38  plust.yml.bak-2026-12-22-style
+             892  2026-12-22T22:38  plust.yml
+            3340  2026-10-30T17:45  plus.yml.bak
+            3348  2026-10-30T17:45  plus.yml
+            4392  2026-10-30T17:45  crimson.yml.bak
+            4397  2026-10-30T17:45  crimson.yml
+            3288  2026-10-30T17:45  core.yml.bak
+            3296  2026-10-30T17:45  core.yml
+            4509  2026-10-30T17:45  cherry.yml.bak
+            4515  2026-10-30T17:45  cherry.yml
+            3128  2026-10-30T17:45  basic.yml.bak
+            3135  2026-10-30T17:45  basic.yml
+[18:21:46] found /plugins/AntiFlood/config.yml:8  # In diesen Welten macht das Plugin nichts, zum Beispiel [Spawn1]
+[18:22:04] found /plugins/ChickenSMPAC-plus/config.yml:165  world: Spawn1
+[18:22:04] found /plugins/ChickenSMPAC-plus/config.yml:207  world: Spawn1
+[18:22:05] found /plugins/ChickenSMPAdmin/spawners.yml:68  Spawn1;-78;-21;331:
+[18:22:05] found /plugins/ChickenSMPAdmin/spawners.yml:86  Spawn1;-79;-21;331:
+[18:22:05] found /plugins/ChickenSMPAdmin/spawners.yml:93  Spawn1;-79;-21;332:
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:74  world: Spawn1
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:82  world: Spawn1
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:90  world: Spawn1
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:678  location: Spawn1,-202.5,-50.5,413.5
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:681  location: Spawn1,-201.5,-50.5,410.5
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:684  location: Spawn1,-200.5,-50.5,407.5
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:687  location: Spawn1,-197.5,-50.5,405.5
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:690  location: Spawn1,-194.5,-50.5,405.5
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:693  location: Spawn1,-191.5,-50.5,404.5
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:960  location: Spawn1,-189.50,-46.80,445.50
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:1008  location: Spawn1,-176.50,-44.51,425.50
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:74  world: Spawn1
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:82  world: Spawn1
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:90  world: Spawn1
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:696  location: Spawn1,-202.5,-50.5,413.5
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:699  location: Spawn1,-201.5,-50.5,410.5
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:702  location: Spawn1,-200.5,-50.5,407.5
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:705  location: Spawn1,-197.5,-50.5,405.5
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:708  location: Spawn1,-194.5,-50.5,405.5
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:711  location: Spawn1,-191.5,-50.5,404.5
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:975  location: Spawn1,-189.50,-46.80,445.50
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:1023  location: Spawn1,-176.50,-44.51,425.50
+[18:22:14] found /plugins/ChickenSMPBoss/config.yml:33  blocked-worlds: [Spawn1, afk, chickenauth_limbo, chickensmp_duels, chickensmp_dungeons, event_lobby]
+[18:22:15] found /plugins/ChickenSMPCPvP/config.yml:12  no-warmup-worlds: [Spawn1, afk]
+[18:22:18] found /plugins/ChickenSMPChickenRun/config.yml:33  world: Spawn1
+[18:22:21] found /plugins/ChickenSMPDuels/config.yml:36  spawn: {world: Spawn1, x: -187.5, y: -52.0, z: 425.5}
+[18:22:22] found /plugins/ChickenSMPDungeons/config.yml:116  world: Spawn1
+[18:22:22] found /plugins/ChickenSMPDungeons/config copy.yml:6  world: Spawn1
+[18:22:24] found /plugins/ChickenSMPEvents/config.yml:40  fallback-worlds: [Spawn1, world]
+[18:22:24] found /plugins/ChickenSMPEvents/config copy.yml:37  fallback-worlds: [Spawn1, world]
+[18:22:25] found /plugins/ChickenSMPEvents/config copy 1.yml:37  fallback-worlds: [Spawn1, world]
+[18:22:27] found /plugins/ChickenSMPGifts/config.yml:7  world: Spawn1
+[18:22:30] found /plugins/ChickenSMPLagGuard/config.yml:6  ignored-worlds: [Spawn1]
+[18:22:32] found /plugins/ChickenSMPMiniGames/config.yml:4  world: Spawn1
+[18:22:33] found /plugins/ChickenSMPNewYear/config.yml:11  world: "Spawn1"
+[18:22:40] found /plugins/ChickenSMPSpawn/data.yml:2  world: Spawn1
+[18:22:41] found /plugins/ChickenSMPStatues/config.yml:9  world: Spawn1
+[18:22:42] found /plugins/ChickenSMPStocks/config.yml:26  world: Spawn1
+[18:22:44] found /plugins/ChickenSMPWinter/config.yml:2  world: Spawn1
+[18:22:45] found /plugins/ChickenSMPWorldLoader/config.yml:6  - Spawn1
+[18:22:48] found /plugins/CookieClicker/blocks.yml:2  - Spawn1;-148;-51;412
+[18:22:48] found /plugins/CookieClicker/blocks.yml:3  - Spawn1;-173;-51;412
+[18:22:48] found /plugins/CookieClicker/blocks.yml:4  - Spawn1;-155;-51;412
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:5  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:41  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:82  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:123  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:164  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:192  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:219  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:246  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:273  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:300  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:327  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:8  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:73  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:136  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:199  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:262  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:325  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:388  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:451  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:484  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:547  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:610  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:673  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:734  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:795  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:856  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:917  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:978  world: Spawn1
+[18:24:09] found /plugins/Multiverse-Core/worlds.yml:247  minecraft:spawn1:
+[18:24:09] found /plugins/Multiverse-Core/worlds.yml:326  legacy-world-name: Spawn1
+[18:24:10] found /plugins/Multiverse-Inventories/groups.yml:11  - spawn1
+[18:24:10] found /plugins/Multiverse-Inventories/groups copy.yml:11  - spawn1
+[18:25:27] found /plugins/Multiverse-Inventories/groups/default/ImKuni.json:1  {"SURVIVAL":{"armorContents":{"0":{"==":"org.bukkit.inventory.ItemStack","DataVersion":4671,"id":"minecraft:netherite_boots","count":1,"components":{"minecraft:
+[18:26:04] found /plugins/SimpleScore/config.yml:26  '(?i)^(world|world_nether|world_the_end|spawn1|afk)$': [ 'bedrock', 'default' ]
+[18:26:16] found /plugins/Tidal/regions.yml:3  world: Spawn1
+[18:26:27] find done: 753 files read, 84 lines

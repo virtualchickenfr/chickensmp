@@ -1,0 +1,64 @@
+# ============================================================
+#  ChickenSMPSpawn
+#  /spawn  /setspawn  /spawn <player|*>  /spawn reload
+# ============================================================
+
+# Seconds you have to stand still before /spawn teleports you (0 = instant)
+warmup-seconds: 3
+cancel-on-move: true
+cancel-on-damage: true
+# Seconds between two /spawn (0 = none)
+cooldown-seconds: 10
+
+# /setspawn puts the spawn in the middle of the block and looks straight ahead
+center-on-block: true
+
+first-join:
+  teleport: true
+  # off: the first-join message comes from EconomyCore (economy/chat/chat.yml)
+  broadcast: false
+
+# Teleport EVERY player to spawn when they join (not only new ones)
+teleport-on-join: false
+
+# After death you respawn at spawn (if you have no bed / respawn anchor)
+respawn-at-spawn: true
+# true = always spawn, even with a bed
+ignore-beds: false
+
+# Falling into the void brings you back to spawn instead of killing you
+void-teleport:
+  enabled: true
+  # only in these worlds (empty = all worlds)
+  worlds:
+    - "world"
+
+particles:
+  warmup: true
+  departure: true
+  arrival: true
+
+sounds:
+  tick: "minecraft:block.note_block.hat|0.6|1.6"
+  teleport: "minecraft:entity.enderman.teleport|0.7|1.2"
+  error: "minecraft:entity.villager.no|0.7|1"
+
+messages:
+  prefix: "&#00A4FC&lSPAWN &r&7» &f"
+  warmup: "&7Teleporting to spawn in &#FCE300{seconds}s&7..."
+  actionbar: "&7Teleporting {bar} &#FCE300{seconds}s"
+  actionbar-cancelled: "&#FC0000&lTeleport cancelled"
+  teleported: "{prefix}&fWelcome back to spawn."
+  title: ""
+  subtitle: ""
+  cancelled-move: "{prefix}&cTeleport cancelled - you moved."
+  cancelled-damage: "{prefix}&cTeleport cancelled - you took damage."
+  already-teleporting: "{prefix}&cYou are already teleporting."
+  cooldown: "{prefix}&cWait &#FCE300{seconds}s &cbefore using /spawn again."
+  first-join: "&#00FC00&lNEW &r&7» &fWelcome &#00FC99{player} &fto &#00A4FCChickenSMP&f. &7(#{number})"
+  set: "{prefix}&#00FC00Spawn set to &#FCE300{location}&#00FC00."
+  sent-others: "{prefix}Sent &#00FC99{player} &fto spawn."
+  reloaded: "{prefix}&#00FC00Reloaded. Spawn: &#FCE300{location}"
+  player-not-found: "{prefix}&cPlayer &#00FC99{player} &cis not online."
+  players-only: "{prefix}&cOnly players can do that."
+  no-permission: "{prefix}&cYou don't have permission."

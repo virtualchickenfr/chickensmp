@@ -1,0 +1,51 @@
+# ChickenSMPNpcFX - NPC behaviour (key = FancyNpcs NPC name).
+# calm.turn-to-player: the NPC looks at players within turn-distance blocks
+# (wear / companion / aura sections can add cosmetics again, see config.yml.bak-wings)
+npcs:
+  discord:
+    calm:
+      turn-to-player: true
+      turn-distance: 6
+  media:
+    calm:
+      turn-to-player: true
+      turn-distance: 6
+  settings:
+    calm:
+      turn-to-player: true
+      turn-distance: 6
+  shop:
+    calm:
+      turn-to-player: true
+      turn-distance: 6
+  ah:
+    calm:
+      turn-to-player: true
+      turn-distance: 6
+  daily:
+    calm:
+      turn-to-player: true
+      turn-distance: 6
+  orders:
+    calm:
+      turn-to-player: true
+      turn-distance: 6
+  help:
+    calm:
+      turn-to-player: false # wings need the NPC to stand still
+  store:
+    calm:
+      turn-to-player: true
+      turn-distance: 6
+  quests:
+    calm:
+      turn-to-player: true
+      turn-distance: 6
+  killeffects:
+    calm:
+      turn-to-player: true
+      turn-distance: 6
+  eventhost:
+    calm:
+      turn-to-player: true
+      turn-distance: 6

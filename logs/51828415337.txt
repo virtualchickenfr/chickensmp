@@ -1,0 +1,109 @@
+run 51828415337 – spawn setup: read 2
+
+[18:21:41] server state: running, ram 4.3 GB, disk 64.8 GB
+[18:21:42] saved /plugins/FancyHolograms/holograms.yml (8498 bytes) -> files/s2-holo.yml
+[18:21:42] saved /plugins/Tidal/regions.yml (123 bytes) -> files/s2-tidalreg.yml
+[18:21:43] saved /plugins/ChickenSMPAC-plus/config.yml (8726 bytes) -> files/s2-acplus.yml
+[18:21:43] saved /plugins/ChickenSMPLogo/config.yml (1048 bytes) -> files/s2-logo.yml
+[18:21:43] saved /plugins/ChickenSMPSpawn/config.yml (2321 bytes) -> files/s2-spawn.yml
+[18:21:43] saved /plugins/ChickenSMPNpcFX/config.yml (1085 bytes) -> files/s2-npcfx.yml
+[18:21:44] ls /plugins/Crates/crates
+            3421  2026-10-30T17:45  supreme.yml.bak
+            3426  2026-10-30T17:45  supreme.yml
+             884  2026-12-22T22:38  plust.yml.bak-2026-12-22-style
+             892  2026-12-22T22:38  plust.yml
+            3340  2026-10-30T17:45  plus.yml.bak
+            3348  2026-10-30T17:45  plus.yml
+            4392  2026-10-30T17:45  crimson.yml.bak
+            4397  2026-10-30T17:45  crimson.yml
+            3288  2026-10-30T17:45  core.yml.bak
+            3296  2026-10-30T17:45  core.yml
+            4509  2026-10-30T17:45  cherry.yml.bak
+            4515  2026-10-30T17:45  cherry.yml
+            3128  2026-10-30T17:45  basic.yml.bak
+            3135  2026-10-30T17:45  basic.yml
+[18:21:46] found /plugins/AntiFlood/config.yml:8  # In diesen Welten macht das Plugin nichts, zum Beispiel [Spawn1]
+[18:22:04] found /plugins/ChickenSMPAC-plus/config.yml:165  world: Spawn1
+[18:22:04] found /plugins/ChickenSMPAC-plus/config.yml:207  world: Spawn1
+[18:22:05] found /plugins/ChickenSMPAdmin/spawners.yml:68  Spawn1;-78;-21;331:
+[18:22:05] found /plugins/ChickenSMPAdmin/spawners.yml:86  Spawn1;-79;-21;331:
+[18:22:05] found /plugins/ChickenSMPAdmin/spawners.yml:93  Spawn1;-79;-21;332:
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:74  world: Spawn1
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:82  world: Spawn1
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:90  world: Spawn1
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:678  location: Spawn1,-202.5,-50.5,413.5
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:681  location: Spawn1,-201.5,-50.5,410.5
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:684  location: Spawn1,-200.5,-50.5,407.5
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:687  location: Spawn1,-197.5,-50.5,405.5
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:690  location: Spawn1,-194.5,-50.5,405.5
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:693  location: Spawn1,-191.5,-50.5,404.5
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:960  location: Spawn1,-189.50,-46.80,445.50
+[18:22:13] found /plugins/ChickenSMPBoards/config.yml:1008  location: Spawn1,-176.50,-44.51,425.50
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:74  world: Spawn1
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:82  world: Spawn1
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:90  world: Spawn1
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:696  location: Spawn1,-202.5,-50.5,413.5
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:699  location: Spawn1,-201.5,-50.5,410.5
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:702  location: Spawn1,-200.5,-50.5,407.5
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:705  location: Spawn1,-197.5,-50.5,405.5
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:708  location: Spawn1,-194.5,-50.5,405.5
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:711  location: Spawn1,-191.5,-50.5,404.5
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:975  location: Spawn1,-189.50,-46.80,445.50
+[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:1023  location: Spawn1,-176.50,-44.51,425.50
+[18:22:14] found /plugins/ChickenSMPBoss/config.yml:33  blocked-worlds: [Spawn1, afk, chickenauth_limbo, chickensmp_duels, chickensmp_dungeons, event_lobby]
+[18:22:15] found /plugins/ChickenSMPCPvP/config.yml:12  no-warmup-worlds: [Spawn1, afk]
+[18:22:18] found /plugins/ChickenSMPChickenRun/config.yml:33  world: Spawn1
+[18:22:21] found /plugins/ChickenSMPDuels/config.yml:36  spawn: {world: Spawn1, x: -187.5, y: -52.0, z: 425.5}
+[18:22:22] found /plugins/ChickenSMPDungeons/config.yml:116  world: Spawn1
+[18:22:22] found /plugins/ChickenSMPDungeons/config copy.yml:6  world: Spawn1
+[18:22:24] found /plugins/ChickenSMPEvents/config.yml:40  fallback-worlds: [Spawn1, world]
+[18:22:24] found /plugins/ChickenSMPEvents/config copy.yml:37  fallback-worlds: [Spawn1, world]
+[18:22:25] found /plugins/ChickenSMPEvents/config copy 1.yml:37  fallback-worlds: [Spawn1, world]
+[18:22:27] found /plugins/ChickenSMPGifts/config.yml:7  world: Spawn1
+[18:22:30] found /plugins/ChickenSMPLagGuard/config.yml:6  ignored-worlds: [Spawn1]
+[18:22:32] found /plugins/ChickenSMPMiniGames/config.yml:4  world: Spawn1
+[18:22:33] found /plugins/ChickenSMPNewYear/config.yml:11  world: "Spawn1"
+[18:22:40] found /plugins/ChickenSMPSpawn/data.yml:2  world: Spawn1
+[18:22:41] found /plugins/ChickenSMPStatues/config.yml:9  world: Spawn1
+[18:22:42] found /plugins/ChickenSMPStocks/config.yml:26  world: Spawn1
+[18:22:44] found /plugins/ChickenSMPWinter/config.yml:2  world: Spawn1
+[18:22:45] found /plugins/ChickenSMPWorldLoader/config.yml:6  - Spawn1
+[18:22:48] found /plugins/CookieClicker/blocks.yml:2  - Spawn1;-148;-51;412
+[18:22:48] found /plugins/CookieClicker/blocks.yml:3  - Spawn1;-173;-51;412
+[18:22:48] found /plugins/CookieClicker/blocks.yml:4  - Spawn1;-155;-51;412
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:5  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:41  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:82  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:123  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:164  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:192  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:219  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:246  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:273  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:300  world: Spawn1
+[18:23:28] found /plugins/FancyHolograms/holograms.yml:327  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:8  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:73  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:136  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:199  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:262  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:325  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:388  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:451  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:484  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:547  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:610  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:673  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:734  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:795  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:856  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:917  world: Spawn1
+[18:23:30] found /plugins/FancyNpcs/npcs.yml:978  world: Spawn1
+[18:24:09] found /plugins/Multiverse-Core/worlds.yml:247  minecraft:spawn1:
+[18:24:09] found /plugins/Multiverse-Core/worlds.yml:326  legacy-world-name: Spawn1
+[18:24:10] found /plugins/Multiverse-Inventories/groups.yml:11  - spawn1
+[18:24:10] found /plugins/Multiverse-Inventories/groups copy.yml:11  - spawn1
+[18:25:27] found /plugins/Multiverse-Inventories/groups/default/ImKuni.json:1  {"SURVIVAL":{"armorContents":{"0":{"==":"org.bukkit.inventory.ItemStack","DataVersion":4671,"id":"minecraft:netherite_boots","count":1,"components":{"minecraft:
+[18:26:04] found /plugins/SimpleScore/config.yml:26  '(?i)^(world|world_nether|world_the_end|spawn1|afk)$': [ 'bedrock', 'default' ]
+[18:26:16] found /plugins/Tidal/regions.yml:3  world: Spawn1
+[18:26:27] find done: 753 files read, 84 lines
