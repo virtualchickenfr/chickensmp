@@ -1,0 +1,79 @@
+run 51815503371 – back online check
+
+[16:35:54] server state: running, ram 3.4 GB, disk 64.8 GB
+[16:35:56] > list
+    list
+    [17:35:54 INFO]: There are 8 of a max of 500 players online: _EMK4_, Globetroper42, Fuzed_d, 2acceike, Klopps_der_Mops, Gurkibroky17, dreaaaaammmaaa, .SixBeatle8346
+[16:35:58] > tps
+    tps
+    [17:35:56 INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 20.0
+[16:35:59] > plugins
+    plugins
+    [17:35:58 INFO]: ℹ Server Plugins (91):
+    [17:35:58 INFO]: Paper Plugins (3):
+    [17:35:58 INFO]:  - AdvancedServerList, FancyHolograms, FancyNpcs
+    [17:35:58 INFO]: Bukkit Plugins (88):
+    [17:35:58 INFO]:  - AntiFlood, AttributeSwapFixer, Auction, AuraOwner, AxiomPaper, CheatGuard, ChickenQuests, ChickenSMPAC, ChickenSMPAC-plus, ChickenSMPAdmin
+    [17:35:58 INFO]:  ChickenSMPAirdrop, ChickenSMPAntiLag, ChickenSMPAntiXray, ChickenSMPApp, ChickenSMPAuth, ChickenSMPAutoFish, ChickenSMPBloodMoon, ChickenSMPBoards, ChickenSMPBorderFix, ChickenSMPBoss
+    [17:35:58 INFO]:  ChickenSMPChat, ChickenSMPChickenRun, ChickenSMPCodes, ChickenSMPCPvP, ChickenSMPDaily, ChickenSMPDuels, ChickenSMPDungeons, ChickenSMPEnderchest, ChickenSMPEvents, ChickenSMPExtras
+    [17:35:58 INFO]:  ChickenSMPFarms, ChickenSMPGifts, ChickenSMPGuiClean, ChickenSMPInput, ChickenSMPJoinAlert, ChickenSMPKeyAll, ChickenSMPKillEffects, ChickenSMPLagGuard, ChickenSMPLogo, ChickenSMPMiniGames
+    [17:35:58 INFO]:  ChickenSMPMoneyBat, ChickenSMPNewYear, ChickenSMPNick, ChickenSMPNpcFX, ChickenSMPPackHost, ChickenSMPPayHistory, ChickenSMPReferral, ChickenSMPRestart, ChickenSMPShield, ChickenSMPSign
+    [17:35:58 INFO]:  ChickenSMPSpawn, ChickenSMPStocks, ChickenSMPTotemPop, ChickenSMPTpAll, ChickenSMPWebAdmin, ChickenSMPWinter, ChickenSMPWorldLoader, Chunky, CoinFlip, CookieClicker
+    [17:35:58 INFO]:  Crates, EconomyCore, FakeMaxPlayers, floodgate, Geyser-Spigot, GrimAC, LowestPrefix, LuckPerms, Maintenance, mongodb-driver
+    [17:35:58 INFO]:  Multiverse-Core, Multiverse-Inventories, Multiverse-Portals, Order, packetevents, PlaceholderAPI, RayGuard, RtpLock, SimpleScore, TAB
+    [17:35:58 INFO]:  Tidal, Vault, ViaBackwards, ViaRewind, ViaVersion, voicechat, WorldEdit, WorldGuard
+[16:36:01] > money Fuzed_d
+    money Fuzed_d
+    [17:35:59 INFO]: Players only.
+[16:36:02] log /logs/latest.log (4900 chars, grep ERROR\]|corrupt|malformed|SQLITE|Could not load|Error occurred|Done \(|observe-only|recover|unknown world|EconomyCore\] )
+-----8<-----
+[17:22:18] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/xerial/sqlite-jdbc/x.x.x.x/sqlite-jdbc-3.47.1.0.jar
+[17:22:18] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loading 4 libraries... please wait
+[17:22:18] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-sync/5.3.0/mongodb-driver-sync-5.3.0.jar
+[17:22:18] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/bson/5.3.0/bson-5.3.0.jar
+[17:22:18] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-core/5.3.0/mongodb-driver-core-5.3.0.jar
+[17:22:18] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/bson-record-codec/5.3.0/bson-record-codec-5.3.0.jar
+[17:22:18] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar
+[17:22:18] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+[17:22:18] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/xerial/sqlite-jdbc/x.x.x.x/sqlite-jdbc-3.47.1.0.jar
+[17:22:18] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+[17:22:18] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/com/google/protobuf/protobuf-java/4.26.1/protobuf-java-4.26.1.jar
+[17:22:18] [Server thread/INFO]: [SpigotLibraryLoader] [Auction] Loaded library /home/container/libraries/org/xerial/sqlite-jdbc/x.x.x.x/sqlite-jdbc-3.47.1.0.jar
+[17:22:18] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/xerial/sqlite-jdbc/x.x.x.x/sqlite-jdbc-3.47.1.0.jar
+[17:22:24] [Server thread/INFO]: [EconomyCore] Loading server plugin EconomyCore v1.0.9
+[17:22:29] [Server thread/INFO]: [grim-datastore] [grim-datastore] SQLite engine 3.49.1 — using modern dialect
+[17:22:30] [Server thread/INFO]: [ChickenSMPAC]  v2.1.0 | storage: SQLITE | 8 templates | 13 modules | PlaceholderAPI: hooked | enabled in 71ms
+[17:22:30] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Crates-sqlite - Starting...
+[17:22:30] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] Crates-sqlite - Added connection org.sqlite.jdbc4.JDBC4Connection@358164b6
+[17:22:30] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Crates-sqlite - Start completed.
+[17:22:30] [Server thread/INFO]: [Crates] Connected to SQLite successfully.
+[17:22:30] [Server thread/INFO]: [EconomyCore] Enabling EconomyCore v1.0.9
+[17:22:30] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] EconomyCore-sqlite - Starting...
+[17:22:30] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] EconomyCore-sqlite - Added connection org.sqlite.jdbc4.JDBC4Connection@471d375e
+[17:22:30] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] EconomyCore-sqlite - Start completed.
+[17:22:30] [Server thread/INFO]: [EconomyCore] Connected to SQLite successfully.
+[17:22:30] [Server thread/INFO]: [EconomyCore] [Kits] Loaded 9 kit(s).
+[17:22:31] [Server thread/INFO]: [EconomyCore] Vault economy hooked.
+[17:22:31] [Server thread/INFO]: [EconomyCore] PlaceholderAPI hooked.
+[17:22:31] [Server thread/INFO]: [EconomyCore] PacketEvents hooked — team sign search + client-side worth GUI + mythic tool lore enabled.
+[17:22:31] [Server thread/INFO]: [EconomyCore] EconomyCore v1.0.9 enabled.
+[17:22:32] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Auction-sqlite - Starting...
+[17:22:32] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] Auction-sqlite - Added connection org.sqlite.jdbc4.JDBC4Connection@1cb94e76
+[17:22:32] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Auction-sqlite - Start completed.
+[17:22:32] [Server thread/INFO]: [Auction] Connected to SQLite successfully.
+[17:22:32] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Order-sqlite - Starting...
+[17:22:32] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] Order-sqlite - Added connection org.sqlite.jdbc4.JDBC4Connection@4fcde1da
+[17:22:32] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Order-sqlite - Start completed.
+[17:22:32] [Server thread/INFO]: [Order] Connected to SQLite successfully.
+[17:22:34] [Server thread/INFO]: [CheatGuard] observe-only is on: nobody is set back or punished.
+[17:22:40] [Server thread/INFO]: [Geyser-Spigot] Done (3.617s)! Run /geyser help for help!
+[17:22:42] [Server thread/INFO]: Done (31.136s)! For help, type "help"
+-----8<-----
+[16:36:02] ls /plugins/EconomyCore
+           39470  2026-12-10T20:41  ec-db.tar.gz
+          352256  2026-12-10T20:37  database.db.stale-2026-12-10
+          107152  2026-12-25T17:32  database.db-wal
+           32768  2026-12-25T17:32  database.db-shm
+          921600  2026-12-25T17:22  database.db
+    d       4096  2026-12-10T20:36  config
+    d       4096  2026-12-10T20:36  economy
