@@ -1,0 +1,441 @@
+run 51832821113 – Spawn2: NPCs
+
+[18:58:12] server state: running, ram 4.6 GB, disk 64.8 GB
+[18:58:14] > npc create rankplus2 --location -8.5 65 31.5 --world Spawn2
+    npc create rankplus2 --location -8.5 65 31.5 --world Spawn2
+    [19:58:13 INFO]: [FancyNpcs] NPC rankplus2 has been created.
+    [19:58:14 INFO]: [+] ramakoreis21
+    [19:58:14 INFO]: ramakoreis21[/x.x.x.x:12694] logged in with entity id 325052 at ([world]-8.5, 63.0, 2.5)
+[18:58:16] > npc displayname rankplus2 <empty>
+    npc displayname rankplus2 <empty>
+    [19:58:15 INFO]: [FancyNpcs] NPC rankplus2 is no longer showing display name.
+[18:58:18] > npc action rankplus2 ANY_CLICK add player_command rankplus
+    npc action rankplus2 ANY_CLICK add player_command rankplus
+    [19:58:16 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[18:58:20] > npc skin rankplus2 @mirror
+    npc skin rankplus2 @mirror
+    [19:58:18 INFO]: [FancyNpcs] NPC rankplus2 is now mirroring player skin.
+    [19:58:19 INFO]: ramakoreis21 lost connection: Disconnected
+    [19:58:19 INFO]: [voicechat] Disconnecting client ramakoreis21
+    [19:58:19 INFO]: [-] ramakoreis21
+[18:58:21] > npc rotate rankplus2 180 0
+    npc rotate rankplus2 180 0
+    [19:58:20 INFO]: [FancyNpcs] NPC rankplus2 has been rotated to yaw 180.0 and pitch 0.0.
+    [19:58:21 INFO]: Klopps_der_Mops: welcome
+[18:58:23] > npc turn_to_player rankplus2 true
+    [19:58:21 INFO]: ADMIN » Added 100 shards to Klopps_der_Mops. New total: 1.64K.
+    npc turn_to_player rankplus2 true
+    [19:58:21 INFO]: [FancyNpcs] NPC rankplus2 is now turning to player.
+[18:58:25] > npc collidable rankplus2 false
+    npc collidable rankplus2 false
+    [19:58:23 INFO]: [FancyNpcs] NPC rankplus2 is no longer collidable.
+    [19:58:24 INFO]: Klopps_der_Mops issued server command: /shop
+[18:58:26] > npc glowing rankplus2 aqua
+    npc glowing rankplus2 aqua
+    [19:58:25 INFO]: [FancyNpcs] NPC rankplus2 is now glowing in Aqua.
+[18:58:28] > npc create rankcore2 --location -12.5 65 31.5 --world Spawn2
+    npc create rankcore2 --location -12.5 65 31.5 --world Spawn2
+    [19:58:26 INFO]: [FancyNpcs] NPC rankcore2 has been created.
+[18:58:30] > npc displayname rankcore2 <empty>
+    npc displayname rankcore2 <empty>
+    [19:58:28 INFO]: [FancyNpcs] NPC rankcore2 is no longer showing display name.
+    [19:58:29 INFO]: FAKE_Lukas14: welcome
+    [19:58:29 INFO]: ADMIN » Added 100 shards to FAKE_Lukas14. New total: 1.51K.
+[18:58:31] > npc action rankcore2 ANY_CLICK add player_command rankelite
+    npc action rankcore2 ANY_CLICK add player_command rankelite
+    [19:58:30 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[18:58:33] > npc skin rankcore2 @mirror
+    npc skin rankcore2 @mirror
+    [19:58:32 INFO]: [FancyNpcs] NPC rankcore2 is now mirroring player skin.
+[18:58:35] > npc rotate rankcore2 180 0
+    npc rotate rankcore2 180 0
+    [19:58:33 INFO]: [FancyNpcs] NPC rankcore2 has been rotated to yaw 180.0 and pitch 0.0.
+[18:58:36] > npc turn_to_player rankcore2 true
+    npc turn_to_player rankcore2 true
+    [19:58:35 INFO]: [FancyNpcs] NPC rankcore2 is now turning to player.
+[18:58:38] > npc collidable rankcore2 false
+    npc collidable rankcore2 false
+    [19:58:37 INFO]: [FancyNpcs] NPC rankcore2 is no longer collidable.
+[18:58:40] > npc glowing rankcore2 green
+    npc glowing rankcore2 green
+    [19:58:38 INFO]: [FancyNpcs] NPC rankcore2 is now glowing in Green.
+[18:58:42] > npc create ranksupreme2 --location -16.5 65 31.5 --world Spawn2
+    npc create ranksupreme2 --location -16.5 65 31.5 --world Spawn2
+    [19:58:40 INFO]: [FancyNpcs] NPC ranksupreme2 has been created.
+[18:58:43] > npc displayname ranksupreme2 <empty>
+    npc displayname ranksupreme2 <empty>
+    [19:58:42 INFO]: [FancyNpcs] NPC ranksupreme2 is no longer showing display name.
+[18:58:45] > npc action ranksupreme2 ANY_CLICK add player_command ranksupreme
+    npc action ranksupreme2 ANY_CLICK add player_command ranksupreme
+    [19:58:43 INFO]: FAKE_Lukas14 issued server command: /delhome 1
+    [19:58:43 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+    [19:58:43 INFO]: Klopps_der_Mops issued server command: /shop
+[18:58:47] > npc skin ranksupreme2 @mirror
+    npc skin ranksupreme2 @mirror
+    [19:58:45 INFO]: [FancyNpcs] NPC ranksupreme2 is now mirroring player skin.
+[18:58:48] > npc rotate ranksupreme2 180 0
+    [19:58:47 INFO]: FAKE_Lukas14 issued server command: /sethome why
+    npc rotate ranksupreme2 180 0
+    [19:58:47 INFO]: [FancyNpcs] NPC ranksupreme2 has been rotated to yaw 180.0 and pitch 0.0.
+[18:58:50] > npc turn_to_player ranksupreme2 true
+    npc turn_to_player ranksupreme2 true
+    [19:58:48 INFO]: [FancyNpcs] NPC ranksupreme2 is now turning to player.
+[18:58:52] > npc collidable ranksupreme2 false
+    npc collidable ranksupreme2 false
+    [19:58:50 INFO]: [FancyNpcs] NPC ranksupreme2 is no longer collidable.
+[18:58:53] > npc glowing ranksupreme2 dark_purple
+    npc glowing ranksupreme2 dark_purple
+    [19:58:52 INFO]: [FancyNpcs] NPC ranksupreme2 is now glowing in Dark Purple.
+[18:58:55] > npc create rankprestige2 --location -20.5 65 31.5 --world Spawn2
+    npc create rankprestige2 --location -20.5 65 31.5 --world Spawn2
+    [19:58:53 INFO]: [FancyNpcs] NPC rankprestige2 has been created.
+[18:58:57] > npc displayname rankprestige2 <empty>
+    npc displayname rankprestige2 <empty>
+    [19:58:55 INFO]: [FancyNpcs] NPC rankprestige2 is no longer showing display name.
+[18:58:58] > npc action rankprestige2 ANY_CLICK add player_command rankprestige
+    npc action rankprestige2 ANY_CLICK add player_command rankprestige
+    [19:58:57 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+    [19:58:57 INFO]: Klopps_der_Mops issued server command: /shop
+[18:59:00] > npc skin rankprestige2 @mirror
+    npc skin rankprestige2 @mirror
+    [19:58:59 INFO]: [FancyNpcs] NPC rankprestige2 is now mirroring player skin.
+[18:59:02] > npc rotate rankprestige2 180 0
+    npc rotate rankprestige2 180 0
+    [19:59:00 INFO]: [FancyNpcs] NPC rankprestige2 has been rotated to yaw 180.0 and pitch 0.0.
+[18:59:03] > npc turn_to_player rankprestige2 true
+    npc turn_to_player rankprestige2 true
+    [19:59:02 INFO]: [FancyNpcs] NPC rankprestige2 is now turning to player.
+[18:59:05] > npc collidable rankprestige2 false
+    npc collidable rankprestige2 false
+    [19:59:04 INFO]: [FancyNpcs] NPC rankprestige2 is no longer collidable.
+[18:59:07] > npc glowing rankprestige2 gold
+    npc glowing rankprestige2 gold
+    [19:59:05 INFO]: [FancyNpcs] NPC rankprestige2 is now glowing in Gold.
+[18:59:08] > npc create help2 --location 21.5 65 31.5 --world Spawn2
+    npc create help2 --location 21.5 65 31.5 --world Spawn2
+    [19:59:07 INFO]: [FancyNpcs] NPC help2 has been created.
+[18:59:10] > npc displayname help2 <empty>
+    npc displayname help2 <empty>
+    [19:59:09 INFO]: [FancyNpcs] NPC help2 is no longer showing display name.
+[18:59:12] > npc action help2 ANY_CLICK add player_command help
+    npc action help2 ANY_CLICK add player_command help
+    [19:59:10 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[18:59:14] > npc skin help2 help_whiteeyes.png
+    npc skin help2 help_whiteeyes.png
+    [19:59:12 INFO]: [FancyNpcs] NPC help2 is now using the help_whiteeyes.png skin.
+[18:59:15] > npc rotate help2 180 0
+    npc rotate help2 180 0
+    [19:59:14 INFO]: [FancyNpcs] NPC help2 has been rotated to yaw 180.0 and pitch 0.0.
+[18:59:17] > npc turn_to_player help2 true
+    npc turn_to_player help2 true
+    [19:59:15 INFO]: [FancyNpcs] NPC help2 is now turning to player.
+[18:59:19] > npc collidable help2 false
+    npc collidable help2 false
+    [19:59:17 INFO]: [FancyNpcs] NPC help2 is no longer collidable.
+[18:59:20] > npc create settings2 --location 17.5 65 31.5 --world Spawn2
+    npc create settings2 --location 17.5 65 31.5 --world Spawn2
+    [19:59:19 INFO]: [FancyNpcs] NPC settings2 has been created.
+[18:59:22] > npc displayname settings2 <empty>
+    npc displayname settings2 <empty>
+    [19:59:20 INFO]: [FancyNpcs] NPC settings2 is no longer showing display name.
+[18:59:24] > npc action settings2 ANY_CLICK add player_command settings
+    npc action settings2 ANY_CLICK add player_command settings
+    [19:59:22 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[18:59:25] > npc skin settings2 tarukino
+    npc skin settings2 tarukino
+    [19:59:24 INFO]: [FancyNpcs] NPC settings2 is now using the tarukino skin.
+    [19:59:24 INFO]: Klopps_der_Mops issued server command: /shop
+[18:59:27] > npc rotate settings2 180 0
+    npc rotate settings2 180 0
+    [19:59:25 INFO]: [FancyNpcs] NPC settings2 has been rotated to yaw 180.0 and pitch 0.0.
+[18:59:29] > npc turn_to_player settings2 true
+    npc turn_to_player settings2 true
+    [19:59:27 INFO]: [FancyNpcs] NPC settings2 is now turning to player.
+[18:59:30] > npc collidable settings2 false
+    npc collidable settings2 false
+    [19:59:29 INFO]: [FancyNpcs] NPC settings2 is no longer collidable.
+[18:59:32] > npc create discord2 --location 13.5 65 31.5 --world Spawn2
+    npc create discord2 --location 13.5 65 31.5 --world Spawn2
+    [19:59:31 INFO]: [FancyNpcs] NPC discord2 has been created.
+[18:59:34] > npc displayname discord2 <empty>
+    npc displayname discord2 <empty>
+    [19:59:32 INFO]: [FancyNpcs] NPC discord2 is no longer showing display name.
+[18:59:35] > npc action discord2 ANY_CLICK add player_command discord
+    npc action discord2 ANY_CLICK add player_command discord
+    [19:59:34 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[18:59:37] > npc skin discord2 Fuzed_d
+    npc skin discord2 Fuzed_d
+    [19:59:36 INFO]: [FancyNpcs] NPC discord2 is now using the Fuzed_d skin.
+    [19:59:36 INFO]: FAKE_Lukas14 issued server command: /home 1
+[18:59:39] > npc rotate discord2 180 0
+    npc rotate discord2 180 0
+    [19:59:37 INFO]: [FancyNpcs] NPC discord2 has been rotated to yaw 180.0 and pitch 0.0.
+[18:59:41] > npc turn_to_player discord2 true
+    npc turn_to_player discord2 true
+    [19:59:39 INFO]: [FancyNpcs] NPC discord2 is now turning to player.
+[18:59:42] > npc collidable discord2 false
+    npc collidable discord2 false
+    [19:59:41 INFO]: [FancyNpcs] NPC discord2 is no longer collidable.
+[18:59:44] > npc create media2 --location 9.5 65 31.5 --world Spawn2
+    npc create media2 --location 9.5 65 31.5 --world Spawn2
+    [19:59:42 INFO]: [FancyNpcs] NPC media2 has been created.
+[18:59:46] > npc displayname media2 <empty>
+    npc displayname media2 <empty>
+    [19:59:44 INFO]: [FancyNpcs] NPC media2 is no longer showing display name.
+[18:59:47] > npc action media2 ANY_CLICK add player_command media
+    npc action media2 ANY_CLICK add player_command media
+    [19:59:46 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[18:59:49] > npc skin media2 claxsin
+    npc skin media2 claxsin
+    [19:59:47 INFO]: [FancyNpcs] NPC media2 is now using the claxsin skin.
+    [19:59:48 INFO]: Gurkibroky17 issued server command: /sell
+[18:59:51] > npc rotate media2 180 0
+    npc rotate media2 180 0
+    [19:59:49 INFO]: [FancyNpcs] NPC media2 has been rotated to yaw 180.0 and pitch 0.0.
+[18:59:52] > npc turn_to_player media2 true
+    npc turn_to_player media2 true
+    [19:59:51 INFO]: [FancyNpcs] NPC media2 is now turning to player.
+[18:59:54] > npc collidable media2 false
+    npc collidable media2 false
+    [19:59:52 INFO]: [FancyNpcs] NPC media2 is no longer collidable.
+[18:59:56] > npc create orders2 --location 48.5 65 5.5 --world Spawn2
+    npc create orders2 --location 48.5 65 5.5 --world Spawn2
+    [19:59:54 INFO]: [FancyNpcs] NPC orders2 has been created.
+    [19:59:55 INFO]: Gurkibroky17 issued server command: /home 4
+[18:59:57] > npc displayname orders2 <empty>
+    npc displayname orders2 <empty>
+    [19:59:56 INFO]: [FancyNpcs] NPC orders2 is no longer showing display name.
+[18:59:59] > npc action orders2 ANY_CLICK add player_command orders
+    npc action orders2 ANY_CLICK add player_command orders
+    [19:59:58 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:00:01] > npc skin orders2 pker5
+    npc skin orders2 pker5
+    [19:59:59 INFO]: [FancyNpcs] NPC orders2 is now using the pker5 skin.
+[19:00:02] > npc rotate orders2 0 0
+    npc rotate orders2 0 0
+    [20:00:01 INFO]: [FancyNpcs] NPC orders2 has been rotated to yaw 0.0 and pitch 0.0.
+[19:00:04] > npc turn_to_player orders2 true
+    npc turn_to_player orders2 true
+    [20:00:03 INFO]: [FancyNpcs] NPC orders2 is now turning to player.
+[19:00:06] > npc collidable orders2 false
+    npc collidable orders2 false
+    [20:00:04 INFO]: [FancyNpcs] NPC orders2 is no longer collidable.
+[19:00:08] > npc create quests2 --location 63.5 65 5.5 --world Spawn2
+    npc create quests2 --location 63.5 65 5.5 --world Spawn2
+    [20:00:06 INFO]: [FancyNpcs] NPC quests2 has been created.
+[19:00:09] > npc displayname quests2 <empty>
+    [20:00:07 INFO]: 
+    [20:00:07 INFO]: KEYALL » Type W in chat to claim 1x Basic Key! (60s)
+    [20:00:07 INFO]: 
+    [20:00:07 INFO]: [ChickenSMPExtras] Key claim open: 1x basic for 60s
+    [20:00:07 INFO]: [ChickenSMPKeyAll] Ran as console: /claimkeys start basic 1 60 Basic Key
+    [20:00:07 INFO]: KEYALL » Everyone received 1x Basic Key. (7 players)
+    npc displayname quests2 <empty>
+    [20:00:08 INFO]: [FancyNpcs] NPC quests2 is no longer showing display name.
+[19:00:11] > npc action quests2 ANY_CLICK add player_command quests
+    npc action quests2 ANY_CLICK add player_command quests
+    [20:00:09 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+    [20:00:10 INFO]: MEDIA ▶ Gurkibroky17: W
+    [20:00:10 INFO]: KEYS » add 1 basic key(s) for Gurkibroky17. Balance: 16.
+[19:00:13] > npc skin quests2 CarbonCPVP
+    npc skin quests2 CarbonCPVP
+    [20:00:11 INFO]: [FancyNpcs] NPC quests2 is now using the CarbonCPVP skin.
+[19:00:14] > npc rotate quests2 0 0
+    npc rotate quests2 0 0
+    [20:00:13 INFO]: [FancyNpcs] NPC quests2 has been rotated to yaw 0.0 and pitch 0.0.
+[19:00:16] > npc turn_to_player quests2 true
+    npc turn_to_player quests2 true
+    [20:00:14 INFO]: [FancyNpcs] NPC quests2 is now turning to player.
+[19:00:18] > npc collidable quests2 false
+    npc collidable quests2 false
+    [20:00:16 INFO]: [FancyNpcs] NPC quests2 is no longer collidable.
+    [20:00:17 INFO]: FAKE_Lukas14: W
+    [20:00:17 INFO]: KEYS » add 1 basic key(s) for FAKE_Lukas14. Balance: 4.
+[19:00:19] > npc create killeffects2 --location 78.5 65 5.5 --world Spawn2
+    npc create killeffects2 --location 78.5 65 5.5 --world Spawn2
+    [20:00:18 INFO]: [FancyNpcs] NPC killeffects2 has been created.
+[19:00:21] > npc displayname killeffects2 <empty>
+    npc displayname killeffects2 <empty>
+    [20:00:20 INFO]: [FancyNpcs] NPC killeffects2 is no longer showing display name.
+[19:00:23] > npc action killeffects2 ANY_CLICK add player_command ke
+    npc action killeffects2 ANY_CLICK add player_command ke
+    [20:00:21 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+    [20:00:22 INFO]: [ChickenSMPAdmin] [Log] Gurkibroky17 sold 93 items from skeleton spawner world;2470;-6;-1966 for $93
+[19:00:24] > npc skin killeffects2 @mirror
+    npc skin killeffects2 @mirror
+    [20:00:23 INFO]: [FancyNpcs] NPC killeffects2 is now mirroring player skin.
+[19:00:26] > npc rotate killeffects2 0 0
+    npc rotate killeffects2 0 0
+    [20:00:25 INFO]: [FancyNpcs] NPC killeffects2 has been rotated to yaw 0.0 and pitch 0.0.
+[19:00:28] > npc turn_to_player killeffects2 true
+    npc turn_to_player killeffects2 true
+    [20:00:26 INFO]: [FancyNpcs] NPC killeffects2 is now turning to player.
+[19:00:30] > npc collidable killeffects2 false
+    npc collidable killeffects2 false
+    [20:00:28 INFO]: [FancyNpcs] NPC killeffects2 is no longer collidable.
+[19:00:31] > npc create ah2 --location 33.5 65 23.5 --world Spawn2
+    npc create ah2 --location 33.5 65 23.5 --world Spawn2
+    [20:00:30 INFO]: [FancyNpcs] NPC ah2 has been created.
+[19:00:33] > npc displayname ah2 <empty>
+    npc displayname ah2 <empty>
+    [20:00:31 INFO]: [FancyNpcs] NPC ah2 is no longer showing display name.
+[19:00:35] > npc action ah2 ANY_CLICK add player_command ah
+    npc action ah2 ANY_CLICK add player_command ah
+    [20:00:33 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:00:36] > npc skin ah2 eryqz
+    npc skin ah2 eryqz
+    [20:00:35 INFO]: [FancyNpcs] NPC ah2 is now using the eryqz skin.
+[19:00:38] > npc rotate ah2 180 0
+    npc rotate ah2 180 0
+    [20:00:37 INFO]: [FancyNpcs] NPC ah2 has been rotated to yaw 180.0 and pitch 0.0.
+[19:00:40] > npc turn_to_player ah2 true
+    npc turn_to_player ah2 true
+    [20:00:38 INFO]: [FancyNpcs] NPC ah2 is now turning to player.
+[19:00:41] > npc collidable ah2 false
+    npc collidable ah2 false
+    [20:00:40 INFO]: [FancyNpcs] NPC ah2 is no longer collidable.
+[19:00:43] > npc create daily2 --location 48.5 65 23.5 --world Spawn2
+    npc create daily2 --location 48.5 65 23.5 --world Spawn2
+    [20:00:42 INFO]: [FancyNpcs] NPC daily2 has been created.
+[19:00:45] > npc displayname daily2 <empty>
+    npc displayname daily2 <empty>
+    [20:00:43 INFO]: [FancyNpcs] NPC daily2 is no longer showing display name.
+[19:00:47] > npc action daily2 ANY_CLICK add player_command daily
+    npc action daily2 ANY_CLICK add player_command daily
+    [20:00:45 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:00:48] > npc skin daily2 tigaud
+    npc skin daily2 tigaud
+    [20:00:47 INFO]: [FancyNpcs] NPC daily2 is now using the tigaud skin.
+[19:00:50] > npc rotate daily2 180 0
+    npc rotate daily2 180 0
+    [20:00:48 INFO]: [FancyNpcs] NPC daily2 has been rotated to yaw 180.0 and pitch 0.0.
+[19:00:52] > npc turn_to_player daily2 true
+    npc turn_to_player daily2 true
+    [20:00:50 INFO]: [FancyNpcs] NPC daily2 is now turning to player.
+[19:00:53] > npc collidable daily2 false
+    npc collidable daily2 false
+    [20:00:52 INFO]: [FancyNpcs] NPC daily2 is no longer collidable.
+    [20:00:52 INFO]: MEDIA ▶ Gurkibroky17: Kaufe skellie spawner
+[19:00:55] > npc create store2 --location 63.5 65 23.5 --world Spawn2
+    npc create store2 --location 63.5 65 23.5 --world Spawn2
+    [20:00:53 INFO]: [FancyNpcs] NPC store2 has been created.
+[19:00:57] > npc displayname store2 <empty>
+    npc displayname store2 <empty>
+    [20:00:55 INFO]: [FancyNpcs] NPC store2 is no longer showing display name.
+[19:00:58] > npc action store2 ANY_CLICK add player_command store
+    npc action store2 ANY_CLICK add player_command store
+    [20:00:57 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:01:00] > npc skin store2 GlazeMeRq
+    npc skin store2 GlazeMeRq
+    [20:00:59 INFO]: [FancyNpcs] NPC store2 is now using the GlazeMeRq skin.
+[19:01:02] > npc rotate store2 180 0
+    npc rotate store2 180 0
+    [20:01:00 INFO]: [FancyNpcs] NPC store2 has been rotated to yaw 180.0 and pitch 0.0.
+[19:01:03] > npc turn_to_player store2 true
+    npc turn_to_player store2 true
+    [20:01:02 INFO]: [FancyNpcs] NPC store2 is now turning to player.
+[19:01:05] > npc collidable store2 false
+    npc collidable store2 false
+    [20:01:04 INFO]: [FancyNpcs] NPC store2 is no longer collidable.
+[19:01:07] > npc create stocks2 --location 78.5 65 23.5 --world Spawn2
+    npc create stocks2 --location 78.5 65 23.5 --world Spawn2
+    [20:01:05 INFO]: [FancyNpcs] NPC stocks2 has been created.
+[19:01:08] > npc displayname stocks2 <empty>
+    npc displayname stocks2 <empty>
+    [20:01:07 INFO]: [FancyNpcs] NPC stocks2 is no longer showing display name.
+    [20:01:07 INFO]: KEYALL » The claim is over. 2 players claimed Basic Key.
+    [20:01:07 INFO]: [ChickenSMPExtras] Key claim closed: 2 claimed basic
+[19:01:10] > npc action stocks2 ANY_CLICK add player_command stocks
+    npc action stocks2 ANY_CLICK add player_command stocks
+    [20:01:09 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:01:12] > npc skin stocks2 ChickenSMP_
+    npc skin stocks2 ChickenSMP_
+    [20:01:11 INFO]: [FancyNpcs] NPC stocks2 is now using the ChickenSMP_ skin.
+    [20:01:11 INFO]: [FancyNpcs] Skin should be applied in a few seconds... ℹ
+    [20:01:11 INFO]: [FancyNpcs] (FancyNpcs-Skins-0) INFO: Updated skin for NPC: stocks2
+[19:01:14] > npc rotate stocks2 180 0
+    npc rotate stocks2 180 0
+    [20:01:12 INFO]: [FancyNpcs] NPC stocks2 has been rotated to yaw 180.0 and pitch 0.0.
+[19:01:15] > npc turn_to_player stocks2 true
+    npc turn_to_player stocks2 true
+    [20:01:14 INFO]: [FancyNpcs] NPC stocks2 is now turning to player.
+[19:01:17] > npc collidable stocks2 false
+    npc collidable stocks2 false
+    [20:01:15 INFO]: [FancyNpcs] NPC stocks2 is no longer collidable.
+[19:01:19] > npc create duel2 --location 11.5 65 71.5 --world Spawn2
+    npc create duel2 --location 11.5 65 71.5 --world Spawn2
+    [20:01:17 INFO]: [FancyNpcs] NPC duel2 has been created.
+[19:01:20] > npc displayname duel2 <empty>
+    npc displayname duel2 <empty>
+    [20:01:19 INFO]: [FancyNpcs] NPC duel2 is no longer showing display name.
+[19:01:22] > npc action duel2 ANY_CLICK add player_command duel
+    npc action duel2 ANY_CLICK add player_command duel
+    [20:01:20 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[19:01:24] > npc skin duel2 @mirror
+    npc skin duel2 @mirror
+    [20:01:22 INFO]: [FancyNpcs] NPC duel2 is now mirroring player skin.
+    [20:01:23 INFO]: Klopps_der_Mops issued server command: /shop
+[19:01:25] > npc rotate duel2 180 0
+    npc rotate duel2 180 0
+    [20:01:24 INFO]: [FancyNpcs] NPC duel2 has been rotated to yaw 180.0 and pitch 0.0.
+[19:01:27] > npc turn_to_player duel2 true
+    npc turn_to_player duel2 true
+    [20:01:26 INFO]: [FancyNpcs] NPC duel2 is now turning to player.
+[19:01:29] > npc collidable duel2 false
+    npc collidable duel2 false
+    [20:01:27 INFO]: [FancyNpcs] NPC duel2 is no longer collidable.
+[19:01:30] > fancynpcs save
+    fancynpcs save
+    [20:01:29 INFO]: [FancyNpcs] NPCs have been saved.
+[19:01:33] waited 3s
+[19:01:35] > npc list
+    npc list
+    [20:01:34 INFO]: ------------------  List Query Result  ------------------
+    
+    [20:01:34 INFO]:  1. ah (-161.52, -52.00, 437.49 in Spawn1)
+    [20:01:34 INFO]:  2. ah2 (33.50, 65.00, 23.50 in Spawn2)
+    [20:01:34 INFO]:  3. daily (-175.08, -52.00, 413.51 in Spawn1)
+    [20:01:34 INFO]:  4. daily2 (48.50, 65.00, 23.50 in Spawn2)
+    [20:01:34 INFO]:  5. discord (-175.53, -48.00, 440.50 in Spawn1)
+    [20:01:34 INFO]:  6. discord2 (13.50, 65.00, 31.50 in Spawn2)
+    [20:01:34 INFO]:  7. duel2 (11.50, 65.00, 71.50 in Spawn2)
+    [20:01:34 INFO]:  8. eventhost (-14.50, -43.00, 92.50 in event_lobby)
+    [20:01:34 INFO]:  9. fish2 (-20.50, 65.00, 55.50 in Spawn2)
+    [20:01:34 INFO]:  10. help (-196.50, -50.94, 431.50 in Spawn1)
+    [20:01:34 INFO]:  11. help2 (21.50, 65.00, 31.50 in Spawn2)
+    [20:01:34 INFO]:  12. killeffects (-209.82, -50.94, 428.25 in Spawn1)
+    [20:01:34 INFO]:  13. killeffects2 (78.50, 65.00, 5.50 in Spawn2)
+    [20:01:34 INFO]:  14. media (-168.50, -51.00, 406.50 in Spawn1)
+    [20:01:34 INFO]:  15. media2 (9.50, 65.00, 31.50 in Spawn2)
+    [20:01:34 INFO]:  16. orders (-159.41, -52.00, 438.51 in Spawn1)
+    [20:01:34 INFO]:  17. orders2 (48.50, 65.00, 5.50 in Spawn2)
+    [20:01:34 INFO]:  18. quests (-194.01, -51.00, 437.00 in Spawn1)
+    [20:01:34 INFO]:  19. quests2 (63.50, 65.00, 5.50 in Spawn2)
+    [20:01:34 INFO]:  20. rank_core (-186.65, -52.00, 408.14 in Spawn1)
+    [20:01:34 INFO]:  21. rank_plus (-188.10, -52.00, 407.04 in Spawn1)
+    [20:01:34 INFO]:  22. rank_prestige (-183.45, -52.00, 410.85 in Spawn1)
+    [20:01:34 INFO]:  23. rank_supreme (-185.05, -52.00, 409.72 in Spawn1)
+    [20:01:34 INFO]:  24. rank_your (-189.70, -52.00, 405.95 in Spawn1)
+    [20:01:34 INFO]:  25. rankcore2 (-12.50, 65.00, 31.50 in Spawn2)
+    [20:01:34 INFO]:  26. rankplus2 (-8.50, 65.00, 31.50 in Spawn2)
+    [20:01:34 INFO]:  27. rankprestige2 (-20.50, 65.00, 31.50 in Spawn2)
+    [20:01:34 INFO]:  28. ranksupreme2 (-16.50, 65.00, 31.50 in Spawn2)
+    [20:01:34 INFO]:  29. rtp (-175.63, -51.20, 434.25 in Spawn1)
+    [20:01:34 INFO]:  30. rtp2 (0.50, 68.30, 62.50 in Spawn2)
+    [20:01:34 INFO]:  31. settings (-203.33, -52.00, 416.67 in Spawn1)
+    [20:01:34 INFO]:  32. settings2 (17.50, 65.00, 31.50 in Spawn2)
+    [20:01:34 INFO]:  33. shop (-183.33, -52.00, 417.00 in Spawn1)
+    [20:01:34 INFO]:  34. shop2 (33.50, 65.00, 5.50 in Spawn2)
+    [20:01:34 INFO]:  35. stocks2 (78.50, 65.00, 23.50 in Spawn2)
+    [20:01:34 INFO]:  36. store (-156.59, -52.00, 439.70 in Spawn1)
+    [20:01:34 INFO]:  37. store2 (63.50, 65.00, 23.50 in Spawn2)
+    [20:01:34 INFO]: 
+    ----------  Showing · 37 out of total · 37 entries  ----------
+[19:01:37] waited 2s
+[19:01:39] > execute in minecraft:spawn2 run forceload remove all
+    execute in minecraft:spawn2 run forceload remove all
+    [20:01:38 INFO]: Unmarked all force loaded chunks in minecraft:spawn2
+[19:01:41] > list
+    list
+    [20:01:39 INFO]: There are 7 of a max of 500 players online: 2acceike, .SixBeatle8346, Medium10, Gurkibroky17, FAKE_Lukas14, _EMK4_, Klopps_der_Mops
+[19:01:42] waited 1s
