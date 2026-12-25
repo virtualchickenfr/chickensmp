@@ -135,7 +135,7 @@ row = [(33, 2, 'blue', TILE, 0), (48, 1, 'red', THATCH, 1), (63, 2, 'cyan', TILE
 SH = [('shop', '00FC00', 'SHOP', '/shop'), ('orders', '00A4FC', 'ORDERS', '/orders'), ('quests', '00A4FC', 'QUESTS', '/quests'), ('killeffects', 'FC0000', 'KILL EFFECTS', '/ke')]
 SH2 = [('ah', '00A4FC', 'AUCTION HOUSE', '/ah'), ('daily', 'FCE300', 'DAILY REWARDS', '/daily'), ('store', '00FC00', 'STORE', '/store'), ('stocks', '00FC00', 'STOCKS', '/stocks')]
 for (x, f, c, m, k_), sg, zz, r_ in [(a, b, 5, 0) for a, b in zip(row, SH)] + [(a, b, 23, 2) for a, b in zip(row2, SH2)]:
-    fh = house(x, 0, zz, r_, 5, 9 if f == 2 else 8, f, c, m, k_); label(sg[0], fh, 0, 4, 0, f'&#{sg[1]}&l{sg[2]}', f'&fClick or type &#FCE300{sg[3]}', 3.1 if len(sg[2]) < 13 else 2.9, 1.2); npc(sg[0], fh, 0, 1, 0, cmd=sg[3][1:], like=sg[0])
+    fh = house(x, 0, zz, r_, 5, 9 if f == 2 else 8, f, c, m, k_); label(sg[0], fh, 0, 4, 0, f'&#{sg[1]}&l{sg[2]}', f'&fClick or type &#FCE300{sg[3]}', 3.1 if len(sg[2]) < 13 else 2.9, 1.2); npc(sg[0], fh, 0, 1, 0, cmd=sg[3][1:], like=sg[0]); [fh.pa(a, 4, 1, 'light[level=12]') for a in (-3, 0, 3)]; [fh.pa(a, 4, -4, 'light[level=12]') for a in (-3, 3)]
 for x in (40, 41, 55, 56, 70, 71):       # alleys: barrels, bamboo, lanterns
     for z in range(-3, 6):
         if RN.random() < .25: P(x, 1, z, pick('barrel[facing=up]', 'spruce_slab[type=bottom]', 'composter[level=0]', 'potted_bamboo', 'potted_cherry_sapling'))
@@ -179,11 +179,13 @@ occ(-13, 13, 49, 75)
 for a in (2, 3):
     an = a * 90 + 45; x, z = round(math.cos(math.radians(an)) * 10), 62 + round(math.sin(math.radians(an)) * 10); F(x, 1, z, x, 6, z, RED); P(x, 1, z, 'polished_blackstone'); P(x, 7, z, 'polished_blackstone'); P(x, 8, z, 'lantern[hanging=false]')
 for bx, nm, t_, s_ in ((-11, 'rtp', '&#00A4FC&lRANDOM TELEPORT', '&fClick the globe or type &#FCE300/rtp'), (11, 'duel', '&#FC0000&lDUELS', '&fClick or type &#FCE300/duel')):
-    fb = board(bx, 73, 2, 4, 3, 5); label(nm, fb, 0, 3, 0, t_, s_, 2.15 if len(t_) > 20 else 3.1, 1.15, 3)
+    fb = board(bx, 73, 2, 4, 3, 5); label(nm, fb, 0, 3, 0, t_, s_, 3.0 if nm == 'rtp' else 3.6, 1.35, 3)
     if nm == 'duel': npc('duel', fb, 0, 1, 2, cmd='duel', like='mirror')
 NPCS.append(dict(name='rtp', x=.5, y=68.3, z=62.5, yaw=0, cmd='rtp', like='rtp'))        # click box around the globe
 # ================================================================ south-east: crates hall in a zen garden
 hall(53, 60, 0, 1); fh = Fr(53, 0, 60, 1)
+for a in range(-10, 11, 5):
+    for b in (-7, -2, 3, 8): fh.pa(a, 8, b, 'light[level=14]')          # invisible lamps
 for lx, (k_, c_, t_) in zip((-10, -6, -2, 2, 6, 10), (('basic', '00FC00', 'BASIC'), ('Plus', '00A4FC', 'PLUS'), ('core', '00FC99', 'ELITE'), ('Supreme', 'FCE300', 'SUPREME'), ('crimson', 'FC0000', 'CRIMSON'), ('cherry', 'FC00E3', 'CHERRY'))):
     fh.p(lx, 4, -5, {'basic': 'lime', 'Plus': 'light_blue', 'core': 'lime', 'Supreme': 'yellow', 'crimson': 'red', 'cherry': 'pink'}[k_] + '_shulker_box[facing=up]'); label('crate_' + k_.lower(), fh, lx, 6, -9, f'&#{c_}&l{t_}', f'&fYour keys &8» &#FCE300%crate_keys_{k_}%', 2.2, 1.15, 3, 1000)
 ZX0, ZX1, ZZ0, ZZ1 = 32, 74, 37, 83
@@ -211,7 +213,7 @@ for x, z in ((36, 50), (36, 71)): P(x, 0, z, 'grass_block'); pine(x, z, 1, 1)
 log('hall')
 # ================================================================ south-west: fishing lake
 teahouse(-42, 74, 1, 1);
-fb = board(-17, 57, 2, 5, 2, 5); label('fishing', fb, 0, 3.55, 0, '&#00A4FC&lFISHING', None, 3.3, 1, 1.5); text('fishing_sub', fb, 0, 2.3, 0, ['&fCatch fish in the lake', '&fand sell them for &#00FC00money', '&fClick or type &#FCE300/fish'], 1.35); npc('fish', fb, 4, 1, 2, cmd='fish', like='fisherman')
+fb = board(-18, 57, 2, 4, 2, 5); label('fishing', fb, 0, 3.55, 0, '&#00A4FC&lFISHING', None, 3.3, 1, 1.5); text('fishing_sub', fb, 0, 2.3, 0, ['&fCatch fish in the lake', '&fand sell them for &#00FC00money', '&fClick or type &#FCE300/fish'], 1.35); npc('fish', fb, 3, 1, 2, cmd='fish', like='fisherman')
 pier(-24, 52, -38, 52); pier(-38, 48, -38, 56); pier(-60, 82, -60, 74); boat(-52, 45, 1); boat(-46, 60, 0)
 path([(-6, 50), (-14, 50), (-23, 52)], 2, 'gravel', 'spruce_slab'); path([(-6, 80), (-20, 84), (-33, 77)], 2, 'gravel', 'spruce_slab'); arched(-88, 60, -75, 60, 2, 2, cap=None); path([(-78, 18), (-86, 34), (-89, 50), (-89, 60)], 1.8, 'gravel', 'spruce_slab')
 for x in range(-38, -34): P(x, 1, 74, 'spruce_planks') if Q(x, 1, 74) == 'air' and wet(x, 74) else None

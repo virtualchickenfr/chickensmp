@@ -1897,16 +1897,16 @@ holograms:
     location:
       world: Spawn2
       x: -10.5
-      y: 68.047
+      y: 67.916
       z: 72.96
       yaw: 180.0
       pitch: 0.0
     visibility_distance: 96
     visibility: ALL
     persistent: true
-    scale_x: 1.15
-    scale_y: 1.15
-    scale_z: 1.15
+    scale_x: 1.35
+    scale_y: 1.35
+    scale_z: 1.35
     translation_x: 0.0
     translation_y: 0.0
     translation_z: 0.0
@@ -1927,16 +1927,16 @@ holograms:
     location:
       world: Spawn2
       x: -10.5
-      y: 68.455
+      y: 68.374
       z: 72.96
       yaw: 180.0
       pitch: 0.0
     visibility_distance: 96
     visibility: ALL
     persistent: true
-    scale_x: 2.15
-    scale_y: 2.15
-    scale_z: 2.15
+    scale_x: 3.0
+    scale_y: 3.0
+    scale_z: 3.0
     translation_x: 0.0
     translation_y: 0.0
     translation_z: 0.0
@@ -1957,16 +1957,16 @@ holograms:
     location:
       world: Spawn2
       x: 11.5
-      y: 67.929
+      y: 67.841
       z: 72.96
       yaw: 180.0
       pitch: 0.0
     visibility_distance: 96
     visibility: ALL
     persistent: true
-    scale_x: 1.15
-    scale_y: 1.15
-    scale_z: 1.15
+    scale_x: 1.35
+    scale_y: 1.35
+    scale_z: 1.35
     translation_x: 0.0
     translation_y: 0.0
     translation_z: 0.0
@@ -1987,16 +1987,16 @@ holograms:
     location:
       world: Spawn2
       x: 11.5
-      y: 68.336
+      y: 68.299
       z: 72.96
       yaw: 180.0
       pitch: 0.0
     visibility_distance: 96
     visibility: ALL
     persistent: true
-    scale_x: 3.1
-    scale_y: 3.1
-    scale_z: 3.1
+    scale_x: 3.6
+    scale_y: 3.6
+    scale_z: 3.6
     translation_x: 0.0
     translation_y: 0.0
     translation_z: 0.0
@@ -2436,7 +2436,7 @@ holograms:
     type: TEXT
     location:
       world: Spawn2
-      x: -16.5
+      x: -17.5
       y: 67.987
       z: 56.96
       yaw: 180.0
@@ -2466,7 +2466,7 @@ holograms:
     type: TEXT
     location:
       world: Spawn2
-      x: -16.5
+      x: -17.5
       y: 66.3
       z: 56.96
       yaw: 180.0
