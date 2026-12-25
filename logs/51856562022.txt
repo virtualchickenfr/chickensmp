@@ -1,0 +1,214 @@
+run 51856562022 – Spawn2: PvP area and builder gates
+
+[22:20:21] server state: running, ram 5.4 GB, disk 64.9 GB
+[22:20:23] > mv who Spawn2
+    mv who Spawn2
+    [23:20:21 INFO]: ====[ Multiverse World Players List ]====
+    [23:20:21 INFO]: Spawn2: empty
+[22:20:25] waited 2s
+    [23:20:23 INFO]: Medium10 issued server command: /ec
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+[22:20:25] expect Spawn2: empty: ok
+[22:20:25] api POST /files/create-folder
+
+[22:20:28] /Spawn2/region-new/r.-1.-1.mca: 2502656 bytes, arrived unchanged
+[22:20:28] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.-1.-1.mca -> /Spawn2/region-new/r.-1.-1.mca
+[22:20:30] /Spawn2/region-new/r.-1.0.mca: 2519040 bytes, arrived unchanged
+[22:20:30] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.-1.0.mca -> /Spawn2/region-new/r.-1.0.mca
+[22:20:32] /Spawn2/region-new/r.0.-1.mca: 2617344 bytes, arrived unchanged
+[22:20:32] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.0.-1.mca -> /Spawn2/region-new/r.0.-1.mca
+[22:20:34] /Spawn2/region-new/r.0.0.mca: 2654208 bytes, arrived unchanged
+[22:20:34] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.0.0.mca -> /Spawn2/region-new/r.0.0.mca
+[22:20:34] api POST /files/chmod
+
+[22:20:35] api POST /files/create-folder
+
+[22:20:36] /Spawn2/poi-new/r.-1.-1.mca: 57344 bytes, arrived unchanged
+[22:20:36] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.-1.-1.mca -> /Spawn2/poi-new/r.-1.-1.mca
+[22:20:36] /Spawn2/poi-new/r.-1.0.mca: 53248 bytes, arrived unchanged
+[22:20:36] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.-1.0.mca -> /Spawn2/poi-new/r.-1.0.mca
+[22:20:38] /Spawn2/poi-new/r.0.-1.mca: 45056 bytes, arrived unchanged
+[22:20:38] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.0.-1.mca -> /Spawn2/poi-new/r.0.-1.mca
+[22:20:39] /Spawn2/poi-new/r.0.0.mca: 77824 bytes, arrived unchanged
+[22:20:39] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.0.0.mca -> /Spawn2/poi-new/r.0.0.mca
+[22:20:39] api POST /files/chmod
+
+[22:20:40] api POST /files/chmod
+
+[22:20:40] backup /plugins/FancyNpcs/npcs.yml -> /plugins/FancyNpcs/npcs.yml.bak-2026-12-25d
+[22:20:42] > mv who Spawn2
+    mv who Spawn2
+    [23:20:40 INFO]: ====[ Multiverse World Players List ]====
+    [23:20:40 INFO]: Spawn2: empty
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[22:20:44] waited 2s
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+[22:20:44] expect Spawn2: empty: ok
+[22:20:46] > mv unload Spawn2
+    mv unload Spawn2
+    [23:20:44 INFO]: Unloading world 'Spawn2'...
+    [23:20:44 INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Unloading holograms for world Spawn2
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    [23:20:45 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'Spawn2'
+    [23:20:45 INFO]: [ChunkHolderManager] Halted chunk system for world 'Spawn2'
+    [23:20:45 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'Spawn2'
+    [23:20:45 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'Spawn2' in 0.00s
+    [23:20:45 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'Spawn2'
+    [23:20:45 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'Spawn2'
+    [23:20:45 INFO]: World 'Spawn2' unloaded!
+    [23:20:45 INFO]: Unknown dimension 'minecraft:spawn2'
+[22:20:50] waited 4s
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    [23:20:47 INFO]: Unknown dimension 'minecraft:spawn2'
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+[22:20:50] expect World 'Spawn2' unloaded: ok
+[22:20:50] renamed /Spawn2/region -> region-bak-2026-12-25d
+[22:20:50] renamed /Spawn2/poi -> poi-bak-2026-12-25d
+[22:20:51] renamed /Spawn2/region-new -> region
+[22:20:51] renamed /Spawn2/poi-new -> poi
+[22:20:52] > mv load Spawn2
+    mv load Spawn2
+    [23:20:51 INFO]: Loading world 'Spawn2'...
+    [23:20:51 INFO]: Loading 0 persistent chunks for world 'minecraft:spawn2'...
+    [23:20:51 INFO]: Preparing spawn area: 100%
+    [23:20:51 INFO]: Prepared spawn area in 1 ms
+    [23:20:51 INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world Spawn2
+    [23:20:51 INFO]: World 'Spawn2' loaded!
+[22:20:57] waited 5s
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[22:20:59] > rg load -w Spawn2
+    rg load -w Spawn2
+    [23:20:58 INFO]: Loaded region data for 'Spawn2'
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+[22:21:01] > fancynpcs reload
+    fancynpcs reload
+    [23:21:00 INFO]: [FancyNpcs] Plugin has been reloaded.
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[22:21:05] waited 4s
+[22:21:07] > fancynpcs save
+    fancynpcs save
+    [23:21:05 INFO]: [FancyNpcs] NPCs have been saved.
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[22:21:09] > npc list
+    npc list
+    [23:21:07 INFO]: ------------------  List Query Result  ------------------
+    
+    [23:21:07 INFO]:  1. ah (-161.52, -52.00, 437.49 in Spawn1)
+    [23:21:07 INFO]:  2. ah2 (33.50, 65.00, 24.50 in Spawn2)
+    [23:21:07 INFO]:  3. daily (-175.08, -52.00, 413.51 in Spawn1)
+    [23:21:07 INFO]:  4. daily2 (48.50, 65.00, 24.50 in Spawn2)
+    [23:21:07 INFO]:  5. discord (-175.53, -48.00, 440.50 in Spawn1)
+    [23:21:07 INFO]:  6. discord2 (13.50, 65.00, 31.50 in Spawn2)
+    [23:21:07 INFO]:  7. duel2 (11.50, 65.00, 71.50 in Spawn2)
+    [23:21:07 INFO]:  8. eventhost (-14.50, -43.00, 92.50 in event_lobby)
+    [23:21:07 INFO]:  9. fish2 (-20.50, 65.00, 55.50 in Spawn2)
+    [23:21:07 INFO]:  10. help (-196.50, -50.94, 431.50 in Spawn1)
+    [23:21:07 INFO]:  11. help2 (21.50, 65.00, 31.50 in Spawn2)
+    [23:21:07 INFO]:  12. killeffects (-209.82, -50.94, 428.25 in Spawn1)
+    [23:21:07 INFO]:  13. killeffects2 (78.50, 65.00, 4.50 in Spawn2)
+    [23:21:07 INFO]:  14. media (-168.50, -51.00, 406.50 in Spawn1)
+    [23:21:07 INFO]:  15. media2 (9.50, 65.00, 31.50 in Spawn2)
+    [23:21:07 INFO]:  16. orders (-159.41, -52.00, 438.51 in Spawn1)
+    [23:21:07 INFO]:  17. orders2 (48.50, 65.00, 4.50 in Spawn2)
+    [23:21:07 INFO]:  18. quests (-194.01, -51.00, 437.00 in Spawn1)
+    [23:21:07 INFO]:  19. quests2 (63.50, 65.00, 4.50 in Spawn2)
+    [23:21:07 INFO]:  20. rank_core (-186.65, -52.00, 408.14 in Spawn1)
+    [23:21:07 INFO]:  21. rank_plus (-188.10, -52.00, 407.04 in Spawn1)
+    [23:21:07 INFO]:  22. rank_prestige (-183.45, -52.00, 410.85 in Spawn1)
+    [23:21:07 INFO]:  23. rank_supreme (-185.05, -52.00, 409.72 in Spawn1)
+    [23:21:07 INFO]:  24. rank_your (-189.70, -52.00, 405.95 in Spawn1)
+    [23:21:07 INFO]:  25. rankcore2 (-12.50, 65.00, 31.50 in Spawn2)
+    [23:21:07 INFO]:  26. rankplus2 (-8.50, 65.00, 31.50 in Spawn2)
+    [23:21:07 INFO]:  27. rankprestige2 (-20.50, 65.00, 31.50 in Spawn2)
+    [23:21:07 INFO]:  28. ranksupreme2 (-16.50, 65.00, 31.50 in Spawn2)
+    [23:21:07 INFO]:  29. rtp (-175.63, -51.20, 434.25 in Spawn1)
+    [23:21:07 INFO]:  30. rtp2 (0.50, 68.30, 62.50 in Spawn2)
+    [23:21:07 INFO]:  31. settings (-203.33, -52.00, 416.67 in Spawn1)
+    [23:21:07 INFO]:  32. settings2 (17.50, 65.00, 31.50 in Spawn2)
+    [23:21:07 INFO]:  33. shop (-183.33, -52.00, 417.00 in Spawn1)
+    [23:21:07 INFO]:  34. shop2 (33.50, 65.00, 4.50 in Spawn2)
+    [23:21:07 INFO]:  35. stocks2 (78.50, 65.00, 24.50 in Spawn2)
+    [23:21:07 INFO]:  36. store (-156.59, -52.00, 439.70 in Spawn1)
+    [23:21:07 INFO]:  37. store2 (63.50, 65.00, 24.50 in Spawn2)
+    [23:21:07 INFO]: 
+    ----------  Showing · 37 out of total · 37 entries  ----------
+[22:21:11] waited 2s
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[22:21:12] > execute in minecraft:spawn2 run forceload add -40 -80 150 160
+    execute in minecraft:spawn2 run forceload add -40 -80 150 160
+    [23:21:11 INFO]: Marked 208 chunks in minecraft:spawn2 from [-3, -5] to [9, 10] to be force loaded
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[22:21:17] waited 5s
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+[22:21:19] > execute in minecraft:spawn2 if block 138 58 -50 minecraft:smooth_sandstone
+    execute in minecraft:spawn2 if block 138 58 -50 minecraft:smooth_sandstone
+    [23:21:18 INFO]: Test passed
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[22:21:21] > execute in minecraft:spawn2 if block -24 63 147 minecraft:campfire
+    execute in minecraft:spawn2 if block -24 63 147 minecraft:campfire
+    [23:21:19 INFO]: Test passed
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[22:21:22] > execute in minecraft:spawn2 if block -7 75 -8 minecraft:stripped_mangrove_log
+    execute in minecraft:spawn2 if block -7 75 -8 minecraft:stripped_mangrove_log
+    [23:21:21 INFO]: Test passed
+[22:21:24] > execute in minecraft:spawn2 as @e[type=item_display,tag=s2] run data get entity @s Pos
+    execute in minecraft:spawn2 as @e[type=item_display,tag=s2] run data get entity @s Pos
+    [23:21:23 INFO]: Item Display has the following entity data: [0.5d, 68.5d, 62.5d]
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[22:21:26] > execute in minecraft:spawn2 run forceload remove all
+    execute in minecraft:spawn2 run forceload remove all
+    [23:21:24 INFO]: Unmarked all force loaded chunks in minecraft:spawn2
+[22:21:27] > mvp list
+    mvp list
+    [23:21:26 INFO]: --- 2 Portals - Page 1/1 ---
+    [23:21:26 INFO]: spawn2_dungeon -> dungeon
+    [23:21:26 INFO]: spawn2_event -> event
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+[22:21:29] > spark tps
+    spark tps
+    [23:21:28 INFO]: [⚡] TPS from last 5s, 10s, 1m, 5m, 15m:
+    [23:21:28 INFO]: [⚡]  20.0, 20.0, 19.8, 19.96, 19.97
+    [23:21:28 INFO]: [⚡] 
+    [23:21:28 INFO]: [⚡] Tick durations (min/med/95%ile/max ms) from last 10s, 1m:
+    [23:21:28 INFO]: [⚡]  4.7/7.3/11.5/14.3;  4.4/7.6/11.8/865.2
+    [23:21:28 INFO]: [⚡] 
+    [23:21:28 INFO]: [⚡] CPU usage from last 10s, 1m, 15m:
+    [23:21:28 INFO]: [⚡]  4%, 5%, 6%  (system)
+    [23:21:28 INFO]: [⚡]  4%, 5%, 6%  (process)
+[22:21:32] waited 3s
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+    execute in minecraft:spawn2 positioned -93 -64 25 as @a[name=Speer1,limit=1,dx=76,dy=384,dz=66] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=76,dy=384,dz=66] run data get entity @s Pos[0]
+    [23:21:30 INFO]: [ChickenSMPAuth] Premium account verified: Fuzed_d (8aae6529-3b81-4583-b85a-dc5da92c6ddd)
+    [23:21:30 INFO]: UUID of player Fuzed_d is 8aae6529-3b81-4583-b85a-dc5da92c6ddd
+    execute in minecraft:spawn1 positioned -176 -64 379 as @a[name=Speer1,limit=1,dx=44,dy=384,dz=42] if items entity @s weapon.* minecraft:fishing_rod as @a[dx=44,dy=384,dz=42] run data get entity @s Pos[0]
+[22:21:33] sha1 /plugins/FancyNpcs/npcs.yml 23569df888842e46a532527384d16d9e6fe1c1b0 39848
+[22:21:33] ls /Spawn2
+              16  2026-12-25T19:11  uid.dat
+               3  2026-12-25T23:20  session.lock
+             326  2026-12-25T23:20  paper-world.yml
+            1585  2026-12-25T23:19  level.dat_old
+            1584  2026-12-25T23:20  level.dat
+    d       4096  2026-12-25T19:14  data
+    d       4096  2026-12-25T20:00  entities
+    d       4096  2026-12-25T23:20  poi
+    d       4096  2026-12-25T19:10  poi-bak-2026-12-25
+    d       4096  2026-12-25T19:54  poi-bak-2026-12-25c
+    d       4096  2026-12-25T22:14  poi-bak-2026-12-25d
+    d       4096  2026-12-25T23:20  region
+    d       4096  2026-12-25T19:10  region-bak-2026-12-25
+    d       4096  2026-12-25T19:54  region-bak-2026-12-25b
+    d       4096  2026-12-25T21:55  region-bak-2026-12-25c
+    d       4096  2026-12-25T22:14  region-bak-2026-12-25d
