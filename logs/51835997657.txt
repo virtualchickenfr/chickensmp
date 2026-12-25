@@ -1,0 +1,16 @@
+run 51835997657 – rank names
+
+[19:24:17] server state: running, ram 4.4 GB, disk 64.8 GB
+[19:24:19] > lp listgroups
+    lp listgroups
+    [20:24:17 INFO]: [LP] Showing group entries:    (page 1 of 3 - 20 entries)
+    [20:24:17 INFO]: [LP] Groups: (name, weight, tracks)
+    [20:24:17 INFO]: [LP] -  owner - 200 - staff
+    [20:24:17 INFO]: [LP] -  chickensmp - 199
+    [20:24:17 INFO]: [LP] -  manager - 24 - staff
+    [20:24:17 INFO]: [LP] -  dev - 23
+    [20:24:17 INFO]: [LP] -  admin - 22 - staff
+    [20:24:17 INFO]: [LP] -  socialmedia (SocialMediaManager) - 21
+    [20:24:17 INFO]: [LP] -  sr.mod - 21 - staff
+    [20:24:17 INFO]: [LP] -  mod - 20 - staff
+[19:24:21] waited 2s
