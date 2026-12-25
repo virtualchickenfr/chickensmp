@@ -1,4 +1,5 @@
 from terra import *
+from mat import *
 RED = 'red_concrete'
 class Fr:
     """local frame: front looks south for r=0, then west, north, east (clockwise)"""
@@ -39,7 +40,7 @@ def ishigaki(x0, x1, z0, z1, y0, hgt, bat, top=True):
         for x in range(a, b + 1):
             for z in range(c, d + 1):
                 e = x in (a, b) or z in (c, d)
-                if e: P(x, y0 + y, z, ('polished_andesite' if y % 4 < 2 else 'stone_bricks') if (x in (a, b, a + 1, b - 1) and z in (c, d, c + 1, d - 1)) else mix(*STONE))
+                if e: P(x, y0 + y, z, ('polished_andesite' if y % 4 < 2 else 'stone_bricks') if (x in (a, b, a + 1, b - 1) and z in (c, d, c + 1, d - 1)) else WALL_M)
                 else: P(x, y0 + y, z, 'stone')
 def toro(x, y, z, big=False):
     """stone lantern"""
@@ -51,6 +52,10 @@ def andon(x, y, z):
 def lan(x, y, z, ch=0, s='lantern'):
     for i in range(ch): P(x, y - i, z, 'iron_chain[axis=y]')
     P(x, y - ch, z, s + '[hanging=true]')
+def lanu(x, y, z, n=7):
+    """lantern directly under the next block above"""
+    for q in range(y, y + n):
+        if air(x, q, z) and not air(x, q + 1, z): P(x, q, z, 'lantern[hanging=true]'); return
 def torii(fr, w=3, hgt=7, th=1, plaque=True, col=RED):
     for s in (-1, 1):
         for i in range(th):
@@ -74,7 +79,7 @@ def torii(fr, w=3, hgt=7, th=1, plaque=True, col=RED):
 def wmid(o, step, n):
     """distance to the middle of the bay"""
     k = (o - (step / 2 if n % 2 else 0)) % step; return abs(k - step / 2)
-def walls(fr, x0, x1, z0, z1, y0, hgt, post='dark_oak_log[axis=y]', pan='white_concrete', beam='dark_oak_planks', step=3, win=None, winh=(1, 2), low=None, skip=(), winw=9):
+def walls(fr, x0, x1, z0, z1, y0, hgt, post='dark_oak_log[axis=y]', pan='white_concrete', beam='dark_oak_planks', step=3, win=None, winh=(1, 2), low=None, skip=(), winw=9, deep=None, shut=None, thin=1):
     """timber frame: posts, panels, beam on top; win = window block in the middle of every bay"""
     for (ax, c, lo, hi, f) in (('x', z1, x0, x1, 'south'), ('x', z0, x0, x1, 'north'), ('z', x0, z0, z1, 'west'), ('z', x1, z0, z1, 'east')):
         n = hi - lo; mid = (lo + hi) / 2
@@ -86,6 +91,12 @@ def walls(fr, x0, x1, z0, z1, y0, hgt, post='dark_oak_log[axis=y]', pan='white_c
                 if low and y == y0 and not isp: s = low
                 if win and not isp and y0 + winh[0] <= y <= y0 + winh[1] and (o + (step / 2 if n % 2 == 0 else 0)) % step <= winw / 2 - .0 + (0 if winw > 5 else -0) if False else win and not isp and y0 + winh[0] <= y <= y0 + winh[1] and wmid(o, step, n) < winw / 2: s = win
                 x, z = (i, c) if ax == 'x' else (c, i); fr.p(x, y, z, s)
+                if deep and f in deep:          # second layer in front: posts, window sills, shutters, cornice
+                    o_ = -1 if c == min(z0, z1) and ax == 'x' or c == min(x0, x1) and ax == 'z' else 1; X_, Z_ = (i, c + o_) if ax == 'x' else (c + o_, i); wo = post.split('_log')[0].replace('stripped_', '') if '_log' in post else 'dark_oak'
+                    if isp and (i in (lo, hi) or round(o / step) % thin == 0): fr.pa(X_, y, Z_, post)
+                    elif y == y0 + hgt - 1: fr.pa(X_, y, Z_, f'{wo}_stairs[facing={OPP[f]},half=top]')
+                    elif s == win and y == y0 + winh[0]: fr.pa(X_, y - 1, Z_, f'{wo}_trapdoor[facing={f},half=top,open=false]')
+                    if shut and s == pan and win and y0 + winh[0] <= y <= y0 + winh[1] and wmid(o, step, n) < winw / 2 + 1: fr.pa(X_, y, Z_, f'{shut}_trapdoor[facing={f},half=bottom,open=true]')
 def rail(fr, x0, x1, z0, z1, y, s='mangrove_fence', skip=None):
     for x in range(x0, x1 + 1):
         for z in (z0, z1):
@@ -95,26 +106,14 @@ def rail(fr, x0, x1, z0, z1, y, s='mangrove_fence', skip=None):
             if not (skip and skip(x, z)): fr.pa(x, y, z, s)
 
 # -------------------------------------------------------------------------------- castle
-def castle(cx, cz, y):
-    ishigaki(cx - 15, cx + 15, cz - 13, cz + 13, y, 9, 5); y += 9
-    F(cx - 15, y, cz - 13, cx + 15, y, cz + 13, 'polished_andesite'); fr = Fr(cx, y, cz)
-    occ(cx - 21, cx + 21, cz - 19, cz + 19)
-    # stairs up the front of the stone base
-    for i in range(9):
-        z = cz + 13 + 9 - i
-        for x in range(cx - 3, cx + 4):
-            for q in range(i): P(x, y - 9 + q, z, mix(*STONE))
-            P(x, y - 9 + i, z, 'stone_brick_stairs[facing=north,half=bottom]')
-            for q in range(1, 6): 
-                if y - 9 + i + q <= y + 5: P(x, y - 9 + i + q, z, 'air')
-        for s in (-1, 1):
-            for q in range(i + 1): P(cx + s * 4, y - 9 + q, z, mix(*STONE))
-            P(cx + s * 4, y - 9 + i + 1, z, 'polished_andesite_stairs[facing=north,half=bottom]')
-    tiers = [(13, 11, 7, 4), (11, 9, 6, 4), (9, 7, 5, 4), (7, 5, 5, 3), (5, 4, 5, 4)]; yy = 1
+LATE = []        # lanterns that wait for the roof above them
+def keep(cx, cz, y, tiers, big=True):
+    """stacked storeys with skirt roofs; tiers = (half width, half depth, height, overhang)"""
+    fr = Fr(cx, y, cz); yy = 1
     for i, (a, b, hh_, ov) in enumerate(tiers):
         last = i == len(tiers) - 1; pan = 'white_concrete' if not last else 'black_concrete'
         F(cx - a, y + yy - 1, cz - b, cx + a, y + yy - 1, cz + b, 'dark_oak_planks')
-        fr2 = Fr(cx, y + yy, cz); walls(fr2, -a, a, -b, b, 0, hh_, step=4, winw=1.5 if not last else 9, pan=pan, win='black_stained_glass_pane' if not last else 'gold_block', winh=((3, 4) if i == 0 else (2, 3) if i == 1 else (1, 2)) if not last else (3, 3), low='dark_oak_planks' if i < 2 else None, beam='dark_oak_planks' if last else 'white_concrete', post='dark_oak_log[axis=y]' if not last else 'polished_blackstone')
+        fr2 = Fr(cx, y + yy, cz); walls(fr2, -a, a, -b, b, 0, hh_, step=4, winw=1.5 if not last else 9, pan=pan, win='black_stained_glass_pane' if not last else 'gold_block', winh=((3, 4) if i == 0 else (2, 3) if i == 1 else (1, 2)) if not last else (3, 3), low='dark_oak_planks' if i < 2 else None, beam='dark_oak_planks' if last else 'white_concrete', post='dark_oak_log[axis=y]' if not last else 'polished_blackstone', deep=('south', 'north', 'east', 'west') if i < 2 and not last else None, thin=2)
         # two lower rows: dark boards
         if i < 2:
             for x in range(-a, a + 1):
@@ -133,7 +132,7 @@ def castle(cx, cz, y):
             fr2.f(-a - 1, -1, -b - 1, a + 1, -1, b + 1, 'dark_oak_planks'); F(cx - a, y + yy, cz - b, cx + a, y + yy, cz + b, 'air') if False else None
             rail(fr2, -a - 1, a + 1, -b - 1, b + 1, 0, 'mangrove_fence')
             for sx in (-1, 1):
-                for sz in (-1, 1): lan(cx + sx * (a + 1), y + yy + 3, cz + sz * (b + 1))
+                for sz in (-1, 1): LATE.append((cx + sx * (a + 1), y + yy + 2, cz + sz * (b + 1)))
         ry = yy + hh_ - 1
         if not last:
             na, nb = tiers[i + 1][0], tiers[i + 1][1]; hole = ov + (a - na) + 1
@@ -142,10 +141,10 @@ def castle(cx, cz, y):
             for x in range(-a - ov + 1, a + ov):
                 for z in range(-b - ov + 1, b + ov):
                     if (abs(x) > a or abs(z) > b): fr2.pa(x, hh_ - 2, z, 'dark_oak_slab[type=top]')
-            if i in (0, 2):
-                w = 6 if i == 0 else 4
+            if i in (0, 2) and (big or i == 0):
+                w = (6 if i == 0 else 4) if big else 3
                 for f, zz in (('south', cz + b + ov - 1), ('north', cz - b - ov + 1)): dormer(cx, zz, w, y + ry, COPPER, f, ov + (b - nb) + 1)
-            if i in (1, 3):
+            if i in (1, 3) and big:
                 w = 4 if i == 1 else 3
                 for f, xx in (('east', cx + a + ov - 1), ('west', cx - a - ov + 1)): dormer(cz, xx, w, y + ry, COPPER, f, ov + (a - na) + 1)
                 if i == 1:
@@ -154,6 +153,38 @@ def castle(cx, cz, y):
         else:
             t = roof(cx - a - ov, cx + a + ov, cz - b - ov, cz + b + ov, y + ry, COPPER, 'irimoya', 'x', gable=4, pk='castle', lift=4, beam='gold_block', ridge='waxed_oxidized_copper', orn='gold_block', cap='gold_block')
             for s in (-1, 1): P(cx + s * (a + ov - 4 + 1), t + 2, cz, 'gold_block'); P(cx + s * (a + ov - 3), t + 3, cz, 'lightning_rod[facing=up]')
+def castle(cx, cz, y):
+    ishigaki(cx - 15, cx + 15, cz - 13, cz + 13, y, 9, 5); y += 9
+    F(cx - 15, y, cz - 13, cx + 15, y, cz + 13, 'polished_andesite'); fr = Fr(cx, y, cz)
+    occ(cx - 21, cx + 21, cz - 19, cz + 19)
+    # stairs up the front of the stone base
+    for i in range(9):
+        z = cz + 13 + 9 - i
+        for x in range(cx - 3, cx + 4):
+            for q in range(i): P(x, y - 9 + q, z, WALL_M)
+            P(x, y - 9 + i, z, 'stone_brick_stairs[facing=north,half=bottom]')
+            for q in range(1, 6): 
+                if y - 9 + i + q <= y + 5: P(x, y - 9 + i + q, z, 'air')
+        for s in (-1, 1):
+            for q in range(i + 1): P(cx + s * 4, y - 9 + q, z, WALL_M)
+            P(cx + s * 4, y - 9 + i + 1, z, 'polished_andesite_stairs[facing=north,half=bottom]')
+    keep(cx, cz, y, [(13, 11, 7, 4), (11, 9, 6, 4), (9, 7, 5, 4), (7, 5, 5, 3), (5, 4, 5, 4)]); yy = 1
+    # bays for dropping stones at the corners of the first floor
+    for sx in (-1, 1):
+        for sz in (-1, 1):
+            for k in range(10, 14):
+                for q in range(2, 5): fr.p(sx * k, q + 1, sz * 12, 'white_concrete' if k not in (10, 13) else 'dark_oak_log[axis=y]'); fr.p(sx * 14, q + 1, sz * (k - 2), 'white_concrete' if k not in (10, 13) else 'dark_oak_log[axis=y]')
+                fr.p(sx * k, 2, sz * 12, 'dark_oak_stairs[facing=%s,half=top]' % ('north' if sz > 0 else 'south')); fr.p(sx * 14, 2, sz * (k - 2), 'dark_oak_stairs[facing=%s,half=top]' % ('west' if sx > 0 else 'east'))
+            fr.p(sx * 11, 4, sz * 12, 'black_stained_glass_pane'); fr.p(sx * 12, 4, sz * 12, 'black_stained_glass_pane')
+    # small keep in the west, joined by a gallery: the outline is no longer mirrored
+    kx, kz = cx - 31, cz - 5; ishigaki(kx - 7, kx + 7, kz - 6, kz + 6, y - 9, 5, 2); F(kx - 7, y - 4, kz - 6, kx + 7, y - 4, kz + 6, 'polished_andesite'); occ(kx - 10, kx + 10, kz - 9, kz + 9)
+    F(cx - 25, y - 9, cz - 9, cx - 15, y - 5, cz - 1, WALL_M); F(cx - 25, y - 4, cz - 9, cx - 15, y - 4, cz - 1, 'dark_oak_planks'); gl = Fr(cx - 20, y - 4, cz - 5); walls(gl, -6, 6, -3, 3, 1, 5, step=4, winw=1.5, win='black_stained_glass_pane', winh=(2, 3), low='dark_oak_planks', deep=('south', 'north')); gl.f(-5, 1, -2, 5, 4, 2, 'air'); gl.f(-5, 5, -2, 5, 5, 2, 'dark_oak_planks'); gl.roof(-8, 8, -6, 6, 5, COPPER, 'gable', 'x', pk='house', lift=0); lan(cx - 22, y, cz - 5); lan(cx - 18, y, cz - 5); gl.f(5, 1, -1, 6, 3, 1, 'air')
+    keep(kx, kz, y - 4, [(6, 5, 6, 3), (4, 3, 5, 3)], False)
+    k2 = Fr(kx, y - 4, kz); k2.f(-5, 1, -4, 5, 5, 4, 'air'); k2.f(-5, 0, -4, 5, 0, 4, 'spruce_planks'); k2.f(-5, 6, -4, 5, 6, 4, 'dark_oak_planks'); k2.f(-1, 1, 5, 1, 3, 6, 'air'); k2.f(5, 1, -1, 7, 3, 1, 'air'); lan(kx - 2, y + 1, kz); lan(kx + 2, y + 1, kz)
+    for q in range(4):
+        for x in range(-1, 2): P(kx + x, y - 5 - q, kz + 7 + q, 'stone_brick_stairs[facing=north,half=bottom]'); [P(kx + x, y - 5 - q - k - 1, kz + 7 + q, WALL_M) for k in range(5) if y - 6 - q - k >= y - 9]; [P(kx + x, y - 4 - q + k, kz + 7 + q, 'air') for k in range(3)]
+    for x, st in ((-4, 'barrel[facing=up]'), (-3, 'barrel[facing=south]'), (3, 'bookshelf'), (4, 'bookshelf')): k2.p(x, 1, -4, st); k2.p(x, 2, -4, st)
+    for q in LATE: lanu(*q)
     # great hall on the ground floor
     g = Fr(cx, y + 1, cz); g.f(-12, 0, -10, 12, 4, 10, 'air'); g.f(-12, -1, -10, 12, -1, 10, 'spruce_planks')
     for x in range(-12, 13):
@@ -162,11 +193,24 @@ def castle(cx, cz, y):
             elif (x % 4 == 0) or (z % 4 == 2): g.p(x, -1, z, 'dark_oak_planks')
     for x in (-8, -4, 4, 8):
         for z in (-6, 0, 6): g.f(x, 0, z, x, 4, z, 'dark_oak_log[axis=y]'); lan(cx + x + (1 if x < 0 else -1), y + 4 + 1, cz + z, 1)
-    g.f(-3, 0, -10, 3, 1, -8, 'polished_blackstone'); g.f(-3, 0, -7, 3, 0, -7, 'polished_blackstone_stairs[facing=north,half=bottom]'); g.f(-2, 2, -10, 2, 4, -10, 'gold_block'); g.f(-1, 2, -10, 1, 4, -10, 'blue_concrete'); g.p(0, 2, -9, 'dark_oak_stairs[facing=north,half=bottom]')
+    for s in (-1, 1):
+        for zz, kind_ in ((-3, 0), (3, 1)):          # side bays: mats with a table, screens and barrels
+            for x in range(6, 12):
+                for z in range(-2, 3): g.p(s * x, -1, zz + z, 'dark_oak_planks' if x in (6, 11) or abs(z) == 2 else 'bamboo_mosaic')
+            if kind_: g.f(s * 8, 0, zz, s * 9, 0, zz, 'spruce_slab[type=top]'); g.p(s * 8, 1, zz, 'candle[candles=3,lit=true]'); g.p(s * 9, 1, zz, 'potted_cherry_sapling'); [g.p(s * x, 0, zz + b, 'red_carpet') for x in (8, 9) for b in (-1, 1)]
+            else: g.p(s * 8, 0, zz, 'cartography_table'); g.p(s * 9, 0, zz, 'lectern[facing=%s]' % ('west' if s > 0 else 'east')); g.p(s * 10, 0, zz + 1, 'bookshelf'); g.p(s * 10, 1, zz + 1, 'lantern[hanging=false]')
+        for z in (-8, -7, 7, 8): g.f(s * 12, 0, z, s * 12, 1 if z % 2 else 2, z, 'barrel[facing=up]')
+        for z in (-3, 3): g.f(s * 12, 0, z - 1, s * 12, 0, z + 1, 'dark_oak_planks'); g.p(s * 12, 1, z, 'decorated_pot[facing=%s]' % ('west' if s > 0 else 'east'))
+        for k in (5, 6, 7): g.f(s * k, 0, -10, s * k, 2, -10, 'white_terracotta' if k != 6 else 'cherry_planks'); g.p(s * k, 3, -10, 'dark_oak_slab[type=bottom]')
+        g.p(s * 5, 0, -8, 'polished_blackstone'); g.p(s * 5, 1, -8, 'decorated_pot[facing=south]')
+    g.f(-3, 0, -10, 3, 1, -8, 'polished_blackstone'); g.f(-3, 0, -7, 3, 0, -7, 'polished_blackstone_stairs[facing=north,half=bottom]'); g.f(-3, 2, -10, 3, 4, -10, 'gold_block'); [g.f(k, 2, -10, k, 4, -10, 'dark_oak_log[axis=y]') for k in (-3, 3)]; g.f(-2, 2, -10, 2, 2, -10, 'cherry_planks'); [g.p(k, q, -10, 'pink_concrete') for k, q in ((-1, 3), (1, 3), (0, 4), (0, 3))]; [g.p(k, 2, -9, 'candle[candles=4,lit=true]') for k in (-2, 2)]; g.p(0, 2, -9, 'dark_oak_stairs[facing=north,half=bottom]')
     g.f(-12, 5, -10, 12, 5, 10, 'spruce_planks')
-    for x in range(-12, 13, 4): g.f(x, 5, -10, x, 5, 10, 'dark_oak_planks')
+    for x in range(-12, 13, 4): g.f(x, 5, -10, x, 5, 10, 'dark_oak_planks'); [g.pa(x, 4, z, 'dark_oak_log[axis=z]') for z in range(-10, 11)]
+    for z in (-6, 0, 6): [g.pa(x, 4, z, 'dark_oak_log[axis=x]') for x in range(-12, 13)]
+    for x in (-10, -6, 0, 6, 10):
+        for z in (-8, -3, 3, 8): g.pa(x, 3, z, 'light[level=13]')
     # door
-    g.f(-2, 0, 11, 2, 3, 11, 'air'); g.f(-3, 0, 11, -3, 4, 11, 'dark_oak_log[axis=y]'); g.f(3, 0, 11, 3, 4, 11, 'dark_oak_log[axis=y]'); g.f(-2, 4, 11, 2, 4, 11, 'gold_block')
+    g.f(-2, 0, 11, 2, 3, 13, 'air'); g.f(-3, 0, 11, -3, 4, 11, 'dark_oak_log[axis=y]'); g.f(3, 0, 11, 3, 4, 11, 'dark_oak_log[axis=y]'); g.f(-2, 4, 11, 2, 4, 11, 'gold_block')
     for s in (-1, 1): lan(cx + s * 3, y + 5, cz + 12, 1)
 
 # -------------------------------------------------------------------------------- pagoda
@@ -182,7 +226,11 @@ def pagoda(cx, cz, y):
         walls(fr, -s, s, -s, s, 0, hh_, post='stripped_mangrove_log[axis=y]', beam=RED, step=s if s < 6 else 3, pan='white_concrete', win='mangrove_fence' if i else 'mangrove_trapdoor[facing=south,open=true]' if False else 'white_stained_glass_pane', winh=(1, 1) if i else (1, 2))
         if i == 0:
             for r in range(4): f = Fr(cx, yy, cz, r); f.f(-1, 0, s, 1, 2, s, 'air')
-            fr.f(-s + 1, 0, -s + 1, s - 1, hh_ - 1, s - 1, 'air'); fr.p(0, hh_ - 1, 0, 'iron_chain[axis=y]'); fr.p(0, hh_ - 2, 0, 'lantern[hanging=true]')
+            fr.f(-s + 1, 0, -s + 1, s - 1, hh_ - 1, s - 1, 'air'); fr.f(-s + 1, -1, -s + 1, s - 1, -1, s - 1, 'spruce_planks'); fr.f(-1, -1, -s, 1, -1, s, 'red_wool'); fr.f(-s, -1, -1, s, -1, 1, 'red_wool')
+            fr.f(-1, 0, -1, 1, 0, 1, 'polished_blackstone'); fr.p(0, 1, 0, 'gold_block'); fr.p(0, 2, 0, 'bell[facing=south,attachment=floor]'); [fr.p(a_, 1, b_, 'candle[candles=4,lit=true]') for a_ in (-1, 1) for b_ in (-1, 1)]
+            [fr.pa(a_, 3, b_, 'light[level=13]') for a_ in (-3, 0, 3) for b_ in (-4, 4)]
+            for a_ in (-1, 1):
+                for b_ in (-1, 1): fr.f(a_ * 4, 0, b_ * 5, a_ * 5, 1, b_ * 5, 'bookshelf'); fr.p(a_ * 5, 0, b_ * 4, 'barrel[facing=up]'); fr.p(a_ * 5, 1, b_ * 4, 'potted_cherry_sapling'); fr.f(a_ * 3, 0, b_ * 3, a_ * 3, 4, b_ * 3, 'stripped_mangrove_log[axis=y]'); fr.p(a_ * 3, 3, b_ * 2, 'lantern[hanging=true]') if fr.q(a_ * 3, 4, b_ * 2) != 'air' else None
         else: rail(fr, -s - 1, s + 1, -s - 1, s + 1, 0, 'mangrove_fence')
         ov = 4; last = i == 4
         # brackets
@@ -217,60 +265,92 @@ def label(name, fr, x, y, z, title, sub=None, s=3.2, s2=1.15, h_=2, every=-1):
     if sub: text(name + '_sub', fr, x, y0, z, sub, s2, every)
     text(name, fr, x, y0 + (.25 * s2 + .12 if sub else 0), z, title, s, every)
 def board(x, z, r, w, y0, y1, div=(), head=False, y=0, post='dark_oak_log[axis=y]'):
-    """free standing notice board (kosatsu): panel -w..w, y0..y1, tiled roof; div = divider columns"""
-    fr = Fr(x, y, z, r); fr.occ(-w - 3, w + 3, -3, 5)
+    """free standing notice board (kosatsu): panel -w..w, y0..y1 set back behind posts, tiled roof with lifted ends, garden wall as its back; div = divider columns"""
+    fr = Fr(x, y, z, r); fr.occ(-w - 4, w + 4, -5, 5); B = 'polished_blackstone_bricks'
     for a in range(-w - 2, w + 3):
         for b in range(-2, 2):
             if fr.q(a, 0, b).split('[')[0] in ('grass_block', 'dirt', 'moss_block', 'air', 'short_grass'): fr.p(a, 0, b, 'polished_andesite')
-            for q in range(1, y1 + 5): fr.p(a, q, b, 'air')
-    fr.f(-w - 1, 1, -1, w + 1, 1, 0, 'polished_blackstone_bricks')
+            for q in range(1, y1 + 6): fr.p(a, q, b, 'air')
+    fr.f(-w - 1, 1, -1, w + 1, 1, 0, 'polished_andesite'); fr.f(-w - 1, 1, 1, w + 1, 1, 1, 'polished_andesite_slab[type=bottom]')
     if y0 > 2: fr.f(-w, 2, 0, w, y0 - 1, 0, 'dark_oak_planks')
-    fr.f(-w, 2, -1, w, y1, -1, 'dark_oak_planks'); fr.f(-w, y0, 0, w, y1, 0, PANEL)
+    fr.f(-w, y0, 0, w, y1, 0, PANEL)
+    # back: white plaster between posts
+    for a in range(-w - 1, w + 2):
+        po = abs(a) == w + 1 or a % 4 == 0
+        for q in range(2, y1 + 1): fr.p(a, q, -1, post if po else 'dark_oak_planks' if q in (2, y1) else 'white_concrete')
+        if po: fr.f(a, 1, -2, a, y1, -2, post); fr.p(a, 1, -2, 'polished_andesite')
+        else: fr.p(a, y1, -2, 'dark_oak_stairs[facing=south,half=top]')
     for d in div: fr.f(d, 2, 0, d, y1 - (1 if head else 0), 0, post)
-    for s in (-1, 1): fr.f(s * (w + 1), 1, 0, s * (w + 1), y1 + 1, 0, post); fr.f(s * (w + 1), 1, -1, s * (w + 1), y1 + 1, -1, post); fr.p(s * (w + 1), 1, 0, 'polished_blackstone'); fr.p(s * (w + 1), 1, -1, 'polished_blackstone')
+    for s in (-1, 1): fr.f(s * (w + 1), 1, 0, s * (w + 1), y1 + 1, 0, post); fr.f(s * (w + 1), 1, 1, s * (w + 1), y1, 1, post); fr.p(s * (w + 1), 1, 1, 'polished_andesite'); fr.p(s * (w + 1), 1, 0, 'polished_andesite')
     fr.f(-w - 1, y1 + 1, -1, w + 1, y1 + 1, 0, 'dark_oak_planks')
-    for a in range(-w - 2, w + 3):
-        e = abs(a) == w + 2
-        fr.p(a, y1 + 1, 1, 'deepslate_tile_slab[type=top]'); fr.p(a, y1 + 2, 1, 'air'); fr.p(a, y1 + 2, 0, 'deepslate_tile_stairs[facing=north,half=bottom]'); fr.p(a, y1 + 2, -1, 'deepslate_tile_stairs[facing=south,half=bottom]'); fr.p(a, y1 + 1, -2, 'deepslate_tile_slab[type=top]')
-        fr.p(a, y1 + 3, 0, 'polished_blackstone_slab[type=bottom]'); fr.p(a, y1 + 3, -1, 'polished_blackstone_slab[type=bottom]')
-        if e: fr.p(a, y1 + 3, 0, 'polished_blackstone'); fr.p(a, y1 + 3, -1, 'polished_blackstone')
-    for s in (-1, 1): fr.p(s * (w + 2), y1, 1, 'lantern[hanging=true]')
+    for a in range(-w, w + 1): fr.p(a, y1 + 1, 1, 'dark_oak_stairs[facing=north,half=top]')
+    W2 = w + 3
+    for a in range(-W2, W2 + 1):
+        e = W2 - abs(a); q = 1 if e == 0 else 0; m = TILE.rim if e < 2 else TILE; y_ = y1 + 2 + q
+        fr.p(a, y_ - 1 if not q else y_, 2, f'{TILE.rim.slab}[type=%s]' % ('top' if not q else 'bottom')); fr.p(a, y_, 1, f'{m.stairs}[facing=north,half=bottom]'); fr.p(a, y_, 0, m.full); fr.p(a, y_, -1, m.full); fr.p(a, y_, -2, f'{m.stairs}[facing=south,half=bottom]'); fr.p(a, y_ - 1 if not q else y_, -3, f'{TILE.rim.slab}[type=%s]' % ('top' if not q else 'bottom'))
+        for b in (0, -1): fr.p(a, y_ + 1, b, 'polished_andesite_slab[type=bottom]' if e > 1 else 'polished_andesite')
+    for s in (-1, 1): fr.p(s * (w + 2), y1 + 1, 1, 'dark_oak_planks'); fr.p(s * (w + 2), y1, 1, 'lantern[hanging=true]')
     return fr
 def plate(fr, w, y0, y1, z=0, back=True):
     """sign plate between the beams of a torii"""
     fr.f(-w, y0, z, w, y1, z, PANEL)
 # -------------------------------------------------------------------------------- town houses, stalls, gates, walls
-def house(x, y, z, r, w=5, d=9, floors=2, cloth='blue', roofm=TILE, kind=0, shop=True):
+# goods on the back wall of a shop: three rows of nine, top row first; six things on the two counters
+LEG = {'.': 'air', 'b': 'barrel[facing=south]', 'B': 'barrel[facing=up]', 'h': 'hay_block[axis=y]', 'p': 'pumpkin', 'j': 'jack_o_lantern[facing=south]', 'm': 'melon', 'k': 'bookshelf', 'c': 'chest[facing=south]', 'v': 'decorated_pot[facing=south]', 'T': 'target', 't': 'cartography_table', 'w': 'loom[facing=south]', 'l': 'lantern[hanging=false]',
+       'x': 'chiseled_bookshelf[facing=south,slot_0_occupied=true,slot_1_occupied=true,slot_2_occupied=true,slot_3_occupied=true,slot_4_occupied=true,slot_5_occupied=true]', 'n': 'red_nether_bricks', 's': 'skeleton_skull[rotation=0]', 'S': 'wither_skeleton_skull[rotation=0]', 'a': 'anvil[facing=east]', 'N': 'tnt', 'G': 'gold_block', 'E': 'emerald_block', 'D': 'diamond_block', 'L': 'lapis_block', 'A': 'amethyst_block', 'C': 'waxed_copper_block', 'q': 'quartz_pillar[axis=y]', 'o': 'sea_lantern', 'K': 'black_concrete', 'g': 'lime_concrete', 'r': 'red_concrete',
+       '1': 'red_wool', '2': 'yellow_wool', '3': 'light_blue_wool', '4': 'lime_wool', '5': 'magenta_wool', '0': 'white_wool', 'P': 'spruce_planks', 'F': 'potted_cherry_sapling', 'f': 'potted_azalea_bush', 'y': 'potted_bamboo', 'd': 'potted_red_tulip', 'e': 'ender_chest[facing=south]', 'u': 'cake[bites=0]', 'i': 'candle[candles=3,lit=true]', 'H': 'bell[facing=south,attachment=floor]', 'I': 'brewing_stand', 'R': 'red_nether_brick_wall', 'J': 'lectern[facing=south]'}
+GOODS = {'shop': (('b.p.l.m.b', 'hhmpbpmhh', 'bhhbBbhhb'), 'fpl.mF'), 'orders': (('kk.k.k.kk', 'xkxkxkxkx', 'kttktkttk'), 'yJl.Hk'), 'quests': (('kF.TTT.Fk', 'xkkTrTkkx', 'ktkTTTktk'), 'Jyl.tf'), 'killeffects': (('n.s.S.s.n', 'nNaNaNaNn', 'nnnnnnnnn'), 's.l.Na'),
+         'ah': (('v.G.E.G.v', 'cGcGeGcGc', 'bbbGGGbbb'), 'vcl.Hv'), 'daily': (('1.2.3.4.5', '101202303', '040505101'), 'ui1.4u'), 'store': (('L.D.E.A.C', 'q.q.q.q.q', 'oqoqoqoqo'), 'DEo.AG'), 'stocks': (('KKKKKKKgK', 'KKgKrKggK', 'grgrgrggK'), 'Gkl.kD')}
+def vent(fr, zc, y, m):
+    """small raised smoke roof on the ridge"""
+    fr.f(-2, y, zc - 1, 2, y + 1, zc + 1, 'spruce_planks')
+    for x in (-1, 0, 1): fr.p(x, y + 1, zc + 1, 'spruce_fence'); fr.p(x, y + 1, zc - 1, 'spruce_fence')
+    fr.roof(-3, 3, zc - 2, zc + 2, y + 1, m, 'gable', 'x', pk='house', lift=0)
+def house(x, y, z, r, w=5, d=9, floors=2, cloth='blue', roofm=TILE, kind=0, shop=True, theme=None):
     """machiya: front at local z=0 looking to +z; half width w; body behind the front"""
-    fr = Fr(x, y, z, r); fr.occ(-w - 1, w + 1, -d - 1, 2)
+    fr = Fr(x, y, z, r); fr.occ(-w - 1, w + 1, -d - 1, 2); base = 'spruce' if kind == 1 else 'dark_oak'
     fr.f(-w, 0, -d, w, 0, 0, 'polished_andesite'); fr.f(-w + 1, 0, -d + 1, w - 1, 0, -1, 'spruce_planks')
-    hgt = 6 if shop else 5; wood = ('dark_oak_log[axis=y]', 'dark_oak_planks') if kind != 1 else ('spruce_log[axis=y]', 'spruce_planks')
-    walls(fr, -w, w, -d, 0, 1, hgt, post=wood[0], beam=wood[1], step=max(2, w // 2 + 1) if w % 2 else 3, win='white_stained_glass_pane', winh=(2, 3), low=wood[1], winw=3 if w % 2 else 9)
+    hgt = 6 if shop else 5; wood = (f'{base}_log[axis=y]', f'{base}_planks'); st_ = max(2, w // 2 + 1) if w % 2 else 3
+    walls(fr, -w, w, -d, 0, 1, hgt, post=wood[0], beam=wood[1], step=st_, win='white_stained_glass_pane', winh=(2, 3), low=wood[1], winw=3 if w % 2 else 9, deep=('north', 'east', 'west'))
+    for s in (-1, 1): fr.f(s * w, 1, 1, s * w, hgt - 1, 1, wood[0]); fr.p(s * w, 1, 1, 'polished_andesite')
+    for z_ in range(-d, 1):          # stone foot, one step wider than the wall
+        for s in (-1, 1): fr.pa(s * (w + 1), 1, z_, 'stone_brick_stairs[facing=%s,half=bottom]' % ('west' if s > 0 else 'east')) if not fr.q(s * (w + 1), 1, z_).endswith('axis=y]') else None
     fr.f(-w + 1, 1, -d + 1, w - 1, hgt, -1, 'air')
     if shop:
         fr.f(-w + 1, 1, 0, w - 1, 3, 0, 'air'); fr.f(-w + 1, 4, 0, w - 1, 5, 0, PANEL); fr.f(-w + 1, 4, -1, w - 1, 5, -1, wood[1])
-        fr.f(-w + 1, 1, -3, w - 3, 1, -3, wood[1].replace('planks', 'slab') + '[type=top]')
-        for x_ in range(-w + 1, w):
-            fr.p(x_, 1, -d + 1, pick('barrel[facing=south]', 'barrel[facing=up]', 'chiseled_bookshelf[facing=south]' if False else 'bookshelf', 'barrel[facing=south]')); 
-            fr.p(x_, 2, -d + 1, pick('decorated_pot[facing=south]', 'air', 'barrel[facing=south]', 'lantern[hanging=false]', 'air')); fr.p(x_, 3, -d + 1, wood[1].replace('planks', 'slab') + '[type=bottom]')
-    else: fr.f(-1, 1, 0, 1, 3, 0, 'air'); fr.f(-1, 4, 0, 1, 4, 0, f'{cloth}_wool')
-    lan(*fr.m(0, -d // 2)[:1], fr.y + hgt, fr.m(0, -d // 2)[1], 1); lan(fr.m(-w + 2, -2)[0], fr.y + hgt, fr.m(-w + 2, -2)[1]); lan(fr.m(w - 2, -2)[0], fr.y + hgt, fr.m(w - 2, -2)[1])
+        for x_ in range(-w + 1, w): fr.p(x_, hgt, 1, f'{base}_stairs[facing=north,half=top]') if floors == 1 else None
+        # floor with a border, back wall with the goods, two counters, the middle stays open for the shopkeeper
+        fr.f(-w + 1, 0, -3, w - 1, 0, 0, 'dark_oak_planks'); fr.f(-w + 2, 0, -2, w - 2, 0, 0, 'birch_planks'); fr.f(-1, 0, -2, 1, 0, 0, f'{cloth}_wool')
+        fr.f(-w + 1, 1, -5, w - 1, hgt - 1, -5, 'spruce_planks'); fr.f(-w + 1, 4, -4, w - 1, 4, -4, wood[1]); fr.f(-w + 1, 5, -4, w - 1, 5, -4, 'spruce_planks'); G_ = GOODS[theme or 'shop']
+        for q, row in enumerate(G_[0]):
+            for k, ch in enumerate(row): fr.p(k - 4, 3 - q, -4, LEG[ch])
+        for k, ch in zip((-4, -3, -2, 2, 3, 4), G_[1]):
+            fr.p(k, 1, 0, f'stripped_{base}_log[axis=x]'); fr.p(k, 2, 0, LEG[ch])
+        for s in (-1, 1): fr.p(s * (w - 1), 1, -1, f'stripped_{base}_log[axis=z]'); fr.p(s * w, 5, 2, f'{cloth}_wall_banner[facing=south]') if False else fr.pa(s * w, 5, 2, f'{cloth}_wall_banner[facing=south]')
+        for k in (-3, 0, 3): fr.p(k, 5, -2, 'lantern[hanging=true]') if fr.q(k, hgt, -2) != 'air' else None
+        fr.f(-w + 1, hgt, -4, w - 1, hgt, -1, wood[1]); [fr.p(k, 5, -2, 'lantern[hanging=true]') for k in (-3, 0, 3)]
+        # storage behind the wall
+        for x_ in range(-w + 1, w): fr.p(x_, 1, -d + 1, 'barrel[facing=south]' if x_ % 2 else 'barrel[facing=up]')
+        fr.pa(0, hgt, -d + 2, wood[1]); fr.pa(0, hgt - 1, -d + 2, 'lantern[hanging=true]')
+    else:
+        fr.f(-1, 1, 0, 1, 3, 0, 'air'); fr.f(-1, 4, 0, 1, 4, 0, f'{cloth}_wool'); lan(fr.m(0, -d // 2)[0], fr.y + hgt, fr.m(0, -d // 2)[1], 1)
+        fr.f(-w + 1, 1, -d + 1, -w + 2, 1, -d + 3, 'birch_slab[type=bottom]'); fr.p(w - 1, 1, -d + 1, 'barrel[facing=up]'); fr.p(w - 1, 2, -d + 1, 'potted_bamboo'); fr.p(w - 2, 1, -d + 1, 'bookshelf'); fr.p(0, 1, -d // 2, 'spruce_slab[type=top]')
     if floors == 2:
         # pent roof over the shop front, then the upper floor set back by two
+        rm = roofm.rim or roofm
         for x_ in range(-w - 1, w + 2):
-            for i, q in enumerate(('stairs', 'slab', 'stairs')):
-                pass
-            fr.p(x_, hgt, 3, f'{roofm.slab}[type=top]'); fr.p(x_, hgt + 1, 2, f'{roofm.slab}[type=bottom]'); fr.p(x_, hgt + 1, 1, f'{roofm.stairs}[facing=north,half=bottom]'); fr.p(x_, hgt + 1, 0, roofm.full); fr.p(x_, hgt + 2, 0, f'{roofm.slab}[type=bottom]'); fr.pa(x_, hgt + 2, -1, f'{roofm.stairs}[facing=north,half=bottom]')
+            e = abs(x_) == w + 1; q_ = rm if e else roofm
+            fr.p(x_, hgt, 3, f'{rm.slab}[type=top]'); fr.p(x_, hgt + 1, 2, f'{q_.slab}[type=bottom]'); fr.p(x_, hgt + 1, 1, f'{q_.stairs}[facing=north,half=bottom]'); fr.p(x_, hgt + 1, 0, q_.full); fr.p(x_, hgt + 2, 0, f'{q_.slab}[type=bottom]'); fr.pa(x_, hgt + 2, -1, f'{q_.stairs}[facing=north,half=bottom]')
+        for s in (-1, 1): fr.p(s * w, hgt, 1, wood[0]); fr.p(s * w, hgt, 2, f'{base}_stairs[facing=north,half=top]')
         fr.f(-w, hgt + 1, -d, w, hgt + 1, -2, wood[1]); u = 4
-        walls(fr, -w, w, -d, -2, hgt + 2, u, post=wood[0], beam=wood[1], step=max(2, w // 2 + 1) if w % 2 else 3, win=wood[1].replace('planks', 'fence'), winh=(1, 2), winw=3)
-        for x_ in range(-w + 1, w):
-            for zz in (-3,): fr.f(x_, hgt + 3, zz, x_, hgt + 4, zz, 'white_stained_glass') if 'fence' in fr.q(x_, hgt + 3, -2) else None
-        top = fr.roof(-w - 2, w + 2, -d - 2, 0, hgt + u + 1, roofm, 'gable', 'x', pk='house', lift=0, ridge=roofm.full, orn=roofm.slab + '[type=bottom]')
-        gab(fr, -w, w, -d, -2, hgt + u + 2, wood[1])
+        walls(fr, -w, w, -d, -2, hgt + 2, u, post=wood[0], beam=wood[1], step=st_, win=f'{base}_fence', winh=(1, 2), winw=3, deep=('south', 'north', 'east', 'west'))
+        for x_ in range(-w + 1, w): fr.f(x_, hgt + 3, -3, x_, hgt + 4, -3, 'white_stained_glass') if 'fence' in fr.q(x_, hgt + 3, -2) else None
+        top = fr.roof(-w - 2, w + 2, -d - 2, 0, hgt + u + 1, roofm, 'gable', 'x', pk='house', lift=0, orn=roofm.slab + '[type=bottom]')
+        gab(fr, -w, w, -d, -2, hgt + u + 2, wood[1]); vent(fr, (-d - 2) // 2, top, roofm) if kind == 0 else None
     else:
-        top = fr.roof(-w - 2, w + 2, -d - 2, 2, hgt, roofm, 'gable' if kind != 2 else 'irimoya', 'x', pk='house', lift=0 if kind != 2 else 2, gable=3, ridge=roofm.full, orn=roofm.slab + '[type=bottom]'); 
-        if kind != 2: gab(fr, -w, w, -d, 0, hgt + 1, wood[1])
-    for s in (-1, 1): lan(fr.m(s * (w + 1), 2)[0], fr.y + hgt - 1 + (floors == 2) * 0, fr.m(s * (w + 1), 2)[1]) if fr.q(s * (w + 1), hgt, 2) != 'air' else None
+        top = fr.roof(-w - 2, w + 2, -d - 2, 2, hgt, roofm, 'gable' if kind != 2 else 'irimoya', 'x', pk='house', lift=0 if kind != 2 else 2, gable=3, orn=roofm.slab + '[type=bottom]')
+        if kind != 2: gab(fr, -w, w, -d, 0, hgt + 1, wood[1]); vent(fr, -d // 2, top, roofm)
+    for s in (-1, 1): lan(fr.m(s * (w + 1), 2)[0], fr.y + hgt - 1, fr.m(s * (w + 1), 2)[1]) if fr.q(s * (w + 1), hgt, 2) != 'air' else None
     return fr
 def gab(fr, x0, x1, z0, z1, y, beam, wall='white_concrete'):
     """fill the gable triangles under a finished roof"""
@@ -323,12 +403,12 @@ def bigwall():
                 y0 = 1
             y1 = 3
             for y in range(y0 - (0 if wl else 1), y1 + 1):
-                if not (wl and y < 2): P(x, y, z, mix(*STONE))
+                if not (wl and y < 2): P(x, y, z, WALL_M)
             if not wl:
                 for s in (-1, 1):
                     a, b = (0, s) if ax == 'x' else (s, 0)
                     if not wet(x + a, z + b):
-                        for y in range(h(x + a, z + b), 2): P(x + a, y, z + b, mix(*STONE))
+                        for y in range(h(x + a, z + b), 2): P(x + a, y, z + b, WALL_M)
                         P(x + a, 2, z + b, 'stone_brick_stairs[facing=%s,half=bottom]' % ({(0, 1): 'north', (0, -1): 'south', (1, 0): 'west', (-1, 0): 'east'}[(a, b)]))
             po = t % 8 == 0; hole = t % 8 == 4
             for y in range(4, 8): P(x, y, z, 'dark_oak_log[axis=y]' if po else 'dark_oak_planks' if y == 7 else 'white_concrete')
@@ -336,8 +416,43 @@ def bigwall():
             for s in (-1, 1):
                 a, b = (0, s) if ax == 'x' else (s, 0); f = {(0, 1): 'north', (0, -1): 'south', (1, 0): 'west', (-1, 0): 'east'}[(a, b)]
                 P(x + a, 8, z + b, f'deepslate_tile_stairs[facing={f},half=bottom]'); P(x + 2 * a, 7, z + 2 * b, 'deepslate_tile_slab[type=top]')
-            P(x, 8, z, 'deepslate_tiles'); P(x, 9, z, 'deepslate_tile_slab[type=bottom]')
+            P(x, 8, z, 'polished_andesite'); P(x, 9, z, 'polished_andesite_slab[type=bottom]')
+            for s in (-1, 1):
+                a, b = (0, s) if ax == 'x' else (s, 0); f = {(0, 1): 'north', (0, -1): 'south', (1, 0): 'west', (-1, 0): 'east'}[(a, b)]
+                if wet(x + a, z + b): continue
+                if po:
+                    F(x + a, 3, z + b, x + a, 7, z + b, 'dark_oak_log[axis=y]'); P(x + a, 2, z + b, 'polished_andesite'); g_ = h(x + 2 * a, z + 2 * b)
+                    for y in range(g_, 1): P(x + 2 * a, y, z + 2 * b, WALL_M)
+                    P(x + 2 * a, 1, z + 2 * b, f'stone_brick_stairs[facing={f},half=bottom]')
+                else: P(x + a, 7, z + b, f'dark_oak_stairs[facing={f},half=top]'); P(x + a, 3, z + b, 'dark_oak_slab[type=bottom]')
+    for x, z in ((-48, 92), (48, 92), (-52, -92), (52, -92), (-92, -44), (92, -40), (92, 58)): turret(x, z)
     for a in (-1, 1): occ(a * W_ - 3, a * W_ + 3, -W_ - 3, W_ + 3); occ(-W_ - 3, W_ + 3, a * W_ - 3, a * W_ + 3)
+def turret(cx, cz):
+    """small watch tower in the middle of a wall"""
+    ishigaki(cx - 4, cx + 4, cz - 4, cz + 4, -2, 9, 2); occ(cx - 7, cx + 7, cz - 7, cz + 7); F(cx - 4, 6, cz - 4, cx + 4, 6, cz + 4, 'polished_andesite'); fr = Fr(cx, 7, cz)
+    walls(fr, -3, 3, -3, 3, 0, 5, step=3, win='black_stained_glass_pane', winh=(2, 3), winw=2, low='dark_oak_planks', deep=('south', 'north', 'east', 'west'))
+    roof(cx - 6, cx + 6, cz - 6, cz + 6, 11, TILE, 'irimoya', 'x' if abs(cz) > abs(cx) else 'z', gable=4, pk='castle', lift=3, orn='polished_deepslate')
+def hedge(x0, z0, x1, z1, y=None, gap=.42, tall=2):
+    """loose row of azalea bushes along a line, broken by gaps"""
+    n = max(abs(x1 - x0), abs(z1 - z0)); s = R.integers(1000)
+    for i in range(n + 1):
+        x, z = round(x0 + (x1 - x0) * i / max(n, 1)), round(z0 + (z1 - z0) * i / max(n, 1)); k = .5 + .5 * math.sin(i * .9 + s) * math.sin(i * .37 + s * 2)
+        if k < gap: continue
+        g = h(x, z) + 1 if y is None else y
+        for q in range(1 + int(k > .72) * (tall - 1)):
+            if air(x, g + q, z) and Q(x, g - 1, z) not in ('air',) and not Q(x, g - 1, z).startswith('water'): P(x, g + q, z, ('flowering_azalea_leaves' if (i + q) % 4 == 0 else 'azalea_leaves') + '[distance=1,persistent=true,waterlogged=false]')
+def planter(cx, cz, tree):
+    """raised bed with a small tree and benches on all sides"""
+    occ(cx - 3, cx + 3, cz - 3, cz + 3)
+    for x in range(-2, 3):
+        for z in range(-2, 3):
+            e = max(abs(x), abs(z)) == 2; c = abs(x) == 2 and abs(z) == 2
+            P(cx + x, 1, cz + z, 'chiseled_stone_bricks' if c else 'polished_andesite' if e else 'moss_block')
+            if c: P(cx + x, 2, cz + z, 'polished_andesite_slab[type=bottom]')
+            elif not e and (x or z): P(cx + x, 2, cz + z, pick('pink_petals[facing=north,flower_amount=4]', 'fern', 'azalea', 'white_tulip', 'pink_petals[facing=south,flower_amount=3]'))
+    for d, (a, b) in DIR.items():
+        for k in (-1, 0, 1): P(cx + 3 * a + (k if b else 0), 1, cz + 3 * b + (k if a else 0), f'spruce_stairs[facing={OPP[d]},half=bottom]')
+    tree(cx, cz)
 def yagura(cx, cz):
     """corner tower"""
     ishigaki(cx - 6, cx + 6, cz - 6, cz + 6, -2, 7, 2); y = 5; occ(cx - 10, cx + 10, cz - 10, cz + 10); F(cx - 6, y - 1, cz - 6, cx + 6, y - 1, cz + 6, 'polished_andesite')
@@ -361,33 +476,76 @@ def arched(x0, z0, x1, z1, w, rise, y=1, plank='mangrove_planks', slab='mangrove
     if ax == 'z': occ(c - w, c + w, a, b)
     else: occ(a, b, c - w, c + w)
 # -------------------------------------------------------------------------------- halls
-def hall(cx, cz, y, r=0):
-    """crates hall: temple on a stone platform"""
-    fr = Fr(cx, y, cz, r); fr.occ(-19, 19, -16, 20); fr.f(-16, 1, -12, 16, 1, 12, 'stone_bricks'); fr.f(-15, 2, -11, 15, 2, 11, 'polished_andesite'); fr.f(-16, 1, 12, 16, 1, 12, 'polished_andesite')
-    for i, zz in ((0, 14), (1, 13), (2, 12)):
-        fr.f(-5, 1 + min(i, 1), zz, 5, 1 + min(i, 1), zz, 'polished_andesite_stairs[facing=north,half=bottom]') if i < 2 else None
+def hall(cx, cz, y, r=0, colours=()):
+    """crates hall: temple on a stone platform with a porch"""
+    fr = Fr(cx, y, cz, r); fr.occ(-19, 19, -16, 21); fr.f(-16, 1, -12, 16, 1, 12, WALL_M); fr.f(-15, 2, -11, 15, 2, 11, 'polished_andesite')
+    for x in range(-16, 17):          # foot of the platform: stairs with a stone every four blocks
+        for zz, f in ((12, 'north'), (-12, 'south')): fr.p(x, 2, zz, f'stone_brick_stairs[facing={f},half=bottom]' if x % 4 else 'chiseled_stone_bricks')
+    for z in range(-11, 12):
+        for xx, f in ((16, 'west'), (-16, 'east')): fr.p(xx, 2, z, f'stone_brick_stairs[facing={f},half=bottom]' if z % 4 else 'chiseled_stone_bricks')
     fr.f(-5, 1, 13, 5, 1, 13, 'polished_andesite'); fr.f(-5, 1, 14, 5, 1, 14, 'polished_andesite_stairs[facing=north,half=bottom]'); fr.f(-5, 2, 12, 5, 2, 12, 'polished_andesite'); fr.f(-5, 2, 13, 5, 2, 13, 'polished_andesite_stairs[facing=north,half=bottom]')
-    fr.f(-13, 2, -9, 13, 2, 9, 'spruce_planks')
+    for s in (-1, 1): fr.f(s * 6, 1, 12, s * 6, 2, 14, 'polished_andesite'); fr.p(s * 6, 3, 14, 'andesite_wall'); fr.p(s * 6, 4, 14, 'ochre_froglight'); fr.p(s * 6, 5, 14, 'stone_brick_slab[type=bottom]')
+    # floor: tatami mats with dark edges, red carpet to the altar
+    for x in range(-13, 14):
+        for z in range(-9, 10): fr.p(x, 2, z, 'red_wool' if abs(x) <= 1 and z > -8 else 'dark_oak_planks' if (x - 2) % 5 == 0 or (z + 9) % 6 == 0 or abs(x) == 2 else 'bamboo_mosaic' if ((x - 2) // 5 + (z + 9) // 6) % 2 else 'birch_planks')
     for x in (-13, -9, -4, 4, 9, 13):
         for zz in (-9, -4, 4, 9):
             if abs(x) in (13, 9) or abs(zz) == 9: fr.f(x, 3, zz, x, 9, zz, RED); fr.p(x, 3, zz, 'polished_blackstone'); fr.p(x, 9, zz, 'gold_block')
     fr.f(-13, 3, -9, 13, 8, -9, 'white_concrete'); fr.f(-13, 5, -9, 13, 5, -9, RED)
-    for s in (-1, 1): fr.f(s * 13, 3, -9, s * 13, 8, -4, 'white_concrete'); fr.f(s * 13, 3, -4, s * 13, 9, -4, RED)
-    for x in (-13, -9, -4, 4, 9, 13): fr.f(x, 3, -9, x, 9, -9, RED)
-    for zz in (-9, 9): fr.f(-14, 9, zz, 14, 9, zz, RED); 
+    for s in (-1, 1):
+        fr.f(s * 13, 3, -9, s * 13, 8, -4, 'white_concrete'); fr.f(s * 13, 3, -4, s * 13, 9, -4, RED); fr.f(s * 13, 5, -8, s * 13, 5, -5, RED); fr.f(s * 13, 6, -7, s * 13, 7, -6, 'white_stained_glass_pane')
+        # outside: posts and a cornice, inside a shelf with sake barrels
+        for z in (-9, -4): fr.f(s * 14, 3, z, s * 14, 9, z, RED)
+        for z, h_ in ((2, 1), (3, 2), (4, 1)): fr.f(s * 12, 3, z, s * 12, 2 + h_, z, 'barrel[facing=up]')
+        fr.p(s * 12, 4, 2, 'potted_cherry_sapling'); fr.p(s * 12, 4, 4, 'candle[candles=3,lit=true]')
+    for x in (-13, -9, -4, 4, 9, 13): fr.f(x, 3, -9, x, 9, -9, RED); fr.f(x, 3, -10, x, 9, -10, RED)
+    for x in range(-12, 13):
+        if x % 13 and fr.q(x, 5, -10) == 'air': fr.p(x, 5, -10, 'mangrove_slab[type=top]')
+    for zz in (-9, 9): fr.f(-14, 9, zz, 14, 9, zz, RED)
     for x in (-13, 13): fr.f(x, 9, -10, x, 9, 10, RED)
-    fr.f(-14, 10, -10, 14, 10, 10, 'dark_oak_planks')
+    fr.f(-14, 10, -10, 14, 10, 10, 'spruce_planks')
+    for x in range(-12, 13, 4): fr.f(x, 9, -8, x, 9, 8, 'dark_oak_log[axis=z]')        # ceiling beams
     for q in range(-14, 15):
         for zz in (-10, 10): fr.pa(q, 9, zz, 'dark_oak_stairs[facing=%s,half=top]' % ('north' if zz > 0 else 'south'))
     rail(fr, -15, 15, -11, 11, 3, skip=lambda x, z: z == 11 and abs(x) <= 5)
-    fr.roof(-18, 18, -14, 14, 9, TILE, 'irimoya', 'x', gable=6, pk='temple', lift=5, ridge='polished_deepslate', orn='gold_block', cap='deepslate_tile_wall', beam=RED)
-    for x in (-9, 0, 9):
-        for zz in (-5, 5): lan(*(lambda q: (q[0], fr.y + 9, q[1]))(fr.m(x, zz)), 2)
+    top = fr.roof(-18, 18, -14, 14, 9, TILE, 'irimoya', 'x', gable=6, pk='temple', lift=5, orn='gold_block', cap='gold_block', beam=RED)
+    # porch: gable towards the stairs
+    for s in (-1, 1): fr.f(s * 6, 3, 13, s * 6, 7, 13, RED); fr.p(s * 6, 3, 13, 'polished_blackstone')
+    fr.f(-7, 8, 13, 7, 8, 13, RED)
+    P1 = prof(9, 'temple')
+    for z in range(8, 17):
+        for x in range(-8, 9):
+            t = 2 * 8 + 1 + P1[8 - abs(x)] + (1 if z == 16 else 0) + (1 if abs(x) == 8 else 0); yy = (t - 1) // 2 if t % 2 else t // 2 - 1; m = TILE.rim if z == 16 or abs(x) == 8 else TILE; cur = max([q for q in range(9, 26) if fr.q(x, q, z).startswith(('deepslate_tile', 'polished_deepslate', 'polished_andesite'))] or [0])
+            if cur > yy: continue
+            fr.p(x, yy, z, m.full if x == 0 else m.slab + '[type=bottom]' if t % 2 else f'{m.stairs}[facing={"east" if x < 0 else "west"},half=bottom]'); fr.p(x, yy + 1, z, 'polished_andesite_slab[type=bottom]') if x == 0 else None
+            t_ = 2 * 8 + 1 + P1[max(8 - abs(x) - 1, 0)] + (1 if z == 16 else 0); yo = (t_ - 1) // 2 if t_ % 2 else t_ // 2 - 1          # close the step to the next row and the joint with the main roof
+            for q in range(min(yo, yy - 1) + (abs(x) == 8), yy): fr.pa(x, q, z, m.full)
+            if z < 13 and abs(x) < 8: fr.pa(x, yy - 1, z, TILE.full); fr.pa(x, yy - 2, z, TILE.full) if yy > 11 else None
+            if z == 14 and abs(x) < 7:
+                for q in range(9, yo if x else yy): fr.p(x, q, z, RED if x == 0 or q == 9 else 'white_concrete')
+    fr.p(0, 9, 15, 'gold_block')
+    for x in range(-9, 10):          # nothing but tiles may look out of the valley between the two roofs
+        for z in range(6, 16):
+            for q in range(26, 8, -1):
+                s_ = fr.q(x, q, z); part = 'slab' in s_ or 'stairs' in s_; bad = ('spruce', 'dark_oak', 'red_', 'white', 'mangrove')
+                if s_.startswith(bad): fr.p(x, q, z, TILE.full)
+                if s_ == 'air' or part:
+                    for i, j in ((1, 0), (-1, 0), (0, -1)):
+                        if q > 9 and fr.q(x + i, q, z + j).startswith(bad): fr.p(x + i, q, z + j, TILE.full)
+                    if part and q > 9 and fr.q(x, q - 1, z).startswith(bad): fr.p(x, q - 1, z, TILE.full)
+                if s_ != 'air': break
+    for x in (-8, 0, 8):
+        for zz in (0, 6): lan(*(lambda q: (q[0], fr.y + 8, q[1]))(fr.m(x, zz)), 1)
+    lan(fr.m(-3, 13)[0], fr.y + 7, fr.m(-3, 13)[1]); lan(fr.m(3, 13)[0], fr.y + 7, fr.m(3, 13)[1])
     fr.f(-12, 6, -9, 12, 8, -9, PANEL)
     for x in range(-12, 13, 4): fr.f(x, 6, -9, x, 8, -9, RED)
-    # crate plinths
-    for i, x in enumerate((-10, -6, -2, 2, 6, 10)): fr.p(x, 3, -5, 'polished_blackstone')
-    fr.f(-1, 3, -8, 1, 3, -8, 'gold_block'); fr.f(-2, 3, -8, -2, 5, -8, RED); fr.f(2, 3, -8, 2, 5, -8, RED); fr.p(0, 4, -8, 'lantern[hanging=false]')
+    # crate plinths: 3x3 field and glass in the colour of the crate, light from below
+    for i, x in enumerate((-10, -6, -2, 2, 6, 10)):
+        c = colours[i]
+        for a in (-1, 0, 1):
+            for b in (-1, 0, 1): fr.p(x + a, 2, -5 + b, c + ('_terracotta' if a and b else '_concrete'))
+        fr.p(x, 2, -5, 'ochre_froglight'); fr.p(x, 3, -5, c + '_stained_glass')
+    fr.f(-1, 3, -8, 1, 3, -8, 'gold_block'); fr.p(0, 4, -8, 'lantern[hanging=false]'); fr.p(-1, 4, -8, 'candle[candles=4,lit=true]'); fr.p(1, 4, -8, 'candle[candles=4,lit=true]')
 def teahouse(cx, cz, y, r=0):
     """on stilts over the water, thatched"""
     fr = Fr(cx, y, cz, r); fr.occ(-8, 8, -7, 7); fr.f(-7, 0, -6, 7, 0, 6, 'spruce_planks')
@@ -396,7 +554,11 @@ def teahouse(cx, cz, y, r=0):
     rail(fr, -7, 7, -6, 6, 1, 'spruce_fence', skip=lambda x, z: abs(z) <= 1 and x == 7 or abs(x) <= 1 and z == 6)
     walls(fr, -5, 5, -4, 4, 1, 4, post='spruce_log[axis=y]', beam='spruce_planks', step=5, win='white_stained_glass_pane', winh=(1, 2), low='spruce_planks'); fr.f(-4, 1, -3, 4, 4, 3, 'air')
     fr.f(-1, 1, 4, 1, 3, 4, 'air'); fr.f(5, 1, -1, 5, 3, 1, 'air'); fr.f(-4, 0, -3, 4, 0, 3, 'birch_planks'); fr.p(0, 1, 0, 'spruce_slab[type=bottom]'); lan(fr.m(0, 0)[0], fr.y + 4, fr.m(0, 0)[1])
-    fr.roof(-8, 8, -7, 7, 4, THATCH, 'irimoya', 'x', gable=4, pk='temple', lift=3, ridge='dark_oak_planks', orn='dark_oak_planks', cap=None, beam='spruce_planks', wallm='birch_planks')
+    for a in range(-4, 5):
+        for b in range(-3, 4): fr.p(a, 0, b, 'dark_oak_planks' if a in (-4, 0, 4) or abs(b) == 3 else 'bamboo_mosaic')
+    for a in (-2, 2): fr.f(a, 1, -1, a, 1, 0, 'spruce_slab[type=top]'); fr.p(a, 2, -1, 'potted_cherry_sapling' if a < 0 else 'candle[candles=2,lit=true]'); [fr.p(a + c, 1, b, 'red_carpet') for c in (-1, 1) for b in (-1, 0)]
+    fr.p(0, 1, 0, 'air'); fr.f(-4, 1, -3, -2, 1, -3, 'barrel[facing=south]'); fr.p(-4, 2, -3, 'decorated_pot[facing=south]'); fr.p(-2, 2, -3, 'potted_bamboo'); fr.p(4, 1, -3, 'smoker[facing=south,lit=true]'); fr.p(3, 1, -3, 'water_cauldron[level=3]'); fr.p(0, 3, -3, 'white_wall_banner[facing=south]'); fr.f(-4, 5, -3, 4, 5, 3, 'spruce_planks'); lan(fr.m(-2, 0)[0], fr.y + 4, fr.m(-2, 0)[1]); lan(fr.m(2, 0)[0], fr.y + 4, fr.m(2, 0)[1]); [fr.pa(a, 3, b, 'light[level=13]') for a in (-3, 0, 3) for b in (-2, 2)]
+    fr.roof(-8, 8, -7, 7, 4, THATCH, 'irimoya', 'x', gable=4, pk='temple', lift=3, ridge='dark_oak_planks', orn='dark_oak_planks', cap=None, beam='spruce_planks', wallm='birch_planks'); [lan(fr.m(a, 6)[0], fr.y + 4, fr.m(a, 6)[1]) for a in (-7, 0, 7) if fr.q(a, 5, 6) != 'air']
 def boat(x, z, r, y=-1):
     fr = Fr(x, y, z, r)
     for i in range(-5, 6):

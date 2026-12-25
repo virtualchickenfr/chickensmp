@@ -28,10 +28,12 @@ CW = {v: k for k, v in CCW.items()}
 
 class Mat:
     """block family: full, slab, stairs, wall"""
-    def __init__(s, full, slab=None, stairs=None, wall=None): s.full, s.slab, s.stairs, s.wall = full, slab, stairs, wall
-COPPER = Mat('waxed_oxidized_cut_copper', 'waxed_oxidized_cut_copper_slab', 'waxed_oxidized_cut_copper_stairs', 'waxed_oxidized_cut_copper')
-TILE = Mat('deepslate_tiles', 'deepslate_tile_slab', 'deepslate_tile_stairs', 'deepslate_tile_wall')
-THATCH = Mat('mud_bricks', 'mud_brick_slab', 'mud_brick_stairs', 'mud_brick_wall')
+    def __init__(s, full, slab=None, stairs=None, wall=None, rim=None, ridge=None): s.full, s.slab, s.stairs, s.wall, s.rim, s.ridge = full, slab, stairs, wall, rim, ridge
+def fam(n, full=None): return Mat(full or n, n + '_slab', n + '_stairs', n + '_wall')
+# roofs: the edge and the ridge are another material than the surface
+COPPER = Mat('waxed_oxidized_cut_copper', 'waxed_oxidized_cut_copper_slab', 'waxed_oxidized_cut_copper_stairs', 'waxed_oxidized_cut_copper', fam('dark_prismarine'), 'dark_prismarine')
+TILE = Mat('deepslate_tiles', 'deepslate_tile_slab', 'deepslate_tile_stairs', 'deepslate_tile_wall', fam('polished_deepslate'), 'polished_andesite')
+THATCH = Mat('mud_bricks', 'mud_brick_slab', 'mud_brick_stairs', 'mud_brick_wall', fam('spruce', 'spruce_planks'), 'dark_oak_planks')
 BLACK = Mat('polished_blackstone', 'polished_blackstone_slab', 'polished_blackstone_stairs', 'polished_blackstone_wall')
 DARK = Mat('dark_oak_planks', 'dark_oak_slab', 'dark_oak_stairs', 'dark_oak_fence')
 
@@ -42,13 +44,14 @@ def prof(n, kind='temple'):
     for i in range(n + 2): o.append(o[-1] + (st[i] if i < len(st) else st[-1]))
     return o
 
-def lay(T, x0, z0, m, fillmask=None):
+def lay(T, x0, z0, M_, rim=None):
     """T[x,z] = top surface in half blocks (−1 = nothing). Places slabs, stairs and full blocks without holes."""
     n, k = T.shape
     for i in range(n):
         for j in range(k):
             t = T[i, j]
             if t < -900: continue
+            m = M_.rim if rim is not None and M_.rim and rim[i, j] else M_
             nb = {}
             for d, (dx, dz) in DIR.items():
                 a, b = i + dx, j + dz
@@ -80,7 +83,7 @@ def roof(x0, x1, z0, z1, y, m, kind='hip', axis='x', gable=None, pk='temple', li
     else: T = hip.copy()
     if kind == 'irimoya': T = np.where((a > gable) & (b >= gable), -999, T)
     if hole is not None: T = np.where(np.minimum(a, b) < hole, T, -999)
-    lay(T, x0, z0, m)
+    out = (I == 0) | (I == n - 1) | (J == 0) | (J == k - 1); lay(T, x0, z0, m, out)
     top = T.max()
     if kind == 'irimoya':
         g = gable; U = np.where((a >= g - 1) & (b >= g - 1), pfa[b] + 1 + 2 * y, -999); U = np.where((a == g - 1) & (U > -900), U + 1, U)
@@ -91,12 +94,12 @@ def roof(x0, x1, z0, z1, y, m, kind='hip', axis='x', gable=None, pk='temple', li
                     lo = (hip[i, j]) // 2
                     for yy in range(lo, U[i, j] // 2):
                         mid = b[i, j] == b.max(); P(x0 + i, yy, z0 + j, beam if mid or yy == lo else wallm)
-        lay(np.where(U > -900, U, -999), x0, z0, m); top = U.max()
+        lay(np.where(U > -900, U, -999), x0, z0, m, a == g - 1); top = U.max()
     if kind != 'gable' and kind != 'irimoya' or hole is not None:
         if hole is not None: return top // 2
     # ridge
     rid = (T if kind != 'irimoya' else U); mx = b.max(); cells = [(i, j) for i in range(n) for j in range(k) if b[i, j] == mx and rid[i, j] > -900 and (kind != 'hip' or a[i, j] >= mx)]
-    amin = min(a[i, j] for i, j in cells); ridge = ridge or m.full; yb = 0
+    amin = min(a[i, j] for i, j in cells); ridge = ridge or m.ridge or m.full; yb = 0
     for i, j in cells:
         yy = (int(rid[i, j]) + 1) // 2; yb = max(yb, yy)
         if rid[i, j] % 2: P(x0 + i, yy - 1, z0 + j, m.full)

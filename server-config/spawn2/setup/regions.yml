@@ -7,7 +7,7 @@ regions:
         flags: {use: allow, invincible: allow, lighter: deny, enderman-grief: deny,
             chest-access: allow, pvp: deny, ride: deny, sleep: deny, vehicle-place: deny,
             wind-charge-burst: deny, fall-damage: deny, potion-splash: allow, tnt: deny,
-            respawn-anchors: deny}
+            respawn-anchors: deny, use-anvil: deny}
         owners: {}
         type: cuboid
         priority: 0

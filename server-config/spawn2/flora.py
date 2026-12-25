@@ -27,15 +27,22 @@ def petals(x, z, r, d=.55):
                 y = h(x + a, z + b)
                 if y > -90 and Q(x + a, y, z + b).startswith(('grass_block', 'moss')) and air(x + a, y + 1, z + b): P(x + a, y + 1, z + b, f'pink_petals[facing={pick(*DIR)},flower_amount={int(RN.integers(1, 5))}]')
 def cherry(x, z, size=1, y=None, pet=True):
-    y = h(x, z) + 1 if y is None else y; W_ = 'cherry_wood[axis=y]'; th = 4 + size + int(RN.integers(0, 2)); a0 = RN.random() * 6.3
-    top = (x + round(math.cos(a0) * size * .7), y + th, z + round(math.sin(a0) * size * .7)); limb((x, y - 1, z), top, W_, 0 if size < 2 else .9)
-    for a in range(3): 
-        if size > 1: P(x + round(math.cos(a0 + a * 2.1)), y, z + round(math.sin(a0 + a * 2.1)), W_)
-    n = 3 + size + int(RN.integers(0, 2)); leafblob(top[0], top[1] + 2 + size * .6, top[2], 2.6 + size * .7, 1.8 + size * .35, CH, hang=.12)
+    """size 0..3; the crown is built from clouds at different heights, one in four trees weeps"""
+    y = h(x, z) + 1 if y is None else y; W_ = 'cherry_wood[axis=y]'; th = 4 + round(size * 1.7) + int(RN.integers(0, 2)); a0 = RN.random() * 6.3; weep = RN.random() < .25; hg = .5 if weep else .13
+    top = (x + round(math.cos(a0) * size * .8), y + th, z + round(math.sin(a0) * size * .8)); mid = (x - round(math.cos(a0) * size * .5), y + th // 2, z - round(math.sin(a0) * size * .5)); r0 = 0 if size < 2 else .9
+    limb((x, y - 1, z), mid, W_, r0); limb(mid, top, W_, r0 * .8)
+    if size > 1:
+        for a in range(4): P(x + round(math.cos(a0 + a * 1.57) * 1.4), y, z + round(math.sin(a0 + a * 1.57) * 1.4), W_)
+    leafblob(top[0], top[1] + 2 + size // 2, top[2], 2.3 + size * .75, 2.0 + size * .45, CH, hang=.1)
+    n = 3 + size + int(RN.integers(0, 2))
     for i in range(n):
-        an = a0 + 6.283 * i / n + RN.random() * .5; le = 2.6 + size * 1.25 + RN.random() * 1.5; e = (top[0] + math.cos(an) * le, top[1] + RN.random() * 2 - .2, top[2] + math.sin(an) * le)
-        limb((top[0], top[1] - 1, top[2]), e, W_); leafblob(round(e[0]), round(e[1]) + 1, round(e[2]), 2.3 + size * .55 + RN.random() * .8, 1.5 + size * .25, CH, hang=.16)
-    if pet: petals(x, z, 6 + size * 2)
+        an = a0 + 6.283 * i / n + RN.random() * .5; le = 2.2 + size * 1.35 + RN.random() * 1.4; dy = [-.32, .02, -.14, .1][i % 4] * th + RN.random(); e = (top[0] + math.cos(an) * le, max(top[1] + dy, y + 4.2 + size * .5), top[2] + math.sin(an) * le)
+        limb((top[0], top[1] - 1 + min(dy, 0) * .6, top[2]), e, W_); r = 1.9 + size * .5 + RN.random() * .8; leafblob(round(e[0]), round(e[1]) + 1, round(e[2]), r, r * .72, CH, hang=hg)
+        if weep:
+            for _ in range(3 + size * 2):
+                u = RN.random() * 6.3; q = RN.random() * r; bx, bz = round(e[0] + math.cos(u) * q), round(e[2] + math.sin(u) * q); b0 = round(e[1])
+                for k in range(2 + int(RN.random() * (2 + size))): PA(bx, b0 - k, bz, CH) if b0 - k > y + 2 and RN.random() < .8 else None
+    if pet: petals(x, z, 5 + size * 2)
 def oldcherry(x, z):
     """the big one on the lake island"""
     y = h(x, z) + 1; W_ = 'cherry_wood[axis=y]'
@@ -71,7 +78,7 @@ def rock(x, z, r, y=None, moss=True):
         for b in range(-int(r) - 1, int(r) + 2):
             for c in range(-1, int(r * .9) + 2):
                 e = (a / r) ** 2 + (b / (r * .8)) ** 2 + (c / (r * .8)) ** 2 + .22 * math.sin(a * 1.7 + ph) + .18 * math.cos(b * 2.1 + c + ph)
-                if e < .95: P(x + a, y + c, z + b, mix('stone', 3, 'andesite', 4, 'tuff', 2, 'mossy_cobblestone', 3 if moss else 0, 'cobblestone', 1))
+                if e < .95: P(x + a, y + c, z + b, ROCK_M)
 def green(mask, d=.2, flowers=.02):
     """grass, ferns, bushes and flowers on free grass blocks"""
     for a, b in np.argwhere(mask):
@@ -102,7 +109,7 @@ def path(pts, w, kind='gravel', step='stone_brick_slab', o=True):
         y = h(a, b)
         if not Q(a, y, b).startswith(('grass', 'dirt', 'moss', 'podzol', 'coarse', 'stone', 'andesite', 'mossy_cobble')) : continue
         if d > lim - 1 and RN.random() < .4: continue
-        P(a, y, b, mix(*SETS[kind])); P_.add((a, b))
+        P(a, y, b, EDGE_M if d > lim - .9 and kind != 'stone' else MKP[kind]); P_.add((a, b))
         for q in range(1, 4):
             if any(k in Q(a, y + q, b) for k in ('grass', 'petals', 'fern', 'tulip', 'bush', 'azalea', 'daisy', 'leaves')): P(a, y + q, b, 'air')
         if o: OCC[a + C, b + C] = True

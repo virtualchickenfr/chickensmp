@@ -24,7 +24,7 @@ ruin(-132, -12, 1); f = Fr(-142, h(-142, -12), -12, 3)
 for a in range(-7, 8):
     for b in range(-6, 7):
         x, z = -142 + a, -12 + b; y = h(-142, -12)
-        for q in range(h(x, z), y + 1): P(x, q, z, mix(*STONE))
+        for q in range(h(x, z), y + 1): P(x, q, z, WALL_M)
         if (abs(a) == 7 or abs(b) == 6) and RN.random() < .75:
             for q in range(1, 2 + int(RN.integers(0, 4))): P(x, y + q, z, 'dark_oak_log[axis=y]' if (a + b) % 5 == 0 else mix('white_concrete', 3, 'mossy_cobblestone', 2, 'cobblestone', 1))
         if abs(a) in (3,) and abs(b) in (3,): F(x, y + 1, z, x, y + 3 + int(RN.integers(0, 4)), z, 'stripped_mangrove_log[axis=y]')
@@ -109,25 +109,33 @@ for x, z in pts:
         for b in range(-1, 2):
             X_, Z_ = round(x + a), round(z + b)
             if not on(X_, Z_): continue
-            for q in range(min(h(X_, Z_), y - 1), y + 1): P(X_, q, Z_, mix('gravel', 2, 'andesite', 2, 'tuff', 2, 'cobblestone', 1))
+            for q in range(min(h(X_, Z_), y - 1), y + 1): P(X_, q, Z_, GRAV_M)
             for q in range(y + 1, y + 5): P(X_, q, Z_, 'air')
 sx, sz = pts[-1]; sy = prev
 for a in range(-6, 7):
     for b in range(-6, 7):
         x, z = round(sx) + a, round(sz) + b
         if math.hypot(a, b) < 6.5:
-            for q in range(min(sy, h(x, z)) - 4, sy + 1): P(x, q, z, mix('stone_bricks', 3, 'andesite', 2, 'cobblestone', 1))
+            for q in range(min(sy, h(x, z)) - 4, sy + 1): P(x, q, z, WALL_M)
             for q in range(sy + 1, sy + 12): P(x, q, z, 'air')
 torii(Fr(round(sx), sy + 1, round(sz), 0), 3, 6, 1); toro(round(sx) - 4, sy + 1, round(sz) + 3); toro(round(sx) + 4, sy + 1, round(sz) + 3)
 # --- woods
+sz_ = lambda: int(RN.choice(4, p=(.22, .38, .28, .12)))
 scatter(OUTER & (T.X < -96) & (T.Z < 60), 34, 9, lambda x, z: pine(x, z, 2 if RN.random() < .5 else 1), 3)
-scatter(OUTER & (T.X < 30) & (T.Z < -96), 22, 10, lambda x, z: cherry(x, z, 2 if RN.random() < .5 else 1), 3)
-scatter(OUTER & (T.X < -96), 10, 12, lambda x, z: cherry(x, z, 1), 3)
-scatter(OUTER & (T.Z > 96) & (T.X < 80), 14, 12, lambda x, z: cherry(x, z, 1 + (RN.random() < .4)), 3); scatter(OUTER & (T.Z > 96) & (T.X < 80), 12, 12, lambda x, z: pine(x, z, 1), 3)
-scatter(OUTER & (T.X > 96) & (T.Z < -10), 16, 10, lambda x, z: pine(x, z, 1 + (RN.random() < .5)), 3); scatter(OUTER & (T.X > 96) & (T.Z < 90), 10, 11, lambda x, z: cherry(x, z, 1), 3)
+scatter(OUTER & (T.X < 30) & (T.Z < -96), 22, 10, lambda x, z: cherry(x, z, sz_()), 3)
+scatter(OUTER & (T.X < -96), 10, 12, lambda x, z: cherry(x, z, sz_()), 3)
+scatter(OUTER & (T.Z > 96) & (T.X < 80), 14, 12, lambda x, z: cherry(x, z, sz_()), 3); scatter(OUTER & (T.Z > 96) & (T.X < 80), 12, 12, lambda x, z: pine(x, z, 1), 3)
+scatter(OUTER & (T.X > 96) & (T.Z < -10), 16, 10, lambda x, z: pine(x, z, 1 + (RN.random() < .5)), 3); scatter(OUTER & (T.X > 96) & (T.Z < 90), 10, 11, lambda x, z: cherry(x, z, sz_()), 3)
 scatter(OUTER, 70, 11, lambda x, z: rock(x, z, 1.4 + RN.random() * 2.2), 2); scatter(OUTER, 26, 18, lambda x, z: toro(x, h(x, z) + 1, z), 1)
 # trees at the rim
 scatter((T.EDGE > 3) & (T.EDGE < 8) & (T.DW > 5) & (T.mt < .05), 26, 16, lambda x, z: pine(x, z, 1), 1)
+# rocky lip at the rim, so nobody walks off by accident
+nr = fbm((W, L), 7, 2, 44)
+for a, b in np.argwhere(T.isl & (T.EDGE <= 1.6) & (T.WAT == -99) & (T.mt < .3)):
+    x, z = a - C, b - C; y = h(x, z)
+    for q in range(1, 3 + int(nr[a, b] > .7)): PA(x, y + q, z, ROCK_M)
+hr = T.isl & (T.EDGE > 1.6) & (T.EDGE <= 3) & (T.WAT == -99) & (T.mt < .1) & (nr > .75)
+for a, b in np.argwhere(hr): x, z = a - C, b - C; PA(x, h(x, z) + 1, z, ROCK_M)
 green((T.DW > 3) & (T.mt < .25) & ~OCC & (T.WAT == -99), .17, .015)
 # --- waterfalls over the rim
 for mask in (T.RIVER, T.RIV2):
@@ -144,7 +152,7 @@ def islet(cx, cy, cz, r, what):
             d = math.hypot(x, z) / r + .10 * math.sin(3 * math.atan2(z, x) + r)
             if d > 1: continue
             t = int(round(1.2 * (1 - d))); lo = -int(round((1 - max(d, 0) ** 1.6) * r * 1.35 + 1 + RN.random() * 1.5))
-            for y in range(lo, t + 1): P(cx + x, cy + y, cz + z, 'grass_block' if y == t else 'dirt' if y > t - 3 else mix('stone', 4, 'andesite', 2, 'tuff', 1) if y > -r * .6 else mix('deepslate', 3, 'tuff', 2, 'stone', 1))
+            for y in range(lo, t + 1): P(cx + x, cy + y, cz + z, 'grass_block' if y == t else 'dirt' if y > t - 3 else ROCK_M if y > -r * .6 else 'deepslate')
     y = cy + 2
     if what == 'cherry': cherry(cx, cz, 2, y, False)
     if what == 'pine': pine(cx, cz, 2, y); toro(cx + 4, y, cz + 3)

@@ -36,6 +36,10 @@ def boxes(state):
     if b.endswith('_banner'):
         c = mean('block/' + b.replace('_wall', '').replace('_banner', '_wool'))[:3]
         return [[.4, 0, .4, .6, 1, .6, *c, *c, 1, 0]] if '_wall' not in b else [[.05, 0, .4, .95, 1, .6, *c, *c, 1, 0]]
+    if b.endswith('shulker_box'): c = mean('block/' + b.replace('_shulker_box', '_concrete'))[:3]; return [[0, 0, 0, 1, 1, 1, *c, *c, 1, 0]]
+    if b == 'decorated_pot': return [[.1, 0, .1, .9, 1, .9, 150, 85, 60, 140, 80, 56, 1, 0]]
+    if b in ('chest', 'trapped_chest', 'ender_chest'): c = (165, 118, 50) if b != 'ender_chest' else (25, 50, 50); return [[.06, 0, .06, .94, .88, .94, *c, *c, 1, 0]]
+    if b.endswith('_skull') or b.endswith('_head'): c = (60, 60, 60) if 'wither' in b else (205, 205, 200); return [[.25, 0, .25, .75, .5, .75, *c, *c, 1, 0]]
     f = f'{A}/blockstates/{b}.json'
     if not os.path.exists(f): return None
     j = json.load(open(f)); V = []

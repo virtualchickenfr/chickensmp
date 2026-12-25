@@ -96,34 +96,32 @@ idx = np.argwhere(grass)
 rn = np.random.default_rng(8).random((W, L))
 for a, b in idx:
     h = HT[a, b] + G; g = n2[a, b] + .6 * n4[a, b]
-    s = 'grass_block' if g < 1.5 or rn[a, b] < .3 or INN[a, b] else 'podzol' if g < 2.1 else 'coarse_dirt'
+    s = 'grass_block' if g < 1.9 or INN[a, b] else 'moss_block' if g < 2.3 else 'podzol'
     V.v[a, h, b] = V.id(s); V.v[a, h - 1, b] = V.id('dirt')
 # mountain skin: rock, scree, snow
 for a, b in np.argwhere(isl & (mt >= .02) & (DW > 1)):
     h = HT[a, b]; q = h + 4 * n2[a, b] + 2 * n3[a, b]; lo = min(h, *(HT[a + i, b + j] for i, j in ((1, 0), (-1, 0), (0, 1), (0, -1)) if HT[a + i, b + j] > -90))
     for y in range(max(lo - 1, h - 14), h + 1):
         st_ = q + 5 * math.sin(math.atan2(b - C - MZ, a - C - MX) * 9 + 2 * n4[a, b]) + 3 * n3[a, b]          # snow runs down in streaks
-        if st_ > 37 or q > 45: s = 'snow_block' if rn[a, b] > .05 else 'packed_ice'
-        elif st_ > 33: s = mix('snow_block', 1, 'andesite', 2, 'tuff', 1)
-        elif q > 22: s = mix('cobbled_deepslate', 4, 'tuff', 4, 'deepslate', 3, 'andesite', 1)
-        elif q > 13: s = mix('tuff', 4, 'andesite', 3, 'cobbled_deepslate', 2, 'stone', 2)
-        elif q > 8: s = 'grass_block' if y == h and rn[a, b] < .5 else mix('stone', 3, 'andesite', 2, 'mossy_cobblestone', 2)
-        else: s = 'grass_block' if y == h else mix('mossy_cobblestone', 2, 'stone', 2, 'andesite', 1)
+        if st_ > 31 or q > 41: s = 'snow_block'
+        elif q > 9: s = 'stone_mk_mtn'
+        elif q > 7: s = 'grass_block' if y == h and n2[a, b] > 0 else 'stone_mk_rock'
+        else: s = 'grass_block' if y == h else 'stone_mk_rock'
         V.v[a, y + G, b] = V.id(s)
 # rock at steep places and at the rim
 for a, b in np.argwhere(isl & (steep | (EDGE <= 2)) & ~INN & (mt < .02) & (WAT == -99)):
-    if rn[a, b] < .72: V.v[a, HT[a, b] + G, b] = V.id(mix('stone', 3, 'andesite', 2, 'mossy_cobblestone', 2, 'moss_block', 2))
+    if rn[a, b] < .72: V.v[a, HT[a, b] + G, b] = V.id('stone_mk_rock')
 # exposed soil on steps of two and more becomes rock
 for a, b in np.argwhere(isl & (mt < .02)):
     lo = min((HT[a + i, b + j] for i, j in ((1, 0), (-1, 0), (0, 1), (0, -1)) if 0 <= a + i < W and 0 <= b + j < L), default=0); lo = max(lo, HT[a, b] - 9)
-    for y in range(lo + 1, HT[a, b]): V.v[a, y + G, b] = V.id(mix('stone', 3, 'andesite', 2, 'mossy_cobblestone', 3, 'moss_block', 1))
+    for y in range(lo + 1, HT[a, b]): V.v[a, y + G, b] = V.id('stone_mk_rock')
 # water
 for a, b in np.argwhere((WAT > -90) & isl):
     l, d = WAT[a, b], max(1, DEP[a, b]); sh = d <= 1
     for y in range(l - d + 1, l + 1): V.v[a, y + G, b] = V.id('water[level=0]')
     for y in range(l + 1, l + 12): 
         if V.v[a, y + G, b]: V.v[a, y + G, b] = 0
-    V.v[a, l - d + G, b] = V.id('mud' if RICE[a, b] else mix('gravel', 4, 'sand', 3, 'clay', 1, 'stone', 1) if not ONSEN[a, b] else mix('andesite', 2, 'stone', 2, 'tuff', 1)); V.v[a, l - d - 1 + G, b] = V.id('stone')
+    V.v[a, l - d + G, b] = V.id('mud' if RICE[a, b] else ('sand' if n2[a, b] > .3 else 'gravel') if not ONSEN[a, b] else 'andesite'); V.v[a, l - d - 1 + G, b] = V.id('stone')
 HT = np.where(WAT > -90, WAT, HT)
 if __name__ == '__main__':
     print('area', isl.sum(), 'needed', AREA, 'k', k, 'x', np.where(isl.any(1))[0][[0, -1]] - C, 'z', np.where(isl.any(0))[0][[0, -1]] - C, 'top', HT.max(), 'low', BOT.min())
