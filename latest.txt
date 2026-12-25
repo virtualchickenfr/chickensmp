@@ -1,17 +1,115 @@
-run 51838037018 – Spawn2: look for changes
+run 51841177420 – Spawn2: overhauled world
 
-[19:41:34] server state: running, ram 4.4 GB, disk 64.8 GB
-[19:41:36] > mv who Spawn2
+[20:08:24] server state: running, ram 4.5 GB, disk 64.8 GB
+[20:08:26] > mv who Spawn2
     mv who Spawn2
-    [20:41:35 INFO]: ====[ Multiverse World Players List ]====
-    [20:41:35 INFO]: Spawn2: empty
-    [20:41:36 INFO]: Gurkibroky17 issued server command: /sell
-[19:41:38] > save-all
-    save-all
-    [20:41:36 INFO]: Saving the game (this may take a moment!)
-    [20:41:36 INFO]: Saved the game
-[19:41:44] waited 6s
-[19:41:45] saved /Spawn2/region/r.-1.-1.mca (2449408 bytes) -> files/lv.-1.-1.mca
-[19:41:46] saved /Spawn2/region/r.-1.0.mca (2498560 bytes) -> files/lv.-1.0.mca
-[19:41:47] saved /Spawn2/region/r.0.-1.mca (2498560 bytes) -> files/lv.0.-1.mca
-[19:41:48] saved /Spawn2/region/r.0.0.mca (2662436 bytes) -> files/lv.0.0.mca
+    [21:08:24 INFO]: ====[ Multiverse World Players List ]====
+    [21:08:24 INFO]: Spawn2: empty
+    [21:08:25 INFO]: Medium10 issued server command: /shop
+[20:08:28] > mv unload Spawn2
+    mv unload Spawn2
+    [21:08:26 INFO]: Unloading world 'Spawn2'...
+    [21:08:26 INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Unloading holograms for world Spawn2
+    [21:08:26 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'Spawn2'
+    [21:08:26 INFO]: [ChunkHolderManager] Halted chunk system for world 'Spawn2'
+    [21:08:26 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'Spawn2'
+    [21:08:26 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'Spawn2' in 0.00s
+    [21:08:26 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'Spawn2'
+    [21:08:26 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'Spawn2'
+    [21:08:26 INFO]: World 'Spawn2' unloaded!
+[20:08:32] waited 4s
+[20:08:32] renamed /Spawn2/region -> region-bak-2026-12-25b
+[20:08:33] api POST /files/create-folder
+
+[20:08:37] /Spawn2/region/r.-1.-1.mca: 2473984 bytes, arrived unchanged
+[20:08:37] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.-1.-1.mca -> /Spawn2/region/r.-1.-1.mca
+[20:08:39] /Spawn2/region/r.-1.0.mca: 2510848 bytes, arrived unchanged
+[20:08:39] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.-1.0.mca -> /Spawn2/region/r.-1.0.mca
+[20:08:42] /Spawn2/region/r.0.-1.mca: 2510848 bytes, arrived unchanged
+[20:08:42] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.0.-1.mca -> /Spawn2/region/r.0.-1.mca
+[20:08:45] /Spawn2/region/r.0.0.mca: 2666496 bytes, arrived unchanged
+[20:08:45] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.0.0.mca -> /Spawn2/region/r.0.0.mca
+[20:08:46] /Spawn2/poi/r.-1.-1.mca: 45056 bytes, arrived unchanged
+[20:08:46] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.-1.-1.mca -> /Spawn2/poi/r.-1.-1.mca
+[20:08:46] /Spawn2/poi/r.-1.0.mca: 16384 bytes, arrived unchanged
+[20:08:46] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.-1.0.mca -> /Spawn2/poi/r.-1.0.mca
+[20:08:47] /Spawn2/poi/r.0.-1.mca: 40960 bytes, arrived unchanged
+[20:08:47] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.0.-1.mca -> /Spawn2/poi/r.0.-1.mca
+[20:08:49] /Spawn2/poi/r.0.0.mca: 65536 bytes, arrived unchanged
+[20:08:49] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.0.0.mca -> /Spawn2/poi/r.0.0.mca
+[20:08:49] api POST /files/chmod
+
+[20:08:49] api POST /files/chmod
+
+[20:08:50] api POST /files/chmod
+
+[20:08:50] wrote server-config/spawn2/setup/regions.yml -> /plugins/WorldGuard/worlds/Spawn2/regions.yml (761 chars)
+[20:08:51] > mv load Spawn2
+    mv load Spawn2
+    [21:08:50 INFO]: Loading world 'Spawn2'...
+    [21:08:50 INFO]: Loading 0 persistent chunks for world 'minecraft:spawn2'...
+    [21:08:50 INFO]: Prepared spawn area in 0 ms
+    [21:08:50 INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world Spawn2
+    [21:08:50 INFO]: World 'Spawn2' loaded!
+[20:08:56] waited 5s
+    [21:08:54 INFO]: Medium10 issued server command: /sell
+[20:08:58] > rg load -w Spawn2
+    rg load -w Spawn2
+    [21:08:57 INFO]: Loaded region data for 'Spawn2'
+[20:08:59] saved /plugins/FancyHolograms/holograms.yml (62497 bytes) -> files/s2-holo-now.yml
+[20:09:01] > npc move_to shop2 33.5 65 4.5 Spawn2
+    npc move_to shop2 33.5 65 4.5 Spawn2
+    [21:09:00 INFO]: [FancyNpcs] NPC shop2 has been moved to 33.5, 65, 4.5 in Spawn2.
+[20:09:03] > npc move_to orders2 48.5 65 4.5 Spawn2
+    npc move_to orders2 48.5 65 4.5 Spawn2
+    [21:09:01 INFO]: [FancyNpcs] NPC orders2 has been moved to 48.5, 65, 4.5 in Spawn2.
+[20:09:04] > npc move_to quests2 63.5 65 4.5 Spawn2
+    npc move_to quests2 63.5 65 4.5 Spawn2
+    [21:09:03 INFO]: [FancyNpcs] NPC quests2 has been moved to 63.5, 65, 4.5 in Spawn2.
+[20:09:06] > npc move_to killeffects2 78.5 65 4.5 Spawn2
+    npc move_to killeffects2 78.5 65 4.5 Spawn2
+    [21:09:05 INFO]: [FancyNpcs] NPC killeffects2 has been moved to 78.5, 65, 4.5 in Spawn2.
+[20:09:08] > npc move_to ah2 33.5 65 24.5 Spawn2
+    npc move_to ah2 33.5 65 24.5 Spawn2
+    [21:09:06 INFO]: [FancyNpcs] NPC ah2 has been moved to 33.5, 65, 24.5 in Spawn2.
+[20:09:10] > npc move_to daily2 48.5 65 24.5 Spawn2
+    npc move_to daily2 48.5 65 24.5 Spawn2
+    [21:09:08 INFO]: [FancyNpcs] NPC daily2 has been moved to 48.5, 65, 24.5 in Spawn2.
+[20:09:11] > npc move_to store2 63.5 65 24.5 Spawn2
+    npc move_to store2 63.5 65 24.5 Spawn2
+    [21:09:10 INFO]: [FancyNpcs] NPC store2 has been moved to 63.5, 65, 24.5 in Spawn2.
+[20:09:13] > npc move_to stocks2 78.5 65 24.5 Spawn2
+    npc move_to stocks2 78.5 65 24.5 Spawn2
+    [21:09:11 INFO]: [FancyNpcs] NPC stocks2 has been moved to 78.5, 65, 24.5 in Spawn2.
+[20:09:15] > fancynpcs save
+    fancynpcs save
+    [21:09:13 INFO]: [FancyNpcs] An unexpected error occurred! Check the console for more details.
+    [21:09:13 INFO]: [FancyNpcs] (Server thread) ERROR: An unexpected error occurred while executing a command! | Exception: de.oliver.cloud.exception.CommandExecutionException: java.lang.IllegalArgumentException: World unloaded
+[20:09:16] > execute in minecraft:spawn2 run forceload add 0 0 80 80
+    execute in minecraft:spawn2 run forceload add 0 0 80 80
+    [21:09:15 INFO]: Marked 36 chunks in minecraft:spawn2 from [0, 0] to [5, 5] to be force loaded
+[20:09:20] waited 4s
+[20:09:22] > execute in minecraft:spawn2 if block 58 67 50 minecraft:lime_stained_glass
+    execute in minecraft:spawn2 if block 58 67 50 minecraft:lime_stained_glass
+    [21:09:21 INFO]: Test passed
+[20:09:24] > execute in minecraft:spawn2 if block 58 68 58 minecraft:cyan_shulker_box
+    execute in minecraft:spawn2 if block 58 68 58 minecraft:cyan_shulker_box
+    [21:09:22 INFO]: Test passed
+[20:09:26] > execute in minecraft:spawn2 as @e[type=item_display,tag=s2] run data get entity @s Pos
+    execute in minecraft:spawn2 as @e[type=item_display,tag=s2] run data get entity @s Pos
+    [21:09:24 INFO]: Item Display has the following entity data: [0.5d, 68.5d, 62.5d]
+[20:09:27] > execute in minecraft:spawn2 run forceload remove all
+    execute in minecraft:spawn2 run forceload remove all
+    [21:09:26 INFO]: Unmarked all force loaded chunks in minecraft:spawn2
+[20:09:29] > spark tps
+    spark tps
+    [21:09:28 INFO]: [⚡] TPS from last 5s, 10s, 1m, 5m, 15m:
+    [21:09:28 INFO]: [⚡]  *20.0, *20.0, *20.0, 19.95, 19.98
+    [21:09:28 INFO]: [⚡] 
+    [21:09:28 INFO]: [⚡] Tick durations (min/med/95%ile/max ms) from last 10s, 1m:
+    [21:09:28 INFO]: [⚡]  5.1/7.7/13.6/18.9;  5.0/7.6/14.1/55.8
+    [21:09:28 INFO]: [⚡] 
+    [21:09:28 INFO]: [⚡] CPU usage from last 10s, 1m, 15m:
+    [21:09:28 INFO]: [⚡]  6%, 8%, 6%  (system)
+    [21:09:28 INFO]: [⚡]  6%, 8%, 6%  (process)
+[20:09:32] waited 3s

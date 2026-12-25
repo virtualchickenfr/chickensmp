@@ -1,0 +1,2918 @@
+holograms:
+  Fishing:
+    type: TEXT
+    location:
+      world: Spawn1
+      x: -153.23202514648438
+      y: -46.25672912597656
+      z: 403.7862854003906
+      yaw: 34.41095
+      pitch: 23.087448
+    visibility_distance: 1000
+    visibility: ALL
+    persistent: true
+    scale_x: 1.4
+    scale_y: 1.4
+    scale_z: 1.4
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#00A4FC&lF&#1AADFC&lI&#35B6FD&lS&#50C0FD&lH&#6AC9FD&lI&#85D2FE&lN&#A0DCFE&lG'
+    - '&7ꜱᴇʀᴠᴇʀ ꜰᴇᴀᴛᴜʀᴇ'
+    - '&r'
+    - '&#A0DCFE&lInformation'
+    - '&fCatch fish here and sell'
+    - '&fthem for &#00FC00money'
+    - '&r'
+    - '&f⚑ Command: &#00A4FC/fish'
+    - '&r'
+    - '&#00A4FC&l▶ &#00A4FC&n&lFISH HERE&r &#00A4FC&l◀'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    billboard: fixed
+  playtime:
+    type: TEXT
+    location:
+      world: Spawn1
+      x: -169.46807861328125
+      y: -49.8125
+      z: 441.6462097167969
+      yaw: -179.0
+      pitch: 0.0
+    visibility_distance: 1000
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '%chickenboard_playtime_1%'
+    - '%chickenboard_playtime_2%'
+    - '%chickenboard_playtime_3%'
+    - '%chickenboard_playtime_4%'
+    - '%chickenboard_playtime_5%'
+    - '%chickenboard_playtime_6%'
+    - '%chickenboard_playtime_7%'
+    - '%chickenboard_playtime_8%'
+    - '%chickenboard_playtime_9%'
+    - '%chickenboard_playtime_10%'
+    - '%chickenboard_playtime_11%'
+    - '%chickenboard_playtime_12%'
+    - '%chickenboard_playtime_13%'
+    - '%chickenboard_playtime_14%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 500
+    billboard: fixed
+    background: transparent
+  shards:
+    type: TEXT
+    location:
+      world: Spawn1
+      x: -163.5288848876953
+      y: -51.8125
+      z: 405.5059509277344
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 1000
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '%chickenboard_shards_1%'
+    - '%chickenboard_shards_2%'
+    - '%chickenboard_shards_3%'
+    - '%chickenboard_shards_4%'
+    - '%chickenboard_shards_5%'
+    - '%chickenboard_shards_6%'
+    - '%chickenboard_shards_7%'
+    - '%chickenboard_shards_8%'
+    - '%chickenboard_shards_9%'
+    - '%chickenboard_shards_10%'
+    - '%chickenboard_shards_11%'
+    - '%chickenboard_shards_12%'
+    - '%chickenboard_shards_13%'
+    - '%chickenboard_shards_14%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 500
+    billboard: fixed
+    background: transparent
+  balance:
+    type: TEXT
+    location:
+      world: Spawn1
+      x: -179.42234802246094
+      y: -51.8125
+      z: 415.51361083984375
+      yaw: -40.0
+      pitch: 0.0
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '%chickenboard_balance_1%'
+    - '%chickenboard_balance_2%'
+    - '%chickenboard_balance_3%'
+    - '%chickenboard_balance_4%'
+    - '%chickenboard_balance_5%'
+    - '%chickenboard_balance_6%'
+    - '%chickenboard_balance_7%'
+    - '%chickenboard_balance_8%'
+    - '%chickenboard_balance_9%'
+    - '%chickenboard_balance_10%'
+    - '%chickenboard_balance_11%'
+    - '%chickenboard_balance_12%'
+    - '%chickenboard_balance_13%'
+    - '%chickenboard_balance_14%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 500
+    billboard: fixed
+    background: transparent
+  test:
+    type: TEXT
+    location:
+      world: Spawn1
+      x: -150.27294921875
+      y: -27.570545196533203
+      z: 399.25384521484375
+      yaw: 40.0
+      pitch: 47.405724
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 5.0
+    scale_y: 5.0
+    scale_z: 5.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - Ⓛ
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    billboard: fixed
+    background: transparent
+  basiccrate:
+    type: TEXT
+    location:
+      world: Spawn1
+      x: -202.5
+      y: -49.5
+      z: 413.5
+      yaw: -81.98334
+      pitch: 7.631079
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&a&lᴅᴇғᴀᴜʟᴛ ᴄʀᴀᴛᴇ'
+    - '&a&lʏᴏᴜ ʜᴀᴠᴇ %crate_keys_basic% ᴋᴇʏs'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+  Pluscrate:
+    type: TEXT
+    location:
+      world: Spawn1
+      x: -201.4339141845703
+      y: -49.5
+      z: 410.49267578125
+      yaw: -57.081207
+      pitch: 48.89994
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&b&lᴘʟᴜs ᴄʀᴀᴛᴇ'
+    - '&b&lʏᴏᴜ ʜᴀᴠᴇ %crate_keys_Plus% ᴋᴇʏs'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+  corecrate:
+    type: TEXT
+    location:
+      world: Spawn1
+      x: -200.5
+      y: -49.5
+      z: 407.5
+      yaw: -91.131775
+      pitch: 54.14979
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#4FF0A0&lᴇʟɪᴛᴇ ᴄʀᴀᴛᴇ'
+    - ʏᴏᴜ ʜᴀᴠᴇ %crate_keys_core% ᴋᴇʏs
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+  supremecrate:
+    type: TEXT
+    location:
+      world: Spawn1
+      x: -197.5
+      y: -49.5
+      z: 405.5
+      yaw: -35.183594
+      pitch: 34.64991
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&e&l🜲 sᴜᴘʀᴇᴍᴇ ᴄʀᴀᴛᴇ 🜲'
+    - '&e&lʏᴏᴜ ʜᴀᴠᴇ %crate_keys_Supreme% ᴋᴇʏs'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+  crimsoncrate:
+    type: TEXT
+    location:
+      world: Spawn1
+      x: -194.5
+      y: -49.5
+      z: 405.5
+      yaw: -15.53421
+      pitch: 34.800053
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&4&l👁 ᴄʀɪᴍsᴏɴ ᴄʀᴀᴛᴇ 👁'
+    - '&4&lʏᴏᴜ ʜᴀᴠᴇ %crate_keys_crimson% ᴋᴇʏs'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+  cherrycrate:
+    type: TEXT
+    location:
+      world: Spawn1
+      x: -191.5
+      y: -49.5
+      z: 404.5
+      yaw: -5.335266
+      pitch: 44.999954
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#FF007F&l❀ &#FF158C&lᴄ&#FF2B99&lʜ&#FF40A7&lᴇ&#FF56B4&lʀ&#FF6CC1&lʀ&#FF81CE&lʏ&#FF97DB&l
+      ᴄ&#FFADE9&lʀ&#FFC2F6&lᴀ&#FFD8FD&lᴛ&#FFEEFE&lᴇ&#FFFFFF&l ❀'
+    - '&d&lʏᴏᴜ ʜᴀᴠᴇ %crate_keys_cherry% ᴋᴇʏs'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+  s2_dungeons_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -25.5
+      y: 70.46
+      z: -32.96
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.1
+    scale_y: 1.1
+    scale_z: 1.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fWalk in or type &#FCE300/dungeon'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_dungeons:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -25.5
+      y: 70.855
+      z: -32.96
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.9
+    scale_y: 2.9
+    scale_z: 2.9
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#A303F9&lDUNGEONS'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_events_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 26.5
+      y: 70.46
+      z: -32.96
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.1
+    scale_y: 1.1
+    scale_z: 1.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fWalk in or type &#FCE300/event'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_events:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 26.5
+      y: 70.855
+      z: -32.96
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.9
+    scale_y: 2.9
+    scale_z: 2.9
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#FCE300&lEVENTS'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_main_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 0.5
+      y: 74.76
+      z: -5.96
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.5
+    scale_y: 1.5
+    scale_z: 1.5
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fchickensmp.net'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_main:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 0.5
+      y: 75.255
+      z: -5.96
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 4.1
+    scale_y: 4.1
+    scale_z: 4.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00A4FC&lCHICKENSMP'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_top_balance:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -17.5
+      y: 70.12
+      z: -2.96
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.1
+    scale_y: 2.1
+    scale_z: 2.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00FC00&lTOP MONEY'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_top_balance_list:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -17.5
+      y: 66.14
+      z: -2.96
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.24
+    scale_y: 1.24
+    scale_z: 1.24
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '%chickenboard_balance_3%'
+    - '%chickenboard_balance_4%'
+    - '%chickenboard_balance_5%'
+    - '%chickenboard_balance_6%'
+    - '%chickenboard_balance_7%'
+    - '%chickenboard_balance_8%'
+    - '%chickenboard_balance_9%'
+    - '%chickenboard_balance_10%'
+    - '%chickenboard_balance_11%'
+    - '%chickenboard_balance_12%'
+    - '%chickenboard_balance_13%'
+    - '%chickenboard_balance_14%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 5000
+    background: transparent
+  s2_top_playtime:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -11.5
+      y: 70.12
+      z: -2.96
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.1
+    scale_y: 2.1
+    scale_z: 2.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#FCE300&lTOP PLAYTIME'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_top_playtime_list:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -11.5
+      y: 66.14
+      z: -2.96
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.24
+    scale_y: 1.24
+    scale_z: 1.24
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '%chickenboard_playtime_3%'
+    - '%chickenboard_playtime_4%'
+    - '%chickenboard_playtime_5%'
+    - '%chickenboard_playtime_6%'
+    - '%chickenboard_playtime_7%'
+    - '%chickenboard_playtime_8%'
+    - '%chickenboard_playtime_9%'
+    - '%chickenboard_playtime_10%'
+    - '%chickenboard_playtime_11%'
+    - '%chickenboard_playtime_12%'
+    - '%chickenboard_playtime_13%'
+    - '%chickenboard_playtime_14%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 5000
+    background: transparent
+  s2_top_shards:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 12.5
+      y: 70.12
+      z: -2.96
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.1
+    scale_y: 2.1
+    scale_z: 2.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#A303F9&lTOP SHARDS'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_top_shards_list:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 12.5
+      y: 66.14
+      z: -2.96
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.24
+    scale_y: 1.24
+    scale_z: 1.24
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '%chickenboard_shards_3%'
+    - '%chickenboard_shards_4%'
+    - '%chickenboard_shards_5%'
+    - '%chickenboard_shards_6%'
+    - '%chickenboard_shards_7%'
+    - '%chickenboard_shards_8%'
+    - '%chickenboard_shards_9%'
+    - '%chickenboard_shards_10%'
+    - '%chickenboard_shards_11%'
+    - '%chickenboard_shards_12%'
+    - '%chickenboard_shards_13%'
+    - '%chickenboard_shards_14%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 5000
+    background: transparent
+  s2_top_kills:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 18.5
+      y: 70.12
+      z: -2.96
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.1
+    scale_y: 2.1
+    scale_z: 2.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#FC0000&lTOP KILLS'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_top_kills_list:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 18.5
+      y: 66.14
+      z: -2.96
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.24
+    scale_y: 1.24
+    scale_z: 1.24
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '%chickenboard_kills_3%'
+    - '%chickenboard_kills_4%'
+    - '%chickenboard_kills_5%'
+    - '%chickenboard_kills_6%'
+    - '%chickenboard_kills_7%'
+    - '%chickenboard_kills_8%'
+    - '%chickenboard_kills_9%'
+    - '%chickenboard_kills_10%'
+    - '%chickenboard_kills_11%'
+    - '%chickenboard_kills_12%'
+    - '%chickenboard_kills_13%'
+    - '%chickenboard_kills_14%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 5000
+    background: transparent
+  s2_ranks:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -14.5
+      y: 70.2
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.1
+    scale_y: 2.1
+    scale_z: 2.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&7Your rank &8» %luckperms_meta_npcrank%&f%player_name%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 5000
+    background: transparent
+  s2_rank_plus_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -8.5
+      y: 68.141
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 0.95
+    scale_y: 0.95
+    scale_z: 0.95
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00A4FC&l▶ &fClick for perks'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_rank_plus:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -8.5
+      y: 68.499
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.6
+    scale_y: 1.6
+    scale_z: 1.6
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00A4FC&lPLUS ✦'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_rank_core_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -12.5
+      y: 68.141
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 0.95
+    scale_y: 0.95
+    scale_z: 0.95
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00FC00&l▶ &fClick for perks'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_rank_core:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -12.5
+      y: 68.499
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.6
+    scale_y: 1.6
+    scale_z: 1.6
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00FC00&lTITAN ❖'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_rank_supreme_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -16.5
+      y: 68.141
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 0.95
+    scale_y: 0.95
+    scale_z: 0.95
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#A303F9&l▶ &fClick for perks'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_rank_supreme:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -16.5
+      y: 68.499
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.6
+    scale_y: 1.6
+    scale_z: 1.6
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#A303F9&lMYTHIC ✺'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_rank_prestige_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -20.5
+      y: 68.141
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 0.95
+    scale_y: 0.95
+    scale_z: 0.95
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#F97603&l▶ &fClick for perks'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_rank_prestige:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -20.5
+      y: 68.499
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.6
+    scale_y: 1.6
+    scale_z: 1.6
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#F97603&lIMMORTAL ♛'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_info:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 15.5
+      y: 70.2
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.1
+    scale_y: 2.1
+    scale_z: 2.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fWelcome to &#00A4FC&lChickenSMP'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_help_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 21.5
+      y: 68.079
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 0.95
+    scale_y: 0.95
+    scale_z: 0.95
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fClick or type &#FCE300/help'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_help:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 21.5
+      y: 68.436
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.1
+    scale_y: 2.1
+    scale_z: 2.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00A4FC&lHELP'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_settings_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 17.5
+      y: 68.079
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 0.95
+    scale_y: 0.95
+    scale_z: 0.95
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fClick or type &#FCE300/settings'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_settings:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 17.5
+      y: 68.436
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.1
+    scale_y: 2.1
+    scale_z: 2.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00A4FC&lSETTINGS'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_discord_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 13.5
+      y: 68.079
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 0.95
+    scale_y: 0.95
+    scale_z: 0.95
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fClick or type &#FCE300/discord'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_discord:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 13.5
+      y: 68.436
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.1
+    scale_y: 2.1
+    scale_z: 2.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#5865F2&lDISCORD'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_media_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 9.5
+      y: 68.079
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 0.95
+    scale_y: 0.95
+    scale_z: 0.95
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fClick or type &#FCE300/media'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_media:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 9.5
+      y: 68.436
+      z: 32.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.1
+    scale_y: 2.1
+    scale_z: 2.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#FC00E3&lMEDIA'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_shop_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 33.5
+      y: 68.422
+      z: 6.04
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fClick or type &#FCE300/shop'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_shop:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 33.5
+      y: 68.843
+      z: 6.04
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.1
+    scale_y: 3.1
+    scale_z: 3.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00FC00&lSHOP'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_orders_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 48.5
+      y: 68.422
+      z: 6.04
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fClick or type &#FCE300/orders'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_orders:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 48.5
+      y: 68.843
+      z: 6.04
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.1
+    scale_y: 3.1
+    scale_z: 3.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00A4FC&lORDERS'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_quests_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 63.5
+      y: 68.422
+      z: 6.04
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fClick or type &#FCE300/quests'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_quests:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 63.5
+      y: 68.843
+      z: 6.04
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.1
+    scale_y: 3.1
+    scale_z: 3.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00A4FC&lQUESTS'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_killeffects_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 78.5
+      y: 68.422
+      z: 6.04
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fClick or type &#FCE300/ke'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_killeffects:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 78.5
+      y: 68.843
+      z: 6.04
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.1
+    scale_y: 3.1
+    scale_z: 3.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#FC0000&lKILL EFFECTS'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_ah_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 33.5
+      y: 68.448
+      z: 22.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fClick or type &#FCE300/ah'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_ah:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 33.5
+      y: 68.868
+      z: 22.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.9
+    scale_y: 2.9
+    scale_z: 2.9
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00A4FC&lAUCTION HOUSE'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_daily_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 48.5
+      y: 68.448
+      z: 22.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fClick or type &#FCE300/daily'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_daily:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 48.5
+      y: 68.868
+      z: 22.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.9
+    scale_y: 2.9
+    scale_z: 2.9
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#FCE300&lDAILY REWARDS'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_store_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 63.5
+      y: 68.422
+      z: 22.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fClick or type &#FCE300/store'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_store:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 63.5
+      y: 68.843
+      z: 22.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.1
+    scale_y: 3.1
+    scale_z: 3.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00FC00&lSTORE'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_stocks_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 78.5
+      y: 68.422
+      z: 22.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fClick or type &#FCE300/stocks'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_stocks:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 78.5
+      y: 68.843
+      z: 22.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.1
+    scale_y: 3.1
+    scale_z: 3.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00FC00&lSTOCKS'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_market_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 24.96
+      y: 72.422
+      z: 14.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fShop, auctions, orders and more'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_market:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 24.96
+      y: 72.843
+      z: 14.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.1
+    scale_y: 3.1
+    scale_z: 3.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00FC00&lMARKET'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_rtp_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -10.5
+      y: 67.916
+      z: 72.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.35
+    scale_y: 1.35
+    scale_z: 1.35
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fClick the globe or type &#FCE300/rtp'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_rtp:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -10.5
+      y: 68.374
+      z: 72.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.0
+    scale_y: 3.0
+    scale_z: 3.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00A4FC&lRANDOM TELEPORT'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_duel_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 11.5
+      y: 67.841
+      z: 72.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.35
+    scale_y: 1.35
+    scale_z: 1.35
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fClick or type &#FCE300/duel'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_duel:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 11.5
+      y: 68.299
+      z: 72.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.6
+    scale_y: 3.6
+    scale_z: 3.6
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#FC0000&lDUELS'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_crate_basic_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 61.96
+      y: 71.041
+      z: 50.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.15
+    scale_y: 1.15
+    scale_z: 1.15
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fYour keys &8» &#FCE300%crate_keys_basic%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+    background: transparent
+  s2_crate_basic:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 61.96
+      y: 71.449
+      z: 50.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.2
+    scale_y: 2.2
+    scale_z: 2.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00FC00&lBASIC'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+    background: transparent
+  s2_crate_plus_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 61.96
+      y: 71.041
+      z: 54.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.15
+    scale_y: 1.15
+    scale_z: 1.15
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fYour keys &8» &#FCE300%crate_keys_Plus%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+    background: transparent
+  s2_crate_plus:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 61.96
+      y: 71.449
+      z: 54.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.2
+    scale_y: 2.2
+    scale_z: 2.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00A4FC&lPLUS'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+    background: transparent
+  s2_crate_core_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 61.96
+      y: 71.041
+      z: 58.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.15
+    scale_y: 1.15
+    scale_z: 1.15
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fYour keys &8» &#FCE300%crate_keys_core%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+    background: transparent
+  s2_crate_core:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 61.96
+      y: 71.449
+      z: 58.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.2
+    scale_y: 2.2
+    scale_z: 2.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00FC99&lELITE'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+    background: transparent
+  s2_crate_supreme_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 61.96
+      y: 71.041
+      z: 62.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.15
+    scale_y: 1.15
+    scale_z: 1.15
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fYour keys &8» &#FCE300%crate_keys_Supreme%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+    background: transparent
+  s2_crate_supreme:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 61.96
+      y: 71.449
+      z: 62.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.2
+    scale_y: 2.2
+    scale_z: 2.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#FCE300&lSUPREME'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+    background: transparent
+  s2_crate_crimson_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 61.96
+      y: 71.041
+      z: 66.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.15
+    scale_y: 1.15
+    scale_z: 1.15
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fYour keys &8» &#FCE300%crate_keys_crimson%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+    background: transparent
+  s2_crate_crimson:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 61.96
+      y: 71.449
+      z: 66.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.2
+    scale_y: 2.2
+    scale_z: 2.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#FC0000&lCRIMSON'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+    background: transparent
+  s2_crate_cherry_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 61.96
+      y: 71.041
+      z: 70.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.15
+    scale_y: 1.15
+    scale_z: 1.15
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fYour keys &8» &#FCE300%crate_keys_cherry%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+    background: transparent
+  s2_crate_cherry:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 61.96
+      y: 71.449
+      z: 70.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.2
+    scale_y: 2.2
+    scale_z: 2.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#FC00E3&lCHERRY'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 1000
+    background: transparent
+  s2_crates_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 31.96
+      y: 71.422
+      z: 60.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fRight click a crate with your key'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_crates:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 31.96
+      y: 71.843
+      z: 60.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.1
+    scale_y: 3.1
+    scale_z: 3.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#FCE300&lCRATES'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_fishing:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -17.5
+      y: 67.987
+      z: 56.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.3
+    scale_y: 3.3
+    scale_z: 3.3
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00A4FC&lFISHING'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_fishing_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -17.5
+      y: 66.3
+      z: 56.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.35
+    scale_y: 1.35
+    scale_z: 1.35
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fCatch fish in the lake'
+    - '&fand sell them for &#00FC00money'
+    - '&fClick or type &#FCE300/fish'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_onsen_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 66.5
+      y: 69.522
+      z: -40.96
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.1
+    scale_y: 1.1
+    scale_z: 1.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fTake a break'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_onsen:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 66.5
+      y: 69.918
+      z: -40.96
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.4
+    scale_y: 2.4
+    scale_z: 2.4
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00FC99&lONSEN'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_gate_s_in_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 0.5
+      y: 71.422
+      z: 86.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fPlayers can fight you behind this gate'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_gate_s_in:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 0.5
+      y: 71.843
+      z: 86.96
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.1
+    scale_y: 3.1
+    scale_z: 3.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#FC0000&lPVP AREA'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_gate_s_out_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 0.5
+      y: 71.422
+      z: 98.04
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fSafe zone'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_gate_s_out:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 0.5
+      y: 71.843
+      z: 98.04
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.1
+    scale_y: 3.1
+    scale_z: 3.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00FC00&lSPAWN'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_gate_w_in_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -85.96
+      y: 71.422
+      z: 14.5
+      yaw: -90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fPlayers can fight you behind this gate'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_gate_w_in:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -85.96
+      y: 71.843
+      z: 14.5
+      yaw: -90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.1
+    scale_y: 3.1
+    scale_z: 3.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#FC0000&lPVP AREA'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_gate_w_out_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -97.04
+      y: 71.422
+      z: 14.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fSafe zone'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_gate_w_out:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: -97.04
+      y: 71.843
+      z: 14.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.1
+    scale_y: 3.1
+    scale_z: 3.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00FC00&lSPAWN'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_gate_e_in_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 86.96
+      y: 71.422
+      z: 14.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fPlayers can fight you behind this gate'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_gate_e_in:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 86.96
+      y: 71.843
+      z: 14.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.1
+    scale_y: 3.1
+    scale_z: 3.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#FC0000&lPVP AREA'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_gate_e_out_sub:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 98.04
+      y: 71.422
+      z: 14.5
+      yaw: -90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.2
+    scale_y: 1.2
+    scale_z: 1.2
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&fSafe zone'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_gate_e_out:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 98.04
+      y: 71.843
+      z: 14.5
+      yaw: -90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 3.1
+    scale_y: 3.1
+    scale_z: 3.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00FC00&lSPAWN'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+version: 2 # DO NOT CHANGE
