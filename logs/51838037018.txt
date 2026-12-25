@@ -1,0 +1,17 @@
+run 51838037018 – Spawn2: look for changes
+
+[19:41:34] server state: running, ram 4.4 GB, disk 64.8 GB
+[19:41:36] > mv who Spawn2
+    mv who Spawn2
+    [20:41:35 INFO]: ====[ Multiverse World Players List ]====
+    [20:41:35 INFO]: Spawn2: empty
+    [20:41:36 INFO]: Gurkibroky17 issued server command: /sell
+[19:41:38] > save-all
+    save-all
+    [20:41:36 INFO]: Saving the game (this may take a moment!)
+    [20:41:36 INFO]: Saved the game
+[19:41:44] waited 6s
+[19:41:45] saved /Spawn2/region/r.-1.-1.mca (2449408 bytes) -> files/lv.-1.-1.mca
+[19:41:46] saved /Spawn2/region/r.-1.0.mca (2498560 bytes) -> files/lv.-1.0.mca
+[19:41:47] saved /Spawn2/region/r.0.-1.mca (2498560 bytes) -> files/lv.0.-1.mca
+[19:41:48] saved /Spawn2/region/r.0.0.mca (2662436 bytes) -> files/lv.0.0.mca
