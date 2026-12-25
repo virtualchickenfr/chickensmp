@@ -1,0 +1,120 @@
+run 51832619599 – Spawn2: texts, areas, portals, first NPCs
+
+[18:56:27] server state: running, ram 4.6 GB, disk 64.8 GB
+[18:56:28] backup /plugins/FancyHolograms/holograms.yml -> /plugins/FancyHolograms/holograms.yml.bak-2026-12-25
+[18:56:28] wrote server-config/spawn2/setup/holograms.yml -> /plugins/FancyHolograms/holograms.yml (62203 chars)
+[18:56:30] > fancyholograms reload
+    fancyholograms reload
+    [19:56:28 INFO]: Reloaded config and holograms
+[18:56:34] waited 4s
+[18:56:35] backup /plugins/Tidal/regions.yml -> /plugins/Tidal/regions.yml.bak-2026-12-25
+[18:56:35] wrote server-config/spawn2/setup/tidal-regions.yml -> /plugins/Tidal/regions.yml (232 chars)
+[18:56:37] > fish reload
+    fish reload
+    [19:56:35 INFO]: [Tidal] Loaded 7 rarities, 100 fish, 4 money finds, 13 rods
+    [19:56:35 INFO]: TIDAL » Config reloaded. (100 fish, 13 rods, 2 areas)
+[18:56:39] waited 2s
+[18:56:39] backup /plugins/Multiverse-Portals/portals.yml -> /plugins/Multiverse-Portals/portals.yml.bak-2026-12-25
+[18:56:39] wrote server-config/spawn2/setup/portals.yml -> /plugins/Multiverse-Portals/portals.yml (765 chars)
+[18:56:41] > mv reload
+    mv reload
+    [19:56:39 INFO]: Reloading all Multiverse Plugin configs...
+    [19:56:39 WARN]: [Multiverse-Core] Spawn location from world.dat file was unsafe. Adjusting...
+    [19:56:39 WARN]: [Multiverse-Core] Original Location: X: 0 Y: 100 Z: 0 P: 0 Y: 0 
+    [19:56:39 ERROR]: [Multiverse-Core] Safe spawn NOT found!!!
+    [19:56:39 WARN]: [Multiverse-Core] Spawn location from world.dat file was unsafe. Adjusting...
+    [19:56:39 WARN]: [Multiverse-Core] Original Location: X: -4,001 Y: 200 Z: -4,001 P: 0 Y: 0 
+    [19:56:40 ERROR]: [Multiverse-Core] Safe spawn NOT found!!!
+    [19:56:40 INFO]: [Multiverse-Portals] 2 - Portals(s) loaded
+    [19:56:40 INFO]: Multiverse-Core - config.yml
+    [19:56:40 INFO]: Multiverse-Core - worlds.yml
+    [19:56:40 INFO]: Multiverse-Core - anchors.yml
+    [19:56:40 INFO]: Multiverse-Inventories - config.yml
+    [19:56:40 INFO]: Multiverse-Portals - portals.yml
+    [19:56:40 INFO]: Multiverse-Portals - config.yml
+    [19:56:40 INFO]: Reload complete!
+[18:56:46] waited 5s
+    [19:56:41 INFO]: FAKE_Lukas14 issued server command: /home
+[18:56:48] > mvp list
+    mvp list
+    [19:56:46 INFO]: --- 2 Portals - Page 1/1 ---
+    [19:56:46 INFO]: spawn2_dungeon -> dungeon
+    [19:56:46 INFO]: spawn2_event -> event
+[18:56:49] > lp group default permission set multiverse.portal.access.spawn2_dungeon true
+    lp group default permission set multiverse.portal.access.spawn2_dungeon true
+    [19:56:48 INFO]: [LP] Set multiverse.portal.access.spawn2_dungeon to true for default in context global.
+[18:56:51] waited 2s
+[18:56:53] > lp group default permission set multiverse.portal.access.spawn2_event true
+    lp group default permission set multiverse.portal.access.spawn2_event true
+    [19:56:52 INFO]: [LP] Set multiverse.portal.access.spawn2_event to true for default in context global.
+[18:56:55] waited 2s
+[18:56:57] > mv modify Spawn2 set difficulty hard
+    mv modify Spawn2 set difficulty hard
+    [19:56:55 INFO]: Successfully set 'difficulty' to 'HARD' in world Spawn2.
+[18:56:59] > execute in minecraft:spawn2 run summon minecraft:item_display 0.5 68.5 62.5 {Tags:["rtp_globe","s2"],shadow_radius:2f,shadow_strength:1f,item:{id:"minecraft:player_head",count:1,components:{"minecraft:profile":{properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTBlNTU1ZTQyYTFiMmY4NWVmMmQ3NTY2ODI1NzY3NmJjM2I0ZDRmOWFkODhhZjQxODlmMWY1NjJjZDM5MzQzIn19fQ=="}]}}},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,4f,0f],scale:[8f,8f,8f]}}
+    execute in minecraft:spawn2 run summon minecraft:item_display 0.5 68.5 62.5 {Tags:["rtp_globe","s2"],shadow_radius:2f,shadow_strength:1f,item:{id:"minecraft:player_head",count:1,components:{"minecraft:profile":{properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTBlNTU1ZTQyYTFiMmY4NWVmMmQ3NTY2ODI1NzY3NmJjM2I0ZDRmOWFkODhhZjQxODlmMWY1NjJjZDM5MzQzIn19fQ=="}]}}},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,4f,0f],scale:[8f,8f,8f]}}
+    [19:56:57 INFO]: Summoned new Item Display
+[18:57:01] waited 2s
+[18:57:02] > execute as @e[type=item_display,tag=s2] run data get entity @s Pos
+    execute as @e[type=item_display,tag=s2] run data get entity @s Pos
+    [19:57:01 INFO]: Item Display has the following entity data: [0.5d, 68.5d, 62.5d]
+[18:57:03] backup /plugins/FancyNpcs/npcs.yml -> /plugins/FancyNpcs/npcs.yml.bak-2026-12-25
+[18:57:05] > npc create shop2 --location 33.5 65 5.5 --world Spawn2
+    npc create shop2 --location 33.5 65 5.5 --world Spawn2
+    [19:57:03 INFO]: [FancyNpcs] NPC shop2 has been created.
+[18:57:06] > npc displayname shop2 <empty>
+    npc displayname shop2 <empty>
+    [19:57:05 INFO]: [FancyNpcs] NPC shop2 is no longer showing display name.
+[18:57:08] > npc action shop2 ANY_CLICK add player_command shop
+    npc action shop2 ANY_CLICK add player_command shop
+    [19:57:07 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[18:57:10] > npc skin shop2 shopify
+    npc skin shop2 shopify
+    [19:57:08 INFO]: [FancyNpcs] NPC shop2 is now using the shopify skin.
+[18:57:12] > npc rotate shop2 0 0
+    npc rotate shop2 0 0
+    [19:57:10 INFO]: [FancyNpcs] NPC shop2 has been rotated to yaw 0.0 and pitch 0.0.
+[18:57:13] > npc turn_to_player shop2 true
+    npc turn_to_player shop2 true
+    [19:57:12 INFO]: [FancyNpcs] NPC shop2 is now turning to player.
+[18:57:15] > npc collidable shop2 false
+    npc collidable shop2 false
+    [19:57:13 INFO]: [FancyNpcs] NPC shop2 is no longer collidable.
+    [19:57:14 INFO]: SUS » FAKE_Lukas14 looks suspicious: 812 points (Simulation (A) x146, Timer (A) x53, Reach (A) x31) [Info] [TP] [Watch]
+[18:57:17] > npc create rtp2 --location 0.5 68.3 62.5 --world Spawn2 --type INTERACTION
+    npc create rtp2 --location 0.5 68.3 62.5 --world Spawn2 --type INTERACTION
+    [19:57:15 INFO]: [FancyNpcs] NPC rtp2 has been created.
+[18:57:18] > npc displayname rtp2 <empty>
+    npc displayname rtp2 <empty>
+    [19:57:17 INFO]: [FancyNpcs] NPC rtp2 is no longer showing display name.
+[18:57:20] > npc action rtp2 ANY_CLICK add player_command rtp
+    npc action rtp2 ANY_CLICK add player_command rtp
+    [19:57:18 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[18:57:22] > npc attribute rtp2 set width 4.4
+    npc attribute rtp2 set width 4.4
+    [19:57:20 INFO]: [FancyNpcs] Attribute width has been set to 4.4.
+[18:57:23] > npc attribute rtp2 set height 4.6
+    npc attribute rtp2 set height 4.6
+    [19:57:22 INFO]: [FancyNpcs] Attribute height has been set to 4.6.
+[18:57:25] > npc create fish2 --location -20.5 65 55.5 --world Spawn2 --type VILLAGER
+    npc create fish2 --location -20.5 65 55.5 --world Spawn2 --type VILLAGER
+    [19:57:23 INFO]: [FancyNpcs] NPC fish2 has been created.
+[18:57:27] > npc displayname fish2 <empty>
+    npc displayname fish2 <empty>
+    [19:57:25 INFO]: [FancyNpcs] NPC fish2 is no longer showing display name.
+[18:57:28] > npc action fish2 ANY_CLICK add player_command fish
+    npc action fish2 ANY_CLICK add player_command fish
+    [19:57:27 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[18:57:30] > npc attribute fish2 set profession fisherman
+    [19:57:28 INFO]: FAKE_Lukas14 issued server command: /home
+    npc attribute fish2 set profession fisherman
+    [19:57:29 INFO]: [FancyNpcs] Attribute profession has been set to fisherman.
+[18:57:32] > npc rotate fish2 180 0
+    npc rotate fish2 180 0
+    [19:57:30 INFO]: [FancyNpcs] NPC fish2 has been rotated to yaw 180.0 and pitch 0.0.
+[18:57:33] > npc turn_to_player fish2 true
+    npc turn_to_player fish2 true
+    [19:57:32 INFO]: [FancyNpcs] NPC fish2 is now turning to player.
+[18:57:35] > npc collidable fish2 false
+    npc collidable fish2 false
+    [19:57:34 INFO]: [FancyNpcs] NPC fish2 is no longer collidable.

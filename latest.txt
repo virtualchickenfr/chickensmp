@@ -1,141 +1,120 @@
-run 51832382751 – Spawn2: new version of the world
+run 51832619599 – Spawn2: texts, areas, portals, first NPCs
 
-[18:54:28] server state: running, ram 4.6 GB, disk 64.8 GB
-[18:54:29] sha1 /plugins/FancyHolograms/holograms.yml 74348b98273c3568076555c188360249aac6dc29 8498
-[18:54:29] sha1 /plugins/Tidal/regions.yml 8966d56dfa86d52272bb34674d885a358f169e7c 123
-[18:54:30] ls /Spawn2
-              16  2026-12-25T19:11  uid.dat
-               3  2026-12-25T19:11  session.lock
-             326  2026-12-25T19:11  paper-world.yml
-            1582  2026-12-25T19:49  level.dat_old
-            1585  2026-12-25T19:54  level.dat
-    d       4096  2026-12-25T19:14  data
-    d       4096  2026-12-25T19:10  poi
-    d       4096  2026-12-25T19:10  region
-[18:54:30] ls /Spawn2/region
-         4092731  2026-12-25T19:43  r.0.0.mca
-         4087889  2026-12-25T19:43  r.0.-1.mca
-         4136987  2026-12-25T19:34  r.-1.0.mca
-         4309102  2026-12-25T19:34  r.-1.-1.mca
-[18:54:32] > mv who Spawn2
-    mv who Spawn2
-    [19:54:30 INFO]: ====[ Multiverse World Players List ]====
-    [19:54:30 INFO]: Spawn2: empty
-[18:54:34] waited 2s
-[18:54:35] > mv unload Spawn2
-    mv unload Spawn2
-    [19:54:34 INFO]: Unloading world 'Spawn2'...
-    [19:54:34 INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Unloading holograms for world Spawn2
-    [19:54:34 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'Spawn2'
-    [19:54:34 INFO]: [ChunkHolderManager] Halted chunk system for world 'Spawn2'
-    [19:54:34 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'Spawn2'
-    [19:54:34 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'Spawn2' in 0.00s
-    [19:54:34 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'Spawn2'
-    [19:54:34 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'Spawn2'
-    [19:54:34 INFO]: World 'Spawn2' unloaded!
-[18:54:39] waited 4s
-    [19:54:37 INFO]: FAKE_Lukas14 issued server command: /rtp
-    [19:54:38 INFO]: FAKE_Lukas14 issued server command: /rtp world
-[18:54:40] renamed /Spawn2/region -> region-bak-2026-12-25
-[18:54:40] renamed /Spawn2/poi -> poi-bak-2026-12-25
-[18:54:40] api POST /files/create-folder
-
-[18:54:41] api POST /files/create-folder
-
-[18:54:45] /Spawn2/region/r.-1.-1.mca: 2449408 bytes, arrived unchanged
-[18:54:45] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.-1.-1.mca -> /Spawn2/region/r.-1.-1.mca
-[18:54:48] /Spawn2/region/r.-1.0.mca: 2498560 bytes, arrived unchanged
-[18:54:48] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.-1.0.mca -> /Spawn2/region/r.-1.0.mca
-[18:54:51] /Spawn2/region/r.0.-1.mca: 2498560 bytes, arrived unchanged
-[18:54:51] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.0.-1.mca -> /Spawn2/region/r.0.-1.mca
-[18:54:54] /Spawn2/region/r.0.0.mca: 2629632 bytes, arrived unchanged
-[18:54:54] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.0.0.mca -> /Spawn2/region/r.0.0.mca
-[18:54:55] /Spawn2/poi/r.-1.-1.mca: 20480 bytes, arrived unchanged
-[18:54:55] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.-1.-1.mca -> /Spawn2/poi/r.-1.-1.mca
-[18:54:56] /Spawn2/poi/r.-1.0.mca: 12288 bytes, arrived unchanged
-[18:54:56] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.-1.0.mca -> /Spawn2/poi/r.-1.0.mca
-[18:54:58] /Spawn2/poi/r.0.-1.mca: 32768 bytes, arrived unchanged
-[18:54:58] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.0.-1.mca -> /Spawn2/poi/r.0.-1.mca
-[18:54:59] /Spawn2/poi/r.0.0.mca: 45056 bytes, arrived unchanged
-[18:54:59] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.0.0.mca -> /Spawn2/poi/r.0.0.mca
-[18:54:59] api POST /files/chmod
-
-[18:55:00] api POST /files/chmod
-
-[18:55:00] api POST /files/chmod
-
-[18:55:01] backup /plugins/WorldGuard/worlds/Spawn2/regions.yml -> /plugins/WorldGuard/worlds/Spawn2/regions.yml.bak-2026-12-25
-[18:55:01] wrote server-config/spawn2/setup/regions.yml -> /plugins/WorldGuard/worlds/Spawn2/regions.yml (744 chars)
-[18:55:02] > mv load Spawn2
-    mv load Spawn2
-    [19:55:01 INFO]: Loading world 'Spawn2'...
-    [19:55:01 INFO]: Loading 0 persistent chunks for world 'minecraft:spawn2'...
-    [19:55:01 INFO]: Prepared spawn area in 0 ms
-    [19:55:01 INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world Spawn2
-    [19:55:01 INFO]: World 'Spawn2' loaded!
-[18:55:07] waited 5s
-    [19:55:04 INFO]: FAKE_Lukas14 issued server command: /shop
-[18:55:10] > rg load -w Spawn2
-    rg load -w Spawn2
-    [19:55:08 INFO]: Loaded region data for 'Spawn2'
-[18:55:11] > rg info -w Spawn2 spawn
-    rg info -w Spawn2 spawn
-    [19:55:10 INFO]: ----------------- Region Info -----------------
-    Region: spawn (type=cuboid, priority=0)
-    Flags: invincible: ALLOW, wind-charge-burst: DENY, enderman-grief: DENY, pvp: DENY, tnt: DENY, chest-access: ALLOW, sleep: DENY, lighter: DENY, fall-damage: DENY, potion-splash: ALLOW, use: ALLOW, respawn-anchors: DENY, ride: DENY, vehicle-place: DENY
-    Owners: (none)
-    Members: (none)
-    Bounds: (-93, -64, -93) -> (93, 319, 93)
-    Any names suffixed by * are 'last seen names' and may not be up to date.
-[18:55:13] > execute in minecraft:spawn2 run forceload add -96 -80 96 96
-    execute in minecraft:spawn2 run forceload add -96 -80 96 96
-    [19:55:11 INFO]: Marked 156 chunks in minecraft:spawn2 from [-6, -5] to [6, 6] to be force loaded
-[18:55:17] waited 4s
-[18:55:19] > execute in minecraft:spawn2 if block 0 64 14 minecraft:gold_block
-    execute in minecraft:spawn2 if block 0 64 14 minecraft:gold_block
-    [19:55:17 INFO]: Test passed
-[18:55:21] > execute in minecraft:spawn2 if block 58 68 50 minecraft:lime_shulker_box
-    execute in minecraft:spawn2 if block 58 68 50 minecraft:lime_shulker_box
-    [19:55:19 INFO]: Test passed
-[18:55:22] > execute in minecraft:spawn2 if block -26 66 -44 minecraft:barrier
-    execute in minecraft:spawn2 if block -26 66 -44 minecraft:barrier
-    [19:55:21 INFO]: Test passed
-[18:55:23] ls /Spawn2/region
-         2629632  2026-12-25T19:54  r.0.0.mca
-         2498560  2026-12-25T19:54  r.0.-1.mca
-         2498560  2026-12-25T19:54  r.-1.0.mca
-         2449408  2026-12-25T19:54  r.-1.-1.mca
-[18:55:25] > mv info Spawn2
-    mv info Spawn2
-    [19:55:23 INFO]: ---- World Info: Spawn2 ----
-    [19:55:23 INFO]: World Key: minecraft:spawn2
-    [19:55:23 INFO]: World Name: Spawn2
-    [19:55:23 INFO]: World Alias: empty
-    [19:55:23 INFO]: World UID: 7dd10f72-e869-43b8-9575-08e5b6773d74
-    [19:55:23 INFO]: Game Mode: SURVIVAL
-    [19:55:23 INFO]: Difficulty: EASY
-    [19:55:23 INFO]: Spawn Location: X: 0 Y: 65 Z: 14 P: 0 Y: -180
-    [19:55:23 INFO]: Respawn World: empty
-    [19:55:23 INFO]: Bed Respawn: true
-    [19:55:23 INFO]: Anchor Respawn: true
-    [19:55:23 INFO]: Seed: -6368977799475055518
-    [19:55:23 INFO]: Environment: NORMAL
-    [19:55:23 INFO]: World Type: FLAT
-    [19:55:23 INFO]: Biome: empty
-    [19:55:23 INFO]: Generator: empty
-    [19:55:23 INFO]: Generator Settings: empty
-    [19:55:23 INFO]: Generate Structures: false
-    [19:55:23 INFO]: Auto Load: true
-    [19:55:23 INFO]: Keep Spawn In Memory: false
-    [19:55:23 INFO]: Entry Fee: FREE!
-    [19:55:23 INFO]: World Scale: 1.0
-    [19:55:23 INFO]: Weather Enabled: true
-    [19:55:23 INFO]: Allow Flight: true
-    [19:55:23 INFO]: Grant Advancements: true
-    [19:55:23 INFO]: Auto Heal: true
-    [19:55:23 INFO]: Hunger Depletes: true
-    [19:55:23 INFO]: PVP Enabled: true
-    [19:55:23 INFO]: Portal Form: ALL
-    [19:55:23 INFO]: Player Limit: -1
-    [19:55:23 INFO]: World Blacklist: empty
-[18:55:27] waited 2s
+[18:56:27] server state: running, ram 4.6 GB, disk 64.8 GB
+[18:56:28] backup /plugins/FancyHolograms/holograms.yml -> /plugins/FancyHolograms/holograms.yml.bak-2026-12-25
+[18:56:28] wrote server-config/spawn2/setup/holograms.yml -> /plugins/FancyHolograms/holograms.yml (62203 chars)
+[18:56:30] > fancyholograms reload
+    fancyholograms reload
+    [19:56:28 INFO]: Reloaded config and holograms
+[18:56:34] waited 4s
+[18:56:35] backup /plugins/Tidal/regions.yml -> /plugins/Tidal/regions.yml.bak-2026-12-25
+[18:56:35] wrote server-config/spawn2/setup/tidal-regions.yml -> /plugins/Tidal/regions.yml (232 chars)
+[18:56:37] > fish reload
+    fish reload
+    [19:56:35 INFO]: [Tidal] Loaded 7 rarities, 100 fish, 4 money finds, 13 rods
+    [19:56:35 INFO]: TIDAL » Config reloaded. (100 fish, 13 rods, 2 areas)
+[18:56:39] waited 2s
+[18:56:39] backup /plugins/Multiverse-Portals/portals.yml -> /plugins/Multiverse-Portals/portals.yml.bak-2026-12-25
+[18:56:39] wrote server-config/spawn2/setup/portals.yml -> /plugins/Multiverse-Portals/portals.yml (765 chars)
+[18:56:41] > mv reload
+    mv reload
+    [19:56:39 INFO]: Reloading all Multiverse Plugin configs...
+    [19:56:39 WARN]: [Multiverse-Core] Spawn location from world.dat file was unsafe. Adjusting...
+    [19:56:39 WARN]: [Multiverse-Core] Original Location: X: 0 Y: 100 Z: 0 P: 0 Y: 0 
+    [19:56:39 ERROR]: [Multiverse-Core] Safe spawn NOT found!!!
+    [19:56:39 WARN]: [Multiverse-Core] Spawn location from world.dat file was unsafe. Adjusting...
+    [19:56:39 WARN]: [Multiverse-Core] Original Location: X: -4,001 Y: 200 Z: -4,001 P: 0 Y: 0 
+    [19:56:40 ERROR]: [Multiverse-Core] Safe spawn NOT found!!!
+    [19:56:40 INFO]: [Multiverse-Portals] 2 - Portals(s) loaded
+    [19:56:40 INFO]: Multiverse-Core - config.yml
+    [19:56:40 INFO]: Multiverse-Core - worlds.yml
+    [19:56:40 INFO]: Multiverse-Core - anchors.yml
+    [19:56:40 INFO]: Multiverse-Inventories - config.yml
+    [19:56:40 INFO]: Multiverse-Portals - portals.yml
+    [19:56:40 INFO]: Multiverse-Portals - config.yml
+    [19:56:40 INFO]: Reload complete!
+[18:56:46] waited 5s
+    [19:56:41 INFO]: FAKE_Lukas14 issued server command: /home
+[18:56:48] > mvp list
+    mvp list
+    [19:56:46 INFO]: --- 2 Portals - Page 1/1 ---
+    [19:56:46 INFO]: spawn2_dungeon -> dungeon
+    [19:56:46 INFO]: spawn2_event -> event
+[18:56:49] > lp group default permission set multiverse.portal.access.spawn2_dungeon true
+    lp group default permission set multiverse.portal.access.spawn2_dungeon true
+    [19:56:48 INFO]: [LP] Set multiverse.portal.access.spawn2_dungeon to true for default in context global.
+[18:56:51] waited 2s
+[18:56:53] > lp group default permission set multiverse.portal.access.spawn2_event true
+    lp group default permission set multiverse.portal.access.spawn2_event true
+    [19:56:52 INFO]: [LP] Set multiverse.portal.access.spawn2_event to true for default in context global.
+[18:56:55] waited 2s
+[18:56:57] > mv modify Spawn2 set difficulty hard
+    mv modify Spawn2 set difficulty hard
+    [19:56:55 INFO]: Successfully set 'difficulty' to 'HARD' in world Spawn2.
+[18:56:59] > execute in minecraft:spawn2 run summon minecraft:item_display 0.5 68.5 62.5 {Tags:["rtp_globe","s2"],shadow_radius:2f,shadow_strength:1f,item:{id:"minecraft:player_head",count:1,components:{"minecraft:profile":{properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTBlNTU1ZTQyYTFiMmY4NWVmMmQ3NTY2ODI1NzY3NmJjM2I0ZDRmOWFkODhhZjQxODlmMWY1NjJjZDM5MzQzIn19fQ=="}]}}},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,4f,0f],scale:[8f,8f,8f]}}
+    execute in minecraft:spawn2 run summon minecraft:item_display 0.5 68.5 62.5 {Tags:["rtp_globe","s2"],shadow_radius:2f,shadow_strength:1f,item:{id:"minecraft:player_head",count:1,components:{"minecraft:profile":{properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTBlNTU1ZTQyYTFiMmY4NWVmMmQ3NTY2ODI1NzY3NmJjM2I0ZDRmOWFkODhhZjQxODlmMWY1NjJjZDM5MzQzIn19fQ=="}]}}},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,4f,0f],scale:[8f,8f,8f]}}
+    [19:56:57 INFO]: Summoned new Item Display
+[18:57:01] waited 2s
+[18:57:02] > execute as @e[type=item_display,tag=s2] run data get entity @s Pos
+    execute as @e[type=item_display,tag=s2] run data get entity @s Pos
+    [19:57:01 INFO]: Item Display has the following entity data: [0.5d, 68.5d, 62.5d]
+[18:57:03] backup /plugins/FancyNpcs/npcs.yml -> /plugins/FancyNpcs/npcs.yml.bak-2026-12-25
+[18:57:05] > npc create shop2 --location 33.5 65 5.5 --world Spawn2
+    npc create shop2 --location 33.5 65 5.5 --world Spawn2
+    [19:57:03 INFO]: [FancyNpcs] NPC shop2 has been created.
+[18:57:06] > npc displayname shop2 <empty>
+    npc displayname shop2 <empty>
+    [19:57:05 INFO]: [FancyNpcs] NPC shop2 is no longer showing display name.
+[18:57:08] > npc action shop2 ANY_CLICK add player_command shop
+    npc action shop2 ANY_CLICK add player_command shop
+    [19:57:07 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[18:57:10] > npc skin shop2 shopify
+    npc skin shop2 shopify
+    [19:57:08 INFO]: [FancyNpcs] NPC shop2 is now using the shopify skin.
+[18:57:12] > npc rotate shop2 0 0
+    npc rotate shop2 0 0
+    [19:57:10 INFO]: [FancyNpcs] NPC shop2 has been rotated to yaw 0.0 and pitch 0.0.
+[18:57:13] > npc turn_to_player shop2 true
+    npc turn_to_player shop2 true
+    [19:57:12 INFO]: [FancyNpcs] NPC shop2 is now turning to player.
+[18:57:15] > npc collidable shop2 false
+    npc collidable shop2 false
+    [19:57:13 INFO]: [FancyNpcs] NPC shop2 is no longer collidable.
+    [19:57:14 INFO]: SUS » FAKE_Lukas14 looks suspicious: 812 points (Simulation (A) x146, Timer (A) x53, Reach (A) x31) [Info] [TP] [Watch]
+[18:57:17] > npc create rtp2 --location 0.5 68.3 62.5 --world Spawn2 --type INTERACTION
+    npc create rtp2 --location 0.5 68.3 62.5 --world Spawn2 --type INTERACTION
+    [19:57:15 INFO]: [FancyNpcs] NPC rtp2 has been created.
+[18:57:18] > npc displayname rtp2 <empty>
+    npc displayname rtp2 <empty>
+    [19:57:17 INFO]: [FancyNpcs] NPC rtp2 is no longer showing display name.
+[18:57:20] > npc action rtp2 ANY_CLICK add player_command rtp
+    npc action rtp2 ANY_CLICK add player_command rtp
+    [19:57:18 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[18:57:22] > npc attribute rtp2 set width 4.4
+    npc attribute rtp2 set width 4.4
+    [19:57:20 INFO]: [FancyNpcs] Attribute width has been set to 4.4.
+[18:57:23] > npc attribute rtp2 set height 4.6
+    npc attribute rtp2 set height 4.6
+    [19:57:22 INFO]: [FancyNpcs] Attribute height has been set to 4.6.
+[18:57:25] > npc create fish2 --location -20.5 65 55.5 --world Spawn2 --type VILLAGER
+    npc create fish2 --location -20.5 65 55.5 --world Spawn2 --type VILLAGER
+    [19:57:23 INFO]: [FancyNpcs] NPC fish2 has been created.
+[18:57:27] > npc displayname fish2 <empty>
+    npc displayname fish2 <empty>
+    [19:57:25 INFO]: [FancyNpcs] NPC fish2 is no longer showing display name.
+[18:57:28] > npc action fish2 ANY_CLICK add player_command fish
+    npc action fish2 ANY_CLICK add player_command fish
+    [19:57:27 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+[18:57:30] > npc attribute fish2 set profession fisherman
+    [19:57:28 INFO]: FAKE_Lukas14 issued server command: /home
+    npc attribute fish2 set profession fisherman
+    [19:57:29 INFO]: [FancyNpcs] Attribute profession has been set to fisherman.
+[18:57:32] > npc rotate fish2 180 0
+    npc rotate fish2 180 0
+    [19:57:30 INFO]: [FancyNpcs] NPC fish2 has been rotated to yaw 180.0 and pitch 0.0.
+[18:57:33] > npc turn_to_player fish2 true
+    npc turn_to_player fish2 true
+    [19:57:32 INFO]: [FancyNpcs] NPC fish2 is now turning to player.
+[18:57:35] > npc collidable fish2 false
+    npc collidable fish2 false
+    [19:57:34 INFO]: [FancyNpcs] NPC fish2 is no longer collidable.
