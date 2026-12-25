@@ -1,0 +1,615 @@
+{"time":1798147327133,"uuid":"f601b5b3-b911-416d-b7eb-395267ea38e5","name":"2acceike","check":"Fly","vl":1.0,"detail":"0.078 blocks too high, 10 ticks in the air","platform":"Java","punished":false}
+{"time":1798147328676,"uuid":"f601b5b3-b911-416d-b7eb-395267ea38e5","name":"2acceike","check":"Fly","vl":5.9,"detail":"0.374 blocks too high, 4 ticks in the air","platform":"Java","punished":false}
+{"time":1798147844384,"uuid":"ce1ed553-1792-4fa6-b6ca-ad073671f50b","name":"_EMK4_","check":"Speed","vl":1.0,"detail":"0.195 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798148490853,"uuid":"86f1c451-1569-4965-8186-72a0cecb5bf6","name":"xdenis20","check":"Scaffold","vl":1.0,"detail":"clicked through a block","platform":"Java","punished":false}
+{"time":1798149042253,"uuid":"86f1c451-1569-4965-8186-72a0cecb5bf6","name":"xdenis20","check":"Scaffold","vl":1.0,"detail":"clicked through a block","platform":"Java","punished":false}
+{"time":1798149065653,"uuid":"86f1c451-1569-4965-8186-72a0cecb5bf6","name":"xdenis20","check":"Scaffold","vl":1.2,"detail":"clicked through a block","platform":"Java","punished":false}
+{"time":1798149080966,"uuid":"86f1c451-1569-4965-8186-72a0cecb5bf6","name":"xdenis20","check":"Scaffold","vl":1.7,"detail":"clicked through a block","platform":"Java","punished":false}
+{"time":1798149222953,"uuid":"86f1c451-1569-4965-8186-72a0cecb5bf6","name":"xdenis20","check":"Scaffold","vl":1.0,"detail":"clicked through a block","platform":"Java","punished":false}
+{"time":1798149250053,"uuid":"86f1c451-1569-4965-8186-72a0cecb5bf6","name":"xdenis20","check":"Scaffold","vl":3.1,"detail":"clicked inside of a block","platform":"Java","punished":false}
+{"time":1798149321203,"uuid":"86f1c451-1569-4965-8186-72a0cecb5bf6","name":"xdenis20","check":"Scaffold","vl":1.7,"detail":"clicked through a block","platform":"Java","punished":false}
+{"time":1798152975463,"uuid":"86f1c451-1569-4965-8186-72a0cecb5bf6","name":"xdenis20","check":"Speed","vl":1.0,"detail":"0.195 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798154486379,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":1.0,"detail":"clicks too evenly, deviation 0.00 ticks","platform":"Java","punished":false}
+{"time":1798154489255,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":1.9,"detail":"21 clicks per second","platform":"Java","punished":false}
+{"time":1798154490941,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":5.8,"detail":"24 clicks per second","platform":"Java","punished":false}
+{"time":1798154492497,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":8.8,"detail":"21 clicks per second","platform":"Java","punished":false}
+{"time":1798154494024,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":12.7,"detail":"21 clicks per second","platform":"Java","punished":false}
+{"time":1798154495624,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":16.7,"detail":"22 clicks per second","platform":"Java","punished":false}
+{"time":1798154497539,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":21.6,"detail":"23 clicks per second","platform":"Java","punished":false}
+{"time":1798154499197,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":25.6,"detail":"22 clicks per second","platform":"Java","punished":false}
+{"time":1798154501272,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":26.5,"detail":"22 clicks per second","platform":"Java","punished":false}
+{"time":1798154502955,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":30.4,"detail":"24 clicks per second","platform":"Java","punished":false}
+{"time":1798154510456,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":34.2,"detail":"24 clicks per second","platform":"Java","punished":false}
+{"time":1798154518832,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":35.9,"detail":"25 clicks per second","platform":"Java","punished":false}
+{"time":1798154520474,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":39.9,"detail":"24 clicks per second","platform":"Java","punished":false}
+{"time":1798154529104,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":43.6,"detail":"22 clicks per second","platform":"Java","punished":false}
+{"time":1798154596554,"uuid":"86f1c451-1569-4965-8186-72a0cecb5bf6","name":"xdenis20","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798154602711,"uuid":"86f1c451-1569-4965-8186-72a0cecb5bf6","name":"xdenis20","check":"Timer","vl":1.0,"detail":"runs 144 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798154602852,"uuid":"86f1c451-1569-4965-8186-72a0cecb5bf6","name":"xdenis20","check":"BadPackets","vl":1.8,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798154657668,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":41.3,"detail":"26 clicks per second","platform":"Java","punished":false}
+{"time":1798154659224,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":45.2,"detail":"25 clicks per second","platform":"Java","punished":false}
+{"time":1798154660744,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":49.2,"detail":"25 clicks per second","platform":"Java","punished":false}
+{"time":1798154662428,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":54.1,"detail":"30 clicks per second","platform":"Java","punished":false}
+{"time":1798154663943,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":58.1,"detail":"26 clicks per second","platform":"Java","punished":false}
+{"time":1798154665532,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":62.0,"detail":"24 clicks per second","platform":"Java","punished":false}
+{"time":1798155756748,"uuid":"0c9c8eea-04c3-443c-96d1-e042b524e4aa","name":"ZenixVT","check":"Fly","vl":1.0,"detail":"fell 0.123 blocks too fast","platform":"Java","punished":false}
+{"time":1798156528841,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":1.0,"detail":"runs 159 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798156703651,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":1.0,"detail":"runs 143 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798156735803,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":1.0,"detail":"runs 148 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798157066906,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Fly","vl":1.0,"detail":"0.158 blocks too high, 4 ticks in the air","platform":"Java","punished":false}
+{"time":1798157243915,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798157243915,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":1.0,"detail":"runs 157 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798157245710,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Fly","vl":1.0,"detail":"fell 0.191 blocks too fast","platform":"Java","punished":false}
+{"time":1798157246916,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":1.9,"detail":"runs 150 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798157247461,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.9,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798157256561,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":2.6,"detail":"runs 155 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798157257862,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":2.5,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798157260180,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":3.5,"detail":"runs 130 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798157262140,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Fly","vl":1.5,"detail":"fell 0.191 blocks too fast","platform":"Java","punished":false}
+{"time":1798157262663,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":3.4,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798157262673,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":4.4,"detail":"runs 157 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798157271612,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":5.1,"detail":"runs 162 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798157272518,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":4.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798157273174,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Fly","vl":2.1,"detail":"fell 0.191 blocks too fast","platform":"Java","punished":false}
+{"time":1798157281717,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":5.7,"detail":"runs 144 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798157282372,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Fly","vl":2.8,"detail":"fell 0.191 blocks too fast","platform":"Java","punished":false}
+{"time":1798157285063,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":4.6,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798157290664,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":6.4,"detail":"runs 154 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798157291163,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Fly","vl":3.5,"detail":"fell 0.191 blocks too fast","platform":"Java","punished":false}
+{"time":1798157311027,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":6.8,"detail":"runs 137 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798157427271,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798157460971,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":2.8,"detail":"runs 148 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798157497127,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":2.6,"detail":"runs 144 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798157502245,"uuid":"0c9c8eea-04c3-443c-96d1-e042b524e4aa","name":"ZenixVT","check":"AirPlace","vl":1.0,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798157608615,"uuid":"0c9c8eea-04c3-443c-96d1-e042b524e4aa","name":"ZenixVT","check":"AirPlace","vl":1.0,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798157610767,"uuid":"0c9c8eea-04c3-443c-96d1-e042b524e4aa","name":"ZenixVT","check":"AirPlace","vl":1.9,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798157647371,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Speed","vl":1.0,"detail":"0.032 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798157721053,"uuid":"86f1c451-1569-4965-8186-72a0cecb5bf6","name":"xdenis20","check":"PingSpoof","vl":1.0,"detail":"holds back its movement","platform":"Java","punished":false}
+{"time":1798157741985,"uuid":"86f1c451-1569-4965-8186-72a0cecb5bf6","name":"xdenis20","check":"PingSpoof","vl":1.3,"detail":"holds back its movement","platform":"Java","punished":false}
+{"time":1798157875881,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Fly","vl":1.0,"detail":"fell 0.245 blocks too fast","platform":"Java","punished":false}
+{"time":1798157933638,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":1.0,"detail":"runs 139 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798157944295,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Fly","vl":1.0,"detail":"0.374 blocks too high, 11 ticks in the air","platform":"Java","punished":false}
+{"time":1798157981991,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Fly","vl":1.0,"detail":"fell 0.248 blocks too fast","platform":"Java","punished":false}
+{"time":1798158133047,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":1.0,"detail":"runs 148 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158252068,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":1.0,"detail":"runs 130 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158297596,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":1.0,"detail":"runs 122 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158648266,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158770006,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":1.0,"detail":"runs 147 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158807173,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":1.0,"detail":"runs 133 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158810501,"uuid":"0c9c8eea-04c3-443c-96d1-e042b524e4aa","name":"ZenixVT","check":"Fly","vl":1.0,"detail":"0.420 blocks too high, 3 ticks in the air","platform":"Java","punished":false}
+{"time":1798158940077,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158940373,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":1.0,"detail":"runs 154 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158942211,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":5.9,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158942214,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":4.9,"detail":"runs 158 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158942667,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158943864,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":9.9,"detail":"runs 160 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158944267,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":4.9,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158944966,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":5.9,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158945319,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158945522,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":12.8,"detail":"runs 148 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158946915,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":4.9,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158947364,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":5.9,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158947366,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":18.8,"detail":"runs 158 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158947735,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158953866,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":2.8,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158953866,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":21.6,"detail":"runs 154 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158955015,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":5.8,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158955016,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":25.5,"detail":"runs 152 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158955323,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":1.0,"detail":"runs 143 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158955423,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158959166,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.9,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158959170,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":2.9,"detail":"runs 153 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158960632,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":5.8,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158960830,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":7.8,"detail":"runs 142 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158960974,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158962510,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":4.9,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158962514,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":11.8,"detail":"runs 145 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158975515,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":12.3,"detail":"runs 150 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158975680,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":5.5,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158975978,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158978778,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":15.2,"detail":"runs 141 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158978960,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":2.9,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158980016,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":5.9,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158980464,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":20.2,"detail":"runs 149 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158980570,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158982116,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":22.1,"detail":"runs 150 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158982313,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":2.9,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158985376,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":23.0,"detail":"runs 140 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158985541,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":3.8,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158986267,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":26.0,"detail":"runs 164 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158986362,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":5.8,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158986576,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":1.0,"detail":"runs 140 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158986768,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158992221,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":3.8,"detail":"runs 144 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158992310,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":2.8,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158994217,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":4.8,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158994218,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":6.7,"detail":"runs 156 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158994661,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":5.7,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158994862,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"PacketOrder","vl":1.0,"detail":"clicks on blocks after the movement","platform":"Java","punished":false}
+{"time":1798158995062,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158997673,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.9,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158997673,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":10.6,"detail":"runs 144 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798158999917,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":4.8,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798158999918,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":13.6,"detail":"runs 156 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798159300334,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":5.5,"detail":"runs 149 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798159328939,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Fly","vl":1.0,"detail":"2.160 blocks too high, 44 ticks in the air","platform":"Java","punished":false}
+{"time":1798159331329,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":5.5,"detail":"runs 154 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798159333471,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798159388137,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":4.6,"detail":"runs 143 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798159416927,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Timer","vl":4.7,"detail":"runs 160 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798159499092,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":1.0,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798165035250,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":1.0,"detail":"30 clicks per second","platform":"Java","punished":false}
+{"time":1798165037549,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":4.9,"detail":"24 clicks per second","platform":"Java","punished":false}
+{"time":1798165039053,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":9.9,"detail":"46 clicks per second","platform":"Java","punished":false}
+{"time":1798165995461,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798165997161,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":3.9,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166002961,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":4.7,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166015862,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":6.3,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166017511,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":8.3,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166020111,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":10.2,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166021962,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":11.1,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166030513,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":11.8,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166033562,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":12.7,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166035312,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":13.7,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166037361,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":14.6,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166040312,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":15.5,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166042361,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":16.4,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166054712,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":17.0,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166084346,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166088263,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":16.9,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166092047,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":1.7,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166103348,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":3.4,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166113113,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":17.1,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166135645,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":3.3,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166143063,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":17.1,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166149265,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":17.9,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166159347,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":3.5,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166197700,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":3.2,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166201664,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":17.1,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166248198,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":4.5,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166276614,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":16.6,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166285548,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":4.3,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166292565,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":17.1,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166308364,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":17.6,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166318851,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":4.2,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166322598,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":5.1,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166326165,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":18.0,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166341099,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":5.4,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166345549,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":6.3,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166375101,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":6.3,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166376815,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":17.3,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166380666,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":18.2,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166408400,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":6.2,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166415553,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":7.0,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166416817,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":18.0,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166423816,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":18.7,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166425867,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":19.7,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166430665,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":20.5,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166440650,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":7.1,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166443355,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":8.0,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166446855,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":8.9,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166452653,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":9.7,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166457353,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":11.6,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166461302,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":12.4,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166464553,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":13.3,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166669569,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":13.5,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166725520,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":12.7,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166732705,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":5.4,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166765155,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":5.3,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166767121,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":12.3,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166793806,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":5.4,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166793970,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":12.4,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166806457,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":5.9,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166815707,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":6.6,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798166877223,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":1.0,"detail":"30 clicks per second","platform":"Java","punished":false}
+{"time":1798166878922,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":5.9,"detail":"38 clicks per second","platform":"Java","punished":false}
+{"time":1798166880423,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":10.9,"detail":"45 clicks per second","platform":"Java","punished":false}
+{"time":1798166884474,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":14.8,"detail":"25 clicks per second","platform":"Java","punished":false}
+{"time":1798166886274,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":15.7,"detail":"26 clicks per second","platform":"Java","punished":false}
+{"time":1798166887921,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":20.6,"detail":"44 clicks per second","platform":"Java","punished":false}
+{"time":1798166891223,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":24.5,"detail":"23 clicks per second","platform":"Java","punished":false}
+{"time":1798166913273,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":24.8,"detail":"24 clicks per second","platform":"Java","punished":false}
+{"time":1798166914873,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":29.7,"detail":"46 clicks per second","platform":"Java","punished":false}
+{"time":1798166916422,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":34.7,"detail":"44 clicks per second","platform":"Java","punished":false}
+{"time":1798166918073,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":39.6,"detail":"35 clicks per second","platform":"Java","punished":false}
+{"time":1798166919722,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":44.6,"detail":"46 clicks per second","platform":"Java","punished":false}
+{"time":1798166921373,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":49.5,"detail":"44 clicks per second","platform":"Java","punished":false}
+{"time":1798166923073,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":55.5,"detail":"47 clicks per second","platform":"Java","punished":false}
+{"time":1798166924622,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":60.4,"detail":"45 clicks per second","platform":"Java","punished":false}
+{"time":1798166926323,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":64.4,"detail":"27 clicks per second","platform":"Java","punished":false}
+{"time":1798166927822,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":69.3,"detail":"45 clicks per second","platform":"Java","punished":false}
+{"time":1798166929323,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":74.3,"detail":"46 clicks per second","platform":"Java","punished":false}
+{"time":1798166930872,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":79.2,"detail":"45 clicks per second","platform":"Java","punished":false}
+{"time":1798166932623,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":85.2,"detail":"40 clicks per second","platform":"Java","punished":false}
+{"time":1798166934124,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":90.1,"detail":"46 clicks per second","platform":"Java","punished":false}
+{"time":1798166935773,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":95.0,"detail":"45 clicks per second","platform":"Java","punished":false}
+{"time":1798166937372,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":100.0,"detail":"43 clicks per second","platform":"Java","punished":false}
+{"time":1798166939023,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":104.9,"detail":"45 clicks per second","platform":"Java","punished":false}
+{"time":1798166940673,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":109.9,"detail":"34 clicks per second","platform":"Java","punished":false}
+{"time":1798166942172,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":114.8,"detail":"45 clicks per second","platform":"Java","punished":false}
+{"time":1798166943824,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":119.8,"detail":"41 clicks per second","platform":"Java","punished":false}
+{"time":1798166945374,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":124.7,"detail":"44 clicks per second","platform":"Java","punished":false}
+{"time":1798166947573,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":128.7,"detail":"27 clicks per second","platform":"Java","punished":false}
+{"time":1798166949124,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":133.6,"detail":"45 clicks per second","platform":"Java","punished":false}
+{"time":1798166950673,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":138.6,"detail":"45 clicks per second","platform":"Java","punished":false}
+{"time":1798166952524,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":144.5,"detail":"45 clicks per second","platform":"Java","punished":false}
+{"time":1798166962622,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":150.2,"detail":"25 clicks per second","platform":"Java","punished":false}
+{"time":1798166964123,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":155.1,"detail":"46 clicks per second","platform":"Java","punished":false}
+{"time":1798166965624,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":160.1,"detail":"46 clicks per second","platform":"Java","punished":false}
+{"time":1798166967224,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":165.0,"detail":"38 clicks per second","platform":"Java","punished":false}
+{"time":1798166968972,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":170.9,"detail":"46 clicks per second","platform":"Java","punished":false}
+{"time":1798166970623,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":176.9,"detail":"45 clicks per second","platform":"Java","punished":false}
+{"time":1798166972223,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":181.8,"detail":"46 clicks per second","platform":"Java","punished":false}
+{"time":1798166973873,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":186.8,"detail":"45 clicks per second","platform":"Java","punished":false}
+{"time":1798166975473,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":191.7,"detail":"46 clicks per second","platform":"Java","punished":false}
+{"time":1798166977122,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":196.7,"detail":"45 clicks per second","platform":"Java","punished":false}
+{"time":1798166978724,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":201.6,"detail":"46 clicks per second","platform":"Java","punished":false}
+{"time":1798166980474,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":207.6,"detail":"45 clicks per second","platform":"Java","punished":false}
+{"time":1798166982322,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":213.5,"detail":"45 clicks per second","platform":"Java","punished":false}
+{"time":1798166983923,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":218.4,"detail":"46 clicks per second","platform":"Java","punished":false}
+{"time":1798167005325,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":1.0,"detail":"30 clicks per second","platform":"Java","punished":false}
+{"time":1798167006874,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":5.9,"detail":"44 clicks per second","platform":"Java","punished":false}
+{"time":1798167008623,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":11.9,"detail":"46 clicks per second","platform":"Java","punished":false}
+{"time":1798167010423,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":17.8,"detail":"44 clicks per second","platform":"Java","punished":false}
+{"time":1798167019223,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":21.5,"detail":"26 clicks per second","platform":"Java","punished":false}
+{"time":1798167020773,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":26.5,"detail":"33 clicks per second","platform":"Java","punished":false}
+{"time":1798167069512,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoClicker","vl":1.0,"detail":"30 clicks per second","platform":"Java","punished":false}
+{"time":1798167071013,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoClicker","vl":5.9,"detail":"47 clicks per second","platform":"Java","punished":false}
+{"time":1798167076212,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoClicker","vl":6.8,"detail":"25 clicks per second","platform":"Java","punished":false}
+{"time":1798175462262,"uuid":"fa690cbb-f0c2-387f-8de8-38ac46f368d9","name":"JINWOOBADM0S","check":"Fly","vl":1.0,"detail":"0.240 blocks too high, 12 ticks in the air","platform":"Java","punished":false}
+{"time":1798175486316,"uuid":"fa690cbb-f0c2-387f-8de8-38ac46f368d9","name":"JINWOOBADM0S","check":"Fly","vl":1.2,"detail":"fell 0.123 blocks too fast","platform":"Java","punished":false}
+{"time":1798175533222,"uuid":"fa690cbb-f0c2-387f-8de8-38ac46f368d9","name":"JINWOOBADM0S","check":"Fly","vl":1.0,"detail":"fell 0.490 blocks too fast","platform":"Java","punished":false}
+{"time":1798183020804,"uuid":"7f230cac-f630-4684-9f08-072d4750abc5","name":"KinqV1","check":"Fly","vl":1.0,"detail":"fell 0.245 blocks too fast","platform":"Java","punished":false}
+{"time":1798183275357,"uuid":"7f230cac-f630-4684-9f08-072d4750abc5","name":"KinqV1","check":"Fly","vl":1.0,"detail":"fell 0.490 blocks too fast","platform":"Java","punished":false}
+{"time":1798186495266,"uuid":"7f230cac-f630-4684-9f08-072d4750abc5","name":"KinqV1","check":"Fly","vl":1.0,"detail":"fell 0.123 blocks too fast","platform":"Java","punished":false}
+{"time":1798186849528,"uuid":"7f230cac-f630-4684-9f08-072d4750abc5","name":"KinqV1","check":"Timer","vl":1.0,"detail":"runs 142 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798187082280,"uuid":"7f230cac-f630-4684-9f08-072d4750abc5","name":"KinqV1","check":"Timer","vl":1.0,"detail":"runs 145 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798188176383,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Fly","vl":1.0,"detail":"2.064 blocks too high, 37 ticks in the air","platform":"Java","punished":false}
+{"time":1798188212626,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Fly","vl":1.0,"detail":"0.652 blocks too high, 9 ticks in the air","platform":"Java","punished":false}
+{"time":1798189101556,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Timer","vl":1.0,"detail":"runs 155 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798189136259,"uuid":"9356cbcb-ac6e-4f18-92a9-5ce5bd022b74","name":"kyngzx2","check":"Fly","vl":1.0,"detail":"0.231 blocks too high, 4 ticks in the air","platform":"Java","punished":false}
+{"time":1798189498076,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Timer","vl":1.0,"detail":"runs 139 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798189768080,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Speed","vl":1.0,"detail":"2.428 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798189768080,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":1.0,"detail":"2.422 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798190333503,"uuid":"7f230cac-f630-4684-9f08-072d4750abc5","name":"KinqV1","check":"Speed","vl":1.0,"detail":"0.032 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798190761202,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798190765551,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AirPlace","vl":1.0,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798190767208,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Timer","vl":1.0,"detail":"runs 148 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798190770103,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AirPlace","vl":1.8,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798190934867,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Timer","vl":1.0,"detail":"runs 140 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798191160174,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Timer","vl":1.0,"detail":"runs 143 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798191769076,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Fly","vl":1.0,"detail":"0.299 blocks too high, 11 ticks in the air","platform":"Java","punished":false}
+{"time":1798191873714,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"AirPlace","vl":1.0,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798192445159,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798192640797,"uuid":"6a8d645b-a879-4dd6-86d4-d47da36d1b06","name":"DrCheese6293","check":"Fly","vl":1.0,"detail":"0.078 blocks too high, 13 ticks in the air","platform":"Java","punished":false}
+{"time":1798192753070,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Fly","vl":1.0,"detail":"1.564 blocks too high, 53 ticks in the air","platform":"Java","punished":false}
+{"time":1798192868869,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Speed","vl":1.0,"detail":"0.036 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798192929668,"uuid":"6a8d645b-a879-4dd6-86d4-d47da36d1b06","name":"DrCheese6293","check":"Fly","vl":1.0,"detail":"0.495 blocks too high, 13 ticks in the air","platform":"Java","punished":false}
+{"time":1798192946718,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Fly","vl":1.0,"detail":"1.652 blocks too high, 50 ticks in the air","platform":"Java","punished":false}
+{"time":1798192980260,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798192986605,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoCrystal","vl":1.8,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798192994410,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoCrystal","vl":2.5,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798193029100,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoCrystal","vl":2.4,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798193035448,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoCrystal","vl":3.2,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798193039451,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoCrystal","vl":4.0,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798193042404,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoCrystal","vl":4.9,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798193055801,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoCrystal","vl":5.5,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798193065200,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoCrystal","vl":6.2,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798193127904,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":1.0,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798193129910,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":1.9,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798193132105,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":2.9,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798193170067,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Fly","vl":1.0,"detail":"1.704 blocks too high, 60 ticks in the air","platform":"Java","punished":false}
+{"time":1798193172569,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Fly","vl":1.9,"detail":"1.742 blocks too high, 110 ticks in the air","platform":"Java","punished":false}
+{"time":1798193189068,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Fly","vl":2.4,"detail":"0.854 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798193191074,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Fly","vl":5.3,"detail":"0.854 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798193372926,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Speed","vl":1.0,"detail":"0.044 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798193396668,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Speed","vl":2.2,"detail":"0.026 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798193411966,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Fly","vl":1.0,"detail":"1.658 blocks too high, 107 ticks in the air","platform":"Java","punished":false}
+{"time":1798193415212,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Speed","vl":2.6,"detail":"0.022 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798193528183,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Speed","vl":1.0,"detail":"0.041 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798193613929,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Speed","vl":1.0,"detail":"0.025 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798193616033,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":1.0,"detail":"next totem 2 ticks after the last one popped","platform":"Java","punished":false}
+{"time":1798193618164,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Speed","vl":1.0,"detail":"0.059 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798193632292,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798193635614,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Speed","vl":1.4,"detail":"0.048 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798193636441,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":2.9,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798193653992,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":4.3,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798193655942,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":6.2,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798193675219,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798193677220,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"AutoCrystal","vl":1.9,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798193680070,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"AutoCrystal","vl":3.8,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798193773376,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Speed","vl":1.0,"detail":"0.025 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798193778370,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Speed","vl":1.8,"detail":"0.028 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798193792766,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Fly","vl":1.0,"detail":"1.606 blocks too high, 50 ticks in the air","platform":"Java","punished":false}
+{"time":1798193795171,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Fly","vl":1.9,"detail":"1.558 blocks too high, 98 ticks in the air","platform":"Java","punished":false}
+{"time":1798193800965,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Fly","vl":2.7,"detail":"1.698 blocks too high, 214 ticks in the air","platform":"Java","punished":false}
+{"time":1798193818920,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Speed","vl":1.5,"detail":"0.068 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798193840040,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":1.0,"detail":"next totem 2 ticks after the last one popped","platform":"Java","punished":false}
+{"time":1798193945099,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":1.0,"detail":"1.467 blocks too high, 63 ticks in the air","platform":"Java","punished":false}
+{"time":1798193997282,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Fly","vl":1.0,"detail":"fell 0.490 blocks too fast","platform":"Java","punished":false}
+{"time":1798194006342,"uuid":"c1fc1a66-44ed-4a0b-8b37-1fd18f193073","name":"Klopps_der_Mops","check":"Fly","vl":1.0,"detail":"fell 0.123 blocks too fast","platform":"Java","punished":false}
+{"time":1798194016891,"uuid":"c1fc1a66-44ed-4a0b-8b37-1fd18f193073","name":"Klopps_der_Mops","check":"Fly","vl":1.6,"detail":"fell 0.490 blocks too fast","platform":"Java","punished":false}
+{"time":1798194091489,"uuid":"c1fc1a66-44ed-4a0b-8b37-1fd18f193073","name":"Klopps_der_Mops","check":"Fly","vl":1.0,"detail":"fell 0.123 blocks too fast","platform":"Java","punished":false}
+{"time":1798194102219,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Fly","vl":1.0,"detail":"fell 0.077 blocks too fast","platform":"Java","punished":false}
+{"time":1798194155600,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":1.0,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798194177098,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Speed","vl":1.0,"detail":"0.001 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798194266311,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":1.0,"detail":"1.652 blocks too high, 91 ticks in the air","platform":"Java","punished":false}
+{"time":1798194269241,"uuid":"c1fc1a66-44ed-4a0b-8b37-1fd18f193073","name":"Klopps_der_Mops","check":"Fly","vl":1.0,"detail":"fell 0.490 blocks too fast","platform":"Java","punished":false}
+{"time":1798194395783,"uuid":"c1fc1a66-44ed-4a0b-8b37-1fd18f193073","name":"Klopps_der_Mops","check":"Fly","vl":1.0,"detail":"fell 0.245 blocks too fast","platform":"Java","punished":false}
+{"time":1798194413481,"uuid":"c1fc1a66-44ed-4a0b-8b37-1fd18f193073","name":"Klopps_der_Mops","check":"Fly","vl":1.4,"detail":"0.299 blocks too high, 11 ticks in the air","platform":"Java","punished":false}
+{"time":1798194420451,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Fly","vl":1.0,"detail":"fell 0.123 blocks too fast","platform":"Java","punished":false}
+{"time":1798194434615,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":1.0,"detail":"1.652 blocks too high, 66 ticks in the air","platform":"Java","punished":false}
+{"time":1798194438519,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"AirPlace","vl":1.0,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798194439810,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":1.8,"detail":"1.698 blocks too high, 50 ticks in the air","platform":"Java","punished":false}
+{"time":1798194441272,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"AirPlace","vl":1.9,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798194443363,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":2.7,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194445162,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":4.6,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194445306,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Fly","vl":1.2,"detail":"0.495 blocks too high, 13 ticks in the air","platform":"Java","punished":false}
+{"time":1798194446960,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":6.6,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194449614,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":10.5,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194451816,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":13.4,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194453413,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":15.4,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194453569,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":1.0,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798194455020,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":17.3,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194456515,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":20.3,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194457013,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":1.0,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194459561,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":1.9,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194459662,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":1.8,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798194461713,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":3.8,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194467118,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Speed","vl":1.0,"detail":"0.010 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798194467262,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":4.7,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194469114,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":5.6,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194470718,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":6.5,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194472264,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":8.5,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194472414,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":2.4,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798194474813,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":10.4,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194476973,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":3.2,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798194477566,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":12.3,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194479521,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":16.2,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194481264,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":20.2,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194481624,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":1.0,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194482469,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":4.0,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798194483418,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":2.9,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194485218,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":6.9,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194485365,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":4.9,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798194487865,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":9.8,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194488614,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":5.8,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798194489565,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":11.7,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194491316,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":14.7,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194492367,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":6.7,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798194493169,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":17.6,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194494318,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":20.6,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194494767,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":1.0,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194496565,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":4.9,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194501368,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":7.8,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194503015,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":11.7,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194504717,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":15.7,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798194559857,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Fly","vl":1.0,"detail":"fell 0.123 blocks too fast","platform":"Java","punished":false}
+{"time":1798194618582,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Fly","vl":1.0,"detail":"fell 0.490 blocks too fast","platform":"Java","punished":false}
+{"time":1798194721327,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":1.0,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798194726136,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":1.8,"detail":"next totem 2 ticks after the last one popped","platform":"Java","punished":false}
+{"time":1798194731030,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":2.7,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798194774934,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":2.2,"detail":"next totem 2 ticks after the last one popped","platform":"Java","punished":false}
+{"time":1798194776827,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":3.2,"detail":"next totem 2 ticks after the last one popped","platform":"Java","punished":false}
+{"time":1798194778427,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798194792483,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":3.6,"detail":"next totem 2 ticks after the last one popped","platform":"Java","punished":false}
+{"time":1798194794636,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":4.6,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798194799031,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":6.4,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798194804027,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":7.2,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195019350,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":2.1,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195024940,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":2.9,"detail":"next totem 2 ticks after the last one popped","platform":"Java","punished":false}
+{"time":1798195044650,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798195061399,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Timer","vl":1.0,"detail":"runs 152 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798195061449,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"BadPackets","vl":1.4,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798195071892,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":2.3,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195111241,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":2.0,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195111925,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798195115450,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Speed","vl":1.0,"detail":"0.007 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798195115549,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":2.9,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195118794,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":3.8,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195120591,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":4.7,"detail":"next totem 2 ticks after the last one popped","platform":"Java","punished":false}
+{"time":1798195122941,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":5.6,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195125244,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":6.5,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195127393,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":7.5,"detail":"next totem 2 ticks after the last one popped","platform":"Java","punished":false}
+{"time":1798195130146,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798195134043,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoCrystal","vl":1.9,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798195137194,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Speed","vl":1.3,"detail":"0.018 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798195142397,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoCrystal","vl":2.6,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798195172995,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":1.0,"detail":"1.075 blocks too high, 47 ticks in the air","platform":"Java","punished":false}
+{"time":1798195182630,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798195186422,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"AutoCrystal","vl":1.9,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798195198959,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":7.1,"detail":"next totem 2 ticks after the last one popped","platform":"Java","punished":false}
+{"time":1798195208001,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":8.8,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195210746,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":9.7,"detail":"next totem 2 ticks after the last one popped","platform":"Java","punished":false}
+{"time":1798195212556,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":10.6,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195218553,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":11.4,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195227546,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":12.1,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195230206,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":13.0,"detail":"next totem 2 ticks after the last one popped","platform":"Java","punished":false}
+{"time":1798195236124,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"Fly","vl":1.0,"detail":"1.866 blocks too high, 32 ticks in the air","platform":"Java","punished":false}
+{"time":1798195239330,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"AutoCrystal","vl":1.1,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798195241747,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":13.7,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195312044,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Speed","vl":1.0,"detail":"0.040 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798195329505,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":11.7,"detail":"next totem 2 ticks after the last one popped","platform":"Java","punished":false}
+{"time":1798195330027,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798195331756,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":12.7,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195332877,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"AutoCrystal","vl":1.9,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798195334014,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":13.6,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195335372,"uuid":"7b2a70d7-f894-41bf-baff-3ef33d770735","name":"sushiguy1","check":"AutoCrystal","vl":2.8,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798195335806,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":14.5,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195338504,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":16.4,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195345904,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":17.2,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195348853,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":18.1,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195356803,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798195358452,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"AutoTotem","vl":18.8,"detail":"every totem is refilled after 3 ticks","platform":"Java","punished":false}
+{"time":1798195365089,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Speed","vl":1.0,"detail":"0.021 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798195397201,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Speed","vl":1.0,"detail":"0.036 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798195405189,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":1.0,"detail":"1.132 blocks too high, 47 ticks in the air","platform":"Java","punished":false}
+{"time":1798195408137,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":1.9,"detail":"1.132 blocks too high, 106 ticks in the air","platform":"Java","punished":false}
+{"time":1798195411790,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":2.8,"detail":"1.016 blocks too high, 29 ticks in the air","platform":"Java","punished":false}
+{"time":1798195414496,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":3.7,"detail":"0.824 blocks too high, 83 ticks in the air","platform":"Java","punished":false}
+{"time":1798195548940,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":1.0,"detail":"1.093 blocks too high, 1 ticks in the air","platform":"Java","punished":false}
+{"time":1798195567493,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":1.4,"detail":"fell 0.507 blocks too fast","platform":"Java","punished":false}
+{"time":1798195579887,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":2.0,"detail":"fell 0.765 blocks too fast","platform":"Java","punished":false}
+{"time":1798195581186,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798195581186,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Timer","vl":1.0,"detail":"runs 150 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798195581637,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":3.9,"detail":"1.132 blocks too high, 51 ticks in the air","platform":"Java","punished":false}
+{"time":1798195584539,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":5.8,"detail":"1.132 blocks too high, 110 ticks in the air","platform":"Java","punished":false}
+{"time":1798195586833,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":6.7,"detail":"0.281 blocks too high, 156 ticks in the air","platform":"Java","punished":false}
+{"time":1798195590336,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Timer","vl":1.7,"detail":"runs 149 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798195592084,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":7.6,"detail":"0.697 blocks too high, 24 ticks in the air","platform":"Java","punished":false}
+{"time":1798195592193,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"BadPackets","vl":1.6,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798195595586,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Timer","vl":2.5,"detail":"runs 150 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798195608237,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":8.0,"detail":"1.132 blocks too high, 44 ticks in the air","platform":"Java","punished":false}
+{"time":1798195623534,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":8.5,"detail":"1.075 blocks too high, 79 ticks in the air","platform":"Java","punished":false}
+{"time":1798195649856,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Speed","vl":1.0,"detail":"0.033 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798195667537,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":8.0,"detail":"1.035 blocks too high, 16 ticks in the air","platform":"Java","punished":false}
+{"time":1798195693036,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":8.2,"detail":"1.075 blocks too high, 56 ticks in the air","platform":"Java","punished":false}
+{"time":1798195804814,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Fly","vl":1.0,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798195809283,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Fly","vl":1.9,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798195810963,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Fly","vl":3.8,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798195812384,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":5.2,"detail":"1.200 blocks too high, 51 ticks in the air","platform":"Java","punished":false}
+{"time":1798195812505,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Fly","vl":6.7,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798195814477,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Fly","vl":10.7,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798195815283,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":6.1,"detail":"1.075 blocks too high, 109 ticks in the air","platform":"Java","punished":false}
+{"time":1798195818130,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":7.0,"detail":"1.016 blocks too high, 166 ticks in the air","platform":"Java","punished":false}
+{"time":1798195819161,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Fly","vl":13.5,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798195821063,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Fly","vl":14.5,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798195849028,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":7.0,"detail":"1.016 blocks too high, 75 ticks in the air","platform":"Java","punished":false}
+{"time":1798195853380,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":7.9,"detail":"1.200 blocks too high, 162 ticks in the air","platform":"Java","punished":false}
+{"time":1798195867114,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Fly","vl":13.9,"detail":"0.210 blocks too high, 0 ticks in the air","platform":"Java","punished":false}
+{"time":1798195870577,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":8.3,"detail":"1.016 blocks too high, 47 ticks in the air","platform":"Java","punished":false}
+{"time":1798195873482,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":9.2,"detail":"1.075 blocks too high, 105 ticks in the air","platform":"Java","punished":false}
+{"time":1798195883476,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":9.8,"detail":"1.016 blocks too high, 57 ticks in the air","platform":"Java","punished":false}
+{"time":1798195886379,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":10.8,"detail":"1.075 blocks too high, 115 ticks in the air","platform":"Java","punished":false}
+{"time":1798195919176,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":10.7,"detail":"1.075 blocks too high, 43 ticks in the air","platform":"Java","punished":false}
+{"time":1798195922077,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":11.6,"detail":"1.075 blocks too high, 101 ticks in the air","platform":"Java","punished":false}
+{"time":1798195987977,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":10.4,"detail":"fell 0.123 blocks too fast","platform":"Java","punished":false}
+{"time":1798196008108,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":1.0,"detail":"fell 0.083 blocks too fast","platform":"Java","punished":false}
+{"time":1798196175922,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":5.1,"detail":"fell 0.123 blocks too fast","platform":"Java","punished":false}
+{"time":1798196283023,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":2.5,"detail":"1.075 blocks too high, 42 ticks in the air","platform":"Java","punished":false}
+{"time":1798196285873,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":3.4,"detail":"1.075 blocks too high, 99 ticks in the air","platform":"Java","punished":false}
+{"time":1798196290322,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":4.3,"detail":"1.016 blocks too high, 188 ticks in the air","platform":"Java","punished":false}
+{"time":1798196293372,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":5.2,"detail":"1.016 blocks too high, 249 ticks in the air","platform":"Java","punished":false}
+{"time":1798196296575,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":6.1,"detail":"1.188 blocks too high, 313 ticks in the air","platform":"Java","punished":false}
+{"time":1798196299918,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":7.0,"detail":"0.957 blocks too high, 42 ticks in the air","platform":"Java","punished":false}
+{"time":1798196302869,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":7.9,"detail":"1.075 blocks too high, 101 ticks in the air","platform":"Java","punished":false}
+{"time":1798196305820,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":8.8,"detail":"1.132 blocks too high, 160 ticks in the air","platform":"Java","punished":false}
+{"time":1798196308729,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":9.7,"detail":"1.132 blocks too high, 218 ticks in the air","platform":"Java","punished":false}
+{"time":1798196311670,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":10.6,"detail":"1.075 blocks too high, 277 ticks in the air","platform":"Java","punished":false}
+{"time":1798196314720,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":11.5,"detail":"1.016 blocks too high, 43 ticks in the air","platform":"Java","punished":false}
+{"time":1798196317725,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":12.4,"detail":"1.132 blocks too high, 103 ticks in the air","platform":"Java","punished":false}
+{"time":1798196320570,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":13.3,"detail":"1.075 blocks too high, 160 ticks in the air","platform":"Java","punished":false}
+{"time":1798196479502,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Fly","vl":1.0,"detail":"0.076 blocks too high, 3 ticks in the air","platform":"Java","punished":false}
+{"time":1798196586293,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Fly","vl":1.0,"detail":"fell 0.490 blocks too fast","platform":"Java","punished":false}
+{"time":1798196650499,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Fly","vl":1.0,"detail":"fell 0.307 blocks too fast","platform":"Java","punished":false}
+{"time":1798196758578,"uuid":"fbb949c5-921d-4c82-b7c9-6fbd2bc73a66","name":"Graskopf64","check":"Fly","vl":1.0,"detail":"fell 0.123 blocks too fast","platform":"Java","punished":false}
+{"time":1798196850507,"uuid":"fbb949c5-921d-4c82-b7c9-6fbd2bc73a66","name":"Graskopf64","check":"Fly","vl":1.0,"detail":"fell 0.123 blocks too fast","platform":"Java","punished":false}
+{"time":1798196975481,"uuid":"fbb949c5-921d-4c82-b7c9-6fbd2bc73a66","name":"Graskopf64","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798198464351,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoClicker","vl":1.0,"detail":"clicks too evenly, deviation 0.00 ticks","platform":"Java","punished":false}
+{"time":1798199665769,"uuid":"c1fc1a66-44ed-4a0b-8b37-1fd18f193073","name":"Klopps_der_Mops","check":"Fly","vl":1.0,"detail":"fell 0.245 blocks too fast","platform":"Java","punished":false}
+{"time":1798199669219,"uuid":"c1fc1a66-44ed-4a0b-8b37-1fd18f193073","name":"Klopps_der_Mops","check":"Fly","vl":1.9,"detail":"fell 0.490 blocks too fast","platform":"Java","punished":false}
+{"time":1798200606601,"uuid":"c1fc1a66-44ed-4a0b-8b37-1fd18f193073","name":"Klopps_der_Mops","check":"Speed","vl":1.0,"detail":"1.800 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798200607097,"uuid":"c1fc1a66-44ed-4a0b-8b37-1fd18f193073","name":"Klopps_der_Mops","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798200607398,"uuid":"c1fc1a66-44ed-4a0b-8b37-1fd18f193073","name":"Klopps_der_Mops","check":"Timer","vl":1.0,"detail":"runs 125 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798200609548,"uuid":"c1fc1a66-44ed-4a0b-8b37-1fd18f193073","name":"Klopps_der_Mops","check":"NoFall","vl":1.0,"detail":"never lands while standing still","platform":"Java","punished":false}
+{"time":1798200880342,"uuid":"c1fc1a66-44ed-4a0b-8b37-1fd18f193073","name":"Klopps_der_Mops","check":"Fly","vl":1.0,"detail":"fell 0.077 blocks too fast","platform":"Java","punished":false}
+{"time":1798201428071,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"Fly","vl":1.0,"detail":"fell 0.490 blocks too fast","platform":"Java","punished":false}
+{"time":1798202041340,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"Fly","vl":1.0,"detail":"fell 0.490 blocks too fast","platform":"Java","punished":false}
+{"time":1798202580794,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":1.0,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203094602,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":1.0,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203171858,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":1.0,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203184155,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":2.6,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203210852,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":4.7,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203238906,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":4.8,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203361104,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":1.7,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203372210,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":2.3,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203406304,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":2.2,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203485060,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":1.0,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203524761,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":1.0,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203533663,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":1.7,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203647460,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":1.0,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203649662,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":4.9,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203652161,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":5.8,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203655314,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":10.7,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203657207,"uuid":"be1aa3ac-6f11-49fc-921f-c359040d2cc7","name":"Speer1","check":"AirPlace","vl":11.7,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798203713497,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Timer","vl":1.0,"detail":"runs 150 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798203713645,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798204948471,"uuid":"18520739-7622-4132-a4ae-a1b33716ad78","name":"Z4QO","check":"Mods","vl":1.0,"detail":"cheat: meteor","platform":"Java","punished":false}
+{"time":1798205947142,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":1.0,"detail":"looked 0.35 blocks past the block","platform":"Java","punished":false}
+{"time":1798205948792,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":2.9,"detail":"looked 0.25 blocks past the block","platform":"Java","punished":false}
+{"time":1798205948990,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798205950439,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":6.9,"detail":"looked 0.21 blocks past the block","platform":"Java","punished":false}
+{"time":1798205951987,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"AutoCrystal","vl":2.9,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798205952287,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":9.8,"detail":"looked 0.54 blocks past the block","platform":"Java","punished":false}
+{"time":1798205953891,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":12.8,"detail":"looked 0.15 blocks past the block","platform":"Java","punished":false}
+{"time":1798205953939,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"AutoCrystal","vl":3.8,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206090441,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206114290,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":1.2,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206116390,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":3.1,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206117942,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":4.1,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206120591,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":7.0,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206134440,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":7.5,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206150091,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":8.0,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206166041,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":8.5,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206285187,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206303443,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":1.4,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206312918,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Fly","vl":1.0,"detail":"2.099 blocks too high, 44 ticks in the air","platform":"Java","punished":false}
+{"time":1798206320491,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":1.8,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206323196,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":2.7,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206328297,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":3.6,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206332139,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":4.4,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206333792,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":5.4,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206340237,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":6.2,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206341280,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Fly","vl":1.1,"detail":"0.078 blocks too high, 19 ticks in the air","platform":"Java","punished":false}
+{"time":1798206374389,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":6.0,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206378795,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":6.9,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206383689,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":7.7,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206414241,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":7.7,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206437918,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"Mods","vl":1.0,"detail":"cheat: clientsidecrystal","platform":"Java","punished":false}
+{"time":1798206449391,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":7.5,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206470141,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":8.8,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206502449,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":8.8,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206504498,"uuid":"9208484a-eca0-4655-96d0-9aa62e7a1d9a","name":"Leogaus123","check":"AutoCrystal","vl":9.7,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798206810464,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"AirPlace","vl":1.0,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798206867463,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Timer","vl":1.0,"detail":"runs 127 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798207277034,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798207505056,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":1.0,"detail":"0.231 blocks too high, 8 ticks in the air","platform":"Java","punished":false}
+{"time":1798207736404,"uuid":"f601b5b3-b911-416d-b7eb-395267ea38e5","name":"2acceike","check":"AutoClicker","vl":1.0,"detail":"23 clicks per second","platform":"Java","punished":false}
+{"time":1798207737922,"uuid":"f601b5b3-b911-416d-b7eb-395267ea38e5","name":"2acceike","check":"AutoClicker","vl":4.9,"detail":"21 clicks per second","platform":"Java","punished":false}
+{"time":1798208125813,"uuid":"ce1ed553-1792-4fa6-b6ca-ad073671f50b","name":"_EMK4_","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798208551154,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":1.0,"detail":"1.132 blocks too high, 28 ticks in the air","platform":"Java","punished":false}
+{"time":1798208552590,"uuid":"f601b5b3-b911-416d-b7eb-395267ea38e5","name":"2acceike","check":"Speed","vl":1.0,"detail":"0.302 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798208553617,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":1.0,"detail":"looked 0.53 blocks past the block","platform":"Java","punished":false}
+{"time":1798208554153,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":1.9,"detail":"0.875 blocks too high, 30 ticks in the air","platform":"Java","punished":false}
+{"time":1798208554240,"uuid":"f601b5b3-b911-416d-b7eb-395267ea38e5","name":"2acceike","check":"Speed","vl":1.9,"detail":"0.248 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798208573195,"uuid":"f601b5b3-b911-416d-b7eb-395267ea38e5","name":"2acceike","check":"Speed","vl":2.3,"detail":"0.427 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798208573201,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":2.3,"detail":"1.075 blocks too high, 27 ticks in the air","platform":"Java","punished":false}
+{"time":1798208592065,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":1.0,"detail":"looked 0.32 blocks past the block","platform":"Java","punished":false}
+{"time":1798208598812,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":1.8,"detail":"looked 1.07 blocks past the block","platform":"Java","punished":false}
+{"time":1798208607950,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":2.1,"detail":"1.132 blocks too high, 53 ticks in the air","platform":"Java","punished":false}
+{"time":1798208650914,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":1.0,"detail":"looked 0.28 blocks past the block","platform":"Java","punished":false}
+{"time":1798208653613,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":1.9,"detail":"looked 0.49 blocks past the block","platform":"Java","punished":false}
+{"time":1798208704140,"uuid":"f601b5b3-b911-416d-b7eb-395267ea38e5","name":"2acceike","check":"Timer","vl":1.0,"detail":"runs 145 ms ahead of the server","platform":"Java","punished":false}
+{"time":1798208717371,"uuid":"9550ecdf-d7c2-4483-8fec-efc3adcfdef7","name":"Globetroper42","check":"Speed","vl":1.0,"detail":"0.041 blocks too far per tick","platform":"Java","punished":false}
+{"time":1798208719311,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":1.0,"detail":"1.075 blocks too high, 53 ticks in the air","platform":"Java","punished":false}
+{"time":1798208721743,"uuid":"f601b5b3-b911-416d-b7eb-395267ea38e5","name":"2acceike","check":"BadPackets","vl":1.0,"detail":"moved more than once in a tick","platform":"Java","punished":false}
+{"time":1798208726113,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":1.0,"detail":"looked 0.31 blocks past the block","platform":"Java","punished":false}
+{"time":1798208756296,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"Fly","vl":1.0,"detail":"0.771 blocks too high, 49 ticks in the air","platform":"Java","punished":false}
+{"time":1798209011152,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798209013002,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":1.0,"detail":"looked 0.84 blocks past the block","platform":"Java","punished":false}
+{"time":1798209030040,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798209223601,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":1.0,"detail":"looked 0.58 blocks past the block","platform":"Java","punished":false}
+{"time":1798209253880,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798209257397,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798209257493,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":1.0,"detail":"looked 0.41 blocks past the block","platform":"Java","punished":false}
+{"time":1798209280943,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":1.2,"detail":"looked 0.26 blocks past the block","platform":"Java","punished":false}
+{"time":1798209334732,"uuid":"4bba1863-5625-4db5-bbbd-d344d9982813","name":"BanPending","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798209517637,"uuid":"eb7baefe-50ec-4c08-977b-224cd1063945","name":"LukiTheWall","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798209530139,"uuid":"eb7baefe-50ec-4c08-977b-224cd1063945","name":"LukiTheWall","check":"AutoCrystal","vl":1.6,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798209562639,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":1.0,"detail":"looked 0.72 blocks past the block","platform":"Java","punished":false}
+{"time":1798209595640,"uuid":"eb7baefe-50ec-4c08-977b-224cd1063945","name":"LukiTheWall","check":"KillAura","vl":1.0,"detail":"follows moves of the enemy in the same tick, 21% of the way","platform":"Java","punished":false}
+{"time":1798209645720,"uuid":"3ed386b5-a35f-42fc-87cc-f015b5f320d1","name":"ySnqwy","check":"Scaffold","vl":1.0,"detail":"clicked inside of a block","platform":"Java","punished":false}
+{"time":1798209713940,"uuid":"eb7baefe-50ec-4c08-977b-224cd1063945","name":"LukiTheWall","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 1 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798209770090,"uuid":"eb7baefe-50ec-4c08-977b-224cd1063945","name":"LukiTheWall","check":"AutoCrystal","vl":1.0,"detail":"hit a crystal 0 ticks after it appeared","platform":"Java","punished":false}
+{"time":1798210239293,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AirPlace","vl":1.0,"detail":"clicked on air","platform":"Java","punished":false}
+{"time":1798210246492,"uuid":"30a15720-6a97-466d-b7ed-d9a64dbbc5b1","name":"Medium10","check":"AirPlace","vl":1.8,"detail":"clicked on air","platform":"Java","punished":false}

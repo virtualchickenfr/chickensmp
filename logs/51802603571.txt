@@ -1,0 +1,38 @@
+run 51802603571 – cheatguard history
+
+[14:52:06] server state: running, ram 4.3 GB, disk 64.8 GB
+[14:52:07] saved /plugins/CheatGuard/data/history.jsonl (119384 bytes) -> files/cg-history.jsonl
+[14:52:07] saved /plugins/CheatGuard/checks.yml (9392 bytes) -> files/cg-checks.yml
+[14:52:09] > lp group helper listmembers
+    lp group helper listmembers
+    [15:52:07 INFO]: [LP] Searching for users and groups who inherit from helper...
+    [15:52:07 INFO]: [LP] Found 6 entries from 5 users and 1 groups.
+    [15:52:07 INFO]: [LP] Showing user entries:    (page 1 of 1 - 5 entries)
+    [15:52:08 INFO]: > linus3103 
+    [15:52:08 INFO]: > 2acceike 
+    [15:52:08 INFO]: > qwer1234545 
+    [15:52:08 INFO]: > medium10 
+    [15:52:08 INFO]: > banpending 
+    [15:52:08 INFO]: [LP] Showing group entries:    (page 1 of 1 - 1 entries)
+    [15:52:08 INFO]: > mod 
+[14:52:11] > lp group media listmembers
+    lp group media listmembers
+    [15:52:09 INFO]: [LP] Searching for users and groups who inherit from media...
+    [15:52:09 INFO]: [LP] Found 6 entries from 5 users and 1 groups.
+    [15:52:09 INFO]: [LP] Showing user entries:    (page 1 of 1 - 5 entries)
+    [15:52:09 INFO]: > 2acceike 
+    [15:52:09 INFO]: > medium10 
+    [15:52:09 INFO]: > ysnqwy 
+    [15:52:09 INFO]: > _emk4_ (expires in 5 days 2 hours 27 minutes 40 seconds) 
+    [15:52:09 INFO]: > gurkibroky17 (expires in 5 days 2 hours 31 minutes 16 seconds) 
+    [15:52:09 INFO]: [LP] Showing group entries:    (page 1 of 1 - 1 entries)
+    [15:52:09 INFO]: > designer 
+[14:52:12] > lp group mod listmembers
+    lp group mod listmembers
+    [15:52:11 INFO]: [LP] Searching for users and groups who inherit from mod...
+    [15:52:11 INFO]: [LP] Found 3 entries from 1 users and 2 groups.
+    [15:52:11 INFO]: [LP] Showing user entries:    (page 1 of 1 - 1 entries)
+    [15:52:11 INFO]: > medium10 
+    [15:52:11 INFO]: [LP] Showing group entries:    (page 1 of 1 - 2 entries)
+    [15:52:11 INFO]: > socialmedia 
+    [15:52:11 INFO]: > sr.mod 
