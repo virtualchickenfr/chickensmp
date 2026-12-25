@@ -1,0 +1,35 @@
+run 51827223750 – test world: check
+
+[18:12:04] server state: running, ram 3.7 GB, disk 64.8 GB
+[18:12:06] > execute in minecraft:spawn2 run forceload add 0 14
+    execute in minecraft:spawn2 run forceload add 0 14
+    [19:12:05 INFO]: Marked chunk [0, 0] in minecraft:spawn2 to be force loaded
+[18:12:09] waited 3s
+[18:12:12] > execute in minecraft:spawn2 if block 0 64 24 smooth_quartz run list
+    execute in minecraft:spawn2 if block 0 64 24 smooth_quartz run list
+[18:12:13] > execute in minecraft:spawn2 if block 6 65 -8 polished_blackstone run list
+    execute in minecraft:spawn2 if block 6 65 -8 polished_blackstone run list
+    [19:12:12 INFO]: There are 5 of a max of 500 players online: 2acceike, .SixBeatle8346, KinqV1, Medium10, Gurkibroky17
+[18:12:15] > execute in minecraft:spawn2 run forceload remove 0 14
+    execute in minecraft:spawn2 run forceload remove 0 14
+    [19:12:13 INFO]: Unmarked chunk [0, 0] in minecraft:spawn2 for force loading
+[18:12:17] > mv list
+    mv list
+    [19:12:15 INFO]: ====[ Multiverse World List ]====
+    [19:12:15 INFO]: Spawn1 - NORMAL
+    [19:12:15 INFO]: Spawn2 - NORMAL
+    [19:12:15 INFO]: afk - NORMAL
+    [19:12:15 INFO]: event_lobby - NORMAL
+    [19:12:15 INFO]: world - NORMAL
+    [19:12:15 INFO]: world_nether - NETHER
+    [19:12:15 INFO]: world_the_end - THE_END
+[18:12:18] log /logs/latest.log (593 chars, grep Spawn2.*(ERROR|WARN)|ERROR.*pawn2)
+-----8<-----
+[19:08:55] [Server thread/ERROR]: [Multiverse-Core] Failed to create bukkit world: Spawn2
+[19:09:03] [Server thread/INFO]: Error: World Spawn2 is not a multiverse world.
+[19:09:05] [Server thread/INFO]: Error: World Spawn2 is not a multiverse world.
+[19:09:10] [Server thread/INFO]: Error: World Spawn2 is not a loaded multiverse world.
+[19:10:15] [Server thread/ERROR]: [Multiverse-Core] Failed to create bukkit world: Spawn2
+[19:10:23] [Server thread/INFO]: Error: World Spawn2 is not a multiverse world.
+[19:10:28] [Server thread/INFO]: Error: World Spawn2 is not a loaded multiverse world.
+-----8<-----

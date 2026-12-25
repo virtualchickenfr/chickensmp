@@ -1,85 +1,35 @@
-run 51827117729 – test world: permissions
+run 51827223750 – test world: check
 
-[18:11:11] server state: running, ram 3.7 GB, disk 64.8 GB
-[18:11:11] api POST /files/chmod
-
-[18:11:12] api POST /files/chmod
-
-[18:11:12] api POST /files/chmod
-
-[18:11:12] api POST /files/chmod
-
-[18:11:12] api POST /files/chmod
-
-[18:11:12] api POST /files/chmod
-
-[18:11:14] > mv import Spawn2 normal
-    mv import Spawn2 normal
-    [19:11:12 INFO]: Starting import of world 'Spawn2'...
-    [19:11:12 INFO]: Loading 0 persistent chunks for world 'minecraft:spawn2'...
-    [19:11:12 INFO]: Prepared spawn area in 1 ms
-    [19:11:12 INFO]: [WorldGuard] Default configuration file written: config_world.yml
-    [19:11:12 INFO]: [WorldGuard] Default configuration file written: blacklist.txt
-    [19:11:12 INFO]: [WorldGuard] (Spawn2) TNT ignition is PERMITTED.
-    [19:11:12 INFO]: [WorldGuard] (Spawn2) Lighters are PERMITTED.
-    [19:11:12 INFO]: [WorldGuard] (Spawn2) Lava fire is PERMITTED.
-    [19:11:12 INFO]: [WorldGuard] (Spawn2) Fire spread is UNRESTRICTED.
-    [19:11:12 INFO]: [WorldGuard] Loaded configuration for world 'Spawn2'
-    [19:11:12 INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world Spawn2
-    [19:11:12 INFO]: World 'Spawn2' imported!
-    [19:11:13 WARN]: Medium10 moved wrongly!
-[18:11:20] waited 6s
-[18:11:22] > mv modify Spawn2 set allow-flight true
-    mv modify Spawn2 set allow-flight true
-    [19:11:20 INFO]: Successfully set 'allow-flight' to 'true' in world Spawn2.
-[18:11:23] > rg flag __global__ -w Spawn2 build deny
-    rg flag __global__ -w Spawn2 build deny
-    [19:11:22 INFO]: WARNING: Setting this flag is not required for protection.
-    Setting this flag will completely override default protection, and apply to members, non-members, pistons, sand physics, and everything else that can modify blocks.
-    Only set this flag if you are sure you know what you are doing. See [this documentation page] for more info.
-    [19:11:22 INFO]: https://worldguard.enginehub.org/en/latest/regions/flags/#protection-related
-    [19:11:22 INFO]: Region flag build set on '__global__' to 'DENY'.
-    [19:11:22 INFO]: (Current flags: build: DENY)
-[18:11:25] > rg flag __global__ -w Spawn2 mob-spawning deny
-    rg flag __global__ -w Spawn2 mob-spawning deny
-    [19:11:23 INFO]: Region flag mob-spawning set on '__global__' to 'DENY'.
-    [19:11:23 INFO]: (Current flags: mob-spawning: DENY, build: DENY)
-[18:11:27] > mv info Spawn2
-    mv info Spawn2
-    [19:11:25 INFO]: ---- World Info: Spawn2 ----
-    [19:11:25 INFO]: World Key: minecraft:spawn2
-    [19:11:25 INFO]: World Name: Spawn2
-    [19:11:25 INFO]: World Alias: empty
-    [19:11:25 INFO]: World UID: 7dd10f72-e869-43b8-9575-08e5b6773d74
-    [19:11:25 INFO]: Game Mode: SURVIVAL
-    [19:11:25 INFO]: Difficulty: EASY
-    [19:11:25 INFO]: Spawn Location: X: 0 Y: 65 Z: 14 P: 0 Y: -180
-    [19:11:25 INFO]: Respawn World: empty
-    [19:11:25 INFO]: Bed Respawn: true
-    [19:11:25 INFO]: Anchor Respawn: true
-    [19:11:25 INFO]: Seed: -6368977799475055518
-    [19:11:25 INFO]: Environment: NORMAL
-    [19:11:25 INFO]: World Type: FLAT
-    [19:11:25 INFO]: Biome: empty
-    [19:11:25 INFO]: Generator: empty
-    [19:11:25 INFO]: Generator Settings: empty
-    [19:11:25 INFO]: Generate Structures: false
-    [19:11:25 INFO]: Auto Load: true
-    [19:11:25 INFO]: Keep Spawn In Memory: false
-    [19:11:25 INFO]: Entry Fee: FREE!
-    [19:11:25 INFO]: World Scale: 1.0
-    [19:11:25 INFO]: Weather Enabled: true
-    [19:11:25 INFO]: Allow Flight: true
-    [19:11:25 INFO]: Grant Advancements: true
-    [19:11:25 INFO]: Auto Heal: true
-    [19:11:25 INFO]: Hunger Depletes: true
-    [19:11:25 INFO]: PVP Enabled: true
-    [19:11:25 INFO]: Portal Form: ALL
-    [19:11:25 INFO]: Player Limit: -1
-    [19:11:25 INFO]: World Blacklist: empty
-[18:11:28] > tps
-    tps
-    [19:11:27 INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 20.0
-    [19:11:27 INFO]: Gurkibroky17 issued server command: /shop
-[18:11:28] api GET /files/list?directory=%2FSpawn2
-{"object":"list","data":[{"object":"file_object","attributes":{"name":"uid.dat","mode":"-rw-r--r--","mode_bits":"644","size":16,"is_file":true,"is_symlink":false,"mimetype":"application\/octet-stream","created_at":"2026-12-25T19:11:12+01:00","modified_at":"2026-12-25T19:11:12+01:00"}},{"object":"file_object","attributes":{"name":"session.lock","mode":"-rw-r--r--","mode_bits":"644","size":3,"is_file":true,"is_symlink":false,"mimetype":"text\/plain","created_at":"2026-12-25T19:11:12+01:00","modified_at":"2026-12-25T19:11:12+01:00"}},{"object":"file_object","attributes":{"name":"paper-world.yml","mode":"-rw-rw-rw-","mode_bits":"666","size":326,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-25T19:11:12+01:00","modified_at":"2026-12-25T19:11:12+01:00"}},{"object":"file_object","attributes":{"name":"level.dat","mode":"-rw-r--r--","mode_bits":"644","size":1562,"is_file":true,"is_symlink":false,"mimetype":"application\/gzip","created_at":"2026-12-25T19:10:01+01:00","modified_at":"2026-12-25T19:10:01+01:00"}},{"object":"file_object","attributes":{"name":"data","mode":"drwxrwxrwx","mode_bits":"777","size":4096,"is_file":false,"is_symlink":false,"mimetype":"inode\/directory","created_at":"2026-12-25T19:11:11+01:00","modified_at":"2026-12-25T19:10:04+01:00"}},{"object":"file_object","attributes":{"name":"poi","mode":"drwxr-xr-x","mode_bits":"755","size":4096,"is_file":false,"is_symlink":false,"mimetype":"inode\/directory","created_at":"2026-12-25T19:10:07+01:00","modified_at":"2026-12-25T19:10:07+01:00"}},{"object":"file_object","attributes":{"name":"region","mode":"drwxr-xr-x","mode_bits":"755","size":4096,"is_file":false,"is_symlink":false,"mimetype":"inode\/directory","created_at":"2026-12-25T19:10:14+01:00","modified_at":"2026-12-25T19:10:14+01:00"}}]}
+[18:12:04] server state: running, ram 3.7 GB, disk 64.8 GB
+[18:12:06] > execute in minecraft:spawn2 run forceload add 0 14
+    execute in minecraft:spawn2 run forceload add 0 14
+    [19:12:05 INFO]: Marked chunk [0, 0] in minecraft:spawn2 to be force loaded
+[18:12:09] waited 3s
+[18:12:12] > execute in minecraft:spawn2 if block 0 64 24 smooth_quartz run list
+    execute in minecraft:spawn2 if block 0 64 24 smooth_quartz run list
+[18:12:13] > execute in minecraft:spawn2 if block 6 65 -8 polished_blackstone run list
+    execute in minecraft:spawn2 if block 6 65 -8 polished_blackstone run list
+    [19:12:12 INFO]: There are 5 of a max of 500 players online: 2acceike, .SixBeatle8346, KinqV1, Medium10, Gurkibroky17
+[18:12:15] > execute in minecraft:spawn2 run forceload remove 0 14
+    execute in minecraft:spawn2 run forceload remove 0 14
+    [19:12:13 INFO]: Unmarked chunk [0, 0] in minecraft:spawn2 for force loading
+[18:12:17] > mv list
+    mv list
+    [19:12:15 INFO]: ====[ Multiverse World List ]====
+    [19:12:15 INFO]: Spawn1 - NORMAL
+    [19:12:15 INFO]: Spawn2 - NORMAL
+    [19:12:15 INFO]: afk - NORMAL
+    [19:12:15 INFO]: event_lobby - NORMAL
+    [19:12:15 INFO]: world - NORMAL
+    [19:12:15 INFO]: world_nether - NETHER
+    [19:12:15 INFO]: world_the_end - THE_END
+[18:12:18] log /logs/latest.log (593 chars, grep Spawn2.*(ERROR|WARN)|ERROR.*pawn2)
+-----8<-----
+[19:08:55] [Server thread/ERROR]: [Multiverse-Core] Failed to create bukkit world: Spawn2
+[19:09:03] [Server thread/INFO]: Error: World Spawn2 is not a multiverse world.
+[19:09:05] [Server thread/INFO]: Error: World Spawn2 is not a multiverse world.
+[19:09:10] [Server thread/INFO]: Error: World Spawn2 is not a loaded multiverse world.
+[19:10:15] [Server thread/ERROR]: [Multiverse-Core] Failed to create bukkit world: Spawn2
+[19:10:23] [Server thread/INFO]: Error: World Spawn2 is not a multiverse world.
+[19:10:28] [Server thread/INFO]: Error: World Spawn2 is not a loaded multiverse world.
+-----8<-----
