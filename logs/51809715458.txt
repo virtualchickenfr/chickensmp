@@ -1,0 +1,80 @@
+run 51809715458 – scoreboard logo
+
+[15:49:17] server state: running, ram 5.2 GB, disk 64.8 GB
+[15:49:19] > list
+    list
+    [16:49:17 INFO]: There are 9 of a max of 500 players online: Medium10, Gurkibroky17, CarbonCPVP, 2acceike, dreaaaaammmaaa, .SixBeatle8346, Flo29082011, Fuzed_d, _EMK4_
+[15:49:19] ls /plugins/ChickenSMPPackHost
+         9743234  2026-12-25T14:52  pack.zip.neu-2026-12-25c
+         1742014  2026-12-13T17:35  pack.zip.bak-seraph
+         1666911  2026-12-13T17:33  pack.zip.bak-logo2
+         1668368  2026-12-13T16:59  pack.zip.bak-logo
+         1760648  2026-12-13T22:39  pack.zip.bak-hero
+         1722848  2026-12-13T20:05  pack.zip.bak-ecken
+         1747322  2026-12-13T18:04  pack.zip.bak-aurafx
+         8557263  2026-12-24T15:35  pack.zip.bak-2026-12-25-airdrop
+         7840700  2026-12-23T13:49  pack.zip.bak-2026-12-24-geschenke
+         7906269  2026-12-24T12:57  pack.zip.bak-2026-12-24-boss
+         7836607  2026-12-23T13:22  pack.zip.bak-2026-12-23c
+         5547973  2026-12-23T09:57  pack.zip.bak-2026-12-23b
+         2275402  2026-12-22T23:12  pack.zip.bak-2026-12-23
+         2020040  2026-12-22T20:03  pack.zip.bak-2026-12-22-style
+         2240857  2026-12-22T22:39  pack.zip.bak-2026-12-22-neues-design
+         1961673  2026-12-20T17:54  pack.zip.bak-2026-12-22-ah
+         1760540  2026-12-18T22:27  pack.zip.bak-2026-12-20-merge
+         1730809  2026-12-13T17:25  pack.zip.bak-2026-12-13b
+         1756983  2026-12-13T18:12  pack.zip.bak-2026-12-13-3d
+         1703624  2026-12-13T16:04  pack.zip.bak-2026-12-13
+         9918601  2026-12-25T13:12  pack.zip
+         1734938  2026-12-13T17:24  pack-cosmetics.zip.wip
+             477  2026-12-13T16:06  config.yml
+[15:49:19] ls /plugins/SimpleScore
+           15658  2026-11-13T19:25  scoreboards.yml.bak-bedrock
+           15181  2026-12-20T18:14  scoreboards.yml.bak-2026-12-20
+           15175  2026-12-13T20:05  scoreboards.yml.bak-2026-12-13f
+           15181  2026-12-13T16:59  scoreboards.yml.bak-2026-12-13e
+           15814  2026-12-13T15:32  scoreboards.yml.bak-2026-12-13d
+           15158  2026-12-13T15:25  scoreboards.yml.bak-2026-12-13c
+           15163  2026-12-13T15:15  scoreboards.yml.bak-2026-12-13b
+           15446  2026-12-13T15:11  scoreboards.yml.bak-2026-12-13
+           15443  2026-12-12T22:11  scoreboards.yml.bak-2026-12-12b
+           15343  2026-12-12T17:07  scoreboards.yml.bak-2026-12-12-tags
+           15387  2026-12-12T20:28  scoreboards.yml.bak-2026-12-12
+           15333  2026-12-11T20:19  scoreboards.yml.bak-2026-12-11d
+           16159  2026-12-11T18:26  scoreboards.yml.bak-2026-12-11c
+           16123  2026-12-11T16:19  scoreboards.yml.bak-2026-12-11b
+           16130  2026-12-11T16:05  scoreboards.yml.bak-2026-12-11
+           16121  2026-11-26T13:35  scoreboards.yml.bak-2026-11-26
+           15680  2026-12-20T18:14  scoreboards.yml
+            2037  2026-11-13T19:25  config.yml.bak-bedrock
+            2048  2026-12-20T18:14  config.yml.bak-2026-12-20
+            2137  2026-12-20T18:14  config.yml
+            2640  2026-11-13T19:25  conditions.yml.bak-bedrock
+            2757  2026-11-13T19:25  conditions.yml
+[15:49:22] sha1 /plugins/ChickenSMPPackHost/pack.zip 93e7a0dbc0321960088e1b6c671ed7956cb9d36b 9918601
+[15:49:23] > packhost
+    packhost
+    [16:49:22 INFO]: Link: http://node2.penguhost.com:4309/pack.zip
+    [16:49:22 INFO]: Pack: 9686 KB, SHA1 93e7a0dbc0321960088e1b6c671ed7956cb9d36b
+    [16:49:22 INFO]: server.properties matches.
+[15:49:24] found /server.properties:55  require-resource-pack=true
+[15:49:24] found /server.properties:56  resource-pack=http\://node2.penguhost.com\:4309/pack.zip
+[15:49:24] found /server.properties:57  resource-pack-id=b30142e9-8256-4d3c-9e2e-f43bb156bf40
+[15:49:24] found /server.properties:58  resource-pack-prompt={"text"\:"Accept the ChickenSMP pack to play","color"\:"yellow"}
+[15:49:24] found /server.properties:59  resource-pack-sha1=93e7a0dbc0321960088e1b6c671ed7956cb9d36b
+[15:49:24] find done: 1 files read, 5 lines
+[15:49:25] saved /plugins/SimpleScore/scoreboards.yml (15680 bytes) -> files/sb-live.yml
+[15:49:26] log /logs/latest.log (3217 chars, grep PackHost|packhost|simplescore|SimpleScore|resource pack|/pack)
+-----8<-----
+ - AntiFlood (1.0.0), AttributeSwapFixer (1.0), Auction (1.0.22), AuraOwner (1.0.0), AxiomPaper (6.0.1+1.21.11), CheatGuard (1.2.2), ChickenQuests (1.0.0), ChickenSMPAC (2.1.2), ChickenSMPAC-plus (1.10.0), ChickenSMPAdmin (1.0.0), ChickenSMPAirdrop (1.0.0), ChickenSMPAntiLag (1.0.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPAutoFish (1.0.0), ChickenSMPBoards (1.25.2), ChickenSMPBorderFix (1.1.0), ChickenSMPBoss (1.0.4), ChickenSMPCPvP (1.0.1), ChickenSMPChat (1.0.0), ChickenSMPChickenRun (1.0.0), ChickenSMPCodes (1.0.0), ChickenSMPDaily (1.2.0), ChickenSMPDuels (1.0.0), ChickenSMPDungeons (1.10.0), ChickenSMPEnderchest (1.0.0), ChickenSMPEvents (1.16.0), ChickenSMPExtras (1.8.0), ChickenSMPFarms (1.1.0), ChickenSMPGifts (1.1.1), ChickenSMPGuiClean (1.2.0), ChickenSMPInput (1.0.0), ChickenSMPJoinAlert (1.0.0), ChickenSMPKeyAll (1.2.2), ChickenSMPKillEffects (5.0.0), ChickenSMPLagGuard (1.0.0), ChickenSMPLogo (1.0.1), ChickenSMPMiniGames (1.0.0), ChickenSMPMoneyBat (1.0.1), ChickenSMPNewYear (1.0.0), ChickenSMPNick (1.2.3), ChickenSMPNpcFX (1.4.0), ChickenSMPPackHost (1.3.0), ChickenSMPPayHistory (1.0.0), ChickenSMPReferral (1.0.0), ChickenSMPRestart (1.0.0), ChickenSMPShield (1.1.0), ChickenSMPSign (1.3.0), ChickenSMPSpawn (1.0.0), ChickenSMPStocks (4.0.0), ChickenSMPTotemPop (1.0.0), ChickenSMPTpAll (1.0.0), ChickenSMPWebAdmin (1.0.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.0.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.1), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LowestPrefix (1.1.0), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), RtpLock (1.0.1), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
+[15:19:32] [Server thread/INFO]: [ChickenSMPPackHost] Loading server plugin ChickenSMPPackHost v1.3.0
+[15:19:32] [Server thread/INFO]: [SimpleScore] Loading server plugin SimpleScore v4.2.0
+[15:19:40] [Server thread/INFO]: [ChickenSMPPackHost] Enabling ChickenSMPPackHost v1.3.0
+[15:19:40] [Server thread/INFO]: [ChickenSMPPackHost] Loaded pack.zip: 9686 KB, SHA1 93e7a0dbc0321960088e1b6c671ed7956cb9d36b
+[15:19:40] [Server thread/INFO]: [ChickenSMPPackHost] Serving the resource pack on http://node2.penguhost.com:4309/pack.zip
+[15:19:43] [Server thread/INFO]: [SimpleScore] Enabling SimpleScore v4.2.0
+[15:19:43] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: SimpleScore [4.2.0]
+[15:19:48] [Craft Scheduler Thread - 5 - SimpleScore/WARN]: [SimpleScore] New version (v4.4.1) available. Download at:
+[15:19:48] [Craft Scheduler Thread - 5 - SimpleScore/WARN]: [SimpleScore] https://modrinth.com/plugin/simplescore
+[16:49:22] [Server thread/INFO]: Link: http://node2.penguhost.com:4309/pack.zip
+-----8<-----
