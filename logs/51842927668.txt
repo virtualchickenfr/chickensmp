@@ -1,0 +1,67 @@
+run 51842927668 – Spawn2: free view on the boards
+
+[20:23:02] server state: running, ram 4.6 GB, disk 64.9 GB
+[20:23:04] > execute in minecraft:spawn2 run forceload add -40 -16 40 80
+    execute in minecraft:spawn2 run forceload add -40 -16 40 80
+    [21:23:02 INFO]: Marked 42 chunks in minecraft:spawn2 from [-3, -1] to [2, 5] to be force loaded
+[20:23:08] waited 4s
+[20:23:10] > execute in minecraft:spawn2 run fill -21 65 -3 -9 72 6 minecraft:air replace minecraft:spruce_leaves
+    execute in minecraft:spawn2 run fill -21 65 -3 -9 72 6 minecraft:air replace minecraft:spruce_leaves
+    [21:23:08 INFO]: No blocks were filled
+[20:23:12] > execute in minecraft:spawn2 run fill -21 65 -3 -9 72 6 minecraft:air replace minecraft:cherry_leaves
+    execute in minecraft:spawn2 run fill -21 65 -3 -9 72 6 minecraft:air replace minecraft:cherry_leaves
+    [21:23:10 INFO]: Successfully filled 18 block(s)
+[20:23:13] > execute in minecraft:spawn2 run fill 9 65 -3 21 72 6 minecraft:air replace minecraft:spruce_leaves
+    execute in minecraft:spawn2 run fill 9 65 -3 21 72 6 minecraft:air replace minecraft:spruce_leaves
+    [21:23:12 INFO]: Successfully filled 7 block(s)
+[20:23:15] > execute in minecraft:spawn2 run fill 9 65 -3 21 72 6 minecraft:air replace minecraft:cherry_leaves
+    execute in minecraft:spawn2 run fill 9 65 -3 21 72 6 minecraft:air replace minecraft:cherry_leaves
+    [21:23:13 INFO]: No blocks were filled
+[20:23:17] > execute in minecraft:spawn2 run fill -23 65 23 -7 72 32 minecraft:air replace minecraft:spruce_leaves
+    execute in minecraft:spawn2 run fill -23 65 23 -7 72 32 minecraft:air replace minecraft:spruce_leaves
+    [21:23:15 INFO]: Successfully filled 7 block(s)
+[20:23:18] > execute in minecraft:spawn2 run fill -23 65 23 -7 72 32 minecraft:air replace minecraft:cherry_leaves
+    execute in minecraft:spawn2 run fill -23 65 23 -7 72 32 minecraft:air replace minecraft:cherry_leaves
+    [21:23:17 INFO]: No blocks were filled
+    [21:23:18 INFO]: CarbonCPVP issued server command: /fish
+[20:23:20] > execute in minecraft:spawn2 run fill 7 65 23 23 72 32 minecraft:air replace minecraft:spruce_leaves
+    execute in minecraft:spawn2 run fill 7 65 23 23 72 32 minecraft:air replace minecraft:spruce_leaves
+    [21:23:18 INFO]: No blocks were filled
+    [21:23:20 INFO]: CarbonCPVP issued server command: /fish
+[20:23:22] > execute in minecraft:spawn2 run fill 7 65 23 23 72 32 minecraft:air replace minecraft:cherry_leaves
+    execute in minecraft:spawn2 run fill 7 65 23 23 72 32 minecraft:air replace minecraft:cherry_leaves
+    [21:23:20 INFO]: Successfully filled 42 block(s)
+    [21:23:21 INFO]: Fuzed_d issued server command: /fish
+[20:23:23] > execute in minecraft:spawn2 run fill -16 65 63 -6 72 72 minecraft:air replace minecraft:spruce_leaves
+    execute in minecraft:spawn2 run fill -16 65 63 -6 72 72 minecraft:air replace minecraft:spruce_leaves
+    [21:23:22 INFO]: No blocks were filled
+[20:23:25] > execute in minecraft:spawn2 run fill -16 65 63 -6 72 72 minecraft:air replace minecraft:cherry_leaves
+    execute in minecraft:spawn2 run fill -16 65 63 -6 72 72 minecraft:air replace minecraft:cherry_leaves
+    [21:23:24 INFO]: No blocks were filled
+    [21:23:24 INFO]: CarbonCPVP issued server command: /rtp
+[20:23:27] > execute in minecraft:spawn2 run fill 6 65 63 16 72 72 minecraft:air replace minecraft:spruce_leaves
+    execute in minecraft:spawn2 run fill 6 65 63 16 72 72 minecraft:air replace minecraft:spruce_leaves
+    [21:23:25 INFO]: No blocks were filled
+    [21:23:26 INFO]: CarbonCPVP issued server command: /rtp
+    [21:23:26 INFO]: Fuzed_d issued server command: /rtp
+    [21:23:27 INFO]: CarbonCPVP issued server command: /rtp
+[20:23:28] > execute in minecraft:spawn2 run fill 6 65 63 16 72 72 minecraft:air replace minecraft:cherry_leaves
+    execute in minecraft:spawn2 run fill 6 65 63 16 72 72 minecraft:air replace minecraft:cherry_leaves
+    [21:23:27 INFO]: No blocks were filled
+[20:23:30] > execute in minecraft:spawn2 run fill -23 65 47 -13 72 56 minecraft:air replace minecraft:spruce_leaves
+    execute in minecraft:spawn2 run fill -23 65 47 -13 72 56 minecraft:air replace minecraft:spruce_leaves
+    [21:23:29 INFO]: No blocks were filled
+[20:23:32] > execute in minecraft:spawn2 run fill -23 65 47 -13 72 56 minecraft:air replace minecraft:cherry_leaves
+    execute in minecraft:spawn2 run fill -23 65 47 -13 72 56 minecraft:air replace minecraft:cherry_leaves
+    [21:23:31 INFO]: MINIGAMES » HOT ZONE starts at /spawn in 30s! Stand inside the moving circle!
+    [21:23:31 INFO]: No blocks were filled
+    [21:23:32 INFO]: CarbonCPVP issued server command: /duel
+[20:23:34] > execute in minecraft:spawn2 run forceload remove all
+    execute in minecraft:spawn2 run forceload remove all
+    [21:23:32 INFO]: Unmarked all force loaded chunks in minecraft:spawn2
+[20:23:35] > mv who Spawn2
+    mv who Spawn2
+    [21:23:34 INFO]: ====[ Multiverse World Players List ]====
+    [21:23:34 INFO]: Spawn2: CarbonCPVP, Fuzed_d
+[20:23:37] waited 2s
+    [21:23:35 INFO]: Fuzed_d issued server command: /duel
