@@ -1,191 +1,285 @@
-run 51815585524 – crash check
+run 51815647909 – end of the log
 
-[16:36:33] server state: running, ram 3.4 GB, disk 64.8 GB
-[16:36:34] log /logs/latest.log (2190 chars, grep restore|Restore|previous|crash|session.lock|incomplete|not saved|Events\]|stash|return)
+[16:37:05] server state: running, ram 3.5 GB, disk 64.8 GB
+[16:37:05] log /logs/2026-12-25-6.log.gz (17658 chars, grep ^\[17:)
 -----8<-----
-[17:22:21] [Server thread/INFO]: [packetevents] Loading server plugin packetevents v2.15.1
-[17:22:22] [Server thread/INFO]: [packetevents] Loading packetevents...
-[17:22:22] [Server thread/INFO]: [packetevents] Loading block mappings for V_26_4/24...
-[17:22:23] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_26_4/24 in 233.451342ms
-[17:22:23] [Server thread/INFO]: [packetevents] Loaded packetevents v2.15.1
-[17:22:23] [Server thread/INFO]: [packetevents] Loading packetevents...
-[17:22:24] [Server thread/INFO]: [packetevents] Loading block mappings for V_26_4/24...
-[17:22:24] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_26_4/24 in 278.226989ms
-[17:22:24] [Server thread/INFO]: [packetevents] Loaded packetevents v2.15.2+fd38b82-SNAPSHOT for GrimAC
-[17:22:24] [pool-24-thread-1/INFO]: [packetevents] Loading block mappings for V_1_21_9/20...
-[17:22:24] [Server thread/INFO]: [ChickenSMPEvents] Loading server plugin ChickenSMPEvents v1.16.0
-[17:22:24] [pool-24-thread-1/INFO]: [packetevents] Finished loading block mappings for V_1_21_9/20 in 140.086528ms
-[17:22:29] [Server thread/INFO]: [packetevents] Enabling packetevents v2.15.1
-[17:22:29] [packetevents-update-check-thread/INFO]: [packetevents] Checking for updates, please wait...
-[17:22:29] [packetevents-update-check-thread/INFO]: [packetevents] Failed to check for updates
-Caused by: java.io.IOException: Server returned HTTP response code: 403 for URL: https://api.github.com/repos/retrooper/packetevents/releases/latest
-[17:22:31] [Server thread/INFO]: [packetevents] Loading block mappings for V_1_21_9/20...
-[17:22:31] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_1_21_9/20 in 201.509013ms
-[17:22:32] [Server thread/INFO]: [ChickenSMPEvents] Enabling ChickenSMPEvents v1.16.0
-[17:22:32] [Server thread/INFO]: [ChickenSMPEvents] ChickenSMPEvents ready (3 pending restore(s)).
-[17:22:42] [Server thread/INFO]: [ChickenSMPEvents] Preparing a spare world for the next PvP event: chickensmp_event_smy378has
-[17:22:55] [Server thread/INFO]: [ChickenSMPEvents] Spare world chickensmp_event_smy378has ready (400 chunks in 11 s, arena at 0 0).
+[17:00:01] [Server thread/INFO]: ADMIN » Added $1M to dreaaaaammmaaa. New balance: $7.39M.
+[17:00:01] [Folia Async Scheduler Thread #170/INFO]: KEYS » add 1 core key(s) for dreaaaaammmaaa. Balance: 4.
+[17:00:04] [Server thread/INFO]: Medium10 issued server command: /rtp
+[17:00:04] [Server thread/INFO]: Globetroper42 issued server command: /ec
+[17:00:05] [Server thread/INFO]: Medium10 issued server command: /rtp world
+[17:00:07] [Server thread/INFO]: 
+[17:00:07] [Server thread/INFO]: KEYALL » Type W in chat to claim 1x Plus Key! (60s)
+[17:00:07] [Server thread/INFO]: 
+[17:00:07] [Server thread/INFO]: [ChickenSMPExtras] Key claim open: 1x plus for 60s
+[17:00:07] [Server thread/INFO]: [ChickenSMPKeyAll] Ran as console: /claimkeys start plus 1 60 Plus Key
+[17:00:07] [Server thread/INFO]: KEYALL » Everyone received 1x Plus Key. (11 players)
+[17:00:08] [Async Chat Thread - #54/INFO]: 
+[17:00:08] [Folia Async Scheduler Thread #163/INFO]: KEYS » add 1 plus key(s) for CarbonCPVP. Balance: 37.
+[17:00:08] [Async Chat Thread - #54/INFO]: MEDIA ▶ _EMK4_: W
+[17:00:08] [Folia Async Scheduler Thread #163/INFO]: KEYS » add 1 plus key(s) for _EMK4_. Balance: 14.
+[17:00:09] [Async Chat Thread - #54/INFO]: TOKEN ✹ Globetroper42: W
+[17:00:09] [Folia Async Scheduler Thread #170/INFO]: KEYS » add 1 plus key(s) for Globetroper42. Balance: 14.
+[17:00:09] [Async Chat Thread - #54/INFO]: MEDIA ▶ ySnqwy: W
+[17:00:09] [Folia Async Scheduler Thread #170/INFO]: KEYS » add 1 plus key(s) for ySnqwy. Balance: 11.
+[17:00:10] [Async Chat Thread - #54/INFO]: MEDIA ▶ Gurkibroky17: W
+[17:00:10] [Folia Async Scheduler Thread #171/INFO]: KEYS » add 1 plus key(s) for Gurkibroky17. Balance: 14.
+[17:00:10] [Async Chat Thread - #54/INFO]: Klopps_der_Mops: w
+[17:00:10] [Folia Async Scheduler Thread #171/INFO]: KEYS » add 1 plus key(s) for Klopps_der_Mops. Balance: 9.
+[17:00:11] [Async Chat Thread - #54/INFO]: 
+[17:00:11] [Folia Async Scheduler Thread #171/INFO]: KEYS » add 1 plus key(s) for Fuzed_d. Balance: 33.
+[17:00:13] [Server thread/INFO]: _EMK4_ issued server command: /support Fuzed_d
+[17:00:14] [Server thread/INFO]: Medium10 issued server command: /home 2
+[17:00:20] [Server thread/INFO]: ADMIN » Added $1M to dreaaaaammmaaa. New balance: $8.39M.
+[17:00:20] [Folia Async Scheduler Thread #167/INFO]: KEYS » add 1 core key(s) for dreaaaaammmaaa. Balance: 5.
+[17:00:33] [Server thread/INFO]: Klopps_der_Mops issued server command: /gifts
+[17:00:35] [Server thread/INFO]: _EMK4_ issued server command: /support Fuzed_d
+[17:00:37] [Server thread/INFO]: _EMK4_ issued server command: /support Fuzed_d
+[17:00:37] [Server thread/INFO]: _EMK4_ issued server command: /support Fuzed_d
+[17:00:38] [Server thread/INFO]: _EMK4_ issued server command: /support Fuzed_dt
+[17:00:38] [Server thread/INFO]: dreaaaaammmaaa issued server command: /gifts
+[17:00:40] [localSession-7-3/INFO]: [Geyser-Spigot] SixBeatle8346 has disconnected from the Java server because of §rEnd of stream
+[17:00:40] [Geyser Spigot connection thread-6-4/INFO]: [floodgate] Floodgate player logged in as .SixBeatle8346 disconnected
+[17:00:40] [Server thread/INFO]: Stopping server
+[17:00:40] [Server thread/INFO]: [ChickenSMPKillEffects] Disabling ChickenSMPKillEffects v5.0.0
+[17:00:40] [Server thread/INFO]: [Chunky] Disabling Chunky v1.4.40
+[17:00:40] [Server thread/INFO]: [ChickenSMPSign] Disabling ChickenSMPSign v1.3.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPLogo] Disabling ChickenSMPLogo v1.0.1
+[17:00:40] [Server thread/INFO]: [ChickenSMPFarms] Disabling ChickenSMPFarms v1.1.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPApp] Disabling ChickenSMPApp v1.3.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPMoneyBat] Disabling ChickenSMPMoneyBat v1.0.1
+[17:00:40] [Server thread/INFO]: [ChickenSMPBoss] Disabling ChickenSMPBoss v1.0.4
+[17:00:40] [Server thread/INFO]: [SimpleScore] Disabling SimpleScore v4.2.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPDungeons] Disabling ChickenSMPDungeons v1.10.0
+[17:00:40] [Server thread/INFO]: [AxiomPaper] Disabling AxiomPaper v6.0.1+1.21.11
+[17:00:40] [Server thread/INFO]: [ChickenSMPCPvP] Disabling ChickenSMPCPvP v1.0.1
+[17:00:40] [Server thread/INFO]: [ChickenSMPExtras] Disabling ChickenSMPExtras v1.8.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPJoinAlert] Disabling ChickenSMPJoinAlert v1.0.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPWebAdmin] Disabling ChickenSMPWebAdmin v1.0.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPMiniGames] Disabling ChickenSMPMiniGames v1.0.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPCodes] Disabling ChickenSMPCodes v1.0.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPTotemPop] Disabling ChickenSMPTotemPop v1.0.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPSpawn] Disabling ChickenSMPSpawn v1.0.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPGuiClean] Disabling ChickenSMPGuiClean v1.2.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPTpAll] Disabling ChickenSMPTpAll v1.0.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPAuth] Disabling ChickenSMPAuth v1.1.1
+[17:00:40] [Server thread/INFO]: [ChickenQuests] Disabling ChickenQuests v1.0.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPBoards] Disabling ChickenSMPBoards v1.25.2
+[17:00:40] [Server thread/INFO]: [ChickenSMPNick] Disabling ChickenSMPNick v1.2.3
+[17:00:40] [Server thread/INFO]: [AntiFlood] Disabling AntiFlood v1.0.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPNewYear] Disabling ChickenSMPNewYear v1.0.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPAutoFish] Disabling ChickenSMPAutoFish v1.0.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPLagGuard] Disabling ChickenSMPLagGuard v1.0.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPChat] Disabling ChickenSMPChat v1.0.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPGifts] Disabling ChickenSMPGifts v1.1.1
+[17:00:40] [Server thread/INFO]: [ChickenSMPDaily] Disabling ChickenSMPDaily v1.2.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPAdmin] Disabling ChickenSMPAdmin v1.0.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPNpcFX] Disabling ChickenSMPNpcFX v1.4.0
+[17:00:40] [Server thread/INFO]: [CoinFlip] Disabling CoinFlip v2.1.0-chickensmp
+[17:00:40] [Server thread/INFO]: [AttributeSwapFixer] Disabling AttributeSwapFixer v1.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPAntiXray] Disabling ChickenSMPAntiXray v1.0.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPInput] Disabling ChickenSMPInput v1.0.0
+[17:00:40] [Server thread/INFO]: [LowestPrefix] Disabling LowestPrefix v1.1.0
+[17:00:40] [Server thread/INFO]: [CheatGuard] Disabling CheatGuard v1.2.2
+[17:00:40] [Server thread/INFO]: [AdvancedServerList] Disabling AdvancedServerList v5.9.0
+[17:00:40] [Server thread/INFO]: [AdvancedServerList] [-] Saving playercache.json file...
+[17:00:40] [Server thread/INFO]: [AdvancedServerList] [✓] Successfully saved playercache.json file.
+[17:00:40] [Server thread/INFO]: [AdvancedServerList] [-] Disabling Update Checker...
+[17:00:40] [Server thread/INFO]: [AdvancedServerList] [✓] AdvancedServerList disabled!
+[17:00:40] [Server thread/INFO]: [ChickenSMPAirdrop] Disabling ChickenSMPAirdrop v1.0.0
+[17:00:40] [Server thread/INFO]: [ChickenSMPStocks] Disabling ChickenSMPStocks v4.0.0
+[17:00:40] [Server thread/INFO]: [AuraOwner] Disabling AuraOwner v1.0.0
+[17:00:40] [Server thread/INFO]: [RtpLock] Disabling RtpLock v1.0.1
+[17:00:40] [Server thread/INFO]: [Multiverse-Portals] Disabling Multiverse-Portals v5.3.0
+[17:00:40] [Server thread/INFO]: [Multiverse-Portals] - Disabled
+[17:00:40] [Server thread/INFO]: [ChickenSMPReferral] Disabling ChickenSMPReferral v1.0.0
+[17:00:40] [Server thread/INFO]: [CookieClicker] Disabling CookieClicker v1.2.1
+[17:00:41] [Server thread/INFO]: [ChickenSMPPayHistory] Disabling ChickenSMPPayHistory v1.0.0
+[17:00:41] [Server thread/INFO]: [ChickenSMPShield] Disabling ChickenSMPShield v1.1.0
+[17:00:41] [Server thread/INFO]: [ChickenSMPBorderFix] Disabling ChickenSMPBorderFix v1.1.0
+[17:00:41] [Server thread/INFO]: [FakeMaxPlayers] Disabling FakeMaxPlayers v1.0
+[17:00:41] [Server thread/INFO]: [ChickenSMPDuels] Disabling ChickenSMPDuels v1.0.0
+[17:00:41] [Server thread/INFO]: [Multiverse-Inventories] Disabling Multiverse-Inventories v5.3.6
+[17:00:41] [Server thread/INFO]: [Multiverse-Inventories] - Disabled
+[17:00:41] [Server thread/INFO]: [ChickenSMPEvents] Disabling ChickenSMPEvents v1.16.0
+[17:00:41] [FancyHolograms-Holograms/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Unloading holograms for world chickensmp_event_smy32ugcv
+[17:00:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'chickensmp_event_smy32ugcv'
+[17:00:41] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'chickensmp_event_smy32ugcv'
+[17:00:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'chickensmp_event_smy32ugcv'
+[17:00:41] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'chickensmp_event_smy32ugcv'
+[17:00:41] [Server thread/INFO]: EVENT » PILLARS OF FORTUNE was cancelled. The server is restarting.
+[17:00:41] [Server thread/INFO]: [ChickenSMPEvents] Event pillars cancelled: The server is restarting.
+[17:00:41] [Server thread/INFO]: [ChickenSMPEvents] Restored Fuzed_d (0 stacks, sent back).
+[17:00:41] [Server thread/INFO]: [ChickenSMPEvents] Restored Gurkibroky17 (29 stacks, sent back).
+[17:00:41] [FancyHolograms-Holograms/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Unloading holograms for world chickensmp_event_my36b905
+[17:00:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'chickensmp_event_my36b905'
+[17:00:41] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'chickensmp_event_my36b905'
+[17:00:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'chickensmp_event_my36b905'
+[17:00:41] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'chickensmp_event_my36b905'
+[17:00:41] [Server thread/ERROR]: Error occurred while disabling ChickenSMPEvents v1.16.0
+[17:00:41] [Server thread/INFO]: [voicechat] Disabling voicechat v2.6.18
+[17:00:41] [Server thread/INFO]: [ChickenSMPEnderchest] Disabling ChickenSMPEnderchest v1.0.0
+[17:00:41] [Server thread/INFO]: [ChickenSMPPackHost] Disabling ChickenSMPPackHost v1.3.0
+[17:00:41] [Server thread/INFO]: [ChickenSMPChickenRun] Disabling ChickenSMPChickenRun v1.0.0
+[17:00:41] [Server thread/INFO]: [FancyHolograms] Disabling FancyHolograms v2.12.0
+[17:00:41] [Server thread/INFO]: [FancyHolograms] (Server thread) INFO: Successfully disabled FancyHolograms version 2.12.0
+[17:00:41] [Server thread/INFO]: [TAB] Disabling TAB v6.0.3
+[17:00:41] [Server thread/INFO]: [TAB] Disabled in 6ms
+[17:00:42] [Server thread/INFO]: [ChickenSMPRestart] Disabling ChickenSMPRestart v1.0.0
+[17:00:42] [Server thread/INFO]: [Tidal] Disabling Tidal v1.0.1
+[17:00:42] [Server thread/INFO]: [ChickenSMPAntiLag] Disabling ChickenSMPAntiLag v1.0.0
+[17:00:42] [Server thread/INFO]: [ChickenSMPWinter] Disabling ChickenSMPWinter v1.0.0
+[17:00:42] [Server thread/INFO]: [ChickenSMPKeyAll] Disabling ChickenSMPKeyAll v1.2.2
+[17:00:42] [Server thread/INFO]: [ChickenSMPAC-plus] Disabling ChickenSMPAC-plus v1.10.0
+[17:00:42] [Server thread/INFO]: [Order] Disabling Order v1.0.24
+[17:00:42] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Order-sqlite - Shutdown initiated...
+[17:00:42] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Order-sqlite - Shutdown completed.
+[17:00:42] [Server thread/INFO]: [Order] Order disabled.
+[17:00:42] [Server thread/INFO]: [Auction] Disabling Auction v1.0.22
+[17:00:42] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Auction-sqlite - Shutdown initiated...
+[17:00:42] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Auction-sqlite - Shutdown completed.
+[17:00:42] [Server thread/INFO]: [Auction] Auction disabled.
+[17:00:42] [Server thread/INFO]: [RayGuard] Disabling RayGuard v1.4.6
+[17:00:42] [Server thread/INFO]: [RayGuard] RayGuard disabled.
+[17:00:42] [Server thread/INFO]: [Maintenance] Disabling Maintenance v5.1.0
+[17:00:42] [Server thread/INFO]: [Multiverse-Core] Disabling Multiverse-Core v5.8.1
+[17:00:42] [Server thread/INFO]: [Multiverse-Core] - Disabled
+[17:00:42] [Server thread/INFO]: [EconomyCore] Disabling EconomyCore v1.0.9
+[17:00:43] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] EconomyCore-sqlite - Shutdown initiated...
+[17:00:43] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] EconomyCore-sqlite - Shutdown completed.
+[17:00:43] [Server thread/INFO]: [EconomyCore] EconomyCore disabled.
+[17:00:43] [Server thread/INFO]: [Crates] Disabling Crates v1.0.1
+[17:00:43] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Crates-sqlite - Shutdown initiated...
+[17:00:43] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Crates-sqlite - Shutdown completed.
+[17:00:43] [Server thread/INFO]: [FancyNpcs] Disabling FancyNpcs v2.12.1
+[17:00:43] [Server thread/INFO]: [FancyNpcs] (Server thread) INFO: FancyNpcs has been disabled.
+[17:00:43] [Server thread/INFO]: [ChickenSMPAC] Disabling ChickenSMPAC v2.1.2
+[17:00:43] [Server thread/INFO]: [GrimAC] Disabling GrimAC v2.3.75-509db82
+[17:00:43] [Server thread/INFO]: [GrimAC] Terminating PacketEvents...
+[17:00:43] [Server thread/INFO]: [grim-datastore] [grim-datastore] closed 10 still-open session(s) for this server startup
+[17:00:43] [Server thread/INFO]: [ChickenSMPWorldLoader] Disabling ChickenSMPWorldLoader v1.0.0
+[17:00:43] [Server thread/INFO]: [packetevents] Disabling packetevents v2.15.1
+[17:00:43] [Server thread/INFO]: [WorldGuard] Disabling WorldGuard v7.0.17+2370-e42d8bc
+[17:00:43] [Server thread/INFO]: [WorldGuard] Shutting down executor and cancelling any pending tasks...
+[17:00:43] [Server thread/INFO]: [mongodb-driver] Disabling mongodb-driver v5.8.0+2026-05-29
+[17:00:43] [Server thread/INFO]: [PlaceholderAPI] Disabling PlaceholderAPI v2.12.3
+[17:00:43] [Server thread/INFO]: [ViaRewind] Disabling ViaRewind v4.2.0
+[17:00:43] [Server thread/INFO]: [Geyser-Spigot] Disabling Geyser-Spigot v2.12.2-SNAPSHOT
+[17:00:43] [Server thread/INFO]: [Geyser-Spigot] Shutting down Geyser.
+[17:00:43] [WebSocketConnectReadThread-1473/INFO]: [Geyser-Spigot] The skin uploader has been closed
+[17:00:43] [Server thread/INFO]: [Geyser-Spigot] Disabled extension MCXboxBroadcast
+[17:00:43] [Server thread/INFO]: [Geyser-Spigot] Geyser shutdown successfully.
+[17:00:43] [Server thread/INFO]: [WorldEdit] Disabling WorldEdit v7.4.3+7515-78babeb
+[17:00:43] [Server thread/INFO]: Unregistering com.sk89q.worldedit.bukkit.BukkitServerInterface from WorldEdit
+[17:00:43] [Server thread/INFO]: [ViaBackwards] Disabling ViaBackwards v5.13.0
+[17:00:43] [Server thread/INFO]: [floodgate] Disabling floodgate v2.2.5-SNAPSHOT (b141-81b65cc)
+[17:00:43] [Server thread/INFO]: [Vault] Disabling Vault v1.7.3-b131
+[17:00:43] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.5.53
+[17:00:43] [Server thread/INFO]: [LuckPerms] Starting shutdown process...
+[17:00:43] [Server thread/INFO]: [LuckPerms] Closing storage...
+[17:00:43] [Server thread/INFO]: [LuckPerms] Goodbye!
+[17:00:43] [Server thread/INFO]: [ViaVersion] Disabling ViaVersion v5.13.0
+[17:00:43] [Server thread/INFO]: [ViaVersion] ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
+[17:00:43] [Server thread/INFO]: Saving players
+[17:00:44] [Server thread/INFO]: Medium10 lost connection: Server closed
+[17:00:44] [Server thread/INFO]: Medium10 left the game
+[17:00:44] [Server thread/INFO]: CarbonCPVP lost connection: Server closed
+[17:00:44] [Server thread/INFO]: CarbonCPVP left the game
+[17:00:44] [Server thread/INFO]: dreaaaaammmaaa lost connection: Server closed
+[17:00:44] [Server thread/INFO]: dreaaaaammmaaa left the game
+[17:00:44] [Server thread/INFO]: .SixBeatle8346 lost connection: Server closed
+[17:00:44] [Server thread/INFO]: .SixBeatle8346 left the game
+[17:00:44] [Server thread/INFO]: Fuzed_d lost connection: Server closed
+[17:00:44] [Server thread/INFO]: Fuzed_d left the game
+[17:00:44] [Server thread/INFO]: Gurkibroky17 lost connection: Server closed
+[17:00:44] [Server thread/INFO]: Gurkibroky17 left the game
+[17:00:44] [Server thread/INFO]: Klopps_der_Mops lost connection: Server closed
+[17:00:44] [Server thread/INFO]: Klopps_der_Mops left the game
+[17:00:44] [Server thread/INFO]: ySnqwy lost connection: Server closed
+[17:00:44] [Server thread/INFO]: ySnqwy left the game
+[17:00:44] [Server thread/INFO]: Globetroper42 lost connection: Server closed
+[17:00:44] [Server thread/INFO]: Globetroper42 left the game
+[17:00:44] [Server thread/INFO]: _EMK4_ lost connection: Server closed
+[17:00:44] [Server thread/INFO]: _EMK4_ left the game
+[17:00:44] [Server thread/INFO]: 2acceike lost connection: Server closed
+[17:00:44] [Server thread/INFO]: 2acceike left the game
+[17:00:45] [Server thread/INFO]: Saving worlds
+[17:00:45] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:00:45] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[17:00:45] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[17:00:45] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[17:00:48] [Server thread/INFO]: [ChunkHolderManager] Saved 1594 block chunks, 1760 entity chunks, 1 poi chunks in world 'world' in 3.60s
+[17:00:48] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+[17:00:48] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
 -----8<-----
-[16:36:34] ls /crash-reports
-          243981  2026-12-20T14:18  crash-2026-12-20_14.18.47-server.txt
-[16:36:35] ls /logs
-           93006  2026-12-25T17:36  latest.log
-           17469  2026-12-25T17:22  2026-12-25-7.log.gz
-           43020  2026-12-25T17:16  2026-12-25-6.log.gz
-           33745  2026-12-25T15:19  2026-12-25-5.log.gz
-           27763  2026-12-25T14:12  2026-12-25-4.log.gz
-           97837  2026-12-25T12:10  2026-12-25-3.log.gz
-           26574  2026-12-25T01:00  2026-12-25-2.log.gz
-            4325  2026-12-25T00:10  2026-12-25-1.log.gz
-           27621  2026-12-25T00:00  2026-12-24-8.log.gz
-           16821  2026-12-24T22:00  2026-12-24-7.log.gz
-          165099  2026-12-24T21:59  2026-12-24-6.log.gz
-           43583  2026-12-24T15:47  2026-12-24-5.log.gz
-          100039  2026-12-24T14:25  2026-12-24-4.log.gz
-           81571  2026-12-24T13:02  2026-12-24-3.log.gz
-          228717  2026-12-24T12:10  2026-12-24-2.log.gz
-            9074  2026-12-24T00:10  2026-12-24-1.log.gz
-          295989  2026-12-24T00:00  2026-12-23-9.log.gz
-           22733  2026-12-23T15:18  2026-12-23-8.log.gz
-           17857  2026-12-23T14:35  2026-12-23-7.log.gz
-           15450  2026-12-23T13:50  2026-12-23-6.log.gz
-           17721  2026-12-23T13:23  2026-12-23-5.log.gz
-           15505  2026-12-23T12:10  2026-12-23-4.log.gz
-           14515  2026-12-23T10:10  2026-12-23-3.log.gz
-           14281  2026-12-23T09:58  2026-12-23-2.log.gz
-            5618  2026-12-23T09:32  2026-12-23-1.log.gz
-           13897  2026-12-22T20:20  2026-12-22-9.log.gz
-           16213  2026-12-22T20:04  2026-12-22-8.log.gz
-           15931  2026-12-22T18:51  2026-12-22-7.log.gz
-           15488  2026-12-22T18:24  2026-12-22-6.log.gz
-           13681  2026-12-22T17:53  2026-12-22-5.log.gz
-           16546  2026-12-22T14:30  2026-12-22-4.log.gz
-           17169  2026-12-22T14:11  2026-12-22-3.log.gz
-           14713  2026-12-22T12:10  2026-12-22-2.log.gz
-           20096  2026-12-23T00:00  2026-12-22-16.log.gz
-           21671  2026-12-22T23:12  2026-12-22-15.log.gz
-           14074  2026-12-22T22:41  2026-12-22-14.log.gz
-           17905  2026-12-22T22:33  2026-12-22-13.log.gz
-           61161  2026-12-22T21:20  2026-12-22-12.log.gz
-           59821  2026-12-22T20:55  2026-12-22-11.log.gz
-          115132  2026-12-22T20:49  2026-12-22-10.log.gz
-            2761  2026-12-22T00:10  2026-12-22-1.log.gz
-           48737  2026-12-22T00:00  2026-12-21-5.log.gz
-          126797  2026-12-21T19:29  2026-12-21-4.log.gz
-           57270  2026-12-21T15:40  2026-12-21-3.log.gz
-           23681  2026-12-21T12:10  2026-12-21-2.log.gz
-            3979  2026-12-21T00:10  2026-12-21-1.log.gz
-           33556  2026-12-20T15:01  2026-12-20-9.log.gz
-           44813  2026-12-20T14:24  2026-12-20-8.log.gz
-           27943  2026-12-20T13:33  2026-12-20-7.log.gz
-           43928  2026-12-20T13:12  2026-12-20-6.log.gz
-           31791  2026-12-20T12:37  2026-12-20-5.log.gz
-           42081  2026-12-20T12:10  2026-12-20-4.log.gz
-           46685  2026-12-20T10:59  2026-12-20-3.log.gz
-           19171  2026-12-20T01:55  2026-12-20-2.log.gz
-           42885  2026-12-21T00:00  2026-12-20-13.log.gz
-           84342  2026-12-20T20:56  2026-12-20-12.log.gz
-           53261  2026-12-20T19:45  2026-12-20-11.log.gz
-           97026  2026-12-20T18:40  2026-12-20-10.log.gz
-            3123  2026-12-20T00:10  2026-12-20-1.log.gz
-           17389  2026-12-19T19:05  2026-12-19-9.log.gz
-           29847  2026-12-19T18:59  2026-12-19-8.log.gz
-           16279  2026-12-19T17:51  2026-12-19-7.log.gz
-           17028  2026-12-19T17:42  2026-12-19-6.log.gz
-           20714  2026-12-19T17:30  2026-12-19-5.log.gz
-           15166  2026-12-19T12:10  2026-12-19-4.log.gz
-           13519  2026-12-19T09:53  2026-12-19-3.log.gz
-           15692  2026-12-19T09:47  2026-12-19-2.log.gz
-           72713  2026-12-20T00:00  2026-12-19-10.log.gz
-            3462  2026-12-19T00:10  2026-12-19-1.log.gz
-           11416  2026-12-19T00:00  2026-12-18-4.log.gz
-           18921  2026-12-18T22:36  2026-12-18-3.log.gz
-           14721  2026-12-18T12:10  2026-12-18-2.log.gz
-            3088  2026-12-18T00:10  2026-12-18-1.log.gz
-           20025  2026-12-18T00:00  2026-12-17-3.log.gz
-           15558  2026-12-17T12:10  2026-12-17-2.log.gz
-            3659  2026-12-17T00:10  2026-12-17-1.log.gz
-           32090  2026-12-17T00:00  2026-12-16-3.log.gz
-           16473  2026-12-16T12:10  2026-12-16-2.log.gz
-            2824  2026-12-16T00:10  2026-12-16-1.log.gz
-           15470  2026-12-16T00:00  2026-12-15-8.log.gz
-           22386  2026-12-15T19:58  2026-12-15-7.log.gz
-           20110  2026-12-15T18:07  2026-12-15-6.log.gz
-           21871  2026-12-15T17:02  2026-12-15-5.log.gz
-           15040  2026-12-15T16:21  2026-12-15-4.log.gz
-           24108  2026-12-15T16:15  2026-12-15-3.log.gz
-           14954  2026-12-15T12:10  2026-12-15-2.log.gz
-            3304  2026-12-15T00:10  2026-12-15-1.log.gz
-           39474  2026-12-14T23:36  2026-12-14-9.log.gz
-           12954  2026-12-14T16:07  2026-12-14-8.log.gz
-           17425  2026-12-14T15:49  2026-12-14-7.log.gz
-           14105  2026-12-14T15:02  2026-12-14-6.log.gz
-           29016  2026-12-14T14:51  2026-12-14-5.log.gz
-           16340  2026-12-14T12:10  2026-12-14-4.log.gz
-           12858  2026-12-14T00:20  2026-12-14-3.log.gz
-           12730  2026-12-14T00:12  2026-12-14-2.log.gz
-           11316  2026-12-15T00:00  2026-12-14-10.log.gz
-            2709  2026-12-14T00:10  2026-12-14-1.log.gz
-           14033  2026-12-13T15:15  2026-12-13-9.log.gz
-           12919  2026-12-13T15:06  2026-12-13-8.log.gz
-           12799  2026-12-13T15:01  2026-12-13-7.log.gz
-           13852  2026-12-13T14:57  2026-12-13-6.log.gz
-           15696  2026-12-13T13:58  2026-12-13-5.log.gz
-           14637  2026-12-13T13:51  2026-12-13-4.log.gz
-           34790  2026-12-13T12:10  2026-12-13-3.log.gz
-           10934  2026-12-14T00:00  2026-12-13-25.log.gz
-           13339  2026-12-13T23:51  2026-12-13-24.log.gz
-           15227  2026-12-13T22:40  2026-12-13-23.log.gz
-           14759  2026-12-13T20:06  2026-12-13-22.log.gz
-           13471  2026-12-13T18:13  2026-12-13-21.log.gz
-           14114  2026-12-13T18:05  2026-12-13-20.log.gz
-           12357  2026-12-13T02:18  2026-12-13-2.log.gz
-           13114  2026-12-13T17:37  2026-12-13-19.log.gz
-           13702  2026-12-13T17:33  2026-12-13-18.log.gz
-           14023  2026-12-13T17:26  2026-12-13-17.log.gz
-           12522  2026-12-13T17:16  2026-12-13-16.log.gz
-           13988  2026-12-13T17:00  2026-12-13-15.log.gz
-           13211  2026-12-13T16:10  2026-12-13-14.log.gz
-           13620  2026-12-13T16:05  2026-12-13-13.log.gz
-           13036  2026-12-13T15:34  2026-12-13-12.log.gz
-           13183  2026-12-13T15:26  2026-12-13-11.log.gz
-           14722  2026-12-13T15:18  2026-12-13-10.log.gz
-            2701  2026-12-13T00:10  2026-12-13-1.log.gz
-           15120  2026-12-12T18:22  2026-12-12-9.log.gz
-           15442  2026-12-12T18:08  2026-12-12-8.log.gz
-           13353  2026-12-12T17:55  2026-12-12-7.log.gz
-           14091  2026-12-12T17:49  2026-12-12-6.log.gz
-           15984  2026-12-12T17:25  2026-12-12-5.log.gz
-           13253  2026-12-12T17:11  2026-12-12-4.log.gz
-           20138  2026-12-12T17:07  2026-12-12-3.log.gz
-           12051  2026-12-13T00:00  2026-12-12-26.log.gz
-           15079  2026-12-12T22:53  2026-12-12-25.log.gz
-           13705  2026-12-12T22:33  2026-12-12-24.log.gz
-           13377  2026-12-12T22:26  2026-12-12-23.log.gz
-           13449  2026-12-12T22:21  2026-12-12-22.log.gz
-           14495  2026-12-12T22:12  2026-12-12-21.log.gz
-           13849  2026-12-12T22:06  2026-12-12-20.log.gz
-           16306  2026-12-12T12:10  2026-12-12-2.log.gz
-           14625  2026-12-12T22:03  2026-12-12-19.log.gz
-           14799  2026-12-12T21:58  2026-12-12-18.log.gz
-           24836  2026-12-12T21:53  2026-12-12-17.log.gz
-           18664  2026-12-12T20:34  2026-12-12-16.log.gz
-           15233  2026-12-12T19:54  2026-12-12-15.log.gz
-           14908  2026-12-12T19:50  2026-12-12-14.log.gz
-           15559  2026-12-12T19:45  2026-12-12-13.log.gz
-           18922  2026-12-12T19:19  2026-12-12-12.log.gz
-           13130  2026-12-12T18:36  2026-12-12-11.log.gz
-           16761  2026-12-12T18:33  2026-12-12-10.log.gz
-            2647  2026-12-12T00:10  2026-12-12-1.log.gz
-           19162  2026-12-11T20:19  2026-12-11-9.log.gz
-           12975  2026-12-11T18:37  2026-12-11-8.log.gz
-           25322  2026-12-11T18:35  2026-12-11-7.log.gz
-           16782  2026-12-11T15:59  2026-12-11-6.log.gz
-           13756  2026-12-11T15:56  2026-12-11-5.log.gz
-           19557  2026-12-11T15:48  2026-12-11-4.log.gz
-           16200  2026-12-11T14:34  2026-12-11-3.log.gz
-           15833  2026-12-11T12:10  2026-12-11-2.log.gz
-           17045  2026-12-12T00:00  2026-12-11-10.log.gz
-            2529  2026-12-11T00:10  2026-12-11-1.log.gz
-           11583  2026-12-11T00:00  2026-12-10-2.log.gz
-           13500  2026-12-10T20:41  2026-12-10-1.log.gz
+[16:37:06] log /logs/2026-12-25-7.log.gz (7451 chars, grep ERROR\]|WARN\]|Done \(|Stopping|corrupt|logged in with|lost connection|issued server|restore|Saving)
+-----8<-----
+[17:19:17] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[17:19:17] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[17:19:17] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[17:19:17] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[17:19:31] [packetevents-update-check-thread/WARN]: 
+[17:19:33] [Server thread/WARN]: [GrimAC] GrimAC has detected that you have installed ViaBackwards on a 1.21.2+ server.
+[17:19:33] [Server thread/WARN]: [GrimAC] This setup is currently unsupported and you will experience issues with older clients using vehicles.
+[17:19:34] [Server thread/WARN]: [org.mineskin.MineSkinClient] Creating MineSkinClient without API key - Please get an API key from https://account.mineskin.org/keys
+[17:19:34] [ForkJoinPool.commonPool-worker-2/WARN]: [FancyNpcs] 
+[17:19:48] [Server thread/WARN]: [ChickenSMPPackHost] server.properties has a different SHA1 than pack.zip - run 'packhost apply' and restart.
+[17:19:49] [Server thread/INFO]: [ChickenSMPEvents] ChickenSMPEvents ready (3 pending restore(s)).
+[17:19:49] [Server thread/WARN]: [Multiverse-Inventories] The following worlds for group 'default' does not exist: chickensmp_dungeons
+[17:19:54] [ForkJoinPool.commonPool-worker-2/WARN]: [AdvancedServerList] =======================================================================
+[17:19:54] [ForkJoinPool.commonPool-worker-2/WARN]: [AdvancedServerList] You are running an outdated version of AdvancedServerList!
+[17:19:54] [ForkJoinPool.commonPool-worker-2/WARN]: [AdvancedServerList] 
+[17:19:54] [ForkJoinPool.commonPool-worker-2/WARN]: [AdvancedServerList] Your version: 5.9.0
+[17:19:54] [ForkJoinPool.commonPool-worker-2/WARN]: [AdvancedServerList] Modrinth:     6.0.0-b4
+[17:19:54] [ForkJoinPool.commonPool-worker-2/WARN]: [AdvancedServerList] 
+[17:19:54] [ForkJoinPool.commonPool-worker-2/WARN]: [AdvancedServerList] WARNING!
+[17:19:54] [ForkJoinPool.commonPool-worker-2/WARN]: [AdvancedServerList] This is a beta version and may contain breaking changes and/or bugs!
+[17:19:54] [ForkJoinPool.commonPool-worker-2/WARN]: [AdvancedServerList] 
+[17:19:54] [ForkJoinPool.commonPool-worker-2/WARN]: [AdvancedServerList] Download the latest version from here:
+[17:19:54] [ForkJoinPool.commonPool-worker-2/WARN]: [AdvancedServerList] https://modrinth.com/plugin/advancedserverlist/version/V5nwDcJ4
+[17:19:54] [ForkJoinPool.commonPool-worker-2/WARN]: [AdvancedServerList] =======================================================================
+[17:20:16] [Server thread/INFO]: [Geyser-Spigot] Done (11.393s)! Run /geyser help for help!
+[17:20:16] [MCXboxBroadcast Thread-1/WARN]: [Geyser-Spigot] Extension MCXboxBroadcast loads class reactor.netty.http.client.HttpClient from an external source. This can change at any time and break the extension, additionally to potentially causing unexpected behaviour!
+[17:20:17] [Craft Scheduler Thread - 7 - Maintenance/WARN]: [Maintenance] Newest version available: Version 5.1.1, you're on 5.1.0
+[17:20:20] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.13.2, you're on: 5.13.0
+[17:20:20] [Server thread/INFO]: Done (208.827s)! For help, type "help"
+[17:20:20] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
+[17:20:20] [Paper Async Task Handler Thread - 1/WARN]: *** You are running an outdated version of Minecraft, which is 6 release(s) and 1 build(s) behind!
+[17:20:20] [Paper Async Task Handler Thread - 1/WARN]: *** Please update to the latest stable version on https://papermc.io/downloads/paper ***
+[17:20:43] [Server thread/INFO]: 2acceike[/x.x.x.x:5786] logged in with entity id 112 at ([world]770.3764992328802, 124.82080410459119, 1411.0727444813886)
+[17:20:48] [Server thread/INFO]: Globetroper42[/x.x.x.x:63692] logged in with entity id 469 at ([world]5330.488818468514, -35.0, -2459.699999988079)
+[17:20:48] [Server thread/INFO]: Gurkibroky17[/x.x.x.x:25213] logged in with entity id 538 at ([world]766.4016059793838, 140.5, 1410.3497379628268)
+[17:21:19] [Server thread/INFO]: .SixBeatle8346[/x.x.x.x:0] logged in with entity id 1870 at ([world]-3093.4136, -42.0, -3014.1611)
+[17:22:02] [Server thread/INFO]: ySnqwy[/x.x.x.x:61263] logged in with entity id 2869 at ([Spawn1]-191.83305599087254, -52.0, 409.5608156580042)
+[17:22:04] [Server thread/INFO]: Saving the game (this may take a moment!)
+[17:22:05] [Server thread/INFO]: 2acceike lost connection: CHICKENSMP
+[17:22:05] [Server thread/INFO]: Globetroper42 lost connection: CHICKENSMP
+[17:22:05] [Server thread/INFO]: Gurkibroky17 lost connection: CHICKENSMP
+[17:22:05] [Server thread/INFO]: .SixBeatle8346 lost connection: CHICKENSMP
+[17:22:05] [Server thread/INFO]: ySnqwy lost connection: CHICKENSMP
+[17:22:06] [Server thread/INFO]: [STDOUT] [org.spigotmc.RestartCommand] Startup script './start.sh' does not exist! Stopping server.
+[17:22:06] [Server thread/INFO]: Stopping server
+[17:22:06] [Server thread/INFO]: [AdvancedServerList] [-] Saving playercache.json file...
+[17:22:07] [Server thread/INFO]: Saving players
+[17:22:07] [Server thread/INFO]: Saving worlds
+[17:22:07] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:22:07] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[17:22:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[17:22:08] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[17:22:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[17:22:08] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[17:22:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[afk]'/minecraft:afk
+[17:22:08] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'afk'
+[17:22:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Spawn1]'/minecraft:spawn1
+[17:22:08] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'Spawn1'
+[17:22:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[event_lobby]'/minecraft:event_lobby
+[17:22:08] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'event_lobby'
+[17:22:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[chickensmp_duels]'/minecraft:chickensmp_duels
+[17:22:08] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'chickensmp_duels'
+[17:22:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[chickenauth_limbo]'/minecraft:chickenauth_limbo
+[17:22:08] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'chickenauth_limbo'
+[17:22:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[chickensmp_cpvp]'/minecraft:chickensmp_cpvp
+[17:22:08] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'chickensmp_cpvp'
+[17:22:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[chickensmp_dungeons]'/minecraft:chickensmp_dungeons
+[17:22:08] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'chickensmp_dungeons'
+-----8<-----
