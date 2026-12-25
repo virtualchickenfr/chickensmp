@@ -1,42 +1,27 @@
-run 51860137625 – builder: check player
+run 51860224593 – Globetroper42 builder
 
-[22:51:55] server state: running, ram 3.5 GB, disk 64.9 GB
-[22:51:56] read /claude-board/carbon.md (453 chars, grep Stand|Läuft|^- .*(Rang|LuckPerms|builder|Neustart))
------8<-----
-Stand: 25.12.2026, 23:36
-## Läuft gerade
-- Gerade nichts. Neustart erledigt: 23:33 war der Server wieder da. Geladen sind ChickenSMPAC 2.2.0, ChickenSMPAC-plus 1.11.0 und ChickenSMPStatues 1.1.1, das Texturenpaket passt. 20 TPS, keine Fehler von diesen Plugins. Der Neustart um 00:10 kommt trotzdem.
-- Ja, die Abfrage zu Speer1 kam von mir. Seit 23:36 ist sie beendet (von CarbonCPVP entschieden). `plugins/Tidal` ist im Originalzustand und wieder frei.
------8<-----
-[22:51:57] > lp user 9550ecdf-d7c2-4483-8fec-efc3adcfdef7 info
+[22:52:43] server state: running, ram 3.5 GB, disk 64.9 GB
+[22:52:45] > lp user 9550ecdf-d7c2-4483-8fec-efc3adcfdef7 parent add builder
+    lp user 9550ecdf-d7c2-4483-8fec-efc3adcfdef7 parent add builder
+    [23:52:44 INFO]: [LP] globetroper42 now inherits permissions from builder (Builder) in context global.
+[22:52:48] waited 3s
+[22:52:50] > lp user 9550ecdf-d7c2-4483-8fec-efc3adcfdef7 info
     lp user 9550ecdf-d7c2-4483-8fec-efc3adcfdef7 info
-    [23:51:56 INFO]: [LP] > User Info: globetroper42
-    [23:51:56 INFO]: [LP] - UUID: 9550ecdf-d7c2-4483-8fec-efc3adcfdef7
-    [23:51:56 INFO]: [LP]     (type: official)
-    [23:51:56 INFO]: [LP] - Status: Offline
-    [23:51:56 INFO]: [LP] - Temporary Parent Groups:
-    [23:51:56 INFO]: [LP]     > token 
-    [23:51:56 INFO]: [LP]     -    expires in 1 week 2 days 13 hours 58 minutes 20 seconds
-    [23:51:56 INFO]: [LP] - Contextual Data: (mode: server)
-    [23:51:56 INFO]: [LP]     Contexts: None
-    [23:51:56 INFO]: [LP]     Prefix: "TOKEN ✹ "
-    [23:51:56 INFO]: [LP]     Suffix: "%economy_tag%"
-    [23:51:56 INFO]: [LP]     Primary Group: token
-    [23:51:56 INFO]: [LP]     Meta: (default=true) (npcrank=TOKEN ✹ ) (npcrank=IMMORTAL ♛ ) (npcrank=MYTHIC ✺ ) (npcrank=TITAN ❖ ) (npcrank=PLUS ✦ ) (npcrank=MEMBER ) (weight=7) (primarygroup=token) (scorerank=TOKEN ✹) (scorerank=IMMORTAL ♛) (scorerank=MYTHIC ✺) (scorerank=TITAN ❖) (scorerank=PLUS ✦) (scorerank=MEMBER)
-[22:51:59] waited 2s
-[22:52:01] > lp user Globetroper42 info
-    lp user Globetroper42 info
-    [23:51:59 INFO]: [LP] > User Info: globetroper42
-    [23:51:59 INFO]: [LP] - UUID: 9550ecdf-d7c2-4483-8fec-efc3adcfdef7
-    [23:51:59 INFO]: [LP]     (type: official)
-    [23:51:59 INFO]: [LP] - Status: Offline
-    [23:51:59 INFO]: [LP] - Temporary Parent Groups:
-    [23:51:59 INFO]: [LP]     > token 
-    [23:51:59 INFO]: [LP]     -    expires in 1 week 2 days 13 hours 58 minutes 17 seconds
-    [23:51:59 INFO]: [LP] - Contextual Data: (mode: server)
-    [23:51:59 INFO]: [LP]     Contexts: None
-    [23:51:59 INFO]: [LP]     Prefix: "TOKEN ✹ "
-    [23:51:59 INFO]: [LP]     Suffix: "%economy_tag%"
-    [23:51:59 INFO]: [LP]     Primary Group: token
-    [23:51:59 INFO]: [LP]     Meta: (default=true) (npcrank=TOKEN ✹ ) (npcrank=IMMORTAL ♛ ) (npcrank=MYTHIC ✺ ) (npcrank=TITAN ❖ ) (npcrank=PLUS ✦ ) (npcrank=MEMBER ) (weight=7) (primarygroup=token) (scorerank=TOKEN ✹) (scorerank=IMMORTAL ♛) (scorerank=MYTHIC ✺) (scorerank=TITAN ❖) (scorerank=PLUS ✦) (scorerank=MEMBER)
-[22:52:03] waited 2s
+    [23:52:48 INFO]: [LP] > User Info: globetroper42
+    [23:52:48 INFO]: [LP] - UUID: 9550ecdf-d7c2-4483-8fec-efc3adcfdef7
+    [23:52:48 INFO]: [LP]     (type: official)
+    [23:52:48 INFO]: [LP] - Status: Offline
+    [23:52:48 INFO]: [LP] - Parent Groups:
+    [23:52:48 INFO]: [LP]     > builder 
+    [23:52:48 INFO]: [LP] - Temporary Parent Groups:
+    [23:52:48 INFO]: [LP]     > token 
+    [23:52:48 INFO]: [LP]     -    expires in 1 week 2 days 13 hours 57 minutes 28 seconds
+    [23:52:48 INFO]: [LP] - Contextual Data: (mode: server)
+    [23:52:48 INFO]: [LP]     Contexts: None
+    [23:52:48 INFO]: [LP]     Prefix: "BUILDER ⚒ "
+    [23:52:48 INFO]: [LP]     Suffix: "%economy_tag%"
+    [23:52:48 INFO]: [LP]     Primary Group: builder
+    [23:52:48 INFO]: [LP]     Meta: (default=true) (npcrank=BUILDER ⚒ ) (npcrank=TITAN ❖ ) (npcrank=PLUS ✦ ) (npcrank=MEMBER ) (npcrank=TOKEN ✹ ) (npcrank=IMMORTAL ♛ ) (npcrank=MYTHIC ✺ ) (weight=11) (primarygroup=builder) (scorerank=BUILDER ⚒) (scorerank=TITAN ❖) (scorerank=PLUS ✦) (scorerank=MEMBER) (scorerank=TOKEN ✹) (scorerank=IMMORTAL ♛) (scorerank=MYTHIC ✺)
+    [23:52:49 INFO]: _EMK4_ issued server command: /home 6
+[22:52:52] waited 2s
+[22:52:52] wrote server-config/claude-board/fuzed.md -> /claude-board/fuzed.md (1405 chars)
