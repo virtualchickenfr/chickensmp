@@ -1,0 +1,6 @@
+run 51809801844 – packs
+
+[15:50:01] server state: running, ram 5.1 GB, disk 64.8 GB
+[15:50:04] saved /plugins/ChickenSMPPackHost/pack.zip (9918601 bytes) -> files/pk-live.zip
+[15:50:06] saved /plugins/ChickenSMPPackHost/pack.zip.neu-2026-12-25c (9743234 bytes) -> files/pk-neu.zip
+[15:50:08] saved /plugins/ChickenSMPPackHost/pack.zip.bak-2026-12-25-airdrop (8557263 bytes) -> files/pk-old.zip
