@@ -1,0 +1,112 @@
+# Crate 'basic'.
+#
+# Structure:
+#   rewards.<N>: reward number N (1..). Small block per reward.
+#     slot: inventory slot 0..53 where the reward renders.
+#     type: ITEM     -> items.<name> is given to the player.
+#           COMMANDS -> commands: run as console; items.<name> is
+#                       the item shown in preview and confirm.
+#     requires-inventory-space: true refuses the redeem when the
+#                               player has no free slot.
+#   items.<name>: reusable ItemStack definitions referenced by
+#                 reward.item or reward.display.
+#
+# %player% and %uuid% are substituted in command lines.
+#
+# filler.SLOTS is the list of slots that get the filler item. An empty
+# list means no filler is rendered.
+
+gui:
+  title: "&f\uEAF0\uEA18"
+  rows: 3
+filler:
+  MATERIAL: BLACK_STAINED_GLASS_PANE
+  TITLE: ' '
+  LORE: []
+  SLOTS: []
+rewards:
+  '1':
+    slot: 10
+    requires-inventory-space: true
+    type: ITEM
+  '2':
+    slot: 11
+    requires-inventory-space: true
+    type: ITEM
+  '3':
+    slot: 12
+    requires-inventory-space: true
+    type: ITEM
+  '4':
+    slot: 13
+    requires-inventory-space: true
+    type: ITEM
+  '5':
+    slot: 14
+    requires-inventory-space: true
+    type: ITEM
+  '6':
+    slot: 15
+    requires-inventory-space: true
+    type: ITEM
+  '7':
+    slot: 16
+    requires-inventory-space: true
+    type: ITEM
+items:
+  reward-1:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:diamond_helmet
+    count: 1
+    components:
+      minecraft:enchantments: '{"minecraft:protection":3,"minecraft:unbreaking":2}'
+    schema_version: 1
+  reward-2:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:diamond_chestplate
+    count: 1
+    components:
+      minecraft:enchantments: '{"minecraft:protection":3,"minecraft:unbreaking":2}'
+    schema_version: 1
+  reward-3:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:diamond_leggings
+    count: 1
+    components:
+      minecraft:enchantments: '{"minecraft:protection":3,"minecraft:unbreaking":2}'
+    schema_version: 1
+  reward-4:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:diamond_boots
+    count: 1
+    components:
+      minecraft:enchantments: '{"minecraft:protection":3,"minecraft:unbreaking":2}'
+    schema_version: 1
+  reward-5:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:diamond_sword
+    count: 1
+    components:
+      minecraft:enchantments: '{"minecraft:sharpness":4,"minecraft:sweeping_edge":1,"minecraft:unbreaking":2}'
+    schema_version: 1
+  reward-6:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:diamond_pickaxe
+    count: 1
+    components:
+      minecraft:enchantments: '{"minecraft:efficiency":2,"minecraft:mending":1,"minecraft:unbreaking":2}'
+    schema_version: 1
+  reward-7:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:diamond_axe
+    count: 1
+    components:
+      minecraft:enchantments: '{"minecraft:efficiency":2,"minecraft:mending":1,"minecraft:unbreaking":2}'
+    schema_version: 1

@@ -1,109 +1,99 @@
-run 51828415337 – spawn setup: read 2
+run 51829172141 – spawn setup: read 3
 
-[18:21:41] server state: running, ram 4.3 GB, disk 64.8 GB
-[18:21:42] saved /plugins/FancyHolograms/holograms.yml (8498 bytes) -> files/s2-holo.yml
-[18:21:42] saved /plugins/Tidal/regions.yml (123 bytes) -> files/s2-tidalreg.yml
-[18:21:43] saved /plugins/ChickenSMPAC-plus/config.yml (8726 bytes) -> files/s2-acplus.yml
-[18:21:43] saved /plugins/ChickenSMPLogo/config.yml (1048 bytes) -> files/s2-logo.yml
-[18:21:43] saved /plugins/ChickenSMPSpawn/config.yml (2321 bytes) -> files/s2-spawn.yml
-[18:21:43] saved /plugins/ChickenSMPNpcFX/config.yml (1085 bytes) -> files/s2-npcfx.yml
-[18:21:44] ls /plugins/Crates/crates
-            3421  2026-10-30T17:45  supreme.yml.bak
-            3426  2026-10-30T17:45  supreme.yml
-             884  2026-12-22T22:38  plust.yml.bak-2026-12-22-style
-             892  2026-12-22T22:38  plust.yml
-            3340  2026-10-30T17:45  plus.yml.bak
-            3348  2026-10-30T17:45  plus.yml
-            4392  2026-10-30T17:45  crimson.yml.bak
-            4397  2026-10-30T17:45  crimson.yml
-            3288  2026-10-30T17:45  core.yml.bak
-            3296  2026-10-30T17:45  core.yml
-            4509  2026-10-30T17:45  cherry.yml.bak
-            4515  2026-10-30T17:45  cherry.yml
-            3128  2026-10-30T17:45  basic.yml.bak
-            3135  2026-10-30T17:45  basic.yml
-[18:21:46] found /plugins/AntiFlood/config.yml:8  # In diesen Welten macht das Plugin nichts, zum Beispiel [Spawn1]
-[18:22:04] found /plugins/ChickenSMPAC-plus/config.yml:165  world: Spawn1
-[18:22:04] found /plugins/ChickenSMPAC-plus/config.yml:207  world: Spawn1
-[18:22:05] found /plugins/ChickenSMPAdmin/spawners.yml:68  Spawn1;-78;-21;331:
-[18:22:05] found /plugins/ChickenSMPAdmin/spawners.yml:86  Spawn1;-79;-21;331:
-[18:22:05] found /plugins/ChickenSMPAdmin/spawners.yml:93  Spawn1;-79;-21;332:
-[18:22:13] found /plugins/ChickenSMPBoards/config.yml:74  world: Spawn1
-[18:22:13] found /plugins/ChickenSMPBoards/config.yml:82  world: Spawn1
-[18:22:13] found /plugins/ChickenSMPBoards/config.yml:90  world: Spawn1
-[18:22:13] found /plugins/ChickenSMPBoards/config.yml:678  location: Spawn1,-202.5,-50.5,413.5
-[18:22:13] found /plugins/ChickenSMPBoards/config.yml:681  location: Spawn1,-201.5,-50.5,410.5
-[18:22:13] found /plugins/ChickenSMPBoards/config.yml:684  location: Spawn1,-200.5,-50.5,407.5
-[18:22:13] found /plugins/ChickenSMPBoards/config.yml:687  location: Spawn1,-197.5,-50.5,405.5
-[18:22:13] found /plugins/ChickenSMPBoards/config.yml:690  location: Spawn1,-194.5,-50.5,405.5
-[18:22:13] found /plugins/ChickenSMPBoards/config.yml:693  location: Spawn1,-191.5,-50.5,404.5
-[18:22:13] found /plugins/ChickenSMPBoards/config.yml:960  location: Spawn1,-189.50,-46.80,445.50
-[18:22:13] found /plugins/ChickenSMPBoards/config.yml:1008  location: Spawn1,-176.50,-44.51,425.50
-[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:74  world: Spawn1
-[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:82  world: Spawn1
-[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:90  world: Spawn1
-[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:696  location: Spawn1,-202.5,-50.5,413.5
-[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:699  location: Spawn1,-201.5,-50.5,410.5
-[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:702  location: Spawn1,-200.5,-50.5,407.5
-[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:705  location: Spawn1,-197.5,-50.5,405.5
-[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:708  location: Spawn1,-194.5,-50.5,405.5
-[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:711  location: Spawn1,-191.5,-50.5,404.5
-[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:975  location: Spawn1,-189.50,-46.80,445.50
-[18:22:13] found /plugins/ChickenSMPBoards/config copy 1.yml:1023  location: Spawn1,-176.50,-44.51,425.50
-[18:22:14] found /plugins/ChickenSMPBoss/config.yml:33  blocked-worlds: [Spawn1, afk, chickenauth_limbo, chickensmp_duels, chickensmp_dungeons, event_lobby]
-[18:22:15] found /plugins/ChickenSMPCPvP/config.yml:12  no-warmup-worlds: [Spawn1, afk]
-[18:22:18] found /plugins/ChickenSMPChickenRun/config.yml:33  world: Spawn1
-[18:22:21] found /plugins/ChickenSMPDuels/config.yml:36  spawn: {world: Spawn1, x: -187.5, y: -52.0, z: 425.5}
-[18:22:22] found /plugins/ChickenSMPDungeons/config.yml:116  world: Spawn1
-[18:22:22] found /plugins/ChickenSMPDungeons/config copy.yml:6  world: Spawn1
-[18:22:24] found /plugins/ChickenSMPEvents/config.yml:40  fallback-worlds: [Spawn1, world]
-[18:22:24] found /plugins/ChickenSMPEvents/config copy.yml:37  fallback-worlds: [Spawn1, world]
-[18:22:25] found /plugins/ChickenSMPEvents/config copy 1.yml:37  fallback-worlds: [Spawn1, world]
-[18:22:27] found /plugins/ChickenSMPGifts/config.yml:7  world: Spawn1
-[18:22:30] found /plugins/ChickenSMPLagGuard/config.yml:6  ignored-worlds: [Spawn1]
-[18:22:32] found /plugins/ChickenSMPMiniGames/config.yml:4  world: Spawn1
-[18:22:33] found /plugins/ChickenSMPNewYear/config.yml:11  world: "Spawn1"
-[18:22:40] found /plugins/ChickenSMPSpawn/data.yml:2  world: Spawn1
-[18:22:41] found /plugins/ChickenSMPStatues/config.yml:9  world: Spawn1
-[18:22:42] found /plugins/ChickenSMPStocks/config.yml:26  world: Spawn1
-[18:22:44] found /plugins/ChickenSMPWinter/config.yml:2  world: Spawn1
-[18:22:45] found /plugins/ChickenSMPWorldLoader/config.yml:6  - Spawn1
-[18:22:48] found /plugins/CookieClicker/blocks.yml:2  - Spawn1;-148;-51;412
-[18:22:48] found /plugins/CookieClicker/blocks.yml:3  - Spawn1;-173;-51;412
-[18:22:48] found /plugins/CookieClicker/blocks.yml:4  - Spawn1;-155;-51;412
-[18:23:28] found /plugins/FancyHolograms/holograms.yml:5  world: Spawn1
-[18:23:28] found /plugins/FancyHolograms/holograms.yml:41  world: Spawn1
-[18:23:28] found /plugins/FancyHolograms/holograms.yml:82  world: Spawn1
-[18:23:28] found /plugins/FancyHolograms/holograms.yml:123  world: Spawn1
-[18:23:28] found /plugins/FancyHolograms/holograms.yml:164  world: Spawn1
-[18:23:28] found /plugins/FancyHolograms/holograms.yml:192  world: Spawn1
-[18:23:28] found /plugins/FancyHolograms/holograms.yml:219  world: Spawn1
-[18:23:28] found /plugins/FancyHolograms/holograms.yml:246  world: Spawn1
-[18:23:28] found /plugins/FancyHolograms/holograms.yml:273  world: Spawn1
-[18:23:28] found /plugins/FancyHolograms/holograms.yml:300  world: Spawn1
-[18:23:28] found /plugins/FancyHolograms/holograms.yml:327  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:8  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:73  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:136  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:199  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:262  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:325  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:388  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:451  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:484  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:547  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:610  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:673  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:734  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:795  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:856  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:917  world: Spawn1
-[18:23:30] found /plugins/FancyNpcs/npcs.yml:978  world: Spawn1
-[18:24:09] found /plugins/Multiverse-Core/worlds.yml:247  minecraft:spawn1:
-[18:24:09] found /plugins/Multiverse-Core/worlds.yml:326  legacy-world-name: Spawn1
-[18:24:10] found /plugins/Multiverse-Inventories/groups.yml:11  - spawn1
-[18:24:10] found /plugins/Multiverse-Inventories/groups copy.yml:11  - spawn1
-[18:25:27] found /plugins/Multiverse-Inventories/groups/default/ImKuni.json:1  {"SURVIVAL":{"armorContents":{"0":{"==":"org.bukkit.inventory.ItemStack","DataVersion":4671,"id":"minecraft:netherite_boots","count":1,"components":{"minecraft:
-[18:26:04] found /plugins/SimpleScore/config.yml:26  '(?i)^(world|world_nether|world_the_end|spawn1|afk)$': [ 'bedrock', 'default' ]
-[18:26:16] found /plugins/Tidal/regions.yml:3  world: Spawn1
-[18:26:27] find done: 753 files read, 84 lines
+[18:27:49] server state: running, ram 4.1 GB, disk 64.8 GB
+[18:27:51] > crates help
+    crates help
+    [19:27:49 INFO]: Usage: /crates <reload|lockdown|logs>
+[18:27:52] > crate
+    crate
+    [19:27:51 INFO]: Usage: /crates <reload|lockdown|logs>
+[18:27:53] ls /plugins/Multiverse-Portals
+              12  2026-12-25T18:19  portals.yml
+            4871  2026-12-25T18:19  config.yml
+[18:27:54] > mvp help
+    mvp help
+    [19:27:53 INFO]: Unknown Command, please type /help
+[18:27:56] > mvp help 2
+    mvp help 2
+    [19:27:54 INFO]: Unknown Command, please type /help
+    [19:27:56 INFO]: Gurkibroky17 issued server command: /sell
+[18:27:58] > mvp modify
+    mvp modify
+    [19:27:56 INFO]: Error: The portal 'null' doesn't exist or you're not allowed to use it!
+    [19:27:56 INFO]: Usage: mvp modify [portal] <property> <value>
+    [19:27:56 INFO]: SUS » Medium10 looks suspicious: 40 points (Simulation (A) x64, AntiExplosion (A) x5, Timer (A) x3) [Info] [TP] [Watch]
+[18:27:59] > execute as @e[type=minecraft:item_display,tag=rtp_globe] run data get entity @s
+    execute as @e[type=minecraft:item_display,tag=rtp_globe] run data get entity @s
+    [19:27:58 INFO]: Item Display has the following entity data: {Paper.SpawnReason: "COMMAND", teleport_duration: 0, Bukkit.updateLevel: 2, item: {id: "minecraft:player_head", count: 1, components: {"minecraft:profile": {properties: [{name: "textures", value: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTBlNTU1ZTQyYTFiMmY4NWVmMmQ3NTY2ODI1NzY3NmJjM2I0ZDRmOWFkODhhZjQxODlmMWY1NjJjZDM5MzQzIn19fQ=="}]}}}, transformation: {translation: [0.0f, 2.0f, 0.0f], right_rotation: [0.0f, 0.0f, 0.0f, 1.0f], scale: [4.0f, 4.0f, 4.0f], left_rotation: [0.0f, 1.0f, 0.0f, 0.0f]}, OnGround: 1b, height: 4.4f, Invulnerable: 0b, interpolation_duration: 20, Paper.Origin: [-189.74d, -52.0d, 411.87d], shadow_strength: 1.0f, Rotation: [0.0f, 0.0f], WorldUUIDMost: -8284972847902405663L, fall_distance: 0.0d, glow_color_override: -1, Tags: ["rtp_globe"], shadow_radius: 0.0f, Air: 300s, view_range: 3.0f, UUID: [I; -994503421, -826194710, -2084813453, 1738450913], Spigot.ticksLived: 51597, billboard: "fixed", item_display: "none", width: 6.2f, WorldUUIDLeast: -8128276896359199105L, Motion: [0.02478651504883963d, -0.03307676170214544d, 0.275949017025266d], Paper.OriginWorld: [I; -1928995561, 721767393, -1892511942, 1820249727], Pos: [-175.63d, -51.0d, 434.25d], Fire: 0s, PortalCooldown: 0, brightness: {block: 15, sky: 15}}
+[18:28:01] > npc help
+    npc help
+    [19:28:00 INFO]: -------------  FancyNpcs Commands (1/7)  --------------
+    
+    [19:28:00 INFO]: /npc action (npc) (trigger) add (index) [value]
+    /npc action (npc) (trigger) add_after (index) [value]
+    /npc action (npc) (trigger) add_before (index) [value]
+    /npc action (npc) (trigger) clear
+    /npc action (npc) (trigger) list
+    /npc action (npc) (trigger) move_down (index)
+    [19:28:00 INFO]: 
+    -----------  Click here to open documentation  -----------
+[18:28:03] > hologram help
+    hologram help
+    [19:28:01 INFO]: FancyHolograms commands help:
+    - /hologram help - Shows all (sub)commands
+    - /hologram list - Shows you a overview of all holograms
+    - /hologram nearby <range> - Shows all holograms nearby you in a range
+    - /hologram teleport <name> - Teleports you to a hologram
+    - /hologram create <name> - Creates a new hologram
+    - /hologram remove <name> - Removes a hologram
+    - /hologram copy <hologram> <new name> - Copies a hologram
+    - /hologram edit <hologram> addLine <text ...> - Adds a line at the bottom
+    - /hologram edit <hologram> removeLine - Removes a line at the bottom
+    - /hologram edit <hologram> insertBefore <line number> <text ...> - Inserts a line before another
+    - /hologram edit <hologram> insertAfter <line number> <text ...> - Inserts a line after another
+    - /hologram edit <hologram> setLine <line number> <text ...> - Edits the line
+    - /hologram edit <hologram> position - Teleports the hologram to you
+    - /hologram edit <hologram> moveTo <x> <y> <z> [yaw] [pitch] - Teleports the hologram to the coordinates
+    - /hologram edit <hologram> rotate <degrees> - Rotates the hologram
+    - /hologram edit <hologram> scale <factor> - Changes the scale of the hologram
+    - /hologram edit <hologram> billboard <center|fixed|horizontal|vertical> <factor> - Changes the billboard of the hologram
+    - /hologram edit <hologram> background <color> - Changes the background of the hologram
+    - /hologram edit <hologram> textShadow <true|false> - Enables/disables the text shadow
+    - /hologram edit <hologram> textAlignment <alignment> - Sets the text alignment
+    - /hologram edit <hologram> seeThrough <true|false> - Enables/disables whether the text can be seen through blocks
+    - /hologram edit <hologram> shadowRadius <value> - Changes the shadow radius of the hologram
+    - /hologram edit <hologram> shadowStrength <value> - Changes the shadow strength of the hologram
+    - /hologram edit <hologram> brightness <block|sky> <0-15> - Changes the brightness of the hologram
+    - /hologram edit <hologram> updateTextInterval <seconds> - Sets the interval for updating the text
+    - /hologram edit <hologram> linkWithNpc <npc name> - Links the hologram with an NPC
+    - /hologram edit <hologram> unlinkWithNpc - Unlinks the hologram with an NPC
+    
+[18:28:04] > fancyholograms help
+    fancyholograms help
+    [19:28:03 INFO]: /fancyholograms <save|reload|version|convert>
+[18:28:06] > fish help
+    fish help
+    [19:28:05 INFO]:               FISHING              
+    [19:28:05 INFO]:   /fish » Open the fishing menu
+    [19:28:05 INFO]:   /fish sell [all|hand] » Sell fish (menu, everything, or your hand)
+    [19:28:05 INFO]:   /fish shop » Buy better fishing rods
+    [19:28:05 INFO]:   /fish dex » Your Fishdex - all 100 fish
+    [19:28:05 INFO]:   /fish top [earned|catches|dex|best] » Leaderboards
+    [19:28:05 INFO]:   /fish stats [player] » Fishing stats
+    [19:28:05 INFO]:   /fish chances » Your current catch chances
+    [19:28:05 INFO]:   /fish wand » Get the area wand (admin)
+    [19:28:05 INFO]:   /fish area <create|delete|setluck|show|tp|info|list> [name] [luck] » Manage fishing areas (admin)
+    [19:28:05 INFO]:   /fish give <player> <rod|fish> <id> [amount] » Give rods or fish (admin)
+    [19:28:05 INFO]:   /fish reload » Reload all files (admin)
+    [19:28:05 INFO]:                                               
+    [19:28:05 INFO]: CarbonCPVP lost connection: Disconnected
+    [19:28:05 INFO]: [voicechat] Disconnecting client CarbonCPVP
+[18:28:08] > datapack list
+    datapack list
+    [19:28:06 INFO]: There are 4 data pack(s) enabled: [vanilla (built-in)], [file/bukkit (world)], [paper (built-in)], [file/rtpglobe (world)]
+    [19:28:06 INFO]: There are no more data packs available
+    [19:28:08 INFO]: [ChickenSMPAuth] Premium account verified: _EMK4_ (ce1ed553-1792-4fa6-b6ca-ad073671f50b)
+    [19:28:08 INFO]: UUID of player _EMK4_ is ce1ed553-1792-4fa6-b6ca-ad073671f50b
+[18:28:08] saved /plugins/Crates/crates/basic.yml (3135 bytes) -> files/s2-crate.yml
+[18:28:09] saved /plugins/FancyHolograms/config.yml (1049 bytes) -> files/s2-fhconf.yml
+[18:28:09] saved /plugins/Multiverse-Portals/config.yml (4871 bytes) -> files/s2-mvpconf.yml

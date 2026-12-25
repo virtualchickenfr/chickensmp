@@ -1,0 +1,99 @@
+run 51829172141 – spawn setup: read 3
+
+[18:27:49] server state: running, ram 4.1 GB, disk 64.8 GB
+[18:27:51] > crates help
+    crates help
+    [19:27:49 INFO]: Usage: /crates <reload|lockdown|logs>
+[18:27:52] > crate
+    crate
+    [19:27:51 INFO]: Usage: /crates <reload|lockdown|logs>
+[18:27:53] ls /plugins/Multiverse-Portals
+              12  2026-12-25T18:19  portals.yml
+            4871  2026-12-25T18:19  config.yml
+[18:27:54] > mvp help
+    mvp help
+    [19:27:53 INFO]: Unknown Command, please type /help
+[18:27:56] > mvp help 2
+    mvp help 2
+    [19:27:54 INFO]: Unknown Command, please type /help
+    [19:27:56 INFO]: Gurkibroky17 issued server command: /sell
+[18:27:58] > mvp modify
+    mvp modify
+    [19:27:56 INFO]: Error: The portal 'null' doesn't exist or you're not allowed to use it!
+    [19:27:56 INFO]: Usage: mvp modify [portal] <property> <value>
+    [19:27:56 INFO]: SUS » Medium10 looks suspicious: 40 points (Simulation (A) x64, AntiExplosion (A) x5, Timer (A) x3) [Info] [TP] [Watch]
+[18:27:59] > execute as @e[type=minecraft:item_display,tag=rtp_globe] run data get entity @s
+    execute as @e[type=minecraft:item_display,tag=rtp_globe] run data get entity @s
+    [19:27:58 INFO]: Item Display has the following entity data: {Paper.SpawnReason: "COMMAND", teleport_duration: 0, Bukkit.updateLevel: 2, item: {id: "minecraft:player_head", count: 1, components: {"minecraft:profile": {properties: [{name: "textures", value: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTBlNTU1ZTQyYTFiMmY4NWVmMmQ3NTY2ODI1NzY3NmJjM2I0ZDRmOWFkODhhZjQxODlmMWY1NjJjZDM5MzQzIn19fQ=="}]}}}, transformation: {translation: [0.0f, 2.0f, 0.0f], right_rotation: [0.0f, 0.0f, 0.0f, 1.0f], scale: [4.0f, 4.0f, 4.0f], left_rotation: [0.0f, 1.0f, 0.0f, 0.0f]}, OnGround: 1b, height: 4.4f, Invulnerable: 0b, interpolation_duration: 20, Paper.Origin: [-189.74d, -52.0d, 411.87d], shadow_strength: 1.0f, Rotation: [0.0f, 0.0f], WorldUUIDMost: -8284972847902405663L, fall_distance: 0.0d, glow_color_override: -1, Tags: ["rtp_globe"], shadow_radius: 0.0f, Air: 300s, view_range: 3.0f, UUID: [I; -994503421, -826194710, -2084813453, 1738450913], Spigot.ticksLived: 51597, billboard: "fixed", item_display: "none", width: 6.2f, WorldUUIDLeast: -8128276896359199105L, Motion: [0.02478651504883963d, -0.03307676170214544d, 0.275949017025266d], Paper.OriginWorld: [I; -1928995561, 721767393, -1892511942, 1820249727], Pos: [-175.63d, -51.0d, 434.25d], Fire: 0s, PortalCooldown: 0, brightness: {block: 15, sky: 15}}
+[18:28:01] > npc help
+    npc help
+    [19:28:00 INFO]: -------------  FancyNpcs Commands (1/7)  --------------
+    
+    [19:28:00 INFO]: /npc action (npc) (trigger) add (index) [value]
+    /npc action (npc) (trigger) add_after (index) [value]
+    /npc action (npc) (trigger) add_before (index) [value]
+    /npc action (npc) (trigger) clear
+    /npc action (npc) (trigger) list
+    /npc action (npc) (trigger) move_down (index)
+    [19:28:00 INFO]: 
+    -----------  Click here to open documentation  -----------
+[18:28:03] > hologram help
+    hologram help
+    [19:28:01 INFO]: FancyHolograms commands help:
+    - /hologram help - Shows all (sub)commands
+    - /hologram list - Shows you a overview of all holograms
+    - /hologram nearby <range> - Shows all holograms nearby you in a range
+    - /hologram teleport <name> - Teleports you to a hologram
+    - /hologram create <name> - Creates a new hologram
+    - /hologram remove <name> - Removes a hologram
+    - /hologram copy <hologram> <new name> - Copies a hologram
+    - /hologram edit <hologram> addLine <text ...> - Adds a line at the bottom
+    - /hologram edit <hologram> removeLine - Removes a line at the bottom
+    - /hologram edit <hologram> insertBefore <line number> <text ...> - Inserts a line before another
+    - /hologram edit <hologram> insertAfter <line number> <text ...> - Inserts a line after another
+    - /hologram edit <hologram> setLine <line number> <text ...> - Edits the line
+    - /hologram edit <hologram> position - Teleports the hologram to you
+    - /hologram edit <hologram> moveTo <x> <y> <z> [yaw] [pitch] - Teleports the hologram to the coordinates
+    - /hologram edit <hologram> rotate <degrees> - Rotates the hologram
+    - /hologram edit <hologram> scale <factor> - Changes the scale of the hologram
+    - /hologram edit <hologram> billboard <center|fixed|horizontal|vertical> <factor> - Changes the billboard of the hologram
+    - /hologram edit <hologram> background <color> - Changes the background of the hologram
+    - /hologram edit <hologram> textShadow <true|false> - Enables/disables the text shadow
+    - /hologram edit <hologram> textAlignment <alignment> - Sets the text alignment
+    - /hologram edit <hologram> seeThrough <true|false> - Enables/disables whether the text can be seen through blocks
+    - /hologram edit <hologram> shadowRadius <value> - Changes the shadow radius of the hologram
+    - /hologram edit <hologram> shadowStrength <value> - Changes the shadow strength of the hologram
+    - /hologram edit <hologram> brightness <block|sky> <0-15> - Changes the brightness of the hologram
+    - /hologram edit <hologram> updateTextInterval <seconds> - Sets the interval for updating the text
+    - /hologram edit <hologram> linkWithNpc <npc name> - Links the hologram with an NPC
+    - /hologram edit <hologram> unlinkWithNpc - Unlinks the hologram with an NPC
+    
+[18:28:04] > fancyholograms help
+    fancyholograms help
+    [19:28:03 INFO]: /fancyholograms <save|reload|version|convert>
+[18:28:06] > fish help
+    fish help
+    [19:28:05 INFO]:               FISHING              
+    [19:28:05 INFO]:   /fish » Open the fishing menu
+    [19:28:05 INFO]:   /fish sell [all|hand] » Sell fish (menu, everything, or your hand)
+    [19:28:05 INFO]:   /fish shop » Buy better fishing rods
+    [19:28:05 INFO]:   /fish dex » Your Fishdex - all 100 fish
+    [19:28:05 INFO]:   /fish top [earned|catches|dex|best] » Leaderboards
+    [19:28:05 INFO]:   /fish stats [player] » Fishing stats
+    [19:28:05 INFO]:   /fish chances » Your current catch chances
+    [19:28:05 INFO]:   /fish wand » Get the area wand (admin)
+    [19:28:05 INFO]:   /fish area <create|delete|setluck|show|tp|info|list> [name] [luck] » Manage fishing areas (admin)
+    [19:28:05 INFO]:   /fish give <player> <rod|fish> <id> [amount] » Give rods or fish (admin)
+    [19:28:05 INFO]:   /fish reload » Reload all files (admin)
+    [19:28:05 INFO]:                                               
+    [19:28:05 INFO]: CarbonCPVP lost connection: Disconnected
+    [19:28:05 INFO]: [voicechat] Disconnecting client CarbonCPVP
+[18:28:08] > datapack list
+    datapack list
+    [19:28:06 INFO]: There are 4 data pack(s) enabled: [vanilla (built-in)], [file/bukkit (world)], [paper (built-in)], [file/rtpglobe (world)]
+    [19:28:06 INFO]: There are no more data packs available
+    [19:28:08 INFO]: [ChickenSMPAuth] Premium account verified: _EMK4_ (ce1ed553-1792-4fa6-b6ca-ad073671f50b)
+    [19:28:08 INFO]: UUID of player _EMK4_ is ce1ed553-1792-4fa6-b6ca-ad073671f50b
+[18:28:08] saved /plugins/Crates/crates/basic.yml (3135 bytes) -> files/s2-crate.yml
+[18:28:09] saved /plugins/FancyHolograms/config.yml (1049 bytes) -> files/s2-fhconf.yml
+[18:28:09] saved /plugins/Multiverse-Portals/config.yml (4871 bytes) -> files/s2-mvpconf.yml
