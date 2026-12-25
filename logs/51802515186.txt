@@ -1,0 +1,227 @@
+run 51802515186 – cheatguard since yesterday
+
+[14:51:22] server state: running, ram 4.3 GB, disk 64.8 GB
+[14:51:24] > list
+    [15:51:22 INFO]: CarbonCPVP issued server command: /admin
+    list
+    [15:51:22 INFO]: There are 6 of a max of 500 players online: _EMK4_, ySnqwy, 2acceike, Medium10, Globetroper42, CarbonCPVP
+    [15:51:23 INFO]: Medium10 issued server command: /flyspeed 10
+[14:51:24] ls /plugins/CheatGuard/data
+          119384  2026-12-25T15:50  history.jsonl
+[14:51:25] ls /logs
+          121936  2026-12-25T15:51  latest.log
+           33745  2026-12-25T15:19  2026-12-25-5.log.gz
+           27763  2026-12-25T14:12  2026-12-25-4.log.gz
+           97837  2026-12-25T12:10  2026-12-25-3.log.gz
+           26574  2026-12-25T01:00  2026-12-25-2.log.gz
+            4325  2026-12-25T00:10  2026-12-25-1.log.gz
+           27621  2026-12-25T00:00  2026-12-24-8.log.gz
+           16821  2026-12-24T22:00  2026-12-24-7.log.gz
+          165099  2026-12-24T21:59  2026-12-24-6.log.gz
+           43583  2026-12-24T15:47  2026-12-24-5.log.gz
+          100039  2026-12-24T14:25  2026-12-24-4.log.gz
+           81571  2026-12-24T13:02  2026-12-24-3.log.gz
+          228717  2026-12-24T12:10  2026-12-24-2.log.gz
+            9074  2026-12-24T00:10  2026-12-24-1.log.gz
+          295989  2026-12-24T00:00  2026-12-23-9.log.gz
+           22733  2026-12-23T15:18  2026-12-23-8.log.gz
+           17857  2026-12-23T14:35  2026-12-23-7.log.gz
+           15450  2026-12-23T13:50  2026-12-23-6.log.gz
+           17721  2026-12-23T13:23  2026-12-23-5.log.gz
+           15505  2026-12-23T12:10  2026-12-23-4.log.gz
+           14515  2026-12-23T10:10  2026-12-23-3.log.gz
+           14281  2026-12-23T09:58  2026-12-23-2.log.gz
+            5618  2026-12-23T09:32  2026-12-23-1.log.gz
+           13897  2026-12-22T20:20  2026-12-22-9.log.gz
+           16213  2026-12-22T20:04  2026-12-22-8.log.gz
+           15931  2026-12-22T18:51  2026-12-22-7.log.gz
+           15488  2026-12-22T18:24  2026-12-22-6.log.gz
+           13681  2026-12-22T17:53  2026-12-22-5.log.gz
+           16546  2026-12-22T14:30  2026-12-22-4.log.gz
+           17169  2026-12-22T14:11  2026-12-22-3.log.gz
+           14713  2026-12-22T12:10  2026-12-22-2.log.gz
+           20096  2026-12-23T00:00  2026-12-22-16.log.gz
+           21671  2026-12-22T23:12  2026-12-22-15.log.gz
+           14074  2026-12-22T22:41  2026-12-22-14.log.gz
+           17905  2026-12-22T22:33  2026-12-22-13.log.gz
+           61161  2026-12-22T21:20  2026-12-22-12.log.gz
+           59821  2026-12-22T20:55  2026-12-22-11.log.gz
+          115132  2026-12-22T20:49  2026-12-22-10.log.gz
+            2761  2026-12-22T00:10  2026-12-22-1.log.gz
+           48737  2026-12-22T00:00  2026-12-21-5.log.gz
+          126797  2026-12-21T19:29  2026-12-21-4.log.gz
+           57270  2026-12-21T15:40  2026-12-21-3.log.gz
+           23681  2026-12-21T12:10  2026-12-21-2.log.gz
+            3979  2026-12-21T00:10  2026-12-21-1.log.gz
+           33556  2026-12-20T15:01  2026-12-20-9.log.gz
+           44813  2026-12-20T14:24  2026-12-20-8.log.gz
+           27943  2026-12-20T13:33  2026-12-20-7.log.gz
+           43928  2026-12-20T13:12  2026-12-20-6.log.gz
+           31791  2026-12-20T12:37  2026-12-20-5.log.gz
+           42081  2026-12-20T12:10  2026-12-20-4.log.gz
+           46685  2026-12-20T10:59  2026-12-20-3.log.gz
+           19171  2026-12-20T01:55  2026-12-20-2.log.gz
+           42885  2026-12-21T00:00  2026-12-20-13.log.gz
+           84342  2026-12-20T20:56  2026-12-20-12.log.gz
+           53261  2026-12-20T19:45  2026-12-20-11.log.gz
+           97026  2026-12-20T18:40  2026-12-20-10.log.gz
+            3123  2026-12-20T00:10  2026-12-20-1.log.gz
+           17389  2026-12-19T19:05  2026-12-19-9.log.gz
+           29847  2026-12-19T18:59  2026-12-19-8.log.gz
+           16279  2026-12-19T17:51  2026-12-19-7.log.gz
+           17028  2026-12-19T17:42  2026-12-19-6.log.gz
+           20714  2026-12-19T17:30  2026-12-19-5.log.gz
+           15166  2026-12-19T12:10  2026-12-19-4.log.gz
+           13519  2026-12-19T09:53  2026-12-19-3.log.gz
+           15692  2026-12-19T09:47  2026-12-19-2.log.gz
+           72713  2026-12-20T00:00  2026-12-19-10.log.gz
+            3462  2026-12-19T00:10  2026-12-19-1.log.gz
+           11416  2026-12-19T00:00  2026-12-18-4.log.gz
+           18921  2026-12-18T22:36  2026-12-18-3.log.gz
+           14721  2026-12-18T12:10  2026-12-18-2.log.gz
+            3088  2026-12-18T00:10  2026-12-18-1.log.gz
+           20025  2026-12-18T00:00  2026-12-17-3.log.gz
+           15558  2026-12-17T12:10  2026-12-17-2.log.gz
+            3659  2026-12-17T00:10  2026-12-17-1.log.gz
+           32090  2026-12-17T00:00  2026-12-16-3.log.gz
+           16473  2026-12-16T12:10  2026-12-16-2.log.gz
+            2824  2026-12-16T00:10  2026-12-16-1.log.gz
+           15470  2026-12-16T00:00  2026-12-15-8.log.gz
+           22386  2026-12-15T19:58  2026-12-15-7.log.gz
+           20110  2026-12-15T18:07  2026-12-15-6.log.gz
+           21871  2026-12-15T17:02  2026-12-15-5.log.gz
+           15040  2026-12-15T16:21  2026-12-15-4.log.gz
+           24108  2026-12-15T16:15  2026-12-15-3.log.gz
+           14954  2026-12-15T12:10  2026-12-15-2.log.gz
+            3304  2026-12-15T00:10  2026-12-15-1.log.gz
+           39474  2026-12-14T23:36  2026-12-14-9.log.gz
+           12954  2026-12-14T16:07  2026-12-14-8.log.gz
+           17425  2026-12-14T15:49  2026-12-14-7.log.gz
+           14105  2026-12-14T15:02  2026-12-14-6.log.gz
+           29016  2026-12-14T14:51  2026-12-14-5.log.gz
+           16340  2026-12-14T12:10  2026-12-14-4.log.gz
+           12858  2026-12-14T00:20  2026-12-14-3.log.gz
+           12730  2026-12-14T00:12  2026-12-14-2.log.gz
+           11316  2026-12-15T00:00  2026-12-14-10.log.gz
+            2709  2026-12-14T00:10  2026-12-14-1.log.gz
+           14033  2026-12-13T15:15  2026-12-13-9.log.gz
+           12919  2026-12-13T15:06  2026-12-13-8.log.gz
+           12799  2026-12-13T15:01  2026-12-13-7.log.gz
+           13852  2026-12-13T14:57  2026-12-13-6.log.gz
+           15696  2026-12-13T13:58  2026-12-13-5.log.gz
+           14637  2026-12-13T13:51  2026-12-13-4.log.gz
+           34790  2026-12-13T12:10  2026-12-13-3.log.gz
+           10934  2026-12-14T00:00  2026-12-13-25.log.gz
+           13339  2026-12-13T23:51  2026-12-13-24.log.gz
+           15227  2026-12-13T22:40  2026-12-13-23.log.gz
+           14759  2026-12-13T20:06  2026-12-13-22.log.gz
+           13471  2026-12-13T18:13  2026-12-13-21.log.gz
+           14114  2026-12-13T18:05  2026-12-13-20.log.gz
+           12357  2026-12-13T02:18  2026-12-13-2.log.gz
+           13114  2026-12-13T17:37  2026-12-13-19.log.gz
+           13702  2026-12-13T17:33  2026-12-13-18.log.gz
+           14023  2026-12-13T17:26  2026-12-13-17.log.gz
+           12522  2026-12-13T17:16  2026-12-13-16.log.gz
+           13988  2026-12-13T17:00  2026-12-13-15.log.gz
+           13211  2026-12-13T16:10  2026-12-13-14.log.gz
+           13620  2026-12-13T16:05  2026-12-13-13.log.gz
+           13036  2026-12-13T15:34  2026-12-13-12.log.gz
+           13183  2026-12-13T15:26  2026-12-13-11.log.gz
+           14722  2026-12-13T15:18  2026-12-13-10.log.gz
+            2701  2026-12-13T00:10  2026-12-13-1.log.gz
+           15120  2026-12-12T18:22  2026-12-12-9.log.gz
+           15442  2026-12-12T18:08  2026-12-12-8.log.gz
+           13353  2026-12-12T17:55  2026-12-12-7.log.gz
+           14091  2026-12-12T17:49  2026-12-12-6.log.gz
+           15984  2026-12-12T17:25  2026-12-12-5.log.gz
+           13253  2026-12-12T17:11  2026-12-12-4.log.gz
+           20138  2026-12-12T17:07  2026-12-12-3.log.gz
+           12051  2026-12-13T00:00  2026-12-12-26.log.gz
+           15079  2026-12-12T22:53  2026-12-12-25.log.gz
+           13705  2026-12-12T22:33  2026-12-12-24.log.gz
+           13377  2026-12-12T22:26  2026-12-12-23.log.gz
+           13449  2026-12-12T22:21  2026-12-12-22.log.gz
+           14495  2026-12-12T22:12  2026-12-12-21.log.gz
+           13849  2026-12-12T22:06  2026-12-12-20.log.gz
+           16306  2026-12-12T12:10  2026-12-12-2.log.gz
+           14625  2026-12-12T22:03  2026-12-12-19.log.gz
+           14799  2026-12-12T21:58  2026-12-12-18.log.gz
+           24836  2026-12-12T21:53  2026-12-12-17.log.gz
+           18664  2026-12-12T20:34  2026-12-12-16.log.gz
+           15233  2026-12-12T19:54  2026-12-12-15.log.gz
+           14908  2026-12-12T19:50  2026-12-12-14.log.gz
+           15559  2026-12-12T19:45  2026-12-12-13.log.gz
+           18922  2026-12-12T19:19  2026-12-12-12.log.gz
+           13130  2026-12-12T18:36  2026-12-12-11.log.gz
+           16761  2026-12-12T18:33  2026-12-12-10.log.gz
+            2647  2026-12-12T00:10  2026-12-12-1.log.gz
+           19162  2026-12-11T20:19  2026-12-11-9.log.gz
+           12975  2026-12-11T18:37  2026-12-11-8.log.gz
+           25322  2026-12-11T18:35  2026-12-11-7.log.gz
+           16782  2026-12-11T15:59  2026-12-11-6.log.gz
+           13756  2026-12-11T15:56  2026-12-11-5.log.gz
+           19557  2026-12-11T15:48  2026-12-11-4.log.gz
+           16200  2026-12-11T14:34  2026-12-11-3.log.gz
+           15833  2026-12-11T12:10  2026-12-11-2.log.gz
+           17045  2026-12-12T00:00  2026-12-11-10.log.gz
+            2529  2026-12-11T00:10  2026-12-11-1.log.gz
+           11583  2026-12-11T00:00  2026-12-10-2.log.gz
+           13500  2026-12-10T20:41  2026-12-10-1.log.gz
+[14:51:26] > sus
+    sus
+    [15:51:25 INFO]: SUS » Most flagged players:
+    [15:51:25 INFO]: 1. _EMK4_ - 3832 pts | Simulation (A) x761, BadPackets (A) x562 ● [x]
+    [15:51:25 INFO]: 2. kyngzx2 - 1718 pts | Simulation (A) x1494, AntiKB (A) x325 [x]
+    [15:51:25 INFO]: 3. Medium10 - 1536.5 pts | Simulation (A) x1592, FastBreak (A) x210 ● [x]
+    [15:51:25 INFO]: 4. __nvm_ - 1493 pts | Hitboxes (A) x500, InvalidInteractCursor (A) x492 [x]
+    [15:51:25 INFO]: 5. IchBinVerity - 1173.5 pts | Simulation (A) x488, Hitboxes (A) x108 [x]
+    [15:51:25 INFO]: 6. BanPending - 1039 pts | Simulation (A) x1530, AirLiquidBreak (A) x118 [x]
+    [15:51:25 INFO]: 7. Gurkibroky17 - 955.5 pts | Post (A) x411, Simulation (A) x242 [x]
+    [15:51:25 INFO]: 8. Linus3103 - 837 pts | Simulation (A) x315, FastBreak (A) x116 [x]
+    [15:51:25 INFO]: 9. 3s2s - 668.5 pts | Simulation (A) x278, Phase (A) x221 [x]
+    [15:51:25 INFO]: 10. xdenis20 - 572 pts | Simulation (A) x345, RotationPlace (A) x158 [x]
+[14:51:27] log /logs/latest.log (7341 chars, grep CHEATGUARD|CheatGuard|cheatguard)
+-----8<-----
+ - AntiFlood (1.0.0), AttributeSwapFixer (1.0), Auction (1.0.22), AuraOwner (1.0.0), AxiomPaper (6.0.1+1.21.11), CheatGuard (1.2.2), ChickenQuests (1.0.0), ChickenSMPAC (2.1.2), ChickenSMPAC-plus (1.10.0), ChickenSMPAdmin (1.0.0), ChickenSMPAirdrop (1.0.0), ChickenSMPAntiLag (1.0.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPAutoFish (1.0.0), ChickenSMPBoards (1.25.2), ChickenSMPBorderFix (1.1.0), ChickenSMPBoss (1.0.4), ChickenSMPCPvP (1.0.1), ChickenSMPChat (1.0.0), ChickenSMPChickenRun (1.0.0), ChickenSMPCodes (1.0.0), ChickenSMPDaily (1.2.0), ChickenSMPDuels (1.0.0), ChickenSMPDungeons (1.10.0), ChickenSMPEnderchest (1.0.0), ChickenSMPEvents (1.16.0), ChickenSMPExtras (1.8.0), ChickenSMPFarms (1.1.0), ChickenSMPGifts (1.1.1), ChickenSMPGuiClean (1.2.0), ChickenSMPInput (1.0.0), ChickenSMPJoinAlert (1.0.0), ChickenSMPKeyAll (1.2.2), ChickenSMPKillEffects (5.0.0), ChickenSMPLagGuard (1.0.0), ChickenSMPLogo (1.0.1), ChickenSMPMiniGames (1.0.0), ChickenSMPMoneyBat (1.0.1), ChickenSMPNewYear (1.0.0), ChickenSMPNick (1.2.3), ChickenSMPNpcFX (1.4.0), ChickenSMPPackHost (1.3.0), ChickenSMPPayHistory (1.0.0), ChickenSMPReferral (1.0.0), ChickenSMPRestart (1.0.0), ChickenSMPShield (1.1.0), ChickenSMPSign (1.3.0), ChickenSMPSpawn (1.0.0), ChickenSMPStocks (4.0.0), ChickenSMPTotemPop (1.0.0), ChickenSMPTpAll (1.0.0), ChickenSMPWebAdmin (1.0.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.0.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.1), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LowestPrefix (1.1.0), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), RtpLock (1.0.1), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
+[15:19:32] [Server thread/INFO]: [CheatGuard] Loading server plugin CheatGuard v1.2.2
+[15:19:41] [Server thread/INFO]: [CheatGuard] Enabling CheatGuard v1.2.2
+[15:19:41] [Server thread/INFO]: [CheatGuard] Bedrock players are recognised by: GeyserApiBase + FloodgateApi
+[15:19:41] [Server thread/INFO]: [CheatGuard] ModDetector is not used.
+[15:19:41] [Server thread/INFO]: [CheatGuard] observe-only is on: nobody is set back or punished.
+[15:22:31] [Folia Async Scheduler Thread #11/INFO]: [CheatGuard] BanPending failed Fly x1 (1.132 blocks too high, 28 ticks in the air)
+[15:22:32] [Folia Async Scheduler Thread #4/INFO]: [CheatGuard] 2acceike failed Speed x1 (0.302 blocks too far per tick)
+[15:22:33] [Folia Async Scheduler Thread #11/INFO]: [CheatGuard] ySnqwy failed Scaffold x1 (looked 0.53 blocks past the block)
+[15:22:34] [Folia Async Scheduler Thread #4/INFO]: [CheatGuard] BanPending failed Fly x1.9 (0.875 blocks too high, 30 ticks in the air)
+[15:22:34] [Folia Async Scheduler Thread #4/INFO]: [CheatGuard] 2acceike failed Speed x1.9 (0.248 blocks too far per tick)
+[15:22:53] [Folia Async Scheduler Thread #4/INFO]: [CheatGuard] 2acceike failed Speed x2.3 (0.427 blocks too far per tick)
+[15:22:53] [Folia Async Scheduler Thread #4/INFO]: [CheatGuard] BanPending failed Fly x2.3 (1.075 blocks too high, 27 ticks in the air)
+[15:23:12] [Folia Async Scheduler Thread #11/INFO]: [CheatGuard] ySnqwy failed Scaffold x1 (looked 0.32 blocks past the block)
+[15:23:18] [Folia Async Scheduler Thread #14/INFO]: [CheatGuard] ySnqwy failed Scaffold x1.8 (looked 1.07 blocks past the block)
+[15:23:27] [Folia Async Scheduler Thread #15/INFO]: [CheatGuard] BanPending failed Fly x2.1 (1.132 blocks too high, 53 ticks in the air)
+[15:24:10] [Folia Async Scheduler Thread #4/INFO]: [CheatGuard] ySnqwy failed Scaffold x1 (looked 0.28 blocks past the block)
+[15:24:13] [Folia Async Scheduler Thread #15/INFO]: [CheatGuard] ySnqwy failed Scaffold x1.9 (looked 0.49 blocks past the block)
+[15:25:04] [Folia Async Scheduler Thread #13/INFO]: [CheatGuard] 2acceike failed Timer x1 (runs 145 ms ahead of the server)
+[15:25:17] [Folia Async Scheduler Thread #18/INFO]: [CheatGuard] Globetroper42 failed Speed x1 (0.041 blocks too far per tick)
+[15:25:19] [Folia Async Scheduler Thread #18/INFO]: [CheatGuard] BanPending failed Fly x1 (1.075 blocks too high, 53 ticks in the air)
+[15:25:21] [Folia Async Scheduler Thread #18/INFO]: [CheatGuard] 2acceike failed BadPackets x1 (moved more than once in a tick)
+[15:25:26] [Folia Async Scheduler Thread #14/INFO]: [CheatGuard] ySnqwy failed Scaffold x1 (looked 0.31 blocks past the block)
+[15:25:56] [Folia Async Scheduler Thread #17/INFO]: [CheatGuard] BanPending failed Fly x1 (0.771 blocks too high, 49 ticks in the air)
+[15:30:11] [Folia Async Scheduler Thread #20/INFO]: [CheatGuard] ySnqwy failed AutoCrystal x1 (hit a crystal 1 ticks after it appeared)
+[15:30:13] [Folia Async Scheduler Thread #14/INFO]: [CheatGuard] ySnqwy failed Scaffold x1 (looked 0.84 blocks past the block)
+[15:30:30] [Folia Async Scheduler Thread #20/INFO]: [CheatGuard] BanPending failed AutoCrystal x1 (hit a crystal 0 ticks after it appeared)
+[15:33:43] [Folia Async Scheduler Thread #23/INFO]: [CheatGuard] ySnqwy failed Scaffold x1 (looked 0.58 blocks past the block)
+[15:34:13] [Folia Async Scheduler Thread #20/INFO]: [CheatGuard] Medium10 failed AutoCrystal x1 (hit a crystal 1 ticks after it appeared)
+[15:34:17] [Folia Async Scheduler Thread #20/INFO]: [CheatGuard] ySnqwy failed AutoCrystal x1 (hit a crystal 0 ticks after it appeared)
+[15:34:17] [Folia Async Scheduler Thread #20/INFO]: [CheatGuard] ySnqwy failed Scaffold x1 (looked 0.41 blocks past the block)
+[15:34:40] [Folia Async Scheduler Thread #26/INFO]: [CheatGuard] ySnqwy failed Scaffold x1.2 (looked 0.26 blocks past the block)
+[15:35:34] [Folia Async Scheduler Thread #20/INFO]: [CheatGuard] BanPending failed AutoCrystal x1 (hit a crystal 0 ticks after it appeared)
+[15:38:37] [Folia Async Scheduler Thread #27/INFO]: [CheatGuard] LukiTheWall failed AutoCrystal x1 (hit a crystal 1 ticks after it appeared)
+[15:38:50] [Folia Async Scheduler Thread #31/INFO]: [CheatGuard] LukiTheWall failed AutoCrystal x1.6 (hit a crystal 1 ticks after it appeared)
+[15:39:22] [Folia Async Scheduler Thread #31/INFO]: [CheatGuard] ySnqwy failed Scaffold x1 (looked 0.72 blocks past the block)
+[15:39:55] [Folia Async Scheduler Thread #34/INFO]: [CheatGuard] LukiTheWall failed KillAura x1 (follows moves of the enemy in the same tick, 21% of the way)
+[15:40:45] [Folia Async Scheduler Thread #36/INFO]: [CheatGuard] ySnqwy failed Scaffold x1 (clicked inside of a block)
+[15:41:53] [Folia Async Scheduler Thread #36/INFO]: [CheatGuard] LukiTheWall failed AutoCrystal x1 (hit a crystal 1 ticks after it appeared)
+[15:42:50] [Folia Async Scheduler Thread #39/INFO]: [CheatGuard] LukiTheWall failed AutoCrystal x1 (hit a crystal 0 ticks after it appeared)
+[15:50:39] [Folia Async Scheduler Thread #55/INFO]: [CheatGuard] Medium10 failed AirPlace x1 (clicked on air)
+[15:50:46] [Folia Async Scheduler Thread #55/INFO]: [CheatGuard] Medium10 failed AirPlace x1.8 (clicked on air)
+-----8<-----
