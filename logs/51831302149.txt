@@ -1,0 +1,104 @@
+run 51831302149 – spawn setup: read 7
+
+[18:45:22] server state: running, ram 4.7 GB, disk 64.8 GB
+[18:45:23] sha1 /plugins/ChickenSMPAC-plus.jar c86c2b783ba2cc1754c5af585c78efebf0c32eda 141079
+[18:45:25] > execute in minecraft:spawn1 run data get block -203 -51 413
+    execute in minecraft:spawn1 run data get block -203 -51 413
+    [19:45:23 INFO]: -203, -51, 413 has the following block data: {z: 413, id: "minecraft:shulker_box", y: -51, x: -203, components: {}}
+[18:45:26] > execute in minecraft:spawn1 run data get block -198 -51 405
+    execute in minecraft:spawn1 run data get block -198 -51 405
+    [19:45:25 INFO]: -198, -51, 405 has the following block data: {z: 405, id: "minecraft:shulker_box", y: -51, x: -198, components: {}}
+[18:45:28] > execute in minecraft:spawn1 run data get block -192 -51 404
+    execute in minecraft:spawn1 run data get block -192 -51 404
+    [19:45:26 INFO]: -192, -51, 404 has the following block data: {z: 404, id: "minecraft:shulker_box", y: -51, x: -192, components: {}}
+[18:45:30] > execute in minecraft:spawn1 if block -203 -51 413 minecraft:chest
+    execute in minecraft:spawn1 if block -203 -51 413 minecraft:chest
+    [19:45:28 INFO]: Test failed
+[18:45:31] > execute in minecraft:spawn1 if block -203 -51 413 minecraft:ender_chest
+    execute in minecraft:spawn1 if block -203 -51 413 minecraft:ender_chest
+    [19:45:30 INFO]: Test failed
+[18:45:33] > execute in minecraft:spawn1 if block -203 -51 413 minecraft:barrier
+    execute in minecraft:spawn1 if block -203 -51 413 minecraft:barrier
+    [19:45:31 INFO]: Test failed
+[18:45:35] > execute in minecraft:spawn1 if block -203 -51 413 minecraft:player_head
+    execute in minecraft:spawn1 if block -203 -51 413 minecraft:player_head
+    [19:45:33 INFO]: Test failed
+[18:45:36] > execute in minecraft:spawn1 run execute as @e[type=item_display,tag=rtp_globe,limit=1] run data get entity @s
+    execute in minecraft:spawn1 run execute as @e[type=item_display,tag=rtp_globe,limit=1] run data get entity @s
+[18:45:36] ls /world/datapacks/rtpglobe/data/rtpglobe/function
+             792  2026-10-31T01:52  step.mcfunction
+             128  2026-10-31T01:52  loop.mcfunction
+              85  2026-10-31T01:52  load.mcfunction.bak-2026-12-22-fps
+             135  2026-12-22T20:53  load.mcfunction
+    d       4096  2026-12-22T20:53  crates
+[18:45:38] > rg flags -w Spawn2 __global__
+    rg flags -w Spawn2 __global__
+    [19:45:37 INFO]: ------------ Flags for __global__ ------------
+    passthrough* ............................................Allow Deny 
+    nonplayer-protection-domains ............................String 
+    build* ..................................................Allow Deny 
+    block-break .............................................Allow Deny 
+    block-place .............................................Allow Deny 
+    use .....................................................Allow Deny 
+    interact ................................................Allow Deny 
+    damage-animals ..........................................Allow Deny 
+    pvp .....................................................Allow Deny 
+    sleep ...................................................Allow Deny 
+    respawn-anchors .........................................Allow Deny 
+    tnt .....................................................Allow Deny 
+    chest-access ............................................Allow Deny 
+    vehicle-place ...........................................Allow Deny 
+    vehicle-destroy .........................................Allow Deny 
+    lighter .................................................Allow Deny 
+    ride ....................................................Allow Deny 
+    potion-splash ...........................................Allow Deny 
+    --------------- Page 1 of 6 >>> ---------------
+[18:45:40] > lp group hero meta info
+    lp group hero meta info
+    [19:45:38 INFO]: [LP] hero (Plus)'s Prefixes
+    [19:45:38 INFO]: [LP] -> 2 - 'PLUS ✦ ' (inherited from self) 
+    [19:45:38 INFO]: [LP] -> 1 - '' (inherited from default) 
+    [19:45:38 INFO]: [LP] hero (Plus)'s Suffixes
+    [19:45:39 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from default) 
+    [19:45:39 INFO]: [LP] hero (Plus)'s Meta
+    [19:45:39 INFO]: [LP] -> npcrank = 'PLUS ✦ ' (inherited from self) 
+    [19:45:39 INFO]: [LP] -> scorerank = 'PLUS ✦' (inherited from self) 
+    [19:45:39 INFO]: [LP] -> default = 'true' (inherited from default) 
+    [19:45:39 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from default) 
+    [19:45:39 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from default) 
+    [19:45:39 INFO]: Klopps_der_Mops issued server command: /afk
+[18:45:42] > mv info Spawn2
+    mv info Spawn2
+    [19:45:40 INFO]: ---- World Info: Spawn2 ----
+    [19:45:40 INFO]: World Key: minecraft:spawn2
+    [19:45:40 INFO]: World Name: Spawn2
+    [19:45:40 INFO]: World Alias: empty
+    [19:45:40 INFO]: World UID: 7dd10f72-e869-43b8-9575-08e5b6773d74
+    [19:45:40 INFO]: Game Mode: SURVIVAL
+    [19:45:40 INFO]: Difficulty: EASY
+    [19:45:40 INFO]: Spawn Location: X: 0 Y: 65 Z: 14 P: 0 Y: -180
+    [19:45:40 INFO]: Respawn World: empty
+    [19:45:40 INFO]: Bed Respawn: true
+    [19:45:40 INFO]: Anchor Respawn: true
+    [19:45:40 INFO]: Seed: -6368977799475055518
+    [19:45:40 INFO]: Environment: NORMAL
+    [19:45:40 INFO]: World Type: FLAT
+    [19:45:40 INFO]: Biome: empty
+    [19:45:40 INFO]: Generator: empty
+    [19:45:40 INFO]: Generator Settings: empty
+    [19:45:40 INFO]: Generate Structures: false
+    [19:45:40 INFO]: Auto Load: true
+    [19:45:40 INFO]: Keep Spawn In Memory: false
+    [19:45:40 INFO]: Entry Fee: FREE!
+    [19:45:40 INFO]: World Scale: 1.0
+    [19:45:40 INFO]: Weather Enabled: true
+    [19:45:40 INFO]: Allow Flight: true
+    [19:45:40 INFO]: Grant Advancements: true
+    [19:45:40 INFO]: Auto Heal: true
+    [19:45:40 INFO]: Hunger Depletes: true
+    [19:45:40 INFO]: PVP Enabled: true
+    [19:45:40 INFO]: Portal Form: ALL
+    [19:45:40 INFO]: Player Limit: -1
+    [19:45:40 INFO]: World Blacklist: empty
+[18:45:44] waited 2s
+    [19:45:42 INFO]: Klopps_der_Mops issued server command: /afkmenu
