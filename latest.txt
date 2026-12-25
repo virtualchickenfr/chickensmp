@@ -1,91 +1,141 @@
-run 51831436614 – spawn setup: read 8
+run 51832382751 – Spawn2: new version of the world
 
-[18:46:24] server state: running, ram 4.7 GB, disk 64.8 GB
-[18:46:24] ls /world/datapacks/rtpglobe/data/rtpglobe/function/crates
-             176  2026-12-20T19:49  tick.mcfunction.bak-2026-12-22-fps
-              88  2026-12-20T19:49  tick.mcfunction.bak-2026-12-20-opt
-             176  2026-12-22T20:53  tick.mcfunction
-              80  2026-12-22T20:53  loop.mcfunction
-             511  2026-10-31T02:09  fx.mcfunction.bak-2026-12-22-fps
-             512  2026-12-22T20:53  fx.mcfunction
-             491  2026-10-31T02:09  c_supreme.mcfunction
-             486  2026-10-31T02:09  c_plus.mcfunction
-             493  2026-10-31T02:09  c_crimson.mcfunction
-             489  2026-10-31T02:09  c_core.mcfunction
-             493  2026-10-31T02:09  c_cherry.mcfunction
-             497  2026-10-31T02:09  c_basic.mcfunction
-[18:46:24] read /world/datapacks/rtpglobe/data/rtpglobe/function/step.mcfunction (792 chars)
------8<-----
-scoreboard players add @s rtp_spin 1
-execute if score @s rtp_spin matches 4.. run scoreboard players set @s rtp_spin 0
-execute if score @s rtp_spin matches 0 run data merge entity @s {start_interpolation:0,interpolation_duration:20,transformation:{left_rotation:[0f,0f,0f,1f]}}
-execute if score @s rtp_spin matches 1 run data merge entity @s {start_interpolation:0,interpolation_duration:20,transformation:{left_rotation:[0f,0.70710677f,0f,0.70710677f]}}
-execute if score @s rtp_spin matches 2 run data merge entity @s {start_interpolation:0,interpolation_duration:20,transformation:{left_rotation:[0f,1f,0f,0f]}}
-execute if score @s rtp_spin matches 3 run data merge entity @s {start_interpolation:0,interpolation_duration:20,transformation:{left_rotation:[0f,0.70710677f,0f,-0.70710677f]}}
+[18:54:28] server state: running, ram 4.6 GB, disk 64.8 GB
+[18:54:29] sha1 /plugins/FancyHolograms/holograms.yml 74348b98273c3568076555c188360249aac6dc29 8498
+[18:54:29] sha1 /plugins/Tidal/regions.yml 8966d56dfa86d52272bb34674d885a358f169e7c 123
+[18:54:30] ls /Spawn2
+              16  2026-12-25T19:11  uid.dat
+               3  2026-12-25T19:11  session.lock
+             326  2026-12-25T19:11  paper-world.yml
+            1582  2026-12-25T19:49  level.dat_old
+            1585  2026-12-25T19:54  level.dat
+    d       4096  2026-12-25T19:14  data
+    d       4096  2026-12-25T19:10  poi
+    d       4096  2026-12-25T19:10  region
+[18:54:30] ls /Spawn2/region
+         4092731  2026-12-25T19:43  r.0.0.mca
+         4087889  2026-12-25T19:43  r.0.-1.mca
+         4136987  2026-12-25T19:34  r.-1.0.mca
+         4309102  2026-12-25T19:34  r.-1.-1.mca
+[18:54:32] > mv who Spawn2
+    mv who Spawn2
+    [19:54:30 INFO]: ====[ Multiverse World Players List ]====
+    [19:54:30 INFO]: Spawn2: empty
+[18:54:34] waited 2s
+[18:54:35] > mv unload Spawn2
+    mv unload Spawn2
+    [19:54:34 INFO]: Unloading world 'Spawn2'...
+    [19:54:34 INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Unloading holograms for world Spawn2
+    [19:54:34 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'Spawn2'
+    [19:54:34 INFO]: [ChunkHolderManager] Halted chunk system for world 'Spawn2'
+    [19:54:34 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'Spawn2'
+    [19:54:34 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'Spawn2' in 0.00s
+    [19:54:34 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'Spawn2'
+    [19:54:34 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'Spawn2'
+    [19:54:34 INFO]: World 'Spawn2' unloaded!
+[18:54:39] waited 4s
+    [19:54:37 INFO]: FAKE_Lukas14 issued server command: /rtp
+    [19:54:38 INFO]: FAKE_Lukas14 issued server command: /rtp world
+[18:54:40] renamed /Spawn2/region -> region-bak-2026-12-25
+[18:54:40] renamed /Spawn2/poi -> poi-bak-2026-12-25
+[18:54:40] api POST /files/create-folder
 
------8<-----
-[18:46:25] read /world/datapacks/rtpglobe/data/rtpglobe/function/loop.mcfunction (128 chars)
------8<-----
-execute as @e[type=minecraft:item_display,tag=rtp_globe] run function rtpglobe:step
-schedule function rtpglobe:loop 20t replace
+[18:54:41] api POST /files/create-folder
 
------8<-----
-[18:46:25] read /world/datapacks/rtpglobe/data/rtpglobe/function/load.mcfunction (135 chars)
------8<-----
-scoreboard objectives add rtp_spin dummy
-schedule function rtpglobe:loop 20t replace
-schedule function rtpglobe:crates/loop 2t replace
+[18:54:45] /Spawn2/region/r.-1.-1.mca: 2449408 bytes, arrived unchanged
+[18:54:45] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.-1.-1.mca -> /Spawn2/region/r.-1.-1.mca
+[18:54:48] /Spawn2/region/r.-1.0.mca: 2498560 bytes, arrived unchanged
+[18:54:48] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.-1.0.mca -> /Spawn2/region/r.-1.0.mca
+[18:54:51] /Spawn2/region/r.0.-1.mca: 2498560 bytes, arrived unchanged
+[18:54:51] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.0.-1.mca -> /Spawn2/region/r.0.-1.mca
+[18:54:54] /Spawn2/region/r.0.0.mca: 2629632 bytes, arrived unchanged
+[18:54:54] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/region/r.0.0.mca -> /Spawn2/region/r.0.0.mca
+[18:54:55] /Spawn2/poi/r.-1.-1.mca: 20480 bytes, arrived unchanged
+[18:54:55] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.-1.-1.mca -> /Spawn2/poi/r.-1.-1.mca
+[18:54:56] /Spawn2/poi/r.-1.0.mca: 12288 bytes, arrived unchanged
+[18:54:56] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.-1.0.mca -> /Spawn2/poi/r.-1.0.mca
+[18:54:58] /Spawn2/poi/r.0.-1.mca: 32768 bytes, arrived unchanged
+[18:54:58] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.0.-1.mca -> /Spawn2/poi/r.0.-1.mca
+[18:54:59] /Spawn2/poi/r.0.0.mca: 45056 bytes, arrived unchanged
+[18:54:59] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/worlds/Spawn2/poi/r.0.0.mca -> /Spawn2/poi/r.0.0.mca
+[18:54:59] api POST /files/chmod
 
------8<-----
-[18:46:25] ls /Spawn1/region
-          438272  2026-09-29T14:35  r.1.2.mca
-         2764800  2026-09-29T14:35  r.1.1.mca
-         2408448  2026-09-29T14:35  r.1.0.mca
-          696320  2026-09-29T14:35  r.1.-2.mca
-         2777088  2026-09-29T14:35  r.1.-1.mca
-          405504  2026-12-24T12:10  r.0.5.mca
-         4206592  2026-12-24T12:10  r.0.4.mca
-         1159168  2026-12-24T12:10  r.0.3.mca
-          974848  2026-12-23T13:23  r.0.2.mca
-         4210688  2026-12-25T19:32  r.0.1.mca
-         4243456  2026-12-25T19:33  r.0.0.mca
-          966656  2026-09-29T14:34  r.0.-2.mca
-         4227072  2026-12-20T14:18  r.0.-1.mca
-         1511424  2026-12-24T21:59  r.-9.1.mca
-         3379200  2026-12-24T21:59  r.-9.0.mca
-         1585152  2026-12-24T21:59  r.-8.1.mca
-         3284992  2026-12-24T21:59  r.-8.0.mca
-         1568768  2026-12-24T21:59  r.-7.1.mca
-         3293184  2026-12-24T21:59  r.-7.0.mca
-         1556480  2026-12-24T21:59  r.-6.1.mca
-         3284992  2026-12-24T21:59  r.-6.0.mca
-         1585152  2026-12-24T21:59  r.-5.1.mca
-         3284992  2026-12-24T21:59  r.-5.0.mca
-          745472  2026-12-21T19:29  r.-40.71.mca
-          118784  2026-12-21T19:29  r.-40.70.mca
-         1957888  2026-12-24T21:59  r.-4.1.mca
-         3665920  2026-12-24T21:59  r.-4.0.mca
-         1236992  2026-12-21T19:29  r.-39.71.mca
-          192512  2026-12-21T19:29  r.-39.70.mca
-         1884160  2026-12-24T21:59  r.-3.1.mca
-         4042752  2026-12-24T21:59  r.-3.0.mca
-          360448  2026-12-20T00:10  r.-3.-2.mca
-         2891776  2026-12-20T00:10  r.-3.-1.mca
-         1007616  2026-12-23T13:23  r.-2.2.mca
-         3035136  2026-12-24T21:59  r.-2.1.mca
-         4210688  2026-12-24T21:59  r.-2.0.mca
-          929792  2026-12-20T00:10  r.-2.-2.mca
-         4206592  2026-12-20T00:10  r.-2.-1.mca
-         1585152  2026-12-25T13:23  r.-11.1.mca
-         2957312  2026-12-25T13:23  r.-11.0.mca
-         1908736  2026-12-25T13:23  r.-10.1.mca
-         3756032  2026-12-25T13:23  r.-10.0.mca
-          167936  2026-12-24T12:10  r.-1.5.mca
-         1712128  2026-12-24T12:10  r.-1.4.mca
-          458752  2026-12-24T12:10  r.-1.3.mca
-         2371584  2026-12-23T13:12  r.-1.2.mca
-         4222976  2026-12-25T19:32  r.-1.1.mca
-         4358144  2026-12-25T19:44  r.-1.0.mca
-          786432  2026-09-29T14:32  r.-1.-2.mca
-         4198400  2026-12-20T14:18  r.-1.-1.mca
-[18:46:27] saved /Spawn1/region/r.-1.0.mca (4358144 bytes) -> files/s2-r.-1.0.mca
+[18:55:00] api POST /files/chmod
+
+[18:55:00] api POST /files/chmod
+
+[18:55:01] backup /plugins/WorldGuard/worlds/Spawn2/regions.yml -> /plugins/WorldGuard/worlds/Spawn2/regions.yml.bak-2026-12-25
+[18:55:01] wrote server-config/spawn2/setup/regions.yml -> /plugins/WorldGuard/worlds/Spawn2/regions.yml (744 chars)
+[18:55:02] > mv load Spawn2
+    mv load Spawn2
+    [19:55:01 INFO]: Loading world 'Spawn2'...
+    [19:55:01 INFO]: Loading 0 persistent chunks for world 'minecraft:spawn2'...
+    [19:55:01 INFO]: Prepared spawn area in 0 ms
+    [19:55:01 INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world Spawn2
+    [19:55:01 INFO]: World 'Spawn2' loaded!
+[18:55:07] waited 5s
+    [19:55:04 INFO]: FAKE_Lukas14 issued server command: /shop
+[18:55:10] > rg load -w Spawn2
+    rg load -w Spawn2
+    [19:55:08 INFO]: Loaded region data for 'Spawn2'
+[18:55:11] > rg info -w Spawn2 spawn
+    rg info -w Spawn2 spawn
+    [19:55:10 INFO]: ----------------- Region Info -----------------
+    Region: spawn (type=cuboid, priority=0)
+    Flags: invincible: ALLOW, wind-charge-burst: DENY, enderman-grief: DENY, pvp: DENY, tnt: DENY, chest-access: ALLOW, sleep: DENY, lighter: DENY, fall-damage: DENY, potion-splash: ALLOW, use: ALLOW, respawn-anchors: DENY, ride: DENY, vehicle-place: DENY
+    Owners: (none)
+    Members: (none)
+    Bounds: (-93, -64, -93) -> (93, 319, 93)
+    Any names suffixed by * are 'last seen names' and may not be up to date.
+[18:55:13] > execute in minecraft:spawn2 run forceload add -96 -80 96 96
+    execute in minecraft:spawn2 run forceload add -96 -80 96 96
+    [19:55:11 INFO]: Marked 156 chunks in minecraft:spawn2 from [-6, -5] to [6, 6] to be force loaded
+[18:55:17] waited 4s
+[18:55:19] > execute in minecraft:spawn2 if block 0 64 14 minecraft:gold_block
+    execute in minecraft:spawn2 if block 0 64 14 minecraft:gold_block
+    [19:55:17 INFO]: Test passed
+[18:55:21] > execute in minecraft:spawn2 if block 58 68 50 minecraft:lime_shulker_box
+    execute in minecraft:spawn2 if block 58 68 50 minecraft:lime_shulker_box
+    [19:55:19 INFO]: Test passed
+[18:55:22] > execute in minecraft:spawn2 if block -26 66 -44 minecraft:barrier
+    execute in minecraft:spawn2 if block -26 66 -44 minecraft:barrier
+    [19:55:21 INFO]: Test passed
+[18:55:23] ls /Spawn2/region
+         2629632  2026-12-25T19:54  r.0.0.mca
+         2498560  2026-12-25T19:54  r.0.-1.mca
+         2498560  2026-12-25T19:54  r.-1.0.mca
+         2449408  2026-12-25T19:54  r.-1.-1.mca
+[18:55:25] > mv info Spawn2
+    mv info Spawn2
+    [19:55:23 INFO]: ---- World Info: Spawn2 ----
+    [19:55:23 INFO]: World Key: minecraft:spawn2
+    [19:55:23 INFO]: World Name: Spawn2
+    [19:55:23 INFO]: World Alias: empty
+    [19:55:23 INFO]: World UID: 7dd10f72-e869-43b8-9575-08e5b6773d74
+    [19:55:23 INFO]: Game Mode: SURVIVAL
+    [19:55:23 INFO]: Difficulty: EASY
+    [19:55:23 INFO]: Spawn Location: X: 0 Y: 65 Z: 14 P: 0 Y: -180
+    [19:55:23 INFO]: Respawn World: empty
+    [19:55:23 INFO]: Bed Respawn: true
+    [19:55:23 INFO]: Anchor Respawn: true
+    [19:55:23 INFO]: Seed: -6368977799475055518
+    [19:55:23 INFO]: Environment: NORMAL
+    [19:55:23 INFO]: World Type: FLAT
+    [19:55:23 INFO]: Biome: empty
+    [19:55:23 INFO]: Generator: empty
+    [19:55:23 INFO]: Generator Settings: empty
+    [19:55:23 INFO]: Generate Structures: false
+    [19:55:23 INFO]: Auto Load: true
+    [19:55:23 INFO]: Keep Spawn In Memory: false
+    [19:55:23 INFO]: Entry Fee: FREE!
+    [19:55:23 INFO]: World Scale: 1.0
+    [19:55:23 INFO]: Weather Enabled: true
+    [19:55:23 INFO]: Allow Flight: true
+    [19:55:23 INFO]: Grant Advancements: true
+    [19:55:23 INFO]: Auto Heal: true
+    [19:55:23 INFO]: Hunger Depletes: true
+    [19:55:23 INFO]: PVP Enabled: true
+    [19:55:23 INFO]: Portal Form: ALL
+    [19:55:23 INFO]: Player Limit: -1
+    [19:55:23 INFO]: World Blacklist: empty
+[18:55:27] waited 2s
