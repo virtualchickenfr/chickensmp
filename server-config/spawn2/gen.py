@@ -60,7 +60,25 @@ for z in range(-46, -40):
     for x in range(-5, 6): P(x, 6, z, PAVE_M)
 for s in (-1, 1):
     for z in (-44, -50): toro(s * 9, 7, z, True)
-    path([(s * 8, -44), (s * 25, -44), (s * 32, -52), (s * 31, -60)] + ([(30, -82)] if s > 0 else []), 1.6, 'gravel')
+path([(8, -44), (20, -44), (25, -49), (24, -58), (24, -72), (27, -79)], 1.6, 'gravel'); path([(-8, -44), (-22, -44), (-29, -50), (-31, -58)], 1.6, 'gravel'); path([(24, -48), (32, -48), (37, -54), (38, -64), (37, -74), (33, -80)], 1.3, 'gravel')
+# --- pond garden east of the keep
+for x in range(24, 40):
+    for z in range(-80, -48):
+        e = ((x - 31) / 4.6) ** 2 + ((z + 63) / 9.5) ** 2 + .22 * math.sin(z * .55 + 1) + .12 * math.sin(x * 1.3 + z * .4)
+        if e < 1: P(x, 6, z, 'water[level=0]'); P(x, 5, z, 'gravel' if e > .55 else 'water[level=0]'); P(x, 4, z, 'gravel'); OCC[x + C, z + C] = True; [P(x, 7 + q, z, 'air') for q in range(3)]; P(x, 7, z, 'lily_pad') if RN.random() < .07 else None
+        elif e < 1.5:
+            OCC[x + C, z + C] = True
+            if RN.random() < .5: P(x, 6, z, ROCK_M); P(x, 7, z, pick('andesite_slab[type=bottom]', 'cobblestone_slab[type=bottom]', 'stone_slab[type=bottom]', 'mossy_cobblestone_slab[type=bottom]')) if RN.random() < .45 and not Q(x, 6, z).startswith('gravel') else None
+arched(25, -62, 37, -62, 2, 1, 7, 'spruce_planks', 'spruce_slab', 'spruce_fence', 'stripped_spruce_log[axis=y]', None); rock(29, -72, 2.2, 6); rock(34, -55, 1.8, 6); azumaya(33, -83, 6)
+toro(27, 7, -55, True); toro(35, 7, -70, True); toro(22, 7, -80, True)
+pine(37, -49, 0, 7); pine(25, -75, 0, 7); cherry(36, -76, 0, 7); occ(22, 41, -88, -78)
+# --- storehouse, well and flags in the west
+kura(-36, -50, 7, 3); well(-24, -51, 6); occ(-41, -40, -88, -40)
+for x in (-13, -18): F(x, 7, -48, x, 13, -48, 'dark_oak_fence'); F(x + 1, 9, -48, x + 1, 12, -48, 'blue_wool'); P(x + 1, 11, -48, 'white_wool'); P(x + 1, 13, -48, 'dark_oak_fence'); occ(x - 1, x + 2, -49, -47)
+cherry(-24, -58, 1, 7) if False else None; pine(-14, -43, 0, 7); pine(14, -43, 0, 7); toro(-20, 7, -47)
+# archery targets behind the small keep
+for x in (-37, -33, -29): F(x, 7, -86, x + 1, 8, -86, 'hay_block[axis=x]'); P(x, 9, -86, 'target'); P(x + 1, 9, -86, 'hay_block[axis=x]')
+occ(-39, -27, -88, -84)
 log('castle')
 # ================================================================ dungeon and event portal in the terrace wall
 def portal(cx, blk, lamp, col, nm, title, sub):
@@ -69,7 +87,7 @@ def portal(cx, blk, lamp, col, nm, title, sub):
             for z in range(Z1 - 7, Z1 + 3):
                 if abs(x - cx) <= 2 and y <= 5 - (abs(x - cx) == 2): P(x, y, z, 'air')
                 elif Q(x, y, z) != 'air': P(x, y, z, 'polished_blackstone_bricks')
-    F(cx - 2, 0, Z1 - 7, cx + 2, 0, Z1 + 2, 'polished_deepslate'); F(cx - 3, 0, Z1 - 8, cx + 3, 6, Z1 - 8, col); F(cx - 2, 1, Z1 - 7, cx + 2, 5, Z1 - 7, 'crying_obsidian' if col == 'obsidian' else col)
+    F(cx - 2, 0, Z1 - 7, cx + 2, 0, Z1 + 2, 'polished_deepslate'); F(cx - 3, 0, Z1 - 8, cx + 3, 5, Z1 - 8, col); [P(x, 6, Z1 - 8, 'polished_andesite') for x in range(cx - 3, cx + 4) if Q(x, 6, Z1 - 8) != 'grass_block']; F(cx - 2, 1, Z1 - 7, cx + 2, 5, Z1 - 7, 'crying_obsidian' if col == 'obsidian' else col)
     F(cx - 2, 1, Z1 - 6, cx + 2, 5, Z1 - 6, blk)
     if 'portal' in blk: F(cx - 2, 1, Z1 - 5, cx + 2, 5, Z1 - 5, 'barrier')      # nobody touches the real portal blocks; the trigger is in front
     for x in range(cx - 3, cx + 4):
@@ -77,7 +95,7 @@ def portal(cx, blk, lamp, col, nm, title, sub):
     lan(cx - 2, 4, Z1 - 1, 0, lamp); lan(cx + 2, 4, Z1 - 1, 0, lamp)
     for x in range(cx - 3, cx + 4):
         for z in range(Z1 - 8, Z1 + 1):
-            if Q(x, 6, z).startswith('gravel'): P(x, 6, z, 'polished_andesite')          # gravel would fall into the tunnel
+            if Q(x, 6, z).startswith(('gravel', 'dirt_mk')): P(x, 6, z, 'polished_andesite')          # gravel would fall into the tunnel
     ft = Fr(cx, 1, Z1 + 5); torii(ft, 4, 7, 1, plaque=False); plate(ft, 3, 5, 6); occ(cx - 8, cx + 8, Z1, Z1 + 7)
     label(*sg, s=2.9, s2=1.1) if (sg := (nm, ft, 0, 5, 0, title, sub)) else None
     for s in (-1, 1): toro(cx + s * 3, 1, Z1 + 8)
@@ -139,7 +157,9 @@ log('square')
 # ================================================================ market street (east)
 def paved(x0, x1, z0, z1):
     for x in range(x0, x1 + 1):
-        for z in range(z0, z1 + 1): P(x, 0, z, 'polished_andesite' if z in (z0, z1) else 'polished_deepslate' if abs(z - (z0 + z1) / 2) < .6 and x % 4 == 0 else PAVE_M)
+        for z in range(z0, z1 + 1):
+            o = abs(z - (z0 + z1) / 2); band = min(abs(x - q) for q in (40, 55, 70, 86)) <= 1
+            P(x, 0, z, 'polished_andesite' if o >= 8 else 'polished_deepslate' if o == 4 or band and o < 4 and min(abs(x - q) for q in (40, 55, 70, 86)) == 1 else 'smooth_stone' if o < 4 and band else PAVE_M if o < 4 else SIDE_M)
     occ(x0, x1, z0, z1)
 paved(23, 92, 6, 22)
 for x in range(23, 87):
@@ -224,6 +244,7 @@ occ(12, 40, 55, 65)
 sk = lambda x, z: x == ZX0 and 56 <= z <= 64
 lowwall(ZX0, ZZ0, ZX1, ZZ0, 1); lowwall(ZX0, ZZ1, ZX1, ZZ1, 1); lowwall(ZX0, ZZ0, ZX0, ZZ1, 1, sk); lowwall(ZX1, ZZ0, ZX1, ZZ1, 1); occ(ZX0 - 2, ZX1 + 2, ZZ0 - 2, ZZ1 + 2); ft = Fr(ZX0, 1, 60, 1); torii(ft, 5, 8, 1, plaque=False); plate(ft, 4, 6, 7); label('crates', ft, 0, 6, 0, '&#FCE300&lCRATES', '&fRight click a crate with your key', 3.1, 1.2)
 for x, z in ((36, 50), (36, 71)): P(x, 0, z, 'grass_block'); pine(x, z, 1, 1)
+for z in (51, 69): F(57, 3, z, 57, 9, z, 'air')       # the owners took these two pillars out, they hid the crates
 log('hall')
 # ================================================================ south-west: fishing lake
 teahouse(-42, 74, 1, 1);
@@ -267,7 +288,15 @@ exec(open('/home/claude/spawn2/ring.py').read())
 # ================================================================ green inside
 I2 = T.INN & (T.EDGE > 3)
 sz_ = lambda: int(RN.choice(4, p=(.2, .4, .3, .1)))
-scatter(I2 & (T.X < 0), 14, 12, lambda x, z: cherry(x, z, sz_()), 4); scatter(I2 & (T.X > 0), 12, 12, lambda x, z: cherry(x, z, sz_()), 4)
+def hanami(x, z):
+    """cherry tree with paper lanterns on short chains"""
+    s = sz_(); cherry(x, z, s); n = 0
+    for k in range(12):
+        an = k * 2.4; r = 1.5 + s * .8 + (k % 3) * .7; a, b = round(x + math.cos(an) * r), round(z + math.sin(an) * r); g_ = h(a, b) + 1
+        for q in range(g_ + 3, g_ + 8):
+            if air(a, q, b) and air(a, q - 1, b) and 'leaves' in Q(a, q + 1, b): P(a, q, b, 'iron_chain[axis=y]'); P(a, q - 1, b, 'lantern[hanging=true]'); n += 1; break
+        if n > s: break
+scatter(I2 & (T.X < 0), 14, 12, hanami, 4); scatter(I2 & (T.X > 0), 12, 12, hanami, 4)
 scatter(I2, 14, 11, lambda x, z: pine(x, z, 1), 3); scatter(I2, 16, 12, lambda x, z: rock(x, z, 1.3 + RN.random()), 2); scatter(I2, 22, 12, lambda x, z: toro(x, h(x, z) + 1, z), 1)
 green(I2 & ~OCC, .10, .02)
 # nothing grows in front of the boards
@@ -278,4 +307,12 @@ for bx, bz, r_, w_b in ((-15, -4, 0, 5), (15, -4, 0, 5), (-15, 33, 2, 7), (15, 3
             for q in range(1, 9):
                 if 'leaves' in fb.q(a, q, b): fb.p(a, q, b, 'air')
 log('green')
-resolve(T); finish(); save(); json.dump(dict(signs=SIGNS, npcs=NPCS), open('/home/claude/spawn2/out/setup.json', 'w'), ensure_ascii=False, indent=0); log('saved', len(V.palette), int((V.v > 0).sum()))
+resolve(T)
+# soften the steps of the mountain: slabs on rock, layers on snow
+for a, b in np.argwhere(T.isl & (T.mt >= .02) & (T.DW > 1) & (T.mpd > 2.2) & (T.led > 7.5)):
+    x, z = a - C, b - C; y = int(T.HT[a, b]); fr_ = float(T.hf[a, b]) - y + .5
+    if T.WAT[a, b] > -90 or not air(x, y + 1, z) or not any(T.HT[a + i, b + j] > y for i, j in DIR.values()): continue
+    q = Q(x, y, z)
+    if q == 'snow_block' and fr_ > .12: P(x, y + 1, z, f'snow[layers={max(1, min(7, round(fr_ * 8)))}]')
+    elif q in ('stone', 'andesite', 'tuff', 'cobbled_deepslate') and fr_ > .5: P(x, y + 1, z, q + '_slab[type=bottom]')
+finish(); save(); json.dump(dict(signs=SIGNS, npcs=NPCS), open('/home/claude/spawn2/out/setup.json', 'w'), ensure_ascii=False, indent=0); log('saved', len(V.palette), int((V.v > 0).sum()))

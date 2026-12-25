@@ -2,7 +2,7 @@
 import sys, numpy as np
 from scipy import ndimage
 from base import *
-WALL_M, PAVE_M, ROCK_M, MTN_M, GRAV_M, WILD_M, EDGE_M, FLOOR_M = 'stone_mk_wall', 'stone_mk_pave', 'stone_mk_rock', 'stone_mk_mtn', 'gravel_mk', 'dirt_mk_wild', 'dirt_mk_edge', 'stone_mk_plaza'
+WALL_M, PAVE_M, ROCK_M, MTN_M, GRAV_M, WILD_M, EDGE_M, FLOOR_M, SIDE_M = 'stone_mk_wall', 'stone_mk_pave', 'stone_mk_rock', 'stone_mk_mtn', 'gravel_mk', 'dirt_mk_wild', 'dirt_mk_edge', 'stone_mk_plaza', 'stone_mk_side'
 MKP = {'stone': PAVE_M, 'gravel': GRAV_M, 'wild': WILD_M}
 def noise(p, g, seed):
     """soft value noise 0..1 at the points p (n,3)"""
@@ -13,7 +13,7 @@ def noise(p, g, seed):
         o = o + w * a[i[:, 0] + d[0], i[:, 1] + d[1], i[:, 2] + d[2]]
     return np.clip((o - .5) * 1.7 + .5, 0, 1)
 def resolve(T):
-    v = V.v; ids = {q: V.index.get('minecraft:' + q) for q in (WALL_M, PAVE_M, ROCK_M, MTN_M, GRAV_M, WILD_M, EDGE_M, FLOOR_M)}
+    v = V.v; ids = {q: V.index.get('minecraft:' + q) for q in (WALL_M, PAVE_M, ROCK_M, MTN_M, GRAV_M, WILD_M, EDGE_M, FLOOR_M, SIDE_M)}
     gm = ndimage.minimum_filter(np.where(T.isl, T.HT, 99), 9); 
     def put(name, fn):
         i = ids[name]
@@ -37,6 +37,7 @@ def resolve(T):
         k = np.floor((y + 7 * a + 2.5 * b) / 4.5).astype(int) % 4; return pickw([((b < .16), 'cobbled_deepslate'), (k == 0, 'tuff'), (k == 1, 'andesite'), (k == 2, 'stone')], 'tuff')
     def grav(c, y, a, b, up): return pickw([(a > .7, 'andesite'), (b < .16, 'coarse_dirt')], 'gravel')
     def wild(c, y, a, b, up): return pickw([(a > .62, 'coarse_dirt'), (b > .84, 'gravel'), (~up, 'dirt')], 'dirt_path')
-    def edge(c, y, a, b, up): return pickw([(a > .5, 'coarse_dirt'), (~up, 'dirt')], 'dirt_path')
+    def edge(c, y, a, b, up): return pickw([(~up, 'dirt'), (a > .55, 'coarse_dirt')], 'gravel')
     def plaza(c, y, a, b, up): return pickw([(a > .68, 'andesite')], 'polished_andesite')
-    for n, f in ((WALL_M, wall), (PAVE_M, pave), (ROCK_M, rock), (MTN_M, mtn), (GRAV_M, grav), (WILD_M, wild), (EDGE_M, edge), (FLOOR_M, plaza)): put(n, f)
+    def side(c, y, a, b, up): return pickw([(a > .62, 'cobblestone'), (b > .78, 'andesite')], 'stone_bricks')
+    for n, f in ((WALL_M, wall), (PAVE_M, pave), (ROCK_M, rock), (MTN_M, mtn), (GRAV_M, grav), (WILD_M, wild), (EDGE_M, edge), (FLOOR_M, plaza), (SIDE_M, side)): put(n, f)

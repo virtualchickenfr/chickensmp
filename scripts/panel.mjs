@@ -219,7 +219,7 @@ try {
       if (op.grep) t = t.split('\n').filter((l) => new RegExp(op.grep, 'i').test(l)).join('\n');
       log(`read ${op.read} (${t.length} chars${op.grep ? ', grep ' + op.grep : ''})`);
       out.push('-----8<-----', t.length > 200000 ? t.slice(-200000) : t, '-----8<-----');
-    } else if (op.log) {
+    } else if (typeof op.log === 'string') {
       const u = JSON.parse(await api('/files/download?file=' + enc(op.log))).attributes.url;
       let buf = Buffer.from(await (await fetch(u)).arrayBuffer());
       if (op.log.endsWith('.gz')) buf = (await import('node:zlib')).gunzipSync(buf);
@@ -347,6 +347,10 @@ try {
       await sleep(5000);
       try { ws.terminate(); } catch {}
       for (let i = 0; i < 20; i++) { try { await connect(); break; } catch { await sleep(5000); } }
+    } else if (op.expect) {        // stops the whole run when none of the last console lines matches
+      const n = console_.slice(-(op.lines || 60)).some((l) => new RegExp(op.expect, 'i').test(l));
+      log(`expect ${op.expect}: ${n ? 'ok' : 'NOT FOUND'}`);
+      if (!n) throw new Error('expectation failed, nothing after this was done');
     } else if (op.until) await until(op.until, op.timeout);
     else log('unknown op: ' + JSON.stringify(op));
   }

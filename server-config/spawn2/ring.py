@@ -96,29 +96,50 @@ for x, z, r in ((112, 74, 0), (124, 74, 0)):
         for b in range(-11, 4):
             for q in range(h(x + a, z + b), y + 1): P(x + a, q, z + b, 'grass_block' if q == y else 'dirt')
     house(x, y, z, r, 5, 8, 1, 'cyan', THATCH, 1, False)
-# --- mountain: shrine on a ledge, crater
-a0 = [(100, -146), (84, -168), (56, -184)] if False else None
-pts = []; an = .1
-for i in range(150):       # path spiralling up
-    r = 40 - i * .235; x, z = T.MX + math.cos(an) * r, T.MZ + math.sin(an) * r; an += 1.25 / r
-    if on(x, z) and max(abs(x), abs(z)) > 97: pts.append((x, z))
-prev = None
-for x, z in pts:
-    y = h(x, z); y = y if prev is None else max(min(y, prev + 1), prev - 1); prev = y
-    for a in range(-1, 2):
-        for b in range(-1, 2):
-            X_, Z_ = round(x + a), round(z + b)
-            if not on(X_, Z_): continue
-            for q in range(min(h(X_, Z_), y - 1), y + 1): P(X_, q, Z_, GRAV_M)
-            for q in range(y + 1, y + 5): P(X_, q, Z_, 'air')
-sx, sz = pts[-1]; sy = prev
-for a in range(-6, 7):
-    for b in range(-6, 7):
-        x, z = round(sx) + a, round(sz) + b
-        if math.hypot(a, b) < 6.5:
-            for q in range(min(sy, h(x, z)) - 4, sy + 1): P(x, q, z, WALL_M)
-            for q in range(sy + 1, sy + 12): P(x, q, z, 'air')
-torii(Fr(round(sx), sy + 1, round(sz), 0), 3, 6, 1); toro(round(sx) - 4, sy + 1, round(sz) + 3); toro(round(sx) + 4, sy + 1, round(sz) + 3)
+# --- mountain: way up with lanterns, bridge over the waterfall, shrine on a ledge
+MPm = (T.mpd <= 1.9) & T.isl & ~T.SPR; OCC |= (T.mpd < 3.2) | (T.led < 8) | ((np.abs(T.Z - T.MZ) < 7) & (T.X > T.FX - 9) & (T.X < T.FX + 16))
+for a, b in np.argwhere(MPm):
+    x, z = a - C, b - C; y = h(x, z); P(x, y, z, GRAV_M if y > 20 else EDGE_M); P(x, y - 1, z, 'stone')
+    if any(MPm[a + i, b + j] and h(x + i, z + j) == y + 1 for i, j in DIR.values()): P(x, y + 1, z, 'cobblestone_slab[type=bottom]')
+nx = 0
+for i in range(8, len(T.MP) - 10):       # posts with lanterns on the valley side
+    x, z, q = T.MP[i]; nx += math.dist(T.MP[i][:2], T.MP[i - 1][:2]); r_ = math.hypot(x - T.MX, z - T.MZ); x, z = T.MX + (x - T.MX) * (1 + 2.4 / r_), T.MZ + (z - T.MZ) * (1 + 2.4 / r_); x, z = round(x), round(z)
+    if not on(x, z) or T.SPR[x + C, z + C]: continue
+    y = h(x, z) + 1
+    if abs(y - 1 - q) > 2: continue
+    if nx > 11: nx = 0; P(x, y - 1, z, 'cobblestone'); P(x, y, z, 'dark_oak_fence'); P(x, y + 1, z, 'dark_oak_fence'); P(x, y + 2, z, 'lantern[hanging=false]')
+    elif q > 12: PA(x, y, z, 'dark_oak_fence')
+FX, FH, FZ = T.FX, T.FH, T.MZ
+for x in range(FX - 1, FX + 3):          # deck over the stream
+    for z in range(FZ - 3, FZ + 4):
+        if abs(z - FZ) == 3 and Q(x, FH + 2, z).startswith('cobblestone_slab'): P(x, FH + 2, z, 'air')
+        if abs(z - FZ) <= 2: P(x, FH, z, 'spruce_planks'); [P(x, FH + q, z, 'air') for q in (1, 2, 3)]
+for x in (FX - 1, FX + 2):
+    for z in range(FZ - 2, FZ + 3): P(x, FH + 1, z, 'mangrove_fence')
+    for s in (-3, 3): P(x, FH + 1, FZ + s, RED); P(x, FH + 2, FZ + s, 'lantern[hanging=false]')
+for z in (-1, 0, 1):                      # spring out of the rock, long fall
+    P(FX - 7, FH + 5, FZ + z, 'water[level=0]'); P(FX - 8, FH + 5, FZ + z, 'tuff'); P(FX - 7, FH + 4, FZ + z, 'tuff'); [P(FX - 6, y, FZ + z, 'water[level=8]') for y in range(FH, FH + 6)]; P(FX - 7, FH + 6, FZ + z, 'air'); P(FX - 6, FH + 6, FZ + z, 'air')
+    P(FX + 2, FH - 1, FZ + z, 'water[level=0]'); [P(FX + 3, y, FZ + z, 'water[level=8]') for y in range(1, FH)]
+for s in (-2, 2): [P(FX - 6, y, FZ + s, 'mossy_cobblestone') for y in range(FH - 1, FH + 6)]; P(FX - 7, FH + 5, FZ + s, 'mossy_cobblestone')
+sx, sz, sy = round(T.LX), round(T.LZ), T.LH
+for a in range(-7, 8):
+    for b in range(-7, 8):
+        x, z = sx + a, sz + b; d = math.hypot(a, b)
+        if d < 6.6:
+            for q in range(min(sy - 1, h(x, z)) - 9, sy + 1):
+                if q > sy - 10 and (air(x, q, z) or d > 5 or q == sy): P(x, q, z, WALL_M if q < sy else PAVE_M)
+            for q in range(sy + 1, sy + 9): P(x, q, z, 'air')
+torii(Fr(sx, sy + 1, sz + 5, 0), 3, 6, 1); toro(sx - 4, sy + 1, sz + 3, True); toro(sx + 4, sy + 1, sz + 3, True)
+sh = Fr(sx, sy + 1, sz - 1); sh.f(-3, 0, -3, 3, 0, 2, 'polished_andesite'); sh.f(-1, 0, 3, 1, 0, 3, 'stone_brick_stairs[facing=north,half=bottom]')
+for a in (-2, 2):
+    for b in (-2, 1): sh.f(a, 1, b, a, 4, b, RED)
+sh.f(-1, 1, -2, 1, 3, -2, 'white_concrete'); [sh.f(a, 1, -1, a, 3, 0, 'white_concrete') for a in (-2, 2)]; sh.f(-2, 4, -2, 2, 4, 1, 'dark_oak_planks'); sh.f(0, 1, -1, 0, 1, -1, 'gold_block'); sh.p(0, 2, -1, 'bell[facing=south,attachment=floor]'); [sh.p(a, 1, -1, 'candle[candles=3,lit=true]') for a in (-1, 1)]; sh.p(0, 3, 1, 'lantern[hanging=true]')
+sh.roof(-5, 5, -5, 4, 4, TILE, 'irimoya', 'x', gable=2, pk='house', lift=2, orn='gold_block')
+for a, b in np.argwhere(T.isl & (T.mt > .05) & (T.HT < 40) & (T.HT > 3) & (T.mpd > 3) & (T.led > 9) & (T.WAT == -99) & (T.n3 > .2)):       # bushes on the ledges
+    x, z = a - C, b - C; y = h(x, z)
+    if RN.random() < .09 and Q(x, y, z) in ('stone', 'andesite', 'tuff', 'grass_block') and air(x, y + 1, z):
+        for i, j in ((0, 0), pick((1, 0), (0, 1)), pick((-1, 0), (0, -1), (0, 0))): PA(x + i, y + 1, z + j, pick('azalea_leaves', 'azalea_leaves', 'flowering_azalea_leaves') + '[distance=1,persistent=true,waterlogged=false]') if h(x + i, z + j) >= y - 1 else None
+scatter(T.isl & (T.mt > .05) & (T.mt < .55) & (T.DW > 6) & (T.HT < 26) & ~T.steep, 46, 5, lambda x, z: pine(x, z, 1 if RN.random() < .6 else 0), 1)
 # --- woods
 sz_ = lambda: int(RN.choice(4, p=(.22, .38, .28, .12)))
 scatter(OUTER & (T.X < -96) & (T.Z < 60), 34, 9, lambda x, z: pine(x, z, 2 if RN.random() < .5 else 1), 3)

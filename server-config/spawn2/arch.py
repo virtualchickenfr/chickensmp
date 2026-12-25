@@ -55,7 +55,10 @@ def lan(x, y, z, ch=0, s='lantern'):
 def lanu(x, y, z, n=7):
     """lantern directly under the next block above"""
     for q in range(y, y + n):
-        if air(x, q, z) and not air(x, q + 1, z): P(x, q, z, 'lantern[hanging=true]'); return
+        if air(x, q, z) and not air(x, q + 1, z):
+            u = Q(x, q + 1, z)
+            if ('stairs' in u and 'half=top' in u or 'type=top' in u) and air(x, q - 1, z): P(x, q, z, 'iron_chain[axis=y]'); q -= 1
+            P(x, q, z, 'lantern[hanging=true]'); return
 def torii(fr, w=3, hgt=7, th=1, plaque=True, col=RED):
     for s in (-1, 1):
         for i in range(th):
@@ -79,7 +82,7 @@ def torii(fr, w=3, hgt=7, th=1, plaque=True, col=RED):
 def wmid(o, step, n):
     """distance to the middle of the bay"""
     k = (o - (step / 2 if n % 2 else 0)) % step; return abs(k - step / 2)
-def walls(fr, x0, x1, z0, z1, y0, hgt, post='dark_oak_log[axis=y]', pan='white_concrete', beam='dark_oak_planks', step=3, win=None, winh=(1, 2), low=None, skip=(), winw=9, deep=None, shut=None, thin=1):
+def walls(fr, x0, x1, z0, z1, y0, hgt, post='dark_oak_log[axis=y]', pan='white_concrete', beam='dark_oak_planks', step=3, win=None, winh=(1, 2), low=None, skip=(), winw=9, deep=None, shut=None, thin=1, glow=None):
     """timber frame: posts, panels, beam on top; win = window block in the middle of every bay"""
     for (ax, c, lo, hi, f) in (('x', z1, x0, x1, 'south'), ('x', z0, x0, x1, 'north'), ('z', x0, z0, z1, 'west'), ('z', x1, z0, z1, 'east')):
         n = hi - lo; mid = (lo + hi) / 2
@@ -91,6 +94,7 @@ def walls(fr, x0, x1, z0, z1, y0, hgt, post='dark_oak_log[axis=y]', pan='white_c
                 if low and y == y0 and not isp: s = low
                 if win and not isp and y0 + winh[0] <= y <= y0 + winh[1] and (o + (step / 2 if n % 2 == 0 else 0)) % step <= winw / 2 - .0 + (0 if winw > 5 else -0) if False else win and not isp and y0 + winh[0] <= y <= y0 + winh[1] and wmid(o, step, n) < winw / 2: s = win
                 x, z = (i, c) if ax == 'x' else (c, i); fr.p(x, y, z, s)
+                if glow and s == win: o_ = 1 if c == min(z0, z1) and ax == 'x' or c == min(x0, x1) and ax == 'z' else -1; fr.p(*((i, y, c + o_) if ax == 'x' else (c + o_, y, i)), glow)
                 if deep and f in deep:          # second layer in front: posts, window sills, shutters, cornice
                     o_ = -1 if c == min(z0, z1) and ax == 'x' or c == min(x0, x1) and ax == 'z' else 1; X_, Z_ = (i, c + o_) if ax == 'x' else (c + o_, i); wo = post.split('_log')[0].replace('stripped_', '') if '_log' in post else 'dark_oak'
                     if isp and (i in (lo, hi) or round(o / step) % thin == 0): fr.pa(X_, y, Z_, post)
@@ -113,7 +117,7 @@ def keep(cx, cz, y, tiers, big=True):
     for i, (a, b, hh_, ov) in enumerate(tiers):
         last = i == len(tiers) - 1; pan = 'white_concrete' if not last else 'black_concrete'
         F(cx - a, y + yy - 1, cz - b, cx + a, y + yy - 1, cz + b, 'dark_oak_planks')
-        fr2 = Fr(cx, y + yy, cz); walls(fr2, -a, a, -b, b, 0, hh_, step=4, winw=1.5 if not last else 9, pan=pan, win='black_stained_glass_pane' if not last else 'gold_block', winh=((3, 4) if i == 0 else (2, 3) if i == 1 else (1, 2)) if not last else (3, 3), low='dark_oak_planks' if i < 2 else None, beam='dark_oak_planks' if last else 'white_concrete', post='dark_oak_log[axis=y]' if not last else 'polished_blackstone', deep=('south', 'north', 'east', 'west') if i < 2 and not last else None, thin=2)
+        fr2 = Fr(cx, y + yy, cz); walls(fr2, -a, a, -b, b, 0, hh_, step=4, winw=1.5 if not last else 9, pan=pan, glow='ochre_froglight' if 0 < i and not last else None, win=('black_stained_glass_pane' if i == 0 else 'brown_stained_glass_pane') if not last else 'gold_block', winh=((3, 4) if i == 0 else (2, 3) if i == 1 else (1, 2)) if not last else (3, 3), low='dark_oak_planks' if i < 2 else None, beam='dark_oak_planks' if last else 'white_concrete', post='dark_oak_log[axis=y]' if not last else 'polished_blackstone', deep=('south', 'north', 'east', 'west') if i < 2 and not last else None, thin=2)
         # two lower rows: dark boards
         if i < 2:
             for x in range(-a, a + 1):
@@ -137,6 +141,8 @@ def keep(cx, cz, y, tiers, big=True):
         if not last:
             na, nb = tiers[i + 1][0], tiers[i + 1][1]; hole = ov + (a - na) + 1
             t = roof(cx - a - ov, cx + a + ov, cz - b - ov, cz + b + ov, y + ry - 1, COPPER, 'hip', 'x', pk='castle', hole=hole, lift=4)
+            for sx in (-1, 1):
+                for sz in (-1, 1): LATE.append((cx + sx * (a + ov - 1), y + yy + 2, cz + sz * (b + ov - 1)))
             # white plaster under the eaves
             for x in range(-a - ov + 1, a + ov):
                 for z in range(-b - ov + 1, b + ov):
@@ -223,7 +229,7 @@ def pagoda(cx, cz, y):
     yy = y + 3; S = [6, 5, 5, 4, 4]
     for i, s in enumerate(S):
         hh_ = 5 if i == 0 else 4; F(cx - s, yy - 1, cz - s, cx + s, yy - 1, cz + s, 'dark_oak_planks'); fr = Fr(cx, yy, cz)
-        walls(fr, -s, s, -s, s, 0, hh_, post='stripped_mangrove_log[axis=y]', beam=RED, step=s if s < 6 else 3, pan='white_concrete', win='mangrove_fence' if i else 'mangrove_trapdoor[facing=south,open=true]' if False else 'white_stained_glass_pane', winh=(1, 1) if i else (1, 2))
+        walls(fr, -s, s, -s, s, 0, hh_, post='stripped_mangrove_log[axis=y]', beam=RED, step=s if s < 6 else 3, pan='white_concrete', win='mangrove_fence' if i else 'mangrove_trapdoor[facing=south,open=true]' if False else 'white_stained_glass_pane', winh=(1, 1) if i else (1, 2), glow='ochre_froglight' if i else None)
         if i == 0:
             for r in range(4): f = Fr(cx, yy, cz, r); f.f(-1, 0, s, 1, 2, s, 'air')
             fr.f(-s + 1, 0, -s + 1, s - 1, hh_ - 1, s - 1, 'air'); fr.f(-s + 1, -1, -s + 1, s - 1, -1, s - 1, 'spruce_planks'); fr.f(-1, -1, -s, 1, -1, s, 'red_wool'); fr.f(-s, -1, -1, s, -1, 1, 'red_wool')
@@ -580,3 +586,35 @@ def pier(x0, z0, x1, z1, w=1, y=0):
                 while Q(x, q, z).startswith('water'): P(x, q, z, 'spruce_fence[waterlogged=true]'); q -= 1
                 P(x, y + 1, z, 'spruce_fence'); 
                 if (i - a) % 8 == 0: P(x, y + 2, z, 'lantern[hanging=false]')
+
+def kura(cx, cz, y, r=0):
+    """storehouse: white plaster, dark board base, thick gable roof"""
+    fr = Fr(cx, y, cz, r); fr.occ(-5, 5, -6, 7); fr.f(-4, -1, -5, 4, -1, 5, 'polished_andesite'); fr.f(-3, 0, -4, 3, 0, 4, 'spruce_planks')
+    walls(fr, -3, 3, -4, 4, 0, 6, post='white_concrete', beam='white_concrete', step=6, pan='white_concrete')
+    for x in range(-4, 5):
+        for z in (-5, 5):
+            if abs(x) <= 3: [fr.p(x, q, z, 'polished_blackstone_bricks' if (x + q) % 2 else 'polished_andesite') for q in (0, 1)]; fr.p(x, 2, z, 'polished_andesite_slab[type=bottom]')
+    for z in range(-4, 5):
+        for x in (-4, 4): [fr.p(x, q, z, 'polished_blackstone_bricks' if (z + q) % 2 else 'polished_andesite') for q in (0, 1)]; fr.p(x, 2, z, 'polished_andesite_slab[type=bottom]')
+    fr.f(-2, 1, -3, 2, 5, 3, 'air'); fr.f(-1, 0, 4, 1, 3, 5, 'air'); fr.f(-1, 0, 4, 1, 0, 5, 'polished_andesite'); fr.f(-1, 1, 3, -1, 3, 3, 'air')
+    for s in (-1, 1): fr.f(s * 2, 0, 5, s * 2, 3, 5, 'dark_oak_log[axis=y]'); fr.p(s * 3, 1, 6, 'barrel[facing=up]') if s > 0 else fr.f(-3, 0, 6, -4, 0, 6, 'hay_block[axis=x]')
+    fr.f(-2, 4, 5, 2, 4, 5, 'dark_oak_log[axis=x]'); fr.f(-1, 4, 6, 1, 4, 6, 'dark_oak_stairs[facing=north,half=bottom]'); fr.p(3, 0, 6, 'barrel[facing=south]')
+    for z in (-3, -1, 1): fr.p(-2, 1, z, 'barrel[facing=east]'); fr.p(-2, 2, z, 'barrel[facing=up]') if z else None; fr.p(2, 1, z, 'decorated_pot[facing=west]')
+    fr.p(0, 1, -3, 'hay_block[axis=x]'); fr.p(1, 1, -3, 'hay_block[axis=x]'); fr.p(0, 2, -3, 'hay_block[axis=z]')
+    fr.p(0, 4, -4, 'black_stained_glass_pane')
+    fr.roof(-6, 6, -6, 6, 5, TILE, 'gable', 'z', pk='house', lift=0); gab(fr, -3, 3, 0, 0, 6, 'white_concrete') if False else None
+    lanu(*[int(q) for q in (cx, y + 3, cz)], 5)
+def azumaya(cx, cz, y):
+    """open garden pavilion with benches"""
+    fr = Fr(cx, y, cz); occ(cx - 5, cx + 5, cz - 5, cz + 5); fr.f(-3, 0, -3, 3, 0, 3, 'polished_andesite'); fr.f(-2, 0, -2, 2, 0, 2, 'spruce_planks')
+    for a in (-3, 3):
+        for b in (-3, 3): fr.f(a, 1, b, a, 4, b, 'dark_oak_log[axis=y]')
+    for k in range(-2, 3): fr.p(k, 1, -3, 'dark_oak_stairs[facing=north,half=bottom]'); fr.p(-3 if False else 3, 1, k, 'dark_oak_stairs[facing=east,half=bottom]')
+    for k in range(-2, 3): [fr.p(k, 4, b, 'dark_oak_log[axis=x]') for b in (-3, 3)]; [fr.p(a, 4, k, 'dark_oak_log[axis=z]') for a in (-3, 3)]
+    fr.p(0, 1, 0, 'spruce_slab[type=top]'); fr.p(0, 2, 0, 'potted_cherry_sapling'); roof(cx - 5, cx + 5, cz - 5, cz + 5, y + 4, THATCH, 'hip', 'x', pk='temple', lift=2); lanu(cx + 1, y + 3, cz + 1, 6); lanu(cx - 1, y + 3, cz - 1, 6)
+def well(cx, cz, y):
+    fr = Fr(cx, y, cz); occ(cx - 2, cx + 2, cz - 2, cz + 2)
+    for a in (-1, 0, 1):
+        for b in (-1, 0, 1): fr.p(a, 0, b, 'cobblestone' if a or b else 'water[level=0]'); fr.p(a, 1, b, 'cobblestone_wall' if a or b else 'air')
+    for a in (-1, 1): fr.f(a, 1, 0, a, 3, 0, 'dark_oak_log[axis=y]')
+    fr.f(-2, 4, 0, 2, 4, 0, 'dark_oak_slab[type=bottom]'); fr.f(-1, 4, -1, 1, 4, -1, 'dark_oak_stairs[facing=south,half=bottom]'); fr.f(-1, 4, 1, 1, 4, 1, 'dark_oak_stairs[facing=north,half=bottom]'); fr.p(0, 3, 0, 'iron_chain[axis=y]'); fr.p(0, 4, 0, 'dark_oak_planks')

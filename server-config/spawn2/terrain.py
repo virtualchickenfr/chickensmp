@@ -19,10 +19,34 @@ hh = np.zeros((W, L))
 # PvP ring: rolling hills, sinking at the rim
 ring = sm(5, 20, DW); hh += ring * (2.2 + 3.4 * n1 + 1.6 * n4 + .7 * n2)
 # the mountain in the north
-MX, MZ, MR = 46, -137, 53
-dm = np.hypot(X - MX, Z - MZ) + 2.6 * n2 + 1.0 * n3; mt = np.clip(1 - dm / MR, 0, 1); mount = np.minimum(68 * mt ** 1.33, 53 + .6 * n2)
-hh = np.maximum(hh * (1 - sm(0, .35, mt)), 0) * (mt > 0) + hh * (mt <= 0) + mount * sm(0, 6, DW)
-mount0 = np.hypot(X - MX, Z - MZ); hh -= np.where((mt > 0) & (mount0 < 6.5), np.minimum(6.5 - mount0, 4), 0)
+MX, MZ, MR = 46, -137, 56
+mdx, mdz = X - MX, Z - MZ; mr0 = np.hypot(mdx, mdz); mth = np.arctan2(mdz, mdx)
+rib = 1 - np.abs(np.sin(4.5 * mth + .75 * n4 + .30 * n2 + .5 * np.sin(2 * mth)))                      # sharp ridges, round gullies running down from the top
+mt = np.clip(1 - (mr0 + 1.8 * n2 + .8 * n3) / MR, 0, 1); bell = (4 * mt * (1 - mt)) ** .8
+PRO = lambda t: 68 * t ** 1.25
+mount = PRO(mt) + bell * (15 * rib - 5.6) * (1 - .55 * sm(.30, .10, mt))
+t2 = np.clip(1 - (np.hypot(X - 17, Z + 153) + 2.2 * n2) / 27, 0, 1); mount = np.maximum(mount, 37 * t2 ** 1.15 + 5 * (4 * t2 * (1 - t2)) * (np.abs(n3) - .4)); mt = np.maximum(mt, .62 * t2)       # second, lower peak
+mount += (1.9 * np.sin(mount * 2 * math.pi / 8.5 + 1.2 * n4) + 1.5 * np.maximum(n3, -.6)) * sm(.04, .16, mt)                          # ledges and cliffs
+# the way up: from the west around the mountain to a ledge that looks at the spawn
+def mpath():
+    out = []; th = 3.62; end = 1.87 - 2 * math.pi; tot = th - end
+    while th > end:
+        u = 3.62 - th; q = 3 + 13 * min(u / 1.45, 1) + 30 * min(1, max(u - 1.45, 0) / (tot - 2.15)); r = MR * (1 - (q / 68) ** .8); 
+        if u < 3.3: r = min(r, 36 + 22 * max(0, 1 - u / .95) ** 1.2 + 6 * max(0, u - 2.7))
+        out.append((MX + r * math.cos(th), MZ + r * math.sin(th), q)); th -= .7 / r
+    return np.array(out)
+MP = mpath(); mpd = np.full((W, L), 1e9); mph = np.zeros((W, L))
+for x, z, q in MP:
+    a, b = int(x) + C, int(z) + C; s = (slice(a - 9, a + 10), slice(b - 9, b + 10)); d = np.hypot(X[s] - x, Z[s] - z); c = d < mpd[s]; mpd[s] = np.where(c, d, mpd[s]); mph[s] = np.where(c, q, mph[s])
+LX, LZ, LH = MP[-1]; LH = int(round(LH)); led = np.hypot(X - LX, Z - LZ)
+hh = np.maximum(hh * (1 - sm(0, .30, mt)), 0) * (mt > 0) + hh * (mt <= 0) + mount * sm(0, 6, DW)
+m = mpd < 9; o_ = np.maximum(mpd - 1.9, 0); lo_, hi_ = mph - 1.25 * o_, mph + 2.0 * o_; hh = np.where(m, np.where(mpd <= 1.9, np.round(mph), np.clip(hh, lo_, np.maximum(hi_, lo_))), hh)
+o_ = np.maximum(led - 6.3, 0); hh = np.where(led < 12, np.where(led <= 6.3, LH, np.clip(hh, LH - 2.2 * o_, LH + 4.5 * o_)), hh)
+# waterfall on the east side: a stream crosses under the path and drops into a pool
+k_ = np.argmin(np.abs(MP[:, 1] - MZ) + 99 * (MP[:, 0] < MX + 20)); FX, FH = int(round(MP[k_, 0])), int(round(MP[k_, 2])); fb_ = np.abs(Z - MZ)
+SPR = (X >= FX - 6) & (X <= FX + 2) & (fb_ <= 1.5 + .4 * (X < FX - 3)); hh = np.where(SPR, FH, hh)
+gor = (X >= FX + 3) & (X <= FX + 16) & (fb_ <= 4.2 + .5 * n3 + .25 * (X - FX - 3)) & (mpd > 2.4); hh = np.where(gor, 1, hh)
+lipw = (X >= FX + 1) & (X <= FX + 2) & (fb_ > 1.5) & (fb_ <= 4); hh = np.where(lipw, FH + 1 + (fb_ > 2.5), hh)          # rocks left and right of the lip
 # hills inside
 PAG = (-64, -34); hh += INN * 9 * bump(*PAG, 13, 27)
 hh += INN * 1.0 * sm(.3, 1.2, n4) * (1 - bump(0, 14, 24, 34)) * (np.abs(Z - 14) > 9) * (np.abs(X) > 9)
@@ -63,9 +87,10 @@ ONSEN = ((X - 66) / 10.5) ** 2 + ((Z + 56) / 8) ** 2 + .05 * w_ < 1
 PADDY = []
 pool(MOAT & INN, -1, 3); pool(BROOK, -1, 1); pool(LAKE, -1, 7); pool(ONSEN, 0, 2)
 bank = ndimage.distance_transform_edt(~RIVER); m = (bank > 0) & (bank < 9) & (X < -93); HT[m] = np.minimum(HT[m], np.round(-1 + bank[m] * .55).astype(int)); pool(RIVER, -1, 2)
-# second waterfall: spring at the foot of the mountain, east side
-R2 = ribbon([(70, -112), (92, -112), (118, -104), (138, -100), (156, -96), (190, -92)], 4); RIV2 = (R2 + .5 * n3 < 3.4) & isl & (X > 74)
-bank = ndimage.distance_transform_edt(~RIV2); m = (bank > 0) & (bank < 10) & (DW > 3); HT[m] = np.minimum(HT[m], np.round(1 + bank[m] * .7).astype(int)); pool(RIV2, 0, 2)
+# river from the plunge pool of the mountain waterfall
+R2 = ribbon([(FX + 7, MZ), (FX + 15, MZ + 6), (98, -116), (118, -104), (138, -100), (156, -96), (190, -92)], 4); RIV2 = ((R2 + .5 * n3 < 3.4) | (np.hypot(X - FX - 7.5, (Z - MZ) * 1.0) + .4 * n3 < 5) & (X > FX + 2)) & isl & (X > FX + 2)
+bank = ndimage.distance_transform_edt(~RIV2); m = (bank > 0) & (bank < 10) & (DW > 3) & (X > FX + 3) & (mpd > 2.4); HT[m] = np.minimum(HT[m], np.round(1 + bank[m] * (.7 + 1.6 * sm(.12, .35, mt[m]))).astype(int)); pool(RIV2, 0, 3)
+HT[SPR] = FH; WAT[SPR] = FH - 1; DEP[SPR] = 1
 # rice terraces in the east of the ring -------------------------------------------------------------
 TER = (((X - 134) / 31) ** 2 + ((Z - 28) / 40) ** 2 + .10 * n4 + .05 * n2 < 1) & (EDGE > 10) & (DW > 7); tv = (X - 104) / 9 + .55 * n4 + .012 * (Z - 27) ** 2 / 9
 TL = np.clip(np.floor(tv), 0, 6).astype(int); HT[TER] = TL[TER] + 1
@@ -98,15 +123,19 @@ for a, b in idx:
     h = HT[a, b] + G; g = n2[a, b] + .6 * n4[a, b]
     s = 'grass_block' if g < 1.9 or INN[a, b] else 'moss_block' if g < 2.3 else 'podzol'
     V.v[a, h, b] = V.id(s); V.v[a, h - 1, b] = V.id('dirt')
-# mountain skin: rock, scree, snow
+# mountain skin: the rock follows the shape (dark gullies, light ridges), grass on the low shoulders, snow on flat places high up
+hf = np.where(isl, hh, 0)
 for a, b in np.argwhere(isl & (mt >= .02) & (DW > 1)):
-    h = HT[a, b]; q = h + 4 * n2[a, b] + 2 * n3[a, b]; lo = min(h, *(HT[a + i, b + j] for i, j in ((1, 0), (-1, 0), (0, 1), (0, -1)) if HT[a + i, b + j] > -90))
-    for y in range(max(lo - 1, h - 14), h + 1):
-        st_ = q + 5 * math.sin(math.atan2(b - C - MZ, a - C - MX) * 9 + 2 * n4[a, b]) + 3 * n3[a, b]          # snow runs down in streaks
-        if st_ > 31 or q > 41: s = 'snow_block'
-        elif q > 9: s = 'stone_mk_mtn'
-        elif q > 7: s = 'grass_block' if y == h and n2[a, b] > 0 else 'stone_mk_rock'
-        else: s = 'grass_block' if y == h else 'stone_mk_rock'
+    h = HT[a, b]; nb_ = [HT[a + i, b + j] for i, j in ((1, 0), (-1, 0), (0, 1), (0, -1)) if HT[a + i, b + j] > -90]; lo = min(h, *nb_); dr = h - lo; hiN = max(nb_)
+    g = rib[a, b] + .10 * n3[a, b]; sl = 43 + 14 * (g - .36) + 2.5 * n2[a, b]; grassy = h < 20 + 6 * n4[a, b] + 3 * n2[a, b] and dr <= 1 + (h < 8)
+    for y in range(max(lo - 1, h - 26), h + 1):
+        t_ = y + 2.5 * n4[a, b]
+        if g < .13: s = 'cobbled_deepslate' if n3[a, b] > .8 else 'tuff'
+        elif g > .66 or n2[a, b] > 1.3: s = 'andesite'
+        else: s = 'andesite' if t_ % 13 < 2 else 'stone'
+        if y == h and grassy: s = 'grass_block' if n2[a, b] > -1.1 else 'moss_block'
+        elif y >= h - 1 and grassy: s = 'dirt'
+        elif y == h and h > sl and dr < 5 or y > sl + 9 and h - y < 2 and dr < 5: s = 'snow_block'
         V.v[a, y + G, b] = V.id(s)
 # rock at steep places and at the rim
 for a, b in np.argwhere(isl & (steep | (EDGE <= 2)) & ~INN & (mt < .02) & (WAT == -99)):
@@ -119,7 +148,7 @@ for a, b in np.argwhere(isl & (mt < .02)):
 for a, b in np.argwhere((WAT > -90) & isl):
     l, d = WAT[a, b], max(1, DEP[a, b]); sh = d <= 1
     for y in range(l - d + 1, l + 1): V.v[a, y + G, b] = V.id('water[level=0]')
-    for y in range(l + 1, l + 12): 
+    for y in range(l + 1, l + 32): 
         if V.v[a, y + G, b]: V.v[a, y + G, b] = 0
     V.v[a, l - d + G, b] = V.id('mud' if RICE[a, b] else ('sand' if n2[a, b] > .3 else 'gravel') if not ONSEN[a, b] else 'andesite'); V.v[a, l - d - 1 + G, b] = V.id('stone')
 HT = np.where(WAT > -90, WAT, HT)
