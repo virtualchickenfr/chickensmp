@@ -1,4 +1,17 @@
-run 51857214994 – claude board
+run 51857301658 – claude board
 
-[22:26:02] server state: running, ram 5.3 GB, disk 64.9 GB
-[22:26:03] ERROR GET /files/list?directory=%2Fclaude-board -> 500 {"errors":[{"code":"DaemonConnectionException","status":"500","detail":"There was an error while communicating with the machine running this server. This error has been logged, please try again. (code: 500) (request_id: c502a122-89bd-42f8-bdcd-7dca7f8cf6a9)"}]}
+[22:26:46] server state: running, ram 5.3 GB, disk 64.9 GB
+[22:26:47] api POST /files/create-folder
+
+[22:26:47] wrote server-config/claude-board/LIESMICH.md -> /claude-board/LIESMICH.md (1024 chars)
+[22:26:47] wrote server-config/claude-board/fuzed.md -> /claude-board/fuzed.md (933 chars)
+[22:26:47] wrote server-config/claude-board/carbon.md -> /claude-board/carbon.md (146 chars)
+[22:26:47] api POST /files/chmod
+
+[22:26:48] api POST /files/chmod
+
+[22:26:48] ls /claude-board
+             940  2026-12-25T23:26  fuzed.md
+             147  2026-12-25T23:26  carbon.md
+            1034  2026-12-25T23:26  LIESMICH.md
+[22:26:49] saved /plugins/FancyHolograms/holograms.yml (64487 bytes) -> files/holo-live.yml
