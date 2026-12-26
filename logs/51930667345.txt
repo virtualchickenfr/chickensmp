@@ -1,0 +1,369 @@
+run 51930667345 – scoreboards and older event logs
+
+[09:51:15] server state: running, ram 4.5 GB, disk 65.0 GB
+[09:51:16] read /plugins/SimpleScore/scoreboards.yml (14863 chars)
+-----8<-----
+## Scoreboards (https://github.com/RuiPereiraDev/SimpleScore/wiki/Configuration)
+# This is where you create your scoreboards to be displayed.
+
+# Create a scoreboard by creating a section with the scoreboard name followed by the required Scoreboard attributes.
+#
+# Scoreboards
+#
+# Each scoreboard must have at least the "titles" and "scores" attributes, everything else is optional:
+#  - titles: a list of Scoreboard Lines (see worldTheEnd Scoreboard), or the following shorthands can be used:
+#    - A simple string is treated as a single StaticLine with text set as the specified value (see default Scoreboard).
+#    - A list of strings is treated as a single AnimatedLine with each list value as a frame, (see pvp Scoreboard).
+#  - scores: a map of Scoreboard Scores Values to a list of Scoreboard Lines (see default Scoreboard), or a list
+#   of Scoreboard Scores (see worldTheEnd Scoreboard).
+#  - conditions: defaults to [ ], a list of condition names the player needs to meet in order to see this scoreboard.
+#  - defaultHideNumber: defaults to false, the default value for the scoreboard scores hideNumber attribute.
+#  - defaultVisibleFor: defaults to 20 ticks, the default value for the scoreboard lines visibleFor attribute.
+#  - defaultRenderEvery: defaults to 10 ticks, the default value for the scoreboard lines renderEvery attribute.
+#
+# Scoreboard Scores
+#
+# Each scoreboard score must have at least the "score" and "lines" attributes, everything else is optional:
+#  - score: a string that can be parsed to a number (eg: %player_level%), or a number.
+#  - lines: a single Scoreboard Line or a list of Scoreboard Lines.
+#  - conditions: defaults to [ ], a list of condition names the player needs to meet in order to see this score.
+#  - hideNumber: defaults to defaultHideNumber, whether the right side number value is hidden or not.
+#
+# Scoreboard Lines
+#
+# There are 3 types of scoreboard lines, each one with their own attributes, they are as follows.
+#  - BlankLine (a blank line with no text displayed):
+#    - conditions: defaults to [ ], a list of condition names the player needs to meet in order to see this line.
+#  - StaticLine (a static line that will always display the same defined text):
+#    - text: a string with the text to be displayed when this line is visible.
+#    - renderEvery: defaults to defaultRenderEvery, how often, in ticks, this text is rendered (see Important Concepts).
+#    - conditions: defaults to [ ], a list of condition names the player needs to meet in order to see this line.
+#  - AnimatedLine (an animated line that will animate between the defined frames with the text to display):
+#    - frames: a string, list of strings, or a list of frame objects with the following attributes:
+#      - text: a string with the text to be displayed when this frame is visible.
+#      - visibleFor: defaults to defaultVisibleFor, how long this frame is visible for, in ticks.
+#      - renderEvery: defaults to defaultRenderEvery, how often, in ticks, this frame is rendered (see Important Concepts).
+#    - conditions: defaults to [ ], a list of condition names the player needs to meet in order to see this line.
+#
+# Important Concepts
+#
+# Minecraft Ticks: There are 20 ticks in 1 second. A value of 20 means "1 second".
+# Scoreboard Lines: The order you define lines matters! The FIRST line where the player meets all conditions is the one
+#  that will be shown.
+# Condition Names: can be prefixed with a "!" (exclamation mark) to negate the condition.
+# RenderEvery: indicates how often the plugin replaces placeholders for the selected line/frame, this means the lower
+#  renderEvery is the more impact on performance it will have.
+# Placeholders: https://github.com/RuiPereiraDev/SimpleScore/wiki/Placeholders
+#
+# Check out the examples bellow for more information.
+
+# Compact board for Bedrock players (smaller sidebar)
+bedrock:
+  titles: '&#00A4FC&lCHICKENSMP'
+  scores:
+    9: '&#00A4FC%chickennick_plain%'
+    8: '&#00FC00Money &f$%economy_money%'
+    7: '&#A303F9Shards &f%economy_shards%'
+    6: '&#FC0000Kills &f%economy_kills%'
+    5: '&#F97603Deaths &f%economy_deaths%'
+    4: '&#FCE300Time &f%economy_playtime%'
+    3: '&#00A4FCOnline &f%server_online%'
+    2: '&#00FC00Keyall &f%keyall_timer%'
+    1: '&#FC00E3Ping &f%economy_ping%'
+    0: '&#00A4FCstore.chickensmp.net'
+  defaultHideNumber: true
+  defaultRenderEvery: 20
+  conditions: [ 'isBedrock' ]
+
+# Example of a simple Scoreboard layout.
+default:
+  titles: ''
+  scores:
+    16: '     '
+    15: '      '
+    14: ''
+    13: '    '
+    12: '<head:%player_name%> &#00A4FC%chickennick_name%%economy_tag%'
+    11: '&#00FC00$ &fMoney: &#00FC00$%economy_money%'
+    10: '&#A303F9✦ &fShards: &#A303F9%economy_shards%'
+    9:  '&#FC0000⚔ &fKills: &#FC0000%economy_kills% &7┃ &fK/D: &#FCE300%chickenstats_kd%'
+    7:  '&#FCE300⌚ &fPlaytime: &#FCE300%economy_playtime%'
+    6:  '&#00A4FC⚑ &fTeam: &#00A4FC%economy_team%'
+    5:  ' '
+    4:  '&#00A4FC● &fOnline: &#00A4FC%server_online%&7/&#00A4FC%server_max_players%'
+    2:  '&#FC00E3⇄ &fPing: &#FC00E3%economy_ping%'
+    1:  '  '
+    0:
+      - frames:
+        - text: '&#AAAAAA¦ &#0BA8FCꜱ&#02A5FCᴛ&#00A4FCᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#1AADFCꜱ&#07A7FCᴛ&#01A5FCᴏ&#00A4FCʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#34B6FDꜱ&#12AAFCᴛ&#05A6FCᴏ&#01A4FCʀ&#00A4FCᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#58C3FDꜱ&#27B2FCᴛ&#0DA8FCᴏ&#03A5FCʀ&#00A4FCᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#7ED0FEꜱ&#47BDFDᴛ&#1DAEFCᴏ&#08A7FCʀ&#02A5FCᴇ&#00A4FC.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#99DAFEꜱ&#6ECAFDᴛ&#38B8FDᴏ&#15ABFCʀ&#05A6FCᴇ&#01A4FC.&#00A4FCᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#9FDCFEꜱ&#90D6FEᴛ&#5DC5FDᴏ&#2BB3FDʀ&#0EA9FCᴇ&#03A5FC.&#01A4FCᴄ&#00A4FCʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#8CD5FEꜱ&#A0DCFEᴛ&#83D2FEᴏ&#4DBFFDʀ&#20AFFCᴇ&#0AA7FC.&#02A5FCᴄ&#00A4FCʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#68C9FDꜱ&#97D9FEᴛ&#9CDBFEᴏ&#73CCFDʀ&#3DB9FDᴇ&#17ACFC.&#06A6FCᴄ&#01A4FCʜ&#00A4FCɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#42BBFDꜱ&#79CEFEᴛ&#9EDBFEᴏ&#93D8FEʀ&#63C7FDᴇ&#2FB5FD.&#10AAFCᴄ&#04A5FCʜ&#01A4FCɪ&#00A4FCᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#24B0FCꜱ&#52C1FDᴛ&#87D3FEᴏ&#A0DCFEʀ&#87D3FEᴇ&#52C1FD.&#24B0FCᴄ&#0BA8FCʜ&#02A5FCɪ&#00A4FCᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#10AAFCꜱ&#2FB5FDᴛ&#63C7FDᴏ&#93D8FEʀ&#9EDBFEᴇ&#79CEFE.&#42BBFDᴄ&#1AADFCʜ&#07A7FCɪ&#01A5FCᴄ&#00A4FCᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#06A6FCꜱ&#17ACFCᴛ&#3DB9FDᴏ&#73CCFDʀ&#9CDBFEᴇ&#97D9FE.&#68C9FDᴄ&#34B6FDʜ&#12AAFCɪ&#05A6FCᴄ&#01A4FCᴋ&#00A4FCᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#02A5FCꜱ&#0AA7FCᴛ&#20AFFCᴏ&#4DBFFDʀ&#83D2FEᴇ&#A0DCFE.&#8CD5FEᴄ&#58C3FDʜ&#27B2FCɪ&#0DA8FCᴄ&#03A5FCᴋ&#00A4FCᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#01A4FCꜱ&#03A5FCᴛ&#0EA9FCᴏ&#2BB3FDʀ&#5DC5FDᴇ&#90D6FE.&#9FDCFEᴄ&#7ED0FEʜ&#47BDFDɪ&#1DAEFCᴄ&#08A7FCᴋ&#02A5FCᴇ&#00A4FCɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱ&#01A4FCᴛ&#05A6FCᴏ&#15ABFCʀ&#38B8FDᴇ&#6ECAFD.&#99DAFEᴄʜ&#6ECAFDɪ&#38B8FDᴄ&#15ABFCᴋ&#05A6FCᴇ&#01A4FCɴ&#00A4FCꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛ&#02A5FCᴏ&#08A7FCʀ&#1DAEFCᴇ&#47BDFD.&#7ED0FEᴄ&#9FDCFEʜ&#90D6FEɪ&#5DC5FDᴄ&#2BB3FDᴋ&#0EA9FCᴇ&#03A5FCɴ&#01A4FCꜱ&#00A4FCᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏ&#03A5FCʀ&#0DA8FCᴇ&#27B2FC.&#58C3FDᴄ&#8CD5FEʜ&#A0DCFEɪ&#83D2FEᴄ&#4DBFFDᴋ&#20AFFCᴇ&#0AA7FCɴ&#02A5FCꜱ&#00A4FCᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏ&#01A4FCʀ&#05A6FCᴇ&#12AAFC.&#34B6FDᴄ&#68C9FDʜ&#97D9FEɪ&#9CDBFEᴄ&#73CCFDᴋ&#3DB9FDᴇ&#17ACFCɴ&#06A6FCꜱ&#01A4FCᴍ&#00A4FCᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀ&#01A5FCᴇ&#07A7FC.&#1AADFCᴄ&#42BBFDʜ&#79CEFEɪ&#9EDBFEᴄ&#93D8FEᴋ&#63C7FDᴇ&#2FB5FDɴ&#10AAFCꜱ&#04A5FCᴍ&#01A4FCᴘ&#00A4FC.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ&#02A5FC.&#0BA8FCᴄ&#24B0FCʜ&#52C1FDɪ&#87D3FEᴄ&#A0DCFEᴋ&#87D3FEᴇ&#52C1FDɴ&#24B0FCꜱ&#0BA8FCᴍ&#02A5FCᴘ&#00A4FC.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ&#01A4FC.&#04A5FCᴄ&#10AAFCʜ&#2FB5FDɪ&#63C7FDᴄ&#93D8FEᴋ&#9EDBFEᴇ&#79CEFEɴ&#42BBFDꜱ&#1AADFCᴍ&#07A7FCᴘ&#01A5FC.&#00A4FCɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.&#01A4FCᴄ&#06A6FCʜ&#17ACFCɪ&#3DB9FDᴄ&#73CCFDᴋ&#9CDBFEᴇ&#97D9FEɴ&#68C9FDꜱ&#34B6FDᴍ&#12AAFCᴘ&#05A6FC.&#01A4FCɴ&#00A4FCᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄ&#02A5FCʜ&#0AA7FCɪ&#20AFFCᴄ&#4DBFFDᴋ&#83D2FEᴇ&#A0DCFEɴ&#8CD5FEꜱ&#58C3FDᴍ&#27B2FCᴘ&#0DA8FC.&#03A5FCɴ&#00A4FCᴇᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄ&#01A4FCʜ&#03A5FCɪ&#0EA9FCᴄ&#2BB3FDᴋ&#5DC5FDᴇ&#90D6FEɴ&#9FDCFEꜱ&#7ED0FEᴍ&#47BDFDᴘ&#1DAEFC.&#08A7FCɴ&#02A5FCᴇ&#00A4FCᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄʜ&#01A4FCɪ&#05A6FCᴄ&#15ABFCᴋ&#38B8FDᴇ&#6ECAFDɴ&#99DAFEꜱᴍ&#6ECAFDᴘ&#38B8FD.&#15ABFCɴ&#05A6FCᴇ&#01A4FCᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪ&#02A5FCᴄ&#08A7FCᴋ&#1DAEFCᴇ&#47BDFDɴ&#7ED0FEꜱ&#9FDCFEᴍ&#90D6FEᴘ&#5DC5FD.&#2BB3FDɴ&#0EA9FCᴇ&#03A5FCᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄ&#03A5FCᴋ&#0DA8FCᴇ&#27B2FCɴ&#58C3FDꜱ&#8CD5FEᴍ&#A0DCFEᴘ&#83D2FE.&#4DBFFDɴ&#20AFFCᴇ&#0AA7FCᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄ&#01A4FCᴋ&#05A6FCᴇ&#12AAFCɴ&#34B6FDꜱ&#68C9FDᴍ&#97D9FEᴘ&#9CDBFE.&#73CCFDɴ&#3DB9FDᴇ&#17ACFCᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋ&#01A5FCᴇ&#07A7FCɴ&#1AADFCꜱ&#42BBFDᴍ&#79CEFEᴘ&#9EDBFE.&#93D8FEɴ&#63C7FDᴇ&#2FB5FDᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇ&#02A5FCɴ&#0BA8FCꜱ&#24B0FCᴍ&#52C1FDᴘ&#87D3FE.&#A0DCFEɴ&#87D3FEᴇ&#52C1FDᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇ&#01A4FCɴ&#04A5FCꜱ&#10AAFCᴍ&#2FB5FDᴘ&#63C7FD.&#93D8FEɴ&#9EDBFEᴇ&#79CEFEᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴ&#01A4FCꜱ&#06A6FCᴍ&#17ACFCᴘ&#3DB9FD.&#73CCFDɴ&#9CDBFEᴇ&#97D9FEᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱ&#02A5FCᴍ&#0AA7FCᴘ&#20AFFC.&#4DBFFDɴ&#83D2FEᴇ&#A0DCFEᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱ&#01A4FCᴍ&#03A5FCᴘ&#0EA9FC.&#2BB3FDɴ&#5DC5FDᴇ&#90D6FEᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍ&#01A4FCᴘ&#05A6FC.&#15ABFCɴ&#38B8FDᴇ&#6ECAFDᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ&#02A5FC.&#08A7FCɴ&#1DAEFCᴇ&#47BDFDᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.&#03A5FCɴ&#0DA8FCᴇ&#27B2FCᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.&#01A4FCɴ&#05A6FCᴇ&#12AAFCᴛ'
+          visibleFor: 1
+        - text: '&#AAAAAA¦ &#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴ&#01A5FCᴇ&#07A7FCᴛ'
+          visibleFor: 1
+  # Hide scoreboard score numbers on supported versions.
+  defaultHideNumber: true
+  # Render each line every 20 ticks (1 second) (see Important Concepts).
+  defaultRenderEvery: 20
+  # No conditions needed in order to see this scoreboard.
+  conditions: [ '!isBedrock' ]
+
+# Example of a more complex Scoreboard layout.
+worldTheEnd:
+  titles:
+    # If player is not in creative mode and is low on health.
+    - conditions: [ '!inCreativeMode', 'isLowHealth' ]
+      text: '&c&l&oLow on Health'
+    # Otherwise show this AnimatedLine.
+    - frames:
+        - text: '&eVisible For 20 ticks/1 second'
+          visibleFor: 20
+        - text: '&aVisible For 60 ticks/3 seconds'
+          visibleFor: 60
+  scores:
+    # Blank line, with the right side score value/number hidden.
+    - score: 100
+      lines: ''
+      hideNumber: true
+    # Will only display if player is in creative mode.
+    - conditions: [ 'inCreativeMode' ]
+      score: 1
+      lines: '&7You are in Creative Mode'
+    # Will only display if player is not in creative mode.
+    - conditions: [ '!inCreativeMode' ]
+      score: '%player_health%'
+      lines:
+        # Flash red if player is low on health.
+        - conditions: [ 'isLowHealth' ]
+          frames:
+            - text: '&7You are not in Creative Mode'
+              visibleFor: 5
+            - text: '&cYou are not in Creative Mode'
+              visibleFor: 5
+        - '&7You are not in Creative Mode'
+    # Blank line, with the right side score value/number hidden.
+    - score: 0
+      lines: ''
+      hideNumber: true
+  # Don't hide scoreboard score numbers by default.
+  defaultHideNumber: false
+  # No conditions needed in order to see this scoreboard.
+  conditions: [ ]
+
+# Example of a Scoreboard that changes layout every 10 seconds.
+pvp:
+  titles:
+    - 'PvP Scoreboard'
+    - 'Leaderboard'
+  scores:
+    - score: 0
+      lines: ''
+    - score: 0
+      lines:
+        - 'Player Stats:'
+        - 'Top Player 1'
+    - score: 0
+      lines:
+        - '  Kills: xx'
+        - 'Top Player 2'
+    - score: 0
+      lines:
+        - '  Deaths: xx'
+        - 'Top Player 3'
+    - score: 0
+      lines:
+        - '  K/D: xx'
+        - 'Top Player 4'
+    - score: 0
+      lines: ''
+  # Hide scoreboard score numbers on supported versions.
+  defaultHideNumber: true
+  # Display each Animated Frame for 200 ticks (10 seconds).
+  defaultVisibleFor: 200
+  # Render each line every 20 ticks (1 second) (see Important Concepts).
+  defaultRenderEvery: 20
+  # No conditions needed in order to see this scoreboard.
+  conditions: [ ]
+
+# Event worlds (own board, SMP stats are hidden there)
+eventsBedrock:
+  titles: '&#00A4FC&lEVENTS'
+  scores:
+    9: ' '
+    8: '&#00FC99%player_name%'
+    7: '  '
+    6: '&#00A4FC⚑ &fJoin: &#FCE300/event'
+    5: '&#00A4FC● &fOnline: &#FCE300%server_online%'
+    4: '&#00A4FC⇄ &fPing: &#FCE300%economy_ping%'
+    3: '   '
+    2: '&7Leave: &#FCE300/event leave'
+    1: '    '
+    0: '&#00A4FCstore.chickensmp.net'
+  defaultHideNumber: true
+  defaultRenderEvery: 20
+  conditions: [ 'isBedrock' ]
+
+events:
+  titles: ' '
+  scores:
+    12: '     '
+    11: '      '
+    10: ''
+    9: ' '
+    8: '&#00FC99%player_name%'
+    7: '  '
+    6: '&#00A4FC⚑ &fJoin: &#FCE300/event'
+    5: '&#00A4FC● &fOnline: &#FCE300%server_online%'
+    4: '&#00A4FC⇄ &fPing: &#FCE300%economy_ping%'
+    3: '   '
+    2: '&7Leave: &#FCE300/event leave'
+    1: '    '
+    0: '&#00A4FCstore.chickensmp.net'
+  defaultHideNumber: true
+  defaultRenderEvery: 20
+  conditions: [ '!isBedrock' ]
+
+-----8<-----
+[09:51:16] read /plugins/SimpleScore/config.yml (2154 chars)
+-----8<-----
+## Main Config (https://github.com/RuiPereiraDev/SimpleScore/wiki/Configuration)
+# This is where you can customize some plugin settings and the default world scoreboards.
+
+# (Do not change) Indicates the configuration file format.
+version: 4
+
+# Choose the language for plugin messages (supported: en/English, pt/Portuguese).
+# To use custom messages, refer to the plugin documentation.
+language: en
+
+# Enables automatic checks for plugin updates on startup.
+checkForUpdates: true
+
+## Worlds Configuration (Optional)
+# Defines the default scoreboards displayed in each world.
+# The plugin uses regular expressions to match world names.
+# Need to test your regex? Try https://regex101.com
+#
+# The order is important: the first pattern that matches a world name will be used.
+# It is recommended to put more specific patterns at the top.
+#
+# When multiple scoreboards are listed for a single world, the plugin will display
+# the first one in the list for which the player meets all of its conditions.
+worlds:
+  '(?i)^(chickensmp_event_\w+|event_lobby)$': [ 'eventsBedrock', 'events' ]
+  '(?i)^(world|world_nether|world_the_end|spawn1|afk)$': [ 'bedrock', 'default' ]
+
+  # For any world starting with 'survival_', the plugin will first try to show the
+  # 'survival' scoreboard. If the player doesn't meet its conditions, it will then
+  # check and display the 'economy' scoreboard if its conditions are met.
+  # (removed 2026-12-20) '^survival_\w+$': [ 'survival', 'economy' ]
+
+  # Sets the 'worldTheEnd' scoreboard specifically for the default End world.
+  # (removed 2026-12-20) '^world_the_end$': [ 'worldTheEnd' ]
+
+  # The default configuration for all other worlds that don't match the above patterns.
+  # This acts as a fallback to ensure all worlds have the default scoreboard.
+  # (removed 2026-12-20) '[\w\s\-]*': [ 'bedrock', 'default' ]
+
+## Advanced Settings
+# Do not modify unless you know the implications.
+# Changes require a server restart.
+
+# Controls the frequency of the update task in ticks (20 ticks = 1 second).
+taskUpdateTime: 1
+
+# Controls weather the main scoreboard update task runs asynchronously or not.
+scoreboardTaskAsync: true
+
+-----8<-----
+[09:51:16] ls /plugins/ChickenSMPEvents
+          215386  2026-12-22T22:43  lobby-build-undo.gz
+             832  2026-12-23T20:38  hosted.yml
+            2075  2026-12-18T22:27  config.yml.bak-2026-12-18-plus
+            1933  2026-12-11T16:15  config.yml.bak-2026-12-11
+            2112  2026-12-20T18:33  config.yml
+            1843  2026-12-11T15:39  config copy.yml
+            2075  2026-12-20T18:33  config copy 1.yml
+    d       4096  2026-12-24T17:36  layouts
+    d       4096  2026-12-25T21:16  saves
+[09:51:17] saved /logs/2026-12-24-2.log.gz (228717 bytes) -> files/m1.gz
+[09:51:17] saved /logs/2026-12-24-3.log.gz (81571 bytes) -> files/m2.gz
+[09:51:17] saved /logs/2026-12-24-4.log.gz (100039 bytes) -> files/m3.gz
+[09:51:18] saved /logs/2026-12-23-9.log.gz (295989 bytes) -> files/m4.gz
+[09:51:18] saved /logs/2026-12-25-7.log.gz (17469 bytes) -> files/m5.gz
+[09:51:18] saved /logs/2026-12-21-4.log.gz (126797 bytes) -> files/m6.gz
+[09:51:18] saved /logs/2026-12-21-5.log.gz (48737 bytes) -> files/m7.gz
