@@ -11,6 +11,9 @@ commands:
     description: Find an opponent or challenge a player.
     usage: /duel [player]
     aliases: [duels]
+  draw:
+    description: Offer your opponent a draw in a duel, or accept it.
+    usage: /draw
 
 permissions:
   chickensmp.duels.use:

@@ -1,5 +1,6 @@
 package net.chickensmp.duels;
 
+import java.util.List;
 import java.util.Locale;
 import java.util.Set;
 import java.util.UUID;
@@ -137,8 +138,15 @@ final class Guard implements Listener {
 
     @EventHandler(priority = EventPriority.LOWEST)
     public void onCommand(PlayerCommandPreprocessEvent e) {
-        if (active(e.getPlayer()) == null) return;
-        String c = e.getMessage().substring(1).trim().split("\\s+")[0].toLowerCase(Locale.ROOT);
+        Duel d = active(e.getPlayer());
+        if (d == null) return;
+        String[] w = e.getMessage().substring(1).trim().toLowerCase(Locale.ROOT).split("\\s+");
+        String c = w[0];
+        if (c.equals("draw") || c.endsWith(":draw")) {
+            e.setCancelled(true);
+            d.draw(e.getPlayer(), w.length < 2 || !List.of("no", "deny", "decline").contains(w[1]));
+            return;
+        }
         if (pl.getConfig().getStringList("allowed-commands").contains(c)) return;
         e.setCancelled(true);
         e.getPlayer().sendMessage(pl.msg("no-command"));

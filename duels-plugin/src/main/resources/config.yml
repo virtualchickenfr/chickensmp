@@ -31,7 +31,7 @@ announce-seconds: 60
 # Everything else is blocked in a duel.
 allowed-commands: [duel, duels, msg, tell, w, r, reply, m, message]
 # Players in these worlds can't start a duel (beginning of the name).
-blocked-worlds: [chickensmp_event_, chickensmp_dungeons, chickenauth_limbo, event_lobby]
+blocked-worlds: [chickensmp_event_, chickensmp_dungeons, chickensmp_cpvp, chickenauth_limbo, event_lobby]
 # Where players go if there is no way back.
 spawn: {world: Spawn1, x: -187.5, y: -52.0, z: 425.5}
 
@@ -45,10 +45,19 @@ messages:
   request: "%prefix%&#00FC99%player% &fchallenges you to a duel. &7Own items, the winner takes everything. "
   denied: "%prefix%&#00FC99%player% &fdeclined your duel."
   denied-you: "%prefix%You declined the duel."
-  start: "%prefix%Fight. &7There is no way out until one of you wins."
+  start: "%prefix%Fight. &7There is no way out until one of you wins or you both agree to a &#FCE300/draw&7."
   won: "%prefix%You won. &7You have &#FCE300%seconds%s &7to take the loot, then you go back. &#FCE300/duel leave &7ends it now."
   result: "%prefix%&#00FC99%winner% &fwon a duel against &#00FC99%loser%&f."
   draw: "%prefix%Nobody won in time. You both keep your items."
+  draw-sent: "%prefix%You offered &#00FC99%player% &fa draw. &7Valid for 30 seconds."
+  draw-offer: "%prefix%&#00FC99%player% &foffers a draw. &7Both keep their items. "
+  draw-agreed: "%prefix%You agreed to a draw. You both keep your items."
+  draw-denied: "%prefix%&#00FC99%player% &fwants to fight on."
+  draw-denied-you: "%prefix%You declined the draw."
+  draw-waiting: "&cYou already offered a draw. Wait for your opponent."
+  draw-again: "&cYou can offer a draw again in %seconds%s."
+  draw-none: "&cNobody offered you a draw."
+  draw-not-now: "&cYou can only use /draw while you fight in a duel."
   cancelled: "%prefix%The duel was cancelled. You keep your items."
   back: "%prefix%You are back."
   collected: "%prefix%The rest of the loot was put into your inventory."

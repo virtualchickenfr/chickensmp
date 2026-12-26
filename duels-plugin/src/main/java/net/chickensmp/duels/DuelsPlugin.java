@@ -172,7 +172,7 @@ public final class DuelsPlugin extends JavaPlugin {
         return n == null ? "?" : n;
     }
 
-    private boolean fail(Player p, String key, String... rep) {
+    boolean fail(Player p, String key, String... rep) {
         p.sendMessage(msg(key, rep));
         p.playSound(p.getLocation(), Sound.ENTITY_VILLAGER_NO, 0.7f, 1f);
         return false;
@@ -227,7 +227,7 @@ public final class DuelsPlugin extends JavaPlugin {
         }
     }
 
-    private Component button(String text, String cmd, String hover) {
+    Component button(String text, String cmd, String hover) {
         return color(text).clickEvent(ClickEvent.runCommand(cmd)).hoverEvent(HoverEvent.showText(color(hover)));
     }
 
@@ -412,6 +412,10 @@ public final class DuelsPlugin extends JavaPlugin {
     @Override
     public boolean onCommand(CommandSender s, Command c, String label, String[] a) {
         String sub = a.length == 0 ? "" : a[0].toLowerCase(Locale.ROOT);
+        if (c.getName().equals("draw")) { // in a duel Guard takes it before it gets here
+            if (s instanceof Player p) fail(p, "draw-not-now");
+            return true;
+        }
         if (sub.equals("admin") && s.hasPermission("chickensmp.duels.admin")) {
             admin(s, a);
             return true;
@@ -471,6 +475,7 @@ public final class DuelsPlugin extends JavaPlugin {
     @Override
     public List<String> onTabComplete(CommandSender s, Command c, String label, String[] a) {
         List<String> l = new ArrayList<>();
+        if (c.getName().equals("draw")) return l;
         boolean admin = s.hasPermission("chickensmp.duels.admin");
         if (a.length == 1) {
             l.addAll(List.of("queue", "leave", "top"));

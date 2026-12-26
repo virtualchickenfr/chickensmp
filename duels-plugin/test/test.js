@@ -42,6 +42,14 @@ const start = async (a, b, how) => { how === 'queue' ? (a.chat('/duel queue'), a
   b = await join('DuelB'); await sleep(1500); ok(await dim('DuelB') !== D && await count('DuelB', 'emerald') === 0, 'who logged out has nothing and is at spawn', await dim('DuelB')); await waitFree();
   // draw / cancel: both keep everything
   await cmd('give DuelB lapis_lazuli 9'); ok(await start(a, b, 'queue'), 'third duel'); await sleep(7000); await cmd('duel admin cancel', 1500); ok(await dim('DuelA') === 'minecraft:overworld' && await dim('DuelB') === 'minecraft:overworld' && await count('DuelB', 'lapis_lazuli') === 9 && await count('DuelA', 'emerald') === 21, 'cancelled: both back with their items'); await waitFree();
+  // /draw: only if both agree
+  a.msgs.length = 0; a.chat('/draw'); await sleep(500); ok(a.msgs.some(m => /only use \/draw while/.test(m)), '/draw outside of a duel');
+  ok(await start(a, b, 'queue'), 'duel for /draw'); await sleep(7000); a.msgs.length = b.msgs.length = 0;
+  await cmd('minecraft:item replace entity DuelA hotbar.8 with iron_ingot 5'); a.setQuickBarSlot(8); await sleep(300); a._client.write('block_dig', { status: 3, location: new Vec3(0, 0, 0), face: 0, sequence: 0 }); await sleep(700); ok(await count('DuelA', 'iron_ingot') === 0, 'item thrown away before the draw');
+  a.chat('/draw'); await sleep(500); ok(b.msgs.some(m => /DuelA offers a draw/.test(m)), 'offer arrives'); a.chat('/draw'); await sleep(500); ok(a.msgs.some(m => /already offered/.test(m)) && await dim('DuelA') === D, 'nobody can end it alone');
+  b.chat('/draw no'); await sleep(500); ok(a.msgs.some(m => /DuelB wants to fight on/.test(m)) && await dim('DuelB') === D, 'declined: fight goes on'); a.msgs.length = 0; a.chat('/draw'); await sleep(500); ok(a.msgs.some(m => /again in \d+s/.test(m)), 'no spam after a no');
+  await sleep(30000); b.chat('/draw'); await sleep(500); a.chat('/draw'); await sleep(1800); ok(a.msgs.some(m => /agreed to a draw/.test(m)), 'agreed'); ok(await dim('DuelA') === 'minecraft:overworld' && await dim('DuelB') === 'minecraft:overworld', 'both are back');
+  ok(await count('DuelA', 'emerald') === 21 && await count('DuelB', 'lapis_lazuli') === 9 && await count('DuelA', 'iron_ingot') === 5, 'both have their items, thrown ones too'); await waitFree();
   // restart kick is not a loss
   ok(await start(a, b, 'queue'), 'fourth duel'); await sleep(7000); await cmd('minecraft:kick DuelB The server is restarting', 2500); ok(await dim('DuelA') === 'minecraft:overworld', 'restart kick: the other one is back'); b = await join('DuelB'); await sleep(1500); ok(await count('DuelB', 'lapis_lazuli') === 9 && await dim('DuelB') === 'minecraft:overworld', 'restart kick: items kept'); await waitFree();
   ok(!/Duels.*(Exception|SEVERE)|Could not pass event|Exception/.test(log().split('Done (')[1]), 'no errors in the log');

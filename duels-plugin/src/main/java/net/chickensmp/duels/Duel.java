@@ -269,6 +269,47 @@ final class Duel {
         if (!extra.isEmpty()) pl.give(p, extra);
     }
 
+    private UUID offer; // who offered a draw
+    private long offerUntil, offerAgain;
+
+    /** /draw: the first one offers, the other one agrees with the same command. Nobody can end a fight alone. */
+    void draw(Player p, boolean yes) {
+        UUID u = p.getUniqueId();
+        long now = System.currentTimeMillis();
+        boolean open = offer != null && now < offerUntil;
+        Player o = Bukkit.getPlayer(other(u));
+        if (state != State.FIGHT || o == null || p.isDead() || o.isDead()) {
+            pl.fail(p, "draw-not-now");
+            return;
+        }
+        if (!yes) {
+            if (!open || offer.equals(u)) {
+                pl.fail(p, "draw-none");
+                return;
+            }
+            offer = null;
+            offerAgain = now + 30_000;
+            p.sendMessage(pl.msg("draw-denied-you"));
+            o.sendMessage(pl.msg("draw-denied", "%player%", p.getName()));
+        } else if (open && !offer.equals(u)) {
+            for (Player x : players()) x.sendMessage(pl.msg("draw-agreed"));
+            both();
+        } else if (open) {
+            pl.fail(p, "draw-waiting");
+        } else if (now < offerAgain) {
+            pl.fail(p, "draw-again", "%seconds%", String.valueOf((offerAgain - now + 999) / 1000));
+        } else {
+            offer = u;
+            offerUntil = now + 30_000;
+            offerAgain = offerUntil;
+            p.sendMessage(pl.msg("draw-sent", "%player%", o.getName()));
+            o.sendMessage(pl.msg("draw-offer", "%player%", p.getName()).append(pl.button("&#00FC00&l[ACCEPT]", "/draw", "&fBoth keep their items"))
+                .append(net.kyori.adventure.text.Component.space()).append(pl.button("&#FC0000&l[DECLINE]", "/draw no", "&fFight on")));
+            o.playSound(o.getLocation(), Sound.BLOCK_NOTE_BLOCK_BELL, 0.8f, 1.2f);
+        }
+    }
+
+    /** The time is over. */
     void draw() {
         for (Player p : players()) p.sendMessage(pl.msg("draw"));
         both();
