@@ -1,0 +1,63 @@
+run 52014400898 – gray member names in chat, check famous
+
+[21:56:02] server state: running, ram 8.8 GB, disk 65.0 GB
+[21:56:02] backup /plugins/LowestPrefix/config.yml -> /plugins/LowestPrefix/config.yml.bak-2026-12-26
+[21:56:03] replace /plugins/LowestPrefix/config.yml: format: "\{prefix\}&f\{name\} -> format: "{prefix}{name}
+[21:56:04] > lowestprefix reload
+    lowestprefix reload
+    [22:56:03 INFO]: LowestPrefix reloaded. Mode: highest
+    [22:56:04 INFO]: Named entity Skeleton['Mine Archer'/3759639, uuid='7c65b98d-d5db-49b2-8e9c-87c88f9540ce', l='ServerLevel[chickensmp_dungeons]', x=174.30, y=47.91, z=216.70, cpos=[10, 13], tl=564, v=true] died: Mine Archer was slain by ItzRealFinley
+[21:56:06] waited 2s
+[21:56:07] read /plugins/LowestPrefix/config.yml (54 chars, grep format:)
+-----8<-----
+chat-format:
+  format: "{prefix}{name}&8: &f{message}"
+-----8<-----
+[21:56:08] > lp group famous permission check economycore.kit.mediaplus
+    lp group famous permission check economycore.kit.mediaplus
+    [22:56:07 INFO]: [LP] Permission information for economycore.kit.mediaplus:
+    [22:56:07 INFO]: [LP] - famous (Famous) does not have economycore.kit.mediaplus set.
+    [22:56:07 INFO]: [LP] - famous (Famous) inherits economycore.kit.mediaplus set to true from servermedia in context global.
+    [22:56:07 INFO]: [LP] 
+    [22:56:07 INFO]: [LP] Permission check for economycore.kit.mediaplus:
+    [22:56:07 INFO]: [LP]     Result: true
+    [22:56:07 INFO]: [LP]     Processor: common.DirectProcessor
+    [22:56:07 INFO]: [LP]     Cause: servermedia has economycore.kit.mediaplus set to true in context global
+    [22:56:07 INFO]: [LP]     Context: None
+[21:56:10] > lp group famous meta info
+    lp group famous meta info
+    [22:56:09 INFO]: [LP] famous (Famous)'s Prefixes
+    [22:56:09 INFO]: [LP] -> 12 - 'FAMOUS ★ ' (inherited from self) 
+    [22:56:09 INFO]: [LP] -> 9 - 'MEDIA+ ✸ ' (inherited from servermedia) 
+    [22:56:09 INFO]: [LP] -> 5 - 'IMMORTAL ♛ ' (inherited from prestige) 
+    [22:56:09 INFO]: [LP] -> 4 - 'MYTHIC ✺ ' (inherited from titan) 
+    [22:56:09 INFO]: [LP] -> 3 - 'TITAN ❖ ' (inherited from elite) 
+    [22:56:09 INFO]: [LP] -> 2 - 'PLUS ✦ ' (inherited from hero) 
+    [22:56:09 INFO]: [LP] -> 1 - '' (inherited from default) 
+    [22:56:09 INFO]: [LP] famous (Famous)'s Suffixes
+    [22:56:09 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from default) 
+    [22:56:09 INFO]: [LP] famous (Famous)'s Meta
+    [22:56:09 INFO]: [LP] -> npcrank = 'FAMOUS ★ ' (inherited from self) 
+    [22:56:09 INFO]: [LP] -> scorerank = 'FAMOUS ★' (inherited from self) 
+    [22:56:09 INFO]: [LP] -> npcrank = 'MEDIA+ ✸ ' (inherited from servermedia) 
+    [22:56:09 INFO]: [LP] -> scorerank = 'MEDIA+ ✸' (inherited from servermedia) 
+    [22:56:09 INFO]: [LP] -> npcrank = 'IMMORTAL ♛ ' (inherited from prestige) 
+    [22:56:09 INFO]: [LP] -> scorerank = 'IMMORTAL ♛' (inherited from prestige) 
+    [22:56:09 INFO]: [LP] -> npcrank = 'MYTHIC ✺ ' (inherited from titan) 
+    [22:56:09 INFO]: [LP] -> scorerank = 'MYTHIC ✺' (inherited from titan) 
+    [22:56:09 INFO]: [LP] -> npcrank = 'TITAN ❖ ' (inherited from elite) 
+    [22:56:09 INFO]: [LP] -> scorerank = 'TITAN ❖' (inherited from elite) 
+    [22:56:09 INFO]: [LP] -> npcrank = 'PLUS ✦ ' (inherited from hero) 
+    [22:56:09 INFO]: [LP] -> scorerank = 'PLUS ✦' (inherited from hero) 
+    [22:56:09 INFO]: [LP] -> default = 'true' (inherited from default) 
+    [22:56:09 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from default) 
+    [22:56:09 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from default) 
+[21:56:11] waited 1s
+[21:56:11] read /plugins/ChickenSMPAdmin/config.yml (92 chars, grep famous)
+-----8<-----
+    famous:       { name: "Famous",       colors: "FC00E3", symbol: "★", item: NETHER_STAR }
+-----8<-----
+[21:56:12] read /plugins/EconomyCore/economy/chat/chat.yml (13 chars, grep famous)
+-----8<-----
+    "famous":
+-----8<-----
