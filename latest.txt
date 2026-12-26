@@ -1,17 +1,104 @@
-run 52013424367 – famous rank: look
+run 52013526718 – rank famous
 
-[21:47:28] server state: running, ram 8.8 GB, disk 65.0 GB
-[21:47:29] saved /plugins/EconomyCore/economy/chat/chat.yml (5729 bytes) -> files/chat.yml
-[21:47:29] saved /plugins/ChickenSMPAdmin/config.yml (5239 bytes) -> files/admin.yml
-[21:47:29] saved /plugins/ChickenSMPSign/config.yml (3211 bytes) -> files/sign.yml
-[21:47:30] saved /plugins/ChickenSMPTabGroups/config.yml (854 bytes) -> files/tabg.yml
-[21:47:30] saved /plugins/TAB/groups.yml (972 bytes) -> files/tgroups.yml
-[21:47:30] read /claude-board/carbon.md (0 chars, grep famous|rank|rang)
------8<-----
+[21:48:22] server state: running, ram 8.8 GB, disk 65.0 GB
+[21:48:24] > lp creategroup famous
+    lp creategroup famous
+    [22:48:23 INFO]: [LP] famous was successfully created.
+[21:48:26] waited 2s
+[21:48:28] > lp group famous setweight 12
+    lp group famous setweight 12
+    [22:48:26 INFO]: [LP] Set weight to 12 for group famous.
+[21:48:30] waited 2s
+    [22:48:29 INFO]: Klopps_der_Mops issued server command: /duel
+[21:48:32] > lp group famous setdisplayname Famous
+    lp group famous setdisplayname Famous
+    [22:48:30 INFO]: [LP] Set display name to Famous for group famous in context global.
+[21:48:34] waited 2s
+[21:48:35] > lp group famous parent set servermedia
+    lp group famous parent set servermedia
+    [22:48:34 INFO]: [LP] famous (Famous) had their existing parent groups cleared, and now only inherits servermedia (MediaPlus) in context global.
+[21:48:37] waited 2s
+    [22:48:36 INFO]: Klopps_der_Mops: wer duel
+[21:48:39] > lp group famous meta setprefix 12 "&#FC00E3&lFAMOUS ★ &r"
+    lp group famous meta setprefix 12 "&#FC00E3&lFAMOUS ★ &r"
+    [22:48:37 INFO]: [LP] famous (Famous) had prefix 'FAMOUS ★ ' set at a priority of 12 in context global.
+[21:48:41] waited 2s
+    [22:48:41 INFO]: [CheatGuard] ItzRealFinley failed Speed x1 (0.051 blocks too far per tick)
+[21:48:43] > lp group famous meta set npcrank "<#FC00E3><b>FAMOUS ★</b> "
+    lp group famous meta set npcrank "<#FC00E3><b>FAMOUS ★</b> "
+    [22:48:41 INFO]: [LP] Set meta key 'npcrank' to 'FAMOUS ★ ' for famous (Famous) in context global.
+[21:48:45] waited 2s
+[21:48:46] > lp group famous meta set scorerank "&#FC00E3&lFAMOUS ★"
+    lp group famous meta set scorerank "&#FC00E3&lFAMOUS ★"
+    [22:48:45 INFO]: [LP] Set meta key 'scorerank' to 'FAMOUS ★' for famous (Famous) in context global.
+[21:48:48] waited 2s
+[21:48:49] backup /plugins/EconomyCore/economy/chat/chat.yml -> /plugins/EconomyCore/economy/chat/chat.yml.bak-2026-12-26-famous
+[21:48:49] backup /plugins/ChickenSMPTabGroups/config.yml -> /plugins/ChickenSMPTabGroups/config.yml.bak-2026-12-26-famous
+[21:48:50] backup /plugins/ChickenSMPAdmin/config.yml -> /plugins/ChickenSMPAdmin/config.yml.bak-2026-12-26-famous
+[21:48:50] backup /plugins/ChickenSMPSign/config.yml -> /plugins/ChickenSMPSign/config.yml.bak-2026-12-26-famous
+[21:48:51] replace /plugins/EconomyCore/economy/chat/chat.yml: ^    "builder":\n ->     "famous":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "builder":
 
------8<-----
-[21:47:30] ls /plugins/ChickenSMPTabGroups
-             840  2026-12-25T22:59  config.yml.bak-2026-12-25-builder
-             813  2026-12-20T13:53  config.yml.bak-2026-12-20-designer
-             795  2026-12-15T16:24  config.yml.bak-2026-12-15
-             854  2026-12-25T22:59  config.yml
+[21:48:51] replace /plugins/ChickenSMPTabGroups/config.yml: ^  builder: ''\n ->   famous: ''
+  builder: ''
+
+[21:48:52] replace /plugins/ChickenSMPAdmin/config.yml: ^    builder:      \{ ->     famous:       { name: "Famous",       colors: "FC00E3", symbol: "★", item: NETHER_STAR }
+    builder:      {
+[21:48:52] replace /plugins/ChickenSMPSign/config.yml: ^  - \{group: builder, ->   - {group: famous, colors: "#FC00E3"}
+  - {group: builder,
+[21:48:54] > lp group famous info
+    lp group famous info
+    [22:48:53 INFO]: [LP] > Group Info: famous
+    [22:48:53 INFO]: [LP] - Display Name: Famous
+    [22:48:53 INFO]: [LP] - Weight: 12
+    [22:48:53 INFO]: [LP] - Parent Groups:
+    [22:48:53 INFO]: [LP]     > servermedia 
+    [22:48:53 INFO]: [LP] - Contextual Data: (mode: server)
+    [22:48:53 INFO]: [LP]     Prefix: "FAMOUS ★ "
+    [22:48:53 INFO]: [LP]     Suffix: "%economy_tag%"
+    [22:48:53 INFO]: [LP]     Meta: (default=true) (npcrank=FAMOUS ★ ) (npcrank=MEDIA+ ✸ ) (npcrank=IMMORTAL ♛ ) (npcrank=MYTHIC ✺ ) (npcrank=TITAN ❖ ) (npcrank=PLUS ✦ ) (npcrank=MEMBER ) (weight=12) (scorerank=FAMOUS ★) (scorerank=MEDIA+ ✸) (scorerank=IMMORTAL ♛) (scorerank=MYTHIC ✺) (scorerank=TITAN ❖) (scorerank=PLUS ✦) (scorerank=MEMBER)
+[21:48:56] waited 2s
+    [22:48:54 INFO]: Klopps_der_Mops issued server command: /duel
+[21:48:58] > lp group default meta info
+    lp group default meta info
+    [22:48:56 INFO]: [LP] default's Prefixes
+    [22:48:56 INFO]: [LP] -> 1 - '' (inherited from self) 
+    [22:48:56 INFO]: [LP] default's Suffixes
+    [22:48:56 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from self) 
+    [22:48:56 INFO]: [LP] default's Meta
+    [22:48:56 INFO]: [LP] -> default = 'true' (inherited from self) 
+    [22:48:56 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from self) 
+    [22:48:56 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from self) 
+    [22:48:58 INFO]: Named entity Zombie['Void Walker'/3717403, uuid='28058fd3-edba-40dc-9cfb-331babb9d161', l='ServerLevel[chickensmp_dungeons]', x=114.42, y=28.00, z=2624.60, cpos=[7, 164], tl=3082, v=true] died: Void Walker was slain by ItzRealFinley
+[21:48:59] waited 1s
+[21:49:00] > lp group default permission info
+    lp group default permission info
+    [22:48:59 INFO]: [LP] default's Permissions:  (page 1 of 2 - 27 entries)
+    [22:48:59 INFO]: > mvinv.bypass.world.* 
+    [22:48:59 INFO]: > chickensmpac.* 
+    [22:48:59 INFO]: > bukkit.command.plugins 
+    [22:48:59 INFO]: > bukkit.command.version 
+    [22:48:59 INFO]: > chickensmp.web.kick 
+    [22:48:59 INFO]: > chickensmp.web.money 
+    [22:48:59 INFO]: > chickensmp.web.notify 
+    [22:48:59 INFO]: > chickensmp.web.use 
+    [22:48:59 INFO]: > chickensmpac.report 
+    [22:48:59 INFO]: > economy.glow 
+    [22:48:59 INFO]: > economy.glow.use 
+    [22:48:59 INFO]: > economy.rtp.cooldown.30 
+    [22:48:59 INFO]: > economy.util.anvil 
+    [22:48:59 INFO]: > economy.util.cartography 
+    [22:48:59 INFO]: > economy.util.grindstone 
+    [22:48:59 INFO]: > economy.util.loom 
+    [22:48:59 INFO]: > economy.util.smithing 
+    [22:48:59 INFO]: > economy.util.stonecutter 
+    [22:48:59 INFO]: > economy.util.workbench 
+[21:49:01] waited 1s
+[21:49:02] saved /plugins/TAB/config.yml (11512 bytes) -> files/tab.yml
+[21:49:02] saved /plugins/SimpleScore/scoreboards.yml (16199 bytes) -> files/sb.yml
+[21:49:03] saved /plugins/ChickenSMPNick/config.yml (1885 bytes) -> files/nick.yml
+[21:49:04] saved /plugins/ChickenSMPNick/nicks.yml (1213 bytes) -> files/nicks.yml
+[21:49:05] > list
+    list
+    [22:49:04 INFO]: There are 17 of a max of 500 players online: .SixBeatle8346, Fuzed_d, Z4QO, .MediumYT7079, Nexvo_Nexvo, 2acceike, ItzPinguTime, KOU_Luke, Medium10, ItzRealFinley, FadeXDD, ninja6752, Klopps_der_Mops, _EMK4_, dreaaaaammmaaa, Leogaus123, DB_ShadowGHG
