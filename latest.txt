@@ -1,12 +1,17 @@
-run 51955454021 – kills values
+run 51955530964 – spawn2 leaderboards
 
-[13:37:50] server state: running, ram 5.7 GB, disk 65.0 GB
-[13:37:52] > papi parse Medium10 %economy_lb_kills_1_name% - %economy_lb_kills_1_value% - %economy_lb_kills_10_name% - %economy_lb_kills_10_value% - %economy_lb_kills_position% - %economy_kills%
-    papi parse Medium10 %economy_lb_kills_1_name% - %economy_lb_kills_1_value% - %economy_lb_kills_10_name% - %economy_lb_kills_10_value% - %economy_lb_kills_position% - %economy_kills%
-    [14:37:50 INFO]: CarbonCPVP - 277 - ItzPinguTime - 22 - 7 - 25
-    [14:37:50 INFO]: qtqrs issued server command: /rtp
-    [14:37:51 INFO]: Medium10 issued server command: /sethome
-    [14:37:51 INFO]: Fuzed_d issued server command: /msg qtqrs woher die schwerter?
-[13:37:52] expect INFO\]: \w+ - \d: ok
-[13:37:53] sha1 /plugins/FancyHolograms/holograms.yml 9a177e8ebfe2fa5800d66f35f944b9591b2e032c 64502
-[13:37:53] sha1 /plugins/FancyHolograms/holograms.yml 9a177e8ebfe2fa5800d66f35f944b9591b2e032c 64502
+[13:38:26] server state: running, ram 5.6 GB, disk 65.0 GB
+[13:38:27] backup /plugins/FancyHolograms/holograms.yml -> /plugins/FancyHolograms/holograms.yml.bak-2026-12-26
+[13:38:27] wrote server-config/spawn2/setup/holograms.yml -> /plugins/FancyHolograms/holograms.yml (66389 chars)
+[13:38:29] > fancyholograms reload
+    fancyholograms reload
+    [14:38:27 INFO]: Reloaded config and holograms
+[13:38:33] waited 4s
+[13:38:35] > papi parse Medium10 %economy_lb_kills_2_name% %economy_lb_kills_3_name% %economy_lb_balance_1_name% %economy_lb_shards_1_name% %economy_lb_playtime_1_name%
+    papi parse Medium10 %economy_lb_kills_2_name% %economy_lb_kills_3_name% %economy_lb_balance_1_name% %economy_lb_shards_1_name% %economy_lb_playtime_1_name%
+    [14:38:33 INFO]: Fuzed_d Fischpower11 BanPending qtqrs Fuzed_d
+[13:38:35] saved /plugins/FancyHolograms/holograms.yml (66748 bytes) -> files/holo2.yml
+[13:38:37] > mv who Spawn2
+    mv who Spawn2
+    [14:38:35 INFO]: ====[ Multiverse World Players List ]====
+    [14:38:35 INFO]: Spawn2: empty

@@ -1,0 +1,17 @@
+run 51955530964 – spawn2 leaderboards
+
+[13:38:26] server state: running, ram 5.6 GB, disk 65.0 GB
+[13:38:27] backup /plugins/FancyHolograms/holograms.yml -> /plugins/FancyHolograms/holograms.yml.bak-2026-12-26
+[13:38:27] wrote server-config/spawn2/setup/holograms.yml -> /plugins/FancyHolograms/holograms.yml (66389 chars)
+[13:38:29] > fancyholograms reload
+    fancyholograms reload
+    [14:38:27 INFO]: Reloaded config and holograms
+[13:38:33] waited 4s
+[13:38:35] > papi parse Medium10 %economy_lb_kills_2_name% %economy_lb_kills_3_name% %economy_lb_balance_1_name% %economy_lb_shards_1_name% %economy_lb_playtime_1_name%
+    papi parse Medium10 %economy_lb_kills_2_name% %economy_lb_kills_3_name% %economy_lb_balance_1_name% %economy_lb_shards_1_name% %economy_lb_playtime_1_name%
+    [14:38:33 INFO]: Fuzed_d Fischpower11 BanPending qtqrs Fuzed_d
+[13:38:35] saved /plugins/FancyHolograms/holograms.yml (66748 bytes) -> files/holo2.yml
+[13:38:37] > mv who Spawn2
+    mv who Spawn2
+    [14:38:35 INFO]: ====[ Multiverse World Players List ]====
+    [14:38:35 INFO]: Spawn2: empty
