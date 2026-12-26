@@ -129,12 +129,18 @@ for i in range(12):
     if i in (0, 1, 2, 3, 4, 5, 6, 7, 10, 11): continue        # the notice boards and the beds stand there
     an = math.radians(i * 30 + 15); toro(round(math.cos(an) * 21.5), 1, 14 + round(math.sin(an) * 21.5), True)
 ft = Fr(0, 1, -8); torii(ft, 6, 12, 2, plaque=False); plate(ft, 4, 9, 11, 1); plate(ft, 4, 9, 11, 0); label('main', ft, 0, 9, 1, '&#0B1E4B&lCHICKENSMP', '&#0B1E4Bchickensmp.net', 4.1, 1.7, 3)
+def lblines(k, c):
+    """straight from EconomyCore: the clickable boards of ChickenSMPBoards have no kills board and change their category per player"""
+    ph = '%economy_lb_' + k; medal = ['&f\ueb10', '&f\ueb11', '&f\ueb12']; own = {'balance': '%economy_money%'}.get(k, f'%economy_{k}%')
+    return [f"{medal[r - 1] if r < 4 else '&8#&7' + str(r)} {c}{ph}_{r}_name% &8» &f{ph}_{r}_value%" for r in range(1, 11)] + ['&f\ueb13', f'&7You &8» {c}#{ph}_position% &8┃ &f{own}']
+
+
 # notice boards: leaderboards north, ranks and info south
 LB = [('balance', '&#00FC00&lTOP MONEY'), ('playtime', '&#FCE300&lTOP PLAYTIME'), ('shards', '&#A303F9&lTOP SHARDS'), ('kills', '&#FC0000&lTOP KILLS')]
 for bx, pair in ((-15, LB[:2]), (15, LB[2:])):
     fb = board(bx, -4, 0, 5, 2, 6, (0,))
     for lx, (k_, t_) in zip((-3, 3), pair):
-        text('top_' + k_, fb, lx, 6.12, 0, t_, 2.1); text('top_' + k_ + '_list', fb, lx, 2.14, 0, [f'%chickenboard_{k_}_{i}%' for i in (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14)], 1.24, 5000)
+        text('top_' + k_, fb, lx, 6.12, 0, t_, 2.1); text('top_' + k_ + '_list', fb, lx, 2.14, 0, lblines(k_, t_[:9]), 1.24, 5000)
 fb = board(-15, 33, 2, 7, 3, 6, (-4, 0, 4), True); text('ranks', fb, 0, 6.2, 0, '&7Your rank &8» %luckperms_meta_npcrank%&f%player_name%', 2.1, 5000)
 for lx, (nm, col, t_, cmd) in zip((-6, -2, 2, 6), (('rank_plus', '00A4FC', 'PLUS ✦', 'rankplus'), ('rank_core', '00FC00', 'TITAN ❖', 'rankelite'), ('rank_supreme', 'A303F9', 'MYTHIC ✺', 'ranksupreme'), ('rank_prestige', 'F97603', 'IMMORTAL ♛', 'rankprestige'))):
     label(nm, fb, lx, 3, 0, f'&#{col}&l{t_}', f'&#{col}&l▶ &fClick for perks', 1.6, .95, 3); npc(nm, fb, lx, 1, 2, cmd=cmd, like=nm)
