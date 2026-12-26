@@ -1,0 +1,19 @@
+run 51930418725 – border display list and event logs
+
+[09:49:14] server state: running, ram 4.5 GB, disk 65.0 GB
+[09:49:14] ls /plugins/ChickenSMPBorderFix
+             111  2026-12-25T14:53  off.txt
+[09:49:15] read /plugins/ChickenSMPBorderFix/config.yml: GET /files/contents?file=%2Fplugins%2FChickenSMPBorderFix%2Fconfig.yml -> 500 {"errors":[{"code":"DaemonConnectionExcept
+[09:49:15] saved /plugins/ChickenSMPBorderFix-1.2.0.jar (9870 bytes) -> files/bf.jar
+[09:49:16] saved /logs/2026-12-24-5.log.gz (43583 bytes) -> files/l1.gz
+[09:49:17] saved /logs/2026-12-24-6.log.gz (165099 bytes) -> files/l2.gz
+[09:49:17] saved /logs/2026-12-24-7.log.gz (16821 bytes) -> files/l3.gz
+[09:49:17] saved /logs/2026-12-24-8.log.gz (27621 bytes) -> files/l4.gz
+[09:49:18] saved /logs/2026-12-25-3.log.gz (97837 bytes) -> files/l5.gz
+[09:49:18] saved /logs/2026-12-25-6.log.gz (43020 bytes) -> files/l6.gz
+[09:49:18] saved /logs/2026-12-25-11.log.gz (92552 bytes) -> files/l7.gz
+[09:49:19] saved /logs/2026-12-25-12.log.gz (22515 bytes) -> files/l8.gz
+[09:49:19] saved /logs/2026-12-26-2.log.gz (25582 bytes) -> files/l9.gz
+[09:49:19] saved /logs/2026-12-25-4.log.gz (27763 bytes) -> files/la.gz
+[09:49:20] saved /logs/2026-12-25-5.log.gz (33745 bytes) -> files/lb.gz
+[09:49:20] saved /logs/2026-12-25-8.log.gz (32185 bytes) -> files/lc.gz
