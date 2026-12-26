@@ -1,4 +1,8 @@
-run 52009405792 – CheatGuard fly bedrock
+run 52009468944 – CheatGuard fly bedrock
 
-[21:12:49] server state: running, ram 8.9 GB, disk 65.0 GB
-[21:12:52] ERROR terminated
+[21:13:26] server state: running, ram 8.9 GB, disk 65.0 GB
+[21:13:27] saved /plugins/CheatGuard/checks.yml (9392 bytes) -> files/checks.yml
+[21:13:27] ls /plugins/CheatGuard/data
+          613556  2026-12-26T22:13  history.jsonl
+[21:13:27] saved /plugins/GrimAC/config.yml (11135 bytes) -> files/grim.yml
+[21:13:28] saved /plugins/CheatGuard/data/history.jsonl (613556 bytes) -> files/cgh.jsonl
