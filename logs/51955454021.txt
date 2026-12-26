@@ -1,0 +1,12 @@
+run 51955454021 – kills values
+
+[13:37:50] server state: running, ram 5.7 GB, disk 65.0 GB
+[13:37:52] > papi parse Medium10 %economy_lb_kills_1_name% - %economy_lb_kills_1_value% - %economy_lb_kills_10_name% - %economy_lb_kills_10_value% - %economy_lb_kills_position% - %economy_kills%
+    papi parse Medium10 %economy_lb_kills_1_name% - %economy_lb_kills_1_value% - %economy_lb_kills_10_name% - %economy_lb_kills_10_value% - %economy_lb_kills_position% - %economy_kills%
+    [14:37:50 INFO]: CarbonCPVP - 277 - ItzPinguTime - 22 - 7 - 25
+    [14:37:50 INFO]: qtqrs issued server command: /rtp
+    [14:37:51 INFO]: Medium10 issued server command: /sethome
+    [14:37:51 INFO]: Fuzed_d issued server command: /msg qtqrs woher die schwerter?
+[13:37:52] expect INFO\]: \w+ - \d: ok
+[13:37:53] sha1 /plugins/FancyHolograms/holograms.yml 9a177e8ebfe2fa5800d66f35f944b9591b2e032c 64502
+[13:37:53] sha1 /plugins/FancyHolograms/holograms.yml 9a177e8ebfe2fa5800d66f35f944b9591b2e032c 64502
