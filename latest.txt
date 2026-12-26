@@ -1,29 +1,8 @@
-run 51930829558 – live jars for the FFA test
+run 51932231719 – updates list
 
-[09:52:47] server state: running, ram 4.5 GB, disk 65.0 GB
-[09:52:47] saved /plugins/ChickenSMPLagGuard-1.0.0.jar (21929 bytes) -> files/LagGuard.jar
-[09:52:48] saved /plugins/ChickenSMPShield-1.1.0.jar (30026 bytes) -> files/Shield.jar
-[09:52:48] saved /plugins/ChickenSMPAntiXray-1.0.0.jar (26438 bytes) -> files/AntiXray.jar
-[09:52:48] saved /plugins/ChickenSMPAC-plus.jar (146207 bytes) -> files/ACplus.jar
-[09:52:48] saved /plugins/ChickenSMPMiniGames-1.0.0.jar (27800 bytes) -> files/MiniGames.jar
-[09:52:49] saved /plugins/ChickenSMPLogo-1.0.0.jar (7781 bytes) -> files/Logo.jar
-[09:52:49] saved /plugins/AntiFlood-1.0.0.jar (29442 bytes) -> files/AntiFlood.jar
-[09:52:49] saved /plugins/ChickenSMPAntiLag-1.0.0.jar (53463 bytes) -> files/AntiLag.jar
-[09:52:49] saved /plugins/ChickenSMPCPvP-1.2.0.jar (252789 bytes) -> files/CPvP.jar
-[09:52:50] saved /plugins/ChickenSMPBloodMoon-1.0.0.jar (21450 bytes) -> files/BloodMoon.jar
-[09:52:50] saved /plugins/ChickenSMPAirdrop-1.1.0.jar (69876 bytes) -> files/Airdrop.jar
-[09:52:50] saved /plugins/ChickenSMPBoss-1.0.4.jar (138457 bytes) -> files/Boss.jar
-[09:52:50] saved /plugins/RayGuard-1.4.6.jar (1471004 bytes) -> files/RayGuard.jar
-[09:52:51] saved /plugins/ChickenSMPEvents.jar (565418 bytes) -> files/Events.jar
-[09:52:51] saved /plugins/AuraOwner-1.0.0.jar (16420 bytes) -> files/AuraOwner.jar
-[09:52:51] saved /plugins/ChickenSMPNpcFX-1.4.0.jar (17133 bytes) -> files/NpcFX.jar
-[09:52:51] saved /plugins/ChickenSMPDuels.jar (59395 bytes) -> files/Duels.jar
-[09:52:52] saved /plugins/SimpleScore-4.2.0 (1).jar (2210551 bytes) -> files/SimpleScore.jar
-[09:52:52] saved /plugins/WorldGuard/config.yml (6097 bytes) -> files/wg.yml
-[09:52:52] saved /plugins/Multiverse-Core/worlds.yml (20198 bytes) -> files/mvworlds.yml
-[09:52:53] ls /plugins/RayGuard
-            1936  2026-12-10T14:54  transparency.yml.bak-2026-12-10
-            1941  2026-12-10T14:54  transparency.yml
-            2230  2026-10-04T21:22  config.yml
-            5021  2026-09-29T22:08  antifreecam.yml
-    d       4096  2026-12-10T20:36  anti-xray
+[10:06:57] server state: running, ram 4.5 GB, disk 65.0 GB
+[10:06:58] saved /plugins/ChickenSMPExtras/updates.yml (6384 bytes) -> files/updates.yml
+[10:06:59] sha1 /plugins/ChickenSMPEvents.jar 51b277bda08c5122a4bffe837f4b1f9771c5e6e2 565418
+[10:07:00] > list
+    list
+    [11:06:59 INFO]: There are 4 of a max of 500 players online: KinqV1, _EMK4_, Z4QO, qtqrs

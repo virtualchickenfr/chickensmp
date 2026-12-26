@@ -1,0 +1,8 @@
+run 51932231719 – updates list
+
+[10:06:57] server state: running, ram 4.5 GB, disk 65.0 GB
+[10:06:58] saved /plugins/ChickenSMPExtras/updates.yml (6384 bytes) -> files/updates.yml
+[10:06:59] sha1 /plugins/ChickenSMPEvents.jar 51b277bda08c5122a4bffe837f4b1f9771c5e6e2 565418
+[10:07:00] > list
+    list
+    [11:06:59 INFO]: There are 4 of a max of 500 players online: KinqV1, _EMK4_, Z4QO, qtqrs
