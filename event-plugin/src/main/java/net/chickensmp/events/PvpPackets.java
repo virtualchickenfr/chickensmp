@@ -12,6 +12,7 @@ import com.github.retrooper.packetevents.util.Vector3i;
 import com.github.retrooper.packetevents.wrapper.play.client.WrapperPlayClientHeldItemChange;
 import com.github.retrooper.packetevents.wrapper.play.client.WrapperPlayClientInteractEntity;
 import com.github.retrooper.packetevents.wrapper.play.client.WrapperPlayClientPlayerBlockPlacement;
+import com.github.retrooper.packetevents.wrapper.play.client.WrapperPlayClientPlayerDigging;
 import com.github.retrooper.packetevents.wrapper.play.server.WrapperPlayServerBlockChange;
 import com.github.retrooper.packetevents.wrapper.play.server.WrapperPlayServerDestroyEntities;
 import java.util.UUID;
@@ -37,6 +38,8 @@ final class PvpPackets implements PacketListener {
         if (e.getPacketType() == PacketType.Play.Client.PLAYER_DIGGING || e.getPacketType() == PacketType.Play.Client.PLAYER_BLOCK_PLACEMENT) {
             User w = e.getUser();
             if (w != null && w.getUUID() != null) boost.plugin.watch.packet(w.getUUID(), e.getPacketType() == PacketType.Play.Client.PLAYER_DIGGING, e.isCancelled());
+            if (w != null && w.getUUID() != null && e.getPacketType() == PacketType.Play.Client.PLAYER_DIGGING && boost.plugin.fix != null
+                && new WrapperPlayClientPlayerDigging(e).getAction() == com.github.retrooper.packetevents.protocol.player.DiggingAction.START_DIGGING) boost.plugin.fix.dug(w.getUUID());
         }
         if (e.isCancelled()) return; // e.g. the anticheat refused it - the server won't do it either
         User u = e.getUser();

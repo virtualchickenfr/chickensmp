@@ -27,6 +27,7 @@ public final class EventsPlugin extends JavaPlugin {
     PvpBoost pvp;
     Shield shield;
     BuildWatch watch;
+    BuildFix fix;
     Spare spare;
     EventGame current;
     private final Set<UUID> teleportOk = new HashSet<>();
@@ -56,6 +57,8 @@ public final class EventsPlugin extends JavaPlugin {
         getServer().getPluginManager().registerEvents(new Guard(this), this);
         watch = new BuildWatch(this);
         getServer().getPluginManager().registerEvents(watch, this);
+        fix = new BuildFix(this);
+        getServer().getPluginManager().registerEvents(fix, this);
         getServer().getPluginManager().registerEvents(shield, this);
         getServer().getPluginManager().registerEvents(new PillarsItems(this), this);
         getServer().getPluginManager().registerEvents(menus, this);
@@ -237,6 +240,11 @@ public final class EventsPlugin extends JavaPlugin {
                 if (p == null) return true;
                 if (g == null || !g.leave(p, false, false)) Text.msg(p, "You are not in an event.");
             }
+            case "fix" -> {
+                if (p == null) return true;
+                Text.msg(p, fix.fix(p, "asked for it") ? "Your border and game mode were sent again. Still stuck? Use " + Text.YELLOW + "/event fix &fonce more."
+                    : "There is nothing to fix. This works while you fight in Team Fight or FFA.");
+            }
             case "status", "info" -> status(s);
             case "lobbybuild" -> {
                 if (!s.hasPermission("chickensmp.events.lobby.build")) { Text.msg(s, "&cYou don't have permission to do that."); return true; }
@@ -400,7 +408,7 @@ public final class EventsPlugin extends JavaPlugin {
     public List<String> onTabComplete(CommandSender s, Command cmd, String alias, String[] a) {
         List<String> out = new ArrayList<>();
         if (a.length == 1) {
-            List<String> subs = new ArrayList<>(List.of("join", "leave", "spectate", "status", "lobby", "menu"));
+            List<String> subs = new ArrayList<>(List.of("join", "leave", "spectate", "status", "lobby", "menu", "fix"));
             if (s instanceof Player tp && rankHost(tp)) subs.add("host");
             if (host(s)) subs.addAll(List.of("host", "create", "start", "stop", "end", "pause", "resume", "lock", "unlock", "extend", "announce", "heal", "revive", "rekit", "kick", "out", "reload"));
             for (String x : subs) if (x.startsWith(a[0].toLowerCase(Locale.ROOT))) out.add(x);

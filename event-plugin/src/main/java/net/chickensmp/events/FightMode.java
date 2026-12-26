@@ -311,6 +311,7 @@ final class FightMode extends Mode {
     @Override
     void begin() {
         g.plugin.watch.start(g);
+        g.plugin.fix.start(g);
         for (Participant pa : g.alive()) refresh(pa.player(), true);
     }
 
@@ -319,13 +320,14 @@ final class FightMode extends Mode {
         if (mode) p.setGameMode(org.bukkit.GameMode.ADVENTURE); // the client only gets the packet when it changes
         if (p.getGameMode() != org.bukkit.GameMode.SURVIVAL) p.setGameMode(org.bukkit.GameMode.SURVIVAL);
         p.setAllowFlight(false);
-        p.setWorldBorder(null);
+        g.plugin.fix.border(p);
     }
 
     @Override
     void ended() {
         g.plugin.watch.report(g, "end");
         g.plugin.watch.stop();
+        g.plugin.fix.stop();
     }
 
     @Override
@@ -340,15 +342,17 @@ final class FightMode extends Mode {
             g.toEvent(p -> {
                 p.showTitle(net.kyori.adventure.title.Title.title(Text.c(Text.RED + "&lBORDER"), Text.c("&fThe border is shrinking.")));
                 p.playSound(p.getLocation(), Sound.BLOCK_BEACON_DEACTIVATE, 0.8f, 0.7f);
+                g.plugin.fix.border(p); // the shrinking border was just sent to everybody
             });
         }
+        if (g.tick % 10 == 0) g.plugin.fix.draw();
         if (g.tick % 20 != 0) return;
         boolean resend = g.tick % 100 == 0;
         for (Participant pa : g.alive()) {
             Player p = pa.player();
             if (p == null) continue;
             // a client that missed or mixed up a border update can't place or break anything: send it again
-            if (resend) p.setWorldBorder(null);
+            if (resend) g.plugin.fix.border(p);
             String border = "&7Border &f" + (int) g.world.getWorldBorder().getSize();
             if (teams) {
                 int mates = 0;

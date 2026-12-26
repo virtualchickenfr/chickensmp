@@ -2,6 +2,69 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2026-12-26a"
+    title: "EVENT FIX"
+    date: "26 December 2026"
+    entries:
+      - icon: diamond_pickaxe
+        name: "BUILDING IN FFA AND TEAM FIGHT"
+        text:
+          - "Some players could not place or break"
+          - "blocks and did not see the border."
+          - "The server now notices and repairs it."
+      - icon: compass
+        name: "STILL STUCK"
+        text:
+          - "&#FCE300/event fix &7repairs it by hand"
+          - "while you are fighting."
+  - id: "2026-12-25b"
+    title: "AIRDROPS"
+    date: "25 December 2026"
+    entries:
+      - icon: chest
+        name: "AIRDROPS"
+        text:
+          - "A plane drops a crate into the wild."
+          - "Chat shows the place 2 minutes before."
+          - "&#FCE300/airdrop join &7takes you close to it"
+      - icon: gold_ingot
+        name: "FIRST COME, FIRST SERVED"
+        text:
+          - "Money, a key and items for the player"
+          - "who opens it. It takes 10 seconds and"
+          - "a hit by another player stops it."
+      - icon: firework_rocket
+        name: "NEW YEAR AT SPAWN"
+        text:
+          - "The countdown to 2027 is running. Be"
+          - "online at midnight (CET) on 31 December"
+          - "for fireworks, a key and the 2027 tag."
+          - "&#FCE300/newyear &7shows the time left"
+  - id: "2026-12-25"
+    title: "CRYSTAL PVP"
+    date: "25 December 2026"
+    entries:
+      - icon: end_crystal
+        name: "CPVP FFA"
+        text:
+          - "Fight everyone in the new crystal arena."
+          - "Your own items are kept safe meanwhile."
+          - "&#FCE300/ffa &7takes you there"
+      - icon: netherite_chestplate
+        name: "YOUR OWN KITS"
+        text:
+          - "Click the NPC in the FFA to open the Kit"
+          - "Room and save your own kits."
+          - "&#FCE300/k1 &7to &#FCE300/k9 &7load your kits"
+      - icon: totem_of_undying
+        name: "PRACTICE"
+        text:
+          - "Train totems, anchors and D-Tap, or"
+          - "fight a bot on easy, medium or hard."
+          - "&#FCE300/practice &7opens the menu"
+    buttons:
+      - text: "Play CPvP"
+        command: "ffa"
   - id: "2026-12-24c"
     title: "FASTER HOPPERS"
     date: "24 December 2026"
@@ -34,24 +97,6 @@ updates:
           - "20 presents are hidden at spawn, with"
           - "money, shards and keys inside."
           - "&#FCE300/gifts &7shows what you have found"
-  - id: "2026-12-24a"
-    title: "RELIC UPDATE"
-    date: "24 December 2026"
-    entries:
-      - icon: relic/emberreaper
-        name: "EVEN MORE ENCHANTED"
-        text:
-          - "All relics now have Smite VIII and Bane of"
-          - "Arthropods V, the Voidstring bow too."
-          - "Relic helmets get every protection."
-          - "&#FCE300/dungeon relics &7shows them all"
-      - icon: end_crystal
-        name: "NO MORE BOSS HEALING"
-        text:
-          - "Bosses never get health back now."
-          - "The Void Herald's crystals shield him"
-          - "instead: he takes half damage until"
-          - "you break them."
   - id: "2026-12-23g"
     title: "THE BIG UPDATE"
     date: "23 December 2026"
