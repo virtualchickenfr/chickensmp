@@ -1,0 +1,4 @@
+run 52009405792 – CheatGuard fly bedrock
+
+[21:12:49] server state: running, ram 8.9 GB, disk 65.0 GB
+[21:12:52] ERROR terminated
