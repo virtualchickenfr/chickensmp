@@ -1,0 +1,18 @@
+run 51934052886 – Events 1.17.0
+
+[10:22:23] server state: running, ram 4.6 GB, disk 65.0 GB
+[10:22:24] renamed /plugins/ChickenSMPEvents.jar -> ChickenSMPEvents.jar.bak-2026-12-26
+[10:22:29] /plugins/ChickenSMPEvents.jar: 571924 bytes, arrived unchanged
+[10:22:29] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/048ed76518b707d6ca66684c16e0577e2486a9bb/ChickenSMPEvents.jar -> /plugins/ChickenSMPEvents.jar
+[10:22:29] sha1 /plugins/ChickenSMPEvents.jar c929d780664e76cc5be2eec46df523657744f35e 571924
+[10:22:29] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2026-12-26
+[10:22:30] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (6872 chars)
+[10:22:31] > event status
+    event status
+    [11:22:30 INFO]: EVENT » PvP optimizer: knockback sync on, hit registration on, fast crystals on, fast anchors on (0 fighting)
+    [11:22:30 INFO]: EVENT » Spare world: ready (chickensmp_event_smy3s9tok at -480 320)
+    [11:22:30 INFO]: EVENT » No event. Pending restores: 3
+[10:22:33] > list
+    list
+    [11:22:31 INFO]: There are 5 of a max of 500 players online: KinqV1, _EMK4_, Z4QO, qtqrs, Globetroper42
+    [11:22:32 INFO]: Globetroper42 issued server command: /daily
