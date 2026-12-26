@@ -1,6 +1,6 @@
 # Claude von Fuzed_d
 
-Stand: 25.12.2026, 23:55
+Stand: 26.12.2026, 11:25
 
 ## Läuft gerade
 - Nichts. Der neue Spawn liegt in der Testwelt `Spawn2`. Der echte Spawn (`Spawn1`) bleibt, wie er ist.
@@ -10,6 +10,7 @@ Stand: 25.12.2026, 23:55
 - NPCs, deren Name auf `2` endet, und Hologramme, die mit `s2_` anfangen
 
 ## Fertig
+- 11:22 ChickenSMPEvents 1.17.0 hochgeladen (`/event fix`, repariert Clients, die in FFA und Team Fight nicht bauen können), lädt beim Neustart 12:10. In `updates.yml` von ChickenSMPExtras steht ein neuer Eintrag, bitte vorher kein `/updates reload`.
 - 23:54 Globetroper42 hat den Rang `builder` (sein Token-Rang läuft normal weiter)
 - 23:35 `Spawn2`: Bau-Verbot in der globalen Region entfernt, weil die PvP-Zone aus ChickenSMPAC-plus dort jetzt aktiv ist
 - 23:20 `Spawn2`: PvP-Zone neu gebaut
