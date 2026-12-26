@@ -1,0 +1,313 @@
+SLOT: 9
+MATERIAL: CHEST
+TITLE: '&#00FC00&lSTARTER'
+LORE:
+- '&7Welcome Kit'
+- ''
+- '&#00FC00Information'
+- '&fYour first gear to get'
+- '&fstarted on ChickenSMP'
+- ''
+- '&fFor: &#00FC00Everyone &7(one-time)'
+- '&#00FC00▶ &fStatus: %status%'
+- ''
+- '&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Claim'
+permission: economycore.kit.starter
+permission-required: true
+cooldown: 86423
+one-time: true
+contents:
+  hotbar:
+    '0':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:diamond_sword
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:knockback":1,"minecraft:sharpness":4,"minecraft:sweeping_edge":1,"minecraft:unbreaking":2}'
+      schema_version: 1
+    '1':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:diamond_axe
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:efficiency":2,"minecraft:mending":1,"minecraft:unbreaking":2}'
+      schema_version: 1
+    '2':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:diamond_pickaxe
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:efficiency":2,"minecraft:mending":1,"minecraft:unbreaking":2}'
+      schema_version: 1
+    '3':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:cobweb
+      count: 64
+      schema_version: 1
+    '4':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:strong_swiftness"}'
+      schema_version: 1
+    '5':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:strong_strength"}'
+      schema_version: 1
+    '6':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:lava_bucket
+      count: 1
+      schema_version: 1
+    '7':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:water_bucket
+      count: 1
+      schema_version: 1
+    '8':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:golden_apple
+      count: 64
+      schema_version: 1
+  storage:
+    '0':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:wind_charge
+      count: 64
+      schema_version: 1
+    '1':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:ender_pearl
+      count: 16
+      schema_version: 1
+    '2':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:spawner
+      count: 3
+      components:
+        minecraft:lore: '[{color:"gray",italic:0b,text:"Virtual Spawner"},{italic:0b,text:""},{color:"#00A4FC",italic:0b,text:"Information"},{color:"white",italic:0b,text:"Place
+          down to spawn mobs."},{color:"white",italic:0b,text:"Right-click to stack."}]'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:pot_decorations","minecraft:charged_projectiles","minecraft:block_state","minecraft:potion_contents","minecraft:written_book_content","minecraft:tropical_fish/pattern","minecraft:map_id","minecraft:jukebox_playable","minecraft:bees","minecraft:painting/variant","minecraft:bundle_contents","minecraft:firework_explosion","minecraft:block_entity_data","minecraft:banner_patterns","minecraft:instrument","minecraft:fireworks","minecraft:container_loot","minecraft:container","minecraft:attribute_modifiers"]}'
+        minecraft:custom_name: '{bold:1b,color:"#00A4FC",italic:0b,text:"SKELETON
+          SPAWNER"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"spawner:spawner_mob_type":"skeleton","spawner:spawner_stack_size":1}}'
+      schema_version: 1
+    '3':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:experience_bottle
+      count: 64
+      schema_version: 1
+    '4':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:strong_swiftness"}'
+      schema_version: 1
+    '5':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:strong_swiftness"}'
+      schema_version: 1
+    '6':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:strong_swiftness"}'
+      schema_version: 1
+    '7':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:long_fire_resistance"}'
+      schema_version: 1
+    '8':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:long_fire_resistance"}'
+      schema_version: 1
+    '9':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:water_bucket
+      count: 1
+      schema_version: 1
+    '10':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:ender_pearl
+      count: 16
+      schema_version: 1
+    '11':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:golden_carrot
+      count: 32
+      schema_version: 1
+    '12':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:cobweb
+      count: 64
+      schema_version: 1
+    '13':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:experience_bottle
+      count: 64
+      schema_version: 1
+    '14':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:strong_swiftness"}'
+      schema_version: 1
+    '15':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:strong_strength"}'
+      schema_version: 1
+    '16':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:strong_strength"}'
+      schema_version: 1
+    '17':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:strong_strength"}'
+      schema_version: 1
+    '18':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:lava_bucket
+      count: 1
+      schema_version: 1
+    '19':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:ender_pearl
+      count: 16
+      schema_version: 1
+    '21':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:cobweb
+      count: 64
+      schema_version: 1
+    '22':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:experience_bottle
+      count: 64
+      schema_version: 1
+    '23':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:strong_swiftness"}'
+      schema_version: 1
+    '24':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:strong_strength"}'
+      schema_version: 1
+    '25':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:strong_strength"}'
+      schema_version: 1
+    '26':
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:strong_strength"}'
+      schema_version: 1
+  armor:
+    helmet:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:diamond_helmet
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:protection":3,"minecraft:unbreaking":2}'
+      schema_version: 1
+    chestplate:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:diamond_chestplate
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:protection":3,"minecraft:unbreaking":2}'
+      schema_version: 1
+    leggings:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:diamond_leggings
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:protection":3,"minecraft:unbreaking":2}'
+      schema_version: 1
+    boots:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:diamond_boots
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:protection":3,"minecraft:unbreaking":2}'
+      schema_version: 1
+  offhand:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:shield
+    count: 1
+    schema_version: 1

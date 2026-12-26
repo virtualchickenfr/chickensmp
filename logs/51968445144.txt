@@ -1,0 +1,28 @@
+run 51968445144 – kits: knockback 1 on swords
+
+[15:30:33] server state: running, ram 8.4 GB, disk 65.0 GB
+[15:30:33] backup /plugins/EconomyCore/economy/kits/kits/starter.yml -> /plugins/EconomyCore/economy/kits/kits/starter.yml.bak-2026-12-26-kb
+[15:30:34] replace /plugins/EconomyCore/economy/kits/kits/starter.yml: (_sword\n(?:(?! *'\d+':).*\n){1,5}? *minecraft:enchantments: '\{)(?![^\n]*knockback) -> $1"minecraft:knockback":1,
+[15:30:34] saved /plugins/EconomyCore/economy/kits/kits/starter.yml (9629 bytes) -> files/k2_starter.yml
+[15:30:34] backup /plugins/EconomyCore/economy/kits/kits/basic.yml -> /plugins/EconomyCore/economy/kits/kits/basic.yml.bak-2026-12-26-kb
+[15:30:35] replace /plugins/EconomyCore/economy/kits/kits/basic.yml: (_sword\n(?:(?! *'\d+':).*\n){1,5}? *minecraft:enchantments: '\{)(?![^\n]*knockback) -> $1"minecraft:knockback":1,
+[15:30:35] saved /plugins/EconomyCore/economy/kits/kits/basic.yml (7670 bytes) -> files/k2_basic.yml
+[15:30:35] backup /plugins/EconomyCore/economy/kits/kits/plus.yml -> /plugins/EconomyCore/economy/kits/kits/plus.yml.bak-2026-12-26-kb
+[15:30:36] replace /plugins/EconomyCore/economy/kits/kits/plus.yml: (_sword\n(?:(?! *'\d+':).*\n){1,5}? *minecraft:enchantments: '\{)(?![^\n]*knockback) -> $1"minecraft:knockback":1,
+[15:30:36] saved /plugins/EconomyCore/economy/kits/kits/plus.yml (9291 bytes) -> files/k2_plus.yml
+[15:30:36] backup /plugins/EconomyCore/economy/kits/kits/core.yml -> /plugins/EconomyCore/economy/kits/kits/core.yml.bak-2026-12-26-kb
+[15:30:37] replace /plugins/EconomyCore/economy/kits/kits/core.yml: (_sword\n(?:(?! *'\d+':).*\n){1,5}? *minecraft:enchantments: '\{)(?![^\n]*knockback) -> $1"minecraft:knockback":1,
+[15:30:37] saved /plugins/EconomyCore/economy/kits/kits/core.yml (9004 bytes) -> files/k2_core.yml
+[15:30:37] backup /plugins/EconomyCore/economy/kits/kits/supreme.yml -> /plugins/EconomyCore/economy/kits/kits/supreme.yml.bak-2026-12-26-kb
+[15:30:37] replace /plugins/EconomyCore/economy/kits/kits/supreme.yml: (_sword\n(?:(?! *'\d+':).*\n){1,5}? *minecraft:enchantments: '\{)(?![^\n]*knockback) -> $1"minecraft:knockback":1,
+[15:30:38] saved /plugins/EconomyCore/economy/kits/kits/supreme.yml (8834 bytes) -> files/k2_supreme.yml
+[15:30:38] backup /plugins/EconomyCore/economy/kits/kits/booster.yml -> /plugins/EconomyCore/economy/kits/kits/booster.yml.bak-2026-12-26-kb
+[15:30:38] replace /plugins/EconomyCore/economy/kits/kits/booster.yml: (_sword\n(?:(?! *'\d+':).*\n){1,5}? *minecraft:enchantments: '\{)(?![^\n]*knockback) -> $1"minecraft:knockback":1,
+[15:30:39] saved /plugins/EconomyCore/economy/kits/kits/booster.yml (8999 bytes) -> files/k2_booster.yml
+[15:30:39] backup /plugins/EconomyCore/economy/kits/kits/media.yml -> /plugins/EconomyCore/economy/kits/kits/media.yml.bak-2026-12-26-kb
+[15:30:39] replace /plugins/EconomyCore/economy/kits/kits/media.yml: (_sword\n(?:(?! *'\d+':).*\n){1,5}? *minecraft:enchantments: '\{)(?![^\n]*knockback) -> $1"minecraft:knockback":1,
+[15:30:40] saved /plugins/EconomyCore/economy/kits/kits/media.yml (8992 bytes) -> files/k2_media.yml
+[15:30:40] backup /plugins/EconomyCore/economy/kits/kits/mediaplus.yml -> /plugins/EconomyCore/economy/kits/kits/mediaplus.yml.bak-2026-12-26-kb
+[15:30:40] replace /plugins/EconomyCore/economy/kits/kits/mediaplus.yml: (_sword\n(?:(?! *'\d+':).*\n){1,5}? *minecraft:enchantments: '\{)(?![^\n]*knockback) -> $1"minecraft:knockback":1,
+[15:30:40] saved /plugins/EconomyCore/economy/kits/kits/mediaplus.yml (8941 bytes) -> files/k2_mediaplus.yml
+[15:30:41] saved /plugins/EconomyCore/economy/kits/kits/immortal.yml (8950 bytes) -> files/k2_immortal.yml
