@@ -2,6 +2,21 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2026-12-26a"
+    title: "EVENT FIX"
+    date: "26 December 2026"
+    entries:
+      - icon: diamond_pickaxe
+        name: "BUILDING IN FFA AND TEAM FIGHT"
+        text:
+          - "Some players could not place or break"
+          - "blocks and did not see the border."
+          - "The server now notices and repairs it."
+      - icon: compass
+        name: "STILL STUCK"
+        text:
+          - "&#FCE300/event fix &7repairs it by hand"
+          - "while you are fighting."
   - id: "2026-12-25b"
     title: "AIRDROPS"
     date: "25 December 2026"
