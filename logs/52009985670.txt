@@ -1,0 +1,4 @@
+run 52009985670 – sha
+
+[21:17:49] server state: running, ram 8.9 GB, disk 65.0 GB
+[21:17:51] sha1 /plugins/CheatGuard-1.2.2.jar ac58c3847d3d5576fc9acc5c3a7cc817c398e5ca 2330931
