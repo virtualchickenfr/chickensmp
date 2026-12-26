@@ -1,0 +1,57 @@
+run 52014303194 – white names 5
+
+[21:55:14] server state: running, ram 8.8 GB, disk 65.0 GB
+[21:55:15] read /plugins/LowestPrefix/config.yml (1220 chars)
+-----8<-----
+# ============================================================
+#  LowestPrefix
+#  Shows the LuckPerms prefix with the LOWEST weight in chat.
+#  (LuckPerms normally shows the highest one.)
+# ============================================================
+
+# "lowest" or "highest"
+pick: highest
+
+# Prefixes that are never picked (compared without colours), e.g. a
+# default-group prefix you don't want to win.
+ignore-prefixes:
+  - "%animation:owner-enchant% ♔ "
+  - "%animation:owner-enchant% ♔"
+  - "%animation:dev-enchant% ⚙ "
+  - "%animation:dev-enchant% ⚙"
+#  - "[Member]"
+
+# Used when the player has no prefix at all.
+no-prefix: ""
+
+chat-format:
+  # true  = LowestPrefix formats the chat itself and overrides other chat plugins.
+  # false = leave chat to your chat plugin, put %lowestprefix_prefix% in its format.
+  enabled: true
+  # true = use the nickname (display name) instead of the real player name.
+  use-display-name: false
+  # {prefix} {name} {message}   Colours: &c  &#FF5555
+  format: "{prefix}&f{name}&8: &f{message}"
+  # Players with lowestprefix.chatcolor may use & colours in messages.
+  colors-with-permission: true
+
+# Log which prefix was used for every chat message (for troubleshooting).
+debug: false
+
+-----8<-----
+[21:55:16] > lowestprefix check Leogaus123
+    lowestprefix check Leogaus123
+    [22:55:15 INFO]: Leogaus123's highest prefix:  (weight 1)
+[21:55:18] > lowestprefix check Z4QO
+    lowestprefix check Z4QO
+    [22:55:16 INFO]: Z4QO's highest prefix:  (weight 1)
+[21:55:20] > lowestprefix check _EMK4_
+    lowestprefix check _EMK4_
+    [22:55:18 INFO]: _EMK4_'s highest prefix: MEDIA ▶  (weight 8)
+    [22:55:19 INFO]: Named entity Spider['Cave Spider'/3758087, uuid='9ff49168-3968-4278-bc29-69f45b744c04', l='ServerLevel[chickensmp_dungeons]', x=131.32, y=48.00, z=144.47, cpos=[8, 9], tl=76, v=true] died: Cave Spider was slain by ItzRealFinley
+[21:55:21] waited 1s
+[21:55:21] read /plugins/TAB/playerdata.yml (16 chars)
+-----8<-----
+bossbar-off: []
+
+-----8<-----

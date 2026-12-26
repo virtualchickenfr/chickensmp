@@ -1,25 +1,57 @@
-run 52014214333 – white names 4
+run 52014303194 – white names 5
 
-[21:54:26] server state: running, ram 8.8 GB, disk 65.0 GB
-[21:54:27] saved /plugins/ChickenSMPChat-1.0.0.jar (6274 bytes) -> files/Chat.jar
-[21:54:27] saved /plugins/LowestPrefix-1.1.0.jar (11605 bytes) -> files/LowP.jar
-[21:54:28] ls /plugins/ChickenSMPChat
-             407  2026-12-24T15:48  config.yml
-[21:54:28] read /plugins/ChickenSMPChat/config.yml (406 chars)
+[21:55:14] server state: running, ram 8.8 GB, disk 65.0 GB
+[21:55:15] read /plugins/LowestPrefix/config.yml (1220 chars)
 -----8<-----
-# ChickenSMPChat: an "L" in chat becomes a "W".
-# After a change: /chickenchat reload
+# ============================================================
+#  LowestPrefix
+#  Shows the LuckPerms prefix with the LOWEST weight in chat.
+#  (LuckPerms normally shows the highest one.)
+# ============================================================
 
-l-to-w:
+# "lowest" or "highest"
+pick: highest
+
+# Prefixes that are never picked (compared without colours), e.g. a
+# default-group prefix you don't want to win.
+ignore-prefixes:
+  - "%animation:owner-enchant% ♔ "
+  - "%animation:owner-enchant% ♔"
+  - "%animation:dev-enchant% ⚙ "
+  - "%animation:dev-enchant% ⚙"
+#  - "[Member]"
+
+# Used when the player has no prefix at all.
+no-prefix: ""
+
+chat-format:
+  # true  = LowestPrefix formats the chat itself and overrides other chat plugins.
+  # false = leave chat to your chat plugin, put %lowestprefix_prefix% in its format.
   enabled: true
-  # true  = only an L that stands on its own: L, l, LLL, L!, L's, "big L"
-  # false = every L in every word: "hello" becomes "hewwo". Links and names of online players stay.
-  only-alone: true
+  # true = use the nickname (display name) instead of the real player name.
+  use-display-name: false
+  # {prefix} {name} {message}   Colours: &c  &#FF5555
+  format: "{prefix}&f{name}&8: &f{message}"
+  # Players with lowestprefix.chatcolor may use & colours in messages.
+  colors-with-permission: true
 
-messages:
-  reloaded: "&#00A4FC&lCHAT &r&7» &fConfig reloaded."
-  usage: "&cUse /chickenchat reload"
+# Log which prefix was used for every chat message (for troubleshooting).
+debug: false
 
 -----8<-----
-[21:54:28] api GET /files/list?directory=%2Fplugins%2FTAB
-{"object":"list","data":[{"object":"file_object","attributes":{"name":"users.yml","mode":"-rw-r--r--","mode_bits":"644","size":154,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-09-29T20:30:04+02:00"}},{"object":"file_object","attributes":{"name":"skincache.yml","mode":"-rw-r--r--","mode_bits":"644","size":1148,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-04T16:45:32+01:00"}},{"object":"file_object","attributes":{"name":"playerdata.yml","mode":"-rw-r--r--","mode_bits":"644","size":16,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-25T00:21:12+01:00"}},{"object":"file_object","attributes":{"name":"placeholder-errors.log","mode":"-rw-r--r--","mode_bits":"644","size":10353,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-09-29T20:30:03+02:00"}},{"object":"file_object","attributes":{"name":"messages.yml","mode":"-rw-r--r--","mode_bits":"644","size":4943,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-09-29T20:30:03+02:00"}},{"object":"file_object","attributes":{"name":"groups.yml.bak-2026-12-12-tagbadge","mode":"-rw-r--r--","mode_bits":"644","size":854,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-12T17:10:49+01:00"}},{"object":"file_object","attributes":{"name":"groups.yml.bak-2026-12-12","mode":"-rw-r--r--","mode_bits":"644","size":859,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-12T21:40:35+01:00"}},{"object":"file_object","attributes":{"name":"groups.yml.bak-2026-12-11","mode":"-rw-r--r--","mode_bits":"644","size":844,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-11T20:19:38+01:00"}},{"object":"file_object","attributes":{"name":"groups.yml.bak-2026-11-25","mode":"-rw-r--r--","mode_bits":"644","size":598,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-11-25T20:35:46+01:00"}},{"object":"file_object","attributes":{"name":"groups.yml","mode":"-rw-r--r--","mode_bits":"644","size":972,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-12T21:40:37+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak4","mode":"-rw-r--r--","mode_bits":"644","size":8924,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-10-31T00:03:21+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak3","mode":"-rw-r--r--","mode_bits":"644","size":8918,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-10-30T23:57:26+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak2","mode":"-rw-r--r--","mode_bits":"644","size":8770,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-10-30T23:49:32+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak-2026-12-21-carbon","mode":"-rw-r--r--","mode_bits":"644","size":11188,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-21T15:30:15+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak-2026-12-21","mode":"-rw-r--r--","mode_bits":"644","size":11396,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-21T15:44:21+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak-2026-12-20","mode":"-rw-r--r--","mode_bits":"644","size":10440,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-20T18:14:06+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak-2026-12-18-plus","mode":"-rw-r--r--","mode_bits":"644","size":10440,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-18T22:27:10+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak-2026-12-15","mode":"-rw-r--r--","mode_bits":"644","size":9653,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-15T16:40:38+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak-2026-12-12","mode":"-rw-r--r--","mode_bits":"644","size":9711,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-12T20:28:42+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak-2026-12-11c","mode":"-rw-r--r--","mode_bits":"644","size":9777,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-11T17:24:46+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak-2026-12-11b","mode":"-rw-r--r--","mode_bits":"644","size":9783,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-11T16:15:21+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak-2026-12-11","mode":"-rw-r--r--","mode_bits":"644","size":9958,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-11T16:05:11+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak-2026-12-10","mode":"-rw-r--r--","mode_bits":"644","size":9957,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-10T14:55:58+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak-2026-12-09b","mode":"-rw-r--r--","mode_bits":"644","size":9908,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-09T17:01:37+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak-2026-12-09","mode":"-rw-r--r--","mode_bits":"644","size":9758,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-09T16:15:15+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak-2026-12-04","mode":"-rw-r--r--","mode_bits":"644","size":9286,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-04T16:45:31+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak-2026-11-24","mode":"-rw-r--r--","mode_bits":"644","size":9286,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-11-24T20:21:23+01:00"}},{"object":"file_object","attributes":{"name":"config.yml.bak","mode":"-rw-r--r--","mode_bits":"644","size":8723,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-10-30T17:57:23+01:00"}},{"object":"file_object","attributes":{"name":"config.yml","mode":"-rw-r--r--","mode_bits":"644","size":11512,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-21T15:45:59+01:00"}},{"object":"file_object","attributes":{"name":"anti-override.log","mode":"-rw-r--r--","mode_bits":"644","size":3213136,"is_file":true,"is_symlink":false,"mimetype":"application\/octet-stream","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-21T15:45:52+01:00"}},{"object":"file_object","attributes":{"name":"animations.yml.bak-2026-12-17","mode":"-rw-r--r--","mode_bits":"644","size":129033,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-17T18:07:25+01:00"}},{"object":"file_object","attributes":{"name":"animations.yml.bak-2026-12-12","mode":"-rw-r--r--","mode_bits":"644","size":121277,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-12T21:40:34+01:00"}},{"object":"file_object","attributes":{"name":"animations.yml.bak-2026-12-10","mode":"-rw-r--r--","mode_bits":"644","size":121277,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-10T14:54:22+01:00"}},{"object":"file_object","attributes":{"name":"animations.yml.bak-2026-11-24b","mode":"-rw-r--r--","mode_bits":"644","size":121277,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-11-24T20:21:23+01:00"}},{"object":"file_object","attributes":{"name":"animations.yml.bak-2026-11-24","mode":"-rw-r--r--","mode_bits":"644","size":121277,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-11-24T19:34:54+01:00"}},{"object":"file_object","attributes":{"name":"animations.yml.bak-2026-11-22","mode":"-rw-r--r--","mode_bits":"644","size":105595,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-11-22T17:38:05+01:00"}},{"object":"file_object","attributes":{"name":"animations.yml.bak","mode":"-rw-r--r--","mode_bits":"644","size":137276,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-10-30T17:57:22+01:00"}},{"object":"file_object","attributes":{"name":"animations.yml","mode":"-rw-r--r--","mode_bits":"644","size":129129,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-26T12:10:06+01:00","modified_at":"2026-12-17T18:07:33+01:00"}}]}
+[21:55:16] > lowestprefix check Leogaus123
+    lowestprefix check Leogaus123
+    [22:55:15 INFO]: Leogaus123's highest prefix:  (weight 1)
+[21:55:18] > lowestprefix check Z4QO
+    lowestprefix check Z4QO
+    [22:55:16 INFO]: Z4QO's highest prefix:  (weight 1)
+[21:55:20] > lowestprefix check _EMK4_
+    lowestprefix check _EMK4_
+    [22:55:18 INFO]: _EMK4_'s highest prefix: MEDIA ▶  (weight 8)
+    [22:55:19 INFO]: Named entity Spider['Cave Spider'/3758087, uuid='9ff49168-3968-4278-bc29-69f45b744c04', l='ServerLevel[chickensmp_dungeons]', x=131.32, y=48.00, z=144.47, cpos=[8, 9], tl=76, v=true] died: Cave Spider was slain by ItzRealFinley
+[21:55:21] waited 1s
+[21:55:21] read /plugins/TAB/playerdata.yml (16 chars)
+-----8<-----
+bossbar-off: []
+
+-----8<-----
