@@ -1,74 +1,78 @@
-run 52013687529 – white names
+run 52013848995 – white names 2
 
-[21:49:50] server state: running, ram 8.8 GB, disk 65.0 GB
-[21:49:52] > economy reload
-    [22:49:50 INFO]: FadeXDD issued server command: /duel
-    economy reload
-    [22:49:51 INFO]: ECONOMY » Config reloaded.
-    [22:49:51 INFO]: [ChickenSMPDuels] Duel Klopps_der_Mops vs FadeXDD in canyon
-[21:49:54] waited 2s
-[21:49:56] > chickensmptabgroups:tabgroups reload
-    chickensmptabgroups:tabgroups reload
-    [22:49:54 INFO]: Unknown or incomplete command. See below for error
-    chickensmptabgroups:tabgroups reload<--[HERE]
-[21:49:57] > chickensmpadmin:admin reload
-    chickensmpadmin:admin reload
-    [22:49:56 INFO]: ADMIN » Reloaded. Spawner types: 35
-[21:49:59] > chickensmpsign:sign reload
-    chickensmpsign:sign reload
-    [22:49:58 INFO]: SIGN » Config reloaded.
-[21:50:01] waited 2s
-    [22:50:00 INFO]: SUS » Leogaus123 looks suspicious: 509 points (Simulation (A) x775, AirLiquidBreak (A) x30, AntiKB (A) x23) [Info] [TP] [Watch]
-[21:50:03] > papi parse .SixBeatle8346 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    papi parse .SixBeatle8346 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    [22:50:01 INFO]: =default=&7=.SixBeatle8346=%vault_prefix%=%economy_tag%=
-[21:50:05] > papi parse Z4QO =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    papi parse Z4QO =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    [22:50:03 INFO]: =default=&7=Z4QO=%vault_prefix%=%economy_tag%=
-    [22:50:04 INFO]: Z4QO issued server command: /rtp
-    [22:50:04 INFO]: Z4QO issued server command: /rtp world
-[21:50:06] > papi parse .MediumYT7079 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    papi parse .MediumYT7079 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    [22:50:05 INFO]: =default=&7=.MediumYT7079=%vault_prefix%=%economy_tag%=
-[21:50:08] > papi parse Nexvo_Nexvo =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    papi parse Nexvo_Nexvo =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    [22:50:06 INFO]: =default=&7=Nexvo_Nexvo=%vault_prefix%=%economy_tag%=
-[21:50:10] > papi parse 2acceike =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    papi parse 2acceike =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    [22:50:08 INFO]: =mod=&#00A4FC&lMOD ⚔ &r=baltop=%vault_prefix%=%economy_tag%=
-[21:50:11] > papi parse KOU_Luke =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    papi parse KOU_Luke =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    [22:50:10 INFO]: =default=&7=KOU_Luke=%vault_prefix%=%economy_tag%=
-    [22:50:10 INFO]: Named entity Zombie['Void Walker'/3727062, uuid='2c1e5509-3d7d-4afe-8610-456e45f26e3d', l='ServerLevel[chickensmp_dungeons]', x=115.25, y=28.00, z=2609.73, cpos=[7, 163], tl=1167, v=true] died: Void Walker was slain by ItzRealFinley
-[21:50:13] > papi parse Medium10 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    papi parse Medium10 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    [22:50:12 INFO]: =helper=&#00FC00&lHELPER ✚ &r=Noa=%vault_prefix%=%economy_tag%=
-[21:50:15] > papi parse ItzRealFinley =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    papi parse ItzRealFinley =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    [22:50:13 INFO]: =default=&7=ItzRealFinley=%vault_prefix%=%economy_tag%=
-[21:50:16] > papi parse FadeXDD =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    papi parse FadeXDD =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    [22:50:15 INFO]: =default=&7=FadeXDD=%vault_prefix%=%economy_tag%=
-    [22:50:15 INFO]: [CheatGuard] ItzRealFinley failed Speed x1 (0.047 blocks too far per tick)
-[21:50:18] > papi parse ninja6752 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    papi parse ninja6752 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    [22:50:17 INFO]: =default=&7=ninja6752=%vault_prefix%=%economy_tag%=
-[21:50:20] > papi parse Klopps_der_Mops =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    papi parse Klopps_der_Mops =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    [22:50:18 INFO]: =default=&7=Klopps_der_Mops=%vault_prefix%=%economy_tag%=
-    [22:50:19 INFO]: _EMK4_ issued server command: /home 3
-[21:50:22] > papi parse _EMK4_ =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    papi parse _EMK4_ =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    [22:50:20 INFO]: =media=&#FC0000&lMEDIA ▶ &r=_EMK4_=%vault_prefix%=%economy_tag%=
-[21:50:23] > papi parse dreaaaaammmaaa =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    papi parse dreaaaaammmaaa =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    [22:50:22 INFO]: =default=&7=dreaaaaammmaaa=%vault_prefix%=%economy_tag%=
-[21:50:25] > papi parse Leogaus123 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    papi parse Leogaus123 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
-    [22:50:23 INFO]: =default=&7=Leogaus123=%vault_prefix%=%economy_tag%=
-[21:50:26] waited 1s
-    [22:50:26 INFO]: Leogaus123 issued server command: /cf
-[21:50:28] > team list
-    team list
-    [22:50:27 INFO]: Medium10 issued server command: /shop
-[21:50:29] waited 1s
+[21:51:06] server state: running, ram 8.8 GB, disk 65.0 GB
+[21:51:08] > tab debug Z4QO
+    tab debug Z4QO
+    [22:51:07 INFO]: [TAB] The debug command was removed in favor of a new "/tab dump <player>" command.
+[21:51:10] waited 2s
+    [22:51:08 INFO]: Z4QO issued server command: /rtp
+    [22:51:09 INFO]: Z4QO issued server command: /rtp world
+[21:51:12] > tab debug KOU_Luke
+    tab debug KOU_Luke
+    [22:51:10 INFO]: [TAB] The debug command was removed in favor of a new "/tab dump <player>" command.
+[21:51:14] waited 2s
+    [22:51:13 INFO]: Leogaus123 issued server command: /rtpqueue
+[21:51:16] > tab debug Leogaus123
+    tab debug Leogaus123
+    [22:51:14 INFO]: [TAB] The debug command was removed in favor of a new "/tab dump <player>" command.
+[21:51:18] waited 2s
+    [22:51:17 INFO]: [ChickenSMPAuth] Premium account verified: CarbonCPVP (6a291609-f975-45de-98eb-6c5bc40cf258)
+    [22:51:17 INFO]: UUID of player CarbonCPVP is 6a291609-f975-45de-98eb-6c5bc40cf258
+    [22:51:17 INFO]: [CheatGuard] ItzRealFinley failed Fly x1 (1.652 blocks too high, 75 ticks in the air)
+    [22:51:17 INFO]: [CheatGuard] DB_ShadowGHG failed AirPlace x1 (clicked on air)
+[21:51:19] > tab debug .SixBeatle8346
+    tab debug .SixBeatle8346
+    [22:51:18 INFO]: [TAB] The debug command was removed in favor of a new "/tab dump <player>" command.
+[21:51:21] waited 2s
+    [22:51:20 INFO]: [CheatGuard] ItzRealFinley failed Fly x1.9 (1.652 blocks too high, 124 ticks in the air)
+[21:51:21] read /plugins/TAB/users.yml (154 chars)
+-----8<-----
+_NEZNAMY_:
+  tabprefix: "&6&lTAB&r &a"
+  tagprefix: "&6&lTAB&r &a"
+237d8b55-3f97-4749-aa60-e9fe97b45062: # my online uuid
+  tabsuffix: " &b&lVerified"
+-----8<-----
+[21:51:22] read /plugins/EconomyCore/economy/tags/config.yml (1007 chars)
+-----8<-----
+# Tags: a cosmetic suffix a player can equip. The equipped tag is exposed to
+# PlaceholderAPI as %economy_tag% and is empty when nothing is equipped.
+#
+# The feature as a whole is toggled in config/config.yml under features.tags.
+
+# A player owns a tag when they hold the tag's own "permission" from tags.yml OR when an
+# admin granted it with /tagsmanager give. Losing both unequips the tag automatically.
+
+# Which order the /tags menu opens on. OWNED (owned tags first), A_Z or Z_A.
+default-sort: "OWNED"
+
+# Minimum length of a search query in the /tags menu.
+search-min-length: 3
+
+# How %economy_tag% renders. %tag% is replaced with the equipped tag as defined in
+# tags.yml. Use this to add spacing or brackets without editing every tag, e.g.
+# format: " %tag%" to keep a space between the name and the tag.
+# %economy_tag_raw% always ignores this and returns the tag exactly as configured.
+placeholder:
+  format: " %tag%"
+  # Used for both placeholders when the player has no tag equipped.
+  empty: ""
+
+-----8<-----
+[21:51:24] > papi parse Z4QO =%economy_tag%=%chickenboard_tagbadge%=%chickenboard_tag%=
+    papi parse Z4QO =%economy_tag%=%chickenboard_tagbadge%=%chickenboard_tag%=
+    [22:51:22 INFO]: = [XMAS26]= &f= [XMAS26]󰤹=
+[21:51:25] > papi parse Leogaus123 =%economy_tag%=%chickenboard_tagbadge%=%chickenboard_tag%=
+    papi parse Leogaus123 =%economy_tag%=%chickenboard_tagbadge%=%chickenboard_tag%=
+    [22:51:24 INFO]: = [XMAS26]= &f= [XMAS26]󰤲=
+    [22:51:24 INFO]: Leogaus123 issued server command: /rtpqueue
+[21:51:27] > papi parse ninja6752 =%economy_tag%=%chickenboard_tagbadge%=%chickenboard_tag%=
+    papi parse ninja6752 =%economy_tag%=%chickenboard_tagbadge%=%chickenboard_tag%=
+    [22:51:25 INFO]: = [XMAS26]= &f= [XMAS26]=
+    [22:51:26 INFO]: [+] Carbon
+    [22:51:26 INFO]: CarbonCPVP[/x.x.x.x:60997] logged in with entity id 3736281 at ([Spawn1]-203.6137864587924, -18.943631377945632, 404.9759819420957)
+    [22:51:26 INFO]: _EMK4_ issued server command: /sell
+[21:51:28] waited 1s
+    [22:51:27 INFO]: [CheatGuard] ItzRealFinley failed Fly x2.7 (1.652 blocks too high, 50 ticks in the air)
+    [22:51:27 INFO]: AURA » Owner CarbonCPVP joined. Write W in chat within 30s to get a reward.
+    [22:51:28 INFO]: [CheatGuard] DB_ShadowGHG failed AirPlace x1.7 (clicked on air)
