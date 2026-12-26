@@ -1,0 +1,17 @@
+run 52013424367 – famous rank: look
+
+[21:47:28] server state: running, ram 8.8 GB, disk 65.0 GB
+[21:47:29] saved /plugins/EconomyCore/economy/chat/chat.yml (5729 bytes) -> files/chat.yml
+[21:47:29] saved /plugins/ChickenSMPAdmin/config.yml (5239 bytes) -> files/admin.yml
+[21:47:29] saved /plugins/ChickenSMPSign/config.yml (3211 bytes) -> files/sign.yml
+[21:47:30] saved /plugins/ChickenSMPTabGroups/config.yml (854 bytes) -> files/tabg.yml
+[21:47:30] saved /plugins/TAB/groups.yml (972 bytes) -> files/tgroups.yml
+[21:47:30] read /claude-board/carbon.md (0 chars, grep famous|rank|rang)
+-----8<-----
+
+-----8<-----
+[21:47:30] ls /plugins/ChickenSMPTabGroups
+             840  2026-12-25T22:59  config.yml.bak-2026-12-25-builder
+             813  2026-12-20T13:53  config.yml.bak-2026-12-20-designer
+             795  2026-12-15T16:24  config.yml.bak-2026-12-15
+             854  2026-12-25T22:59  config.yml

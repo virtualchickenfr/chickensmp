@@ -1,0 +1,67 @@
+# ChickenSMPSign
+# How often a player can use /sign per day. The day resets at midnight in "timezone".
+# Ranks get more uses with the permission chickensmp.sign.limit.<number> (the highest one wins).
+# chickensmp.sign.unlimited (ops by default) = no limit.
+default-limit: 1
+timezone: Europe/Berlin
+max-message-length: 40
+# How many players can sign the same item (each player once).
+# chickensmp.sign.bypass (ops / admins) can go over this.
+max-signatures-per-item: 2
+date-format: "dd.MM.yyyy"
+# Show the signer's rank prefix in front of the name.
+show-rank: true
+debug: false
+
+# Lines added to the item. <rank>, <player>, <message>, <date> are replaced.
+# <rank> = the LuckPerms prefix of the signer's top group (same colours as in chat), or nothing.
+# A line with <message> is skipped when the player gives no message.
+# <frame>...</frame> is drawn in the colour of the signer's rank (see frame-colors).
+lore:
+  - ""
+  - "<frame>▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬</frame>"
+  - "<frame>┃</frame> <gray>✎ Signed by <rank><frame><player></frame>"
+  - "<frame>┃</frame> <gray>\"<color:#FCE300><message></color>\""
+  - "<frame>┃</frame> <dark_gray><date>"
+  - "<frame>▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬</frame>"
+
+# Frame colour per rank = the signer's LuckPerms group with the highest weight.
+# One colour = plain colour, several (separated by ":") = gradient. Unknown groups use "default".
+frame-colors:
+  - {group: owner, colors: "#1EB8E9"}
+  - {group: manager, colors: "#A303F9"}
+  - {group: dev, colors: "#00A4FC"}
+  - {group: admin, colors: "#FC0000"}
+  - {group: socialmedia, colors: "#FC00E3"}
+  - {group: sr.mod, colors: "#00A4FC"}
+  - {group: mod, colors: "#00A4FC"}
+  - {group: helper, colors: "#00FC00"}
+  - {group: jr.helper, colors: "#00FC00"}
+  - {group: builder, colors: "#00FC99"}
+  - {group: designer, colors: "#FCE300"}
+  - {group: servermedia, colors: "#FC0000"}
+  - {group: media, colors: "#FC0000"}
+  - {group: booster, colors: "#FC00E3"}
+  - {group: prestige, colors: "#F97603"}
+  - {group: titan, colors: "#A303F9"}
+  - {group: elite, colors: "#00FC00"}
+  - {group: hero, colors: "#00A4FC"}
+  - {group: supreme, colors: "#ffffff:#ffc31c:#ff9900"}
+  - {group: core, colors: "#ffffff:#8c8c8c"}
+  - {group: "+", colors: "#ffffff:#99daed"}
+  - {group: default, colors: "#aaaaaa"}
+
+prefix: "<color:#00A4FC><bold>SIGN</bold></color> <gray>»</gray> "
+messages:
+  signed: "<white>Item signed! <gray>(<color:#FCE300><left></color> left today)"
+  signed-unlimited: "<white>Item signed!"
+  no-item: "<red>Hold the item you want to sign in your main hand."
+  already-signed: "<red>You already signed this item."
+  max-signatures: "<red>This item already has <color:#FCE300><max></color> signatures."
+  limit-reached: "<red>You used all your signs for today (<color:#FCE300><limit></color>). <white>More signs with a rank: <white>/rank"
+  too-long: "<red>Your message is too long (max <color:#FCE300><max></color> characters)."
+  not-signed: "<red>This item is not signed."
+  not-yours: "<red>You have not signed this item."
+  unsigned: "<white>Signature removed."
+  players-only: "<red>Only players can sign items."
+  reloaded: "<white>Config reloaded."

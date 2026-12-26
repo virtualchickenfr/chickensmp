@@ -1,0 +1,132 @@
+CHAT:
+  # Custom join / leave messages. Placeholder: %player%
+  # ENABLE-JOIN-MESSAGES: false = join AND leave messages are fully disabled
+  #                       (the vanilla message is hidden too, nothing is shown).
+  JOIN-LEAVE:
+    ENABLE-JOIN-MESSAGES: true
+    JOIN-MESSAGE: "&8[&a+&8] &7%player%"
+    LEAVE-MESSAGE: "&8[&4-&8] &7%player%"
+
+  # Broadcast to everyone the first time a player ever joins the server. Shown once
+  # per player: the join is recorded in the database, so a player is never welcomed twice.
+  # LINES is a multi-line message like a reminder (sent line by line).
+  # Placeholders:
+  #   %player%        the joining player's name
+  #   %unique_joins%  running total of unique players that have ever joined (counts once
+  #                   per player, stored in the database)
+  FIRST-JOIN-MESSAGE:
+    ENABLED: true
+    LINES:
+      - ""
+      - "  &#FCE300&l✦ NEW PLAYER ✦"
+      - "  &fWelcome &#FCE300&l%player% &fto &#00A4FC&lChickenSMP&f!"
+      - "  &7Player &#FCE300#%unique_joins% &8• &7Say hi and make them feel at home."
+      - ""
+
+  # Format of a chat message, per LuckPerms primary group. The section named like the
+  # player's primary group wins, otherwise "default" is used.
+  # Placeholders:
+  #   %prefix%   the player's LuckPerms prefix
+  #   %suffix%   the player's LuckPerms suffix
+  #   %tag%      the tag the player has equipped in /tags, wrapped in placeholder.format
+  #              from economy/tags/config.yml (empty when they have none)
+  #   %name%     the player's name
+  #   %message%  what they typed, always inserted as plain text so colour codes they type
+  #              are never rendered
+  # Any PlaceholderAPI placeholder works here too, and inside the LuckPerms prefix and
+  # suffix, so a suffix of "%economy_tag%" is resolved (LuckPerms does not do that itself).
+  GROUPS:
+    chickensmp:
+      FORMAT: "&#00A4FC&lC&#16ABFC&lH&#2CB2FC&lI&#42B9FD&lC&#58C0FD&lK&#6EC7FD&lE&#84CEFD&lN&#8FD3FE&lS&#98D8FE&lM&#A0DCFE&lP &r%name% &8» &f%message%"
+    owner:
+      FORMAT: "&#1EB8E9&lᴏᴡɴᴇʀ &#1EB8E9&l☬ &r%name% &8» &d%message%"
+    admin:
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "manager":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "dev":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "socialmedia":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "sr.mod":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "mod":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "helper":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "jr.helper":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "builder":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "designer":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "servermedia":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "media":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "token":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "booster":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "prestige":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "titan":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "elite":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "hero":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "supreme":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "core":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "+":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    default:
+      FORMAT: "%prefix%&7%name% &8» &7%message%"
+
+  LANGUAGE-FILTER:
+    ENABLED: true
+    # Allowed character sets. Any character not in an allowed set is blocked.
+    # LATIN     – A-Z, a-z, accented/extended Latin (Unicode U+0000–U+024F)
+    # NUMBERS   – 0-9
+    # SYMBOLS   – Common punctuation and whitespace
+    ALLOWED-ALPHABETS:
+      - "LATIN"
+      - "NUMBERS"
+      - "SYMBOLS"
+    BLOCK-MESSAGE: "&cYour message contains characters that are not allowed on this server."
+
+  ANTI-REPEAT:
+    ENABLED: true
+    BLOCK-MESSAGE: "&cDon't send the same message twice in a row."
+
+  # Per-player ignore list. /ignore <player> toggles a target on and off, /unignore
+  # <player> only removes and reports "not ignoring" if they were not on the list.
+  # An ignored player's public chat and private messages are hidden from the
+  # ignorer only (one-directional, purely presentational). Stored in the database
+  # per player, so it survives restarts.
+  # Placeholder in every MESSAGES entry: %player% = target player name.
+  # @-mention pings. When enabled, writing @Steve in public chat highlights the
+  # name (HIGHLIGHT template below) and plays SOUND for Steve if he is online
+  # and hasn't disabled his own ping notifications in /settings. The ping only
+  # fires if the target actually receives the message (respects GLOBAL_CHAT and
+  # ignore lists), and never for the sender pinging themselves.
+  # HIGHLIGHT accepts &-color codes and &#RRGGBB hex; %player% is the pinged
+  # player's actual name (with the leading @ if you want it, see default).
+  # SOUND is "key|volume|pitch", same as every other sound config in this repo.
+  PING:
+    ENABLED: true
+    HIGHLIGHT: "&#FCE300@%player%"
+    SOUND: "minecraft:entity.experience_orb.pickup|1.0|1.0"
+
+  IGNORE:
+    ENABLED: true
+    MESSAGES:
+      USAGE-IGNORE:   "&#FC0000Usage: /ignore <player>"
+      USAGE-UNIGNORE: "&#FC0000Usage: /unignore <player>"
+      SELF:           "&#FC0000You cannot ignore yourself."
+      NOT-FOUND:      "&#FC0000Player not found."
+      NOW-IGNORING:   "&#00A4FC&lIGNORE &r&7» &fYou are now ignoring &#FCE300%player%&f."
+      NO-LONGER:      "&#00A4FC&lIGNORE &r&7» &fYou are no longer ignoring &#FCE300%player%&f."
+      NOT-IGNORING:   "&#FC0000You are not ignoring &#FCE300%player%&#FC0000."

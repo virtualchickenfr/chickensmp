@@ -1,0 +1,36 @@
+# Tab list categories. One header per rank, shown only while at least one
+# player of that rank is online (and visible to the viewer).
+refresh-ticks: 20
+# Text of a header. %prefix% = the LuckPerms prefix of the group (or the text below), %count% = players.
+header-format: '%prefix%&7(%count%)'
+# Ranks from top to bottom. Value = header text, '' = use the group's LuckPerms prefix.
+ranks:
+  chickensmp: ''
+  owner: ''
+  manager: ''
+  dev: ''
+  admin: ''
+  sr.mod: ''
+  socialmedia: ''
+  mod: ''
+  helper: ''
+  jr.helper: ''
+  builder: ''
+  designer: ''
+  servermedia: ''
+  media: ''
+  token: ''
+  booster: ''
+  prestige: ''
+  titan: ''
+  elite: ''
+  hero: ''
+  default: '&#AAAAAA&lMEMBER '
+# Old groups that count as another rank
+aliases:
+  supreme: titan
+  core: elite
+  '+': hero
+# Ping bars shown next to a header
+header-latency: 0
+empty-latency: -1

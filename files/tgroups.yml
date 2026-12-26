@@ -1,0 +1,29 @@
+#Owner:
+#  tabprefix: "&0&l[&a&lOwner&0&l] &a"
+#  tagprefix: "&2&lOwner &a"
+chickensmp:
+  tabprefix: "%animation:chickensmp-enchant% &r"
+  tagprefix: "%animation:chickensmp-enchant% &r"
+owner:
+  tabprefix: "%animation:owner-enchant% &#1EB8E9&l☬ &r"
+  tagprefix: "%animation:owner-enchant% &#1EB8E9&l☬ &r"
+dev:
+  tabprefix: "%animation:dev-enchant% &#00A4FC&l⚙ &r"
+  tagprefix: "%animation:dev-enchant% &#00A4FC&l⚙ &r"
+Player:
+  tabprefix: "&0&l[&7&lPlayer&0&l] &3"
+  tagprefix: "&2&lPlayer &3"
+
+ # default settings for all groups, all groups will take properties from this section unless player's primary group overrides a specific setting
+_DEFAULT_:
+  tabprefix: "%luckperms-prefix%"
+  tagprefix: "%luckperms-prefix%"
+  customtabname: "%chickennick_name%"
+  tabsuffix: "%luckperms-suffix%"
+  tagsuffix: "%chickenboard_tagbadge%"
+
+per-world:
+  world1:
+    Owner:
+      tabprefix: "&0&l[&a&lOwner&0&l] &a"
+      tagprefix: "&2&lOwner &a"

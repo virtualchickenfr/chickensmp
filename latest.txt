@@ -1,105 +1,17 @@
-run 52013299751 – famous rank: look
+run 52013424367 – famous rank: look
 
-[21:46:34] server state: running, ram 8.8 GB, disk 65.0 GB
-[21:46:36] > lp group builder info
-    lp group builder info
-    [22:46:34 INFO]: [LP] > Group Info: builder
-    [22:46:34 INFO]: [LP] - Display Name: Builder
-    [22:46:34 INFO]: [LP] - Weight: 11
-    [22:46:34 INFO]: [LP] - Parent Groups:
-    [22:46:34 INFO]: [LP]     > elite 
-    [22:46:35 INFO]: [LP] - Contextual Data: (mode: server)
-    [22:46:35 INFO]: [LP]     Prefix: "BUILDER ⚒ "
-    [22:46:35 INFO]: [LP]     Suffix: "%economy_tag%"
-    [22:46:35 INFO]: [LP]     Meta: (default=true) (npcrank=BUILDER ⚒ ) (npcrank=TITAN ❖ ) (npcrank=PLUS ✦ ) (npcrank=MEMBER ) (weight=11) (scorerank=BUILDER ⚒) (scorerank=TITAN ❖) (scorerank=PLUS ✦) (scorerank=MEMBER)
-[21:46:38] > lp group builder permission info
-    lp group builder permission info
-    [22:46:36 INFO]: [LP] builder (Builder)'s Permissions:  (page 1 of 1 - 2 entries)
-    [22:46:36 INFO]: > displayname.Builder 
-    [22:46:36 INFO]: > weight.11 
-[21:46:39] > lp group builder meta info
-    lp group builder meta info
-    [22:46:38 INFO]: [LP] builder (Builder)'s Prefixes
-    [22:46:38 INFO]: [LP] -> 11 - 'BUILDER ⚒ ' (inherited from self) 
-    [22:46:38 INFO]: [LP] -> 3 - 'TITAN ❖ ' (inherited from elite) 
-    [22:46:38 INFO]: [LP] -> 2 - 'PLUS ✦ ' (inherited from hero) 
-    [22:46:38 INFO]: [LP] -> 1 - '' (inherited from default) 
-    [22:46:38 INFO]: [LP] builder (Builder)'s Suffixes
-    [22:46:38 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from default) 
-    [22:46:38 INFO]: [LP] builder (Builder)'s Meta
-    [22:46:38 INFO]: [LP] -> npcrank = 'BUILDER ⚒ ' (inherited from self) 
-    [22:46:38 INFO]: [LP] -> scorerank = 'BUILDER ⚒' (inherited from self) 
-    [22:46:38 INFO]: [LP] -> npcrank = 'TITAN ❖ ' (inherited from elite) 
-    [22:46:38 INFO]: [LP] -> scorerank = 'TITAN ❖' (inherited from elite) 
-    [22:46:38 INFO]: [LP] -> npcrank = 'PLUS ✦ ' (inherited from hero) 
-    [22:46:38 INFO]: [LP] -> scorerank = 'PLUS ✦' (inherited from hero) 
-    [22:46:38 INFO]: [LP] -> default = 'true' (inherited from default) 
-    [22:46:38 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from default) 
-    [22:46:38 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from default) 
-[21:46:41] waited 2s
-[21:46:43] > lp group servermedia permission info
-    lp group servermedia permission info
-    [22:46:41 INFO]: [LP] servermedia (MediaPlus)'s Permissions:  (page 1 of 1 - 8 entries)
-    [22:46:41 INFO]: > economy.util.* 
-    [22:46:41 INFO]: > economycore.tag.* 
-    [22:46:41 INFO]: > chickensmp.sign.unlimited 
-    [22:46:41 INFO]: > displayname.MediaPlus 
-    [22:46:41 INFO]: > economy.homes.15 
-    [22:46:41 INFO]: > economy.shards.everywhere.amount.10 
-    [22:46:41 INFO]: > economycore.kit.mediaplus 
-    [22:46:41 INFO]: > weight.9 
-    [22:46:43 INFO]: Named entity Endermite['Void Mite'/3718469, uuid='d1d0729a-5c27-4a96-a246-e77dfbe544cd', l='ServerLevel[chickensmp_dungeons]', x=126.09, y=28.00, z=2590.16, cpos=[7, 161], tl=24, v=true] died: Void Mite was slain by ItzRealFinley
-    [22:46:43 INFO]: Named entity Endermite['Void Mite'/3717048, uuid='a91dcabd-8cc8-4ce4-b6c6-267f412ef14e', l='ServerLevel[chickensmp_dungeons]', x=123.12, y=28.00, z=2590.71, cpos=[7, 161], tl=564, v=true] died: Void Mite was slain by ItzRealFinley
-    [22:46:43 INFO]: Named entity Endermite['Void Mite'/3717046, uuid='481a919a-f688-4713-8deb-bb99feb3f9bb', l='ServerLevel[chickensmp_dungeons]', x=122.73, y=28.00, z=2592.43, cpos=[7, 162], tl=565, v=true] died: Void Mite was slain by ItzRealFinley
-[21:46:45] > lp group servermedia meta info
-    lp group servermedia meta info
-    [22:46:43 INFO]: [LP] servermedia (MediaPlus)'s Prefixes
-    [22:46:43 INFO]: [LP] -> 9 - 'MEDIA+ ✸ ' (inherited from self) 
-    [22:46:43 INFO]: [LP] -> 5 - 'IMMORTAL ♛ ' (inherited from prestige) 
-    [22:46:43 INFO]: [LP] -> 4 - 'MYTHIC ✺ ' (inherited from titan) 
-    [22:46:43 INFO]: [LP] -> 3 - 'TITAN ❖ ' (inherited from elite) 
-    [22:46:43 INFO]: [LP] -> 2 - 'PLUS ✦ ' (inherited from hero) 
-    [22:46:43 INFO]: [LP] -> 1 - '' (inherited from default) 
-    [22:46:43 INFO]: [LP] servermedia (MediaPlus)'s Suffixes
-    [22:46:43 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from default) 
-    [22:46:43 INFO]: [LP] servermedia (MediaPlus)'s Meta
-    [22:46:43 INFO]: [LP] -> npcrank = 'MEDIA+ ✸ ' (inherited from self) 
-    [22:46:43 INFO]: [LP] -> scorerank = 'MEDIA+ ✸' (inherited from self) 
-    [22:46:43 INFO]: [LP] -> npcrank = 'IMMORTAL ♛ ' (inherited from prestige) 
-    [22:46:43 INFO]: [LP] -> scorerank = 'IMMORTAL ♛' (inherited from prestige) 
-    [22:46:43 INFO]: [LP] -> npcrank = 'MYTHIC ✺ ' (inherited from titan) 
-    [22:46:43 INFO]: [LP] -> scorerank = 'MYTHIC ✺' (inherited from titan) 
-    [22:46:43 INFO]: [LP] -> npcrank = 'TITAN ❖ ' (inherited from elite) 
-    [22:46:43 INFO]: [LP] -> scorerank = 'TITAN ❖' (inherited from elite) 
-    [22:46:43 INFO]: [LP] -> npcrank = 'PLUS ✦ ' (inherited from hero) 
-    [22:46:43 INFO]: [LP] -> scorerank = 'PLUS ✦' (inherited from hero) 
-    [22:46:43 INFO]: [LP] -> default = 'true' (inherited from default) 
-    [22:46:43 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from default) 
-    [22:46:43 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from default) 
-[21:46:46] > lp group servermedia info
-    lp group servermedia info
-    [22:46:45 INFO]: [LP] > Group Info: servermedia
-    [22:46:45 INFO]: [LP] - Display Name: MediaPlus
-    [22:46:45 INFO]: [LP] - Weight: 9
-    [22:46:45 INFO]: [LP] - Parent Groups:
-    [22:46:45 INFO]: [LP]     > prestige 
-    [22:46:45 INFO]: [LP] - Contextual Data: (mode: server)
-    [22:46:45 INFO]: [LP]     Prefix: "MEDIA+ ✸ "
-    [22:46:45 INFO]: [LP]     Suffix: "%economy_tag%"
-    [22:46:45 INFO]: [LP]     Meta: (default=true) (npcrank=MEDIA+ ✸ ) (npcrank=IMMORTAL ♛ ) (npcrank=MYTHIC ✺ ) (npcrank=TITAN ❖ ) (npcrank=PLUS ✦ ) (npcrank=MEMBER ) (weight=9) (scorerank=MEDIA+ ✸) (scorerank=IMMORTAL ♛) (scorerank=MYTHIC ✺) (scorerank=TITAN ❖) (scorerank=PLUS ✦) (scorerank=MEMBER)
-[21:46:48] waited 2s
-    [22:46:47 INFO]: [CheatGuard] ItzRealFinley failed Fly x1.8 (1.786 blocks too high, 85 ticks in the air)
-[21:46:50] > lp listgroups
-    lp listgroups
-    [22:46:49 INFO]: [LP] Showing group entries:    (page 1 of 3 - 21 entries)
-    [22:46:49 INFO]: [LP] Groups: (name, weight, tracks)
-    [22:46:49 INFO]: [LP] -  owner - 200 - staff
-    [22:46:49 INFO]: [LP] -  chickensmp - 199
-    [22:46:49 INFO]: [LP] -  manager - 24 - staff
-    [22:46:49 INFO]: [LP] -  dev - 23
-    [22:46:49 INFO]: [LP] -  admin - 22 - staff
-    [22:46:49 INFO]: [LP] -  socialmedia (SocialMediaManager) - 21
-    [22:46:49 INFO]: [LP] -  sr.mod - 21 - staff
-    [22:46:49 INFO]: [LP] -  mod - 20 - staff
-[21:46:52] waited 2s
-[21:46:52] ERROR Invalid regular expression: /(?i)builder|servermedia/i: Invalid group
+[21:47:28] server state: running, ram 8.8 GB, disk 65.0 GB
+[21:47:29] saved /plugins/EconomyCore/economy/chat/chat.yml (5729 bytes) -> files/chat.yml
+[21:47:29] saved /plugins/ChickenSMPAdmin/config.yml (5239 bytes) -> files/admin.yml
+[21:47:29] saved /plugins/ChickenSMPSign/config.yml (3211 bytes) -> files/sign.yml
+[21:47:30] saved /plugins/ChickenSMPTabGroups/config.yml (854 bytes) -> files/tabg.yml
+[21:47:30] saved /plugins/TAB/groups.yml (972 bytes) -> files/tgroups.yml
+[21:47:30] read /claude-board/carbon.md (0 chars, grep famous|rank|rang)
+-----8<-----
+
+-----8<-----
+[21:47:30] ls /plugins/ChickenSMPTabGroups
+             840  2026-12-25T22:59  config.yml.bak-2026-12-25-builder
+             813  2026-12-20T13:53  config.yml.bak-2026-12-20-designer
+             795  2026-12-15T16:24  config.yml.bak-2026-12-15
+             854  2026-12-25T22:59  config.yml
