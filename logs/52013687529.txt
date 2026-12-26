@@ -1,0 +1,74 @@
+run 52013687529 – white names
+
+[21:49:50] server state: running, ram 8.8 GB, disk 65.0 GB
+[21:49:52] > economy reload
+    [22:49:50 INFO]: FadeXDD issued server command: /duel
+    economy reload
+    [22:49:51 INFO]: ECONOMY » Config reloaded.
+    [22:49:51 INFO]: [ChickenSMPDuels] Duel Klopps_der_Mops vs FadeXDD in canyon
+[21:49:54] waited 2s
+[21:49:56] > chickensmptabgroups:tabgroups reload
+    chickensmptabgroups:tabgroups reload
+    [22:49:54 INFO]: Unknown or incomplete command. See below for error
+    chickensmptabgroups:tabgroups reload<--[HERE]
+[21:49:57] > chickensmpadmin:admin reload
+    chickensmpadmin:admin reload
+    [22:49:56 INFO]: ADMIN » Reloaded. Spawner types: 35
+[21:49:59] > chickensmpsign:sign reload
+    chickensmpsign:sign reload
+    [22:49:58 INFO]: SIGN » Config reloaded.
+[21:50:01] waited 2s
+    [22:50:00 INFO]: SUS » Leogaus123 looks suspicious: 509 points (Simulation (A) x775, AirLiquidBreak (A) x30, AntiKB (A) x23) [Info] [TP] [Watch]
+[21:50:03] > papi parse .SixBeatle8346 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    papi parse .SixBeatle8346 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    [22:50:01 INFO]: =default=&7=.SixBeatle8346=%vault_prefix%=%economy_tag%=
+[21:50:05] > papi parse Z4QO =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    papi parse Z4QO =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    [22:50:03 INFO]: =default=&7=Z4QO=%vault_prefix%=%economy_tag%=
+    [22:50:04 INFO]: Z4QO issued server command: /rtp
+    [22:50:04 INFO]: Z4QO issued server command: /rtp world
+[21:50:06] > papi parse .MediumYT7079 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    papi parse .MediumYT7079 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    [22:50:05 INFO]: =default=&7=.MediumYT7079=%vault_prefix%=%economy_tag%=
+[21:50:08] > papi parse Nexvo_Nexvo =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    papi parse Nexvo_Nexvo =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    [22:50:06 INFO]: =default=&7=Nexvo_Nexvo=%vault_prefix%=%economy_tag%=
+[21:50:10] > papi parse 2acceike =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    papi parse 2acceike =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    [22:50:08 INFO]: =mod=&#00A4FC&lMOD ⚔ &r=baltop=%vault_prefix%=%economy_tag%=
+[21:50:11] > papi parse KOU_Luke =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    papi parse KOU_Luke =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    [22:50:10 INFO]: =default=&7=KOU_Luke=%vault_prefix%=%economy_tag%=
+    [22:50:10 INFO]: Named entity Zombie['Void Walker'/3727062, uuid='2c1e5509-3d7d-4afe-8610-456e45f26e3d', l='ServerLevel[chickensmp_dungeons]', x=115.25, y=28.00, z=2609.73, cpos=[7, 163], tl=1167, v=true] died: Void Walker was slain by ItzRealFinley
+[21:50:13] > papi parse Medium10 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    papi parse Medium10 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    [22:50:12 INFO]: =helper=&#00FC00&lHELPER ✚ &r=Noa=%vault_prefix%=%economy_tag%=
+[21:50:15] > papi parse ItzRealFinley =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    papi parse ItzRealFinley =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    [22:50:13 INFO]: =default=&7=ItzRealFinley=%vault_prefix%=%economy_tag%=
+[21:50:16] > papi parse FadeXDD =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    papi parse FadeXDD =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    [22:50:15 INFO]: =default=&7=FadeXDD=%vault_prefix%=%economy_tag%=
+    [22:50:15 INFO]: [CheatGuard] ItzRealFinley failed Speed x1 (0.047 blocks too far per tick)
+[21:50:18] > papi parse ninja6752 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    papi parse ninja6752 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    [22:50:17 INFO]: =default=&7=ninja6752=%vault_prefix%=%economy_tag%=
+[21:50:20] > papi parse Klopps_der_Mops =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    papi parse Klopps_der_Mops =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    [22:50:18 INFO]: =default=&7=Klopps_der_Mops=%vault_prefix%=%economy_tag%=
+    [22:50:19 INFO]: _EMK4_ issued server command: /home 3
+[21:50:22] > papi parse _EMK4_ =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    papi parse _EMK4_ =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    [22:50:20 INFO]: =media=&#FC0000&lMEDIA ▶ &r=_EMK4_=%vault_prefix%=%economy_tag%=
+[21:50:23] > papi parse dreaaaaammmaaa =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    papi parse dreaaaaammmaaa =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    [22:50:22 INFO]: =default=&7=dreaaaaammmaaa=%vault_prefix%=%economy_tag%=
+[21:50:25] > papi parse Leogaus123 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    papi parse Leogaus123 =%luckperms_primary_group_name%=%luckperms_prefix%=%chickennick_name%=%vault_prefix%=%luckperms_suffix%=
+    [22:50:23 INFO]: =default=&7=Leogaus123=%vault_prefix%=%economy_tag%=
+[21:50:26] waited 1s
+    [22:50:26 INFO]: Leogaus123 issued server command: /cf
+[21:50:28] > team list
+    team list
+    [22:50:27 INFO]: Medium10 issued server command: /shop
+[21:50:29] waited 1s
