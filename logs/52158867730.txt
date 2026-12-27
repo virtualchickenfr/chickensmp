@@ -1,0 +1,9 @@
+run 52158867730 – fetch live pack
+
+[19:20:57] server state: running, ram 7.4 GB, disk 65.2 GB
+[19:21:01] sha1 /plugins/ChickenSMPPackHost/pack.zip b87345131a4a9d19142977e9c27a8359f60841a1 9751691
+[19:21:01] read /server.properties (59 chars, grep ^resource-pack-sha1)
+-----8<-----
+resource-pack-sha1=b87345131a4a9d19142977e9c27a8359f60841a1
+-----8<-----
+[19:21:04] saved /plugins/ChickenSMPPackHost/pack.zip (9751691 bytes) -> files/live-pack.zip
