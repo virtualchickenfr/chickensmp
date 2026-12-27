@@ -1,14 +1,12 @@
-run 52118228433 – version
+run 52118304890 – version
 
-[13:50:37] server state: running, ram 7.2 GB, disk 65.1 GB
-[13:50:39] > version ChickenSMPDungeons
+[13:51:15] server state: running, ram 7.3 GB, disk 65.1 GB
+[13:51:17] > version ChickenSMPDungeons
     version ChickenSMPDungeons
-    [14:50:37 INFO]: ChickenSMPDungeons version 1.10.0
+    [14:51:15 INFO]: ChickenSMPDungeons version 1.10.0
     Instanced cave dungeons with parties, mob waves, loot and bosses.
     Author: ChickenSMP
-    [14:50:37 INFO]: ADMIN » Added $5M to luisaistcool14. New balance: $13.5M.
-    [14:50:37 INFO]: KEYS » add 1 crimson key(s) for luisaistcool14. Balance: 2.
-[13:50:41] > list
-    list
-    [14:50:39 INFO]: There are 18 of a max of 500 players online: _EMK4_, .VentedOx8995, .SixBeatle8346, Shxrkki, Medium10, Linus3103, 2acceike, Arian1402, Z4QO, Aimaxx11, Globetroper42, ninja6752, CarbonCPVP, duckii_killyou, Leogaus123, Graskopf64, Fuzed_d, luisaistcool14
-    [14:50:40 INFO]: [CheatGuard] luisaistcool14 failed Fly x1 (fell 0.490 blocks too fast)
+[13:51:19] waited 2s
+    [14:51:18 INFO]: Named entity Stray['Crystal Sentry'/1035148, uuid='2c297035-458d-41b5-9211-4c8bfeed114d', l='ServerLevel[chickensmp_dungeons]', x=186.57, y=35.23, z=475.05, cpos=[11, 29], tl=2611, v=true] died: Crystal Sentry was smashed by Globetroper42 with [Gambit]
+    [14:51:18 INFO]: [CheatGuard] Globetroper42 failed Fly x3.1 (1.558 blocks too high, 49 ticks in the air)
+    [14:51:19 INFO]: ADMIN » Added 250 shards to luisaistcool14. New total: 500.
