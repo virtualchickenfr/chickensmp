@@ -65,6 +65,12 @@ rewards:
     allow-same-ip: false
     skip-worlds-starting-with: [chickensmp_event_, chickensmp_dungeons, event_lobby, afk]
 
+death-drops:
+  # Items of a dead player lie in a square of size x size blocks around the place of death.
+  # Explosions neither destroy them nor push them out of it.
+  enabled: true
+  size: 2
+
 voice-mute:
   # Players muted with /mute (ChickenSMPAC) can't talk in voice chat either
   enabled: true

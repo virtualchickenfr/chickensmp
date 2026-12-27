@@ -57,6 +57,7 @@ public final class Extras extends JavaPlugin implements Listener {
         getServer().getPluginManager().registerEvents(this, this);
         getServer().getPluginManager().registerEvents(new BannedItems(this), this);
         getServer().getPluginManager().registerEvents(new Rewards(this), this);
+        getServer().getPluginManager().registerEvents(new DeathDrops(this), this);
         updates = new Updates(this);
         getServer().getPluginManager().registerEvents(updates, this);
         if (getServer().getPluginManager().getPlugin("voicechat") != null) {

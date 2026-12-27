@@ -2,6 +2,20 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2026-12-27b"
+    title: "DEATH DROPS"
+    date: "27 December 2026"
+    entries:
+      - icon: chest
+        name: "YOUR ITEMS STAY TOGETHER"
+        text:
+          - "When you die, your items lie within"
+          - "&#FCE3002x2 blocks &7around that spot."
+      - icon: tnt
+        name: "SAFE FROM EXPLOSIONS"
+        text:
+          - "TNT, crystals and wind charges can't"
+          - "destroy them or push them away."
   - id: "2026-12-27a"
     title: "DUNGEON UPDATE"
     date: "27 December 2026"
