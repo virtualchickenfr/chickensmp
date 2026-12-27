@@ -1,0 +1,16 @@
+run 52115293347 – Dungeons 1.12.0
+
+[13:25:46] server state: running, ram 7.3 GB, disk 65.1 GB
+[13:25:46] renamed /plugins/ChickenSMPDungeons.jar -> ChickenSMPDungeons.jar.bak-2026-12-27
+[13:25:50] /plugins/ChickenSMPDungeons.jar: 1822106 bytes, arrived unchanged
+[13:25:50] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/11568be781190702d3b1a87b9d5ef8a3b7bd4496/ChickenSMPDungeons.jar -> /plugins/ChickenSMPDungeons.jar
+[13:25:51] sha1 /plugins/ChickenSMPDungeons.jar 347a5de07cc0af4db2e834f131606b79f16f538d 1822106
+[13:25:51] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (7822 chars)
+[13:25:53] > dungeon admin status
+    dungeon admin status
+    [14:25:51 INFO]: DUNGEONS » Screens: on (0 players with the GUI pack, sha c8cc6c49)
+    [14:25:51 INFO]: DUNGEONS » Dungeons: 3 ┃ runs: 0 ┃ world: chickensmp_dungeons
+[13:25:55] > list
+    list
+    [14:25:53 INFO]: There are 17 of a max of 500 players online: 2acceike, _EMK4_, .VentedOx8995, Z4QO, .SixBeatle8346, Fischpower11, ItzPinguTime, Arian1402, Leogaus123, Shxrkki, Fuzed_d, Medium10, ySnqwy, Globetroper42, ninja6752, Linus3103, CarbonCPVP
+    [14:25:53 INFO]: [ChickenSMPEvents] Arian1402 is out (by Leogaus123), 3 left
