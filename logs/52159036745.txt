@@ -1,0 +1,46 @@
+run 52159036745 – tags gui
+
+[19:22:18] server state: running, ram 7.3 GB, disk 65.2 GB
+[19:22:19] ls /plugins/EconomyCore/economy/tags
+           23129  2026-11-23T11:17  tags.yml.bak-icons
+           24165  2026-12-25T14:12  tags.yml.bak-2026-12-25
+           23895  2026-12-24T13:00  tags.yml.bak-2026-12-24-geschenke
+           24310  2026-12-12T18:11  tags.yml.bak-2026-12-12-items
+           23844  2026-12-12T17:07  tags.yml.bak-2026-12-12-before-3d
+           23544  2026-12-01T19:12  tags.yml.bak-2026-12-01
+            7827  2026-11-22T19:12  tags.yml.bak-2026-11-22
+           24422  2026-12-25T14:12  tags.yml
+             257  2026-09-29T20:27  sounds.yml
+            1644  2026-09-29T20:27  messages.yml
+            1007  2026-09-29T20:27  config.yml
+    d       4096  2026-12-10T20:36  gui
+[19:22:19] read /plugins/EconomyCore/economy/tags/config.yml (1007 chars)
+-----8<-----
+# Tags: a cosmetic suffix a player can equip. The equipped tag is exposed to
+# PlaceholderAPI as %economy_tag% and is empty when nothing is equipped.
+#
+# The feature as a whole is toggled in config/config.yml under features.tags.
+
+# A player owns a tag when they hold the tag's own "permission" from tags.yml OR when an
+# admin granted it with /tagsmanager give. Losing both unequips the tag automatically.
+
+# Which order the /tags menu opens on. OWNED (owned tags first), A_Z or Z_A.
+default-sort: "OWNED"
+
+# Minimum length of a search query in the /tags menu.
+search-min-length: 3
+
+# How %economy_tag% renders. %tag% is replaced with the equipped tag as defined in
+# tags.yml. Use this to add spacing or brackets without editing every tag, e.g.
+# format: " %tag%" to keep a space between the name and the tag.
+# %economy_tag_raw% always ignores this and returns the tag exactly as configured.
+placeholder:
+  format: " %tag%"
+  # Used for both placeholders when the player has no tag equipped.
+  empty: ""
+
+-----8<-----
+[19:22:19] ls /plugins/EconomyCore/economy/tags/gui
+            3527  2026-11-23T11:18  main.yml.bak2
+            3525  2026-11-22T19:13  main.yml.bak
+            3527  2026-11-23T11:18  main.yml
