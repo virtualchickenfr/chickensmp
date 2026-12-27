@@ -1,22 +1,14 @@
-run 52115370892 – build values
+run 52118228433 – version
 
-[13:26:24] server state: running, ram 7.3 GB, disk 65.1 GB
-[13:26:25] read /logs/latest.log (1959 chars, grep \[build\]|BF |Event \w+ (ffa|team)|created by|has started with)
------8<-----
-[14:09:51] [Server thread/INFO]: [ChickenSMPEvents] Event pillars created by Fuzed_d in world chickensmp_event_my5v87t7 (4366 blocks).
-[14:10:53] [Server thread/INFO]: EVENT » PILLARS OF FORTUNE has started with 4 players. (/event spectate to watch)
-[14:12:41] [Server thread/INFO]: [ChickenSMPEvents] Event pillars created by Fuzed_d in world chickensmp_event_my5vbupc (4366 blocks).
-[14:13:41] [Server thread/INFO]: EVENT » PILLARS OF FORTUNE has started with 5 players. (/event spectate to watch)
-[14:14:23] [Server thread/INFO]: [ChickenSMPEvents] Event murder created by Fuzed_d in world chickensmp_event_my5ve18b (71335 blocks).
-[14:15:25] [Server thread/INFO]: EVENT » MURDER MYSTERY has started with 6 players. (/event spectate to watch)
-[14:16:01] [Server thread/INFO]: [ChickenSMPEvents] Event murder created by Fuzed_d in world chickensmp_event_my5vg4uq (71335 blocks).
-[14:16:17] [Server thread/INFO]: EVENT » MURDER MYSTERY has started with 6 players. (/event spectate to watch)
-[14:18:07] [Server thread/INFO]: [ChickenSMPEvents] Event murder created by Fuzed_d in world chickensmp_event_my5viug8 (71335 blocks).
-[14:18:44] [Server thread/INFO]: EVENT » MURDER MYSTERY has started with 7 players. (/event spectate to watch)
-[14:20:25] [Server thread/INFO]: [ChickenSMPEvents] Event murder created by Fuzed_d in world chickensmp_event_my5vlsav (71335 blocks).
-[14:20:43] [Server thread/INFO]: EVENT » MURDER MYSTERY has started with 8 players. (/event spectate to watch)
-[14:22:23] [Server thread/INFO]: [ChickenSMPEvents] Event mace created by Fuzed_d in world chickensmp_event_my5vob7w (11145 blocks).
-[14:23:18] [Server thread/INFO]: EVENT » MACE ROULETTE has started with 8 players. (/event spectate to watch)
-[14:24:54] [Server thread/INFO]: [ChickenSMPEvents] Event sumo created by Fuzed_d in world chickensmp_event_my5vrjul (5170 blocks).
-[14:25:24] [Server thread/INFO]: EVENT » SUMO has started with 5 players. (/event spectate to watch)
------8<-----
+[13:50:37] server state: running, ram 7.2 GB, disk 65.1 GB
+[13:50:39] > version ChickenSMPDungeons
+    version ChickenSMPDungeons
+    [14:50:37 INFO]: ChickenSMPDungeons version 1.10.0
+    Instanced cave dungeons with parties, mob waves, loot and bosses.
+    Author: ChickenSMP
+    [14:50:37 INFO]: ADMIN » Added $5M to luisaistcool14. New balance: $13.5M.
+    [14:50:37 INFO]: KEYS » add 1 crimson key(s) for luisaistcool14. Balance: 2.
+[13:50:41] > list
+    list
+    [14:50:39 INFO]: There are 18 of a max of 500 players online: _EMK4_, .VentedOx8995, .SixBeatle8346, Shxrkki, Medium10, Linus3103, 2acceike, Arian1402, Z4QO, Aimaxx11, Globetroper42, ninja6752, CarbonCPVP, duckii_killyou, Leogaus123, Graskopf64, Fuzed_d, luisaistcool14
+    [14:50:40 INFO]: [CheatGuard] luisaistcool14 failed Fly x1 (fell 0.490 blocks too fast)

@@ -1,0 +1,14 @@
+run 52118228433 – version
+
+[13:50:37] server state: running, ram 7.2 GB, disk 65.1 GB
+[13:50:39] > version ChickenSMPDungeons
+    version ChickenSMPDungeons
+    [14:50:37 INFO]: ChickenSMPDungeons version 1.10.0
+    Instanced cave dungeons with parties, mob waves, loot and bosses.
+    Author: ChickenSMP
+    [14:50:37 INFO]: ADMIN » Added $5M to luisaistcool14. New balance: $13.5M.
+    [14:50:37 INFO]: KEYS » add 1 crimson key(s) for luisaistcool14. Balance: 2.
+[13:50:41] > list
+    list
+    [14:50:39 INFO]: There are 18 of a max of 500 players online: _EMK4_, .VentedOx8995, .SixBeatle8346, Shxrkki, Medium10, Linus3103, 2acceike, Arian1402, Z4QO, Aimaxx11, Globetroper42, ninja6752, CarbonCPVP, duckii_killyou, Leogaus123, Graskopf64, Fuzed_d, luisaistcool14
+    [14:50:40 INFO]: [CheatGuard] luisaistcool14 failed Fly x1 (fell 0.490 blocks too fast)
