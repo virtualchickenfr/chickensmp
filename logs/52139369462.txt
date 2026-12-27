@@ -1,0 +1,338 @@
+run 52139369462 – Nachprüfung CheatGuard (nur lesen)
+
+[16:42:09] server state: running, ram 7.2 GB, disk 65.1 GB
+[16:42:11] saved /plugins/CheatGuard/data/history.jsonl (1068900 bytes) -> files/cg-history.jsonl
+[16:42:11] read /plugins/CheatGuard/checks.yml (8721 chars)
+-----8<-----
+# ============================================================================
+# Checks
+# ============================================================================
+# enabled      Switch the check on or off. Also possible in the menu.
+# bedrock      Use the check for Bedrock players. Only listed where it makes sense, all other
+#              checks rely on Java behaviour and always leave Bedrock players alone.
+# buffer       How much evidence is needed before the check reports. Higher is more tolerant.
+#              One odd tick is worth less than 1.
+# mitigate     Stop the action: set the player back, drop the hit, cancel the block.
+# alert-vl     Level at which staff is told. cheatguard.alerts.verbose shows everything.
+# punish-vl    Level at which the punishment runs. 0 = never.
+# punishment   Name from punishments.yml.
+#
+# Checks with punish-vl 0 look at habits, not at rules of the game. A very good or very
+# lucky player can trigger them, so a human should decide.
+# ============================================================================
+
+checks:
+
+  # ── Movement ───────────────────────────────────────────────────────────────
+
+  # Faster than the game allows. Exact for Java, one second average for Bedrock.
+  speed:
+    enabled: true
+    bedrock: true
+    buffer: 3.0
+    mitigate: true
+    alert-vl: 1.0
+    punish-vl: 25.0
+    punishment: kick
+
+  # Flying, hovering, gliding, high jumps, climbing walls.
+  fly:
+    enabled: true
+    bedrock: true
+    buffer: 3.0
+    mitigate: true
+    alert-vl: 1.0
+    punish-vl: 20.0
+    punishment: kick
+
+  # Claims to stand on the ground to avoid fall damage. mitigate: the fall damage counts again.
+  nofall:
+    enabled: true
+    buffer: 2.0
+    mitigate: true
+    alert-vl: 2.0
+    punish-vl: 30.0
+    punishment: kick
+
+  # Full speed while eating, blocking, drawing a bow or sneaking, and in cobwebs.
+  noslow:
+    enabled: true
+    buffer: 6.0
+    mitigate: true
+    alert-vl: 2.0
+    punish-vl: 25.0
+    punishment: kick
+
+  # Sprinting sideways or backwards.
+  sprint:
+    enabled: true
+    buffer: 2.0
+    mitigate: true
+    alert-vl: 2.0
+    punish-vl: 25.0
+    punishment: kick
+
+  # Elytra flight that does not follow the glide path, without a rocket.
+  elytra:
+    enabled: true
+    buffer: 8.0
+    mitigate: true
+    alert-vl: 2.0
+    punish-vl: 25.0
+    punishment: kick
+
+  # Takes less knockback than it should. Newer clients also tell their keys, then a tenth less is enough.
+  velocity:
+    enabled: true
+    buffer: 3.0
+    alert-vl: 2.0
+    punish-vl: 15.0
+    punishment: kick
+
+  # Runs the game faster than 20 ticks per second.
+  timer:
+    enabled: true
+    bedrock: true
+    buffer: 1.5
+    mitigate: true
+    alert-vl: 2.0
+    punish-vl: 25.0
+    punishment: kick
+
+  # Flying boats, and boats that are too fast for the ground. mitigate: the player has to get off.
+  boat:
+    enabled: true
+    buffer: 5.0
+    mitigate: true
+    alert-vl: 1.0
+    punish-vl: 15.0
+    punishment: kick
+
+  # Moves in a direction that its keys and its view do not allow. Finds auras and scaffolds that
+  # tell the server another view than the one they walk with. mitigate: hits and blocks do not count.
+  # The stick of a controller looks similar. Then the alert says "not only in fights", and nothing
+  # is stopped. Such mods have a setting to walk like a keyboard.
+  strafe:
+    enabled: true
+    buffer: 8.0
+    mitigate: true
+    alert-vl: 2.0
+    punish-vl: 0.0
+    punishment: kick
+
+  # Keeps its speed after a strong sprint hit. The game always slows the attacker down.
+  keepsprint:
+    enabled: true
+    buffer: 3.0
+    alert-vl: 1.0
+    punish-vl: 12.0
+    punishment: kick
+
+  # ── Combat ─────────────────────────────────────────────────────────────────
+
+  # Hits from too far away. Lag of both players is taken into account.
+  reach:
+    enabled: true
+    bedrock: true
+    buffer: 1.5
+    mitigate: true
+    alert-vl: 1.0
+    punish-vl: 12.0
+    punishment: kick
+
+  # Hits a player without looking at them.
+  hitbox:
+    enabled: true
+    buffer: 3.0
+    mitigate: true
+    alert-vl: 1.0
+    punish-vl: 12.0
+    punishment: kick
+
+  # Hits a player through blocks.
+  wallhit:
+    enabled: true
+    buffer: 2.0
+    mitigate: true
+    alert-vl: 1.0
+    punish-vl: 12.0
+    punishment: kick
+
+  # Fights like a program: follows the enemy without the errors of a hand, hits in the first possible
+  # tick every time, or turns around only for the hit. Bedrock: hits players behind the back.
+  killaura:
+    enabled: true
+    bedrock: true
+    buffer: 3.0
+    # true drops the hits for half a second after every report.
+    mitigate: false
+    alert-vl: 1.0
+    punish-vl: 0.0
+    punishment: kick
+    # How far the crosshair of a hand drifts around a moving enemy, in degrees. Programs stay below.
+    min-spread: 1.15
+
+  # Hits several entities within one tick. Bedrock: three or more at once.
+  multiaura:
+    enabled: true
+    bedrock: true
+    buffer: 2.0
+    mitigate: true
+    alert-vl: 1.0
+    punish-vl: 8.0
+    punishment: kick
+
+  # Attacks without the arm animation.
+  noswing:
+    enabled: true
+    buffer: 3.0
+    mitigate: true
+    alert-vl: 1.0
+    punish-vl: 12.0
+    punishment: kick
+
+  # Attacks while eating, blocking or drawing a bow.
+  itemaura:
+    enabled: true
+    buffer: 3.0
+    mitigate: true
+    alert-vl: 1.0
+    punish-vl: 12.0
+    punishment: kick
+
+  # Too many clicks per second, or clicks that are too even for a hand.
+  autoclicker:
+    enabled: true
+    bedrock: true
+    buffer: 10.0
+    alert-vl: 1.0
+    punish-vl: 0.0
+    punishment: kick
+    # Highest number of clicks within one second.
+    max-cps: 20.0
+    # Spread between two clicks in ticks. Lower than this for 40 clicks is a macro.
+    min-deviation: 0.25
+
+  # View angles that no mouse produces. Cinematic camera and controllers look similar.
+  aim:
+    enabled: true
+    buffer: 4.0
+    alert-vl: 1.0
+    punish-vl: 0.0
+    punishment: kick
+    # Share of movements without a common mouse step, 0.0 to 1.0.
+    max-share: 0.65
+
+  # Puts the next totem into the off hand within two ticks, or always after the same time.
+  autototem:
+    enabled: true
+    buffer: 2.0
+    alert-vl: 1.0
+    punish-vl: 0.0
+    punishment: kick
+
+  # Hits end crystals in the tick they appear, again and again.
+  autocrystal:
+    enabled: true
+    buffer: 12.0
+    alert-vl: 1.0
+    punish-vl: 0.0
+    punishment: kick
+
+  # ── World ──────────────────────────────────────────────────────────────────
+
+  # Places blocks without looking at them, through other blocks or on a side that is out of sight.
+  scaffold:
+    enabled: true
+    buffer: 3.0
+    mitigate: true
+    alert-vl: 1.0
+    punish-vl: 15.0
+    punishment: kick
+
+  # Places blocks against air.
+  airplace:
+    enabled: true
+    buffer: 2.0
+    mitigate: true
+    alert-vl: 1.0
+    punish-vl: 15.0
+    punishment: kick
+
+  # Breaks or places blocks from too far away.
+  blockreach:
+    enabled: true
+    bedrock: true
+    buffer: 2.0
+    mitigate: true
+    alert-vl: 1.0
+    punish-vl: 15.0
+    punishment: kick
+
+  # Breaks blocks faster than the tool allows. Haste and enchantments are included.
+  fastbreak:
+    enabled: true
+    bedrock: true
+    buffer: 1.0
+    mitigate: true
+    alert-vl: 1.0
+    punish-vl: 15.0
+    punishment: kick
+    # Ticks a player may save over several blocks before it counts.
+    max-saved-ticks: 10.0
+
+  # Breaks blocks without looking at them, or several within one tick.
+  nuker:
+    enabled: true
+    buffer: 4.0
+    mitigate: true
+    alert-vl: 1.0
+    punish-vl: 15.0
+    punishment: kick
+
+  # ── Player ─────────────────────────────────────────────────────────────────
+
+  # Walks or hits while a menu is open. Some harmless mods that sort items do this as well.
+  inventory:
+    enabled: true
+    buffer: 4.0
+    alert-vl: 1.0
+    punish-vl: 0.0
+    punishment: kick
+
+  # Packets that no real client sends, for example looking further up than possible.
+  badpackets:
+    enabled: true
+    buffer: 1.0
+    mitigate: true
+    alert-vl: 1.0
+    punish-vl: 5.0
+    punishment: kick
+
+  # Holds back answers to appear laggy and to dodge other checks, or its movement to jump away later.
+  pingspoof:
+    enabled: true
+    buffer: 2.0
+    alert-vl: 1.0
+    punish-vl: 5.0
+    punishment: kick
+
+  # Hits, builds or digs after the movement of the same tick. The game always does it before.
+  packetorder:
+    enabled: true
+    buffer: 3.0
+    mitigate: true
+    alert-vl: 1.0
+    punish-vl: 10.0
+    punishment: kick
+
+  # ── Mods ───────────────────────────────────────────────────────────────────
+
+  # Detections of the ModDetector plugin. It punishes on its own, so punish-vl is 0 here.
+  mods:
+    enabled: true
+    alert-vl: 1.0
+    punish-vl: 0.0
+    punishment: kick
+
+-----8<-----
