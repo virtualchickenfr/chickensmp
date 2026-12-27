@@ -1,0 +1,1 @@
+var e="https://api.mcsrvstat.us/3/chickensmp.net",o="https://api.mcstatus.io/v2/status/java/chickensmp.net",n="https://discord.com/api/v9/invites/chickensmp?with_counts=true",t={on:!1,from:"2026-12-23T00:00:00+01:00",until:"2027-01-12T23:59:59+01:00",off:.3},c=(s=Date.now())=>t.on&&s>=Date.parse(t.from)&&s<=Date.parse(t.until);export{e as a,o as b,n as c,t as d,c as e};
