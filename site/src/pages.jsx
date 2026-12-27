@@ -1,6 +1,7 @@
 import { BEDROCK_PORT, BUNDLES, COMPARE, DISCORD, EXTRAS, IP, KEYS, RANKS, RULES, saves, SHARDS, TEAM } from './data.js';
 import { CopyIp, href, Ico, Live, Pic } from './ui.jsx';
 import { Board, Goal, LaunchPrice, Price } from './home.jsx';
+import { STORE_SOON } from './const.js';
 
 export const Head = ({ art, h, p, children, m = true }) => (
   <section class={`head a-${art}`}>
@@ -38,6 +39,12 @@ const Buy = ({ t, k, children, cls = 'btn line' }) => <a class={cls} href={DISCO
 const amount = (n, lang) => n.toLocaleString(lang === 'de' ? 'de-DE' : 'en-US');
 
 export function Store({ lang, t }) {
+  if (STORE_SOON) return (
+    <>
+      <Head art="void" h={t('storeH')} p={t('soonP')} />
+      <section class="pad snow"><div class="wrap"><a class="btn fire" href={DISCORD} target="_blank" rel="noopener" data-track="discord"><Ico n="discord" />{t('soonDc')}</a></div></section>
+    </>
+  );
   const parts = (b) => [
     ...(b.rank ? [t('bRank', { n: b.rank })] : []),
     ...(b.keys.length > 1 ? [t('bEvery')] : b.keys.map(([k, n]) => `${n} ${t('bKeys', { n: k.replace(' Key', '') })}`)),
