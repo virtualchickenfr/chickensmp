@@ -1,97 +1,187 @@
-run 52151460955 – compare name colours
+run 52151627292 – tab name colours
 
-[18:20:16] server state: running, ram 7.4 GB, disk 65.1 GB
-[18:20:18] > papi parse bocil67 [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
-    papi parse bocil67 [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
-    [19:20:17 INFO]: [&7]~[]~[bocil67]~[default]~[]~[bocil67]~[%team_color%]
-[18:20:20] > lp user bocil67 info
-    lp user bocil67 info
-    [19:20:19 INFO]: [LP] > User Info: bocil67
-    [19:20:19 INFO]: [LP] - UUID: 743ba05a-bbfc-36fd-ae10-defae574cf81
-    [19:20:19 INFO]: [LP]     (type: offline)
-    [19:20:19 INFO]: [LP] - Status: Online
-    [19:20:19 INFO]: [LP] - Parent Groups:
-    [19:20:19 INFO]: [LP]     > default 
-    [19:20:19 INFO]: [LP] - Contextual Data: (mode: active player)
-    [19:20:19 INFO]: [LP]     Contexts: (dimension-type=overworld) (gamemode=survival) (mvinv:worldgroup=default) (world=world)
-    [19:20:19 INFO]: [LP]     Prefix: ""
-    [19:20:19 INFO]: [LP]     Suffix: "%economy_tag%"
-    [19:20:19 INFO]: [LP]     Primary Group: default
-    [19:20:19 INFO]: [LP]     Meta: (default=true) (npcrank=MEMBER ) (primarygroup=default) (scorerank=MEMBER)
-    [19:20:20 INFO]: Z4QO issued server command: /msg ItzRealFinley willst tauschen?
-[18:20:22] waited 2s
-    [19:20:22 INFO]: [CheatGuard] Shxrkki failed Speed x1 (0.042 blocks too far per tick)
-[18:20:24] > papi parse _EMK4_ [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
-    papi parse _EMK4_ [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
-    [19:20:22 INFO]: [&#FC0000&lMEDIA ▶ &r]~[MEDIA ▶ ]~[_EMK4_]~[media]~[ [XMAS26]]~[_EMK4_]~[%team_color%]
-[18:20:25] > lp user _EMK4_ info
-    lp user _EMK4_ info
-    [19:20:24 INFO]: [LP] > User Info: _emk4_
-    [19:20:24 INFO]: [LP] - UUID: ce1ed553-1792-4fa6-b6ca-ad073671f50b
-    [19:20:24 INFO]: [LP]     (type: official)
-    [19:20:24 INFO]: [LP] - Status: Online
-    [19:20:24 INFO]: [LP] - Parent Groups:
-    [19:20:24 INFO]: [LP]     > default 
-    [19:20:24 INFO]: [LP] - Temporary Parent Groups:
-    [19:20:24 INFO]: [LP]     > media 
-    [19:20:24 INFO]: [LP]     -    expires in 2 days 22 hours 59 minutes 25 seconds
-    [19:20:24 INFO]: [LP] - Contextual Data: (mode: active player)
-    [19:20:24 INFO]: [LP]     Contexts: (dimension-type=overworld) (gamemode=survival) (mvinv:worldgroup=default) (world=world)
-    [19:20:24 INFO]: [LP]     Prefix: "MEDIA ▶ "
-    [19:20:24 INFO]: [LP]     Suffix: "%economy_tag%"
-    [19:20:24 INFO]: [LP]     Primary Group: media
-    [19:20:24 INFO]: [LP]     Meta: (default=true) (npcrank=MEDIA ▶ ) (npcrank=TITAN ❖ ) (npcrank=PLUS ✦ ) (npcrank=MEMBER ) (weight=8) (primarygroup=media) (scorerank=MEDIA ▶) (scorerank=TITAN ❖) (scorerank=PLUS ✦) (scorerank=MEMBER)
-    [19:20:24 INFO]: [CheatGuard] Shxrkki failed Speed x1.9 (0.029 blocks too far per tick)
-[18:20:27] waited 2s
-[18:20:29] > papi parse Shxrkki [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
-    papi parse Shxrkki [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
-    [19:20:28 INFO]: [&7]~[]~[Shxrkki]~[default]~[]~[Shxrkki]~[%team_color%]
-[18:20:31] > lp user Shxrkki info
-    lp user Shxrkki info
-    [19:20:29 INFO]: [LP] > User Info: shxrkki
-    [19:20:29 INFO]: [LP] - UUID: b077926c-91d8-4968-9cae-b034ebf5c629
-    [19:20:29 INFO]: [LP]     (type: official)
-    [19:20:29 INFO]: [LP] - Status: Online
-    [19:20:29 INFO]: [LP] - Parent Groups:
-    [19:20:29 INFO]: [LP]     > default 
-    [19:20:29 INFO]: [LP] - Contextual Data: (mode: active player)
-    [19:20:29 INFO]: [LP]     Contexts: (dimension-type=overworld) (gamemode=survival) (mvinv:worldgroup=default) (world=chickensmp_dungeons)
-    [19:20:29 INFO]: [LP]     Prefix: ""
-    [19:20:29 INFO]: [LP]     Suffix: "%economy_tag%"
-    [19:20:29 INFO]: [LP]     Primary Group: default
-    [19:20:29 INFO]: [LP]     Meta: (default=true) (npcrank=MEMBER ) (primarygroup=default) (scorerank=MEMBER)
-    [19:20:30 INFO]: [CheatGuard] Shxrkki failed Speed x2.7 (0.030 blocks too far per tick)
-[18:20:33] waited 2s
-    [19:20:33 INFO]: [CheatGuard] Shxrkki failed Speed x3.6 (0.045 blocks too far per tick)
-[18:20:34] > papi parse .SixBeatle8346 [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
-    papi parse .SixBeatle8346 [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
-    [19:20:33 INFO]: [&7]~[]~[.SixBeatle8346]~[default]~[]~[.SixBeatle8346]~[%team_color%]
-[18:20:36] > lp user .SixBeatle8346 info
-    lp user .SixBeatle8346 info
-    [19:20:35 INFO]: [LP] .SixBeatle8346 is not a valid username/uuid.
-[18:20:38] waited 2s
-    [19:20:38 INFO]: Z4QO issued server command: /spawn
-[18:20:40] > papi parse ItzNezy [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
-    papi parse ItzNezy [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
-    [19:20:38 INFO]: [&7]~[]~[ItzNezy]~[default]~[]~[ItzNezy]~[%team_color%]
-[18:20:42] > lp user ItzNezy info
-    lp user ItzNezy info
-    [19:20:40 INFO]: [LP] > User Info: itznezy
-    [19:20:40 INFO]: [LP] - UUID: 68f1bd89-6481-4769-b2b4-6ac7c992076e
-    [19:20:40 INFO]: [LP]     (type: official)
-    [19:20:40 INFO]: [LP] - Status: Online
-    [19:20:40 INFO]: [LP] - Parent Groups:
-    [19:20:40 INFO]: [LP]     > default 
-    [19:20:40 INFO]: [LP] - Contextual Data: (mode: active player)
-    [19:20:40 INFO]: [LP]     Contexts: (dimension-type=overworld) (gamemode=survival) (mvinv:worldgroup=default) (world=world)
-    [19:20:40 INFO]: [LP]     Prefix: ""
-    [19:20:40 INFO]: [LP]     Suffix: "%economy_tag%"
-    [19:20:40 INFO]: [LP]     Primary Group: default
-    [19:20:40 INFO]: [LP]     Meta: (default=true) (npcrank=MEMBER ) (primarygroup=default) (scorerank=MEMBER)
-[18:20:44] waited 2s
-[18:20:45] > scoreboard teams list
-    scoreboard teams list
-    [19:20:44 INFO]: Incorrect argument for command
-    ...coreboard teams list<--[HERE]
-[18:20:47] waited 2s
-    [19:20:46 INFO]: bocil67 issued server command: /shop
+[18:21:47] server state: running, ram 7.4 GB, disk 65.1 GB
+[18:21:49] > tab debug bocil67
+    tab debug bocil67
+    [19:21:48 INFO]: [TAB] The debug command was removed in favor of a new "/tab dump <player>" command.
+    [19:21:48 INFO]: Named entity Endermite['Void Mite'/2035987, uuid='6745e3f7-9bda-4bdd-aaba-d83e1439c84d', l='ServerLevel[chickensmp_dungeons]', x=1656.59, y=28.00, z=2583.04, cpos=[103, 161], tl=1184, v=true] died: Void Mite was slain by Shxrkki
+[18:21:51] waited 2s
+    [19:21:49 INFO]: Named entity Zombie['✦ ELITE Snow Ghoul'/2040226, uuid='f1ee17aa-5012-4694-9a25-4e604ad20209', l='ServerLevel[chickensmp_dungeons]', x=63.40, y=86.00, z=1108.40, cpos=[3, 69], tl=699, v=true] died: ✦ ELITE Snow Ghoul was slain by Z4QO
+    [19:21:50 INFO]: Philextreme issued server command: /kit
+    [19:21:51 INFO]: Named entity Zombie['Void Walker'/2035986, uuid='95af66e9-d28c-4311-80b9-15d3daf3ff4b', l='ServerLevel[chickensmp_dungeons]', x=1655.98, y=28.00, z=2586.94, cpos=[103, 161], tl=1238, v=true] died: Void Walker was slain by Shxrkki
+[18:21:53] > tab debug ItzNezy
+    tab debug ItzNezy
+    [19:21:51 INFO]: [TAB] The debug command was removed in favor of a new "/tab dump <player>" command.
+[18:21:55] waited 2s
+    [19:21:53 INFO]: bocil67 issued server command: /rtp
+[18:21:56] > tab parse bocil67 %luckperms-prefix%|%chickennick_name%|%luckperms-suffix%|%chickenboard_tagbadge%
+    tab parse bocil67 %luckperms-prefix%|%chickennick_name%|%luckperms-suffix%|%chickenboard_tagbadge%
+    [19:21:55 INFO]: [TAB] Replacing placeholder %luckperms-prefix%|%chickennick_name%|%luckperms-suffix%|%chickenboard_tagbadge% for player bocil67
+    [19:21:55 INFO]: [TAB] Colored output: "|bocil67||"
+    [19:21:55 INFO]: [TAB] Raw colors: "&7|bocil67||"
+    [19:21:55 INFO]: [TAB] Output length: 12 characters
+    [19:21:55 INFO]: bocil67 issued server command: /rtp world_the_end
+[18:21:58] waited 2s
+[18:22:00] > data get entity ItzNezy Team
+    data get entity ItzNezy Team
+    [19:21:59 INFO]: No entity was found
+[18:22:01] waited 1s
+    [19:22:00 INFO]: [CheatGuard] Z4QO failed Fly x1.8 (0.595 blocks too high, 28 ticks in the air)
+    [19:22:01 INFO]: bocil67 issued server command: /rtp
+[18:22:03] > minecraft:tellraw @a[tag=nobody__] ""
+    minecraft:tellraw @a[tag=nobody__] ""
+    [19:22:01 INFO]: No player was found
+    [19:22:02 INFO]: bocil67 issued server command: /rtp world_nether
+[18:22:04] > minecraft:team list
+    minecraft:team list
+    [19:22:03 INFO]: There are 1 team(s): [chickensmp_moneybat]
+[18:22:06] waited 2s
+[18:22:07] read /plugins/EconomyCore/economy/chat/chat.yml (5740 chars)
+-----8<-----
+CHAT:
+  # Custom join / leave messages. Placeholder: %player%
+  # ENABLE-JOIN-MESSAGES: false = join AND leave messages are fully disabled
+  #                       (the vanilla message is hidden too, nothing is shown).
+  JOIN-LEAVE:
+    ENABLE-JOIN-MESSAGES: true
+    JOIN-MESSAGE: "&8[&a+&8] &7%player%"
+    LEAVE-MESSAGE: "&8[&4-&8] &7%player%"
+
+  # Broadcast to everyone the first time a player ever joins the server. Shown once
+  # per player: the join is recorded in the database, so a player is never welcomed twice.
+  # LINES is a multi-line message like a reminder (sent line by line).
+  # Placeholders:
+  #   %player%        the joining player's name
+  #   %unique_joins%  running total of unique players that have ever joined (counts once
+  #                   per player, stored in the database)
+  FIRST-JOIN-MESSAGE:
+    ENABLED: true
+    LINES:
+      - ""
+      - "  &#FCE300&l✦ NEW PLAYER ✦"
+      - "  &fWelcome &#FCE300&l%player% &fto &#00A4FC&lChickenSMP&f!"
+      - "  &7Player &#FCE300#%unique_joins% &8• &7Say hi and make them feel at home."
+      - ""
+
+  # Format of a chat message, per LuckPerms primary group. The section named like the
+  # player's primary group wins, otherwise "default" is used.
+  # Placeholders:
+  #   %prefix%   the player's LuckPerms prefix
+  #   %suffix%   the player's LuckPerms suffix
+  #   %tag%      the tag the player has equipped in /tags, wrapped in placeholder.format
+  #              from economy/tags/config.yml (empty when they have none)
+  #   %name%     the player's name
+  #   %message%  what they typed, always inserted as plain text so colour codes they type
+  #              are never rendered
+  # Any PlaceholderAPI placeholder works here too, and inside the LuckPerms prefix and
+  # suffix, so a suffix of "%economy_tag%" is resolved (LuckPerms does not do that itself).
+  GROUPS:
+    chickensmp:
+      FORMAT: "&#00A4FC&lC&#16ABFC&lH&#2CB2FC&lI&#42B9FD&lC&#58C0FD&lK&#6EC7FD&lE&#84CEFD&lN&#8FD3FE&lS&#98D8FE&lM&#A0DCFE&lP &r%name% &8» &f%message%"
+    owner:
+      FORMAT: "&#1EB8E9&lᴏᴡɴᴇʀ &#1EB8E9&l☬ &r%name% &8» &d%message%"
+    admin:
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "manager":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "dev":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "socialmedia":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "sr.mod":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "mod":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "helper":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "jr.helper":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "famous":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "builder":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "designer":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "servermedia":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "media":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "token":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "booster":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "prestige":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "titan":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "elite":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "hero":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "supreme":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "core":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "+":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    default:
+      FORMAT: "%prefix%&7%name% &8» &7%message%"
+
+  LANGUAGE-FILTER:
+    ENABLED: true
+    # Allowed character sets. Any character not in an allowed set is blocked.
+    # LATIN     – A-Z, a-z, accented/extended Latin (Unicode U+0000–U+024F)
+    # NUMBERS   – 0-9
+    # SYMBOLS   – Common punctuation and whitespace
+    ALLOWED-ALPHABETS:
+      - "LATIN"
+      - "NUMBERS"
+      - "SYMBOLS"
+    BLOCK-MESSAGE: "&cYour message contains characters that are not allowed on this server."
+
+  ANTI-REPEAT:
+    ENABLED: true
+    BLOCK-MESSAGE: "&cDon't send the same message twice in a row."
+
+  # Per-player ignore list. /ignore <player> toggles a target on and off, /unignore
+  # <player> only removes and reports "not ignoring" if they were not on the list.
+  # An ignored player's public chat and private messages are hidden from the
+  # ignorer only (one-directional, purely presentational). Stored in the database
+  # per player, so it survives restarts.
+  # Placeholder in every MESSAGES entry: %player% = target player name.
+  # @-mention pings. When enabled, writing @Steve in public chat highlights the
+  # name (HIGHLIGHT template below) and plays SOUND for Steve if he is online
+  # and hasn't disabled his own ping notifications in /settings. The ping only
+  # fires if the target actually receives the message (respects GLOBAL_CHAT and
+  # ignore lists), and never for the sender pinging themselves.
+  # HIGHLIGHT accepts &-color codes and &#RRGGBB hex; %player% is the pinged
+  # player's actual name (with the leading @ if you want it, see default).
+  # SOUND is "key|volume|pitch", same as every other sound config in this repo.
+  PING:
+    ENABLED: true
+    HIGHLIGHT: "&#FCE300@%player%"
+    SOUND: "minecraft:entity.experience_orb.pickup|1.0|1.0"
+
+  IGNORE:
+    ENABLED: true
+    MESSAGES:
+      USAGE-IGNORE:   "&#FC0000Usage: /ignore <player>"
+      USAGE-UNIGNORE: "&#FC0000Usage: /unignore <player>"
+      SELF:           "&#FC0000You cannot ignore yourself."
+      NOT-FOUND:      "&#FC0000Player not found."
+      NOW-IGNORING:   "&#00A4FC&lIGNORE &r&7» &fYou are now ignoring &#FCE300%player%&f."
+      NO-LONGER:      "&#00A4FC&lIGNORE &r&7» &fYou are no longer ignoring &#FCE300%player%&f."
+      NOT-IGNORING:   "&#FC0000You are not ignoring &#FCE300%player%&#FC0000."
+
+-----8<-----
+[18:22:07] read /plugins/SimpleScore/scoreboards.yml (173 chars, grep player_name|chickennick)
+-----8<-----
+    9: '&#00A4FC%chickennick_plain%'
+    12: '<head:%player_name%> &#00A4FC%chickennick_name%%economy_tag%'
+    8: '&#00FC99%player_name%'
+    8: '&#00FC99%player_name%'
+-----8<-----
+[18:22:09] > list
+    list
+    [19:22:07 INFO]: There are 16 of a max of 500 players online: _EMK4_, ItzPinguTime, .SixBeatle8346, Fuzed_d, Linus3103, Medium10, Qwer1234545, 2acceike, ItzRealFinley, Z4QO, .VentedOx8995, .MediumYT7079, bocil67, Philextreme, Shxrkki, .SlidTadpole4970
+[18:22:10] waited 1s
