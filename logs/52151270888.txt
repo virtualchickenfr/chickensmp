@@ -1,0 +1,425 @@
+run 52151270888 – chat plugin and prefix
+
+[18:18:40] server state: running, ram 7.4 GB, disk 65.1 GB
+[18:18:42] > lp export whitecheck2 --without-users
+    [19:18:40 INFO]: Named entity Skeleton['Purpur Archer'/2006353, uuid='58c2bbc4-5d31-409d-ba43-a022c0673a91', l='ServerLevel[chickensmp_dungeons]', x=1625.30, y=55.39, z=2475.13, cpos=[101, 154], tl=630, v=true] died: Purpur Archer was slain by Shxrkki
+    [19:18:40 INFO]: [Not Secure] .MediumYT7079: w
+    [19:18:40 INFO]: KEYS » add 1 crimson key(s) for .MediumYT7079. Balance: 1.
+    lp export whitecheck2 --without-users
+    [19:18:40 INFO]: [LP] EXPORT > Gathering group data...
+    [19:18:40 INFO]: [LP] EXPORT > Gathering track data...
+    [19:18:40 INFO]: [LP] EXPORT > Finished gathering data, writing file...
+    [19:18:40 INFO]: [LP] Successfully exported to /home/container/plugins/LuckPerms/whitecheck2.json.gz.
+[18:18:46] waited 4s
+    [19:18:43 INFO]: Named entity WitherSkeleton['Spire Guard'/2006342, uuid='26a6b349-4a15-4979-883a-a6765ffb7ad9', l='ServerLevel[chickensmp_dungeons]', x=1626.75, y=46.00, z=2493.96, cpos=[101, 155], tl=693, v=true] died: Spire Guard was slain by Philextreme
+    [19:18:43 INFO]: Named entity Skeleton['Purpur Archer'/2006350, uuid='7db2be73-e3fd-4a23-9c33-eb7854c406ff', l='ServerLevel[chickensmp_dungeons]', x=1628.08, y=46.00, z=2490.31, cpos=[101, 155], tl=696, v=true] died: Purpur Archer was slain by Philextreme
+    [19:18:44 INFO]: [Not Secure] .SixBeatle8346: w
+    [19:18:44 INFO]: KEYS » add 1 crimson key(s) for .SixBeatle8346. Balance: 1.
+[18:18:47] saved /plugins/LuckPerms/whitecheck2.json.gz (3160 bytes) -> files/whitecheck2.json.gz
+[18:18:47] ls /plugins/ChickenSMPChat
+             407  2026-12-24T15:48  config.yml
+[18:18:48] read /plugins/ChickenSMPChat/config.yml (406 chars)
+-----8<-----
+# ChickenSMPChat: an "L" in chat becomes a "W".
+# After a change: /chickenchat reload
+
+l-to-w:
+  enabled: true
+  # true  = only an L that stands on its own: L, l, LLL, L!, L's, "big L"
+  # false = every L in every word: "hello" becomes "hewwo". Links and names of online players stay.
+  only-alone: true
+
+messages:
+  reloaded: "&#00A4FC&lCHAT &r&7» &fConfig reloaded."
+  usage: "&cUse /chickenchat reload"
+
+-----8<-----
+[18:18:48] read /plugins/TAB/config.yml (11243 chars)
+-----8<-----
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer
+header-footer:
+  enabled: true
+  designs:
+    events:
+      display-condition: "inEvent"
+      header:
+        - ""
+        - ""
+        - ""
+        - "&f\uE201"
+        - "&#00A4FC&lEVENTS"
+        - ""
+        - "&fJoin the next event with &#FCE300/event"
+        - "&#00A4FC⚑ &fIn this world: &#FCE300%worldonline%   &8┃   &#00A4FC● &fOnline: &#FCE300%online%   &8┃   &#00A4FC★ &fPing: &#FCE300%ping%ms"
+        - ""
+      footer:
+        - ""
+        - " &7Leave with &#FCE300/event leave"
+        - ""
+        - " &8» &#00A4FC&lꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ"
+        - ""
+        - "&7Hosted by &#5BC0FF&lᴘᴇɴɢᴜʜᴏꜱᴛ"
+        - ""
+    bedrock:
+      display-condition: "%bedrock%=true"
+      header:
+        - ""
+        - "<#00A4FC>&lCHICKENSMP</#A0DCFE>"
+        - "&7Season II"
+        - ""
+        - "&fWelcome back, &#FCE300%player%"
+        - "&#FCE300☻ &fOnline: &#FCE300%online%&#AAAAAA/%server_max_players%   &8┃   &#F97603★ &fPing: &#F97603%ping%ms   &8┃   &#FC00E3✹ &fJoined: &#FC00E3%server_unique_joins%   &8┃   &#00FC00▲ &fPeak: &#00FC00%chickenpeak_count%"
+        - ""
+      footer:
+        - ""
+        - " &#FC0000&lᴋᴇʏᴀʟʟ &8» &fFree keys in &#FCE300%keyall_timer%"
+        - ""
+        - " &8» &#00A4FC&lꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ"
+        - ""
+        - "&7Hosted by &#5BC0FF&lᴘᴇɴɢᴜʜᴏꜱᴛ"
+        - "&fCode &#FCE300&lCHICKEN &f= &#FCE300&l15% OFF &7at penguhost.com"
+        - ""
+    default:
+      header:
+        - ""
+        - ""
+        - ""
+        - "&f\uE201"
+        - "&7Season II"
+        - ""
+        - "&fWelcome back, &#FCE300%player%"
+        - "&#FCE300☻ &fOnline: &#FCE300%online%&#AAAAAA/%server_max_players%   &8┃   &#F97603★ &fPing: &#F97603%ping%ms   &8┃   &#FC00E3✹ &fJoined: &#FC00E3%server_unique_joins%   &8┃   &#00FC00▲ &fPeak: &#00FC00%chickenpeak_count%"
+        - ""
+      footer:
+        - ""
+        - " &#FC0000&lᴋᴇʏᴀʟʟ &8» &fFree keys in &#FCE300%keyall_timer%"
+        - ""
+        - " &8» &#00A4FC&lꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ"
+        - ""
+        - "&7Hosted by &#5BC0FF&lᴘᴇɴɢᴜʜᴏꜱᴛ"
+        - "&fCode &#FCE300&lCHICKEN &f= &#FCE300&l15% OFF &7at penguhost.com"
+        - ""
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting
+tablist-name-formatting:
+  enabled: true
+  disable-condition: '%world%=disabledworld'
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags
+scoreboard-teams:
+  enabled: true
+  enable-collision: true
+  invisible-nametags: false
+  # https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist
+  # CarbonCPVP immer ganz oben (2026-12-21), danach nach Rang
+  sorting-types:
+    - "PLACEHOLDER:%condition:ganzoben%:1,2"
+    - "PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight%"
+  case-sensitive-sorting: true
+  can-see-friendly-invisibles: false
+  disable-condition: '%world%=disabledworld'
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Playerlist-Objective
+playerlist-objective:
+  enabled: false
+  value: "%ping%"
+  fancy-value: "&#F97603⭐ &f%ping%&#AAAAAAms"
+  title: "TAB" # Only visible on Bedrock Edition
+  render-type: INTEGER
+  disable-condition: '%world%=disabledworld'
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname
+belowname-objective:
+  enabled: true
+  value: "0"
+  fancy-value: "%animation:below_wechsel%"
+  fancy-value-default: ""
+  title: ""
+  disable-condition: '%world%=disabledworld'
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix
+prevent-spectator-effect:
+  enabled: false
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar
+bossbar:
+  enabled: true
+  toggle-command: /bossbar
+  remember-toggle-choice: true
+  hidden-by-default: false
+  bars:
+    # (top logo bar off, owner 2026-12-09) ChickenSMPLogo:
+    #   style: "PROGRESS"
+    #   color: "WHITE"
+    #   progress: "100"
+    #   text: ""
+    #   display-condition: "%bedrock%=false"
+    ChickenSMP:
+      style: "PROGRESS"
+      color: "%animation:csmp_bar_color%"
+      progress: "%animation:csmp_bar_progress%"
+      text: "%animation:csmp_bar_text%"
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard
+scoreboard:
+  enabled: false
+  toggle-command: /sb
+  remember-toggle-choice: false
+  hidden-by-default: false
+  delay-on-join-milliseconds: 0
+  scoreboards:
+    scoreboard-1.20.3+:
+      title: "<#E0B11E>MyServer</#FF0000>"
+      display-condition: "%player-version-id%>=765;%bedrock%=false" # Only display it to players using 1.20.3+ AND NOT bedrock edition
+      lines:
+        - "&7%date%"
+        - "%animation:MyAnimation1%"
+        - "&6Online:"
+        - "* &eOnline&7:||%online%"
+        - "* &eCurrent World&7:||%worldonline%"
+        - "* &eStaff&7:||%staffonline%"
+        - ""
+        - "&6Personal Info:"
+        - "* &bRank&7:||%group%"
+        - "* &bPing&7:||%ping%&8ms"
+        - "* &bWorld&7:||%world%"
+        - "%animation:MyAnimation1%"
+    scoreboard:
+      title: "<#E0B11E>MyServer</#FF0000>"
+      lines:
+        - "&7%date%"
+        - "%animation:MyAnimation1%"
+        - "&6Online:"
+        - "* &eOnline&7: &f%online%"
+        - "* &eCurrent World&7: &f%worldonline%"
+        - "* &eStaff&7: &f%staffonline%"
+        - ""
+        - "&6Personal Info:"
+        - "* &bRank&7: &f%group%"
+        - "* &bPing&7: &f%ping%&8ms"
+        - "* &bWorld&7: &f%world%"
+        - "%animation:MyAnimation1%"
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout
+layout:
+  enabled: false
+  direction: COLUMNS
+  default-skin: mineskin:37e93c8e12cd426cb28fce31969e0674
+  enable-remaining-players-text: true
+  remaining-players-text: '&7... and &#FCE300%s &7more'
+  empty-slot-ping-value: 0
+  layouts:
+    default:
+      slot-count: 80
+      fixed-slots:
+        - '1|&#FC0000&l☬ STAFF'
+        - '11|&r'
+        - '12|&#F97603&l♛ IMMORTAL'
+        - '21|&#A303F9&l✺ MYTHIC'
+        - '31|&r'
+        - '32|&#00FC00&l❖ TITAN'
+        - '41|&#00A4FC&l✦ PLUS'
+        - '51|&r'
+        - '52|&#AAAAAA&l● MEMBERS'
+      groups:
+        staff:
+          display-condition: "permission:chickensmp.app.codeonly"
+          slots:
+            - 2-10
+        prestige:
+          display-condition: "permission:group.prestige"
+          slots:
+            - 13-20
+        supreme:
+          display-condition: "permission:group.titan"
+          slots:
+            - 22-30
+        elite:
+          display-condition: "permission:group.elite"
+          slots:
+            - 33-40
+        plus:
+          display-condition: "permission:group.hero"
+          slots:
+            - 42-50
+        members:
+          slots:
+            - 53-80
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Ping-Spoof
+ping-spoof:
+  enabled: false
+  value: 0
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist
+global-playerlist:
+  enabled: false
+  display-others-as-spectators: false
+  display-vanished-players-as-spectators: true
+  isolate-unlisted-servers: false
+  update-latency: false
+  spy-servers:
+    - spyserver1
+    - spyserver2
+  server-groups:
+    lobbies:
+      - lobby1
+      - lobby2
+    group2:
+      - server1
+      - server2
+
+placeholders:
+  date-format: "dd.MM.yyyy"
+  time-format: "[HH:mm:ss / h:mm a]"
+  time-offset: 0
+  register-tab-expansion: true
+  locale: en-US
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements
+placeholder-output-replacements:
+  "%server_online%":
+    "1": ""
+    "2": ""
+    "3": ""
+    "4": ""
+    "5": ""
+    "6": ""
+    "7": ""
+    "8": ""
+    "9": ""
+    "10": ""
+    "11": ""
+    "12": ""
+    "13": ""
+    "14": ""
+    "15": ""
+    "16": ""
+    "17": ""
+    "18": ""
+    "19": ""
+    "20": ""
+    "else": ""
+  "%essentials_vanished%":
+    "yes": "&7| Vanished"
+    "no": ""
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders
+conditions:
+  ganzoben:
+    conditions:
+      - "%player%=CarbonCPVP"
+    type: AND
+    true: "1"
+    false: "2"
+  inEvent:
+    conditions:
+      - "%world%|-chickensmp_event_"
+      - "%world%=event_lobby"
+    type: OR
+  nick: # use it with %condition:nick%
+    conditions:
+      - "%player%=%essentials_nickname%"
+    true: "%player%"
+    false: "~%essentials_nickname%"
+
+placeholder-refresh-intervals:
+  default-refresh-interval: 500
+  "%server_uptime%": 1000
+  "%server_tps_1_colored%": 1000
+  "%server_unique_joins%": 5000
+  "%player_health%": 200
+  "%player_ping%": 1000
+  "%vault_prefix%": 1000
+  "%rel_factionsuuid_relation_color%": 1000
+
+# assigning groups by permission nodes instead of taking them from permission plugin
+assign-groups-by-permissions: false
+
+# if the option above is true, all groups are taken based on permissions and the one higher in this list is used as primary
+# Warning! This is not sorting list and has nothing to do with sorting players in tablist!
+primary-group-finding-list:
+  - Owner
+  - Admin
+  - Mod
+  - Helper
+  - default
+
+# Refresh interval (in milliseconds) of:
+# - Permission checks in conditions / sorting
+# - Group retrieving from permission plugin for sorting / per-group properties
+permission-refresh-interval: 1000
+
+# Unlocks extra console messages
+debug: false
+
+# https://github.com/NEZNAMY/TAB/wiki/MySQL
+mysql:
+  enabled: false
+  host: 127.0.0.1
+  port: 3306
+  database: tab
+  username: user
+  password: password
+  useSSL: true
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Multi-server-support
+proxy-support:
+  enabled: true
+  channel-name-suffix: "TAB"
+  # Supported types: PLUGIN, REDIS, RABBITMQ
+  type: PLUGIN
+  plugin:
+    # Compatible plugins: RedisBungee
+    # If enabled and compatible plugin is found, hook is enabled to work with proxied players
+    name: RedisBungee
+  redis:
+    url: 'redis://:password@localhost:6379/0'
+  rabbitmq:
+    exchange: 'plugin'
+    url: 'amqp://guest:guest@localhost:5672/%2F'
+
+components:
+  minimessage-support: true
+  disable-shadow-for-heads: true
+
+# Internal value, do not change this
+config-version: 6
+
+########################################################################
+# BUKKIT ONLY - THE FOLLOWING SECTION IS ONLY FOR BACKEND INSTALLATION #
+########################################################################
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist
+per-world-playerlist:
+  enabled: false
+  # players with tab.staff will always see all players
+  allow-bypass-permission: false
+  # players in these worlds will always see all players
+  ignore-effect-in-worlds:
+    - ignoredworld
+    - build
+  shared-playerlist-world-groups:
+    lobby:
+      - lobby1
+      - lobby2
+    minigames:
+      - paintball
+      - bedwars
+
+compensate-for-packetevents-bug: false
+
+#####################################################################
+# PROXY ONLY - THE FOLLOWING SECTION IS ONLY FOR PROXY INSTALLATION #
+#####################################################################
+
+# Take permissions and groups from backend server instead of proxy
+use-bukkit-permissions-manager: false
+
+# Sometimes server might be using offline uuids in tablist instead of online, such as disabling waterfall's tablist rewrite option
+# If you experience tablist formatting not working, toggle this option (set it to opposite value)
+# Only affects proxies with online mode enabled
+use-online-uuid-in-tablist: true
+
+-----8<-----
+[18:18:49] api GET /files/list?directory=%2Fplugins
+{"object":"list","data":[{"object":"file_object","attributes":{"name":"worldguard-bukkit-7.0.17.jar","mode":"-rw-r--r--","mode_bits":"644","size":1177934,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T20:34:28+02:00"}},{"object":"file_object","attributes":{"name":"worldedit-bukkit-7.4.3.jar","mode":"-rw-r--r--","mode_bits":"644","size":7668652,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T20:34:23+02:00"}},{"object":"file_object","attributes":{"name":"voicechat-bukkit-2.6.18.jar","mode":"-rw-r--r--","mode_bits":"644","size":931691,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-10T20:36:14+01:00"}},{"object":"file_object","attributes":{"name":"packetevents-spigot-2.15.1.jar","mode":"-rw-r--r--","mode_bits":"644","size":5982960,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-13T15:05:54+01:00"}},{"object":"file_object","attributes":{"name":"packetevents-spigot-2.14.0.jar.bak-old","mode":"-rw-r--r--","mode_bits":"644","size":5723413,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T20:32:15+02:00"}},{"object":"file_object","attributes":{"name":"multiverse-portals-5.3.0.jar","mode":"-rw-r--r--","mode_bits":"644","size":189730,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T21:55:48+02:00"}},{"object":"file_object","attributes":{"name":"multiverse-inventories-5.3.6.jar","mode":"-rw-r--r--","mode_bits":"644","size":1805118,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T21:55:56+02:00"}},{"object":"file_object","attributes":{"name":"multiverse-core-5.8.1.jar","mode":"-rw-r--r--","mode_bits":"644","size":4627993,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T21:56:22+02:00"}},{"object":"file_object","attributes":{"name":"mongodb-driver-5.8.0+2026-05-29-all.jar.bak","mode":"-rw-r--r--","mode_bits":"644","size":2700095,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T20:31:53+02:00"}},{"object":"file_object","attributes":{"name":"mongodb-driver-5.8.0+2026-05-29-all.jar","mode":"-rw-r--r--","mode_bits":"644","size":2700115,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-10-30T21:07:57+01:00"}},{"object":"file_object","attributes":{"name":"grimac-bukkit-2.3.75-62963a7.jar.bak-2026-12-20","mode":"-rw-r--r--","mode_bits":"644","size":13363889,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-13T15:05:33+01:00"}},{"object":"file_object","attributes":{"name":"grimac-bukkit-2.3.75-509db82.jar","mode":"-rw-r--r--","mode_bits":"644","size":13295342,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-20T20:55:30+01:00"}},{"object":"file_object","attributes":{"name":"grimac-bukkit-2.3.74.jar.bak-old","mode":"-rw-r--r--","mode_bits":"644","size":13190550,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-11-13T18:11:06+01:00"}},{"object":"file_object","attributes":{"name":"floodgate-spigot.jar","mode":"-rw-r--r--","mode_bits":"644","size":11561096,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-10-22T19:44:47+02:00"}},{"object":"file_object","attributes":{"name":"attributeswapfixer-1.0.jar","mode":"-rw-r--r--","mode_bits":"644","size":4867,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T20:31:19+02:00"}},{"object":"file_object","attributes":{"name":"archive-2026-12-19T103220+0100.tar.gz","mode":"-rw-r--r--","mode_bits":"644","size":16775270,"is_file":true,"is_symlink":false,"mimetype":"application\/gzip","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-19T10:32:21+01:00"}},{"object":"file_object","attributes":{"name":"Vulcan-2.9.7.26.jar.MALWARE-disabled","mode":"-rw-r--r--","mode_bits":"644","size":3383654,"is_file":true,"is_symlink":false,"mimetype":"application\/zip","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-10T20:36:16+01:00"}},{"object":"file_object","attributes":{"name":"ViaVersion-5.13.0.jar","mode":"-rw-r--r--","mode_bits":"644","size":6597425,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-11T18:35:16+01:00"}},{"object":"file_object","attributes":{"name":"ViaVersion-5.12.2.jar.disabled","mode":"-rw-r--r--","mode_bits":"644","size":6508809,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-11-22T21:13:35+01:00"}},{"object":"file_object","attributes":{"name":"ViaRewind-4.2.0.jar","mode":"-rw-r--r--","mode_bits":"644","size":408809,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-11-22T21:13:35+01:00"}},{"object":"file_object","attributes":{"name":"ViaBackwards-5.13.0.jar","mode":"-rw-r--r--","mode_bits":"644","size":1440114,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-11T18:35:17+01:00"}},{"object":"file_object","attributes":{"name":"ViaBackwards-5.12.2.jar.disabled","mode":"-rw-r--r--","mode_bits":"644","size":1439641,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-11-22T21:13:35+01:00"}},{"object":"file_object","attributes":{"name":"Vault.jar","mode":"-rw-r--r--","mode_bits":"644","size":272259,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T20:33:09+02:00"}},{"object":"file_object","attributes":{"name":"Tidal-1.0.1-chickensmp.jar.bak-2026-12-20-freerod","mode":"-rw-r--r--","mode_bits":"644","size":86718,"is_file":true,"is_symlink":false,"mimetype":"application\/zip","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-11-24T17:48:20+01:00"}},{"object":"file_object","attributes":{"name":"Tidal-1.0.1-chickensmp.jar","mode":"-rw-r--r--","mode_bits":"644","size":88290,"is_file":true,"is_symlink":false,"mimetype":"application\/zip","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-20T13:23:30+01:00"}},{"object":"file_object","attributes":{"name":"Tidal-1.0.0.jar.disabled","mode":"-rw-r--r--","mode_bits":"644","size":84099,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-10T20:36:13+01:00"}},{"object":"file_object","attributes":{"name":"Tidal-1.0.0-chickensmp.jar.disabled","mode":"-rw-r--r--","mode_bits":"644","size":84265,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-10T20:36:14+01:00"}},{"object":"file_object","attributes":{"name":"TAB v6.0.3 - Vanilla.jar","mode":"-rw-r--r--","mode_bits":"644","size":8360195,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T20:33:08+02:00"}},{"object":"file_object","attributes":{"name":"Spawner-1.0.21.jar.disabled","mode":"-rw-r--r--","mode_bits":"644","size":21299751,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-10T20:36:19+01:00"}},{"object":"file_object","attributes":{"name":"SimpleScore-4.2.0 (1).jar","mode":"-rw-r--r--","mode_bits":"644","size":2210551,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T20:32:32+02:00"}},{"object":"file_object","attributes":{"name":"RtpLock-1.0.1.jar","mode":"-rw-r--r--","mode_bits":"644","size":13408,"is_file":true,"is_symlink":false,"mimetype":"application\/zip","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-10-04T21:38:50+02:00"}},{"object":"file_object","attributes":{"name":"RayGuard-1.4.6.jar","mode":"-rw-r--r--","mode_bits":"644","size":1471004,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-10-04T21:19:29+02:00"}},{"object":"file_object","attributes":{"name":"PlaceholderAPI-2.12.3.jar","mode":"-rw-r--r--","mode_bits":"644","size":1160690,"is_file":true,"is_symlink":false,"mimetype":"application\/zip","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T20:32:23+02:00"}},{"object":"file_object","attributes":{"name":"Order-1.0.24.jar","mode":"-rw-r--r--","mode_bits":"644","size":1732134,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T23:51:30+02:00"}},{"object":"file_object","attributes":{"name":"Maintenance-Paper-5.1.0.jar","mode":"-rw-r--r--","mode_bits":"644","size":233744,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T20:31:39+02:00"}},{"object":"file_object","attributes":{"name":"LuckPerms-Bukkit-5.5.53.jar","mode":"-rw-r--r--","mode_bits":"644","size":1490252,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T20:31:37+02:00"}},{"object":"file_object","attributes":{"name":"LowestPrefix-1.1.0.jar","mode":"-rw-r--r--","mode_bits":"644","size":11605,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-10-09T16:37:53+02:00"}},{"object":"file_object","attributes":{"name":"Geyser-Spigot.jar.bak-2.12.1-b1302","mode":"-rw-r--r--","mode_bits":"644","size":52216329,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-11-13T19:04:10+01:00"}},{"object":"file_object","attributes":{"name":"Geyser-Spigot.jar","mode":"-rw-r--r--","mode_bits":"644","size":53570071,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-13T14:57:00+01:00"}},{"object":"file_object","attributes":{"name":"FancyNpcs-2.12.1.jar","mode":"-rw-r--r--","mode_bits":"644","size":6754124,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-10-04T23:19:34+02:00"}},{"object":"file_object","attributes":{"name":"FancyHolograms-2.12.0.jar","mode":"-rw-r--r--","mode_bits":"644","size":1219423,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-10-04T23:17:54+02:00"}},{"object":"file_object","attributes":{"name":"FakeMaxPlayers-1.0 (1) - Kopie.jar","mode":"-rw-r--r--","mode_bits":"644","size":3172,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-10-31T02:55:19+01:00"}},{"object":"file_object","attributes":{"name":"EconomyCore-1.0.9.jar","mode":"-rw-r--r--","mode_bits":"644","size":2747246,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T20:31:31+02:00"}},{"object":"file_object","attributes":{"name":"Crates-1.0.1.jar","mode":"-rw-r--r--","mode_bits":"644","size":1555136,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-09-29T23:51:22+02:00"}},{"object":"file_object","attributes":{"name":"CookieClicker-1.2.2-chickensmp.jar","mode":"-rw-r--r--","mode_bits":"644","size":90196,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-26T23:25:49+01:00"}},{"object":"file_object","attributes":{"name":"CookieClicker-1.2.1-chickensmp.jar.bak-2026-12-26","mode":"-rw-r--r--","mode_bits":"644","size":91187,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-11-24T17:25:11+01:00"}},{"object":"file_object","attributes":{"name":"CookieClicker-1.2.0.jar.disabled","mode":"-rw-r--r--","mode_bits":"644","size":90144,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-10T20:36:19+01:00"}},{"object":"file_object","attributes":{"name":"CookieClicker-1.2.0-chickensmp.jar.disabled","mode":"-rw-r--r--","mode_bits":"644","size":90227,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-10T20:36:14+01:00"}},{"object":"file_object","attributes":{"name":"CoinFlip-2.1.0.jar.disabled","mode":"-rw-r--r--","mode_bits":"644","size":73078,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-10T20:36:19+01:00"}},{"object":"file_object","attributes":{"name":"CoinFlip-2.1.0-chickensmp.jar","mode":"-rw-r--r--","mode_bits":"644","size":73175,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-10-30T11:47:14+01:00"}},{"object":"file_object","attributes":{"name":"Chunky-Bukkit-1.4.40.jar","mode":"-rw-r--r--","mode_bits":"644","size":296244,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-11-18T17:07:29+01:00"}},{"object":"file_object","attributes":{"name":"ChickenStore-1.0.0.jar.disabled","mode":"-rw-r--r--","mode_bits":"644","size":6598,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-10T20:36:16+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPWorldLoader.jar","mode":"-rw-r--r--","mode_bits":"644","size":4209,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-05T21:11:50+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPWinter.jar","mode":"-rw-r--r--","mode_bits":"644","size":13491,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-23T10:09:40+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPWebAdmin-1.1.0.jar","mode":"-rw-r--r--","mode_bits":"644","size":37964,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-25T16:39:15+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPWebAdmin-1.0.0.jar.bak-2026-12-25c","mode":"-rw-r--r--","mode_bits":"644","size":30119,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-22T21:19:27+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPTpAll-1.0.0.jar","mode":"-rw-r--r--","mode_bits":"644","size":4795,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-20T18:12:57+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPTotemPop-1.0.0.jar","mode":"-rw-r--r--","mode_bits":"644","size":3029,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-21T16:24:48+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPTeamColor-1.0.0.jar","mode":"-rw-r--r--","mode_bits":"644","size":14499,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T17:15:08+01:00","modified_at":"2026-12-27T17:13:41+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPTabGroups.jar.bak-2026-12-20-aus","mode":"-rw-r--r--","mode_bits":"644","size":12388,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-15T16:20:57+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPTabGroups.jar.bak-1.0.0","mode":"-rw-r--r--","mode_bits":"644","size":10608,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-15T16:14:54+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPSus.jar.disabled","mode":"-rw-r--r--","mode_bits":"644","size":25618,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-10T20:36:14+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPStocks-4.0.0.jar","mode":"-rw-r--r--","mode_bits":"644","size":44287,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-23T13:49:00+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPStocks-3.0.1.jar.disabled","mode":"-rw-r--r--","mode_bits":"644","size":23583,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-10T20:36:14+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPStocks-3.0.0.jar.disabled","mode":"-rw-r--r--","mode_bits":"644","size":27020,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-10T20:36:18+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPStocks-2.7.0.jar.disabled","mode":"-rw-r--r--","mode_bits":"644","size":30312,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-11-25T20:06:58+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPStocks-2.6.0.jar.disabled","mode":"-rw-r--r--","mode_bits":"644","size":31367,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-10T20:36:18+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPStatues-1.1.1.jar","mode":"-rw-r--r--","mode_bits":"644","size":25108,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-25T18:20:55+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPStatues-1.1.0.jar.bak-2026-12-25","mode":"-rw-r--r--","mode_bits":"644","size":24964,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-25T18:16:50+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPStatues-1.0.0.jar.bak-2026-12-25","mode":"-rw-r--r--","mode_bits":"644","size":23288,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-12-25T18:08:12+01:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPSpawn-1.0.0.jar","mode":"-rw-r--r--","mode_bits":"644","size":13287,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+01:00","modified_at":"2026-10-24T20:58:18+02:00"}},{"object":"file_object","attributes":{"name":"ChickenSMPSign.jar","mode":"-rw-r--r--","mode_bits":"644","size":15853,"is_file":true,"is_symlink":false,"mimetype":"application\/jar","created_at":"2026-12-27T15:09:38+0
