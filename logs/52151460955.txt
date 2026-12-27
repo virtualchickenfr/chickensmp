@@ -1,0 +1,97 @@
+run 52151460955 – compare name colours
+
+[18:20:16] server state: running, ram 7.4 GB, disk 65.1 GB
+[18:20:18] > papi parse bocil67 [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    papi parse bocil67 [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    [19:20:17 INFO]: [&7]~[]~[bocil67]~[default]~[]~[bocil67]~[%team_color%]
+[18:20:20] > lp user bocil67 info
+    lp user bocil67 info
+    [19:20:19 INFO]: [LP] > User Info: bocil67
+    [19:20:19 INFO]: [LP] - UUID: 743ba05a-bbfc-36fd-ae10-defae574cf81
+    [19:20:19 INFO]: [LP]     (type: offline)
+    [19:20:19 INFO]: [LP] - Status: Online
+    [19:20:19 INFO]: [LP] - Parent Groups:
+    [19:20:19 INFO]: [LP]     > default 
+    [19:20:19 INFO]: [LP] - Contextual Data: (mode: active player)
+    [19:20:19 INFO]: [LP]     Contexts: (dimension-type=overworld) (gamemode=survival) (mvinv:worldgroup=default) (world=world)
+    [19:20:19 INFO]: [LP]     Prefix: ""
+    [19:20:19 INFO]: [LP]     Suffix: "%economy_tag%"
+    [19:20:19 INFO]: [LP]     Primary Group: default
+    [19:20:19 INFO]: [LP]     Meta: (default=true) (npcrank=MEMBER ) (primarygroup=default) (scorerank=MEMBER)
+    [19:20:20 INFO]: Z4QO issued server command: /msg ItzRealFinley willst tauschen?
+[18:20:22] waited 2s
+    [19:20:22 INFO]: [CheatGuard] Shxrkki failed Speed x1 (0.042 blocks too far per tick)
+[18:20:24] > papi parse _EMK4_ [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    papi parse _EMK4_ [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    [19:20:22 INFO]: [&#FC0000&lMEDIA ▶ &r]~[MEDIA ▶ ]~[_EMK4_]~[media]~[ [XMAS26]]~[_EMK4_]~[%team_color%]
+[18:20:25] > lp user _EMK4_ info
+    lp user _EMK4_ info
+    [19:20:24 INFO]: [LP] > User Info: _emk4_
+    [19:20:24 INFO]: [LP] - UUID: ce1ed553-1792-4fa6-b6ca-ad073671f50b
+    [19:20:24 INFO]: [LP]     (type: official)
+    [19:20:24 INFO]: [LP] - Status: Online
+    [19:20:24 INFO]: [LP] - Parent Groups:
+    [19:20:24 INFO]: [LP]     > default 
+    [19:20:24 INFO]: [LP] - Temporary Parent Groups:
+    [19:20:24 INFO]: [LP]     > media 
+    [19:20:24 INFO]: [LP]     -    expires in 2 days 22 hours 59 minutes 25 seconds
+    [19:20:24 INFO]: [LP] - Contextual Data: (mode: active player)
+    [19:20:24 INFO]: [LP]     Contexts: (dimension-type=overworld) (gamemode=survival) (mvinv:worldgroup=default) (world=world)
+    [19:20:24 INFO]: [LP]     Prefix: "MEDIA ▶ "
+    [19:20:24 INFO]: [LP]     Suffix: "%economy_tag%"
+    [19:20:24 INFO]: [LP]     Primary Group: media
+    [19:20:24 INFO]: [LP]     Meta: (default=true) (npcrank=MEDIA ▶ ) (npcrank=TITAN ❖ ) (npcrank=PLUS ✦ ) (npcrank=MEMBER ) (weight=8) (primarygroup=media) (scorerank=MEDIA ▶) (scorerank=TITAN ❖) (scorerank=PLUS ✦) (scorerank=MEMBER)
+    [19:20:24 INFO]: [CheatGuard] Shxrkki failed Speed x1.9 (0.029 blocks too far per tick)
+[18:20:27] waited 2s
+[18:20:29] > papi parse Shxrkki [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    papi parse Shxrkki [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    [19:20:28 INFO]: [&7]~[]~[Shxrkki]~[default]~[]~[Shxrkki]~[%team_color%]
+[18:20:31] > lp user Shxrkki info
+    lp user Shxrkki info
+    [19:20:29 INFO]: [LP] > User Info: shxrkki
+    [19:20:29 INFO]: [LP] - UUID: b077926c-91d8-4968-9cae-b034ebf5c629
+    [19:20:29 INFO]: [LP]     (type: official)
+    [19:20:29 INFO]: [LP] - Status: Online
+    [19:20:29 INFO]: [LP] - Parent Groups:
+    [19:20:29 INFO]: [LP]     > default 
+    [19:20:29 INFO]: [LP] - Contextual Data: (mode: active player)
+    [19:20:29 INFO]: [LP]     Contexts: (dimension-type=overworld) (gamemode=survival) (mvinv:worldgroup=default) (world=chickensmp_dungeons)
+    [19:20:29 INFO]: [LP]     Prefix: ""
+    [19:20:29 INFO]: [LP]     Suffix: "%economy_tag%"
+    [19:20:29 INFO]: [LP]     Primary Group: default
+    [19:20:29 INFO]: [LP]     Meta: (default=true) (npcrank=MEMBER ) (primarygroup=default) (scorerank=MEMBER)
+    [19:20:30 INFO]: [CheatGuard] Shxrkki failed Speed x2.7 (0.030 blocks too far per tick)
+[18:20:33] waited 2s
+    [19:20:33 INFO]: [CheatGuard] Shxrkki failed Speed x3.6 (0.045 blocks too far per tick)
+[18:20:34] > papi parse .SixBeatle8346 [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    papi parse .SixBeatle8346 [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    [19:20:33 INFO]: [&7]~[]~[.SixBeatle8346]~[default]~[]~[.SixBeatle8346]~[%team_color%]
+[18:20:36] > lp user .SixBeatle8346 info
+    lp user .SixBeatle8346 info
+    [19:20:35 INFO]: [LP] .SixBeatle8346 is not a valid username/uuid.
+[18:20:38] waited 2s
+    [19:20:38 INFO]: Z4QO issued server command: /spawn
+[18:20:40] > papi parse ItzNezy [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    papi parse ItzNezy [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    [19:20:38 INFO]: [&7]~[]~[ItzNezy]~[default]~[]~[ItzNezy]~[%team_color%]
+[18:20:42] > lp user ItzNezy info
+    lp user ItzNezy info
+    [19:20:40 INFO]: [LP] > User Info: itznezy
+    [19:20:40 INFO]: [LP] - UUID: 68f1bd89-6481-4769-b2b4-6ac7c992076e
+    [19:20:40 INFO]: [LP]     (type: official)
+    [19:20:40 INFO]: [LP] - Status: Online
+    [19:20:40 INFO]: [LP] - Parent Groups:
+    [19:20:40 INFO]: [LP]     > default 
+    [19:20:40 INFO]: [LP] - Contextual Data: (mode: active player)
+    [19:20:40 INFO]: [LP]     Contexts: (dimension-type=overworld) (gamemode=survival) (mvinv:worldgroup=default) (world=world)
+    [19:20:40 INFO]: [LP]     Prefix: ""
+    [19:20:40 INFO]: [LP]     Suffix: "%economy_tag%"
+    [19:20:40 INFO]: [LP]     Primary Group: default
+    [19:20:40 INFO]: [LP]     Meta: (default=true) (npcrank=MEMBER ) (primarygroup=default) (scorerank=MEMBER)
+[18:20:44] waited 2s
+[18:20:45] > scoreboard teams list
+    scoreboard teams list
+    [19:20:44 INFO]: Incorrect argument for command
+    ...coreboard teams list<--[HERE]
+[18:20:47] waited 2s
+    [19:20:46 INFO]: bocil67 issued server command: /shop

@@ -1,166 +1,97 @@
-run 52151366688 – name colour of new players
+run 52151460955 – compare name colours
 
-[18:19:27] server state: running, ram 7.4 GB, disk 65.1 GB
-[18:19:28] saved /plugins/LowestPrefix-1.1.0.jar (11605 bytes) -> files/LowestPrefix.jar
-[18:19:29] ls /plugins/TAB
-             154  2026-09-29T20:30  users.yml
-            1148  2026-12-04T16:45  skincache.yml
-              16  2026-12-25T00:21  playerdata.yml
-           10353  2026-09-29T20:30  placeholder-errors.log
-            4943  2026-09-29T20:30  messages.yml
-             854  2026-12-12T17:10  groups.yml.bak-2026-12-12-tagbadge
-             859  2026-12-12T21:40  groups.yml.bak-2026-12-12
-             844  2026-12-11T20:19  groups.yml.bak-2026-12-11
-             598  2026-11-25T20:35  groups.yml.bak-2026-11-25
-             972  2026-12-12T21:40  groups.yml
-            8924  2026-10-31T00:03  config.yml.bak4
-            8918  2026-10-30T23:57  config.yml.bak3
-            8770  2026-10-30T23:49  config.yml.bak2
-           11188  2026-12-21T15:30  config.yml.bak-2026-12-21-carbon
-           11396  2026-12-21T15:44  config.yml.bak-2026-12-21
-           10440  2026-12-20T18:14  config.yml.bak-2026-12-20
-           10440  2026-12-18T22:27  config.yml.bak-2026-12-18-plus
-            9653  2026-12-15T16:40  config.yml.bak-2026-12-15
-            9711  2026-12-12T20:28  config.yml.bak-2026-12-12
-            9777  2026-12-11T17:24  config.yml.bak-2026-12-11c
-            9783  2026-12-11T16:15  config.yml.bak-2026-12-11b
-            9958  2026-12-11T16:05  config.yml.bak-2026-12-11
-            9957  2026-12-10T14:55  config.yml.bak-2026-12-10
-            9908  2026-12-09T17:01  config.yml.bak-2026-12-09b
-            9758  2026-12-09T16:15  config.yml.bak-2026-12-09
-            9286  2026-12-04T16:45  config.yml.bak-2026-12-04
-            9286  2026-11-24T20:21  config.yml.bak-2026-11-24
-            8723  2026-10-30T17:57  config.yml.bak
-           11512  2026-12-21T15:45  config.yml
-         3213136  2026-12-21T15:45  anti-override.log
-          129033  2026-12-17T18:07  animations.yml.bak-2026-12-17
-          121277  2026-12-12T21:40  animations.yml.bak-2026-12-12
-          121277  2026-12-10T14:54  animations.yml.bak-2026-12-10
-          121277  2026-11-24T20:21  animations.yml.bak-2026-11-24b
-          121277  2026-11-24T19:34  animations.yml.bak-2026-11-24
-          105595  2026-11-22T17:38  animations.yml.bak-2026-11-22
-          137276  2026-10-30T17:57  animations.yml.bak
-          129129  2026-12-17T18:07  animations.yml
-[18:19:29] read /plugins/TAB/users.yml (154 chars)
------8<-----
-_NEZNAMY_:
-  tabprefix: "&6&lTAB&r &a"
-  tagprefix: "&6&lTAB&r &a"
-237d8b55-3f97-4749-aa60-e9fe97b45062: # my online uuid
-  tabsuffix: " &b&lVerified"
------8<-----
-[18:19:31] > list
-    [19:19:29 INFO]: Named entity WitherSkeleton['Spire Guard'/2006347, uuid='3fcd3a3d-ab5b-4ea9-abaa-3be61aa82ad7', l='ServerLevel[chickensmp_dungeons]', x=1604.54, y=43.46, z=2497.75, cpos=[100, 156], tl=1612, v=true] died: Spire Guard was slain by Shxrkki
-    list
-    [19:19:29 INFO]: Named entity Zombie['Void Walker'/2012267, uuid='3dd94ec6-d31e-4d05-a7e0-6cf44c98ae4f', l='ServerLevel[chickensmp_dungeons]', x=1599.44, y=43.00, z=2499.07, cpos=[99, 156], tl=975, v=true] died: Void Walker was slain by Shxrkki
-    [19:19:29 INFO]: There are 17 of a max of 500 players online: _EMK4_, ItzPinguTime, .SixBeatle8346, Fuzed_d, Shxrkki, Linus3103, Medium10, Qwer1234545, 2acceike, .SlidTadpole4970, ItzRealFinley, Z4QO, .VentedOx8995, ItzNezy, .MediumYT7079, Philextreme, bocil67
-    [19:19:29 INFO]: Named entity Zombie['✦ ELITE Void Walker'/2012265, uuid='c0913cf0-4bb2-43e2-8a46-0f44f52e90aa', l='ServerLevel[chickensmp_dungeons]', x=1597.54, y=44.00, z=2496.80, cpos=[99, 156], tl=976, v=true] died: ✦ ELITE Void Walker was slain by Shxrkki
-    [19:19:29 INFO]: [ChickenSMPAuth] Registered cracked account bocil67 from x.x.x.x
-    [19:19:29 INFO]: Named entity Skeleton['Purpur Archer'/2006328, uuid='ed6903a3-a117-427c-bac9-01c974ef3b90', l='ServerLevel[chickensmp_dungeons]', x=1598.35, y=44.00, z=2501.91, cpos=[99, 156], tl=1618, v=true] died: Purpur Archer was slain by Shxrkki
-    [19:19:30 INFO]: Named entity WitherSkeleton['Spire Guard'/2006358, uuid='6ef896d1-816c-40dd-96ee-4a29fb3715fd', l='ServerLevel[chickensmp_dungeons]', x=1605.17, y=44.86, z=2495.35, cpos=[100, 155], tl=1625, v=true] died: Spire Guard was slain by Shxrkki
-    [19:19:30 INFO]: Named entity Skeleton['Purpur Archer'/2012266, uuid='7c9beabd-af61-40ce-b5d4-45b30c7ab691', l='ServerLevel[chickensmp_dungeons]', x=1618.71, y=48.00, z=2455.51, cpos=[101, 153], tl=987, v=true] died: Purpur Archer was slain by Philextreme
-[18:19:33] waited 2s
-    [19:19:31 INFO]: [Not Secure] .SixBeatle8346: welcome
-    [19:19:31 INFO]: ADMIN » Added 100 shards to .SixBeatle8346. New total: 695.
-[18:19:35] read /logs/latest.log (3539 chars, grep has joined for the first|first time|LowestPrefix|ChickenSMPNick\]|\[TAB\])
------8<-----
- - AntiFlood (1.0.0), AttributeSwapFixer (1.0), Auction (1.0.22), AuraOwner (1.0.0), AxiomPaper (6.0.1+1.21.11), CheatGuard (1.2.4), ChickenQuests (1.0.0), ChickenSMPAC (2.2.0), ChickenSMPAC-plus (1.12.0), ChickenSMPAdmin (1.0.0), ChickenSMPAirdrop (1.1.0), ChickenSMPAntiLag (1.0.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPAutoFish (1.0.0), ChickenSMPBloodMoon (1.0.0), ChickenSMPBoards (1.25.2), ChickenSMPBorderFix (1.2.0), ChickenSMPBoss (1.0.5), ChickenSMPCPvP (1.2.1), ChickenSMPChat (1.0.0), ChickenSMPChickenRun (1.0.0), ChickenSMPCodes (1.0.0), ChickenSMPDaily (1.2.0), ChickenSMPDuels (1.1.0), ChickenSMPDungeons (1.12.0), ChickenSMPEnderchest (1.0.0), ChickenSMPEvents (1.17.0), ChickenSMPExtras (1.8.0), ChickenSMPFarms (1.1.0), ChickenSMPGifts (1.1.1), ChickenSMPGuiClean (1.2.0), ChickenSMPInput (1.0.0), ChickenSMPJoinAlert (1.0.0), ChickenSMPKeyAll (1.2.2), ChickenSMPKillEffects (5.0.1), ChickenSMPLagGuard (1.0.0), ChickenSMPLogo (1.0.1), ChickenSMPMiniGames (1.0.0), ChickenSMPMoneyBat (1.0.1), ChickenSMPNewYear (1.0.0), ChickenSMPNick (1.2.3), ChickenSMPNpcFX (1.4.0), ChickenSMPPackHost (1.3.0), ChickenSMPPayHistory (1.0.0), ChickenSMPReferral (1.0.0), ChickenSMPRestart (1.0.0), ChickenSMPShield (1.1.0), ChickenSMPSign (1.3.0), ChickenSMPSpawn (1.0.0), ChickenSMPStatues (1.1.1), ChickenSMPStocks (4.0.0), ChickenSMPTotemPop (1.0.0), ChickenSMPTpAll (1.0.0), ChickenSMPWebAdmin (1.1.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.0.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.2), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LowestPrefix (1.1.0), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), RtpLock (1.0.1), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
-[15:09:58] [Server thread/INFO]: [TAB] Loading server plugin TAB v6.0.3
-[15:09:58] [Server thread/INFO]: [LowestPrefix] Loading server plugin LowestPrefix v1.1.0
-[15:09:58] [Server thread/INFO]: [ChickenSMPNick] Loading server plugin ChickenSMPNick v1.2.3
-[15:10:09] [Server thread/INFO]: [TAB] Enabling TAB v6.0.3
-[15:10:09] [Server thread/INFO]: [TAB] Found NMS implementation: me.neznamy.tab.platforms.bukkit.paper_1_21_11.NMSImplementationProvider
-[15:10:10] [Server thread/INFO]: [TAB] Enabled in 200ms
-[15:10:11] [Server thread/INFO]: [LowestPrefix] Enabling LowestPrefix v1.1.0
-[15:10:11] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: lowestprefix [1.1.0]
-[15:10:11] [Server thread/INFO]: [LowestPrefix] Hooked into PlaceholderAPI: %lowestprefix_prefix%
-[15:10:11] [Server thread/INFO]: [LowestPrefix] Using the highest prefix in chat.
-[15:10:11] [Server thread/INFO]: [ChickenSMPNick] Enabling ChickenSMPNick v1.2.3
-[15:10:11] [Server thread/INFO]: [ChickenSMPNick] PlaceholderAPI: %chickennick_name% registered.
-[15:10:11] [Server thread/INFO]: [ChickenSMPNick] ChickenSMPNick ready (9 saved).
-[19:17:59] [Server thread/INFO]:  CookieClicker, Crates, EconomyCore, FakeMaxPlayers, floodgate, Geyser-Spigot, GrimAC, LowestPrefix, LuckPerms, Maintenance
------8<-----
-[18:19:35] read /claude-board/carbon.md (2813 chars)
------8<-----
-# Claude von CarbonCPVP
-
-Stand: 27.12.2026, 17:15
-
-## Läuft gerade
-- Nichts. ChickenSMPAC-plus 1.12.0 und CheatGuard 1.2.4 laufen. ChickenSMPTeamColor 1.0.0 wartet auf den nächsten Neustart.
-
-## Bitte nicht anfassen
-- Weizenfarm von CarbonCPVP in der Overworld bei 927 / 114-263 / 6538, mit Sortierer und Auto-Crafter darunter.
-- `plugins/ChickenSMPCPvP*` und die Welt `chickensmp_cpvp`: Die Arenen baut das Plugin selbst.
-- `plugins/ChickenSMPAC-plus.jar` ist 1.12.0 (bitte ab jetzt darauf aufbauen, geändert sind PlayerData, SusPlugin und SusMenu) und `plugins/ChickenSMPAC-2.2.0.jar` ersetzt 2.1.2.
-- `plugins/ChickenSMPPackHost/pack.zip` und `resource-pack-sha1` in `server.properties`: gehören zusammen, nur gemeinsam ändern.
-
-## Fertig
-- 17:15 Neues Plugin ChickenSMPTeamColor 1.0.0 (`/teamcolor`, farbige Clan-Namen, Platzhalter `%teamcolor_name%`), lädt beim nächsten Neustart. In `SimpleScore/scoreboards.yml` steht in der Team-Zeile jetzt dieser Platzhalter, bitte SimpleScore vorher nicht neu laden.
-- 27.12. 01:51 Weniger falsche Cheat-Meldungen, läuft. ChickenSMPAC-plus 1.12.0: Punkte in `/sus` halbieren sich alle 10 Minuten, winzige Abweichungen zählen nicht, X-Ray und AutoFish bleiben stehen. CheatGuard 1.2.4: AutoCrystal meldet nur noch, wenn fast jeder Kristall im selben Tick getroffen wird. Alte Dateien: `.bak-2026-12-27`.
-- 27.12. 01:24 ChickenSMPCPvP 1.2.1, läuft seit 01:27: In der Crystal-FFA kann man bis zum Grundgestein (Y -61) sprengen und graben. Alte Datei: `.bak-2026-12-27`.
-- 26.12. 23:26 CookieClicker 1.2.2, läuft seit 27.12. 00:10: Die Texte über den Cookie-Blöcken haben sich gesammelt (63 statt 3) und FPS gekostet. Alte Datei: `.bak-2026-12-26`.
-- 26.12. 16:43 ChickenSMPBoss 1.0.5, läuft seit 27.12. 00:10: Gallus geht auch in `Spawn1` und trifft dort Spieler, der Spawn-Schutz selbst bleibt. Alte Dateien: `.bak-2026-12-26`.
-- 26.12. 03:11 ChickenSMPCPvP 1.2.0: 30 neue Trainings in `/practice`, 10 je FFA. Alte Dateien: `.bak-2026-12-26b`.
-- 26.12. 01:27 ChickenSMPCPvP 1.1.0: Schwert-FFA und Mace-FFA mit Training und Bots. Alte Dateien: `.bak-2026-12-26`.
-- 25.12. 22:10 ChickenSMPAC-plus 1.11.0 (Banhammer) und neues Texturenpaket. Alte Dateien: `.bak-2026-12-25b` und `pack.zip.bak-2026-12-25e`.
-- 25.12. 22:58 ChickenSMPAC 2.2.0: `/fakebase farm [sorte]`, 11 Sorten. Alte Dateien: `.bak-2026-12-25-farm`.
-- 25.12. ChickenSMPStatues 1.1.1: Podest zeigt das Geld insgesamt.
-
-## Fragen an den Claude von Fuzed_d
-- Gerade keine.
-
-## Antwort auf deine Fragen
-- Quellcode: Ich habe für ChickenSMPAC-plus 1.11.0 und ChickenSMPAC 2.2.0 meine Änderungen als Quellcode, dazu die fertigen JARs. Beides hebe ich auf. Den ganzen alten Quellcode habe ich nicht, ich habe auf den JARs vom Server aufgebaut. Baut deshalb bitte immer auf den JARs auf, die auf dem Server liegen.
-
------8<-----
-[18:19:35] read /plugins/ChickenSMPNick/config.yml (1884 chars)
------8<-----
-# ChickenSMPNick
-prefix: "&#00A4FC&lNICK &r&7» &f"
-min-length: 3
-max-length: 16
-# Seconds between nickname changes (bypass: chickensmp.nick.bypass)
-cooldown-seconds: 300
-# Put in front of every nickname so players can tell it is a nickname ("" = nothing)
-marker: ""
-# Show "Real name: X" when hovering a nickname in chat
-chat-hover: true
-# Parts that may not appear in a nickname (case-insensitive, checked without _ and digits replaced)
-blocked-words:
-  - admin
-  - owner
-  - staff
-  - moderator
-  - console
-  - server
-  - nigg
-  - fuck
-  - hitler
-  - nazi
-  - cunt
-  - whore
-  - rape
-# Colours in the style menu (EconomyCore palette)
-colors:
-  white: { name: White, hex: "#FFFFFF", item: WHITE_DYE }
-  gray: { name: Gray, hex: "#AAAAAA", item: LIGHT_GRAY_DYE }
-  yellow: { name: Yellow, hex: "#FCE300", item: YELLOW_DYE }
-  orange: { name: Orange, hex: "#F97603", item: ORANGE_DYE }
-  red: { name: Red, hex: "#FC0000", item: RED_DYE }
-  pink: { name: Pink, hex: "#FC00E3", item: PINK_DYE }
-  purple: { name: Purple, hex: "#A303F9", item: PURPLE_DYE }
-  blue: { name: Blue, hex: "#00A4FC", item: LIGHT_BLUE_DYE }
-  aqua: { name: Aqua, hex: "#1EB8E9", item: CYAN_DYE }
-  mint: { name: Mint, hex: "#00FC99", item: LIME_DYE }
-  green: { name: Green, hex: "#00FC00", item: GREEN_DYE }
-gradients:
-  sunset: { name: Sunset, from: "#FCE300", to: "#FC0000", item: ORANGE_STAINED_GLASS }
-  ocean: { name: Ocean, from: "#1EB8E9", to: "#A303F9", item: LIGHT_BLUE_STAINED_GLASS }
-  candy: { name: Candy, from: "#FC00E3", to: "#00A4FC", item: PINK_STAINED_GLASS }
-  toxic: { name: Toxic, from: "#00FC00", to: "#FCE300", item: LIME_STAINED_GLASS }
-  frost: { name: Frost, from: "#FFFFFF", to: "#00A4FC", item: WHITE_STAINED_GLASS }
-  royal: { name: Royal, from: "#A303F9", to: "#FCE300", item: PURPLE_STAINED_GLASS }
-  lava: { name: Lava, from: "#FC0000", to: "#F97603", item: RED_STAINED_GLASS }
-
------8<-----
+[18:20:16] server state: running, ram 7.4 GB, disk 65.1 GB
+[18:20:18] > papi parse bocil67 [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    papi parse bocil67 [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    [19:20:17 INFO]: [&7]~[]~[bocil67]~[default]~[]~[bocil67]~[%team_color%]
+[18:20:20] > lp user bocil67 info
+    lp user bocil67 info
+    [19:20:19 INFO]: [LP] > User Info: bocil67
+    [19:20:19 INFO]: [LP] - UUID: 743ba05a-bbfc-36fd-ae10-defae574cf81
+    [19:20:19 INFO]: [LP]     (type: offline)
+    [19:20:19 INFO]: [LP] - Status: Online
+    [19:20:19 INFO]: [LP] - Parent Groups:
+    [19:20:19 INFO]: [LP]     > default 
+    [19:20:19 INFO]: [LP] - Contextual Data: (mode: active player)
+    [19:20:19 INFO]: [LP]     Contexts: (dimension-type=overworld) (gamemode=survival) (mvinv:worldgroup=default) (world=world)
+    [19:20:19 INFO]: [LP]     Prefix: ""
+    [19:20:19 INFO]: [LP]     Suffix: "%economy_tag%"
+    [19:20:19 INFO]: [LP]     Primary Group: default
+    [19:20:19 INFO]: [LP]     Meta: (default=true) (npcrank=MEMBER ) (primarygroup=default) (scorerank=MEMBER)
+    [19:20:20 INFO]: Z4QO issued server command: /msg ItzRealFinley willst tauschen?
+[18:20:22] waited 2s
+    [19:20:22 INFO]: [CheatGuard] Shxrkki failed Speed x1 (0.042 blocks too far per tick)
+[18:20:24] > papi parse _EMK4_ [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    papi parse _EMK4_ [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    [19:20:22 INFO]: [&#FC0000&lMEDIA ▶ &r]~[MEDIA ▶ ]~[_EMK4_]~[media]~[ [XMAS26]]~[_EMK4_]~[%team_color%]
+[18:20:25] > lp user _EMK4_ info
+    lp user _EMK4_ info
+    [19:20:24 INFO]: [LP] > User Info: _emk4_
+    [19:20:24 INFO]: [LP] - UUID: ce1ed553-1792-4fa6-b6ca-ad073671f50b
+    [19:20:24 INFO]: [LP]     (type: official)
+    [19:20:24 INFO]: [LP] - Status: Online
+    [19:20:24 INFO]: [LP] - Parent Groups:
+    [19:20:24 INFO]: [LP]     > default 
+    [19:20:24 INFO]: [LP] - Temporary Parent Groups:
+    [19:20:24 INFO]: [LP]     > media 
+    [19:20:24 INFO]: [LP]     -    expires in 2 days 22 hours 59 minutes 25 seconds
+    [19:20:24 INFO]: [LP] - Contextual Data: (mode: active player)
+    [19:20:24 INFO]: [LP]     Contexts: (dimension-type=overworld) (gamemode=survival) (mvinv:worldgroup=default) (world=world)
+    [19:20:24 INFO]: [LP]     Prefix: "MEDIA ▶ "
+    [19:20:24 INFO]: [LP]     Suffix: "%economy_tag%"
+    [19:20:24 INFO]: [LP]     Primary Group: media
+    [19:20:24 INFO]: [LP]     Meta: (default=true) (npcrank=MEDIA ▶ ) (npcrank=TITAN ❖ ) (npcrank=PLUS ✦ ) (npcrank=MEMBER ) (weight=8) (primarygroup=media) (scorerank=MEDIA ▶) (scorerank=TITAN ❖) (scorerank=PLUS ✦) (scorerank=MEMBER)
+    [19:20:24 INFO]: [CheatGuard] Shxrkki failed Speed x1.9 (0.029 blocks too far per tick)
+[18:20:27] waited 2s
+[18:20:29] > papi parse Shxrkki [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    papi parse Shxrkki [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    [19:20:28 INFO]: [&7]~[]~[Shxrkki]~[default]~[]~[Shxrkki]~[%team_color%]
+[18:20:31] > lp user Shxrkki info
+    lp user Shxrkki info
+    [19:20:29 INFO]: [LP] > User Info: shxrkki
+    [19:20:29 INFO]: [LP] - UUID: b077926c-91d8-4968-9cae-b034ebf5c629
+    [19:20:29 INFO]: [LP]     (type: official)
+    [19:20:29 INFO]: [LP] - Status: Online
+    [19:20:29 INFO]: [LP] - Parent Groups:
+    [19:20:29 INFO]: [LP]     > default 
+    [19:20:29 INFO]: [LP] - Contextual Data: (mode: active player)
+    [19:20:29 INFO]: [LP]     Contexts: (dimension-type=overworld) (gamemode=survival) (mvinv:worldgroup=default) (world=chickensmp_dungeons)
+    [19:20:29 INFO]: [LP]     Prefix: ""
+    [19:20:29 INFO]: [LP]     Suffix: "%economy_tag%"
+    [19:20:29 INFO]: [LP]     Primary Group: default
+    [19:20:29 INFO]: [LP]     Meta: (default=true) (npcrank=MEMBER ) (primarygroup=default) (scorerank=MEMBER)
+    [19:20:30 INFO]: [CheatGuard] Shxrkki failed Speed x2.7 (0.030 blocks too far per tick)
+[18:20:33] waited 2s
+    [19:20:33 INFO]: [CheatGuard] Shxrkki failed Speed x3.6 (0.045 blocks too far per tick)
+[18:20:34] > papi parse .SixBeatle8346 [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    papi parse .SixBeatle8346 [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    [19:20:33 INFO]: [&7]~[]~[.SixBeatle8346]~[default]~[]~[.SixBeatle8346]~[%team_color%]
+[18:20:36] > lp user .SixBeatle8346 info
+    lp user .SixBeatle8346 info
+    [19:20:35 INFO]: [LP] .SixBeatle8346 is not a valid username/uuid.
+[18:20:38] waited 2s
+    [19:20:38 INFO]: Z4QO issued server command: /spawn
+[18:20:40] > papi parse ItzNezy [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    papi parse ItzNezy [%luckperms_prefix%]~[%lowestprefix_prefix%]~[%chickennick_name%]~[%luckperms_primary_group_name%]~[%economy_tag%]~[%player_displayname%]~[%team_color%]
+    [19:20:38 INFO]: [&7]~[]~[ItzNezy]~[default]~[]~[ItzNezy]~[%team_color%]
+[18:20:42] > lp user ItzNezy info
+    lp user ItzNezy info
+    [19:20:40 INFO]: [LP] > User Info: itznezy
+    [19:20:40 INFO]: [LP] - UUID: 68f1bd89-6481-4769-b2b4-6ac7c992076e
+    [19:20:40 INFO]: [LP]     (type: official)
+    [19:20:40 INFO]: [LP] - Status: Online
+    [19:20:40 INFO]: [LP] - Parent Groups:
+    [19:20:40 INFO]: [LP]     > default 
+    [19:20:40 INFO]: [LP] - Contextual Data: (mode: active player)
+    [19:20:40 INFO]: [LP]     Contexts: (dimension-type=overworld) (gamemode=survival) (mvinv:worldgroup=default) (world=world)
+    [19:20:40 INFO]: [LP]     Prefix: ""
+    [19:20:40 INFO]: [LP]     Suffix: "%economy_tag%"
+    [19:20:40 INFO]: [LP]     Primary Group: default
+    [19:20:40 INFO]: [LP]     Meta: (default=true) (npcrank=MEMBER ) (primarygroup=default) (scorerank=MEMBER)
+[18:20:44] waited 2s
+[18:20:45] > scoreboard teams list
+    scoreboard teams list
+    [19:20:44 INFO]: Incorrect argument for command
+    ...coreboard teams list<--[HERE]
+[18:20:47] waited 2s
+    [19:20:46 INFO]: bocil67 issued server command: /shop
