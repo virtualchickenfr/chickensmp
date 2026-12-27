@@ -1,4 +1,5 @@
 import { DISCORD, IP, PENGU, TIKTOK, YOUTUBE } from './data.js';
+import { SALE } from './const.js';
 
 export const href = (lang, p) => (lang === 'de' ? `/de${p === '/' ? '' : p}` || '/de' : p);
 export const Pic = ({ name, alt = '', cls = '', m = true, eager, w = 2200, h = 1238 }) => (
@@ -47,7 +48,7 @@ export function Header({ lang, t, path, over }) {
   );
 }
 
-export const SaleStrip = ({ lang, t }) => (
+export const SaleStrip = ({ lang, t }) => !SALE.on ? null : (
   <aside class="strip" data-sale>
     <p>{t('saleStrip')}</p>
     <a href={href(lang, '/store')} data-track="sale"><span class="long">{t('saleGo')}</span><span class="short">{t('saleShort')}</span></a>

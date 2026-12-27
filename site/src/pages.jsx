@@ -1,7 +1,7 @@
 import { BEDROCK_PORT, BUNDLES, COMPARE, DISCORD, EXTRAS, IP, KEYS, RANKS, RULES, saves, SHARDS, TEAM } from './data.js';
 import { CopyIp, href, Ico, Live, Pic } from './ui.jsx';
 import { Board, Goal, LaunchPrice, Price } from './home.jsx';
-import { STORE_SOON } from './const.js';
+import { SALE, STORE_SOON } from './const.js';
 
 export const Head = ({ art, h, p, children, m = true }) => (
   <section class={`head a-${art}`}>
@@ -54,10 +54,10 @@ export function Store({ lang, t }) {
   return (
     <>
       <Head art="void" h={t('storeH')} p={t('storeP')} />
-      <section class="pad sale snow" data-sale><div class="wrap sale-in">
+      {SALE.on && <section class="pad sale snow" data-sale><div class="wrap sale-in">
         <div><h2>{t('saleH')}</h2><p>{t('saleP')}</p></div>
         <p class="off"><b>−30%</b><span data-countdown data-many={t('saleDays')} data-one={t('saleDay')} /></p>
-      </div></section>
+      </div></section>}
       <section class="pad" id="ranks"><div class="wrap">
         <Goal t={t} />
         <div class="sec"><h2>{t('cat')[0]}</h2><p>{t('rankP')}</p></div>
