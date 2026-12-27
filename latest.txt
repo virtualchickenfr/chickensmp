@@ -1,157 +1,141 @@
-run 52151060247 – white names of new players
+run 52151162031 – who emptied the member prefix
 
-[18:17:02] server state: running, ram 7.3 GB, disk 65.1 GB
-[18:17:04] > lp group default info
-    [19:17:02 INFO]: MINIGAMES » HOT ZONE starts at /spawn in 30s! Stand inside the moving circle!
-    lp group default info
-    [19:17:02 INFO]: [LP] > Group Info: default
-    [19:17:02 INFO]: [LP] - Display Name: default
-    [19:17:02 INFO]: [LP] - Weight: None
-    [19:17:03 INFO]: [LP] - Contextual Data: (mode: server)
-    [19:17:03 INFO]: [LP]     Prefix: ""
-    [19:17:03 INFO]: [LP]     Suffix: "%economy_tag%"
-    [19:17:03 INFO]: [LP]     Meta: (default=true) (npcrank=MEMBER ) (scorerank=MEMBER)
-    [19:17:03 INFO]: Named entity CaveSpider['Amethyst Mite'/1989245, uuid='ff602655-5677-4f78-8514-a60fa603cbdc', l='ServerLevel[chickensmp_dungeons]', x=684.35, y=41.50, z=483.35, cpos=[42, 30], tl=1087, v=true] died: Amethyst Mite was slain by ItzRealFinley
-[18:17:06] waited 2s
-[18:17:08] > lp group default meta info
-    lp group default meta info
-    [19:17:06 INFO]: [LP] default's Prefixes
-    [19:17:06 INFO]: [LP] -> 1 - '' (inherited from self) 
-    [19:17:06 INFO]: [LP] default's Suffixes
-    [19:17:06 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from self) 
-    [19:17:06 INFO]: [LP] default's Meta
-    [19:17:06 INFO]: [LP] -> default = 'true' (inherited from self) 
-    [19:17:06 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from self) 
-    [19:17:06 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from self) 
-[18:17:10] waited 2s
-    [19:17:08 INFO]: 2acceike issued server command: /msg Fuzed_d baue grad farm mit medium
-[18:17:10] read /plugins/TAB/groups.yml (964 chars)
+[18:17:48] server state: running, ram 7.4 GB, disk 65.1 GB
+[18:17:50] > lp log group default history
+    lp log group default history
+    [19:17:49 INFO]: [LP] Command not recognised.
+    [19:17:49 INFO]: Named entity Zombie['✦ ELITE Void Walker'/2000060, uuid='45ede78e-6b8f-4329-9048-f9f3444b4fb1', l='ServerLevel[chickensmp_dungeons]', x=1624.37, y=51.79, z=2437.44, cpos=[101, 152], tl=412, v=true] died: ✦ ELITE Void Walker was slain by Philextreme
+    [19:17:49 INFO]: Named entity Skeleton['Purpur Archer'/2000069, uuid='f718ba7a-b628-463e-affc-570378db0d8b', l='ServerLevel[chickensmp_dungeons]', x=1633.30, y=53.00, z=2422.39, cpos=[102, 151], tl=423, v=true] died: Purpur Archer was slain by Shxrkki
+    [19:17:50 INFO]: Named entity Skeleton['Purpur Archer'/2000062, uuid='c651db9a-ef0f-4f82-a645-74cc8eb971d6', l='ServerLevel[chickensmp_dungeons]', x=1624.06, y=51.00, z=2439.03, cpos=[101, 152], tl=436, v=true] died: Purpur Archer was slain by Philextreme
+[18:17:53] waited 3s
+    [19:17:51 INFO]: Named entity Stray['Crystal Sentry'/1989249, uuid='37a829f2-de09-4027-8640-956217de8c22', l='ServerLevel[chickensmp_dungeons]', x=700.31, y=34.00, z=474.32, cpos=[43, 29], tl=2038, v=true] died: Crystal Sentry was slain by Z4QO
+[18:17:55] > lp log recent
+    [19:17:54 INFO]: GurkoMC lost connection: Disconnected
+    [19:17:54 INFO]: [voicechat] Disconnecting client GurkoMC
+    [19:17:54 INFO]: [-] GurkoMC
+    lp log recent
+    [19:17:54 INFO]: [LP] Showing recent actions  (page 1 of 201)
+    [19:17:54 INFO]: [LP] #1 (2h 5m 7s ago) (Fuzed_d) [U] (banpending)
+    [19:17:54 INFO]: [LP] > parent set default
+    [19:17:54 INFO]: [LP] #2 (2h 42m ago) (CarbonCPVP) [U] (clashbauer_)
+    [19:17:54 INFO]: [LP] > parent set media
+    [19:17:54 INFO]: [LP] #3 (4h 26m 45s ago) (Fuzed_d) [U] (graskopf64)
+    [19:17:54 INFO]: [LP] > parent addtemp media 1w
+    [19:17:54 INFO]: [LP] #4 (4h 27m ago) (Fuzed_d) [U] (graskopf64)
+    [19:17:54 INFO]: [LP] > parent set media server=7d
+    [19:17:54 INFO]: [LP] #5 (4h 57m 54s ago) (Fuzed_d) [U] (linus3103)
+    [19:17:54 INFO]: [LP] > parent set default
+    [19:17:54 INFO]: [LP] #6 (20h 29m 9s ago) (Console) [G] (famous)
+    [19:17:54 INFO]: [LP] > meta set scorerank &#FC00E3&lFAMOUS ★
+    [19:17:54 INFO]: [LP] #7 (20h 29m 13s ago) (Console) [G] (famous)
+    [19:17:54 INFO]: [LP] > meta set npcrank <#FC00E3><b>FAMOUS ★</b> 
+    [19:17:54 INFO]: [LP] #8 (20h 29m 17s ago) (Console) [G] (famous)
+    [19:17:54 INFO]: [LP] > meta setprefix 12 &#FC00E3&lFAMOUS ★ &r
+    [19:17:54 INFO]: [LP] #9 (20h 29m 20s ago) (Console) [G] (famous)
+    [19:17:54 INFO]: [LP] > parent set servermedia
+    [19:17:54 INFO]: [LP] #10 (20h 29m 24s ago) (Console) [G] (famous)
+    [19:17:54 INFO]: [LP] > setdisplayname Famous
+    [19:17:55 INFO]: Named entity Skeleton['Purpur Archer'/2000061, uuid='29671ea2-a18e-4696-af7a-c2a78f39a087', l='ServerLevel[chickensmp_dungeons]', x=1632.70, y=53.00, z=2427.69, cpos=[102, 151], tl=537, v=true] died: Purpur Archer was slain by Shxrkki
+[18:17:58] waited 3s
+[18:18:00] > plugins
+    plugins
+    [19:17:59 INFO]: ℹ Server Plugins (92):
+    [19:17:59 INFO]: Paper Plugins (3):
+    [19:17:59 INFO]:  - AdvancedServerList, FancyHolograms, FancyNpcs
+    [19:17:59 INFO]: Bukkit Plugins (89):
+    [19:17:59 INFO]:  - AntiFlood, AttributeSwapFixer, Auction, AuraOwner, AxiomPaper, CheatGuard, ChickenQuests, ChickenSMPAC, ChickenSMPAC-plus, ChickenSMPAdmin
+    [19:17:59 INFO]:  ChickenSMPAirdrop, ChickenSMPAntiLag, ChickenSMPAntiXray, ChickenSMPApp, ChickenSMPAuth, ChickenSMPAutoFish, ChickenSMPBloodMoon, ChickenSMPBoards, ChickenSMPBorderFix, ChickenSMPBoss
+    [19:17:59 INFO]:  ChickenSMPChat, ChickenSMPChickenRun, ChickenSMPCodes, ChickenSMPCPvP, ChickenSMPDaily, ChickenSMPDuels, ChickenSMPDungeons, ChickenSMPEnderchest, ChickenSMPEvents, ChickenSMPExtras
+    [19:17:59 INFO]:  ChickenSMPFarms, ChickenSMPGifts, ChickenSMPGuiClean, ChickenSMPInput, ChickenSMPJoinAlert, ChickenSMPKeyAll, ChickenSMPKillEffects, ChickenSMPLagGuard, ChickenSMPLogo, ChickenSMPMiniGames
+    [19:17:59 INFO]:  ChickenSMPMoneyBat, ChickenSMPNewYear, ChickenSMPNick, ChickenSMPNpcFX, ChickenSMPPackHost, ChickenSMPPayHistory, ChickenSMPReferral, ChickenSMPRestart, ChickenSMPShield, ChickenSMPSign
+    [19:17:59 INFO]:  ChickenSMPSpawn, ChickenSMPStatues, ChickenSMPStocks, ChickenSMPTotemPop, ChickenSMPTpAll, ChickenSMPWebAdmin, ChickenSMPWinter, ChickenSMPWorldLoader, Chunky, CoinFlip
+    [19:17:59 INFO]:  CookieClicker, Crates, EconomyCore, FakeMaxPlayers, floodgate, Geyser-Spigot, GrimAC, LowestPrefix, LuckPerms, Maintenance
+    [19:17:59 INFO]:  mongodb-driver, Multiverse-Core, Multiverse-Inventories, Multiverse-Portals, Order, packetevents, PlaceholderAPI, RayGuard, RtpLock, SimpleScore
+    [19:17:59 INFO]:  TAB, Tidal, Vault, ViaBackwards, ViaRewind, ViaVersion, voicechat, WorldEdit, WorldGuard
+[18:18:02] waited 2s
+[18:18:03] read /plugins/LowestPrefix/config.yml (1218 chars)
 -----8<-----
-#Owner:
-#  tabprefix: "&0&l[&a&lOwner&0&l] &a"
-#  tagprefix: "&2&lOwner &a"
-chickensmp:
-  tabprefix: "%animation:chickensmp-enchant% &r"
-  tagprefix: "%animation:chickensmp-enchant% &r"
-owner:
-  tabprefix: "%animation:owner-enchant% &#1EB8E9&l☬ &r"
-  tagprefix: "%animation:owner-enchant% &#1EB8E9&l☬ &r"
-dev:
-  tabprefix: "%animation:dev-enchant% &#00A4FC&l⚙ &r"
-  tagprefix: "%animation:dev-enchant% &#00A4FC&l⚙ &r"
-Player:
-  tabprefix: "&0&l[&7&lPlayer&0&l] &3"
-  tagprefix: "&2&lPlayer &3"
+# ============================================================
+#  LowestPrefix
+#  Shows the LuckPerms prefix with the LOWEST weight in chat.
+#  (LuckPerms normally shows the highest one.)
+# ============================================================
 
- # default settings for all groups, all groups will take properties from this section unless player's primary group overrides a specific setting
-_DEFAULT_:
-  tabprefix: "%luckperms-prefix%"
-  tagprefix: "%luckperms-prefix%"
-  customtabname: "%chickennick_name%"
-  tabsuffix: "%luckperms-suffix%"
-  tagsuffix: "%chickenboard_tagbadge%"
+# "lowest" or "highest"
+pick: highest
 
-per-world:
-  world1:
-    Owner:
-      tabprefix: "&0&l[&a&lOwner&0&l] &a"
-      tagprefix: "&2&lOwner &a"
------8<-----
-[18:17:11] read /plugins/EconomyCore/economy/chat/chat.yml (2706 chars, grep FORMAT|default|FIRST|unique|Welcome|player%)
------8<-----
-  # Custom join / leave messages. Placeholder: %player%
-    JOIN-MESSAGE: "&8[&a+&8] &7%player%"
-    LEAVE-MESSAGE: "&8[&4-&8] &7%player%"
-  # Broadcast to everyone the first time a player ever joins the server. Shown once
-  # per player: the join is recorded in the database, so a player is never welcomed twice.
-  #   %player%        the joining player's name
-  #   %unique_joins%  running total of unique players that have ever joined (counts once
-  FIRST-JOIN-MESSAGE:
-      - "  &fWelcome &#FCE300&l%player% &fto &#00A4FC&lChickenSMP&f!"
-      - "  &7Player &#FCE300#%unique_joins% &8• &7Say hi and make them feel at home."
-  # Format of a chat message, per LuckPerms primary group. The section named like the
-  # player's primary group wins, otherwise "default" is used.
-  #   %tag%      the tag the player has equipped in /tags, wrapped in placeholder.format
-      FORMAT: "&#00A4FC&lC&#16ABFC&lH&#2CB2FC&lI&#42B9FD&lC&#58C0FD&lK&#6EC7FD&lE&#84CEFD&lN&#8FD3FE&lS&#98D8FE&lM&#A0DCFE&lP &r%name% &8» &f%message%"
-      FORMAT: "&#1EB8E9&lᴏᴡɴᴇʀ &#1EB8E9&l☬ &r%name% &8» &d%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    default:
-      FORMAT: "%prefix%&7%name% &8» &7%message%"
-  # Placeholder in every MESSAGES entry: %player% = target player name.
-  # HIGHLIGHT accepts &-color codes and &#RRGGBB hex; %player% is the pinged
-  # player's actual name (with the leading @ if you want it, see default).
-    HIGHLIGHT: "&#FCE300@%player%"
-      NOW-IGNORING:   "&#00A4FC&lIGNORE &r&7» &fYou are now ignoring &#FCE300%player%&f."
-      NO-LONGER:      "&#00A4FC&lIGNORE &r&7» &fYou are no longer ignoring &#FCE300%player%&f."
-      NOT-IGNORING:   "&#FC0000You are not ignoring &#FCE300%player%&#FC0000."
------8<-----
-[18:17:11] read /plugins/TAB/config.yml (653 chars, grep primary-group|group-sorting|use-|scoreboard-teams|enabled|default-group|vault|refresh)
------8<-----
+# Prefixes that are never picked (compared without colours), e.g. a
+# default-group prefix you don't want to win.
+ignore-prefixes:
+  - "%animation:owner-enchant% ♔ "
+  - "%animation:owner-enchant% ♔"
+  - "%animation:dev-enchant% ⚙ "
+  - "%animation:dev-enchant% ⚙"
+#  - "[Member]"
+
+# Used when the player has no prefix at all.
+no-prefix: ""
+
+chat-format:
+  # true  = LowestPrefix formats the chat itself and overrides other chat plugins.
+  # false = leave chat to your chat plugin, put %lowestprefix_prefix% in its format.
   enabled: true
-  enabled: true
-scoreboard-teams:
-  enabled: true
-  enabled: false
-  enabled: true
-  enabled: false
-  enabled: true
-  enabled: false
-  enabled: false
-  enabled: false
-  enabled: false
-placeholder-refresh-intervals:
-  default-refresh-interval: 500
-  "%vault_prefix%": 1000
-primary-group-finding-list:
-# Refresh interval (in milliseconds) of:
-permission-refresh-interval: 1000
-  enabled: false
-  enabled: true
-    # If enabled and compatible plugin is found, hook is enabled to work with proxied players
-  enabled: false
-use-bukkit-permissions-manager: false
-# Only affects proxies with online mode enabled
-use-online-uuid-in-tablist: true
+  # true = use the nickname (display name) instead of the real player name.
+  use-display-name: false
+  # {prefix} {name} {message}   Colours: &c  &#FF5555
+  format: "{prefix}{name}&8: &f{message}"
+  # Players with lowestprefix.chatcolor may use & colours in messages.
+  colors-with-permission: true
+
+# Log which prefix was used for every chat message (for troubleshooting).
+debug: false
+
 -----8<-----
-[18:17:11] read /plugins/LuckPerms/config.yml (308 chars, grep ^(server|default-assign|vault|primary-group|save|storage|messaging|sync))
+[18:18:05] read /logs/latest.log (88 chars, grep group default (meta|perm|set)|tabgroups|default.*prefix)
 -----8<-----
-server: global
-storage-method: h2
-sync-minutes: -1
-messaging-service: auto
-primary-group-calculation: parents-by-weight
-vault-unsafe-lookups: false
-vault-group-use-displaynames: true
-vault-npc-group: default
-vault-npc-op-status: false
-vault-server: global
-vault-include-global: true
-vault-ignore-world: false
+[19:17:06] [luckperms-command-executor/INFO]: [LP] default's Prefixes
+tabgroups<--[HERE]
 -----8<-----
-[18:17:13] > tabgroups
-    tabgroups
-    [19:17:12 INFO]: Unknown or incomplete command. See below for error
-    tabgroups<--[HERE]
-[18:17:15] waited 2s
-    [19:17:14 INFO]: GurkoMC issued server command: /spawn
+[18:18:05] ls /plugins/LuckPerms
+            4850  2026-12-26T22:53  whitecheck.json.gz
+            5199  2026-12-21T14:37  undefined.json.gz
+            3114  2026-11-25T20:35  staff-2026-11-25b.json.gz
+            3218  2026-11-24T19:32  staff-2026-11-24.json.gz
+            5441  2026-12-21T14:26  rebuild-plan-2026-12-21-13-26.json.gz
+            2759  2026-11-22T16:05  ranks-check.json.gz
+            5387  2026-12-22T23:00  ranks-before-removal-2026-12-22.json.gz
+            3519  2026-12-18T22:26  ranks-before-plus-2026-12-18.json.gz
+            4910  2026-12-20T13:52  ranks-before-designer-2026-12-20.json.gz
+            3150  2026-12-11T16:02  ranks-before-2026-12-11.json.gz
+            2628  2026-11-22T16:03  ranks-after-step1.json.gz
+            4965  2026-12-20T13:53  ranks-after-designer-2026-12-20.json.gz
+            3040  2026-12-20T18:09  ranks-after-2026-12-20.json.gz
+            3036  2026-12-20T18:06  ranks-2026-12-20.json.gz
+            2385  2026-11-22T16:01  ranks-2026-11-22.json.gz
+            2097  2026-11-17T13:47  prefix-check2.json.gz
+            2084  2026-11-15T10:15  prefix-check.json.gz
+            2075  2026-11-14T18:27  perms-check.json.gz
+            2041  2026-11-14T17:36  perms-after-2026-11-14.json.gz
+            1066  2026-11-14T17:33  perms-2026-11-14.json.gz
+            2954  2026-12-17T18:07  owner-before-2026-12-17.json.gz
+            2528  2026-11-18T16:11  media-users.json.gz
+            2104  2026-11-18T16:11  media-check.json.gz
+           50822  2026-12-11T12:10  luckperms-h2-v2.trace.db
+          892928  2026-12-27T19:11  luckperms-h2-v2.mv.db
+              53  2026-09-29T20:27  contexts.json
+           37469  2026-09-29T20:27  config.yml
+            3106  2026-12-10T14:51  cmdcheck.json.gz
+            3545  2026-11-22T19:09  chk1795370945370.json.gz
+            3545  2026-11-22T19:08  chk1795370923606.json.gz
+            3492  2026-11-22T19:08  chk1795370898626.json.gz
+            3518  2026-11-22T19:07  chk1795370846650.json.gz
+            3518  2026-11-22T17:11  chk1795363856800.json.gz
+            3519  2026-11-22T17:10  chk1795363799226.json.gz
+            3519  2026-11-22T16:46  chk1795362353595.json.gz
+            2862  2026-11-22T16:30  chk1795361424004.json.gz
+            2846  2026-11-22T16:19  chk1795360754583.json.gz
+            2835  2026-11-22T16:16  chk1795360550558.json.gz
+            3030  2026-12-12T22:00  caps-before-2026-12-12.json.gz
+           24540  2026-12-12T22:00  caps-before-2026-12-12.json
+    d       4096  2026-12-10T20:36  libs
+    d       4096  2026-12-10T20:37  translations
