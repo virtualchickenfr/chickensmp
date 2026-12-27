@@ -1,5 +1,10 @@
-run 52145714254 – check extras before update
+run 52145831909 – extras shas
 
-[17:33:19] server state: running, ram 7.3 GB, disk 65.1 GB
-[17:33:20] sha1 /plugins/ChickenSMPExtras.jar,/plugins/ChickenSMPExtras/updates.yml acb474b68755c73a82e0fb2005a8925382f430e6 129
-[17:33:43] ERROR still players online: 13
+[17:34:19] server state: running, ram 7.3 GB, disk 65.1 GB
+[17:34:21] sha1 /plugins/ChickenSMPExtras.jar 6598ca40135175970e4449930a6a07bc3217dd78 63445
+[17:34:21] sha1 /plugins/ChickenSMPExtras/updates.yml 7688e9065b85308f6fa6ec60905c06f13c69d634 7822
+[17:34:21] read /plugins/ChickenSMPExtras/config.yml (0 chars, grep death|updates|show-on)
+-----8<-----
+
+-----8<-----
+[17:34:21] ERROR GET /files/list?directory=%2Fplugins%2Fupdate -> 500 {"errors":[{"code":"DaemonConnectionException","status":"500","detail":"There was an error while communicating with the machine running this server. This error has been logged, please try again. (code: 500) (request_id: a5bf3e86-9903-408e-b7cb-448fccea383e)"}]}
