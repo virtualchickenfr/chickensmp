@@ -1,10 +1,17 @@
-run 52145831909 – extras shas
+run 52145938176 – install extras 1.9.0 (loads at next restart)
 
-[17:34:19] server state: running, ram 7.3 GB, disk 65.1 GB
-[17:34:21] sha1 /plugins/ChickenSMPExtras.jar 6598ca40135175970e4449930a6a07bc3217dd78 63445
-[17:34:21] sha1 /plugins/ChickenSMPExtras/updates.yml 7688e9065b85308f6fa6ec60905c06f13c69d634 7822
-[17:34:21] read /plugins/ChickenSMPExtras/config.yml (0 chars, grep death|updates|show-on)
------8<-----
-
------8<-----
-[17:34:21] ERROR GET /files/list?directory=%2Fplugins%2Fupdate -> 500 {"errors":[{"code":"DaemonConnectionException","status":"500","detail":"There was an error while communicating with the machine running this server. This error has been logged, please try again. (code: 500) (request_id: a5bf3e86-9903-408e-b7cb-448fccea383e)"}]}
+[17:35:16] server state: running, ram 7.3 GB, disk 65.1 GB
+[17:35:16] renamed /plugins/ChickenSMPExtras.jar -> ChickenSMPExtras.jar.bak-2026-12-27
+[17:35:21] /plugins/ChickenSMPExtras.jar: 72164 bytes, arrived unchanged
+[17:35:21] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/3c576d57edec246567ba87dc4f7a8cb5d13ea99f/ChickenSMPExtras.jar -> /plugins/ChickenSMPExtras.jar
+[17:35:24] waited 3s
+    [18:35:21 INFO]: Medium10 issued server command: /sell
+    [18:35:23 INFO]: FadeXDD issued server command: /dungeon accept Shxrkki
+[17:35:25] sha1 /plugins/ChickenSMPExtras.jar c7f617cd3e2260a1ece05f80bfbf010fe90b70f3 72164
+[17:35:26] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2026-12-27b
+[17:35:26] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (8255 chars)
+[17:35:26] sha1 /plugins/ChickenSMPExtras/updates.yml 7bad1311eb72c6b120bbf8b18c31469f8726982f 8255
+[17:35:28] > serverrestart status
+    serverrestart status
+    [18:35:27 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 00:00 (in 5 hours 24 minutes)
+[17:35:30] waited 2s
