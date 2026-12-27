@@ -1,0 +1,157 @@
+run 52151060247 – white names of new players
+
+[18:17:02] server state: running, ram 7.3 GB, disk 65.1 GB
+[18:17:04] > lp group default info
+    [19:17:02 INFO]: MINIGAMES » HOT ZONE starts at /spawn in 30s! Stand inside the moving circle!
+    lp group default info
+    [19:17:02 INFO]: [LP] > Group Info: default
+    [19:17:02 INFO]: [LP] - Display Name: default
+    [19:17:02 INFO]: [LP] - Weight: None
+    [19:17:03 INFO]: [LP] - Contextual Data: (mode: server)
+    [19:17:03 INFO]: [LP]     Prefix: ""
+    [19:17:03 INFO]: [LP]     Suffix: "%economy_tag%"
+    [19:17:03 INFO]: [LP]     Meta: (default=true) (npcrank=MEMBER ) (scorerank=MEMBER)
+    [19:17:03 INFO]: Named entity CaveSpider['Amethyst Mite'/1989245, uuid='ff602655-5677-4f78-8514-a60fa603cbdc', l='ServerLevel[chickensmp_dungeons]', x=684.35, y=41.50, z=483.35, cpos=[42, 30], tl=1087, v=true] died: Amethyst Mite was slain by ItzRealFinley
+[18:17:06] waited 2s
+[18:17:08] > lp group default meta info
+    lp group default meta info
+    [19:17:06 INFO]: [LP] default's Prefixes
+    [19:17:06 INFO]: [LP] -> 1 - '' (inherited from self) 
+    [19:17:06 INFO]: [LP] default's Suffixes
+    [19:17:06 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from self) 
+    [19:17:06 INFO]: [LP] default's Meta
+    [19:17:06 INFO]: [LP] -> default = 'true' (inherited from self) 
+    [19:17:06 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from self) 
+    [19:17:06 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from self) 
+[18:17:10] waited 2s
+    [19:17:08 INFO]: 2acceike issued server command: /msg Fuzed_d baue grad farm mit medium
+[18:17:10] read /plugins/TAB/groups.yml (964 chars)
+-----8<-----
+#Owner:
+#  tabprefix: "&0&l[&a&lOwner&0&l] &a"
+#  tagprefix: "&2&lOwner &a"
+chickensmp:
+  tabprefix: "%animation:chickensmp-enchant% &r"
+  tagprefix: "%animation:chickensmp-enchant% &r"
+owner:
+  tabprefix: "%animation:owner-enchant% &#1EB8E9&l☬ &r"
+  tagprefix: "%animation:owner-enchant% &#1EB8E9&l☬ &r"
+dev:
+  tabprefix: "%animation:dev-enchant% &#00A4FC&l⚙ &r"
+  tagprefix: "%animation:dev-enchant% &#00A4FC&l⚙ &r"
+Player:
+  tabprefix: "&0&l[&7&lPlayer&0&l] &3"
+  tagprefix: "&2&lPlayer &3"
+
+ # default settings for all groups, all groups will take properties from this section unless player's primary group overrides a specific setting
+_DEFAULT_:
+  tabprefix: "%luckperms-prefix%"
+  tagprefix: "%luckperms-prefix%"
+  customtabname: "%chickennick_name%"
+  tabsuffix: "%luckperms-suffix%"
+  tagsuffix: "%chickenboard_tagbadge%"
+
+per-world:
+  world1:
+    Owner:
+      tabprefix: "&0&l[&a&lOwner&0&l] &a"
+      tagprefix: "&2&lOwner &a"
+-----8<-----
+[18:17:11] read /plugins/EconomyCore/economy/chat/chat.yml (2706 chars, grep FORMAT|default|FIRST|unique|Welcome|player%)
+-----8<-----
+  # Custom join / leave messages. Placeholder: %player%
+    JOIN-MESSAGE: "&8[&a+&8] &7%player%"
+    LEAVE-MESSAGE: "&8[&4-&8] &7%player%"
+  # Broadcast to everyone the first time a player ever joins the server. Shown once
+  # per player: the join is recorded in the database, so a player is never welcomed twice.
+  #   %player%        the joining player's name
+  #   %unique_joins%  running total of unique players that have ever joined (counts once
+  FIRST-JOIN-MESSAGE:
+      - "  &fWelcome &#FCE300&l%player% &fto &#00A4FC&lChickenSMP&f!"
+      - "  &7Player &#FCE300#%unique_joins% &8• &7Say hi and make them feel at home."
+  # Format of a chat message, per LuckPerms primary group. The section named like the
+  # player's primary group wins, otherwise "default" is used.
+  #   %tag%      the tag the player has equipped in /tags, wrapped in placeholder.format
+      FORMAT: "&#00A4FC&lC&#16ABFC&lH&#2CB2FC&lI&#42B9FD&lC&#58C0FD&lK&#6EC7FD&lE&#84CEFD&lN&#8FD3FE&lS&#98D8FE&lM&#A0DCFE&lP &r%name% &8» &f%message%"
+      FORMAT: "&#1EB8E9&lᴏᴡɴᴇʀ &#1EB8E9&l☬ &r%name% &8» &d%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    default:
+      FORMAT: "%prefix%&7%name% &8» &7%message%"
+  # Placeholder in every MESSAGES entry: %player% = target player name.
+  # HIGHLIGHT accepts &-color codes and &#RRGGBB hex; %player% is the pinged
+  # player's actual name (with the leading @ if you want it, see default).
+    HIGHLIGHT: "&#FCE300@%player%"
+      NOW-IGNORING:   "&#00A4FC&lIGNORE &r&7» &fYou are now ignoring &#FCE300%player%&f."
+      NO-LONGER:      "&#00A4FC&lIGNORE &r&7» &fYou are no longer ignoring &#FCE300%player%&f."
+      NOT-IGNORING:   "&#FC0000You are not ignoring &#FCE300%player%&#FC0000."
+-----8<-----
+[18:17:11] read /plugins/TAB/config.yml (653 chars, grep primary-group|group-sorting|use-|scoreboard-teams|enabled|default-group|vault|refresh)
+-----8<-----
+  enabled: true
+  enabled: true
+scoreboard-teams:
+  enabled: true
+  enabled: false
+  enabled: true
+  enabled: false
+  enabled: true
+  enabled: false
+  enabled: false
+  enabled: false
+  enabled: false
+placeholder-refresh-intervals:
+  default-refresh-interval: 500
+  "%vault_prefix%": 1000
+primary-group-finding-list:
+# Refresh interval (in milliseconds) of:
+permission-refresh-interval: 1000
+  enabled: false
+  enabled: true
+    # If enabled and compatible plugin is found, hook is enabled to work with proxied players
+  enabled: false
+use-bukkit-permissions-manager: false
+# Only affects proxies with online mode enabled
+use-online-uuid-in-tablist: true
+-----8<-----
+[18:17:11] read /plugins/LuckPerms/config.yml (308 chars, grep ^(server|default-assign|vault|primary-group|save|storage|messaging|sync))
+-----8<-----
+server: global
+storage-method: h2
+sync-minutes: -1
+messaging-service: auto
+primary-group-calculation: parents-by-weight
+vault-unsafe-lookups: false
+vault-group-use-displaynames: true
+vault-npc-group: default
+vault-npc-op-status: false
+vault-server: global
+vault-include-global: true
+vault-ignore-world: false
+-----8<-----
+[18:17:13] > tabgroups
+    tabgroups
+    [19:17:12 INFO]: Unknown or incomplete command. See below for error
+    tabgroups<--[HERE]
+[18:17:15] waited 2s
+    [19:17:14 INFO]: GurkoMC issued server command: /spawn
