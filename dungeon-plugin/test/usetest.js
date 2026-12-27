@@ -9,8 +9,15 @@ await give('ender_pearl');const p0=b.entity.position.clone();b.look(0,0);b.activ
 ok(pearls()===0,'hall: pearl not thrown');ok(b.inventory.items()[0]?.count===16,'hall: pearl kept');
 await give('snowball');b.activateItem();await sleep(800);ok(b.inventory.items()[0]?.count===16,'hall: snowball not usable');
 cmd('dungeon admin start hollow_depths normal Usey');await sleep(9000);
-await give('ender_pearl');const p1=b.entity.position.clone();b.look(0,0.3);b.activateItem();await sleep(2500);
-ok(b.inventory.items()[0]?.count===16 && b.entity.position.distanceTo(p1)<2,'run: pearl blocked');
+await give('ender_pearl');const p1=b.entity.position.clone();await b.look(b.entity.yaw,0.3,true);b.activateItem();await sleep(3000);
+ok(b.inventory.items()[0]?.count===15 && b.entity.position.distanceTo(p1)>3,'run: pearl teleports ('+b.entity.position.distanceTo(p1).toFixed(1)+')');
+await give('wind_charge');let top=b.entity.position.y;const y0=top;b.on('move',()=>{top=Math.max(top,b.entity.position.y);});await b.look(b.entity.yaw,-Math.PI/2,true);b.activateItem();await sleep(2500);
+ok(b.inventory.items()[0]?.count===15,'run: wind charge is used');ok(top-y0>1,'run: wind charge throws you up ('+(top-y0).toFixed(1)+')');
+// a pearl from inside to the outside of the run is refused and comes back
+await give('ender_pearl');const inv=()=>b.inventory.items().filter(i=>i.name==='ender_pearl').reduce((n,i)=>n+i.count,0);await b.look(b.entity.yaw,Math.PI/2,true);b.activateItem();await sleep(120);
+const q=b.entity.position.clone();cmd('execute in minecraft:chickensmp_dungeons as @e[type=ender_pearl] run minecraft:tp @s 400 200 40');await sleep(4500);
+ok(b.entity.position.distanceTo(q)<4,'run: pearl can not leave the dungeon');
+await give('chorus_fruit');cmd('effect give Usey hunger 3 255');await sleep(1500);b.activateItem();await sleep(2500);b.deactivateItem();ok(b.inventory.items()[0]?.count===16,'run: chorus fruit still blocked');
 await give('bread');cmd('effect give Usey hunger 5 255');await sleep(3000);b.activateItem();await sleep(2500);b.deactivateItem();
 ok((b.inventory.items()[0]?.count??0)<16,'run: eating still works');
 cmd('dungeon admin stop');await sleep(1000);

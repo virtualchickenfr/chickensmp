@@ -2,6 +2,25 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2026-12-27a"
+    title: "DUNGEON UPDATE"
+    date: "27 December 2026"
+    entries:
+      - icon: ender_pearl
+        name: "PEARLS AND WIND CHARGES"
+        text:
+          - "You can use both inside a dungeon now."
+      - icon: wither_skeleton_skull
+        name: "BOSSES NO LONGER HEAL"
+        text:
+          - "Damage you deal to a boss stays."
+          - "End crystals now shield the Void Herald:"
+          - "half damage until you break them."
+      - icon: netherite_sword
+        name: "RELICS"
+        text:
+          - "Relic weapons now have"
+          - "&#FCE300Smite VIII &7and &#FCE300Bane of Arthropods V&7."
   - id: "2026-12-26b"
     title: "DRAW IN DUELS"
     date: "26 December 2026"

@@ -48,7 +48,7 @@ async function walk(b, target, ms = 6000) {
   const c = A(L.center);
   cmd(`execute in minecraft:chickensmp_dungeons run tp Lobbyist ${c[0]} ${c[1]} ${c[2] + 8} 180 0`);
   await waitFor(() => Object.values(b.entities).some((e) => e.name === 'mannequin') && Object.values(b.entities).filter((e) => e.name === 'text_display').length >= 4, 30000);
-  await sleep(500);
+  await waitFor(() => Object.values(b.entities).filter((e) => e.name === "block_display").length >= 6, 15000);
   console.log('at', b.entity.position.toString());
   const ents = Object.values(b.entities);
   const npc = ents.find((e) => e.name === 'mannequin');

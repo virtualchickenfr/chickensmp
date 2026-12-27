@@ -161,10 +161,11 @@ final class Guard implements Listener {
         }
     }
 
-    // ------------------------------------------------------------ item use (no pearls etc. anywhere, nothing at all in the hall)
+    // ------------------------------------------------------------ item use (pearls and wind charges only during a run, nothing at all in the hall)
 
-    private static final java.util.Set<Material> NO_USE = java.util.EnumSet.of(Material.ENDER_PEARL, Material.CHORUS_FRUIT,
-        Material.WIND_CHARGE, Material.FIREWORK_ROCKET, Material.ENDER_EYE, Material.ELYTRA);
+    private static final java.util.Set<Material> NO_USE = java.util.EnumSet.of(Material.CHORUS_FRUIT,
+        Material.FIREWORK_ROCKET, Material.ENDER_EYE, Material.ELYTRA);
+    private static final java.util.Set<Material> RUN_ONLY = java.util.EnumSet.of(Material.ENDER_PEARL, Material.WIND_CHARGE);
     private final java.util.Map<java.util.UUID, Long> warned = new java.util.HashMap<>();
 
     private boolean hall(Player p) {
@@ -182,6 +183,7 @@ final class Guard implements Listener {
     private boolean blocked(Player p, org.bukkit.inventory.ItemStack it) {
         if (!ours(p.getWorld()) || builder(p)) return false;
         if (hall(p)) return it != null && !it.getType().isAir();
+        if (it != null && RUN_ONLY.contains(it.getType()) && !pl.runOf.containsKey(p.getUniqueId())) return true;
         return it != null && NO_USE.contains(it.getType());
     }
 
@@ -204,8 +206,8 @@ final class Guard implements Listener {
     @EventHandler(priority = EventPriority.LOWEST, ignoreCancelled = true)
     public void onLaunch(org.bukkit.event.entity.ProjectileLaunchEvent e) {
         if (!(e.getEntity().getShooter() instanceof Player p) || !ours(p.getWorld()) || builder(p)) return;
-        boolean bad = e.getEntity() instanceof org.bukkit.entity.EnderPearl || e.getEntity() instanceof org.bukkit.entity.WindCharge
-            || e.getEntity() instanceof org.bukkit.entity.Firework;
+        boolean thrown = e.getEntity() instanceof org.bukkit.entity.EnderPearl || e.getEntity() instanceof org.bukkit.entity.WindCharge;
+        boolean bad = e.getEntity() instanceof org.bukkit.entity.Firework || thrown && !pl.runOf.containsKey(p.getUniqueId());
         if (bad || hall(p)) {
             e.setCancelled(true);
             noUse(p);
@@ -217,8 +219,18 @@ final class Guard implements Listener {
         PlayerTeleportEvent.TeleportCause c = e.getCause();
         if (c != PlayerTeleportEvent.TeleportCause.ENDER_PEARL && c != PlayerTeleportEvent.TeleportCause.CONSUMABLE_EFFECT) return;
         if (!ours(e.getFrom().getWorld()) || builder(e.getPlayer())) return;
+        Player p = e.getPlayer();
+        if (c == PlayerTeleportEvent.TeleportCause.ENDER_PEARL) {
+            // inside the own run, but not past the closed gate, into another run or out of the dungeon
+            Run r = pl.runOf.get(p.getUniqueId());
+            if (r != null && !hall(p) && r.canStand(e.getTo())) return;
+            e.setCancelled(true);
+            for (org.bukkit.inventory.ItemStack rest : p.getInventory().addItem(new org.bukkit.inventory.ItemStack(Material.ENDER_PEARL)).values()) p.getWorld().dropItem(p.getLocation(), rest);
+            Txt.bar(p, Txt.RED + "✖ &fThe pearl can't take you there.");
+            return;
+        }
         e.setCancelled(true);
-        noUse(e.getPlayer());
+        noUse(p);
     }
 
     @EventHandler(priority = EventPriority.LOWEST, ignoreCancelled = true)
