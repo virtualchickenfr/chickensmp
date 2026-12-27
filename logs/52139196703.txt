@@ -1,0 +1,7 @@
+run 52139196703 – Nachprüfung CheatGuard (nur lesen)
+
+[16:40:57] server state: running, ram 7.1 GB, disk 65.1 GB
+[16:41:11] ERROR fetch failed
+[16:41:14] check https://panel.penguhost.com/ 200 
+[16:41:29] check https://penguhost.com/: The operation was aborted due to timeout
+[16:41:29] check https://api.mcsrvstat.us/3/chickensmp.net 200 game server online: true

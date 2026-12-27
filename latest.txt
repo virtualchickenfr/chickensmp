@@ -1,12 +1,7 @@
-run 52118304890 – version
+run 52139196703 – Nachprüfung CheatGuard (nur lesen)
 
-[13:51:15] server state: running, ram 7.3 GB, disk 65.1 GB
-[13:51:17] > version ChickenSMPDungeons
-    version ChickenSMPDungeons
-    [14:51:15 INFO]: ChickenSMPDungeons version 1.10.0
-    Instanced cave dungeons with parties, mob waves, loot and bosses.
-    Author: ChickenSMP
-[13:51:19] waited 2s
-    [14:51:18 INFO]: Named entity Stray['Crystal Sentry'/1035148, uuid='2c297035-458d-41b5-9211-4c8bfeed114d', l='ServerLevel[chickensmp_dungeons]', x=186.57, y=35.23, z=475.05, cpos=[11, 29], tl=2611, v=true] died: Crystal Sentry was smashed by Globetroper42 with [Gambit]
-    [14:51:18 INFO]: [CheatGuard] Globetroper42 failed Fly x3.1 (1.558 blocks too high, 49 ticks in the air)
-    [14:51:19 INFO]: ADMIN » Added 250 shards to luisaistcool14. New total: 500.
+[16:40:57] server state: running, ram 7.1 GB, disk 65.1 GB
+[16:41:11] ERROR fetch failed
+[16:41:14] check https://panel.penguhost.com/ 200 
+[16:41:29] check https://penguhost.com/: The operation was aborted due to timeout
+[16:41:29] check https://api.mcsrvstat.us/3/chickensmp.net 200 game server online: true
