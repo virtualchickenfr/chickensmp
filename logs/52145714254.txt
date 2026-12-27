@@ -1,0 +1,5 @@
+run 52145714254 – check extras before update
+
+[17:33:19] server state: running, ram 7.3 GB, disk 65.1 GB
+[17:33:20] sha1 /plugins/ChickenSMPExtras.jar,/plugins/ChickenSMPExtras/updates.yml acb474b68755c73a82e0fb2005a8925382f430e6 129
+[17:33:43] ERROR still players online: 13

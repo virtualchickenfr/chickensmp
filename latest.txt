@@ -1,23 +1,5 @@
-run 52139490890 – Nachprüfung: /sus Liste (nur lesen)
+run 52145714254 – check extras before update
 
-[16:43:08] server state: running, ram 7.4 GB, disk 65.1 GB
-[16:43:10] > sus
-    sus
-    [17:43:08 INFO]: SUS » Most flagged players:
-    [17:43:08 INFO]: 1. FAKE_Lukas14 - 600 pts | Simulation (A) x146, Timer (A) x59 [x]
-    [17:43:08 INFO]: 2. IchBinVerity - 425 pts | Simulation (A) x488, Hitboxes (A) x108 [x]
-    [17:43:08 INFO]: 3. Arian1402 - 75 pts | Simulation (A) x460, BadPackets (A) x210 [x]
-    [17:43:08 INFO]: 4. Linus3103 - 25.5 pts | Simulation (A) x434, FastBreak (A) x116 ● [x]
-    [17:43:08 INFO]: 5. Leogaus123 - 10 pts | Simulation (A) x1046, BadPackets (J) x103 [x]
-    [17:43:08 INFO]: 6. Gurkibroky17 - 10 pts | Post (A) x465, Simulation (A) x400 [x]
-    [17:43:08 INFO]: 7. ySnqwy - 5 pts | Simulation (A) x284, Timer (A) x48 [x]
-    [17:43:08 INFO]: 8. DasFinn65 - 5 pts | ModCheck (A) x1 [x]
-    [17:43:08 INFO]: 9. Philextreme - 1.5 pts | Simulation (A) x704, RotationPlace (A) x49 ● [x]
-    [17:43:08 INFO]: 10. Globetroper42 - 1.5 pts | Simulation (A) x568, Phase (A) x49 [x]
-[16:43:14] waited 4s
-    [17:43:10 INFO]: [Geyser-Spigot] Player connected with username MediumYT7079 (2259)
-    [17:43:10 INFO]: [Geyser-Spigot] MediumYT7079 (logged in as: MediumYT7079) has connected to the Java server
-    [17:43:10 INFO]: [floodgate] Floodgate player logged in as .MediumYT7079 joined (UUID: 00000000-0000-0000-0009-01f9ea8f385c)
-    [17:43:10 INFO]: [+] .MediumYT7079
-    [17:43:10 INFO]: .MediumYT7079[/x.x.x.x:0] logged in with entity id 1224267 at ([world]5874.473000000002, -37.0, 254.3050000000003)
-    [17:43:12 INFO]: Medium10 issued server command: /shop
+[17:33:19] server state: running, ram 7.3 GB, disk 65.1 GB
+[17:33:20] sha1 /plugins/ChickenSMPExtras.jar,/plugins/ChickenSMPExtras/updates.yml acb474b68755c73a82e0fb2005a8925382f430e6 129
+[17:33:43] ERROR still players online: 13
