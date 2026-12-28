@@ -1,11 +1,8 @@
-run 52406230189 – log check
+run 52406753916 – functions check
 
-[23:13:59] server state: running, ram 3.2 GB, disk 65.3 GB
-[23:14:00] read /logs/latest.log (9439 chars, grep ^(?!.*\d+\.\d+\.\d+\.\d+).*(ERROR|WARN|Exception|Could not|Caused by|^\s+at net\.chicken|ChickenSMPCore))
+[23:17:31] server state: running, ram 3.2 GB, disk 65.3 GB
+[23:17:32] read /logs/latest.log (4304 chars, grep ^(?!.*\d+\.\d+\.\d+\.\d+)(?!.*orbital).*(/ERROR|/WARN|Exception|^\s+at net\.chicken))
 -----8<-----
- - AttributeSwapFixer (1.0), Auction (1.0.22), AxiomPaper (6.0.1+1.21.11), CheatGuard (1.2.4), ChickenSMPAC (2.2.0), ChickenSMPAC-plus (1.12.0), ChickenSMPAdmin (1.1.0), ChickenSMPAirdrop (1.1.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPBoards (1.25.2), ChickenSMPBoss (1.0.5), ChickenSMPCPvP (1.2.1), ChickenSMPCore (1.0.0), ChickenSMPDuels (1.2.0), ChickenSMPDungeons (1.13.0), ChickenSMPEvents (1.17.0), ChickenSMPGifts (1.1.1), ChickenSMPKillEffects (5.0.1), ChickenSMPLagerBot (1.1.0), ChickenSMPNewYear (1.0.0), ChickenSMPPackHost (1.3.0), ChickenSMPShield (1.1.0), ChickenSMPWebAdmin (1.1.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.0.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.2), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), OrbitalStrikeCannon (7.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
-[00:10:20] [ServerMain/WARN]: Missing data pack file/orbital-strike-cannon.zip
-[00:10:32] [Server thread/INFO]: [ChickenSMPCore] Loading server plugin ChickenSMPCore v1.0.0
 [00:10:35] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
 [00:10:35] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
 [00:10:35] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
@@ -15,11 +12,6 @@ run 52406230189 – log check
 [00:10:40] [Server thread/ERROR]: [Multiverse-Core] Failed to autoload world 'chickensmp_event_smy399e47': Failure{reason=WORLD_FOLDER_INVALID}: World 'chickensmp_event_smy399e47' folder contents does not seem to be a valid world! Make sure it contains the correct world structure of data and region folders.
 [00:10:40] [Server thread/WARN]: [org.mineskin.MineSkinClient] Creating MineSkinClient without API key - Please get an API key from https://account.mineskin.org/keys
 [00:10:40] [ForkJoinPool.commonPool-worker-1/WARN]: [FancyNpcs] 
-[00:10:40] [FancyLogger/INFO]: [FancyNpcs] (ForkJoinPool.commonPool-worker-1) WARN: You are not using the latest version of the FancyNpcs plugin.
-[00:10:43] [Server thread/INFO]: [ChickenSMPCore] Enabling ChickenSMPCore v1.0.0
-[00:10:43] [FancyLogger/INFO]: [FancyHolograms] (ForkJoinPool.commonPool-worker-1) WARN: 
-[00:10:44] [Server thread/INFO]: [ChickenSMPCore] 36 of 36 modules are on.
-[00:10:44] [Server thread/ERROR]: Couldn't load file/orbital-strike-cannon.zip pack metadata: Pack declares support for version newer than 81, but is missing mandatory fields min_format and max_format
 [00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] =======================================================================
 [00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] You are running an outdated version of AdvancedServerList!
 [00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] 
@@ -32,24 +24,10 @@ run 52406230189 – log check
 [00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] Download the latest version from here:
 [00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] https://modrinth.com/plugin/advancedserverlist/version/V5nwDcJ4
 [00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] =======================================================================
-[00:10:46] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:nuke_1_aim_old' from 'orbital:recipe/nuke_1_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
-[00:10:46] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:nuke_1_old' from 'orbital:recipe/nuke_1_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
-[00:10:46] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:nuke_2_aim_old' from 'orbital:recipe/nuke_2_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
-[00:10:46] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:nuke_2_old' from 'orbital:recipe/nuke_2_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
-[00:10:46] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:nuke_3_aim_old' from 'orbital:recipe/nuke_3_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
-[00:10:46] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:nuke_3_old' from 'orbital:recipe/nuke_3_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
-[00:10:46] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:stab_1_aim_old' from 'orbital:recipe/stab_1_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
-[00:10:46] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:stab_1_old' from 'orbital:recipe/stab_1_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
-[00:10:46] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:stab_2_aim_old' from 'orbital:recipe/stab_2_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
-[00:10:46] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:stab_2_old' from 'orbital:recipe/stab_2_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
-[00:10:46] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:stab_3_aim_old' from 'orbital:recipe/stab_3_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
-[00:10:46] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:stab_3_old' from 'orbital:recipe/stab_3_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
-[00:10:46] [Server thread/ERROR]: Failed to load function orbital:gr_1_21_6
 java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 9: gamerule <--[HERE]
 	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?]
 Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 9: gamerule <--[HERE]
 [00:10:54] [MCXboxBroadcast Thread-1/WARN]: [Geyser-Spigot] Extension MCXboxBroadcast loads class reactor.netty.http.client.HttpClient from an external source. This can change at any time and break the extension, additionally to potentially causing unexpected behaviour!
-[00:10:54] [Server thread/INFO]: [ChickenSMPCore] Listener order restored for 31 events.
 [00:10:54] [Craft Scheduler Thread - 9 - SimpleScore/WARN]: [SimpleScore] New version (v4.4.1) available. Download at:
 [00:10:54] [Craft Scheduler Thread - 9 - SimpleScore/WARN]: [SimpleScore] https://modrinth.com/plugin/simplescore
 [00:10:54] [Craft Scheduler Thread - 7 - Maintenance/WARN]: [Maintenance] Newest version available: Version 5.1.1, you're on 5.1.0
@@ -58,12 +36,46 @@ Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1:
 [00:10:56] [Paper Async Task Handler Thread - 1/WARN]: *** You are running an outdated version of Minecraft, which is 6 release(s) and 1 build(s) behind!
 [00:10:56] [Paper Async Task Handler Thread - 1/WARN]: *** Please update to the latest stable version on https://papermc.io/downloads/paper ***
 [00:11:27] [Netty Epoll IO #1/WARN]: [ViaVersion] Duplicate UUID on frontend connection! (30a15720-6a97-466d-b7ed-d9a64dbbc5b1)
-[00:13:05] [Server thread/INFO]: ChickenSMPCore 1.0.0: 36 of 36 modules are on.
 -----8<-----
-[23:14:02] > list
-    list
-    [00:14:00 INFO]: There are 6 of a max of 500 players online: _EMK4_, Medium10, LJ_7, Leogaus123, .MediumYT7079, CarbonCPVP
-[23:14:03] > dungeon admin status
-    dungeon admin status
-    [00:14:02 INFO]: DUNGEONS » Screens: on (0 players with the GUI pack, sha c8cc6c49)
-    [00:14:02 INFO]: DUNGEONS » Dungeons: 3 ┃ runs: 0 ┃ world: chickensmp_dungeons
+[23:17:34] > papi parse CarbonCPVP N:%chickennick_name% T:%teamcolor_name% K:%keyall_timer% P:%chickenpeak_count% S:%shardmanager_shards%
+    papi parse CarbonCPVP N:%chickennick_name% T:%teamcolor_name% K:%keyall_timer% P:%chickenpeak_count% S:%shardmanager_shards%
+    [00:17:32 INFO]: N:&#FFFFFF&lCarbon T:Chicken K:42:28 P:27 S:%shardmanager_shards%
+[23:17:35] > stocks info
+    stocks info
+    [00:17:34 INFO]: STOCKS » Price $5,000, players counted 5/6, shares sold 872, record $22,000
+    [00:17:35 INFO]: _EMK4_ issued server command: /team home
+[23:17:37] > serverrestart status
+    serverrestart status
+    [00:17:36 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 12:00 (in 11 hours 42 minutes)
+[23:17:39] > ckeyall status
+    ckeyall status
+    [00:17:37 INFO]: KEYALL
+    [00:17:37 INFO]: /ckeyall <key|random> [amount] » animation + key for everyone
+    [00:17:37 INFO]: /ckeyall test <key|random> » only you see it, no keys
+    [00:17:37 INFO]: /ckeyall chances » chances for random
+    [00:17:37 INFO]: /ckeyall timer » time until the next automatic key all
+    [00:17:37 INFO]: /ckeyall skip » skip the next automatic one
+    [00:17:37 INFO]: /ckeyall reload
+    [00:17:39 INFO]: [CheatGuard] LJ_7 failed AirPlace x10.7 (clicked on air)
+[23:17:41] > chickenfarms stats
+    chickenfarms stats
+    [00:17:39 INFO]: FARMS » Plants grow 20x faster.
+    [00:17:39 INFO]:   world: 95202 plants
+    [00:17:39 INFO]:   world_nether: 2680 plants
+    [00:17:39 INFO]:   Spawn1: 5 plants
+    [00:17:39 INFO]:   Extra growth ticks: 172/s, 47063 since start
+    [00:17:39 INFO]:   Hoppers: 312 fast hoppers, 0 in item sorters, 363 stack moves in the last second
+[23:17:42] > updates
+    updates
+    [00:17:41 INFO]: UPDATES » Only players can do that.
+[23:17:44] > tps
+    tps
+    [00:17:43 INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 20.0
+[23:17:46] > mspt
+    mspt
+    [00:17:44 INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
+    [00:17:44 INFO]: ◴ 12.6/6.7/82.4, 12.0/6.3/82.4, 11.9/6.3/82.4
+[23:17:47] log /logs/2026-12-28-1.log.gz (0 chars, grep ^(?!.*\d+\.\d+\.\d+\.\d+).*(autoload world))
+-----8<-----
+
+-----8<-----
