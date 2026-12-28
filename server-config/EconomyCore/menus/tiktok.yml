@@ -1,0 +1,35 @@
+# ============================================================================
+#  Menu: TikTok
+# ============================================================================
+#  See discord.yml for the full format and the list of available actions.
+#  Official account = slot 13. With the owner's account: official 11, owner 15.
+# ============================================================================
+
+command:
+  - tiktok
+title: "&8ᴛɪᴋᴛᴏᴋ"
+rows: 3
+open-sound: "minecraft:block.note_block.pling|0.7|1.2"
+
+items:
+
+  official:
+    SLOT: 13
+    MATERIAL: LIGHT_BLUE_CANDLE
+    TITLE: "&#00A4FC&lCHICKENSMP"
+    LORE:
+      - "&7Official Account"
+      - ""
+      - "&#00A4FCInformation"
+      - "&fFollow &#FCE300@chickensmpnet &fon TikTok"
+      - "&ffor videos about the server."
+      - ""
+      - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Get the Link"
+    ACTIONS:
+      - "[sound] minecraft:ui.button.click volume=1 pitch=1"
+      - "[close]"
+      - "[msg]            &#00A4FC&lTIKTOK"
+      - "[msg] "
+      - "[msg] &fFollow our official account &#FCE300@chickensmpnet&f."
+      - "[msg] "
+      - "[msg]         &#00A4FC<click:open_url:'https://www.tiktok.com/@chickensmpnet'><hover:show_text:'&fClick to open &#FCE300TikTok'>▶ Click to open ◀</hover></click>  "
