@@ -1,16 +1,29 @@
-run 52333500021 – upload dungeons 1.12.2 (owner restarts)
+run 52335298014 – check dungeons after restart
 
-[16:09:41] server state: running, ram 7.8 GB, disk 65.3 GB
-[16:09:43] sha1 /plugins/ChickenSMPDungeons.jar 65fcb7cc98566ec282718de1ee6247e23cab0e00 1823271
-[16:09:44] renamed /plugins/ChickenSMPDungeons.jar -> ChickenSMPDungeons.jar.bak-2026-12-28b
-[16:09:49] /plugins/ChickenSMPDungeons.jar: 1823872 bytes, arrived unchanged
-[16:09:49] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/8b4bed320d5643aa61bba7ebecf4eb7537f0a898/ChickenSMPDungeons.jar -> /plugins/ChickenSMPDungeons.jar
-[16:09:52] waited 3s
-[16:09:54] sha1 /plugins/ChickenSMPDungeons.jar d01742d89d2a955d41bdd1fbc2737d8ff92108ba 1823872
-[16:09:56] > serverrestart status
-    serverrestart status
-    [17:09:55 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 00:00 (in 6 hours 50 minutes)
-    [17:09:55 INFO]: RESTART » A restart is running: 6 minutes 58 seconds left.
-    [17:09:56 INFO]: [CheatGuard] Philextreme failed Fly x1 (fell 0.123 blocks too fast)
-[16:09:58] waited 2s
-    [17:09:58 INFO]: _EMK4_ issued server command: /ec
+[16:19:32] server state: running, ram 3.5 GB, disk 65.3 GB
+[16:19:34] > dungeon admin status
+    dungeon admin status
+    [17:19:33 INFO]: DUNGEONS » Screens: on (0 players with the GUI pack, sha c8cc6c49)
+    [17:19:33 INFO]: DUNGEONS » Dungeons: 3 ┃ runs: 0 ┃ world: chickensmp_dungeons
+[16:19:36] waited 2s
+[16:19:37] read /logs/latest.log (548 chars, grep Done \(|Enabling ChickenSMPDungeons|\[ChickenSMPDungeons\]|World unloaded|save returns|Error occurred|Could not load|issued server command: /dungeon)
+-----8<-----
+[17:17:28] [Server thread/INFO]: [ChickenSMPDungeons] Loading server plugin ChickenSMPDungeons v1.12.2
+[17:17:44] [Server thread/INFO]: [ChickenSMPDungeons] Enabling ChickenSMPDungeons v1.12.2
+[17:17:46] [Server thread/INFO]: [ChickenSMPDungeons] Placed 2271 hall edits.
+[17:17:46] [Server thread/INFO]: [ChickenSMPDungeons] ChickenSMPDungeons ready: 3 dungeons, 6 slots each (2062 ms).
+[17:17:52] [Server thread/INFO]: [Geyser-Spigot] Done (5.323s)! Run /geyser help for help!
+[17:17:53] [Server thread/INFO]: Done (44.381s)! For help, type "help"
+-----8<-----
+[16:19:38] read /plugins/ChickenSMPDungeons/returns.yml (51 chars, grep ;|==:)
+-----8<-----
+  ==: org.bukkit.Location
+  ==: org.bukkit.Location
+-----8<-----
+[16:19:40] > list
+    list
+    [17:19:38 INFO]: There are 5 of a max of 500 players online: _EMK4_, 2acceike, Leogaus123, Medium10, Philextreme
+    execute in minecraft:overworld run list
+    [17:19:38 INFO]: There are 5 of a max of 500 players online: _EMK4_, 2acceike, Leogaus123, Medium10, Philextreme
+[16:19:41] waited 1s
+    [17:19:40 INFO]: 2acceike issued server command: /home 5

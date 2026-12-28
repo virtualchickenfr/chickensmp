@@ -1,0 +1,29 @@
+run 52335298014 – check dungeons after restart
+
+[16:19:32] server state: running, ram 3.5 GB, disk 65.3 GB
+[16:19:34] > dungeon admin status
+    dungeon admin status
+    [17:19:33 INFO]: DUNGEONS » Screens: on (0 players with the GUI pack, sha c8cc6c49)
+    [17:19:33 INFO]: DUNGEONS » Dungeons: 3 ┃ runs: 0 ┃ world: chickensmp_dungeons
+[16:19:36] waited 2s
+[16:19:37] read /logs/latest.log (548 chars, grep Done \(|Enabling ChickenSMPDungeons|\[ChickenSMPDungeons\]|World unloaded|save returns|Error occurred|Could not load|issued server command: /dungeon)
+-----8<-----
+[17:17:28] [Server thread/INFO]: [ChickenSMPDungeons] Loading server plugin ChickenSMPDungeons v1.12.2
+[17:17:44] [Server thread/INFO]: [ChickenSMPDungeons] Enabling ChickenSMPDungeons v1.12.2
+[17:17:46] [Server thread/INFO]: [ChickenSMPDungeons] Placed 2271 hall edits.
+[17:17:46] [Server thread/INFO]: [ChickenSMPDungeons] ChickenSMPDungeons ready: 3 dungeons, 6 slots each (2062 ms).
+[17:17:52] [Server thread/INFO]: [Geyser-Spigot] Done (5.323s)! Run /geyser help for help!
+[17:17:53] [Server thread/INFO]: Done (44.381s)! For help, type "help"
+-----8<-----
+[16:19:38] read /plugins/ChickenSMPDungeons/returns.yml (51 chars, grep ;|==:)
+-----8<-----
+  ==: org.bukkit.Location
+  ==: org.bukkit.Location
+-----8<-----
+[16:19:40] > list
+    list
+    [17:19:38 INFO]: There are 5 of a max of 500 players online: _EMK4_, 2acceike, Leogaus123, Medium10, Philextreme
+    execute in minecraft:overworld run list
+    [17:19:38 INFO]: There are 5 of a max of 500 players online: _EMK4_, 2acceike, Leogaus123, Medium10, Philextreme
+[16:19:41] waited 1s
+    [17:19:40 INFO]: 2acceike issued server command: /home 5
