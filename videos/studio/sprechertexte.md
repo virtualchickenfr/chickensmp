@@ -66,3 +66,13 @@ Locker und schnell, wie bei Video 1.
 4. Then fight bosses together.
 5. Or fight each other.
 6. It's chicken S M P dot net. Bring your friends.
+
+## Videos 6 bis 10: Social Media Manager gesucht, je etwa 17 Sekunden
+
+Funktionieren auch ohne Stimme. Wenn du sprechen willst: eine Datei pro Video, locker und schnell. Am Ende jedes Mal: "Open a ticket on store dot chicken S M P dot net and send your best edit."
+
+- **6 Raw Clip:** I filmed this on my Minecraft server. It needs an editor. Now make people stop scrolling. Like this. Or better.
+- **7 Nobody Sees It:** We built this. And this. And this. And nobody sees it if nobody posts it. That's where you come in.
+- **8 Three Signs:** 3 signs you should run our TikTok. One: You stop the game to save a clip. Two: You noticed the sound is gone (hier nichts sprechen, der Ton ist aus). Three: This shot is way too long. And it bothers you.
+- **9 First Day:** POV: your first day running our TikTok. You need a boss. You need a meteor. You need a giant chicken. You need it on video. And everyone is in.
+- **10 The Job:** We're hiring a Social Media Manager. You make clips out of this. You post them on TikTok and YouTube. You join our staff team. All we need from you: one good edit.
