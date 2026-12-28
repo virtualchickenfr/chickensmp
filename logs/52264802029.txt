@@ -1,0 +1,21 @@
+run 52264802029 – install dungeons 1.12.1 (loads at next restart)
+
+[09:20:09] server state: running, ram 5.4 GB, disk 65.3 GB
+[09:20:11] sha1 /plugins/ChickenSMPDungeons.jar 347a5de07cc0af4db2e834f131606b79f16f538d 1822106
+[09:20:11] sha1 /plugins/ChickenSMPExtras/updates.yml 90686d87611744e1cbdbb23b3bfca81e492c5022 8664
+[09:20:11] renamed /plugins/ChickenSMPDungeons.jar -> ChickenSMPDungeons.jar.bak-2026-12-28
+[09:20:15] /plugins/ChickenSMPDungeons.jar: 1823271 bytes, arrived unchanged
+[09:20:15] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/3dd710d0664865f93561b6373db227b26cd8842b/ChickenSMPDungeons.jar -> /plugins/ChickenSMPDungeons.jar
+[09:20:19] waited 4s
+[09:20:21] sha1 /plugins/ChickenSMPDungeons.jar 65fcb7cc98566ec282718de1ee6247e23cab0e00 1823271
+[09:20:21] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (8843 chars)
+[09:20:21] sha1 /plugins/ChickenSMPExtras/updates.yml 4c4109e5d865e087741eda5c64c0e2b444489875 8843
+[09:20:23] > list
+    list
+    [10:20:21 INFO]: There are 12 of a max of 500 players online: .VentedOx8995, .MediumYT7079, Medium10, LJ_7, 2acceike, Arian1402, .SixBeatle8346, KinqV1, Fuzed_d, _EMK4_, ItzNezy, Globetroper42
+[09:20:24] waited 1s
+[09:20:25] > serverrestart status
+    serverrestart status
+    [10:20:24 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 12:00 (in 1 hour 39 minutes)
+[09:20:27] waited 2s
+    [10:20:26 INFO]: ItzNezy issued server command: /voicechat invite Arian1402
