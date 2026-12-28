@@ -1,0 +1,10 @@
+run 52406982238 – board
+
+[23:18:40] server state: running, ram 3.3 GB, disk 65.3 GB
+[23:18:41] waiting for files, key d59a121190dda96a
+[23:18:48] /claude-board/fuzed.md: 2030 bytes, arrived unchanged
+[23:18:48] sha1 /claude-board/fuzed.md dce4dbc98b729a2268f6953a4a8ae1d1d3483796 2030
+[23:18:50] > dungeon admin status
+    dungeon admin status
+    [00:18:48 INFO]: DUNGEONS » Screens: on (0 players with the GUI pack, sha c8cc6c49)
+    [00:18:48 INFO]: DUNGEONS » Dungeons: 3 ┃ runs: 0 ┃ world: chickensmp_dungeons

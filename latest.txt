@@ -1,81 +1,10 @@
-run 52406753916 – functions check
+run 52406982238 – board
 
-[23:17:31] server state: running, ram 3.2 GB, disk 65.3 GB
-[23:17:32] read /logs/latest.log (4304 chars, grep ^(?!.*\d+\.\d+\.\d+\.\d+)(?!.*orbital).*(/ERROR|/WARN|Exception|^\s+at net\.chicken))
------8<-----
-[00:10:35] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[00:10:35] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[00:10:35] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[00:10:35] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[00:10:39] [Server thread/WARN]: [GrimAC] GrimAC has detected that you have installed ViaBackwards on a 1.21.2+ server.
-[00:10:39] [Server thread/WARN]: [GrimAC] This setup is currently unsupported and you will experience issues with older clients using vehicles.
-[00:10:40] [Server thread/ERROR]: [Multiverse-Core] Failed to autoload world 'chickensmp_event_smy399e47': Failure{reason=WORLD_FOLDER_INVALID}: World 'chickensmp_event_smy399e47' folder contents does not seem to be a valid world! Make sure it contains the correct world structure of data and region folders.
-[00:10:40] [Server thread/WARN]: [org.mineskin.MineSkinClient] Creating MineSkinClient without API key - Please get an API key from https://account.mineskin.org/keys
-[00:10:40] [ForkJoinPool.commonPool-worker-1/WARN]: [FancyNpcs] 
-[00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] =======================================================================
-[00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] You are running an outdated version of AdvancedServerList!
-[00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] 
-[00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] Your version: 5.9.0
-[00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] Modrinth:     6.0.0-b4
-[00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] 
-[00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] WARNING!
-[00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] This is a beta version and may contain breaking changes and/or bugs!
-[00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] 
-[00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] Download the latest version from here:
-[00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] https://modrinth.com/plugin/advancedserverlist/version/V5nwDcJ4
-[00:10:44] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] =======================================================================
-java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 9: gamerule <--[HERE]
-	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?]
-Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 9: gamerule <--[HERE]
-[00:10:54] [MCXboxBroadcast Thread-1/WARN]: [Geyser-Spigot] Extension MCXboxBroadcast loads class reactor.netty.http.client.HttpClient from an external source. This can change at any time and break the extension, additionally to potentially causing unexpected behaviour!
-[00:10:54] [Craft Scheduler Thread - 9 - SimpleScore/WARN]: [SimpleScore] New version (v4.4.1) available. Download at:
-[00:10:54] [Craft Scheduler Thread - 9 - SimpleScore/WARN]: [SimpleScore] https://modrinth.com/plugin/simplescore
-[00:10:54] [Craft Scheduler Thread - 7 - Maintenance/WARN]: [Maintenance] Newest version available: Version 5.1.1, you're on 5.1.0
-[00:10:56] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.13.2, you're on: 5.13.0
-[00:10:56] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
-[00:10:56] [Paper Async Task Handler Thread - 1/WARN]: *** You are running an outdated version of Minecraft, which is 6 release(s) and 1 build(s) behind!
-[00:10:56] [Paper Async Task Handler Thread - 1/WARN]: *** Please update to the latest stable version on https://papermc.io/downloads/paper ***
-[00:11:27] [Netty Epoll IO #1/WARN]: [ViaVersion] Duplicate UUID on frontend connection! (30a15720-6a97-466d-b7ed-d9a64dbbc5b1)
------8<-----
-[23:17:34] > papi parse CarbonCPVP N:%chickennick_name% T:%teamcolor_name% K:%keyall_timer% P:%chickenpeak_count% S:%shardmanager_shards%
-    papi parse CarbonCPVP N:%chickennick_name% T:%teamcolor_name% K:%keyall_timer% P:%chickenpeak_count% S:%shardmanager_shards%
-    [00:17:32 INFO]: N:&#FFFFFF&lCarbon T:Chicken K:42:28 P:27 S:%shardmanager_shards%
-[23:17:35] > stocks info
-    stocks info
-    [00:17:34 INFO]: STOCKS » Price $5,000, players counted 5/6, shares sold 872, record $22,000
-    [00:17:35 INFO]: _EMK4_ issued server command: /team home
-[23:17:37] > serverrestart status
-    serverrestart status
-    [00:17:36 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 12:00 (in 11 hours 42 minutes)
-[23:17:39] > ckeyall status
-    ckeyall status
-    [00:17:37 INFO]: KEYALL
-    [00:17:37 INFO]: /ckeyall <key|random> [amount] » animation + key for everyone
-    [00:17:37 INFO]: /ckeyall test <key|random> » only you see it, no keys
-    [00:17:37 INFO]: /ckeyall chances » chances for random
-    [00:17:37 INFO]: /ckeyall timer » time until the next automatic key all
-    [00:17:37 INFO]: /ckeyall skip » skip the next automatic one
-    [00:17:37 INFO]: /ckeyall reload
-    [00:17:39 INFO]: [CheatGuard] LJ_7 failed AirPlace x10.7 (clicked on air)
-[23:17:41] > chickenfarms stats
-    chickenfarms stats
-    [00:17:39 INFO]: FARMS » Plants grow 20x faster.
-    [00:17:39 INFO]:   world: 95202 plants
-    [00:17:39 INFO]:   world_nether: 2680 plants
-    [00:17:39 INFO]:   Spawn1: 5 plants
-    [00:17:39 INFO]:   Extra growth ticks: 172/s, 47063 since start
-    [00:17:39 INFO]:   Hoppers: 312 fast hoppers, 0 in item sorters, 363 stack moves in the last second
-[23:17:42] > updates
-    updates
-    [00:17:41 INFO]: UPDATES » Only players can do that.
-[23:17:44] > tps
-    tps
-    [00:17:43 INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 20.0
-[23:17:46] > mspt
-    mspt
-    [00:17:44 INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
-    [00:17:44 INFO]: ◴ 12.6/6.7/82.4, 12.0/6.3/82.4, 11.9/6.3/82.4
-[23:17:47] log /logs/2026-12-28-1.log.gz (0 chars, grep ^(?!.*\d+\.\d+\.\d+\.\d+).*(autoload world))
------8<-----
-
------8<-----
+[23:18:40] server state: running, ram 3.3 GB, disk 65.3 GB
+[23:18:41] waiting for files, key d59a121190dda96a
+[23:18:48] /claude-board/fuzed.md: 2030 bytes, arrived unchanged
+[23:18:48] sha1 /claude-board/fuzed.md dce4dbc98b729a2268f6953a4a8ae1d1d3483796 2030
+[23:18:50] > dungeon admin status
+    dungeon admin status
+    [00:18:48 INFO]: DUNGEONS » Screens: on (0 players with the GUI pack, sha c8cc6c49)
+    [00:18:48 INFO]: DUNGEONS » Dungeons: 3 ┃ runs: 0 ┃ world: chickensmp_dungeons
