@@ -1,276 +1,1710 @@
-run 52330887823 – holograms and scoreboard worlds (read only)
+run 52331100011 – copies for the spawn switch test (read only)
 
-[15:55:14] server state: running, ram 5.3 GB, disk 65.3 GB
-[15:55:15] read /plugins/FancyHolograms/holograms.yml (3461 chars, grep ^  [A-Za-z0-9_-]+:$|world:)
+[15:56:36] server state: running, ram 5.3 GB, disk 65.3 GB
+[15:56:36] read /plugins/ChickenSMPDungeons/config.yml (10241 chars)
 -----8<-----
-  Fishing:
-      world: Spawn1
-  playtime:
-      world: Spawn1
-  shards:
-      world: Spawn1
-  balance:
-      world: Spawn1
-  test:
-      world: Spawn1
-  basiccrate:
-      world: Spawn1
-  Pluscrate:
-      world: Spawn1
-  corecrate:
-      world: Spawn1
-  supremecrate:
-      world: Spawn1
-  crimsoncrate:
-      world: Spawn1
-  cherrycrate:
-      world: Spawn1
-  s2_dungeons_sub:
-      world: Spawn2
-  s2_dungeons:
-      world: Spawn2
-  s2_events_sub:
-      world: Spawn2
-  s2_events:
-      world: Spawn2
-  s2_main_sub:
-      world: Spawn2
-  s2_main:
-      world: Spawn2
-  s2_top_balance:
-      world: Spawn2
-  s2_top_balance_list:
-      world: Spawn2
-  s2_top_playtime:
-      world: Spawn2
-  s2_top_playtime_list:
-      world: Spawn2
-  s2_top_shards:
-      world: Spawn2
-  s2_top_shards_list:
-      world: Spawn2
-  s2_top_kills:
-      world: Spawn2
-  s2_top_kills_list:
-      world: Spawn2
-  s2_ranks:
-      world: Spawn2
-  s2_rank_plus_sub:
-      world: Spawn2
-  s2_rank_plus:
-      world: Spawn2
-  s2_rank_core_sub:
-      world: Spawn2
-  s2_rank_core:
-      world: Spawn2
-  s2_rank_supreme_sub:
-      world: Spawn2
-  s2_rank_supreme:
-      world: Spawn2
-  s2_rank_prestige_sub:
-      world: Spawn2
-  s2_rank_prestige:
-      world: Spawn2
-  s2_info:
-      world: Spawn2
-  s2_help_sub:
-      world: Spawn2
-  s2_help:
-      world: Spawn2
-  s2_settings_sub:
-      world: Spawn2
-  s2_settings:
-      world: Spawn2
-  s2_discord_sub:
-      world: Spawn2
-  s2_discord:
-      world: Spawn2
-  s2_media_sub:
-      world: Spawn2
-  s2_media:
-      world: Spawn2
-  s2_shop_sub:
-      world: Spawn2
-  s2_shop:
-      world: Spawn2
-  s2_orders_sub:
-      world: Spawn2
-  s2_orders:
-      world: Spawn2
-  s2_quests_sub:
-      world: Spawn2
-  s2_quests:
-      world: Spawn2
-  s2_killeffects_sub:
-      world: Spawn2
-  s2_killeffects:
-      world: Spawn2
-  s2_ah_sub:
-      world: Spawn2
-  s2_ah:
-      world: Spawn2
-  s2_daily_sub:
-      world: Spawn2
-  s2_daily:
-      world: Spawn2
-  s2_store_sub:
-      world: Spawn2
-  s2_store:
-      world: Spawn2
-  s2_stocks_sub:
-      world: Spawn2
-  s2_stocks:
-      world: Spawn2
-  s2_market_sub:
-      world: Spawn2
-  s2_market:
-      world: Spawn2
-  s2_rtp_sub:
-      world: Spawn2
-  s2_rtp:
-      world: Spawn2
-  s2_duel_sub:
-      world: Spawn2
-  s2_duel:
-      world: Spawn2
-  s2_crate_basic_sub:
-      world: Spawn2
-  s2_crate_basic:
-      world: Spawn2
-  s2_crate_plus_sub:
-      world: Spawn2
-  s2_crate_plus:
-      world: Spawn2
-  s2_crate_core_sub:
-      world: Spawn2
-  s2_crate_core:
-      world: Spawn2
-  s2_crate_supreme_sub:
-      world: Spawn2
-  s2_crate_supreme:
-      world: Spawn2
-  s2_crate_crimson_sub:
-      world: Spawn2
-  s2_crate_crimson:
-      world: Spawn2
-  s2_crate_cherry_sub:
-      world: Spawn2
-  s2_crate_cherry:
-      world: Spawn2
-  s2_crates_sub:
-      world: Spawn2
-  s2_crates:
-      world: Spawn2
-  s2_fishing:
-      world: Spawn2
-  s2_fishing_sub:
-      world: Spawn2
-  s2_onsen_sub:
-      world: Spawn2
-  s2_onsen:
-      world: Spawn2
-  s2_gate_s_in_sub:
-      world: Spawn2
-  s2_gate_s_in:
-      world: Spawn2
-  s2_gate_s_out_sub:
-      world: Spawn2
-  s2_gate_s_out:
-      world: Spawn2
-  s2_gate_w_in_sub:
-      world: Spawn2
-  s2_gate_w_in:
-      world: Spawn2
-  s2_gate_w_out_sub:
-      world: Spawn2
-  s2_gate_w_out:
-      world: Spawn2
-  s2_gate_e_in_sub:
-      world: Spawn2
-  s2_gate_e_in:
-      world: Spawn2
-  s2_gate_e_out_sub:
-      world: Spawn2
-  s2_gate_e_out:
-      world: Spawn2
------8<-----
-[15:55:15] read /plugins/EconomyCore/economy/spawn/config.yml (213 chars)
------8<-----
-spawn:
-  teleport-delay: 5
-  # If false: all players always spawn at the set spawn, even if they have a bed.
-  # If true: players with a bed respawn there; players without a bed use spawn.
-  use-bed-respawn: true
+party-mob-cap: 4
+music:
+  lobby-without-pack:
+  - sound: minecraft:music_disc.far
+    seconds: 174.5
+    volume: 0.36
+  - sound: minecraft:music_disc.creator_music_box
+    seconds: 73.1
+    volume: 0.42
+  - sound: minecraft:music_disc.mall
+    seconds: 197.2
+    volume: 0.38
+  - sound: minecraft:music_disc.relic
+    seconds: 219
+    volume: 0.19
+  enabled: true
+  # Volume slider of the players: RECORDS (Jukebox/Note Blocks), MUSIC, AMBIENT or MASTER
+  category: RECORDS
+  lobby-pause-seconds: 6
+  lobby:
+  - sound: chickensmp:music.dungeon_lobby
+    seconds: 180
+    volume: 0.4
+  boss:
+    molten:
+    - sound: minecraft:music_disc.pigstep
+      seconds: 146.5
+      volume: 0.6
+    frost:
+    - sound: minecraft:music_disc.precipice
+      seconds: 298
+      volume: 0.65
+    void:
+    - sound: minecraft:music_disc.tears
+      seconds: 173
+      volume: 0.62
+relics:
+  enchanted: true
+  weapon-damage: 1.04
+  offhand-on-back: true
+  enabled: true
+  # Chance that a player gets a relic instead of bonus loot (0.25 = 25 %)
+  chance:
+    normal: 0.25
+    hard: 0.5
+    nightmare: 1.0
+  # Relics of this rarity and better are announced to the whole server
+  broadcast-from: LEGENDARY
+  # Damage of the abilities: everything / extra factor against players
+  ability-damage: 3.45
+  ability-damage-players: 1.0
+  # No abilities in these worlds (* at the end = every world that starts like this)
+  blocked-worlds:
+  - event_lobby
+  - chickenauth_limbo
+  - chickensmp_event_*
+  - afk
+  # weight = how often it is picked compared to the others, cooldown in seconds
+  items:
+    emberreaper:
+      weight: 8
+      cooldown: 9
+    wardenbreaker:
+      weight: 20
+      cooldown: 11
+    cinder_fang:
+      weight: 50
+      cooldown: 6
+    warden_horns:
+      weight: 20
+      cooldown: 60
+    winterpiercer:
+      weight: 8
+      cooldown: 9
+    icebreaker:
+      weight: 20
+      cooldown: 9
+    blizzard_staff:
+      weight: 50
+      cooldown: 6
+    frostfang_crown:
+      weight: 20
+      cooldown: 60
+    voidreaper:
+      weight: 8
+      cooldown: 11
+    riftblade:
+      weight: 20
+      cooldown: 8
+    singularity:
+      weight: 50
+      cooldown: 16
+    voidstring:
+      weight: 20
+      cooldown: 12
+    trinity:
+      weight: 2
+      cooldown: 6
+boss-strength:
+  health-multiplier: 1.6
+  damage-multiplier: 1.3
+elites:
+  chance: 0.2
+  health-multiplier: 1.8
+  strength-level: 2
+mobs:
+  health-multiplier: 3.0
+  strength-level: 1
+  always-glow: true
+lobby:
+  npc: false
+  # Skin of the Dungeon Master (any Minecraft account name)
+  npc-skin: ChickenSMP_
+spawn-portal:
+  enabled: true
+  world: Spawn1
+  # opening, min corner inclusive / max corner exclusive (block coordinates)
+  min:
+  - -137
+  - -59
+  - 436
+  max:
+  - -136
+  - -55
+  - 439
+  axis: z
+  arrival:
+  - -139.5
+  - -59.0
+  - 437.5
+  - 90.0
+  label:
+  - -143.5
+  - -50.8
+  - 437.5
+custom-screens: true
+gui-pack:
+  in-main-pack: true
+  url: https://store.chickensmp.net/pack/dungeons-gui-c8cc6c49.zip
+  delay-ticks: 100
+# ChickenSMPDungeons – instanced cave dungeons with a boss at the end.
+# Everything players see is English. Colours: &#RRGGBB like EconomyCore.
+prefix: '&#00A4FC&lDUNGEONS &r&7» &f'
+
+# Instances per dungeon that can run at the same time (each is a fresh copy).
+max-slots: 6
+# Party
+party-max: 1000
+# Extra mobs / boss health per extra party member (0.5 = +50 % per player)
+party-scaling: 0.5
+# Seconds of countdown before the party is teleported in
+countdown-seconds: 5
+# Run rules
+time-limit-minutes: 75
+lives: 3
+# A region's mobs wake up when a player gets this close to one of its spawn points
+trigger-radius: 16
+# The boss gate opens when every region was entered and this % of all mobs are dead
+gate-open-percent: 85
+# Remaining mobs glow when this % is dead
+glow-percent: 70
+# Seconds on the victory screen before everyone is sent back
+end-delay-seconds: 15
+# Commands players may use inside a run (everything else is blocked)
+allowed-commands:
+- dungeon
+- dg
+- dungeons
+- msg
+- tell
+- w
+- r
+- reply
+- m
+# Worlds you can't start a dungeon from (prefix match)
+blocked-start-worlds:
+- chickensmp_event_
+- chickenauth_limbo
+- event_lobby
+
+difficulties:
+  normal:
+    name: '&#00FC00&lNORMAL'
+    icon: LIME_DYE
+    mob-health: 1.0
+    mob-damage: 1.0
+    mobs-per-point: 1.0
+    mob-armor: NONE
+    boss-health: 450
+    boss-damage: 1.0
+    cooldown-minutes: 10
+    loot-rolls:
+    - 3
+    - 5
+    rewards:
+    - moneymanager add {player} 25000
+    - keymanager add {player} basic 1
+    reward-text:
+    - '&#FCE300$25,000'
+    - '&#FCE3001x Basic Key'
+  hard:
+    name: '&#F97603&lHARD'
+    icon: ORANGE_DYE
+    mob-health: 1.7
+    mob-damage: 1.4
+    mobs-per-point: 1.5
+    mob-armor: CHAINMAIL
+    boss-health: 800
+    boss-damage: 1.4
+    cooldown-minutes: 20
+    loot-rolls:
+    - 4
+    - 6
+    rewards:
+    - moneymanager add {player} 75000
+    - keymanager add {player} core 1
+    reward-text:
+    - '&#FCE300$75,000'
+    - '&#FCE3001x Core Key'
+  nightmare:
+    name: '&#FC0000&lNIGHTMARE'
+    icon: RED_DYE
+    mob-health: 2.6
+    mob-damage: 2.0
+    mobs-per-point: 2.0
+    mob-armor: IRON
+    boss-health: 1300
+    boss-damage: 2.0
+    cooldown-minutes: 45
+    loot-rolls:
+    - 5
+    - 8
+    rewards:
+    - moneymanager add {player} 200000
+    - keymanager add {player} supreme 1
+    reward-text:
+    - '&#FCE300$200,000'
+    - '&#FCE3001x Supreme Key'
+
+# Mob lists: TYPE:Display Name[:#leather-colour]. Tunnels (t1..t4) use "tunnels".
+dungeons:
+  void_rift:
+    name: '&#A303F9&lTHE VOID RIFT'
+    icon: END_STONE
+    boss: void_herald
+    description:
+    - '&7A rift into the End:'
+    - '&7chorus grove, purpur ruins,'
+    - '&7a void chasm with an obsidian'
+    - '&7bridge, obsidian spires and'
+    - '&7the void throne.'
+    - ''
+    - '&fBoss: &#A303F9The Void Herald'
+    regions:
+      chorus:
+        name: Chorus Grove
+        mobs:
+        - ZOMBIE:Void Walker:#4B2A6B
+        - SKELETON:Purpur Archer
+        - ENDERMITE:Void Mite
+      ruins:
+        name: Purpur Ruins
+        mobs:
+        - SKELETON:Purpur Archer
+        - HUSK:Ruin Husk
+        - SHULKER:Purpur Sentry
+      rift:
+        name: The Rift
+        mobs:
+        - ZOMBIE:Void Walker:#4B2A6B
+        - SKELETON:Rift Archer
+        - ENDERMITE:Void Mite
+      spires:
+        name: Obsidian Spires
+        mobs:
+        - WITHER_SKELETON:Spire Guard
+        - SKELETON:Purpur Archer
+        - SHULKER:Spire Sentry
+      tunnels:
+        name: Void Tunnels
+        mobs:
+        - ZOMBIE:Void Walker:#4B2A6B
+        - ENDERMITE:Void Mite
+        - SKELETON:Purpur Archer
+  hollow_depths:
+    name: '&#F97603&lTHE HOLLOW DEPTHS'
+    icon: MOSS_BLOCK
+    boss: molten_warden
+    description:
+    - '&7A huge cave below the world:'
+    - '&7mossy grotto, molten hall,'
+    - '&7crystal hollow and a lava arena.'
+    - ''
+    - '&fBoss: &#F97603The Molten Warden'
+    regions:
+      fungal:
+        name: Fungal Grove
+        mobs:
+        - ZOMBIE:Spore Zombie:#7A4E2D
+        - SPIDER:Shroom Crawler
+        - SKELETON:Mycel Archer
+      mine:
+        name: Old Mine
+        mobs:
+        - ZOMBIE:Lost Miner:#5A5A5A
+        - SKELETON:Mine Archer
+        - CAVE_SPIDER:Tunnel Mite
+      bones:
+        name: Bone Pit
+        mobs:
+        - SKELETON:Bone Warden
+        - WITHER_SKELETON:Pit Guard
+        - ZOMBIE:Grave Ghoul:#3B3B3B
+      grotto:
+        name: Moss Grotto
+        mobs:
+        - ZOMBIE:Moss Zombie:#4E7A27
+        - SKELETON:Root Archer
+        - SPIDER:Cave Crawler
+      lava:
+        name: Molten Hall
+        mobs:
+        - WITHER_SKELETON:Charred Skeleton
+        - BLAZE:Ember
+        - MAGMA_CUBE:Magma Blob
+        - HUSK:Ash Walker
+      crystal:
+        name: Crystal Hollow
+        mobs:
+        - STRAY:Crystal Sentry
+        - ZOMBIE:Shard Ghoul:#8E5CC9
+        - CAVE_SPIDER:Amethyst Mite
+      tunnels:
+        name: Tunnels
+        mobs:
+        - ZOMBIE:Cave Zombie
+        - SKELETON:Cave Archer
+        - SPIDER:Cave Spider
+  frostfang_caverns:
+    name: '&#00A4FC&lFROSTFANG CAVERNS'
+    icon: PACKED_ICE
+    boss: frostfang
+    description:
+    - '&7A frozen cave system:'
+    - '&7ice falls, a bridge over the abyss,'
+    - '&7a frozen lake and an ice throne.'
+    - ''
+    - '&fBoss: &#00A4FCFrostfang, the Frozen King'
+    regions:
+      drift:
+        name: Snowdrift Hollow
+        mobs:
+        - STRAY:Drift Archer
+        - ZOMBIE:Snow Ghoul:#E0F4FF
+        - SPIDER:Snow Crawler
+      fmine:
+        name: Frozen Mine
+        mobs:
+        - ZOMBIE:Frozen Miner:#7FB8D8
+        - STRAY:Mine Archer
+        - CAVE_SPIDER:Ice Mite
+      rift:
+        name: Glacier Rift
+        mobs:
+        - STRAY:Rift Sentry
+        - SKELETON:Glacier Archer
+        - ZOMBIE:Rift Ghoul:#9AD8FF
+      icefall:
+        name: Frozen Falls
+        mobs:
+        - STRAY:Frost Archer
+        - ZOMBIE:Frozen Ghoul:#9AD8FF
+        - SPIDER:Ice Crawler
+      chasm:
+        name: The Abyss
+        mobs:
+        - STRAY:Abyss Archer
+        - SPIDER:Frost Spider
+        - ZOMBIE:Frozen Ghoul:#9AD8FF
+      lake:
+        name: Frozen Lake
+        mobs:
+        - DROWNED:Lake Drowned
+        - STRAY:Frost Archer
+        - ZOMBIE:Frozen Ghoul:#9AD8FF
+      tunnels:
+        name: Ice Tunnels
+        mobs:
+        - ZOMBIE:Frozen Ghoul:#9AD8FF
+        - STRAY:Frost Archer
+
+# Loot: MATERIAL[:enchantment:level] min-max weight. Each player has his OWN chest contents.
+loot:
+  chest:
+  - IRON_INGOT 2-6 30
+  - GOLD_INGOT 2-5 22
+  - DIAMOND 1-2 8
+  - EMERALD 1-4 14
+  - COOKED_BEEF 3-8 20
+  - GOLDEN_CARROT 2-6 14
+  - GOLDEN_APPLE 1-2 9
+  - ARROW 8-24 16
+  - EXPERIENCE_BOTTLE 3-10 14
+  - ENDER_PEARL 1-3 8
+  - LAPIS_LAZULI 4-12 12
+  - REDSTONE 4-16 10
+  - OBSIDIAN 1-4 6
+  - ENCHANTED_BOOK:protection:2 1-1 5
+  - ENCHANTED_BOOK:sharpness:2 1-1 5
+  - ENCHANTED_BOOK:unbreaking:2 1-1 5
+  secret:
+  - DIAMOND 2-5 24
+  - EMERALD 4-10 18
+  - NETHERITE_SCRAP 1-2 6
+  - GOLDEN_APPLE 2-4 14
+  - ENCHANTED_GOLDEN_APPLE 1-1 2
+  - TOTEM_OF_UNDYING 1-1 3
+  - EXPERIENCE_BOTTLE 8-20 16
+  - ENCHANTED_BOOK:protection:4 1-1 5
+  - ENCHANTED_BOOK:sharpness:4 1-1 5
+  - ENCHANTED_BOOK:mending:1 1-1 3
+  - ENCHANTED_BOOK:efficiency:4 1-1 5
+lobby-portals:
+  void_rift:
+    min:
+    - 55
+    - 13
+    - 11
+    max:
+    - 57
+    - 16
+    - 11
+    axis: x
 
 -----8<-----
-[15:55:15] read /plugins/SimpleScore/config.yml (2154 chars)
+[15:56:36] read /plugins/ChickenSMPEvents/config.yml (2106 chars)
 -----8<-----
-## Main Config (https://github.com/RuiPereiraDev/SimpleScore/wiki/Configuration)
-# This is where you can customize some plugin settings and the default world scoreboards.
+# ChickenSMP Events - /event
+# Every event gets a fresh empty world (chickensmp_event_...) that is deleted when the event ends.
+# Players' items, XP, health, effects and position are saved to plugins/ChickenSMPEvents/saves/
+# before they join and given back when they leave (also after a crash: on their next join).
 
-# (Do not change) Indicates the configuration file format.
-version: 4
+# Join time pre-selected in the setup menu (seconds).
+default-join-seconds: 60
+# Countdown after the join time, players are frozen on their start spots.
+countdown-seconds: 5
+# Players needed to start.
+min-players: 2
+# How long the result screen stays before everyone is sent back.
+end-seconds: 9
 
-# Choose the language for plugin messages (supported: en/English, pt/Portuguese).
-# To use custom messages, refer to the plugin documentation.
-language: en
+# Hard time limit per game. When it runs out the best players win
+# (FFA: most kills, Team Fight: team with most players alive, others: whoever is still in).
+max-minutes:
+  teams: 12
+  ffa: 10
+  spleef: 8
+  sumo: 25
+  tntrun: 10
+  parkour: 8
+  mace: 10
+  pillars: 10
+  murder: 6
 
-# Enables automatic checks for plugin updates on startup.
-checkForUpdates: true
+# Sumo: one round lasts at most this long, then the player closer to the middle wins.
+sumo-round-seconds: 60
+# Spleef: after this many seconds the snow starts melting under the players.
+spleef-melt-after-seconds: 150
 
-## Worlds Configuration (Optional)
-# Defines the default scoreboards displayed in each world.
-# The plugin uses regular expressions to match world names.
-# Need to test your regex? Try https://regex101.com
-#
-# The order is important: the first pattern that matches a world name will be used.
-# It is recommended to put more specific patterns at the top.
-#
-# When multiple scoreboards are listed for a single world, the plugin will display
-# the first one in the list for which the player meets all of its conditions.
-worlds:
-  '(?i)^(chickensmp_event_\w+|event_lobby)$': [ 'eventsBedrock', 'events' ]
-  '(?i)^(world|world_nether|world_the_end|spawn1|afk)$': [ 'bedrock', 'default' ]
+# Title for everyone when an event opens.
+announce-title: true
 
-  # For any world starting with 'survival_', the plugin will first try to show the
-  # 'survival' scoreboard. If the player doesn't meet its conditions, it will then
-  # check and display the 'economy' scoreboard if its conditions are met.
-  # (removed 2026-12-20) '^survival_\w+$': [ 'survival', 'economy' ]
+# Commands players in an event may use. Everything else is blocked (no /home, /spawn, /ec, /tpa ...).
+allowed-commands: [event, events, msg, tell, w, r, reply, m, help]
 
-  # Sets the 'worldTheEnd' scoreboard specifically for the default End world.
-  # (removed 2026-12-20) '^world_the_end$': [ 'worldTheEnd' ]
+# Where players go if their saved world is gone.
+fallback-worlds: [Spawn1, world]
+# ChickenSMPAuth login world - players there can't join.
+auth-limbo-world: chickenauth_limbo
 
-  # The default configuration for all other worlds that don't match the above patterns.
-  # This acts as a fallback to ensure all worlds have the default scoreboard.
-  # (removed 2026-12-20) '[\w\s\-]*': [ 'bedrock', 'default' ]
+# Prizes (run by the console when "Prize" is on). {player} = name.
+# Team Fight: every player of the winning team gets "first".
+prize-text: "&#FCE300$100,000 &7/ &f$50,000 &7/ &f$25,000"
+prize:
+  first:
+    - "moneymanager add {player} 100000"
+  second:
+    - "moneymanager add {player} 50000"
+  third:
+    - "moneymanager add {player} 25000"
+  everyone: []
 
-## Advanced Settings
-# Do not modify unless you know the implications.
-# Changes require a server restart.
+# camera flight before PvP/minigame events (owner 2026-12-11: off)
+intro-cutscene: false
 
-# Controls the frequency of the update task in ticks (20 ticks = 1 second).
-taskUpdateTime: 1
-
-# Controls weather the main scoreboard update task runs asynchronously or not.
-scoreboardTaskAsync: true
+rank-hosting-text: "&#00A4FC&lPlus &f1 &8• &#00FC00&lTitan &f2 &8• &#A303F9&lMythic &f3 &8• &#F97603&lImmortal &f5 &7events per month"
 
 -----8<-----
-[15:55:17] > crates list
-    crates list
-    [16:55:16 INFO]: Usage: /crates <reload|lockdown|logs>
-    [16:55:16 INFO]: Leogaus123 issued server command: /support CarbonCPVP
-[15:55:19] waited 2s
-    [16:55:17 INFO]: Leogaus123 issued server command: /support CarbonCPVP
-    [16:55:18 INFO]: Leogaus123 issued server command: /support CarbonCPVP
-[15:55:21] > duel admin status
-    duel admin status
-    [16:55:19 INFO]: DUELS » Queue 0, duels 1
-    [16:55:19 INFO]: flowers FREE -17272 62 -19336, floor 54, wall 102, roof 108
-    [16:55:19 INFO]: canyon USED 11336 95 17048, floor 87, wall 146, roof 152
-    [16:55:19 INFO]: ice FREE -19416 60 -12008, floor 52, wall 99, roof 105
-    [16:55:19 INFO]: savanna FREE 9976 65 -17512, floor 57, wall 104, roof 110
-    [16:55:19 INFO]: snow FREE 6008 62 7816, floor 54, wall 99, roof 105
-    [16:55:20 INFO]: Leogaus123 issued server command: /support CarbonCPVP#
-    [16:55:20 INFO]: [ChickenSMPExtras] [SUPPORT] Leogaus123 (world): CarbonCPVP#
-[15:55:22] waited 1s
-    [16:55:21 INFO]: Vauzet issued server command: /rtp
+[15:56:37] read /plugins/ChickenSMPDuels/config.yml (3469 chars)
+-----8<-----
+# ChickenSMP duels: both players fight with their own items, the loser drops everything, the winner takes it.
+# The arenas are natural terrain of this world (fixed seed) with a huge wall around it. They are built once and
+# put back into their old state after every duel.
+world: chickensmp_duels
+seed: 20261223
+
+# Size of the arenas (radius) and how high the wall stands above the highest ground.
+radius: 48
+wall-height: 30
+
+arenas:
+  - {id: flowers, name: "Flower Forest", x: -17272, z: -19336}
+  - {id: canyon, name: "Red Canyon", x: 11336, z: 17048}
+  - {id: ice, name: "Ice Spikes", x: -19416, z: -12008}
+  - {id: savanna, name: "Savanna", x: 9976, z: -17512}
+  - {id: snow, name: "Snow Forest", x: 6008, z: 7816}
+
+countdown-seconds: 5
+# Players glow after this time, so nobody can hide.
+glow-after-seconds: 180
+# Nobody won: both go back with their items.
+max-seconds: 600
+# Time for the winner to pick up the loot (/duel leave = go back at once, everything left is collected).
+loot-seconds: 60
+request-seconds: 60
+# No queue and no challenge right after a fight outside.
+combat-seconds: 15
+# At most one "is looking for a duel" message per player in this time.
+announce-seconds: 60
+
+# Everything else is blocked in a duel.
+allowed-commands: [duel, duels, msg, tell, w, r, reply, m, message]
+# Players in these worlds can't start a duel (beginning of the name).
+blocked-worlds: [chickensmp_event_, chickensmp_dungeons, chickensmp_cpvp, chickenauth_limbo, event_lobby]
+# Where players go if there is no way back.
+spawn: {world: Spawn1, x: -187.5, y: -52.0, z: 425.5}
+
+messages:
+  prefix: "&#FC0000&lDUELS &r&7» &f"
+  queue-join: "%prefix%You are in the queue. &7Own items, the winner takes everything. Leave with &#FCE300/duel leave"
+  queue-leave: "%prefix%You left the queue."
+  searching: "%prefix%&#00FC99%player% &fis looking for a duel. "
+  found: "%prefix%Opponent found: &#00FC99%player%&f. Preparing the arena."
+  request-sent: "%prefix%You challenged &#00FC99%player%&f. &7Valid for %seconds% seconds."
+  request: "%prefix%&#00FC99%player% &fchallenges you to a duel. &7Own items, the winner takes everything. "
+  denied: "%prefix%&#00FC99%player% &fdeclined your duel."
+  denied-you: "%prefix%You declined the duel."
+  start: "%prefix%Fight. &7There is no way out until one of you wins or you both agree to a &#FCE300/draw&7."
+  won: "%prefix%You won. &7You have &#FCE300%seconds%s &7to take the loot, then you go back. &#FCE300/duel leave &7ends it now."
+  result: "%prefix%&#00FC99%winner% &fwon a duel against &#00FC99%loser%&f."
+  draw: "%prefix%Nobody won in time. You both keep your items."
+  cancelled: "%prefix%The duel was cancelled. You keep your items."
+  back: "%prefix%You are back."
+  collected: "%prefix%The rest of the loot was put into your inventory."
+  dropped: "%prefix%Your inventory is full. The rest lies at your feet."
+  no-command: "&cYou can't use that command in a duel."
+  no-container: "&cYou can't place containers in a duel."
+  not-here: "&cYou can't start a duel here."
+  in-combat: "&cYou are in combat."
+  in-duel: "&cYou are already in a duel."
+  other-busy: "&c%player% can't duel right now."
+  not-online: "&cThis player is not online."
+  self: "&cYou can't duel yourself."
+  no-request: "&cThere is no open challenge from this player."
+  no-arena: "&cAll arenas are in use. Try again in a moment."
+  preparing: "&cThe arenas are still being built. Try again in a few minutes."
+  nothing: "&cYou are not in a queue."
+
+-----8<-----
+[15:56:37] read /plugins/ChickenSMPCPvP/config.yml (36438 chars)
+-----8<-----
+# ChickenSMPCPvP
+# /ffa reload loads this file again (not: world).
+
+# false = only admins (chickensmp.cpvp.admin) can use /ffa and /practice.
+open: true
+# The world is created by the plugin.
+world: chickensmp_cpvp
+# Chunks a player sees in there.
+view-distance: 8
+# Stand still for so long before /ffa takes you away. Not in the no-warmup-worlds.
+warmup-seconds: 3
+no-warmup-worlds: [Spawn1, afk]
+# After a hit /ffa and other commands are locked for so long.
+combat-seconds: 10
+# /ffa does not work in worlds that start like this (other games run there).
+blocked-worlds: [chickensmp_event_, event_lobby, chickensmp_duels, chickensmp_dungeons, chickenauth_limbo]
+# Commands that work in the FFA. Admins can use all.
+commands: [spawn, hub, lobby, home, tpa, tpaccept, tpadeny, tpdeny, msg, pm, reply, r, ignore, unignore, report, support]
+# These never work in the FFA, not even for admins: they would mix the kits with real items.
+never-commands: [event, events, duel, duels, dungeon, dungeons, dg, ec, echest, enderchest, sell, sellall, shop, ah, auction, auctionhouse,
+  order, orders, kit, kits, craft, anvil, grindstone, loom, cartography, smithing, stonecutter, invsee, ecsee, echestsee, endersee,
+  enderchestsee, claimkeys]
+
+arena:
+  # Broken and placed blocks go back after so long, as soon as nobody fights closer than the distance.
+  restore-seconds: 60
+  restore-distance: 8
+
+practice:
+  # So many players can practice at the same time.
+  rooms: 12
+  # The D-tap dummy has a new totem after this time. It can't be hurt for the first 500 ms.
+  dtap-window-ms: 750
+  # totems: how many it has           retotem-ms: until a new totem is in its hand
+  # crystal-ms: between two crystals  react-ms: between two steps (block, crystal, hit)
+  # miss-percent: steps that go wrong hit-pause-ms: extra wait between two sword hits
+  # anchor-every: one of so many attacks is an anchor (0 = never)
+  # turn-speed: degrees per tick      speed-effect, strength-effect: level (0 = none)
+  # combo-percent: attacks that throw you into the air first, they hurt a lot more
+  bots:
+    easy:
+      totems: 4
+      retotem-ms: 900
+      crystal-ms: 1700
+      react-ms: 250
+      miss-percent: 25
+      hit-pause-ms: 700
+      anchor-every: 0
+      turn-speed: 14
+      combo-percent: 60
+      strafe: false
+      pearls: false
+      speed-effect: 0
+      strength-effect: 0
+    medium:
+      totems: 7
+      retotem-ms: 450
+      crystal-ms: 900
+      react-ms: 200
+      miss-percent: 12
+      hit-pause-ms: 250
+      anchor-every: 6
+      turn-speed: 28
+      combo-percent: 100
+      strafe: true
+      pearls: true
+      speed-effect: 1
+      strength-effect: 1
+    hard:
+      totems: 10
+      retotem-ms: 200
+      crystal-ms: 500
+      react-ms: 100
+      miss-percent: 4
+      hit-pause-ms: 50
+      anchor-every: 4
+      turn-speed: 55
+      combo-percent: 100
+      strafe: true
+      pearls: true
+      speed-effect: 2
+      strength-effect: 2
+  # hit-pause-ms: extra wait between two hits   miss-percent: hits that go past you
+  # reach: blocks from which it hits (up to 3)  crit-percent: hits for which it jumps
+  sword-bots:
+    easy:
+      hit-pause-ms: 700
+      miss-percent: 35
+      reach: 2.5
+      turn-speed: 12
+      crit-percent: 10
+      strafe: false
+    medium:
+      hit-pause-ms: 200
+      miss-percent: 15
+      reach: 2.8
+      turn-speed: 25
+      crit-percent: 45
+      strafe: true
+    hard:
+      hit-pause-ms: 0
+      miss-percent: 3
+      reach: 3
+      turn-speed: 50
+      crit-percent: 85
+      strafe: true
+  # smash-every-ms: between two jumps with the mace   jump-height: blocks
+  mace-bots:
+    easy:
+      hit-pause-ms: 700
+      miss-percent: 35
+      reach: 2.5
+      turn-speed: 12
+      crit-percent: 10
+      strafe: false
+      totems: 0
+      smash-every-ms: 7000
+      jump-height: 4
+    medium:
+      hit-pause-ms: 200
+      miss-percent: 15
+      reach: 2.8
+      turn-speed: 25
+      crit-percent: 45
+      strafe: true
+      totems: 1
+      smash-every-ms: 4500
+      jump-height: 6
+    hard:
+      hit-pause-ms: 0
+      miss-percent: 3
+      reach: 3
+      turn-speed: 50
+      crit-percent: 85
+      strafe: true
+      totems: 2
+      smash-every-ms: 2500
+      jump-height: 8
+
+npc:
+  # Player name whose skin the NPC, the dummy and the bots have.
+  skin: CarbonCPVP
+
+menus:
+  kits:
+    title: "&8ᴋɪᴛѕ"
+    saved:
+      MATERIAL: CHEST
+      TITLE: "&#00FC00&lKIT %number%"
+      LORE:
+        - "&7Your Kit"
+        - ""
+        - "&#00FC00Information"
+        - "&fGet it any time"
+        - "&fwith &#FCE300/k%number%&f."
+        - ""
+        - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Load"
+        - "&#00FC00▶ &#00FC00&l&nSHIFT-CLICK&r &#00FC00to Save"
+    standard:
+      MATERIAL: CHEST
+      TITLE: "&#00FC00&lKIT %number%"
+      LORE:
+        - "&7Standard Kit"
+        - ""
+        - "&#00FC00Information"
+        - "&fReady to fight, until"
+        - "&fyou save your own here."
+        - ""
+        - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Load"
+        - "&#00FC00▶ &#00FC00&l&nSHIFT-CLICK&r &#00FC00to Save"
+    empty:
+      MATERIAL: LIGHT_GRAY_DYE
+      TITLE: "&#AAAAAA&lKIT %number%"
+      LORE:
+        - "&7Empty"
+        - ""
+        - "&#AAAAAAInformation"
+        - "&fSaves the items you"
+        - "&fcarry right now."
+        - ""
+        - "&#AAAAAA▶ &#AAAAAA&l&nCLICK&r &#AAAAAAto Save"
+    room:
+      MATERIAL: ENDER_CHEST
+      TITLE: "&#00A4FC&lKIT ROOM"
+      LORE:
+        - "&7All Items"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fTake what you want and"
+        - "&fsort your inventory."
+        - "&fThen save it as a kit."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Open"
+    practice:
+      MATERIAL: END_CRYSTAL
+      TITLE: "&#FC0000&lPRACTICE"
+      LORE:
+        - "&7Trainings and Bots"
+        - ""
+        - "&#FC0000Information"
+        - "&fTrain alone in a room"
+        - "&fof your own."
+        - ""
+        - "&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to Open"
+    sword:
+      MATERIAL: DIAMOND_SWORD
+      TITLE: "&#00A4FC&lSWORD FFA"
+      LORE:
+        - "&7Only Sword"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fEverybody has the same"
+        - "&farmor and one sword."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Join"
+    mace:
+      MATERIAL: MACE
+      TITLE: "&#00A4FC&lMACE FFA"
+      LORE:
+        - "&7Mace and Wind Charges"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fEverybody has the same"
+        - "&fkit. Jump and smash."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Join"
+  room:
+    title: "&8ᴋɪᴛ ʀᴏᴏᴍ"
+    back:
+      MATERIAL: RED_STAINED_GLASS_PANE
+      TITLE: "&#FC0000&lBACK"
+      LORE:
+        - "&7Kits"
+        - ""
+        - "&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to go Back"
+    help:
+      MATERIAL: BOOK
+      TITLE: "&#00A4FC&lHOW IT WORKS"
+      LORE:
+        - "&7Kit Room"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fClick an item to take it."
+        - "&fDrop it to throw it away."
+        - "&fThen go back and save."
+  confirm:
+    title: "&8ᴏᴠᴇʀᴡʀɪᴛᴇ ᴋɪᴛ"
+    cancel:
+      MATERIAL: RED_STAINED_GLASS_PANE
+      TITLE: "&#FC0000&lCANCEL"
+      LORE:
+        - "&7Keep the old Kit"
+        - ""
+        - "&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to Cancel"
+    info:
+      MATERIAL: CHEST
+      TITLE: "&#FCE300&lKIT %number%"
+      LORE:
+        - "&7Already saved"
+        - ""
+        - "&#FCE300Information"
+        - "&fThe items you carry now"
+        - "&fwill replace this kit."
+    confirm:
+      MATERIAL: LIME_STAINED_GLASS_PANE
+      TITLE: "&#00FC00&lCONFIRM"
+      LORE:
+        - "&7Save the new Kit"
+        - ""
+        - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Confirm"
+  practice:
+    title: "&8ᴘʀᴀᴄᴛɪᴄᴇ"
+    tab-crystal:
+      MATERIAL: END_CRYSTAL
+      TITLE: "&#00A4FC&lCRYSTAL"
+      LORE:
+        - "&7Trainings"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fTotems, crystals, anchors"
+        - "&fand pearls."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Open"
+    tab-sword:
+      MATERIAL: DIAMOND_SWORD
+      TITLE: "&#00A4FC&lSWORD"
+      LORE:
+        - "&7Trainings"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fCrits, combos and spacing."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Open"
+    tab-mace:
+      MATERIAL: MACE
+      TITLE: "&#00A4FC&lMACE"
+      LORE:
+        - "&7Trainings"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fSmashes, wind charges and"
+        - "&fshields."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Open"
+    totem:
+      MATERIAL: TOTEM_OF_UNDYING
+      TITLE: "&#00A4FC&lTOTEM"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fYour totem pops faster"
+        - "&fand faster. Put a new one"
+        - "&fin your hand every time."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    anchor:
+      MATERIAL: RESPAWN_ANCHOR
+      TITLE: "&#00A4FC&lANCHOR"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fPlace, charge, blow up."
+        - "&fShows your time and"
+        - "&fthe damage."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    dtap:
+      MATERIAL: END_CRYSTAL
+      TITLE: "&#00A4FC&lD-TAP"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fPop the dummy, then hit"
+        - "&fagain before it has a"
+        - "&fnew totem."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    easy:
+      MATERIAL: LIME_DYE
+      TITLE: "&#00FC00&lEASY BOT"
+      LORE:
+        - "&7Bot Fight"
+        - ""
+        - "&#00FC00Information"
+        - "&fSlow and makes mistakes."
+        - ""
+        - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Fight"
+    medium:
+      MATERIAL: YELLOW_DYE
+      TITLE: "&#FCE300&lMEDIUM BOT"
+      LORE:
+        - "&7Bot Fight"
+        - ""
+        - "&#FCE300Information"
+        - "&fUses anchors and pearls."
+        - ""
+        - "&#FCE300▶ &#FCE300&l&nCLICK&r &#FCE300to Fight"
+    hard:
+      MATERIAL: RED_DYE
+      TITLE: "&#FC0000&lHARD BOT"
+      LORE:
+        - "&7Bot Fight"
+        - ""
+        - "&#FC0000Information"
+        - "&fVery fast, hardly ever"
+        - "&fmisses."
+        - ""
+        - "&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to Fight"
+    sword:
+      MATERIAL: DIAMOND_SWORD
+      TITLE: "&#00A4FC&lSWORD"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fHit the dummy. Shows your"
+        - "&fdamage, crits and combo."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    sword-easy:
+      MATERIAL: LIME_DYE
+      TITLE: "&#00FC00&lEASY SWORD BOT"
+      LORE:
+        - "&7Bot Fight"
+        - ""
+        - "&#00FC00Information"
+        - "&fSlow and misses often."
+        - ""
+        - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Fight"
+    sword-medium:
+      MATERIAL: YELLOW_DYE
+      TITLE: "&#FCE300&lMEDIUM SWORD BOT"
+      LORE:
+        - "&7Bot Fight"
+        - ""
+        - "&#FCE300Information"
+        - "&fCircles around you."
+        - ""
+        - "&#FCE300▶ &#FCE300&l&nCLICK&r &#FCE300to Fight"
+    sword-hard:
+      MATERIAL: RED_DYE
+      TITLE: "&#FC0000&lHARD SWORD BOT"
+      LORE:
+        - "&7Bot Fight"
+        - ""
+        - "&#FC0000Information"
+        - "&fNearly every hit is"
+        - "&fa critical hit."
+        - ""
+        - "&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to Fight"
+    mace:
+      MATERIAL: MACE
+      TITLE: "&#00A4FC&lMACE"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fJump with a wind charge and"
+        - "&fsmash the dummy. Shows your"
+        - "&fheight and the damage."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    mace-easy:
+      MATERIAL: LIME_DYE
+      TITLE: "&#00FC00&lEASY MACE BOT"
+      LORE:
+        - "&7Bot Fight"
+        - ""
+        - "&#00FC00Information"
+        - "&fJumps low and not often."
+        - ""
+        - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Fight"
+    mace-medium:
+      MATERIAL: YELLOW_DYE
+      TITLE: "&#FCE300&lMEDIUM MACE BOT"
+      LORE:
+        - "&7Bot Fight"
+        - ""
+        - "&#FCE300Information"
+        - "&fBreaks your shield with"
+        - "&fthe axe. Has a totem."
+        - ""
+        - "&#FCE300▶ &#FCE300&l&nCLICK&r &#FCE300to Fight"
+    mace-hard:
+      MATERIAL: RED_DYE
+      TITLE: "&#FC0000&lHARD MACE BOT"
+      LORE:
+        - "&7Bot Fight"
+        - ""
+        - "&#FC0000Information"
+        - "&fJumps high and hardly ever"
+        - "&fmisses. Has two totems."
+        - ""
+        - "&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to Fight"
+    speed:
+      MATERIAL: END_CRYSTAL
+      TITLE: "&#00A4FC&lCRYSTAL SPEED"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fBlow up as many crystals"
+        - "&fas you can in 30 seconds."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    aim:
+      MATERIAL: TARGET
+      TITLE: "&#00A4FC&lCRYSTAL AIM"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&f20 crystals show up around"
+        - "&fyou. Hit them fast."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    obsidian:
+      MATERIAL: OBSIDIAN
+      TITLE: "&#00A4FC&lOBSIDIAN"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fObsidian, crystal, hit. Then"
+        - "&fthe dummy stands somewhere"
+        - "&felse. 10 times."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    moving:
+      MATERIAL: LEATHER_BOOTS
+      TITLE: "&#00A4FC&lMOVING TARGET"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fThe dummy runs around. Pop"
+        - "&fit as often as you can in"
+        - "&f30 seconds."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    air:
+      MATERIAL: FEATHER
+      TITLE: "&#00A4FC&lAIR HIT"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fHit the dummy up with your"
+        - "&fsword, then crystal it in"
+        - "&fthe air."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    rush:
+      MATERIAL: RESPAWN_ANCHOR
+      TITLE: "&#00A4FC&lANCHOR RUSH"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fBlow up as many anchors"
+        - "&fas you can in 30 seconds."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    inventory:
+      MATERIAL: CHEST
+      TITLE: "&#00A4FC&lINVENTORY TOTEM"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fYour totems are only in your"
+        - "&finventory. Get a new one in"
+        - "&fyour hand after every pop."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    surround:
+      MATERIAL: CRYING_OBSIDIAN
+      TITLE: "&#00A4FC&lSURROUND"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fAt the signal put obsidian"
+        - "&fon all four sides of you."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    pearl:
+      MATERIAL: ENDER_PEARL
+      TITLE: "&#00A4FC&lPEARL"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fLand on the green target."
+        - "&fYou have 10 throws."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    dodge:
+      MATERIAL: TNT
+      TITLE: "&#00A4FC&lDODGE"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fCrystals blow up next to you,"
+        - "&ffaster and faster. Run and"
+        - "&fstay alive without totems."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    sword-crits:
+      MATERIAL: GOLDEN_SWORD
+      TITLE: "&#00A4FC&lCRITS"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fLand as many critical hits"
+        - "&fas you can in 30 seconds."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    sword-combo:
+      MATERIAL: CHAINMAIL_BOOTS
+      TITLE: "&#00A4FC&lCOMBO"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fThe dummy runs away. Stay on"
+        - "&fit and keep your combo."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    sword-spacing:
+      MATERIAL: SPYGLASS
+      TITLE: "&#00A4FC&lSPACING"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fThe dummy walks up to you."
+        - "&fOnly hits from far away"
+        - "&fcount."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    sword-timing:
+      MATERIAL: CLOCK
+      TITLE: "&#00A4FC&lTIMING"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fOnly hits with a full charge"
+        - "&fcount. Shows how much your"
+        - "&fsword was charged."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    sword-wtap:
+      MATERIAL: SUGAR
+      TITLE: "&#00A4FC&lW-TAP"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fOnly hits while you sprint"
+        - "&fcount. Start to sprint again"
+        - "&fafter every hit."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    sword-moving:
+      MATERIAL: LEATHER_BOOTS
+      TITLE: "&#00A4FC&lMOVING TARGET"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fThe dummy runs around. Hit"
+        - "&fit as often as you can in"
+        - "&f30 seconds."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    sword-targets:
+      MATERIAL: TARGET
+      TITLE: "&#00A4FC&lTARGETS"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fAfter every hit the dummy"
+        - "&fstands somewhere else. Hit"
+        - "&fit 10 times."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    sword-survive:
+      MATERIAL: SHIELD
+      TITLE: "&#00A4FC&lSURVIVE"
+      LORE:
+        - "&7Bot Fight"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fThe hard bot is after you and"
+        - "&fyou can only push it away."
+        - "&fHow long do you live?"
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    sword-duo:
+      MATERIAL: PLAYER_HEAD
+      TITLE: "&#00A4FC&l1 VS 2"
+      LORE:
+        - "&7Bot Fight"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fFight the easy and the"
+        - "&fmedium bot together."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    sword-ladder:
+      MATERIAL: LADDER
+      TITLE: "&#00A4FC&lLADDER"
+      LORE:
+        - "&7Bot Fight"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fAfter every win the next"
+        - "&ffight is harder. How far"
+        - "&fdo you get?"
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    mace-height:
+      MATERIAL: RABBIT_FOOT
+      TITLE: "&#00A4FC&lHEIGHT"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fAfter every smash you have"
+        - "&fto fall from higher up."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    mace-drop:
+      MATERIAL: ELYTRA
+      TITLE: "&#00A4FC&lSKY DROP"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fYou fall out of the sky."
+        - "&fSmash the dummy before"
+        - "&fyou land."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    mace-targets:
+      MATERIAL: TARGET
+      TITLE: "&#00A4FC&lTARGETS"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fAfter every smash the dummy"
+        - "&fstands somewhere else. Smash"
+        - "&fit 10 times."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    mace-moving:
+      MATERIAL: LEATHER_BOOTS
+      TITLE: "&#00A4FC&lMOVING TARGET"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fThe dummy runs around. Smash"
+        - "&fit as often as you can in"
+        - "&f30 seconds."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    mace-chain:
+      MATERIAL: WIND_CHARGE
+      TITLE: "&#00A4FC&lSMASH CHAIN"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fSmash again and again without"
+        - "&ftouching the ground."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    mace-shield:
+      MATERIAL: SHIELD
+      TITLE: "&#00A4FC&lSHIELD BREAK"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fBreak the shield with your"
+        - "&faxe, then smash within"
+        - "&f5 seconds."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    mace-switch:
+      MATERIAL: NETHERITE_AXE
+      TITLE: "&#00A4FC&lWEAPON SWITCH"
+      LORE:
+        - "&7Practice"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fSword, axe or mace? Hit with"
+        - "&fthe weapon that is shown."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    mace-survive:
+      MATERIAL: TOTEM_OF_UNDYING
+      TITLE: "&#00A4FC&lSURVIVE"
+      LORE:
+        - "&7Bot Fight"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fThe hard bot is after you and"
+        - "&fyou can only push it away."
+        - "&fHow long do you live?"
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    mace-duo:
+      MATERIAL: PLAYER_HEAD
+      TITLE: "&#00A4FC&l1 VS 2"
+      LORE:
+        - "&7Bot Fight"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fFight the easy and the"
+        - "&fmedium bot together."
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    mace-ladder:
+      MATERIAL: LADDER
+      TITLE: "&#00A4FC&lLADDER"
+      LORE:
+        - "&7Bot Fight"
+        - ""
+        - "&#00A4FCInformation"
+        - "&fAfter every win the next"
+        - "&ffight is harder. How far"
+        - "&fdo you get?"
+        - ""
+        - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Start"
+    leave:
+      MATERIAL: RED_STAINED_GLASS_PANE
+      TITLE: "&#FC0000&lLEAVE"
+      LORE:
+        - "&7Back to the FFA"
+        - ""
+        - "&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to Leave"
+
+messages:
+  welcome: "&#FC0000&lFFA &r&7» &fGet your kit with &#FCE300/k1&f, then jump down. Make kits at the NPC, train with &#FCE300/practice&f."
+  welcome-sword: "&#FC0000&lSWORD FFA &r&7» &fJump down and fight. Train with &#FCE300/practice&f, go back with &#FCE300/ffa&f."
+  welcome-mace: "&#FC0000&lMACE FFA &r&7» &fJump down and fight. Train with &#FCE300/practice&f, go back with &#FCE300/ffa&f."
+  warmup: "&7Teleporting in &#FCE300%time%s&7. Don't move."
+  warmup-cancelled: "&cTeleport cancelled."
+  loading: "&cThe arena is still loading."
+  closed: "&cThe FFA is closed right now."
+  not-here: "&cYou can't use this here."
+  in-combat: "&cYou are in combat for %time%s."
+  practice-up: "&cGo back up with /ffa first."
+  already: "&cYou are already at the FFA spawn."
+  command: "&cYou can't use this command here. Leave with /spawn."
+  save-failed: "&cYour inventory could not be saved, so nothing was changed. Tell the team."
+  restore-failed: "&cYour inventory could not be loaded. It is not lost, tell the team."
+  kill: "&6☠ &6%player% &fwas slain by &6%killer%&f."
+  death: "&6☠ &6%player% &fdied."
+  reloaded: "&#FC0000&lFFA &r&7» &fConfig reloaded."
+
+  kit-loaded: "&fKit &#FCE300%number% &floaded."
+  kit-saved: "&#FC0000&lFFA &r&7» &fSaved. Get this kit with &#FCE300/k%number%&f."
+  kit-empty: "&cKit %number% is empty. Save one at the NPC."
+  kit-nothing: "&cYour inventory is empty. Take items from the Kit Room."
+  kit-not-here: "&cKits only work in the FFA. Use /ffa."
+  kit-only-up: "&cYou can only get a kit at the FFA spawn."
+  kit-fixed: "&cEverybody has the same kit here."
+  full: "&cYour inventory is full."
+
+  practice-full: "&cAll practice rooms are in use."
+  practice-totem: "&#FC0000&lPRACTICE &r&7» &fYour totem pops. Put a new one in your hand. Leave with &#FCE300/ffa&f."
+  practice-anchor: "&#FC0000&lPRACTICE &r&7» &fPlace an anchor next to the dummy, charge it and blow it up. Leave with &#FCE300/ffa&f."
+  practice-dtap: "&#FC0000&lPRACTICE &r&7» &fPop the dummy with a crystal, then hit it again after &#FCE3000.5s&f. Leave with &#FCE300/ffa&f."
+  practice-easy: "&#FC0000&lPRACTICE &r&7» &fThe first one without a totem loses. Leave with &#FCE300/ffa&f."
+  practice-medium: "&#FC0000&lPRACTICE &r&7» &fThe first one without a totem loses. Leave with &#FCE300/ffa&f."
+  practice-hard: "&#FC0000&lPRACTICE &r&7» &fThe first one without a totem loses. Leave with &#FCE300/ffa&f."
+  practice-sword: "&#FC0000&lPRACTICE &r&7» &fHit the dummy. Fall while you hit for a critical hit. Leave with &#FCE300/ffa&f."
+  practice-mace: "&#FC0000&lPRACTICE &r&7» &fThrow a wind charge at your feet and hit the dummy while you fall. Leave with &#FCE300/ffa&f."
+  practice-sword-bot: "&#FC0000&lPRACTICE &r&7» &fThe first one who dies loses. Leave with &#FCE300/ffa&f."
+  practice-mace-bot: "&#FC0000&lPRACTICE &r&7» &fThe first one who dies loses. Leave with &#FCE300/ffa&f."
+  practice-speed: "&#FC0000&lPRACTICE &r&7» &fPlace obsidian and blow up as many crystals as you can. Leave with &#FCE300/ffa&f."
+  practice-aim: "&#FC0000&lPRACTICE &r&7» &fHit every crystal as fast as you can. Leave with &#FCE300/ffa&f."
+  practice-obsidian: "&#FC0000&lPRACTICE &r&7» &fPlace obsidian next to the dummy and hit it with a crystal. Leave with &#FCE300/ffa&f."
+  practice-moving: "&#FC0000&lPRACTICE &r&7» &fPop the dummy while it runs. Leave with &#FCE300/ffa&f."
+  practice-air: "&#FC0000&lPRACTICE &r&7» &fHit the dummy up, then crystal it before it lands. Leave with &#FCE300/ffa&f."
+  practice-rush: "&#FC0000&lPRACTICE &r&7» &fPlace, charge and blow up as many anchors as you can. Leave with &#FCE300/ffa&f."
+  practice-inventory: "&#FC0000&lPRACTICE &r&7» &fOpen your inventory and put a new totem in your hand after every pop. Leave with &#FCE300/ffa&f."
+  practice-surround: "&#FC0000&lPRACTICE &r&7» &fWait for the signal, then put obsidian on all four sides of you. Leave with &#FCE300/ffa&f."
+  practice-pearl: "&#FC0000&lPRACTICE &r&7» &fThrow your pearls onto the green target. Leave with &#FCE300/ffa&f."
+  practice-dodge: "&#FC0000&lPRACTICE &r&7» &fRun away from the crystals. You have no totems. Leave with &#FCE300/ffa&f."
+  practice-sword-crits: "&#FC0000&lPRACTICE &r&7» &fJump and hit while you fall. Only critical hits count. Leave with &#FCE300/ffa&f."
+  practice-sword-combo: "&#FC0000&lPRACTICE &r&7» &fFollow the dummy and keep hitting it. Leave with &#FCE300/ffa&f."
+  practice-sword-spacing: "&#FC0000&lPRACTICE &r&7» &fStep back and hit from as far away as you can. Leave with &#FCE300/ffa&f."
+  practice-sword-timing: "&#FC0000&lPRACTICE &r&7» &fWait until your sword is charged, then hit. Leave with &#FCE300/ffa&f."
+  practice-sword-wtap: "&#FC0000&lPRACTICE &r&7» &fLet go of W after every hit and sprint again. Leave with &#FCE300/ffa&f."
+  practice-sword-moving: "&#FC0000&lPRACTICE &r&7» &fHit the dummy while it runs. Only charged hits count. Leave with &#FCE300/ffa&f."
+  practice-sword-targets: "&#FC0000&lPRACTICE &r&7» &fRun to the dummy and hit it. Then it stands somewhere else. Leave with &#FCE300/ffa&f."
+  practice-sword-survive: "&#FC0000&lPRACTICE &r&7» &fStay alive. You can push the bot away, but you can't hurt it. Leave with &#FCE300/ffa&f."
+  practice-sword-duo: "&#FC0000&lPRACTICE &r&7» &fBeat both bots. Leave with &#FCE300/ffa&f."
+  practice-sword-ladder: "&#FC0000&lPRACTICE &r&7» &fWin and the next fight is harder. Leave with &#FCE300/ffa&f."
+  practice-mace-height: "&#FC0000&lPRACTICE &r&7» &fSmash the dummy. Every time you have to fall from higher up. Leave with &#FCE300/ffa&f."
+  practice-mace-drop: "&#FC0000&lPRACTICE &r&7» &fYou fall out of the sky. Smash the dummy before you land. Leave with &#FCE300/ffa&f."
+  practice-mace-targets: "&#FC0000&lPRACTICE &r&7» &fSmash the dummy. Then it stands somewhere else. Leave with &#FCE300/ffa&f."
+  practice-mace-moving: "&#FC0000&lPRACTICE &r&7» &fSmash the dummy while it runs. Leave with &#FCE300/ffa&f."
+  practice-mace-chain: "&#FC0000&lPRACTICE &r&7» &fSmash with the first mace and use its wind burst to smash again. Leave with &#FCE300/ffa&f."
+  practice-mace-shield: "&#FC0000&lPRACTICE &r&7» &fBreak the shield with your axe, then smash within &#FCE3005s&f. Leave with &#FCE300/ffa&f."
+  practice-mace-switch: "&#FC0000&lPRACTICE &r&7» &fHit with the weapon that is shown above your hotbar. Leave with &#FCE300/ffa&f."
+  practice-mace-survive: "&#FC0000&lPRACTICE &r&7» &fStay alive. You can push the bot away, but you can't hurt it. Leave with &#FCE300/ffa&f."
+  practice-mace-duo: "&#FC0000&lPRACTICE &r&7» &fBeat both bots. Leave with &#FCE300/ffa&f."
+  practice-mace-ladder: "&#FC0000&lPRACTICE &r&7» &fWin and the next fight is harder. Leave with &#FCE300/ffa&f."
+  practice-died: "&#FC0000&lPRACTICE &r&7» &fYou died. Try again."
+  totem-ready: "&fGet ready."
+  totem-time: "&#FCE300%time% ms &8┃ &fPops: &#FCE300%pops%"
+  totem-over: "&#FC0000&lPRACTICE &r&7» &fYou survived &#FCE300%pops% &fpops. Average: &#FCE300%average% ms&f, best: &#FCE300%best% ms&f."
+  totem-over-none: "&#FC0000&lPRACTICE &r&7» &fYou survived &#FCE300%pops% &fpops."
+  anchor-time: "&#FCE300%time% ms &8┃ &fDamage: &#FCE300%damage% &8┃ &fBest: &#FCE300%best% ms"
+  dtap-hit: "&#00FC00&lD-TAP &#FCE300%time% ms &8┃ &fBest: &#FCE300%best% ms &8┃ &fStreak: &#FCE300%streak%"
+  dtap-early: "&cToo early. Wait half a second after the pop."
+  dtap-late: "&cToo slow. It has a new totem."
+  sword-hit: "&fDamage: &#FCE300%damage% &8┃ &fCombo: &#FCE300%combo% &8┃ &fBest: &#FCE300%best%"
+  sword-crit: "&#00FC00&lCRIT &fDamage: &#FCE300%damage% &8┃ &fCombo: &#FCE300%combo% &8┃ &fBest: &#FCE300%best%"
+  mace-hit: "&#00FC00&lSMASH &fHeight: &#FCE300%height% &8┃ &fDamage: &#FCE300%damage% &8┃ &fBest: &#FCE300%best%"
+  mace-low: "&cToo low. Fall at least 1.5 blocks."
+  mace-other: "&fDamage: &#FCE300%damage%"
+  practice-kit: "&#FC0000&lPRACTICE &r&7» &fYour kit has no items for this training, so you got the standard kit."
+  rush-ready: "&fThe time starts with your first one."
+  rush-go: "&fTime: &#FCE300%time%s &8┃ &fScore: &#FCE300%score% &8┃ &fBest: &#FCE300%best%"
+  rush-over: "&#FC0000&lPRACTICE &r&7» &fTime is up. Score: &#FCE300%score%&f, best: &#FCE300%best%&f."
+  rush-record: "&#FC0000&lPRACTICE &r&7» &fTime is up. Score: &#FCE300%score%&f, that is your best."
+  spot-ready: "&fThe time starts with your first hit."
+  spot-start: "&fGo!"
+  spot-hit: "&#00FC00&lHIT &#FCE300%number%/%all% &8┃ &fTime: &#FCE300%time%s"
+  spot-over: "&#FC0000&lPRACTICE &r&7» &fAll &#FCE300%all% &ftargets in &#FCE300%time%s&f, best: &#FCE300%best%s&f."
+  aim-ready: "&fThe time starts with the first crystal."
+  aim-hit: "&#00FC00&lHIT &#FCE300%number%/%all% &8┃ &fTime: &#FCE300%time% ms"
+  aim-over: "&#FC0000&lPRACTICE &r&7» &fAll &#FCE300%all% &fcrystals. Average: &#FCE300%average% ms&f, best: &#FCE300%best% ms&f."
+  pearl-ready: "&fThrow a pearl onto the green target."
+  pearl-hit: "&#00FC00&lHIT &#FCE300%distance% &fblocks from the middle &8┃ &fHits: &#FCE300%hits% &8┃ &fThrow: &#FCE300%number%/%all%"
+  pearl-miss: "&c%distance% blocks from the middle. &8┃ &fHits: &#FCE300%hits% &8┃ &fThrow: &#FCE300%number%/%all%"
+  pearl-over: "&#FC0000&lPRACTICE &r&7» &f&#FCE300%hits% &fof &#FCE300%all% &fpearls hit, average distance: &#FCE300%distance%&f. Best: &#FCE300%best% &fhits."
+  surround-ready: "&fGet ready."
+  surround-go: "&#00FC00&lGO &fObsidian on all four sides."
+  surround-time: "&#FCE300%time% ms &8┃ &fBest: &#FCE300%best% ms &8┃ &fAverage: &#FCE300%average% ms"
+  dodge-ready: "&fGet ready."
+  dodge-time: "&fTime: &#FCE300%time%s &8┃ &fYour hearts: &#FCE300%hearts%"
+  dodge-over: "&#FC0000&lPRACTICE &r&7» &fYou survived &#FCE300%time%s&f, best: &#FCE300%best%s&f."
+  air-hit: "&#00FC00&lAIR HIT &fDamage: &#FCE300%damage% &8┃ &fStreak: &#FCE300%streak% &8┃ &fBest: &#FCE300%best%"
+  air-low: "&cIt was on the ground. Hit it up first."
+  combo-hit: "&fCombo: &#FCE300%streak% &8┃ &fBest: &#FCE300%best%"
+  combo-lost: "&cCombo lost after %number%. &8┃ &fBest: &#FCE300%best%"
+  spacing-hit: "&#00FC00&lGOOD &fDistance: &#FCE300%distance% &8┃ &fStreak: &#FCE300%streak% &8┃ &fBest: &#FCE300%best%"
+  spacing-close: "&cToo close: %distance% blocks. Step back."
+  timing-hit: "&#00FC00&lFULL &fCharge: &#FCE300%percent%% &8┃ &fStreak: &#FCE300%streak% &8┃ &fBest: &#FCE300%best%"
+  timing-early: "&cToo early: %percent%% charged."
+  wtap-hit: "&#00FC00&lSPRINT HIT &fStreak: &#FCE300%streak% &8┃ &fBest: &#FCE300%best%"
+  wtap-slow: "&cYou were not sprinting."
+  height-next: "&fFall at least &#FCE300%height% &fblocks. &8┃ &fStreak: &#FCE300%streak% &8┃ &fBest: &#FCE300%best%"
+  height-hit: "&#00FC00&lSMASH &fHeight: &#FCE300%fall% &8┃ &fNext: &#FCE300%height% &8┃ &fBest: &#FCE300%best%"
+  height-low: "&cOnly %fall% blocks. You need %height%."
+  chain-hit: "&#00FC00&lSMASH &fChain: &#FCE300%streak% &8┃ &fBest: &#FCE300%best%"
+  chain-lost: "&cYou landed after %number%. &8┃ &fBest: &#FCE300%best%"
+  shield-up: "&cThe shield is up. Use your axe."
+  shield-broken: "&#00FC00&lSHIELD BROKEN &fSmash it now."
+  shield-hit: "&#00FC00&lSMASH &fAfter &#FCE300%time%s &8┃ &fStreak: &#FCE300%streak% &8┃ &fBest: &#FCE300%best%"
+  shield-late: "&cToo slow. The shield is up again."
+  switch-sword: "&fHit with: &#FCE300&lSWORD"
+  switch-axe: "&fHit with: &#FCE300&lAXE"
+  switch-mace: "&fHit with: &#FCE300&lMACE"
+  switch-sword-hit: "&fHit with: &#FCE300&lSWORD &8┃ &f&#FCE300%time% ms &8┃ &fStreak: &#FCE300%streak% &8┃ &fBest: &#FCE300%best%"
+  switch-axe-hit: "&fHit with: &#FCE300&lAXE &8┃ &f&#FCE300%time% ms &8┃ &fStreak: &#FCE300%streak% &8┃ &fBest: &#FCE300%best%"
+  switch-mace-hit: "&fHit with: &#FCE300&lMACE &8┃ &f&#FCE300%time% ms &8┃ &fStreak: &#FCE300%streak% &8┃ &fBest: &#FCE300%best%"
+  switch-wrong: "&cWrong weapon."
+  drop-ready: "&fGet ready."
+  drop-go: "&fHeight: &#FCE300%height%"
+  drop-hit: "&#00FC00&lSMASH &fDamage: &#FCE300%damage% &8┃ &fStreak: &#FCE300%streak% &8┃ &fBest: &#FCE300%best%"
+  drop-miss: "&cYou landed. &8┃ &fBest: &#FCE300%best%"
+  survive-time: "&fTime: &#FCE300%time%s &8┃ &fYour hearts: &#FCE300%you%"
+  survive-over: "&#FC0000&lPRACTICE &r&7» &fYou survived &#FCE300%time%s&f, best: &#FCE300%best%s&f."
+  bot-two: "&#FC0000&lTWO BOTS"
+  bot-step: "&#FC0000&lSTEP %step%"
+  duo-won: "&#FC0000&lPRACTICE &r&7» &fYou beat both bots in &#FCE300%time%&f."
+  duo-lost: "&#FC0000&lPRACTICE &r&7» &fThe bots won with &#FCE300%hearts% &fhearts left."
+  ladder-next: "&#FC0000&lPRACTICE &r&7» &fStep &#FCE300%step% &fdone in &#FCE300%time%&f. The next one is harder."
+  ladder-over: "&#FC0000&lPRACTICE &r&7» &fYou lost on step &#FCE300%step%&f, best: &#FCE300%best%&f."
+  dummy: "&7Dummy"
+  bot-easy: "&#00FC00&lEASY BOT"
+  bot-medium: "&#FCE300&lMEDIUM BOT"
+  bot-hard: "&#FC0000&lHARD BOT"
+  bot-ready: "&fGet ready"
+  bot-start: "&fFight!"
+  bot-totems: "&fYour totems: &#FCE300%you% &8┃ &fBot: &#FCE300%bot%"
+  bot-hearts: "&fYour hearts: &#FCE300%you% &8┃ &fBot: &#FCE300%bot%"
+  bot-won-hearts: "&#FC0000&lPRACTICE &r&7» %bot% &r&fwon with &#FCE300%hearts% &fhearts left."
+  bot-won: "&#FC0000&lPRACTICE &r&7» %bot% &r&fwon with &#FCE300%totems% &ftotems left."
+  bot-lost: "&#FC0000&lPRACTICE &r&7» &fYou beat the %bot% &r&fin &#FCE300%time%&f."
+
+  npc-text: "&#00A4FC&lKITS\n&7ᴋɪᴛ ʀᴏᴏᴍ ᴀɴᴅ ᴘʀᴀᴄᴛɪᴄᴇ\n&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FC◀"
+  jump-text: "&#FC0000&lCPVP FFA\n&7ᴊᴜᴍᴘ ᴅᴏᴡɴ"
+  npc-sword: "&#00A4FC&lSWORD FFA\n&7ᴏɴʟʏ ѕᴡᴏʀᴅ\n&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FC◀"
+  npc-mace: "&#00A4FC&lMACE FFA\n&7ᴊᴜᴍᴘ ᴀɴᴅ ѕᴍᴀѕʜ\n&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FC◀"
+  jump-sword: "&#FC0000&lSWORD FFA\n&7ᴊᴜᴍᴘ ᴅᴏᴡɴ"
+  jump-mace: "&#FC0000&lMACE FFA\n&7ᴊᴜᴍᴘ ᴅᴏᴡɴ"
+
+-----8<-----
+[15:56:37] read /plugins/ChickenSMPBoss/config.yml (6441 chars)
+-----8<-----
+# Gallus, the Blood King. He only comes when an admin uses /boss start.
+# Admins: /boss start (gate opens in front of you), stop [now], attack <name>, phase, sword [player], reload
+# Players: /boss join, /boss info
+name: "&#FC0000Gallus, the Blood King"
+# Size of the model. 1.3 = about 8 blocks tall, plus horns and flames.
+size: 1.3
+
+health:
+  base: 4000
+  # Added for every fighter after the first one.
+  per-player: 2500
+  # He rises again with this part of his health (0 = he does not rise again).
+  rebirth: 0.4
+  # Highest damage of a single hit, against one-hit weapons.
+  hit-cap: 80
+# How hard he hits. 1 = normal, 2 = twice as hard.
+damage: 1
+
+arena:
+  # Blocks around the gate. He does not follow anyone further than this.
+  radius: 45
+  # Players this close see the boss bar and hear the music.
+  bossbar: 70
+  # Seconds without a fighter until he goes home.
+  leave-after: 180
+  # Seconds until he goes home in any case.
+  time-limit: 1500
+  # Players he kills keep their items. Not if another player hit them shortly before.
+  keep-inventory: true
+  music: true
+  # Night with a full moon, only for players at the fight.
+  night: true
+  blocked-worlds: [afk, chickenauth_limbo, chickensmp_duels, chickensmp_dungeons, event_lobby]
+  # Worlds with a protected spawn: his attacks hurt there anyway. The protection itself stays on.
+  ignore-protection: [Spawn1]
+  # How worlds are called in chat.
+  world-names: {world: Overworld, world_nether: Nether, world_the_end: The End}
+
+# /boss join brings players to the edge of the fight.
+join:
+  enabled: false
+  # Seconds to stand still before the teleport.
+  wait: 5
+  # Blocks from the gate.
+  distance: 22
+
+rewards:
+  # Percent of all damage a player needs for a reward.
+  min-share: 1
+  # Best place first. Players get the reward of their place, everyone else gets the one below.
+  top:
+    '1':
+      text: "&#00FC00$10M &f+ &#FC00E3Cherry Key &f+ &#FC0000Bloodtalon"
+      # the sword of the boss
+      sword: true
+      commands:
+      - moneymanager add %player% 10000000
+      - keymanager add %player% cherry 1
+    '2-3':
+      text: "&#00FC00$5M &f+ &#FC0000Crimson Key"
+      commands:
+      - moneymanager add %player% 5000000
+      - keymanager add %player% crimson 1
+  everyone:
+    text: "&#00FC00$2M &f+ &#FCE300Supreme Key"
+    commands:
+    - moneymanager add %player% 2000000
+    - keymanager add %player% supreme 1
+  # Extra commands for the player with the last hit.
+  last-hit: []
+
+sword:
+  name: "&#FC0000&lBLOODTALON"
+  lore:
+  - "&7Boss Weapon"
+  - ""
+  - "&#FC0000Information"
+  - "&fThe sword of Gallus,"
+  - "&fthe Blood King."
+  - "&fOnly the best fighter"
+  - "&fcan win it."
+
+messages:
+  # to everyone
+  start: ""
+  start-join: "&#FC0000&lBOSS &r&7» &fUse &#FCE300/boss join &for click here to fight %name%&f."
+  defeated: ""
+  place: ""
+  sword: ""
+  # to players at the fight
+  title:
+    enter: "&#FC0000&lGALLUS"
+    enter-sub: "&fThe Blood King"
+    wings: "&#FC0000&lBLOOD WINGS"
+    wings-sub: "&fHe gets faster"
+    rebirth: "&#F97603&lREBORN"
+    rebirth-sub: "&fThe ground burns"
+    death: "&#00FC00&lVICTORY"
+    death-sub: "&fGallus is defeated"
+  staggered: "&#00FC00&lNOW! &fHe is down and takes 50% more damage"
+  ashes: "&#FC0000&lBOSS &r&7» &fHis heart still beats."
+  judge: "&#FC0000&lBOSS &r&7» &fThe sky opens. Leave the circle."
+  nobody: "&#FC0000&lBOSS &r&7» %name% &fleft. Nobody was there to fight."
+  time-up: "&#FC0000&lBOSS &r&7» %name% &fleft. The time is over."
+  called-back: "&#FC0000&lBOSS &r&7» %name% &fwas called back."
+  lost: ""
+  # to one player
+  your-place: "&#FC0000&lBOSS &r&7» &fYou are &#FCE300#%place% &fwith &#FCE300%damage% &fdamage. Reward: %reward%&f."
+  too-little: "&#FC0000&lBOSS &r&7» &fYou dealt &#FCE300%percent%% &fof the damage. You need &#FCE300%min%% &ffor a reward."
+  late: "&#FC0000&lBOSS &r&7» &fHere is your reward from the last boss fight: %reward%&f."
+  kept: "&#FC0000&lBOSS &r&7» &fYou kept your items. Use &#FCE300/boss join &fto return."
+  joining: "&7Teleporting in &#FCE300%time%s&7. Do not move."
+  arrived: "&#FC0000&lBOSS &r&7» &fYou can not be hurt for &#FCE3004s&f."
+  moved: "&cTeleport cancelled, you moved."
+  in-combat: "&cYou can not do this in combat."
+  cooldown: "&7Please wait &#FCE300%time%s&7."
+  already-there: "&cYou are already at the fight."
+  cannot-now: "&cYou can not do this now."
+  join-off: "&cTeleport is off. Walk to the fight."
+  no-place: "&cNo safe place found. Try again."
+  none: "&cThere is no boss right now."
+  none-admin: "&cThere is no boss right now. Use &#FCE300/boss start&c."
+  info: "&#FC0000&lBOSS &r&7» %name%&f, phase &#FCE300%phase%&f, &#FCE300%health%&f/&#FCE300%max% &fhealth, &#FCE300%world% %x% %y% %z%"
+  usage: "&cUse &#FCE300/boss join &cor &#FCE300/boss info&c."
+  # to admins
+  usage-admin: "&cUse &#FCE300/boss start, stop, join, info, attack, phase, sword, reload&c."
+  no-permission: "&cYou do not have permission."
+  only-players: "&cOnly players can do this."
+  no-player: "&cPlayer not found."
+  running: "&cThere is already a boss."
+  wrong-world: "&cThe boss can not fight in &#FCE300%world%&c. Go to another world."
+  peaceful: "&cThe boss can not fight on peaceful."
+  no-ground: "&cNo ground in front of you."
+  not-here: "&cA region or plugin blocks the boss here. Try another place."
+  stopped: "&#FC0000&lBOSS &r&7» &fThe boss goes home."
+  busy: "&cWait until he fights."
+  attack: "&#FC0000&lBOSS &r&7» &fAttack &#FCE300%attack%&f."
+  attacks: "&cUse one of these: &#FCE300%list%&c."
+  phase: "&#FC0000&lBOSS &r&7» &fNext phase."
+  sword-given: "&#FC0000&lBOSS &r&7» &#00FC99%player% &fgot &#FC0000Bloodtalon&f."
+  reloaded: "&#FC0000&lBOSS &r&7» &fConfig reloaded. Changes to the boss count from the next fight."
+  reloaded-problems: "&#FC0000&lBOSS &r&7» &fConfig reloaded with &#FCE300%count% &fproblems, see the console."
+
+# Short help above the hotbar, the first two times he uses an attack.
+hints:
+  stomp: "&#FCE300Stomp &7» &fjump back"
+  thrust: "&#FCE300Thrust &7» &fstep out of the lane"
+  leap: "&#FCE300Leap &7» &fleave the circle, jump over the ring"
+  spikes: "&#FCE300Spikes &7» &fstand between the rows"
+  volley: "&#FCE300Blades &7» &fblock or hide behind something"
+  rain: "&#FCE300Sword rain &7» &fkeep moving"
+  whirl: "&#FCE300Whirl &7» &frun away"
+  dive: "&#FCE300Dive &7» &fleave the circle, jump over the ring"
+  judge: "&#FCE300Judgement &7» &fget far away, jump over the ring"
+
+-----8<-----
