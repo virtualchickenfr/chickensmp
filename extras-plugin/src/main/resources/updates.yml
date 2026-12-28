@@ -2,6 +2,20 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2026-12-28b"
+    title: "TEAM DUELS"
+    date: "28 December 2026"
+    entries:
+      - icon: netherite_sword
+        name: "2V2 AND 3V3"
+        text:
+          - "Open &#FCE300/duel &7and pick a mode. Play"
+          - "alone or together with your team."
+      - icon: player_head
+        name: "YOUR TEAM"
+        text:
+          - "&#FCE300/duel invite <player> &7makes a team."
+          - "Teams can also challenge each other."
   - id: "2026-12-28a"
     title: "NEW COMMANDS"
     date: "28 December 2026"

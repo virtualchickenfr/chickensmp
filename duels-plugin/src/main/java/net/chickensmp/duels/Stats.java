@@ -20,13 +20,17 @@ final class Stats {
         y = YamlConfiguration.loadConfiguration(file);
     }
 
-    void result(UUID w, String wn, UUID l, String ln) {
-        y.set(w + ".name", wn);
-        y.set(l + ".name", ln);
-        y.set(w + ".wins", y.getInt(w + ".wins") + 1);
-        y.set(w + ".streak", y.getInt(w + ".streak") + 1);
-        y.set(l + ".losses", y.getInt(l + ".losses") + 1);
-        y.set(l + ".streak", 0);
+    void result(List<UUID> winners, List<UUID> losers) {
+        for (UUID w : winners) {
+            y.set(w + ".name", pl.name(w));
+            y.set(w + ".wins", y.getInt(w + ".wins") + 1);
+            y.set(w + ".streak", y.getInt(w + ".streak") + 1);
+        }
+        for (UUID l : losers) {
+            y.set(l + ".name", pl.name(l));
+            y.set(l + ".losses", y.getInt(l + ".losses") + 1);
+            y.set(l + ".streak", 0);
+        }
         try {
             y.save(file);
         } catch (IOException e) {

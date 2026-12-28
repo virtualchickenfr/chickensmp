@@ -2,13 +2,17 @@ package net.chickensmp.duels;
 
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.UUID;
 import java.util.concurrent.CompletableFuture;
 import org.bukkit.Bukkit;
+import org.bukkit.Color;
 import org.bukkit.GameMode;
 import org.bukkit.Location;
+import org.bukkit.Particle;
 import org.bukkit.Sound;
 import org.bukkit.attribute.Attribute;
 import org.bukkit.entity.Entity;
@@ -16,38 +20,52 @@ import org.bukkit.entity.Item;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 
-/** One duel from the match until both players are out again. */
+/** One duel (1v1, 2v2 or 3v3) from the match until everybody is out again. */
 final class Duel {
     enum State { LOADING, COUNTDOWN, FIGHT, LOOT, OVER }
 
     final DuelsPlugin pl;
     final Arena arena;
-    final UUID a, b;
+    final List<UUID> a, b;
+    /** Dead, or already gone back with the loot. */
+    final Set<UUID> out = new HashSet<>();
     final Map<UUID, Location> back = new HashMap<>(), safe = new HashMap<>(), start = new HashMap<>();
     State state = State.LOADING;
-    UUID winner;
+    private List<UUID> winner;
     int seconds;
 
-    Duel(DuelsPlugin pl, Arena arena, Player a, Player b) {
+    Duel(DuelsPlugin pl, Arena arena, List<UUID> a, List<UUID> b) {
         this.pl = pl;
         this.arena = arena;
-        this.a = a.getUniqueId();
-        this.b = b.getUniqueId();
+        this.a = List.copyOf(a);
+        this.b = List.copyOf(b);
     }
 
-    UUID other(UUID u) { return u.equals(a) ? b : a; }
-    /** Is the player still part of it (not the one who lost)? */
-    boolean in(UUID u) { return state != State.OVER && (state != State.LOOT || u.equals(winner)); }
+    int size() { return a.size(); }
+    private List<UUID> all() {
+        List<UUID> l = new ArrayList<>(a);
+        l.addAll(b);
+        return l;
+    }
+    private List<UUID> team(UUID u) { return a.contains(u) ? a : b; }
+    private List<UUID> enemies(UUID u) { return a.contains(u) ? b : a; }
+    boolean mates(UUID x, UUID y) { return !x.equals(y) && team(x) == team(y); }
+    /** Is the player still part of it (not dead, not one of those who lost)? */
+    boolean in(UUID u) { return state != State.OVER && !out.contains(u) && (state != State.LOOT || winner.contains(u)); }
     boolean locked() { return state == State.COUNTDOWN; }
 
-    List<Player> players() {
+    private List<Player> alive(List<UUID> t) {
         List<Player> l = new ArrayList<>();
-        for (UUID u : List.of(a, b)) {
+        for (UUID u : t) {
             Player p = Bukkit.getPlayer(u);
             if (p != null && in(u)) l.add(p);
         }
         return l;
     }
+
+    List<Player> players() { return alive(all()); }
+
+    private String names(List<UUID> t) { return String.join("&f, &#00FC99", t.stream().map(pl::name).toList()); }
 
     // ------------------------------------------------------------ start
 
@@ -57,9 +75,12 @@ final class Duel {
                 free();
                 return;
             }
-            Player x = Bukkit.getPlayer(a), y = Bukkit.getPlayer(b);
-            Location[] s = arena.spots();
-            boolean ok = s != null && x != null && y != null && pl.problem(x, this) == null && pl.problem(y, this) == null;
+            Location[][] s = arena.spots(size());
+            boolean ok = s != null;
+            for (UUID u : all()) {
+                Player p = Bukkit.getPlayer(u);
+                if (p == null || pl.problem(p, this) != null) ok = false;
+            }
             if (!ok) {
                 if (s == null) pl.getLogger().warning("No start spots in the arena " + arena.id);
                 cancel(false);
@@ -67,9 +88,15 @@ final class Duel {
             }
             state = State.COUNTDOWN;
             seconds = Math.max(1, pl.getConfig().getInt("countdown-seconds", 5)) + 1;
-            CompletableFuture.allOf(enter(x, s[0]), enter(y, s[1])).thenRun(() -> Bukkit.getScheduler().runTask(pl, () -> {
+            List<CompletableFuture<Boolean>> tps = new ArrayList<>();
+            for (int i = 0; i < size(); i++) {
+                tps.add(enter(Bukkit.getPlayer(a.get(i)), s[0][i]));
+                tps.add(enter(Bukkit.getPlayer(b.get(i)), s[1][i]));
+            }
+            CompletableFuture.allOf(tps.toArray(CompletableFuture[]::new)).thenRun(() -> Bukkit.getScheduler().runTask(pl, () -> {
                 if (state != State.COUNTDOWN) return;
-                for (UUID u : List.of(a, b)) {
+                for (UUID u : all()) {
+                    if (out.contains(u)) continue;
                     Player p = Bukkit.getPlayer(u);
                     if (p == null || p.getWorld() != arena.world()) {
                         cancel(true);
@@ -118,12 +145,12 @@ final class Duel {
                 seconds--;
                 for (Player p : players()) {
                     if (seconds > 0) {
-                        pl.title(p, "&#FCE300&l" + seconds, "&fDuel against &#00FC99" + pl.name(other(p.getUniqueId())), 25);
+                        pl.title(p, "&#FCE300&l" + seconds, (size() == 1 ? "&fDuel against &#00FC99" : "&fAgainst &#00FC99") + names(enemies(p.getUniqueId())), 25);
                         p.playSound(p.getLocation(), Sound.BLOCK_NOTE_BLOCK_HAT, 1f, 1f);
                     } else {
                         pl.title(p, "&#FC0000&lFIGHT", "&7" + arena.name, 25);
                         p.playSound(p.getLocation(), Sound.ENTITY_ENDER_DRAGON_GROWL, 0.5f, 1.4f);
-                        p.sendMessage(pl.msg("start"));
+                        p.sendMessage(pl.msg(size() == 1 ? "start" : "start-team"));
                     }
                 }
                 if (seconds <= 0) {
@@ -136,20 +163,41 @@ final class Duel {
                 int max = pl.getConfig().getInt("max-seconds", 600), glow = pl.getConfig().getInt("glow-after-seconds", 180);
                 for (Player p : players()) {
                     if (seconds >= glow && !p.isGlowing()) p.setGlowing(true);
-                    Player o = Bukkit.getPlayer(other(p.getUniqueId()));
-                    if (o != null) p.sendActionBar(pl.color("&#00FC99" + o.getName() + " &#FC0000" + Math.max(1, Math.round(o.getHealth() + o.getAbsorptionAmount())) + " HP &8• &7" + clock(max - seconds)));
+                    p.sendActionBar(pl.color(bar(p) + " &8• &7" + clock(max - seconds)));
                 }
                 if (seconds >= max) draw();
             }
             case LOOT -> {
                 seconds--;
-                Player w = Bukkit.getPlayer(winner);
-                if (w == null) return;
-                w.sendActionBar(pl.color("&7You go back in &#FCE300" + seconds + "s &8• &#FCE300/duel leave"));
+                for (Player w : players()) w.sendActionBar(pl.color("&7You go back in &#FCE300" + seconds + "s &8• &#FCE300/duel leave"));
                 if (seconds <= 0) leave();
             }
             default -> { }
         }
+    }
+
+    /** Health of everybody else: own team in green, enemies in red. */
+    private String bar(Player p) {
+        UUID u = p.getUniqueId();
+        List<String> l = new ArrayList<>();
+        if (size() == 1) {
+            for (Player o : alive(enemies(u))) l.add("&#00FC99" + o.getName() + " &#FC0000" + hp(o) + " HP");
+        } else {
+            for (Player o : alive(team(u))) if (o != p) l.add("&#00FC00" + o.getName() + " &f" + hp(o));
+            for (Player o : alive(enemies(u))) l.add("&#FC0000" + o.getName() + " &f" + hp(o));
+        }
+        return String.join(" &8• ", l);
+    }
+
+    private static long hp(Player o) { return Math.max(1, Math.round(o.getHealth() + o.getAbsorptionAmount())); }
+
+    private static final Particle.DustOptions MATE = new Particle.DustOptions(Color.fromRGB(0x00FC00), 1f);
+
+    /** A small green mark above the own team, only for the team. */
+    void marks() {
+        if (size() == 1 || state != State.COUNTDOWN && state != State.FIGHT) return;
+        for (Player p : players()) for (Player o : alive(team(p.getUniqueId()))) if (o != p && o.getWorld() == p.getWorld() && !o.isInvisible())
+            p.spawnParticle(Particle.DUST, o.getLocation().add(0, o.getHeight() + 0.75, 0), 3, 0.06, 0.06, 0.06, 0, MATE, true);
     }
 
     private static String clock(int s) { return Math.max(0, s) / 60 + ":" + String.format("%02d", Math.max(0, s) % 60); }
@@ -200,27 +248,60 @@ final class Duel {
 
     /** One player died (or logged out, which kills him). */
     void lost(Player loser) {
-        if (state != State.FIGHT && state != State.COUNTDOWN) return;
-        UUID w = other(loser.getUniqueId());
-        winner = w;
+        UUID l = loser.getUniqueId();
+        if (state != State.FIGHT && state != State.COUNTDOWN || !out.add(l)) return;
+        loser.setGlowing(false);
+        pl.forget(l);
+        pl.duels.remove(l, this);
+        List<UUID> own = team(l), foe = enemies(l);
+        if (!alive(own).isEmpty()) {
+            for (Player p : players()) {
+                p.sendMessage(pl.msg("fallen", "%player%", loser.getName(), "%left%", alive(team(p.getUniqueId())).size() + "v" + alive(enemies(p.getUniqueId())).size()));
+                p.playSound(p.getLocation(), own.contains(p.getUniqueId()) ? Sound.ENTITY_WITHER_HURT : Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.6f, 1f);
+            }
+            loser.sendMessage(pl.msg("fallen-you"));
+            agreed();
+            return;
+        }
+        winner = foe;
         state = State.LOOT;
         seconds = Math.max(5, pl.getConfig().getInt("loot-seconds", 60));
-        loser.setGlowing(false);
-        pl.forget(loser.getUniqueId());
-        pl.stats.result(w, pl.name(w), loser.getUniqueId(), loser.getName());
-        Bukkit.broadcast(pl.msg("result", "%winner%", pl.name(w), "%loser%", loser.getName()));
-        Player p = Bukkit.getPlayer(w);
-        if (p == null) {
+        pl.stats.result(foe, own);
+        Bukkit.broadcast(pl.msg(size() == 1 ? "result" : "result-team", "%winner%", names(foe), "%loser%", names(own), "%mode%", size() + "v" + size()));
+        List<Player> w = players();
+        if (w.isEmpty()) {
             leave();
             return;
         }
-        p.setGlowing(false);
-        p.setFireTicks(0);
-        if (!p.isDead()) p.setHealth(p.getAttribute(Attribute.MAX_HEALTH).getValue());
-        pl.title(p, "&#00FC00&lYOU WON", "&fTake the loot", 50);
-        p.playSound(p.getLocation(), Sound.UI_TOAST_CHALLENGE_COMPLETE, 0.8f, 1f);
-        p.sendMessage(pl.msg("won", "%seconds%", String.valueOf(seconds)));
-        Bukkit.getScheduler().runTask(pl, this::keepItems);
+        for (Player p : w) {
+            p.setGlowing(false);
+            p.setFireTicks(0);
+            if (!p.isDead()) p.setHealth(p.getAttribute(Attribute.MAX_HEALTH).getValue());
+            pl.title(p, "&#00FC00&lYOU WON", "&fTake the loot", 50);
+            p.playSound(p.getLocation(), Sound.UI_TOAST_CHALLENGE_COMPLETE, 0.8f, 1f);
+            p.sendMessage(pl.msg("won", "%seconds%", String.valueOf(seconds)));
+        }
+        Bukkit.getScheduler().runTask(pl, () -> { // the drops of the last one are there now
+            if (state != State.LOOT) return;
+            returnFallen(winner);
+            keepItems();
+        });
+    }
+
+    /** What fallen players dropped and nobody picked up goes back to them. */
+    private void returnFallen(List<UUID> team) {
+        Map<UUID, List<ItemStack>> back = new HashMap<>();
+        for (Item i : items()) {
+            UUID o = pl.dropper(i);
+            if (o == null || !team.contains(o) || !out.contains(o)) continue;
+            back.computeIfAbsent(o, k -> new ArrayList<>()).add(i.getItemStack());
+            i.remove();
+        }
+        back.forEach((u, l) -> {
+            Player p = Bukkit.getPlayer(u);
+            if (p != null) p.sendMessage(pl.msg("fallen-back"));
+            pl.deliver(u, l);
+        });
     }
 
     /** Loot can't burn, explode or disappear. */
@@ -240,20 +321,38 @@ final class Duel {
         return l;
     }
 
-    /** The winner goes back and gets everything that still lies around. */
+    /** One winner goes back early. The last one takes everything that still lies around. */
+    void leave(Player p) {
+        UUID u = p.getUniqueId();
+        if (state != State.LOOT || !in(u)) return;
+        if (players().size() <= 1) {
+            leave();
+            return;
+        }
+        out.add(u);
+        pl.duels.remove(u, this);
+        home(p, List.of());
+        p.sendMessage(pl.msg("back"));
+    }
+
+    /** The winners go back and share everything that still lies around. */
     void leave() {
         if (state != State.LOOT) return;
-        Player p = Bukkit.getPlayer(winner);
+        returnFallen(winner);
+        List<Player> w = players();
         List<ItemStack> rest = new ArrayList<>();
         for (Item i : items()) {
             rest.add(i.getItemStack());
             i.remove();
         }
         state = State.OVER;
-        if (p != null) {
-            home(p, rest);
-            p.sendMessage(pl.msg("back"));
-        } else if (!rest.isEmpty()) pl.stash(winner, rest);
+        for (int k = 0; k < w.size(); k++) {
+            List<ItemStack> share = new ArrayList<>();
+            for (int i = k; i < rest.size(); i += w.size()) share.add(rest.get(i));
+            home(w.get(k), share);
+            w.get(k).sendMessage(pl.msg("back"));
+        }
+        if (w.isEmpty() && !rest.isEmpty()) pl.stash(winner.getFirst(), rest);
         close();
     }
 
@@ -270,19 +369,21 @@ final class Duel {
     }
 
     private UUID offer; // who offered a draw
+    private final Set<UUID> yes = new HashSet<>();
     private long offerUntil, offerAgain;
 
-    /** /draw: the first one offers, the other one agrees with the same command. Nobody can end a fight alone. */
-    void draw(Player p, boolean yes) {
+    /** /draw: one offers, everybody who still fights has to agree with the same command. Nobody can end a fight alone. */
+    void draw(Player p, boolean agree) {
         UUID u = p.getUniqueId();
         long now = System.currentTimeMillis();
-        boolean open = offer != null && now < offerUntil;
-        Player o = Bukkit.getPlayer(other(u));
-        if (state != State.FIGHT || o == null || p.isDead() || o.isDead()) {
+        boolean open = offer != null && now < offerUntil, team = size() > 1;
+        List<Player> others = players();
+        others.remove(p);
+        if (state != State.FIGHT || p.isDead() || others.isEmpty() || others.stream().anyMatch(Player::isDead)) {
             pl.fail(p, "draw-not-now");
             return;
         }
-        if (!yes) {
+        if (!agree) {
             if (!open || offer.equals(u)) {
                 pl.fail(p, "draw-none");
                 return;
@@ -290,28 +391,42 @@ final class Duel {
             offer = null;
             offerAgain = now + 30_000;
             p.sendMessage(pl.msg("draw-denied-you"));
-            o.sendMessage(pl.msg("draw-denied", "%player%", p.getName()));
-        } else if (open && !offer.equals(u)) {
-            for (Player x : players()) x.sendMessage(pl.msg("draw-agreed"));
-            both();
+            for (Player o : others) o.sendMessage(pl.msg("draw-denied", "%player%", p.getName()));
+        } else if (open && yes.contains(u)) {
+            pl.fail(p, team ? "draw-waiting-team" : "draw-waiting");
         } else if (open) {
-            pl.fail(p, "draw-waiting");
+            yes.add(u);
+            if (!agreed()) for (Player x : players()) x.sendMessage(pl.msg("draw-yes", "%player%", p.getName(), "%count%", yes.stream().filter(this::in).count() + "/" + players().size()));
         } else if (now < offerAgain) {
             pl.fail(p, "draw-again", "%seconds%", String.valueOf((offerAgain - now + 999) / 1000));
         } else {
             offer = u;
+            yes.clear();
+            yes.add(u);
             offerUntil = now + 30_000;
             offerAgain = offerUntil;
-            p.sendMessage(pl.msg("draw-sent", "%player%", o.getName()));
-            o.sendMessage(pl.msg("draw-offer", "%player%", p.getName()).append(pl.button("&#00FC00&l[ACCEPT]", "/draw", "&fBoth keep their items"))
-                .append(net.kyori.adventure.text.Component.space()).append(pl.button("&#FC0000&l[DECLINE]", "/draw no", "&fFight on")));
-            o.playSound(o.getLocation(), Sound.BLOCK_NOTE_BLOCK_BELL, 0.8f, 1.2f);
+            p.sendMessage(pl.msg("draw-sent", "%player%", team ? "everyone" : others.getFirst().getName()));
+            for (Player o : others) {
+                o.sendMessage(pl.msg(team ? "draw-offer-team" : "draw-offer", "%player%", p.getName()).append(pl.button("&#00FC00&l[ACCEPT]", "/draw", team ? "&fEverybody keeps the items" : "&fBoth keep their items"))
+                    .append(net.kyori.adventure.text.Component.space()).append(pl.button("&#FC0000&l[DECLINE]", "/draw no", "&fFight on")));
+                o.playSound(o.getLocation(), Sound.BLOCK_NOTE_BLOCK_BELL, 0.8f, 1.2f);
+            }
         }
+    }
+
+    /** Ends the duel if everybody who still fights wants the draw. */
+    private boolean agreed() {
+        List<Player> l = players();
+        if (state != State.FIGHT || offer == null || System.currentTimeMillis() >= offerUntil || l.isEmpty()) return false;
+        for (Player x : l) if (!yes.contains(x.getUniqueId())) return false;
+        for (Player x : l) x.sendMessage(pl.msg(size() == 1 ? "draw-agreed" : "draw-agreed-team"));
+        both();
+        return true;
     }
 
     /** The time is over. */
     void draw() {
-        for (Player p : players()) p.sendMessage(pl.msg("draw"));
+        for (Player p : players()) p.sendMessage(pl.msg(size() == 1 ? "draw" : "draw-team"));
         both();
     }
 
@@ -322,16 +437,19 @@ final class Duel {
         if (entered) both();
         else {
             state = State.OVER;
-            for (UUID u : List.of(a, b)) pl.forget(u);
+            for (UUID u : all()) pl.forget(u);
             close();
         }
     }
 
-    /** Both go back, thrown items go to the one who threw them. */
+    /** Everybody goes back, items on the ground go to the one who dropped them. */
     private void both() {
-        Map<UUID, List<ItemStack>> rest = new HashMap<>(Map.of(a, new ArrayList<>(), b, new ArrayList<>()));
+        returnFallen(all());
+        Map<UUID, List<ItemStack>> rest = new HashMap<>();
+        for (UUID u : all()) rest.put(u, new ArrayList<>());
         for (Item i : items()) {
-            List<ItemStack> l = i.getThrower() == null ? null : rest.get(i.getThrower());
+            UUID o = pl.dropper(i);
+            List<ItemStack> l = rest.get(o != null ? o : i.getThrower());
             if (l == null) continue;
             l.add(i.getItemStack());
             i.remove();
@@ -339,17 +457,16 @@ final class Duel {
         List<Player> here = players();
         state = State.OVER;
         for (Player p : here) {
-            if (p.isDead()) pl.stash(p.getUniqueId(), rest.get(p.getUniqueId()));
-            else home(p, rest.get(p.getUniqueId()));
-            rest.remove(p.getUniqueId());
+            List<ItemStack> l = rest.remove(p.getUniqueId());
+            if (p.isDead()) pl.stash(p.getUniqueId(), l);
+            else home(p, l);
         }
-        rest.forEach((u, l) -> { if (!l.isEmpty()) pl.stash(u, l); });
+        rest.forEach(pl::deliver);
         close();
     }
 
     private void close() {
-        pl.duels.remove(a, this);
-        pl.duels.remove(b, this);
+        for (UUID u : all()) pl.duels.remove(u, this);
         free();
     }
 

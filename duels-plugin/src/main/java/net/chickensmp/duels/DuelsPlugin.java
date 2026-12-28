@@ -6,8 +6,6 @@ import java.time.Duration;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
-import java.util.Iterator;
-import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -25,32 +23,34 @@ import org.bukkit.GameMode;
 import org.bukkit.GameRule;
 import org.bukkit.GameRules;
 import org.bukkit.Location;
+import org.bukkit.NamespacedKey;
 import org.bukkit.Sound;
 import org.bukkit.World;
 import org.bukkit.WorldCreator;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandSender;
 import org.bukkit.configuration.file.YamlConfiguration;
+import org.bukkit.entity.Item;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.metadata.MetadataValue;
+import org.bukkit.persistence.PersistentDataType;
 import org.bukkit.plugin.java.JavaPlugin;
 
-/** /duel: 1v1 with your own items in a big natural arena, with no way out before it is decided. */
+/** /duel: 1v1, 2v2 and 3v3 with your own items in a big natural arena, with no way out before it is decided. */
 public final class DuelsPlugin extends JavaPlugin {
     private static final LegacyComponentSerializer LEGACY = LegacyComponentSerializer.builder().character('&').hexColors().build();
     World world;
     Stats stats;
     Screens screens;
+    Teams teams;
+    private NamespacedKey dropKey;
     boolean stopping;
     final List<Arena> arenas = new ArrayList<>();
     final Map<UUID, Duel> duels = new HashMap<>();
     /** Players this plugin is teleporting right now. */
     final Set<UUID> moving = new HashSet<>();
     final Map<UUID, Long> combat = new HashMap<>();
-    private final LinkedHashSet<UUID> queue = new LinkedHashSet<>();
-    private final Map<UUID, Map<UUID, Long>> requests = new HashMap<>(); // challenged -> challenger -> until
-    private final Map<UUID, Long> told = new HashMap<>();
     private File backFile, stashFile;
     private YamlConfiguration backs, stash;
 
@@ -61,6 +61,8 @@ public final class DuelsPlugin extends JavaPlugin {
         stash = YamlConfiguration.loadConfiguration(stashFile = new File(getDataFolder(), "stash.yml"));
         stats = new Stats(this);
         screens = new Screens(this);
+        teams = new Teams(this);
+        dropKey = new NamespacedKey(this, "dropper");
         world = new WorldCreator(getConfig().getString("world", "chickensmp_duels")).seed(getConfig().getLong("seed")).generateStructures(false).createWorld();
         rules(world);
         YamlConfiguration built = YamlConfiguration.loadConfiguration(new File(getDataFolder(), "built.yml"));
@@ -77,6 +79,7 @@ public final class DuelsPlugin extends JavaPlugin {
         getServer().getPluginManager().registerEvents(new Guard(this), this);
         Bukkit.getScheduler().runTaskTimer(this, () -> new HashSet<>(duels.values()).forEach(Duel::second), 20L, 20L);
         Bukkit.getScheduler().runTaskTimer(this, () -> new HashSet<>(duels.values()).forEach(Duel::watch), 1L, 1L);
+        Bukkit.getScheduler().runTaskTimer(this, () -> new HashSet<>(duels.values()).forEach(Duel::marks), 4L, 4L);
         Bukkit.getScheduler().runTaskTimer(this, this::tidy, 100L, 100L);
         Bukkit.getScheduler().runTaskLater(this, this::buildNext, 100L);
         for (Player p : Bukkit.getOnlinePlayers()) welcome(p);
@@ -200,131 +203,40 @@ public final class DuelsPlugin extends JavaPlugin {
         return null;
     }
 
-    private String noArena() { return arenas.stream().anyMatch(a -> a.state == Arena.State.USED || a.state == Arena.State.RESETTING) ? "no-arena" : "preparing"; }
-
-    boolean queued(UUID u) { return queue.contains(u); }
-
-    void join(Player p) {
-        UUID u = p.getUniqueId();
-        if (queue.contains(u)) {
-            unqueue(p);
-            return;
-        }
-        String why = problem(p, null);
-        if (why != null) {
-            fail(p, why);
-            return;
-        }
-        queue.add(u);
-        p.sendMessage(msg("queue-join"));
-        p.playSound(p.getLocation(), Sound.BLOCK_NOTE_BLOCK_PLING, 0.7f, 1.4f);
-        match();
-        long now = System.currentTimeMillis();
-        if (queue.contains(u) && now - told.getOrDefault(u, 0L) > getConfig().getLong("announce-seconds", 60) * 1000) {
-            told.put(u, now);
-            Component c = msg("searching", "%player%", p.getName()).append(button("&#00FC00&l[JOIN]", "/duel queue", "&fFight with your own items"));
-            for (Player o : Bukkit.getOnlinePlayers()) if (o != p && !duels.containsKey(o.getUniqueId())) o.sendMessage(c);
-        }
-    }
+    String noArena() { return arenas.stream().anyMatch(a -> a.state == Arena.State.USED || a.state == Arena.State.RESETTING) ? "no-arena" : "preparing"; }
 
     Component button(String text, String cmd, String hover) {
         return color(text).clickEvent(ClickEvent.runCommand(cmd)).hoverEvent(HoverEvent.showText(color(hover)));
     }
 
-    void unqueue(Player p) {
-        if (queue.remove(p.getUniqueId())) p.sendMessage(msg("queue-leave"));
-        else fail(p, "nothing");
-    }
+    void match() { teams.match(); }
 
-    void drop(UUID u) {
-        queue.remove(u);
-        requests.remove(u);
-        requests.values().forEach(m -> m.remove(u));
-    }
-
-    /** Takes the first two players of the queue who can fight. */
-    void match() {
-        if (stopping) return;
-        while (true) {
-            Player first = null, second = null;
-            for (Iterator<UUID> it = queue.iterator(); it.hasNext(); ) {
-                Player p = Bukkit.getPlayer(it.next());
-                if (p == null) {
-                    it.remove();
-                    continue;
-                }
-                if (problem(p, null) != null) continue; // stays in the queue until he is back
-                if (first == null) first = p;
-                else {
-                    second = p;
-                    break;
-                }
-            }
-            if (second == null || !begin(first, second)) return;
-        }
-    }
-
-    private boolean begin(Player a, Player b) {
+    boolean begin(List<UUID> a, List<UUID> b) {
         Arena arena = freeArena();
         if (arena == null) return false;
-        drop(a.getUniqueId());
-        drop(b.getUniqueId());
         Duel d = new Duel(this, arena, a, b);
-        duels.put(a.getUniqueId(), d);
-        duels.put(b.getUniqueId(), d);
-        a.sendMessage(msg("found", "%player%", b.getName()));
-        b.sendMessage(msg("found", "%player%", a.getName()));
-        getLogger().info("Duel " + a.getName() + " vs " + b.getName() + " in " + arena.id);
+        List<UUID> all = new ArrayList<>(a);
+        all.addAll(b);
+        for (UUID u : all) {
+            teams.drop(u);
+            duels.put(u, d);
+        }
+        for (UUID u : all) {
+            List<UUID> foe = a.contains(u) ? b : a, own = a.contains(u) ? a : b;
+            String mates = String.join("&f, &#00FC99", own.stream().filter(x -> !x.equals(u)).map(this::name).toList()), foes = String.join("&f, &#00FC99", foe.stream().map(this::name).toList());
+            Bukkit.getPlayer(u).sendMessage(own.size() == 1 ? msg("found", "%player%", foes) : msg("found-team", "%mode%", d.size() + "v" + d.size(), "%team%", mates, "%player%", foes));
+        }
+        getLogger().info("Duel " + String.join(", ", a.stream().map(this::name).toList()) + " vs " + String.join(", ", b.stream().map(this::name).toList()) + " in " + arena.id);
         d.begin();
         return true;
     }
 
-    void challenge(Player p, String name) {
-        Player o = Bukkit.getPlayerExact(name);
-        if (o == null || !p.canSee(o)) fail(p, "not-online");
-        else if (o == p) fail(p, "self");
-        else if (problem(p, null) != null) fail(p, problem(p, null));
-        else if (duels.containsKey(o.getUniqueId())) fail(p, "other-busy", "%player%", o.getName());
-        else {
-            Long back = requests.getOrDefault(p.getUniqueId(), Map.of()).get(o.getUniqueId());
-            if (back != null && back > System.currentTimeMillis()) {
-                accept(p, o.getName());
-                return;
-            }
-            int s = getConfig().getInt("request-seconds", 60);
-            Long old = requests.computeIfAbsent(o.getUniqueId(), k -> new HashMap<>()).put(p.getUniqueId(), System.currentTimeMillis() + s * 1000L);
-            p.sendMessage(msg("request-sent", "%player%", o.getName(), "%seconds%", String.valueOf(s)));
-            if (old != null && old > System.currentTimeMillis()) return; // no spam
-            o.sendMessage(msg("request", "%player%", p.getName()).append(button("&#00FC00&l[ACCEPT]", "/duel accept " + p.getName(), "&fFight now")).append(Component.space())
-                .append(button("&#FC0000&l[DECLINE]", "/duel deny " + p.getName(), "&fNo duel")));
-            o.playSound(o.getLocation(), Sound.BLOCK_NOTE_BLOCK_BELL, 0.8f, 1.2f);
-        }
-    }
-
-    void accept(Player p, String name) {
-        Player o = Bukkit.getPlayerExact(name);
-        Long until = o == null ? null : requests.getOrDefault(p.getUniqueId(), new HashMap<>()).get(o.getUniqueId());
-        if (until == null || until < System.currentTimeMillis()) fail(p, "no-request");
-        else if (problem(p, null) != null) fail(p, problem(p, null));
-        else if (problem(o, null) != null) fail(p, "other-busy", "%player%", o.getName());
-        else if (!begin(o, p)) fail(p, noArena());
-    }
-
-    void deny(Player p, String name) {
-        Player o = Bukkit.getPlayerExact(name);
-        if (o == null || requests.getOrDefault(p.getUniqueId(), new HashMap<>()).remove(o.getUniqueId()) == null) fail(p, "no-request");
-        else {
-            p.sendMessage(msg("denied-you"));
-            o.sendMessage(msg("denied", "%player%", p.getName()));
-        }
-    }
-
     private void tidy() {
         long now = System.currentTimeMillis();
-        requests.values().forEach(m -> m.values().removeIf(t -> t < now));
-        requests.values().removeIf(Map::isEmpty);
+        teams.tidy(now);
         combat.values().removeIf(t -> now - t > 60_000);
         match();
+        for (Player p : Bukkit.getOnlinePlayers()) if (stash.contains(p.getUniqueId().toString()) && !duels.containsKey(p.getUniqueId())) welcome(p);
         // nobody stays in the duel world without a duel
         for (Player p : world.getPlayers()) if (!duels.containsKey(p.getUniqueId()) && !p.isDead() && !p.hasPermission("chickensmp.duels.admin")) welcome(p);
     }
@@ -392,6 +304,22 @@ public final class DuelsPlugin extends JavaPlugin {
         write(stash, stashFile);
     }
 
+    /** Items for somebody who is not in the duel any more. */
+    void deliver(UUID u, List<ItemStack> items) {
+        if (items == null || items.isEmpty()) return;
+        Player p = Bukkit.getPlayer(u);
+        if (p == null || p.isDead() || p.getWorld() == world || duels.containsKey(u) || blockedWorld(p)) stash(u, items);
+        else give(p, items);
+    }
+
+    void mark(Item i, UUID who) { i.getPersistentDataContainer().set(dropKey, PersistentDataType.STRING, who.toString()); }
+
+    /** Who dropped this when he died, or null. */
+    UUID dropper(Item i) {
+        String s = i.getPersistentDataContainer().get(dropKey, PersistentDataType.STRING);
+        return s == null ? null : UUID.fromString(s);
+    }
+
     void give(Player p, List<ItemStack> items) {
         if (items.isEmpty()) return;
         Map<Integer, ItemStack> over = p.getInventory().addItem(items.toArray(ItemStack[]::new));
@@ -426,21 +354,23 @@ public final class DuelsPlugin extends JavaPlugin {
         }
         Duel d = duels.get(p.getUniqueId());
         if (d != null) {
-            if (sub.equals("leave") && d.state == Duel.State.LOOT && p.getUniqueId().equals(d.winner)) d.leave();
+            if (sub.equals("leave") && d.state == Duel.State.LOOT && d.in(p.getUniqueId())) d.leave(p);
             else fail(p, "in-duel");
             return true;
         }
         switch (sub) {
             case "" -> screens.main(p);
-            case "queue", "join" -> join(p);
-            case "leave" -> unqueue(p);
-            case "accept", "deny", "decline" -> {
-                if (a.length < 2) fail(p, "no-request");
-                else if (sub.equals("accept")) accept(p, a[1]);
-                else deny(p, a[1]);
-            }
+            case "queue" -> teams.queue(p, a.length > 1 ? Teams.mode(a[1]) : 0);
+            case "1v1", "2v2", "3v3" -> teams.queue(p, Teams.mode(sub));
+            case "leave" -> teams.leave(p);
+            case "accept" -> { if (a.length < 2) fail(p, "no-request"); else teams.accept(p, a[1]); }
+            case "deny", "decline" -> { if (a.length < 2) fail(p, "no-request"); else teams.deny(p, a[1]); }
+            case "team", "party" -> screens.team(p);
+            case "invite" -> { if (a.length < 2) screens.team(p); else teams.invite(p, a[1]); }
+            case "join" -> { if (a.length < 2) teams.queue(p, 0); else teams.join(p, a[1]); }
+            case "kick" -> { if (a.length < 2) screens.team(p); else teams.kick(p, a[1]); }
             case "top" -> screens.top(p);
-            default -> challenge(p, a[0]);
+            default -> teams.challenge(p, a[0]);
         }
         return true;
     }
@@ -466,7 +396,7 @@ public final class DuelsPlugin extends JavaPlugin {
                 }
             }
             default -> {
-                s.sendMessage(color(raw("prefix") + "Queue &#FCE300" + queue.size() + "&f, duels &#FCE300" + new HashSet<>(duels.values()).size()));
+                s.sendMessage(color(raw("prefix") + "Queue &#FCE300" + teams.waiting() + "&f, duels &#FCE300" + new HashSet<>(duels.values()).size()));
                 for (Arena x : arenas) s.sendMessage(color("&f" + x.id + " &7" + x.state + " " + x.cx + " " + (x.floor + 8) + " " + x.cz + ", floor " + x.floor + ", wall " + x.wallTop + ", roof " + x.roof));
             }
         }
@@ -478,11 +408,13 @@ public final class DuelsPlugin extends JavaPlugin {
         if (c.getName().equals("draw")) return l;
         boolean admin = s.hasPermission("chickensmp.duels.admin");
         if (a.length == 1) {
-            l.addAll(List.of("queue", "leave", "top"));
+            l.addAll(List.of("queue", "2v2", "3v3", "team", "invite", "leave", "top"));
             if (admin) l.add("admin");
             for (Player p : Bukkit.getOnlinePlayers()) if (p != s && (!(s instanceof Player v) || v.canSee(p))) l.add(p.getName());
         } else if (a.length == 2 && admin && a[0].equalsIgnoreCase("admin")) l.addAll(List.of("status", "cancel", "tp", "reload"));
         else if (a.length == 3 && admin && a[1].equalsIgnoreCase("tp")) arenas.forEach(x -> l.add(x.id));
+        else if (a.length == 2 && a[0].equalsIgnoreCase("queue")) l.addAll(List.of("1v1", "2v2", "3v3"));
+        else if (a.length == 2 && a[0].equalsIgnoreCase("invite")) for (Player p : Bukkit.getOnlinePlayers()) if (p != s && (!(s instanceof Player v) || v.canSee(p))) l.add(p.getName());
         String t = a[a.length - 1].toLowerCase(Locale.ROOT);
         l.removeIf(x -> !x.toLowerCase(Locale.ROOT).startsWith(t));
         return l;

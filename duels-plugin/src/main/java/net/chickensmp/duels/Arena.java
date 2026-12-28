@@ -225,20 +225,29 @@ final class Arena {
         }));
     }
 
-    /** Two spots on opposite sides, looking at each other. */
-    Location[] spots() {
+    /** Spots on opposite sides, looking at each other: [side][player]. Team members stand next to each other. */
+    Location[][] spots(int n) {
         ThreadLocalRandom rnd = ThreadLocalRandom.current();
-        for (int i = 0; i < 300; i++) {
-            double a = rnd.nextDouble(Math.PI * 2), d = r * (i < 200 ? rnd.nextDouble(0.55, 0.75) : rnd.nextDouble(0.2, 0.8));
-            Location p = spot(a, d), q = spot(a + Math.PI, d);
-            if (p == null || q == null) continue;
-            p.setDirection(q.toVector().subtract(p.toVector()));
-            q.setDirection(p.toVector().subtract(q.toVector()));
-            p.setPitch(0);
-            q.setPitch(0);
-            return new Location[] {p, q};
+        for (int i = 0; i < 400; i++) {
+            double a = rnd.nextDouble(Math.PI * 2), d = r * (i < 250 ? rnd.nextDouble(0.55, 0.75) : rnd.nextDouble(0.2, 0.8));
+            Location[][] s = {side(a, d, n), side(a + Math.PI, d, n)};
+            if (s[0] == null || s[1] == null) continue;
+            for (int k = 0; k < 2; k++) for (Location l : s[k]) {
+                l.setDirection(s[1 - k][0].toVector().subtract(l.toVector()));
+                l.setPitch(0);
+            }
+            return s;
         }
         return null;
+    }
+
+    private Location[] side(double a, double d, int n) {
+        Location[] l = new Location[n];
+        for (int k = 0; k < n; k++) {
+            double off = (k == 0 ? 0 : k == 1 ? 1 : -1) * 3 / d; // 3 blocks to the left and right
+            if ((l[k] = spot(a + off, d)) == null) return null;
+        }
+        return l;
     }
 
     private Location spot(double a, double d) {

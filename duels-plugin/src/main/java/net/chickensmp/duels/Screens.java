@@ -10,6 +10,7 @@ import io.papermc.paper.registry.data.dialog.type.DialogType;
 import java.time.Duration;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.UUID;
 import java.util.function.BiConsumer;
 import net.kyori.adventure.text.event.ClickCallback;
 import org.bukkit.Bukkit;
@@ -23,17 +24,39 @@ final class Screens {
     Screens(DuelsPlugin pl) { this.pl = pl; }
 
     void main(Player p) {
-        Stats.Row r = pl.stats.of(p.getUniqueId());
-        boolean q = pl.queued(p.getUniqueId());
-        List<DialogBody> body = List.of(
-            text("&#FCE300&lHOW IT WORKS\n&fYou fight with &#FCE300your own items&f.\n&fThe loser drops everything, the winner takes it.\n&fThere is no way out until one of you wins.\n&fLogging out counts as a loss."),
-            text("&#00A4FC&lYOUR DUELS\n&fWins &#00FC00" + r.wins() + "   &fLosses &#FC0000" + r.losses() + "   &fStreak &#FCE300" + r.streak()));
+        UUID u = p.getUniqueId();
+        Stats.Row r = pl.stats.of(u);
+        int q = pl.teams.queued(u);
+        List<UUID> t = pl.teams.of(u);
+        List<DialogBody> body = List.of(text("&fFight with &#FCE300your own items&f. The losing side drops everything.\n&fNo way out until one side wins, logging out is a loss."
+            + "\n&fWins &#00FC00" + r.wins() + "   &fLosses &#FC0000" + r.losses() + "   &fStreak &#FCE300" + r.streak()
+            + (t.size() == 1 ? "" : "\n&fTeam &#00FC99" + pl.teams.names(t))));
         List<DialogInput> in = List.of(DialogInput.text("player", pl.color("&fPlayer name")).width(200).maxLength(20).initial("").build());
-        List<ActionButton> b = List.of(
-            button(q ? "&#FC0000Leave the queue" : "&#00FC00Find an opponent", (x, v) -> pl.join(x)),
-            button("&#FCE300Challenge player", (x, v) -> { if (v == null || v.isBlank()) main(x); else pl.challenge(x, v.trim()); }),
-            button("&#00A4FCTop duelists", (x, v) -> top(x)));
-        show(p, "&#FC0000&lDUELS", body, in, b, button("&fClose", (x, v) -> { }));
+        List<ActionButton> b = new ArrayList<>();
+        for (int n = 1; n <= Teams.MAX; n++) {
+            int m = n;
+            b.add(button((q == n ? "&#FC0000Leave " : "&#00FC00Play ") + n + "v" + n, (x, v) -> pl.teams.queue(x, m)));
+        }
+        b.add(button("&#FCE300Challenge", (x, v) -> { if (v == null || v.isBlank()) main(x); else pl.teams.challenge(x, v.trim()); }));
+        b.add(button("&#00FC99Your team", (x, v) -> team(x)));
+        b.add(button("&#00A4FCTop duelists", (x, v) -> top(x)));
+        show(p, "&#FC0000&lDUELS", body, in, b, 3, button("&fClose", (x, v) -> { }));
+    }
+
+    void team(Player p) {
+        UUID u = p.getUniqueId();
+        List<UUID> t = pl.teams.of(u);
+        boolean leads = pl.teams.leader(u).equals(u);
+        StringBuilder s = new StringBuilder("&#00FC99&lYOUR TEAM &7" + t.size() + "/" + Teams.MAX);
+        for (UUID m : t) s.append("\n&f").append(pl.name(m)).append(m.equals(t.getFirst()) && t.size() > 1 ? " &#FCE300Leader" : "");
+        List<DialogBody> body = List.of(text(s.toString()),
+            text("&fThe leader starts the duels for the whole team.\n&fYou can't hurt each other.\n&fIf your team wins, a fallen member gets back\n&fwhat nobody picked up."));
+        List<DialogInput> in = leads && t.size() < Teams.MAX ? List.of(DialogInput.text("player", pl.color("&fPlayer name")).width(200).maxLength(20).initial("").build()) : List.of();
+        List<ActionButton> b = new ArrayList<>();
+        if (!in.isEmpty()) b.add(button("&#00FC00Invite", (x, v) -> { if (v == null || v.isBlank()) team(x); else pl.teams.invite(x, v.trim()); }));
+        if (t.size() > 1) b.add(button("&#FC0000Leave team", (x, v) -> pl.teams.leaveTeam(x)));
+        b.add(button("&fRefresh", (x, v) -> team(x)));
+        show(p, "&#FC0000&lDUEL TEAM", body, in, b, b.size(), button("&fBack", (x, v) -> main(x)));
     }
 
     void top(Player p) {
@@ -41,21 +64,21 @@ final class Screens {
         int i = 0;
         for (Stats.Row r : pl.stats.top()) s.append("\n").append(++i == 1 ? "&#FCE300" : i == 2 ? "&f" : i == 3 ? "&#F97603" : "&7").append("#").append(i).append(" &f").append(r.name()).append(" &#00FC00").append(r.wins()).append(" &7/ &#FC0000").append(r.losses());
         if (i == 0) s.append("\n&7Nobody has won a duel yet.");
-        show(p, "&#FC0000&lTOP DUELISTS", List.of(text(s.toString())), List.of(), List.of(button("&fRefresh", (x, v) -> top(x))), button("&fBack", (x, v) -> main(x)));
+        show(p, "&#FC0000&lTOP DUELISTS", List.of(text(s.toString())), List.of(), List.of(button("&fRefresh", (x, v) -> top(x))), 1, button("&fBack", (x, v) -> main(x)));
     }
 
-    private DialogBody text(String s) { return DialogBody.plainMessage(pl.color(s), 300); }
+    private DialogBody text(String s) { return DialogBody.plainMessage(pl.color(s), 330); }
 
     private ActionButton button(String name, BiConsumer<Player, String> run) {
-        return ActionButton.builder(pl.color(name)).width(130).action(DialogAction.customClick((view, who) -> {
+        return ActionButton.builder(pl.color(name)).width(100).action(DialogAction.customClick((view, who) -> {
             String v = view.getText("player");
             if (who instanceof Player p) Bukkit.getScheduler().runTask(pl, () -> { if (!pl.duels.containsKey(p.getUniqueId())) run.accept(p, v); });
         }, CLICKS)).build();
     }
 
-    private void show(Player p, String title, List<DialogBody> body, List<DialogInput> in, List<ActionButton> b, ActionButton exit) {
+    private void show(Player p, String title, List<DialogBody> body, List<DialogInput> in, List<ActionButton> b, int columns, ActionButton exit) {
         p.showDialog(Dialog.create(r -> r.empty()
             .base(DialogBase.builder(pl.color(title)).canCloseWithEscape(true).pause(false).afterAction(DialogBase.DialogAfterAction.CLOSE).body(new ArrayList<>(body)).inputs(in).build())
-            .type(DialogType.multiAction(b).exitAction(exit).columns(1).build())));
+            .type(DialogType.multiAction(b).exitAction(exit).columns(columns).build())));
     }
 }

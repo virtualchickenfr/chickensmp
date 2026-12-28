@@ -10,6 +10,7 @@ import org.bukkit.Location;
 import org.bukkit.Material;
 import org.bukkit.block.Block;
 import org.bukkit.block.Container;
+import org.bukkit.entity.AreaEffectCloud;
 import org.bukkit.entity.EnderPearl;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.EntityType;
@@ -35,6 +36,7 @@ import org.bukkit.event.entity.EntityExplodeEvent;
 import org.bukkit.event.entity.EntityPickupItemEvent;
 import org.bukkit.event.entity.EntityPlaceEvent;
 import org.bukkit.event.entity.EntityPortalEvent;
+import org.bukkit.event.entity.ItemMergeEvent;
 import org.bukkit.event.entity.ItemSpawnEvent;
 import org.bukkit.event.entity.PlayerDeathEvent;
 import org.bukkit.event.entity.ProjectileLaunchEvent;
@@ -61,6 +63,7 @@ import org.bukkit.inventory.ItemStack;
 final class Guard implements Listener {
     private final DuelsPlugin pl;
     private final Set<UUID> kickedByServer = new java.util.HashSet<>();
+    private UUID dying;
 
     Guard(DuelsPlugin pl) { this.pl = pl; }
 
@@ -181,6 +184,14 @@ final class Guard implements Listener {
         if (d != null && !e.isCancelled()) d.lost(e.getPlayer());
     }
 
+    /** Marks everything this player drops now, see onItem. */
+    @EventHandler(priority = EventPriority.LOWEST)
+    public void onDeathMark(PlayerDeathEvent e) {
+        if (active(e.getPlayer()) == null) return;
+        dying = e.getPlayer().getUniqueId();
+        Bukkit.getScheduler().runTask(pl, () -> dying = null);
+    }
+
     /** The loot always drops here, whatever other plugins want. */
     @EventHandler(priority = EventPriority.HIGHEST)
     public void onDeathDrops(PlayerDeathEvent e) {
@@ -208,7 +219,7 @@ final class Guard implements Listener {
         Player p = e.getPlayer();
         UUID u = p.getUniqueId();
         boolean server = kickedByServer.remove(u) || pl.stopping || Bukkit.isStopping();
-        pl.drop(u);
+        pl.teams.quit(p);
         pl.combat.remove(u);
         Duel d = of(p);
         if (d == null) return;
@@ -221,7 +232,7 @@ final class Guard implements Listener {
                     if (d.state == Duel.State.FIGHT || d.state == Duel.State.COUNTDOWN) d.lost(p); // if the death event was swallowed
                 }
             }
-            case LOOT -> { if (u.equals(d.winner)) d.leave(); }
+            case LOOT -> d.leave(p);
             default -> { }
         }
     }
@@ -241,6 +252,15 @@ final class Guard implements Listener {
             Duel d = of(p);
             if (d == null || d.state != Duel.State.FIGHT) e.setCancelled(true);
         } else if (e.getEntity() instanceof Item) e.setCancelled(true); // items can't burn or explode
+    }
+
+    /** No damage between the members of a team (weapons, arrows, potions). */
+    @EventHandler(priority = EventPriority.LOWEST)
+    public void onTeamHit(EntityDamageByEntityEvent e) {
+        if (!(e.getEntity() instanceof Player v) || !here(v) || pl.getConfig().getBoolean("friendly-fire", false)) return;
+        Entity s = e.getDamager() instanceof Projectile q && q.getShooter() instanceof Entity x ? x : e.getDamager() instanceof AreaEffectCloud c && c.getSource() instanceof Entity y ? y : e.getDamager();
+        Duel d = of(v);
+        if (d != null && s instanceof Player p && of(p) == d && d.mates(v.getUniqueId(), p.getUniqueId())) e.setCancelled(true);
     }
 
     @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
@@ -333,7 +353,17 @@ final class Guard implements Listener {
     public void onHanging(HangingPlaceEvent e) { if (here(e.getEntity())) e.setCancelled(true); }
 
     @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
-    public void onItem(ItemSpawnEvent e) { if (here(e.getEntity())) Duel.keep(e.getEntity()); }
+    public void onItem(ItemSpawnEvent e) {
+        if (!here(e.getEntity())) return;
+        Duel.keep(e.getEntity());
+        if (dying != null) pl.mark(e.getEntity(), dying);
+    }
+
+    /** Loot of different players stays apart, so it can be given back. */
+    @EventHandler(priority = EventPriority.LOWEST)
+    public void onMerge(ItemMergeEvent e) {
+        if (here(e.getEntity()) && !java.util.Objects.equals(pl.dropper(e.getEntity()), pl.dropper(e.getTarget()))) e.setCancelled(true);
+    }
 
     @EventHandler(priority = EventPriority.HIGHEST, ignoreCancelled = true)
     public void onDrop(PlayerDropItemEvent e) {

@@ -1,4 +1,4 @@
-# ChickenSMP duels: both players fight with their own items, the loser drops everything, the winner takes it.
+# ChickenSMP duels (1v1, 2v2, 3v3): everybody fights with the own items, the losing side drops everything, the winners take it.
 # The arenas are natural terrain of this world (fixed seed) with a huge wall around it. They are built once and
 # put back into their old state after every duel.
 world: chickensmp_duels
@@ -23,6 +23,8 @@ max-seconds: 600
 # Time for the winner to pick up the loot (/duel leave = go back at once, everything left is collected).
 loot-seconds: 60
 request-seconds: 60
+# Can members of a team hurt each other with weapons, arrows and potions?
+friendly-fire: false
 # No queue and no challenge right after a fight outside.
 combat-seconds: 15
 # At most one "is looking for a duel" message per player in this time.
@@ -43,6 +45,23 @@ messages:
   found: "%prefix%Opponent found: &#00FC99%player%&f. Preparing the arena."
   request-sent: "%prefix%You challenged &#00FC99%player%&f. &7Valid for %seconds% seconds."
   request: "%prefix%&#00FC99%player% &fchallenges you to a duel. &7Own items, the winner takes everything. "
+  queue-join-team: "%prefix%Your team is in the &#FCE300%mode% &fqueue, &#FCE300%count% &fplayers. &7Own items, the winners take everything. Leave with &#FCE300/duel leave"
+  searching-team: "%prefix%&#00FC99%player% &fis looking for a &#FCE300%mode%&f, &#FCE300%count% &fplayers. "
+  found-team: "%prefix%&#FCE300%mode% &fwith &#00FC99%team% &fagainst &#00FC99%player%&f. Preparing the arena."
+  request-team: "%prefix%&#00FC99%player% &fchallenges your team to a &#FCE300%mode%&f: &#00FC99%team%&f. &7Own items, the winners take everything. "
+  start-team: "%prefix%Fight. &7There is no way out until one team wins or everybody agrees to a &#FCE300/draw&7."
+  result-team: "%prefix%&#00FC99%winner% &fwon a &#FCE300%mode% &fagainst &#00FC99%loser%&f."
+  fallen: "%prefix%&#00FC99%player% &fis out. &#FCE300%left%"
+  fallen-you: "%prefix%You are out. &7If your team wins, you get back what nobody picked up."
+  fallen-back: "%prefix%Items you dropped in the duel come back to you."
+  invite-sent: "%prefix%You invited &#00FC99%player% &fto your team. &7Valid for %seconds% seconds."
+  invite: "%prefix%&#00FC99%player% &finvites you to a duel team. &7The leader starts the duels, you fight with your own items. "
+  invite-denied: "%prefix%&#00FC99%player% &fdeclined your invite."
+  invite-denied-you: "%prefix%You declined the invite."
+  team-joined: "%prefix%&#00FC99%player% &fjoined the team. &7Team: &#00FC99%team%&7. The leader starts with &#FCE300/duel queue"
+  team-left: "%prefix%&#00FC99%player% &fleft the team."
+  team-left-you: "%prefix%You left the team."
+  team-kicked: "%prefix%You were removed from the team."
   denied: "%prefix%&#00FC99%player% &fdeclined your duel."
   denied-you: "%prefix%You declined the duel."
   start: "%prefix%Fight. &7There is no way out until one of you wins or you both agree to a &#FCE300/draw&7."
@@ -51,6 +70,11 @@ messages:
   draw: "%prefix%Nobody won in time. You both keep your items."
   draw-sent: "%prefix%You offered &#00FC99%player% &fa draw. &7Valid for 30 seconds."
   draw-offer: "%prefix%&#00FC99%player% &foffers a draw. &7Both keep their items. "
+  draw-team: "%prefix%Nobody won in time. Everybody keeps the items."
+  draw-offer-team: "%prefix%&#00FC99%player% &foffers a draw. &7Everybody has to agree and keeps the items. "
+  draw-yes: "%prefix%&#00FC99%player% &fagrees to the draw. &#FCE300%count%"
+  draw-agreed-team: "%prefix%Everybody agreed to a draw. You keep your items."
+  draw-waiting-team: "&cYou already agreed. Wait for the others."
   draw-agreed: "%prefix%You agreed to a draw. You both keep your items."
   draw-denied: "%prefix%&#00FC99%player% &fwants to fight on."
   draw-denied-you: "%prefix%You declined the draw."
@@ -73,4 +97,15 @@ messages:
   no-request: "&cThere is no open challenge from this player."
   no-arena: "&cAll arenas are in use. Try again in a moment."
   preparing: "&cThe arenas are still being built. Try again in a few minutes."
-  nothing: "&cYou are not in a queue."
+  nothing: "&cYou are not in a queue or a team."
+  leader-only: "&cOnly the leader of your team (%player%) can do that."
+  mate-busy: "&c%player% from your team can't duel right now."
+  team-too-big: "&cYour team has %size% players, that is too many for %mode%."
+  team-size: "&cBoth teams need the same size. %player%'s team has %theirs%, yours has %yours%."
+  team-full: "&cThe team is full."
+  same-team: "&cThis player is in your team."
+  has-team: "&c%player% is already in a team."
+  leave-first: "&cYou are already in a team. Leave it with /duel leave."
+  no-invite: "&cThere is no open invite from this player."
+  not-in-team: "&cThis player is not in your team."
+  self-invite: "&cYou can't invite yourself."
