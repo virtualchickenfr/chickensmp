@@ -1,0 +1,264 @@
+[
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPCore.jar",
+"to": "ChickenSMPCore.jar.ready"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "AuraOwner-1.0.0.jar.vor-core",
+"to": "AuraOwner-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "AntiFlood-1.1.0.jar.vor-core",
+"to": "AntiFlood-1.1.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenQuests-1.0.0.jar.vor-core",
+"to": "ChickenQuests-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPAntiLag-1.0.0.jar.vor-core",
+"to": "ChickenSMPAntiLag-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPLagGuard-1.0.0.jar.vor-core",
+"to": "ChickenSMPLagGuard-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPAutoFish-1.0.0.jar.vor-core",
+"to": "ChickenSMPAutoFish-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPBloodMoon-1.0.0.jar.vor-core",
+"to": "ChickenSMPBloodMoon-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPBorderFix-1.2.0.jar.vor-core",
+"to": "ChickenSMPBorderFix-1.2.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPChat-1.0.0.jar.vor-core",
+"to": "ChickenSMPChat-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPChickenRun-1.0.0.jar.vor-core",
+"to": "ChickenSMPChickenRun-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPCodes-1.0.0.jar.vor-core",
+"to": "ChickenSMPCodes-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPDaily-1.0.0.jar.vor-core",
+"to": "ChickenSMPDaily-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPEnderchest.jar.vor-core",
+"to": "ChickenSMPEnderchest.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPExtras.jar.vor-core",
+"to": "ChickenSMPExtras.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPFarms.jar.vor-core",
+"to": "ChickenSMPFarms.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPGuiClean.jar.vor-core",
+"to": "ChickenSMPGuiClean.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPInput-1.0.0.jar.vor-core",
+"to": "ChickenSMPInput-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPJoinAlert.jar.vor-core",
+"to": "ChickenSMPJoinAlert.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPKeyAll-1.2.2.jar.vor-core",
+"to": "ChickenSMPKeyAll-1.2.2.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPLogo-1.0.0.jar.vor-core",
+"to": "ChickenSMPLogo-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPMiniGames-1.0.0.jar.vor-core",
+"to": "ChickenSMPMiniGames-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPMoneyBat-1.0.1.jar.vor-core",
+"to": "ChickenSMPMoneyBat-1.0.1.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPNick.jar.vor-core",
+"to": "ChickenSMPNick.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPNpcFX-1.4.0.jar.vor-core",
+"to": "ChickenSMPNpcFX-1.4.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPPayHistory-1.0.0.jar.vor-core",
+"to": "ChickenSMPPayHistory-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPReferral-1.0.0.jar.vor-core",
+"to": "ChickenSMPReferral-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPRestart-1.0.0.jar.vor-core",
+"to": "ChickenSMPRestart-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPSign.jar.vor-core",
+"to": "ChickenSMPSign.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPSpawn-1.0.0.jar.vor-core",
+"to": "ChickenSMPSpawn-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPStatues-1.1.1.jar.vor-core",
+"to": "ChickenSMPStatues-1.1.1.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPStocks-4.0.0.jar.vor-core",
+"to": "ChickenSMPStocks-4.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPTeamColor-1.0.0.jar.vor-core",
+"to": "ChickenSMPTeamColor-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPTotemPop-1.0.0.jar.vor-core",
+"to": "ChickenSMPTotemPop-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPTpAll-1.0.0.jar.vor-core",
+"to": "ChickenSMPTpAll-1.0.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "LowestPrefix-1.1.0.jar.vor-core",
+"to": "LowestPrefix-1.1.0.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "RtpLock-1.0.1.jar.vor-core",
+"to": "RtpLock-1.0.1.jar"
+}
+},
+{
+"ls": "/plugins"
+}
+]
