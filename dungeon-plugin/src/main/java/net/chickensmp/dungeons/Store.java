@@ -22,6 +22,8 @@ final class Store {
         returnsFile = new File(dir, "returns.yml");
         stats = YamlConfiguration.loadConfiguration(statsFile);
         returns = YamlConfiguration.loadConfiguration(returnsFile);
+        // old files hold Bukkit locations: one of a world that is unloaded later (hall, event) made every save fail
+        for (String k : returns.getKeys(false)) if (returns.get(k) instanceof Location l) returns.set(k, l.isWorldLoaded() ? text(l) : null);
         pendingFile = new File(dir, "pending.yml");
         pending = YamlConfiguration.loadConfiguration(pendingFile);
     }
@@ -29,8 +31,13 @@ final class Store {
     private void save(YamlConfiguration y, File f) {
         try {
             y.save(f);
-        } catch (IOException ignored) {
+        } catch (IOException | RuntimeException e) { // never stops a run
+            org.bukkit.Bukkit.getLogger().warning("[ChickenSMPDungeons] Couldn't save " + f.getName() + ": " + e);
         }
+    }
+
+    private static String text(Location l) {
+        return l.getWorld().getName() + ";" + l.getX() + ";" + l.getY() + ";" + l.getZ() + ";" + l.getYaw() + ";" + l.getPitch();
     }
 
     // ---- boss chest items a player hasn't received yet ----
@@ -58,13 +65,20 @@ final class Store {
 
     // ---- return points ----
     void setReturn(UUID u, Location l) {
-        returns.set(u.toString(), l);
+        returns.set(u.toString(), text(l));
         save(returns, returnsFile);
     }
 
     Location getReturn(UUID u) {
-        Object o = returns.get(u.toString());
-        return o instanceof Location l && l.getWorld() != null ? l : null;
+        String s = returns.getString(u.toString());
+        if (s == null) return null;
+        try {
+            String[] a = s.split(";");
+            org.bukkit.World w = org.bukkit.Bukkit.getWorld(a[0]);
+            return w == null ? null : new Location(w, Double.parseDouble(a[1]), Double.parseDouble(a[2]), Double.parseDouble(a[3]), Float.parseFloat(a[4]), Float.parseFloat(a[5]));
+        } catch (RuntimeException e) {
+            return null;
+        }
     }
 
     boolean hasReturn(UUID u) {
