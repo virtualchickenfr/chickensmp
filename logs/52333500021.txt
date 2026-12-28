@@ -1,0 +1,16 @@
+run 52333500021 – upload dungeons 1.12.2 (owner restarts)
+
+[16:09:41] server state: running, ram 7.8 GB, disk 65.3 GB
+[16:09:43] sha1 /plugins/ChickenSMPDungeons.jar 65fcb7cc98566ec282718de1ee6247e23cab0e00 1823271
+[16:09:44] renamed /plugins/ChickenSMPDungeons.jar -> ChickenSMPDungeons.jar.bak-2026-12-28b
+[16:09:49] /plugins/ChickenSMPDungeons.jar: 1823872 bytes, arrived unchanged
+[16:09:49] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/8b4bed320d5643aa61bba7ebecf4eb7537f0a898/ChickenSMPDungeons.jar -> /plugins/ChickenSMPDungeons.jar
+[16:09:52] waited 3s
+[16:09:54] sha1 /plugins/ChickenSMPDungeons.jar d01742d89d2a955d41bdd1fbc2737d8ff92108ba 1823872
+[16:09:56] > serverrestart status
+    serverrestart status
+    [17:09:55 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 00:00 (in 6 hours 50 minutes)
+    [17:09:55 INFO]: RESTART » A restart is running: 6 minutes 58 seconds left.
+    [17:09:56 INFO]: [CheatGuard] Philextreme failed Fly x1 (fell 0.123 blocks too fast)
+[16:09:58] waited 2s
+    [17:09:58 INFO]: _EMK4_ issued server command: /ec
