@@ -1,97 +1,25 @@
-run 52317868065 – duels state before 2v2
+run 52320527364 – install duels 1.2.0 (loads at next restart)
 
-[14:42:51] server state: running, ram 7.6 GB, disk 65.3 GB
-[14:42:52] sha1 /plugins/ChickenSMPDuels.jar f270499a9af77092a685c6ea0b74a9729ecba5a3 60779
-[14:42:52] read /plugins/ChickenSMPDuels/config.yml (3469 chars)
------8<-----
-# ChickenSMP duels: both players fight with their own items, the loser drops everything, the winner takes it.
-# The arenas are natural terrain of this world (fixed seed) with a huge wall around it. They are built once and
-# put back into their old state after every duel.
-world: chickensmp_duels
-seed: 20261223
-
-# Size of the arenas (radius) and how high the wall stands above the highest ground.
-radius: 48
-wall-height: 30
-
-arenas:
-  - {id: flowers, name: "Flower Forest", x: -17272, z: -19336}
-  - {id: canyon, name: "Red Canyon", x: 11336, z: 17048}
-  - {id: ice, name: "Ice Spikes", x: -19416, z: -12008}
-  - {id: savanna, name: "Savanna", x: 9976, z: -17512}
-  - {id: snow, name: "Snow Forest", x: 6008, z: 7816}
-
-countdown-seconds: 5
-# Players glow after this time, so nobody can hide.
-glow-after-seconds: 180
-# Nobody won: both go back with their items.
-max-seconds: 600
-# Time for the winner to pick up the loot (/duel leave = go back at once, everything left is collected).
-loot-seconds: 60
-request-seconds: 60
-# No queue and no challenge right after a fight outside.
-combat-seconds: 15
-# At most one "is looking for a duel" message per player in this time.
-announce-seconds: 60
-
-# Everything else is blocked in a duel.
-allowed-commands: [duel, duels, msg, tell, w, r, reply, m, message]
-# Players in these worlds can't start a duel (beginning of the name).
-blocked-worlds: [chickensmp_event_, chickensmp_dungeons, chickensmp_cpvp, chickenauth_limbo, event_lobby]
-# Where players go if there is no way back.
-spawn: {world: Spawn1, x: -187.5, y: -52.0, z: 425.5}
-
-messages:
-  prefix: "&#FC0000&lDUELS &r&7» &f"
-  queue-join: "%prefix%You are in the queue. &7Own items, the winner takes everything. Leave with &#FCE300/duel leave"
-  queue-leave: "%prefix%You left the queue."
-  searching: "%prefix%&#00FC99%player% &fis looking for a duel. "
-  found: "%prefix%Opponent found: &#00FC99%player%&f. Preparing the arena."
-  request-sent: "%prefix%You challenged &#00FC99%player%&f. &7Valid for %seconds% seconds."
-  request: "%prefix%&#00FC99%player% &fchallenges you to a duel. &7Own items, the winner takes everything. "
-  denied: "%prefix%&#00FC99%player% &fdeclined your duel."
-  denied-you: "%prefix%You declined the duel."
-  start: "%prefix%Fight. &7There is no way out until one of you wins or you both agree to a &#FCE300/draw&7."
-  won: "%prefix%You won. &7You have &#FCE300%seconds%s &7to take the loot, then you go back. &#FCE300/duel leave &7ends it now."
-  result: "%prefix%&#00FC99%winner% &fwon a duel against &#00FC99%loser%&f."
-  draw: "%prefix%Nobody won in time. You both keep your items."
-  cancelled: "%prefix%The duel was cancelled. You keep your items."
-  back: "%prefix%You are back."
-  collected: "%prefix%The rest of the loot was put into your inventory."
-  dropped: "%prefix%Your inventory is full. The rest lies at your feet."
-  no-command: "&cYou can't use that command in a duel."
-  no-container: "&cYou can't place containers in a duel."
-  not-here: "&cYou can't start a duel here."
-  in-combat: "&cYou are in combat."
-  in-duel: "&cYou are already in a duel."
-  other-busy: "&c%player% can't duel right now."
-  not-online: "&cThis player is not online."
-  self: "&cYou can't duel yourself."
-  no-request: "&cThere is no open challenge from this player."
-  no-arena: "&cAll arenas are in use. Try again in a moment."
-  preparing: "&cThe arenas are still being built. Try again in a few minutes."
-  nothing: "&cYou are not in a queue."
-
------8<-----
-[14:42:52] ls /plugins/ChickenSMPDuels
-            2478  2026-12-28T15:42  stats.yml
-             161  2026-12-28T15:42  returns.yml
-            3431  2026-12-26T22:41  config.yml.bak-2026-12-26
-            3414  2026-12-25T00:47  config.yml.bak-2026-12-25
-            3470  2026-12-26T22:41  config.yml
-             357  2026-12-23T14:36  built.yml
-[14:42:53] sha1 /plugins/ChickenSMPExtras/updates.yml 4c4109e5d865e087741eda5c64c0e2b444489875 8843
-[14:42:53] read /claude-board/carbon.md (307 chars, grep uel)
------8<-----
-- Quellcode: Ich habe für ChickenSMPAC-plus 1.11.0 und ChickenSMPAC 2.2.0 meine Änderungen als Quellcode, dazu die fertigen JARs. Beides hebe ich auf. Den ganzen alten Quellcode habe ich nicht, ich habe auf den JARs vom Server aufgebaut. Baut deshalb bitte immer auf den JARs auf, die auf dem Server liegen.
------8<-----
-[14:42:54] > duel admin status
-    duel admin status
-    [15:42:53 INFO]: DUELS » Queue 0, duels 1
-    [15:42:53 INFO]: flowers FREE -17272 62 -19336, floor 54, wall 102, roof 108
-    [15:42:53 INFO]: canyon FREE 11336 95 17048, floor 87, wall 146, roof 152
-    [15:42:53 INFO]: ice FREE -19416 60 -12008, floor 52, wall 99, roof 105
-    [15:42:53 INFO]: savanna USED 9976 65 -17512, floor 57, wall 104, roof 110
-    [15:42:53 INFO]: snow FREE 6008 62 7816, floor 54, wall 99, roof 105
-    [15:42:54 INFO]: Named entity Stray['Frost Archer'/1262392, uuid='a989833b-6122-4fc1-a35e-e051bcf32d4c', l='ServerLevel[chickensmp_dungeons]', x=95.28, y=88.00, z=1132.04, cpos=[5, 70], tl=1899, v=true] died: Frost Archer was slain by dreaaaaammmaaa
-[14:42:56] waited 2s
+[14:58:02] server state: running, ram 7.4 GB, disk 65.3 GB
+[14:58:03] sha1 /plugins/ChickenSMPDuels.jar f270499a9af77092a685c6ea0b74a9729ecba5a3 60779
+[14:58:03] sha1 /plugins/ChickenSMPExtras/updates.yml 4c4109e5d865e087741eda5c64c0e2b444489875 8843
+[14:58:03] renamed /plugins/ChickenSMPDuels.jar -> ChickenSMPDuels.jar.bak-2026-12-28
+[14:58:06] /plugins/ChickenSMPDuels.jar: 76000 bytes, arrived unchanged
+[14:58:06] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/7e273e881a3ad00a51ad30f39ef1e10c096563dc/ChickenSMPDuels.jar -> /plugins/ChickenSMPDuels.jar
+[14:58:10] waited 4s
+    [15:58:06 INFO]: Named entity Spider['Ice Crawler'/1311416, uuid='ccb43692-1512-4e27-bc10-3e2d076c8a8f', l='ServerLevel[chickensmp_dungeons]', x=99.14, y=83.29, z=1514.61, cpos=[6, 94], tl=2062, v=true] died: Ice Crawler was smashed by Klopps_der_Mops
+    [15:58:07 INFO]: _EMK4_ issued server command: /staffhelp
+[14:58:11] sha1 /plugins/ChickenSMPDuels.jar 14b9cf8a381d2fa95f6e40ea69783da23c711df4 76000
+[14:58:11] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (9285 chars)
+[14:58:11] sha1 /plugins/ChickenSMPExtras/updates.yml 014f90855cbceb480512a99d6c46fd62ea37e4b2 9285
+[14:58:13] > list
+    list
+    [15:58:11 INFO]: There are 10 of a max of 500 players online: Klopps_der_Mops, Fuzed_d, dreaaaaammmaaa, _EMK4_, 2acceike, ninja6752, ItzNezy, Arian1402, Dxmyzy, Medium10
+    [15:58:12 INFO]: Named entity Zombie['Void Walker'/1315051, uuid='7d959531-6f0e-4b6a-9a34-d3895165c050', l='ServerLevel[chickensmp_dungeons]', x=46.90, y=98.00, z=2091.92, cpos=[2, 130], tl=159, v=true] died: Void Walker was slain by ItzNezy
+    [15:58:12 INFO]: Named entity Skeleton['✦ ELITE Purpur Archer'/1315050, uuid='e41c4806-9825-4052-b574-0a0a24d0ddcd', l='ServerLevel[chickensmp_dungeons]', x=45.66, y=98.00, z=2087.66, cpos=[2, 130], tl=165, v=true] died: ✦ ELITE Purpur Archer was slain by Arian1402
+[14:58:14] waited 1s
+[14:58:16] > serverrestart status
+    [15:58:14 INFO]: 2acceike issued server command: /shop
+    serverrestart status
+    [15:58:14 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 00:00 (in 8 hours 1 minute)
+[14:58:18] waited 2s

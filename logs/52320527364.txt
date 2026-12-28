@@ -1,0 +1,25 @@
+run 52320527364 – install duels 1.2.0 (loads at next restart)
+
+[14:58:02] server state: running, ram 7.4 GB, disk 65.3 GB
+[14:58:03] sha1 /plugins/ChickenSMPDuels.jar f270499a9af77092a685c6ea0b74a9729ecba5a3 60779
+[14:58:03] sha1 /plugins/ChickenSMPExtras/updates.yml 4c4109e5d865e087741eda5c64c0e2b444489875 8843
+[14:58:03] renamed /plugins/ChickenSMPDuels.jar -> ChickenSMPDuels.jar.bak-2026-12-28
+[14:58:06] /plugins/ChickenSMPDuels.jar: 76000 bytes, arrived unchanged
+[14:58:06] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/7e273e881a3ad00a51ad30f39ef1e10c096563dc/ChickenSMPDuels.jar -> /plugins/ChickenSMPDuels.jar
+[14:58:10] waited 4s
+    [15:58:06 INFO]: Named entity Spider['Ice Crawler'/1311416, uuid='ccb43692-1512-4e27-bc10-3e2d076c8a8f', l='ServerLevel[chickensmp_dungeons]', x=99.14, y=83.29, z=1514.61, cpos=[6, 94], tl=2062, v=true] died: Ice Crawler was smashed by Klopps_der_Mops
+    [15:58:07 INFO]: _EMK4_ issued server command: /staffhelp
+[14:58:11] sha1 /plugins/ChickenSMPDuels.jar 14b9cf8a381d2fa95f6e40ea69783da23c711df4 76000
+[14:58:11] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (9285 chars)
+[14:58:11] sha1 /plugins/ChickenSMPExtras/updates.yml 014f90855cbceb480512a99d6c46fd62ea37e4b2 9285
+[14:58:13] > list
+    list
+    [15:58:11 INFO]: There are 10 of a max of 500 players online: Klopps_der_Mops, Fuzed_d, dreaaaaammmaaa, _EMK4_, 2acceike, ninja6752, ItzNezy, Arian1402, Dxmyzy, Medium10
+    [15:58:12 INFO]: Named entity Zombie['Void Walker'/1315051, uuid='7d959531-6f0e-4b6a-9a34-d3895165c050', l='ServerLevel[chickensmp_dungeons]', x=46.90, y=98.00, z=2091.92, cpos=[2, 130], tl=159, v=true] died: Void Walker was slain by ItzNezy
+    [15:58:12 INFO]: Named entity Skeleton['✦ ELITE Purpur Archer'/1315050, uuid='e41c4806-9825-4052-b574-0a0a24d0ddcd', l='ServerLevel[chickensmp_dungeons]', x=45.66, y=98.00, z=2087.66, cpos=[2, 130], tl=165, v=true] died: ✦ ELITE Purpur Archer was slain by Arian1402
+[14:58:14] waited 1s
+[14:58:16] > serverrestart status
+    [15:58:14 INFO]: 2acceike issued server command: /shop
+    serverrestart status
+    [15:58:14 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 00:00 (in 8 hours 1 minute)
+[14:58:18] waited 2s
