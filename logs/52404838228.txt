@@ -1,0 +1,20 @@
+run 52404838228 – dungeons+pack on
+
+[23:04:52] server state: running, ram 6.4 GB, disk 65.4 GB
+[23:04:52] renamed /plugins/ChickenSMPAdmin.jar -> ChickenSMPAdmin.jar.bak-2026-12-28-sellaxe
+[23:04:52] renamed /plugins/ChickenSMPAdmin.jar.ready -> ChickenSMPAdmin.jar
+[23:04:53] renamed /plugins/ChickenSMPDungeons.jar -> ChickenSMPDungeons.jar.bak-2026-12-28-easy
+[23:04:53] renamed /plugins/ChickenSMPDungeons.jar.ready -> ChickenSMPDungeons.jar
+[23:04:53] renamed /plugins/ChickenSMPPackHost/pack.zip -> pack.zip.bak-2026-12-28-easy
+[23:04:53] renamed /plugins/ChickenSMPPackHost/pack.zip.ready -> pack.zip
+[23:04:55] > packhost apply
+    packhost apply
+    [00:04:54 INFO]: [ChickenSMPPackHost] Loaded pack.zip: 9449 KB, SHA1 84208a70eb8377a1aaa1e81cbfe995ff28b30dc3
+    [00:04:54 INFO]: New pack is served now. SHA1 84208a70eb8377a1aaa1e81cbfe995ff28b30dc3
+    [00:04:54 INFO]: Link and SHA1 written to server.properties (backup: server.properties.bak-packhost).
+    [00:04:54 INFO]: Restart the server so players get the new pack.
+[23:04:57] > packhost status
+    packhost status
+    [00:04:55 INFO]: Link: http://node2.penguhost.com:4309/pack.zip
+    [00:04:55 INFO]: Pack: 9449 KB, SHA1 84208a70eb8377a1aaa1e81cbfe995ff28b30dc3
+    [00:04:55 INFO]: server.properties matches.
