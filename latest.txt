@@ -1,453 +1,1408 @@
-run 52389650373 – sell axe
+run 52389798291 – shop read
 
-[21:30:35] server state: running, ram 6.3 GB, disk 65.4 GB
-[21:30:37] > list
-    list
-    [22:30:35 INFO]: There are 12 of a max of 500 players online: .MediumYT7079, Linus3103, Z4QO, .VentedOx8995, DuckWhitAKnife, _EMK4_, ninja6752, dreaaaaammmaaa, Flameblazes9266, Klopps_der_Mops, Medium10, Fuzed_d
-[21:30:37] read /plugins/EconomyCore/economy/shop/shop.yml (8097 chars, grep chickensmpadmin|SLOT|SIZE|ROWS|PRICE|shard|SHARD)
+[21:31:41] server state: running, ram 6.3 GB, disk 65.4 GB
+[21:31:41] read /plugins/EconomyCore/economy/shop/shop.yml (32864 chars)
 -----8<-----
+CATEGORIES:
+  MENU-TITLE: "&f\uEAF0\uEA0B"
   MENU-SIZE: 27
+  BLOCKS:
+    MATERIAL: GRASS_BLOCK
+    DISPLAY-NAME: "&#00FC11&lBLOCKS"
     SLOT: 11
+    LORE:
+      - "&7Navigation"
+      - ""
+      - "&#00FC11Information"
+      - "&fClick to View"
+      - "&fThe Block Shop"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to View"
+    OPEN-MENU: "BLOCKS-MENU"
+  REDSTONE:
+    MATERIAL: REDSTONE
+    DISPLAY-NAME: "&#A70808&lREDSTONE"
     SLOT: 12
+    LORE:
+      - "&7Navigation"
+      - ""
+      - "&#A70808Information"
+      - "&fClick to View"
+      - "&fThe Redstone Shop"
+      - ""
+      - "&#A70808▶ &#A70808&l&nCLICK&r &#A70808to View"
+    OPEN-MENU: "REDSTONE-MENU"
+  GEAR:
+    MATERIAL: DIAMOND_SWORD
+    DISPLAY-NAME: "&#1EB8E9&lGEAR"
     SLOT: 13
+    LORE:
+      - "&7Navigation"
+      - ""
+      - "&#1EB8E9Information"
+      - "&fClick to View"
+      - "&fThe Gear Shop"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to View"
+    OPEN-MENU: "GEAR-MENU"
+  BREWING:
+    MATERIAL: BLAZE_POWDER
+    DISPLAY-NAME: "&#E7B139&lBREWING"
     SLOT: 14
+    LORE:
+      - "&7Navigation"
+      - ""
+      - "&#E7B139Information"
+      - "&fClick to View"
+      - "&fThe Brewing Shop"
+      - ""
+      - "&#E7B139▶ &#E7B139&l&nCLICK&r &#E7B139to View"
+    OPEN-MENU: "BREWING-MENU"
   SHARD:
     MATERIAL: AMETHYST_SHARD
     DISPLAY-NAME: "&#A303F9&lSHARD SHOP"
     SLOT: 15
+    LORE:
+      - "&7Navigation"
+      - ""
+      - "&#A303F9Information"
+      - "&fClick to View"
       - "&fThe Shard Shop"
+      - ""
+      - "&#A303F9▶ &#A303F9&l&nCLICK&r &#A303F9to View"
     OPEN-MENU: "SHARD-MENU"
+
+
+# Block Shop
+BLOCKS-MENU:
+  CURRENCY: MONEY
+  TITLE: "&f\uEAF0\uEA0C"
   BACK-BUTTON-SLOT: 45
   SIZE: 54
+
+  STONE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "STONE"
+    DISPLAY-NAME: "&fStone"
     SLOT: 11
     PRICE-PER-UNIT: 150.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  SAND-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SAND"
+    DISPLAY-NAME: "&fSand"
     SLOT: 12
     PRICE-PER-UNIT: 75.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  DEEPSLATE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "DEEPSLATE"
+    DISPLAY-NAME: "&fDeepslate"
     SLOT: 13
     PRICE-PER-UNIT: 200.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  BLACKSTONE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "BLACKSTONE"
+    DISPLAY-NAME: "&fBlackstone"
     SLOT: 14
     PRICE-PER-UNIT: 750.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  QUARTZ-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "QUARTZ_BLOCK"
+    DISPLAY-NAME: "&fQuartz Block"
     SLOT: 15
     PRICE-PER-UNIT: 1000.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  SPRUCE-LOG-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPRUCE_LOG"
+    DISPLAY-NAME: "&fSpruce Log"
     SLOT: 20
     PRICE-PER-UNIT: 150.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  GLOWSTONE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "GLOWSTONE"
+    DISPLAY-NAME: "&fGlowstone"
     SLOT: 21
     PRICE-PER-UNIT: 75.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  MUD-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "MUD"
+    DISPLAY-NAME: "&fMud"
     SLOT: 22
     PRICE-PER-UNIT: 75.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  SEA-LANTERN-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SEA_LANTERN"
+    DISPLAY-NAME: "&fSea Lantern"
     SLOT: 23
     PRICE-PER-UNIT: 400.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  BLUE-ICE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "BLUE_ICE"
+    DISPLAY-NAME: "&fBlue Ice"
     SLOT: 24
     PRICE-PER-UNIT: 150.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  PRISMARINE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "PRISMARINE"
+    DISPLAY-NAME: "&fPrismarine"
     SLOT: 29
     PRICE-PER-UNIT: 75.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  PRISMARINE-BRICKS-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "PRISMARINE_BRICKS"
+    DISPLAY-NAME: "&fPrismarine Bricks"
     SLOT: 30
     PRICE-PER-UNIT: 100.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  AMETHYST-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "AMETHYST_BLOCK"
+    DISPLAY-NAME: "&fAmethyst Block"
     SLOT: 31
     PRICE-PER-UNIT: 1000.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  GLASS-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "GLASS"
+    DISPLAY-NAME: "&fGlass"
     SLOT: 32
     PRICE-PER-UNIT: 100.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  AZALEA-LEAVES-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "AZALEA_LEAVES"
+    DISPLAY-NAME: "&fAzalea Leaves"
     SLOT: 33
     PRICE-PER-UNIT: 40.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  SCULK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SCULK"
+    DISPLAY-NAME: "&fSculk"
     SLOT: 38
     PRICE-PER-UNIT: 75.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  OBSIDIAN-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "OBSIDIAN"
+    DISPLAY-NAME: "&fObsidian"
     SLOT: 39
     PRICE-PER-UNIT: 750.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  CRYING-OBSIDIAN-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "CRYING_OBSIDIAN"
+    DISPLAY-NAME: "&fCrying Obsidian"
     SLOT: 40
     PRICE-PER-UNIT: 400.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  SOUL-SAND-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SOUL_SAND"
+    DISPLAY-NAME: "&fSoul Sand"
     SLOT: 41
     PRICE-PER-UNIT: 40.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+  MAGMA-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "MAGMA_BLOCK"
+    DISPLAY-NAME: "&fMagma Block"
     SLOT: 42
     PRICE-PER-UNIT: 150.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Blocks"
+      - ""
+      - "&#00FC11Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#00FC11▶ &#00FC11&l&nCLICK&r &#00FC11to Buy"
+
+
+# Redstone Shop
+REDSTONE-MENU:
+  TITLE: "&f\uEAF0\uEA0D"
   BACK-BUTTON-SLOT: 36
   SIZE: 45
+  CURRENCY: MONEY
+
+  REDSTONE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "REDSTONE"
+    DISPLAY-NAME: "&fRedstone Dust"
     SLOT: 11
     PRICE-PER-UNIT: 160.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Redstone"
+      - ""
+      - "&#A70808Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#A70808▶ &#A70808&l&nCLICK&r &#A70808to Buy"
+  DISPENSER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "DISPENSER"
+    DISPLAY-NAME: "&fDispenser"
     SLOT: 12
     PRICE-PER-UNIT: 150.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Redstone"
+      - ""
+      - "&#A70808Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#A70808▶ &#A70808&l&nCLICK&r &#A70808to Buy"
+  MINECART-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "HOPPER_MINECART"
+    DISPLAY-NAME: "&fHopper Minecart"
     SLOT: 13
     PRICE-PER-UNIT: 200.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Redstone"
+      - ""
+      - "&#A70808Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#A70808▶ &#A70808&l&nCLICK&r &#A70808to Buy"
+  HONEY-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "HONEY_BLOCK"
+    DISPLAY-NAME: "&fHoney Block"
     SLOT: 14
     PRICE-PER-UNIT: 120.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Redstone"
+      - ""
+      - "&#A70808Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#A70808▶ &#A70808&l&nCLICK&r &#A70808to Buy"
+  TARGET-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "TARGET"
+    DISPLAY-NAME: "&fTarget"
     SLOT: 15
     PRICE-PER-UNIT: 820.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Redstone"
+      - ""
+      - "&#A70808Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#A70808▶ &#A70808&l&nCLICK&r &#A70808to Buy"
+  COMPARATOR-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "COMPARATOR"
+    DISPLAY-NAME: "&fComparator"
     SLOT: 20
     PRICE-PER-UNIT: 200.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Redstone"
+      - ""
+      - "&#A70808Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#A70808▶ &#A70808&l&nCLICK&r &#A70808to Buy"
+  DROPPER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "DROPPER"
+    DISPLAY-NAME: "&fDropper"
     SLOT: 21
     PRICE-PER-UNIT: 150.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Redstone"
+      - ""
+      - "&#A70808Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#A70808▶ &#A70808&l&nCLICK&r &#A70808to Buy"
+  POWERED-RAIL-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "POWERED_RAIL"
+    DISPLAY-NAME: "&fPowered Rail"
     SLOT: 22
     PRICE-PER-UNIT: 75.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Redstone"
+      - ""
+      - "&#A70808Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#A70808▶ &#A70808&l&nCLICK&r &#A70808to Buy"
+  SLIME-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SLIME_BLOCK"
+    DISPLAY-NAME: "&fSlime Block"
     SLOT: 23
     PRICE-PER-UNIT: 190.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Redstone"
+      - ""
+      - "&#A70808Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#A70808▶ &#A70808&l&nCLICK&r &#A70808to Buy"
+  CRAFTER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "CRAFTER"
+    DISPLAY-NAME: "&fCrafter"
     SLOT: 24
     PRICE-PER-UNIT: 150.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Redstone"
+      - ""
+      - "&#A70808Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#A70808▶ &#A70808&l&nCLICK&r &#A70808to Buy"
+  REPEATER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "REPEATER"
+    DISPLAY-NAME: "&fRepeater"
     SLOT: 29
     PRICE-PER-UNIT: 400.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Redstone"
+      - ""
+      - "&#A70808Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#A70808▶ &#A70808&l&nCLICK&r &#A70808to Buy"
+  OBSERVER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "OBSERVER"
+    DISPLAY-NAME: "&fObserver"
     SLOT: 30
     PRICE-PER-UNIT: 380.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Redstone"
+      - ""
+      - "&#A70808Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#A70808▶ &#A70808&l&nCLICK&r &#A70808to Buy"
+  HOPPER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "HOPPER"
+    DISPLAY-NAME: "&fHopper"
     SLOT: 31
     PRICE-PER-UNIT: 190.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Redstone"
+      - ""
+      - "&#A70808Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#A70808▶ &#A70808&l&nCLICK&r &#A70808to Buy"
+  PISTON-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "PISTON"
+    DISPLAY-NAME: "&fPiston"
     SLOT: 32
     PRICE-PER-UNIT: 280.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Redstone"
+      - ""
+      - "&#A70808Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#A70808▶ &#A70808&l&nCLICK&r &#A70808to Buy"
+  NOTE-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "NOTE_BLOCK"
+    DISPLAY-NAME: "&fNote Block"
     SLOT: 33
     PRICE-PER-UNIT: 300.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Redstone"
+      - ""
+      - "&#A70808Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#A70808▶ &#A70808&l&nCLICK&r &#A70808to Buy"
+
+
+# Gear Shop
+GEAR-MENU:
+  TITLE: "&f\uEAF0\uEA0E"
   BACK-BUTTON-SLOT: 45
   SIZE: 54
+  CURRENCY: MONEY
+
+  GOLDEN-APPLE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "GOLDEN_APPLE"
+    DISPLAY-NAME: "&fGolden Apple"
     SLOT: 11
     PRICE-PER-UNIT: 400.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  EXPERIENCE-BOTTLE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "EXPERIENCE_BOTTLE"
+    DISPLAY-NAME: "&fXP Bottle"
     SLOT: 12
     PRICE-PER-UNIT: 100.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  SHULKER-BOX-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SHULKER_BOX"
+    DISPLAY-NAME: "&fShulker Box"
     SLOT: 13
     PRICE-PER-UNIT: 2000.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  WIND-CHARGE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "WIND_CHARGE"
+    DISPLAY-NAME: "&fWind Charge"
     SLOT: 14
     PRICE-PER-UNIT: 120.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  WATER-BUCKET-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "WATER_BUCKET"
+    DISPLAY-NAME: "&fWater Bucket"
     SLOT: 15
     PRICE-PER-UNIT: 150.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  GOLDEN-CARROT-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "GOLDEN_CARROT"
+    DISPLAY-NAME: "&fGolden Carrot"
     SLOT: 20
     PRICE-PER-UNIT: 150.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  ENDER-PEARL-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "ENDER_PEARL"
+    DISPLAY-NAME: "&fEnder Pearl"
     SLOT: 21
     PRICE-PER-UNIT: 150.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  SHULKER-SHELL-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SHULKER_SHELL"
+    DISPLAY-NAME: "&fShulker Shell"
     SLOT: 22
     PRICE-PER-UNIT: 1000.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  COBWEB-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "COBWEB"
+    DISPLAY-NAME: "&fCobweb"
     SLOT: 23
     PRICE-PER-UNIT: 150.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  LAVA-BUCKET-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "LAVA_BUCKET"
+    DISPLAY-NAME: "&fLava Bucket"
     SLOT: 24
     PRICE-PER-UNIT: 300.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  TOTEM-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "TOTEM_OF_UNDYING"
+    DISPLAY-NAME: "&fTotem of Undying"
     SLOT: 29
     PRICE-PER-UNIT: 5000.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  ENDER-CHEST-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "ENDER_CHEST"
+    DISPLAY-NAME: "&fEnder Chest"
     SLOT: 30
     PRICE-PER-UNIT: 4000.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  FIRE-ROCKET-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "FIREWORK_ROCKET"
+    DISPLAY-NAME: "&fFirework Rocket"
     SLOT: 31
     PRICE-PER-UNIT: 150.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  SPECTRAL-ARROW-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPECTRAL_ARROW"
+    DISPLAY-NAME: "&fSpectral Arrow"
     SLOT: 32
     PRICE-PER-UNIT: 75.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  STEAK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "COOKED_BEEF"
+    DISPLAY-NAME: "&fSteak"
     SLOT: 33
     PRICE-PER-UNIT: 30.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  DIAMOND-HELMET-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "DIAMOND_HELMET"
+    DISPLAY-NAME: "&fDiamond Helmet"
     SLOT: 38
     PRICE-PER-UNIT: 10000.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    ENCHANTMENTS:
+      - "PROTECTION:3"
+      - "UNBREAKING:2"
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  DIAMOND-CHESTPLATE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "DIAMOND_CHESTPLATE"
+    DISPLAY-NAME: "&fDiamond Chestplate"
     SLOT: 39
     PRICE-PER-UNIT: 10000.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    ENCHANTMENTS:
+      - "PROTECTION:3"
+      - "UNBREAKING:2"
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  DIAMOND-LEGGINGS-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "DIAMOND_LEGGINGS"
+    DISPLAY-NAME: "&fDiamond Leggings"
     SLOT: 40
     PRICE-PER-UNIT: 10000.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    ENCHANTMENTS:
+      - "PROTECTION:3"
+      - "UNBREAKING:2"
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  DIAMOND-BOOTS-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "DIAMOND_BOOTS"
+    DISPLAY-NAME: "&fDiamond Boots"
     SLOT: 41
     PRICE-PER-UNIT: 10000.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    ENCHANTMENTS:
+      - "PROTECTION:3"
+      - "UNBREAKING:2"
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+  DIAMOND-SWORD-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "DIAMOND_SWORD"
+    DISPLAY-NAME: "&fDiamond Sword"
     SLOT: 42
     PRICE-PER-UNIT: 10000.0
+    COMMAND: ""
+    GIVE-ITEM: true
+    ENCHANTMENTS:
+      - "SHARPNESS:4"
+      - "SWEEPING_EDGE:1"
+      - "UNBREAKING:2"
+    LORE:
+      - "&7Gear"
+      - ""
+      - "&#1EB8E9Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#1EB8E9▶ &#1EB8E9&l&nCLICK&r &#1EB8E9to Buy"
+
+
+# Brewing Shop
+BREWING-MENU:
+  TITLE: "&f\uEAF0\uEA0F"
   BACK-BUTTON-SLOT: 27
   SIZE: 36
+  CURRENCY: MONEY
+
+  STRENGTH-POTION-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPLASH_POTION"
+    DISPLAY-NAME: "&fSplash Potion of Strength II"
     SLOT: 11
     PRICE-PER-UNIT: 2000.0
+    POTION-TYPE: "STRONG_STRENGTH"
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Brewing"
+      - ""
+      - "&#E7B139Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#E7B139▶ &#E7B139&l&nCLICK&r &#E7B139to Buy"
+  REGENERATION-POTION-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPLASH_POTION"
+    DISPLAY-NAME: "&fSplash Potion of Regeneration"
     SLOT: 12
     PRICE-PER-UNIT: 2000.0
+    POTION-TYPE: "LONG_REGENERATION"
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Brewing"
+      - ""
+      - "&#E7B139Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#E7B139▶ &#E7B139&l&nCLICK&r &#E7B139to Buy"
+  FIRE-RESISTANCE-POTION-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPLASH_POTION"
+    DISPLAY-NAME: "&fSplash Potion of Fire Resistance"
     SLOT: 13
     PRICE-PER-UNIT: 3000.0
+    POTION-TYPE: "LONG_FIRE_RESISTANCE"
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Brewing"
+      - ""
+      - "&#E7B139Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#E7B139▶ &#E7B139&l&nCLICK&r &#E7B139to Buy"
+  WATER-BREATHING-POTION-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPLASH_POTION"
+    DISPLAY-NAME: "&fSplash Potion of Water Breathing"
     SLOT: 14
     PRICE-PER-UNIT: 7500.0
+    POTION-TYPE: "LONG_WATER_BREATHING"
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Brewing"
+      - ""
+      - "&#E7B139Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#E7B139▶ &#E7B139&l&nCLICK&r &#E7B139to Buy"
+  HEALING-POTION-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPLASH_POTION"
+    DISPLAY-NAME: "&fSplash Potion of Healing II"
     SLOT: 15
     PRICE-PER-UNIT: 1000.0
+    POTION-TYPE: "STRONG_HEALING"
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Brewing"
+      - ""
+      - "&#E7B139Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#E7B139▶ &#E7B139&l&nCLICK&r &#E7B139to Buy"
+  INVISIBILITY-POTION-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPLASH_POTION"
+    DISPLAY-NAME: "&fSplash Potion of Invisibility"
     SLOT: 20
     PRICE-PER-UNIT: 10000.0
+    POTION-TYPE: "LONG_INVISIBILITY"
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Brewing"
+      - ""
+      - "&#E7B139Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#E7B139▶ &#E7B139&l&nCLICK&r &#E7B139to Buy"
+  SWIFTNESS-POTION-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPLASH_POTION"
+    DISPLAY-NAME: "&fSplash Potion of Swiftness"
     SLOT: 21
     PRICE-PER-UNIT: 2000.0
+    POTION-TYPE: "LONG_SWIFTNESS"
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Brewing"
+      - ""
+      - "&#E7B139Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#E7B139▶ &#E7B139&l&nCLICK&r &#E7B139to Buy"
+  SWIFTNESS2-POTION-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPLASH_POTION"
+    DISPLAY-NAME: "&fSplash Potion of Swiftness II"
     SLOT: 22
     PRICE-PER-UNIT: 2000.0
+    POTION-TYPE: "STRONG_SWIFTNESS"
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Brewing"
+      - ""
+      - "&#E7B139Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#E7B139▶ &#E7B139&l&nCLICK&r &#E7B139to Buy"
+  LEAPING-POTION-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPLASH_POTION"
+    DISPLAY-NAME: "&fSplash Potion of Leaping II"
     SLOT: 23
     PRICE-PER-UNIT: 8000.0
+    POTION-TYPE: "STRONG_LEAPING"
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Brewing"
+      - ""
+      - "&#E7B139Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#E7B139▶ &#E7B139&l&nCLICK&r &#E7B139to Buy"
+  TURTLE-MASTER-POTION-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPLASH_POTION"
+    DISPLAY-NAME: "&fSplash Potion of Turtle Master"
     SLOT: 24
     PRICE-PER-UNIT: 120000.0
+    POTION-TYPE: "TURTLE_MASTER"
+    COMMAND: ""
+    GIVE-ITEM: true
+    LORE:
+      - "&7Brewing"
+      - ""
+      - "&#E7B139Information"
       - "&fBuy price: &#00FC00%price%"
+      - ""
+      - "&#E7B139▶ &#E7B139&l&nCLICK&r &#E7B139to Buy"
+
+
 # Shard Shop
 SHARD-MENU:
+  TITLE: "&f\uEAF0\uEA10"
   BACK-BUTTON-SLOT: 36
   SIZE: 45
   CURRENCY: SHARD
+
+  BASIC-KEY-ITEM:
     CURRENCY: SHARD
+    MATERIAL: "LIME_CANDLE"
+    DISPLAY-NAME: "&#00FC00&lBASIC KEY"
     SLOT: 11
     PRICE-PER-UNIT: 300.0
+    COMMAND: "keymanager add %username% basic %amount%"
+    GIVE-ITEM: false
+    LORE:
       - "&7Shard Shop"
+      - ""
+      - "&#00FC00Information"
+      - "&fA key for the Basic crate"
       - "&fBuy price: &#A303F9%price%"
+      - ""
+      - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Buy"
+  GOD-KEY-ITEM:
     CURRENCY: SHARD
+    MATERIAL: "LIGHT_BLUE_CANDLE"
+    DISPLAY-NAME: "&#00A4FC&lPLUS KEY"
     SLOT: 12
     PRICE-PER-UNIT: 700.0
+    COMMAND: "keymanager add %username% plus %amount%"
+    GIVE-ITEM: false
+    LORE:
       - "&7Shard Shop"
+      - ""
+      - "&#00A4FCInformation"
+      - "&fA key for the Plus crate"
       - "&fBuy price: &#A303F9%price%"
+      - ""
+      - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Buy"
+  SPAWNER-KEY-ITEM:
     CURRENCY: SHARD
+    MATERIAL: "GREEN_CANDLE"
+    DISPLAY-NAME: "&#00FC99&lELITE KEY"
     SLOT: 13
     PRICE-PER-UNIT: 1500.0
+    COMMAND: "keymanager add %username% core %amount%"
+    GIVE-ITEM: false
+    LORE:
       - "&7Shard Shop"
+      - ""
+      - "&#00FC99Information"
+      - "&fA key for the Elite crate"
       - "&fBuy price: &#A303F9%price%"
+      - ""
+      - "&#00FC99▶ &#00FC99&l&nCLICK&r &#00FC99to Buy"
+  PRIME-KEY-ITEM:
     CURRENCY: SHARD
+    MATERIAL: "YELLOW_CANDLE"
+    DISPLAY-NAME: "&#FCE300&lSUPREME KEY"
     SLOT: 14
     PRICE-PER-UNIT: 2500.0
+    COMMAND: "keymanager add %username% supreme %amount%"
+    GIVE-ITEM: false
+    LORE:
       - "&7Shard Shop"
+      - ""
+      - "&#FCE300Information"
+      - "&fA key for the Supreme crate"
       - "&fBuy price: &#A303F9%price%"
+      - ""
+      - "&#FCE300▶ &#FCE300&l&nCLICK&r &#FCE300to Buy"
+  MYTHIC-KEY-ITEM:
     CURRENCY: SHARD
+    MATERIAL: "RED_CANDLE"
+    DISPLAY-NAME: "&#FC0000&lCRIMSON KEY"
     SLOT: 15
     PRICE-PER-UNIT: 3000.0
+    COMMAND: "keymanager add %username% crimson %amount%"
+    GIVE-ITEM: false
+    LORE:
       - "&7Shard Shop"
+      - ""
+      - "&#FC0000Information"
+      - "&fA key for the Crimson crate"
       - "&fBuy price: &#A303F9%price%"
+      - ""
+      - "&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to Buy"
+  COW-SPAWNER-ITEM:
     CURRENCY: SHARD
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&#A303F9&lCOW SPAWNER"
     SLOT: 20
     PRICE-PER-UNIT: 350.0
     COMMAND: "chickensmpadmin:admin give %username% spawner cow %amount%"
+    GIVE-ITEM: false
+    LORE:
       - "&7Shard Shop"
+      - ""
+      - "&#A303F9Information"
       - "&fBuy price: &#A303F9%price%"
+      - ""
+      - "&#A303F9▶ &#A303F9&l&nCLICK&r &#A303F9to Buy"
+  SKELETON-SPAWNER-ITEM:
     CURRENCY: SHARD
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&#A303F9&lSKELETON SPAWNER"
     SLOT: 21
     PRICE-PER-UNIT: 500.0
     COMMAND: "chickensmpadmin:admin give %username% spawner skeleton %amount%"
+    GIVE-ITEM: false
+    LORE:
       - "&7Shard Shop"
+      - ""
+      - "&#A303F9Information"
       - "&fBuy price: &#A303F9%price%"
+      - ""
+      - "&#A303F9▶ &#A303F9&l&nCLICK&r &#A303F9to Buy"
+  CREEPER-SPAWNER-ITEM:
     CURRENCY: SHARD
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&#A303F9&lCREEPER SPAWNER"
     SLOT: 22
     PRICE-PER-UNIT: 625.0
     COMMAND: "chickensmpadmin:admin give %username% spawner creeper %amount%"
+    GIVE-ITEM: false
+    LORE:
       - "&7Shard Shop"
+      - ""
+      - "&#A303F9Information"
       - "&fBuy price: &#A303F9%price%"
+      - ""
+      - "&#A303F9▶ &#A303F9&l&nCLICK&r &#A303F9to Buy"
+  BLAZE-SPAWNER-ITEM:
     CURRENCY: SHARD
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&#A303F9&lBLAZE SPAWNER"
     SLOT: 23
     PRICE-PER-UNIT: 1000.0
     COMMAND: "chickensmpadmin:admin give %username% spawner blaze %amount%"
+    GIVE-ITEM: false
+    LORE:
       - "&7Shard Shop"
+      - ""
+      - "&#A303F9Information"
       - "&fBuy price: &#A303F9%price%"
+      - ""
+      - "&#A303F9▶ &#A303F9&l&nCLICK&r &#A303F9to Buy"
+  GOLEM-SPAWNER-ITEM:
     CURRENCY: SHARD
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&#A303F9&lIRON GOLEM SPAWNER"
     SLOT: 24
     PRICE-PER-UNIT: 1500.0
     COMMAND: "chickensmpadmin:admin give %username% spawner iron_golem %amount%"
+    GIVE-ITEM: false
+    LORE:
       - "&7Shard Shop"
+      - ""
+      - "&#A303F9Information"
       - "&fBuy price: &#A303F9%price%"
+      - ""
+      - "&#A303F9▶ &#A303F9&l&nCLICK&r &#A303F9to Buy"
+  TOOL-PICKAXE-ITEM:
     CURRENCY: SHARD
+    MATERIAL: "NETHERITE_PICKAXE"
+    DISPLAY-NAME: "&#00A4FC&l3X3 PICKAXE"
     SLOT: 29
     PRICE-PER-UNIT: 3500.0
     COMMAND: "chickensmpadmin:admin give %username% tool pickaxe %amount%"
+    GIVE-ITEM: false
+    LORE:
       - "&7Shard Tool"
+      - ""
+      - "&#00A4FCInformation"
+      - "&fMines a &#FCE3003x3 &farea."
+      - "&fSneak to mine one block."
+      - "&fUnbreakable"
       - "&fBuy price: &#A303F9%price%"
+      - ""
+      - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Buy"
+  TOOL-SHOVEL-ITEM:
     CURRENCY: SHARD
+    MATERIAL: "NETHERITE_SHOVEL"
+    DISPLAY-NAME: "&#00A4FC&l3X3 SHOVEL"
     SLOT: 30
     PRICE-PER-UNIT: 2000.0
     COMMAND: "chickensmpadmin:admin give %username% tool shovel %amount%"
+    GIVE-ITEM: false
+    LORE:
       - "&7Shard Tool"
+      - ""
+      - "&#00A4FCInformation"
+      - "&fDigs a &#FCE3003x3 &farea."
+      - "&fSneak to dig one block."
+      - "&fUnbreakable"
       - "&fBuy price: &#A303F9%price%"
+      - ""
+      - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Buy"
+  TOOL-AXE-ITEM:
     CURRENCY: SHARD
+    MATERIAL: "NETHERITE_AXE"
+    DISPLAY-NAME: "&#00A4FC&lTREE AXE"
     SLOT: 31
     PRICE-PER-UNIT: 2500.0
     COMMAND: "chickensmpadmin:admin give %username% tool axe %amount%"
+    GIVE-ITEM: false
+    LORE:
       - "&7Shard Tool"
+      - ""
+      - "&#00A4FCInformation"
+      - "&fFells a &#FCE300whole tree&f."
+      - "&fSneak to chop one log."
+      - "&fUnbreakable"
       - "&fBuy price: &#A303F9%price%"
+      - ""
+      - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Buy"
+  TOOL-ROCKET-ITEM:
     CURRENCY: SHARD
+    MATERIAL: "FIREWORK_ROCKET"
+    DISPLAY-NAME: "&#00A4FC&lINFINITE ROCKET"
     SLOT: 32
     PRICE-PER-UNIT: 3000.0
     COMMAND: "chickensmpadmin:admin give %username% tool rocket %amount%"
+    GIVE-ITEM: false
+    LORE:
       - "&7Shard Tool"
+      - ""
+      - "&#00A4FCInformation"
+      - "&fBoost your elytra &#FCE300forever&f."
+      - "&fIs never used up."
       - "&fBuy price: &#A303F9%price%"
+      - ""
+      - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Buy"
+  TOOL-BUCKET-ITEM:
     CURRENCY: SHARD
+    MATERIAL: "BUCKET"
+    DISPLAY-NAME: "&#00A4FC&lSPONGE BUCKET"
     SLOT: 33
     PRICE-PER-UNIT: 1500.0
     COMMAND: "chickensmpadmin:admin give %username% tool bucket %amount%"
+    GIVE-ITEM: false
+    LORE:
       - "&7Shard Tool"
+      - ""
+      - "&#00A4FCInformation"
+      - "&fRemoves water and lava"
+      - "&fnearby like a &#FCE300sponge&f."
       - "&fBuy price: &#A303F9%price%"
------8<-----
-[21:30:37] ls /plugins/EconomyCore/economy/shop
-             160  2026-09-29T20:26  sounds.yml
-           33028  2026-12-22T22:39  shop.yml.bak-2026-12-22-style
-           33029  2026-12-21T15:01  shop.yml.bak-2026-12-21
-           30136  2026-12-20T19:01  shop.yml.bak-2026-12-20
-           30159  2026-10-30T00:35  shop.yml.bak
-           33034  2026-12-22T22:39  shop.yml
-             352  2026-09-29T20:26  messages.yml
-            2418  2026-09-29T20:26  config.yml
-    d       4096  2026-12-10T20:36  gui
-[21:30:37] ls /plugins/ChickenSMPAdmin
-            4028  2026-12-28T22:28  spawners.yml
-            6741  2026-11-24T19:20  mobs.yml
-           99786  2026-12-28T22:09  log.txt
-            5239  2026-12-26T22:48  config.yml.bak-2026-12-26-famous
-            5149  2026-12-25T22:59  config.yml.bak-2026-12-25-builder
-            5149  2026-12-22T22:38  config.yml.bak-2026-12-22-style
-            5060  2026-12-20T13:53  config.yml.bak-2026-12-20-designer
-            5060  2026-12-18T22:27  config.yml.bak-2026-12-18-plus
-            5060  2026-12-11T16:15  config.yml.bak-2026-12-11
-            4736  2026-11-24T19:20  config.yml.bak-2026-11-24
-            5334  2026-12-26T22:48  config.yml
-[21:30:38] read /plugins/ChickenSMPAdmin/config.yml (5298 chars)
------8<-----
-# ============================================================
-#  ChickenSMPAdmin
-#  /admin = admin menu: ranks, shard tools, spawners, money, shards, key all
-#  /admin give <player> tool <pickaxe|shovel|axe|rocket|bucket> [amount]
-#  /admin give <player> spawner <mob> [amount]      (for shops / crates)
-#  /admin reload
-#  Every admin action is written to plugins/ChickenSMPAdmin/log.txt
-# ============================================================
-
-messages:
-  prefix: "&#00A4FC&lADMIN &r&7» &f"
-
-# ------------------------------------------------------------ ranks
-# group = LuckPerms group, name = what the menu shows. Staff ranks need chickensmp.admin.ranks.staff.
-ranks:
-  # colors: one hex colour, or "start:end" for a gradient; symbol = icon behind the name
-  store:
-    hero:     { name: "Plus",     colors: "1EB8E9:00A4FC", symbol: "✦", item: DIAMOND }
-    elite:    { name: "Titan",    colors: "00FC99:00FC00", symbol: "❖", item: EMERALD }
-    titan:    { name: "Mythic",   colors: "FC00E3:A303F9", symbol: "✺", item: NETHERITE_INGOT }
-    prestige: { name: "Immortal", colors: "FCE300:FC0000", symbol: "♛", item: NETHER_STAR }
-  staff:
-    jr.helper: { name: "Jr. Helper", colors: "00FC00", symbol: "✚", item: WOODEN_SWORD }
-    helper:    { name: "Helper",     colors: "00FC00", symbol: "✚", item: STONE_SWORD }
-    mod:       { name: "Mod",        colors: "00A4FC", symbol: "⚔", item: IRON_SWORD }
-    sr.mod:    { name: "Sr. Mod",    colors: "00A4FC", symbol: "⚔", item: DIAMOND_SWORD }
-    admin:     { name: "Admin",      colors: "FC0000", symbol: "⚡", item: NETHERITE_SWORD }
-    manager:   { name: "Manager",    colors: "A303F9", symbol: "✪", item: MACE }
-  other:
-    booster:      { name: "Booster",      colors: "FC00E3", symbol: "❤", item: PINK_DYE }
-    media:        { name: "Media",        colors: "FC00E3", symbol: "▶", item: PAINTING }
-    famous:       { name: "Famous",       colors: "FC00E3", symbol: "★", item: NETHER_STAR }
-    builder:      { name: "Builder",      colors: "00FC99", symbol: "⚒", item: BRICKS }
-    designer:     { name: "Designer",     colors: "FCE300", symbol: "✿", item: BRUSH }
-    servermedia:  { name: "Server Media", colors: "FF6ED8:8A5CFF", symbol: "✦", item: ITEM_FRAME }
-    socialmedia:  { name: "Social Media", colors: "FC00E3", symbol: "✎", item: WRITABLE_BOOK }
-
-# Buttons in the duration menu (a "custom" button is always added). LuckPerms format: 1h, 1d, 2w, 1mo
-rank-durations: [permanent, 1h, 1d, 7d, 30d, 90d]
-
-# ------------------------------------------------------------ money / shards
-amounts:
-  money: [1k, 10k, 100k, 1m, 10m, 100m]
-  shards: [10, 50, 100, 500, 1k, 5k]
-# Giving at least this much asks for a confirmation first (taking always asks).
-confirm-above:
-  money: 10000000
-  shards: 1000
-
-# ------------------------------------------------------------ shard tools
-tools:
-  # tools do nothing special in these worlds
-  disabled-worlds: []
-  # the 3x3 tools skip blocks at least this hard (obsidian = 50, ancient debris = 30)
-  max-hardness: 30
-  pickaxe:
-    material: NETHERITE_PICKAXE
-    name: "&#00A4FC&l3X3 PICKAXE"
-    lore: ["&7Shard Tool", "", "&#00A4FCInformation", "&fMines a &#FCE3003x3 &farea.", "&fSneak to mine one block."]
-    enchantments: [efficiency:5, fortune:3, unbreaking:3]
-    unbreakable: true
-  shovel:
-    material: NETHERITE_SHOVEL
-    name: "&#00A4FC&l3X3 SHOVEL"
-    lore: ["&7Shard Tool", "", "&#00A4FCInformation", "&fDigs a &#FCE3003x3 &farea.", "&fSneak to dig one block."]
-    enchantments: [efficiency:5, unbreaking:3]
-    unbreakable: true
-  axe:
-    material: NETHERITE_AXE
-    name: "&#00A4FC&lTREE AXE"
-    lore: ["&7Shard Tool", "", "&#00A4FCInformation", "&fFells a &#FCE300whole tree&f.", "&fSneak to chop one log."]
-    enchantments: [efficiency:5, unbreaking:3]
-    unbreakable: true
-    max-logs: 256
-    blocks-per-tick: 4
-    # only trees with natural leaves (keeps log houses safe)
-    require-leaves: true
-  rocket:
-    material: FIREWORK_ROCKET
-    name: "&#00A4FC&lINFINITE ROCKET"
-    lore: ["&7Shard Tool", "", "&#00A4FCInformation", "&fBoost your elytra &#FCE300forever&f.", "&fIs never used up."]
-    enchantments: []
-    flight-duration: 3
-  bucket:
-    material: BUCKET
-    name: "&#00A4FC&lSPONGE BUCKET"
-    lore: ["&7Shard Tool", "", "&#00A4FCInformation", "&fRemoves water and lava", "&fnearby like a &#FCE300sponge&f."]
-    enchantments: []
-    radius: 6
-    max-blocks: 128
-    absorb-lava: true
-
-# ------------------------------------------------------------ spawners (mob types + drops in mobs.yml)
-spawners:
-  prefix: "&#00A4FC&lSPAWNER &r&7» &f"
-  # seconds between drop cycles while a player is within activation-range
-  delay-min-seconds: 60
-  delay-max-seconds: 120
-  activation-range: 48
-  # each spawner in the stack "kills" this many mobs per cycle
-  mobs-per-cycle-min: 1
-  mobs-per-cycle-max: 3
-  max-stack: 10000
-  # items / XP each spawner in the stack can hold
-  storage-per-spawner: 576
-  xp-per-spawner: 1000
-  silk-touch-only: true
-  # silk touch on a natural (dungeon) spawner gives a spawner item of that mob
-  natural-silk-drop: true
-  disabled-worlds: []
-  # sell prices = EconomyCore worth.yml (same as /sell); sell-prices only for items it doesn't have
-  use-economycore-worth: true
-  sell-default-price: 0
-  sell-prices: {}
+      - ""
+      - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Buy"
 
 -----8<-----
+[21:31:41] ls /plugins/EconomyCore/economy
+    d       4096  2026-12-10T20:36  afk
+    d       4096  2026-12-22T22:38  announcement
+    d       4096  2026-12-10T20:36  bounty
+    d       4096  2026-12-26T22:48  chat
+    d       4096  2026-12-10T20:36  combat
+    d       4096  2026-12-10T20:36  homes
+    d       4096  2026-12-10T20:36  keyall
+    d       4096  2026-12-10T20:36  kits
+    d       4096  2026-12-10T20:36  leaderboard
+    d       4096  2026-12-28T07:59  menus
+    d       4096  2026-12-10T20:36  mythictools
+    d       4096  2026-12-10T20:36  pay
+    d       4096  2026-12-10T20:36  rtp
+    d       4096  2026-12-10T20:36  rtpqueue
+    d       4096  2026-12-10T20:36  rtpzone
+    d       4096  2026-12-10T20:36  sell
+    d       4096  2026-12-10T20:36  sellmulti
+    d       4096  2026-12-10T20:36  settings
+    d       4096  2026-12-22T22:39  shop
+    d       4096  2026-12-10T20:36  skins
+    d       4096  2026-12-10T20:36  spawn
+    d       4096  2026-12-10T20:36  stats
+    d       4096  2026-12-25T14:12  tags
+    d       4096  2026-12-10T20:36  team
+    d       4096  2026-12-10T20:36  tpa
+    d       4096  2026-12-10T20:36  util
+    d       4096  2026-12-23T15:00  worth
+[21:31:42] ls /plugins/EconomyCore/economy/worth
+           40605  2026-12-23T15:00  worth.yml.bak-2026-12-23
+           40660  2026-12-22T22:38  worth.yml.bak-2026-12-22-style
+           40641  2026-12-23T15:04  worth.yml
+             230  2026-09-29T20:27  messages.yml
+             350  2026-09-29T20:27  config.yml
+    d       4096  2026-12-22T22:38  gui
+[21:31:42] ls /plugins/EconomyCore/economy/sell
+             103  2026-09-29T20:26  sounds.yml
+              38  2026-09-29T20:26  messages.yml
+              54  2026-09-29T20:26  config.yml
+    d       4096  2026-12-10T20:36  history
+[21:31:42] ls /plugins/EconomyCore/economy/shop/gui
+            1750  2026-10-30T00:26  purchase.yml.bak
+            1740  2026-10-30T00:26  purchase.yml
+             427  2026-09-29T20:26  maingui.yml
