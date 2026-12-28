@@ -1,21 +1,77 @@
-run 52264802029 – install dungeons 1.12.1 (loads at next restart)
+run 52290705171 – builder rank perks
 
-[09:20:09] server state: running, ram 5.4 GB, disk 65.3 GB
-[09:20:11] sha1 /plugins/ChickenSMPDungeons.jar 347a5de07cc0af4db2e834f131606b79f16f538d 1822106
-[09:20:11] sha1 /plugins/ChickenSMPExtras/updates.yml 90686d87611744e1cbdbb23b3bfca81e492c5022 8664
-[09:20:11] renamed /plugins/ChickenSMPDungeons.jar -> ChickenSMPDungeons.jar.bak-2026-12-28
-[09:20:15] /plugins/ChickenSMPDungeons.jar: 1823271 bytes, arrived unchanged
-[09:20:15] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/3dd710d0664865f93561b6373db227b26cd8842b/ChickenSMPDungeons.jar -> /plugins/ChickenSMPDungeons.jar
-[09:20:19] waited 4s
-[09:20:21] sha1 /plugins/ChickenSMPDungeons.jar 65fcb7cc98566ec282718de1ee6247e23cab0e00 1823271
-[09:20:21] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (8843 chars)
-[09:20:21] sha1 /plugins/ChickenSMPExtras/updates.yml 4c4109e5d865e087741eda5c64c0e2b444489875 8843
-[09:20:23] > list
-    list
-    [10:20:21 INFO]: There are 12 of a max of 500 players online: .VentedOx8995, .MediumYT7079, Medium10, LJ_7, 2acceike, Arian1402, .SixBeatle8346, KinqV1, Fuzed_d, _EMK4_, ItzNezy, Globetroper42
-[09:20:24] waited 1s
-[09:20:25] > serverrestart status
-    serverrestart status
-    [10:20:24 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 12:00 (in 1 hour 39 minutes)
-[09:20:27] waited 2s
-    [10:20:26 INFO]: ItzNezy issued server command: /voicechat invite Arian1402
+[12:02:18] server state: running, ram 4.5 GB, disk 65.2 GB
+[12:02:20] > lp group builder info
+    lp group builder info
+    [13:02:18 INFO]: [LP] > Group Info: builder
+    [13:02:18 INFO]: [LP] - Display Name: Builder
+    [13:02:18 INFO]: [LP] - Weight: 11
+    [13:02:18 INFO]: [LP] - Parent Groups:
+    [13:02:18 INFO]: [LP]     > elite 
+    [13:02:18 INFO]: [LP] - Contextual Data: (mode: server)
+    [13:02:18 INFO]: [LP]     Prefix: "BUILDER ⚒ "
+    [13:02:18 INFO]: [LP]     Suffix: "%economy_tag%"
+    [13:02:18 INFO]: [LP]     Meta: (default=true) (npcrank=BUILDER ⚒ ) (npcrank=TITAN ❖ ) (npcrank=PLUS ✦ ) (npcrank=MEMBER ) (weight=11) (scorerank=BUILDER ⚒) (scorerank=TITAN ❖) (scorerank=PLUS ✦) (scorerank=MEMBER)
+[12:02:22] waited 2s
+    [13:02:20 INFO]: [CheatGuard] Arian1402 failed Fly x1 (1.652 blocks too high, 82 ticks in the air)
+[12:02:23] > lp group builder permission info
+    lp group builder permission info
+    [13:02:22 INFO]: [LP] builder (Builder)'s Permissions:  (page 1 of 1 - 2 entries)
+    [13:02:22 INFO]: > displayname.Builder 
+    [13:02:22 INFO]: > weight.11 
+[12:02:25] waited 2s
+    [13:02:23 INFO]: Named entity Drowned['Lake Drowned'/284394, uuid='41f865ad-528d-44c8-80d4-f1cdd1192372', l='ServerLevel[chickensmp_dungeons]', x=185.55, y=56.92, z=1472.10, cpos=[11, 92], tl=2779, v=true] died: Lake Drowned was slain by Linus3103
+    [13:02:24 INFO]: Named entity Skeleton['✦ ELITE Rift Archer'/293264, uuid='4246776c-3bc7-4470-bae9-7df844a69607', l='ServerLevel[chickensmp_dungeons]', x=143.63, y=56.00, z=2405.66, cpos=[8, 150], tl=974, v=true] died: ✦ ELITE Rift Archer was slain by ItzRealFinley
+    [13:02:24 INFO]: Named entity Stray['Frost Archer'/284424, uuid='9c8e68cb-a0e0-463f-bae8-96b2472966b9', l='ServerLevel[chickensmp_dungeons]', x=183.77, y=52.50, z=1470.43, cpos=[11, 91], tl=2798, v=true] died: Frost Archer was shot by Linus3103
+    [13:02:24 INFO]: Named entity Stray['Frost Archer'/284402, uuid='9080efe1-2422-41f0-9747-e958d02d5c4c', l='ServerLevel[chickensmp_dungeons]', x=184.35, y=52.46, z=1470.25, cpos=[11, 91], tl=2799, v=true] died: Frost Archer was slain by Linus3103
+[12:02:27] > lp group builder parent info
+    [13:02:25 INFO]: Named entity Zombie['✦ ELITE Frozen Ghoul'/283757, uuid='e83ad45d-211c-4cc6-bc9f-f66d6b74b4c2', l='ServerLevel[chickensmp_dungeons]', x=183.77, y=52.06, z=1471.09, cpos=[11, 91], tl=2936, v=true] died: ✦ ELITE Frozen Ghoul was slain by Linus3103
+    lp group builder parent info
+    [13:02:25 INFO]: [LP] builder (Builder)'s Parents:  (page 1 of 1 - 1 entries)
+    [13:02:25 INFO]: > elite 
+    [13:02:26 INFO]: Named entity Stray['✦ ELITE Frost Archer'/284521, uuid='304715db-1326-4ff7-b0a6-bcf285397654', l='ServerLevel[chickensmp_dungeons]', x=183.95, y=52.05, z=1471.44, cpos=[11, 91], tl=2809, v=true] died: ✦ ELITE Frost Archer was slain by Linus3103
+    [13:02:26 INFO]: Named entity Drowned['Lake Drowned'/284401, uuid='0d6b8447-4b19-486d-954b-265eeaaa9378', l='ServerLevel[chickensmp_dungeons]', x=185.12, y=56.00, z=1472.04, cpos=[11, 92], tl=2829, v=true] died: Lake Drowned was slain by Linus3103
+    [13:02:26 INFO]: Named entity Zombie['✦ ELITE Frozen Ghoul'/272378, uuid='f6f44096-e0d9-4142-9e31-0ed765ea113c', l='ServerLevel[chickensmp_dungeons]', x=184.27, y=52.15, z=1470.83, cpos=[11, 91], tl=4799, v=true] died: ✦ ELITE Frozen Ghoul was slain by Linus3103
+    [13:02:26 INFO]: Named entity Stray['✦ ELITE Frost Archer'/283759, uuid='ab7e285c-bf30-4c82-91e2-83f309c01e67', l='ServerLevel[chickensmp_dungeons]', x=184.66, y=52.04, z=1470.85, cpos=[11, 91], tl=2949, v=true] died: ✦ ELITE Frost Archer was slain by Linus3103
+    [13:02:26 INFO]: Named entity Stray['✦ ELITE Frost Archer'/284397, uuid='e020bd64-3b5b-4234-ac5d-19d09e4585cf', l='ServerLevel[chickensmp_dungeons]', x=183.99, y=53.21, z=1471.49, cpos=[11, 91], tl=2834, v=true] died: ✦ ELITE Frost Archer was slain by Linus3103
+[12:02:29] waited 2s
+    [13:02:27 INFO]: Named entity Skeleton['Rift Archer'/293257, uuid='32dea400-23a7-40a1-9e46-d8717c96cd43', l='ServerLevel[chickensmp_dungeons]', x=139.70, y=56.00, z=2407.69, cpos=[8, 150], tl=1042, v=true] died: Rift Archer was speared by Arian1402
+    [13:02:28 INFO]: Named entity Endermite['Void Mite'/293263, uuid='21f38441-29b8-48f2-a1f9-6fa187791e12', l='ServerLevel[chickensmp_dungeons]', x=140.91, y=56.00, z=2401.53, cpos=[8, 150], tl=1051, v=true] died: Void Mite was slain by Globetroper42
+[12:02:31] > lp group builder listmembers
+    lp group builder listmembers
+    [13:02:29 INFO]: [LP] Searching for users and groups who inherit from builder...
+    [13:02:29 INFO]: [LP] Found 1 entries from 1 users and 0 groups.
+    [13:02:29 INFO]: [LP] Showing user entries:    (page 1 of 1 - 1 entries)
+    [13:02:29 INFO]: > globetroper42 
+    [13:02:30 INFO]: Named entity Endermite['Void Mite'/293258, uuid='90ef1bd1-9d16-4612-b654-a9a035d6f444', l='ServerLevel[chickensmp_dungeons]', x=138.21, y=56.00, z=2405.11, cpos=[8, 150], tl=1097, v=true] died: Void Mite was slain by Globetroper42
+[12:02:33] waited 2s
+[12:02:34] > lp listgroups
+    lp listgroups
+    [13:02:33 INFO]: [LP] Showing group entries:    (page 1 of 3 - 22 entries)
+    [13:02:33 INFO]: [LP] Groups: (name, weight, tracks)
+    [13:02:33 INFO]: [LP] -  owner - 200 - staff
+    [13:02:33 INFO]: [LP] -  chickensmp - 199
+    [13:02:33 INFO]: [LP] -  manager - 24 - staff
+    [13:02:33 INFO]: [LP] -  dev - 23
+    [13:02:33 INFO]: [LP] -  admin - 22 - staff
+    [13:02:33 INFO]: [LP] -  socialmedia (SocialMediaManager) - 21
+    [13:02:33 INFO]: [LP] -  sr.mod - 21 - staff
+    [13:02:33 INFO]: [LP] -  mod - 20 - staff
+[12:02:36] waited 2s
+    [13:02:35 INFO]: Named entity Endermite['Void Mite'/298422, uuid='d8228977-3f71-4b97-8edb-455dd732dd8a', l='ServerLevel[chickensmp_dungeons]', x=101.47, y=57.43, z=2413.07, cpos=[6, 150], tl=72, v=true] died: Void Mite was slain by ItzRealFinley
+    [13:02:35 INFO]: Named entity Endermite['Void Mite'/298417, uuid='1cab1d42-e1e4-4103-8305-a9625386c7b0', l='ServerLevel[chickensmp_dungeons]', x=101.86, y=57.53, z=2413.25, cpos=[6, 150], tl=73, v=true] died: Void Mite was slain by ItzRealFinley
+    [13:02:35 INFO]: Named entity Zombie['Void Walker'/298420, uuid='58d2b3ad-99d5-441f-a5d7-c1e527e6ccdb', l='ServerLevel[chickensmp_dungeons]', x=101.86, y=56.40, z=2412.51, cpos=[6, 150], tl=86, v=true] died: Void Walker was slain by Globetroper42
+    [13:02:35 INFO]: Named entity Zombie['Void Walker'/298421, uuid='cf5cb994-e554-4742-bdd2-74780e468629', l='ServerLevel[chickensmp_dungeons]', x=101.90, y=56.58, z=2412.77, cpos=[6, 150], tl=86, v=true] died: Void Walker was slain by Globetroper42
+    [13:02:36 INFO]: Named entity Skeleton['Purpur Archer'/298419, uuid='5751eb59-a962-4c15-94f7-413b50454e61', l='ServerLevel[chickensmp_dungeons]', x=101.67, y=56.62, z=2414.02, cpos=[6, 150], tl=100, v=true] died: Purpur Archer was slain by ItzRealFinley
+[12:02:37] read /logs/latest.log (883 chars, grep tiktok|penguhost|hoster|Enabling ChickenSMPDungeons)
+-----8<-----
+[12:10:46] [Server thread/INFO]: [ChickenSMPPackHost] Serving the resource pack on http://node2.penguhost.com:4309/pack.zip
+[12:10:47] [Server thread/INFO]: [ChickenSMPWebAdmin] Admin website: http://node2.penguhost.com:4309/admin
+[12:10:47] [Server thread/INFO]: [ChickenSMPDungeons] Enabling ChickenSMPDungeons v1.12.1
+[12:10:53] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.channel.nethernet.signaling.AdvertisedAddresses] Advertised address node2.penguhost.com resolves to 212.87.214.90
+[12:11:37] [Server thread/INFO]: _EMK4_ issued server command: /tiktok
+[12:18:44] [Server thread/INFO]: Medium10 issued server command: /tiktok
+[12:45:15] [Server thread/INFO]: .MediumYT7079 issued server command: /hosterr
+[12:45:18] [Server thread/INFO]: .MediumYT7079 issued server command: /hoster
+[13:02:03] [Server thread/INFO]: Fuzed_d issued server command: /tiktok
+-----8<-----
