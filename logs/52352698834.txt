@@ -1,0 +1,6 @@
+run 52352698834 – core stage
+
+[17:57:28] server state: running, ram 6.5 GB, disk 65.3 GB
+[17:57:30] waiting for files, key e6ef9678d69aab52
+[17:57:44] /plugins/ChickenSMPCore.jar.ready: 744104 bytes, arrived unchanged
+[17:57:45] sha1 /plugins/ChickenSMPCore.jar.ready 758d4bbfe0056aaaa289d20c57724b7048430230 744104
