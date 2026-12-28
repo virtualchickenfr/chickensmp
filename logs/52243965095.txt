@@ -1,0 +1,17 @@
+run 52243965095 – penguhost menu + update screen
+
+[06:59:51] server state: running, ram 5.1 GB, disk 65.3 GB
+[06:59:51] sha1 /plugins/ChickenSMPExtras/updates.yml 7bad1311eb72c6b120bbf8b18c31469f8726982f 8255
+[06:59:51] wrote server-config/EconomyCore/menus/penguhost.yml -> /plugins/EconomyCore/economy/menus/penguhost.yml (1367 chars)
+[06:59:52] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2026-12-28
+[06:59:52] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (8664 chars)
+[06:59:52] sha1 /plugins/ChickenSMPExtras/updates.yml 90686d87611744e1cbdbb23b3bfca81e492c5022 8664
+[06:59:52] sha1 /plugins/EconomyCore/economy/menus/penguhost.yml 36cdea42b249f7d483a04db5d7f2cb3d61c4e261 1388
+[06:59:54] > economy reload
+    economy reload
+    [07:59:52 INFO]: ECONOMY » Config reloaded.
+[06:59:57] waited 3s
+[06:59:59] > list
+    list
+    [07:59:57 INFO]: There are 5 of a max of 500 players online: .VentedOx8995, .MediumYT7079, Medium10, Fuzed_d, LJ_7
+[07:00:00] waited 1s
