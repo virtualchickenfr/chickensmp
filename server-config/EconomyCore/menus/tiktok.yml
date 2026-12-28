@@ -2,7 +2,7 @@
 #  Menu: TikTok
 # ============================================================================
 #  See discord.yml for the full format and the list of available actions.
-#  Official account = slot 13. With the owner's account: official 11, owner 15.
+#  Slot 11 = official account, slot 15 = the owner's own account.
 # ============================================================================
 
 command:
@@ -14,7 +14,7 @@ open-sound: "minecraft:block.note_block.pling|0.7|1.2"
 items:
 
   official:
-    SLOT: 13
+    SLOT: 11
     MATERIAL: LIGHT_BLUE_CANDLE
     TITLE: "&#00A4FC&lCHICKENSMP"
     LORE:
@@ -33,3 +33,24 @@ items:
       - "[msg] &fFollow our official account &#FCE300@chickensmpnet&f."
       - "[msg] "
       - "[msg]         &#00A4FC<click:open_url:'https://www.tiktok.com/@chickensmpnet'><hover:show_text:'&fClick to open &#FCE300TikTok'>▶ Click to open ◀</hover></click>  "
+
+  owner:
+    SLOT: 15
+    MATERIAL: MAGENTA_CANDLE
+    TITLE: "&#FC00E3&lFUZED_D"
+    LORE:
+      - "&7Owner"
+      - ""
+      - "&#FC00E3Information"
+      - "&fFollow &#FCE300@elia.cgn &fon TikTok,"
+      - "&fthe owner of ChickenSMP."
+      - ""
+      - "&#FC00E3▶ &#FC00E3&l&nCLICK&r &#FC00E3to Get the Link"
+    ACTIONS:
+      - "[sound] minecraft:ui.button.click volume=1 pitch=1"
+      - "[close]"
+      - "[msg]            &#FC00E3&lTIKTOK"
+      - "[msg] "
+      - "[msg] &fFollow our owner Fuzed_d: &#FCE300@elia.cgn&f."
+      - "[msg] "
+      - "[msg]         &#FC00E3<click:open_url:'https://www.tiktok.com/@elia.cgn'><hover:show_text:'&fClick to open &#FCE300TikTok'>▶ Click to open ◀</hover></click>  "
