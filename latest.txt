@@ -1,2119 +1,276 @@
-run 52330625428 – read spawn settings (read only)
+run 52330887823 – holograms and scoreboard worlds (read only)
 
-[15:53:44] server state: running, ram 5.3 GB, disk 65.3 GB
-[15:53:44] read /plugins/ChickenSMPSpawn/data.yml (95 chars)
+[15:55:14] server state: running, ram 5.3 GB, disk 65.3 GB
+[15:55:15] read /plugins/FancyHolograms/holograms.yml (3461 chars, grep ^  [A-Za-z0-9_-]+:$|world:)
+-----8<-----
+  Fishing:
+      world: Spawn1
+  playtime:
+      world: Spawn1
+  shards:
+      world: Spawn1
+  balance:
+      world: Spawn1
+  test:
+      world: Spawn1
+  basiccrate:
+      world: Spawn1
+  Pluscrate:
+      world: Spawn1
+  corecrate:
+      world: Spawn1
+  supremecrate:
+      world: Spawn1
+  crimsoncrate:
+      world: Spawn1
+  cherrycrate:
+      world: Spawn1
+  s2_dungeons_sub:
+      world: Spawn2
+  s2_dungeons:
+      world: Spawn2
+  s2_events_sub:
+      world: Spawn2
+  s2_events:
+      world: Spawn2
+  s2_main_sub:
+      world: Spawn2
+  s2_main:
+      world: Spawn2
+  s2_top_balance:
+      world: Spawn2
+  s2_top_balance_list:
+      world: Spawn2
+  s2_top_playtime:
+      world: Spawn2
+  s2_top_playtime_list:
+      world: Spawn2
+  s2_top_shards:
+      world: Spawn2
+  s2_top_shards_list:
+      world: Spawn2
+  s2_top_kills:
+      world: Spawn2
+  s2_top_kills_list:
+      world: Spawn2
+  s2_ranks:
+      world: Spawn2
+  s2_rank_plus_sub:
+      world: Spawn2
+  s2_rank_plus:
+      world: Spawn2
+  s2_rank_core_sub:
+      world: Spawn2
+  s2_rank_core:
+      world: Spawn2
+  s2_rank_supreme_sub:
+      world: Spawn2
+  s2_rank_supreme:
+      world: Spawn2
+  s2_rank_prestige_sub:
+      world: Spawn2
+  s2_rank_prestige:
+      world: Spawn2
+  s2_info:
+      world: Spawn2
+  s2_help_sub:
+      world: Spawn2
+  s2_help:
+      world: Spawn2
+  s2_settings_sub:
+      world: Spawn2
+  s2_settings:
+      world: Spawn2
+  s2_discord_sub:
+      world: Spawn2
+  s2_discord:
+      world: Spawn2
+  s2_media_sub:
+      world: Spawn2
+  s2_media:
+      world: Spawn2
+  s2_shop_sub:
+      world: Spawn2
+  s2_shop:
+      world: Spawn2
+  s2_orders_sub:
+      world: Spawn2
+  s2_orders:
+      world: Spawn2
+  s2_quests_sub:
+      world: Spawn2
+  s2_quests:
+      world: Spawn2
+  s2_killeffects_sub:
+      world: Spawn2
+  s2_killeffects:
+      world: Spawn2
+  s2_ah_sub:
+      world: Spawn2
+  s2_ah:
+      world: Spawn2
+  s2_daily_sub:
+      world: Spawn2
+  s2_daily:
+      world: Spawn2
+  s2_store_sub:
+      world: Spawn2
+  s2_store:
+      world: Spawn2
+  s2_stocks_sub:
+      world: Spawn2
+  s2_stocks:
+      world: Spawn2
+  s2_market_sub:
+      world: Spawn2
+  s2_market:
+      world: Spawn2
+  s2_rtp_sub:
+      world: Spawn2
+  s2_rtp:
+      world: Spawn2
+  s2_duel_sub:
+      world: Spawn2
+  s2_duel:
+      world: Spawn2
+  s2_crate_basic_sub:
+      world: Spawn2
+  s2_crate_basic:
+      world: Spawn2
+  s2_crate_plus_sub:
+      world: Spawn2
+  s2_crate_plus:
+      world: Spawn2
+  s2_crate_core_sub:
+      world: Spawn2
+  s2_crate_core:
+      world: Spawn2
+  s2_crate_supreme_sub:
+      world: Spawn2
+  s2_crate_supreme:
+      world: Spawn2
+  s2_crate_crimson_sub:
+      world: Spawn2
+  s2_crate_crimson:
+      world: Spawn2
+  s2_crate_cherry_sub:
+      world: Spawn2
+  s2_crate_cherry:
+      world: Spawn2
+  s2_crates_sub:
+      world: Spawn2
+  s2_crates:
+      world: Spawn2
+  s2_fishing:
+      world: Spawn2
+  s2_fishing_sub:
+      world: Spawn2
+  s2_onsen_sub:
+      world: Spawn2
+  s2_onsen:
+      world: Spawn2
+  s2_gate_s_in_sub:
+      world: Spawn2
+  s2_gate_s_in:
+      world: Spawn2
+  s2_gate_s_out_sub:
+      world: Spawn2
+  s2_gate_s_out:
+      world: Spawn2
+  s2_gate_w_in_sub:
+      world: Spawn2
+  s2_gate_w_in:
+      world: Spawn2
+  s2_gate_w_out_sub:
+      world: Spawn2
+  s2_gate_w_out:
+      world: Spawn2
+  s2_gate_e_in_sub:
+      world: Spawn2
+  s2_gate_e_in:
+      world: Spawn2
+  s2_gate_e_out_sub:
+      world: Spawn2
+  s2_gate_e_out:
+      world: Spawn2
+-----8<-----
+[15:55:15] read /plugins/EconomyCore/economy/spawn/config.yml (213 chars)
 -----8<-----
 spawn:
-  world: Spawn1
-  x: -173.5
-  y: -51.0
-  z: 423.5
-  yaw: 90.0
-  pitch: 0.0
-players: 301
+  teleport-delay: 5
+  # If false: all players always spawn at the set spawn, even if they have a bed.
+  # If true: players with a bed respawn there; players without a bed use spawn.
+  use-bed-respawn: true
 
 -----8<-----
-[15:53:44] read /plugins/ChickenSMPAC-plus/config.yml (8723 chars)
+[15:55:15] read /plugins/SimpleScore/config.yml (2154 chars)
 -----8<-----
-# ------------------------------------------------------------
-#  ChickenSMPAC-plus - suspicious player tracker (GrimAC flags)
-# ------------------------------------------------------------
-# Every Vulcan flag adds points to a player's "sus score".
-# Points never expire. An entry is deleted automatically when the player gets banned,
-# or by staff with /sus clear <player> (or the [Delete] button).
+## Main Config (https://github.com/RuiPereiraDev/SimpleScore/wiki/Configuration)
+# This is where you can customize some plugin settings and the default world scoreboards.
 
-# Points per flag, by check category (combat = Reach, Aim, AutoClicker ...; movement = Simulation, Timer, NoFall ...). Anything not listed uses "default".
-weights:
-  combat: 2.0
-  movement: 0.5
-  player: 1.0
-  # X-ray alerts below (Grim can't see X-ray)
-  xray: 5.0
-  # Auto fishing (ChickenSMPAutoFish): hidden trap / robot-like timing
-  autofish: 25.0
-  autofish-timing: 10.0
-  default: 1.0
+# (Do not change) Indicates the configuration file format.
+version: 4
 
-# Experimental checks only count this much (0.5 = half).
-experimental-multiplier: 0.5
+# Choose the language for plugin messages (supported: en/English, pt/Portuguese).
+# To use custom messages, refer to the plugin documentation.
+language: en
 
-# Checks to ignore completely (check names, case-insensitive), e.g. ["BadPackets", "Timer"].
-ignored-checks:
-- TimerLimit
-- AimModulo360
+# Enables automatic checks for plugin updates on startup.
+checkForUpdates: true
 
-# Score needed to show up as SUSPICIOUS (red) and to alert staff.
-sus-score: 40
-# Score shown as "watch" (yellow) in /sus.
-watch-score: 15
-
-# Minimum minutes between two staff alerts for the same player.
-alert-cooldown-minutes: 5
-
-# How many players /sus shows.
-list-size: 10
-
-# Sound for staff when a player becomes suspicious ("" = none).
-alert-sound: BLOCK_NOTE_BLOCK_PLING
-
-# Discord webhook for suspicious player alerts ("" = off).
-discord-webhook-url: ''
-discord-username: ChickenSMP Sus
-
-# Messages (MiniMessage format). Placeholders are shown in {braces}.
-messages:
-  prefix: '<color:#00A4FC><bold>SUS</bold></color> <gray>»</gray> '
-  alert: <red><bold>{player}</bold></red> <white>looks suspicious:</white> <color:#FCE300>{score}</color>
-    <white>points</white> <gray>(</gray><color:#FCE300>{top}</color><gray>)</gray>
-    <click:run_command:'/sus {player}'><color:#00A4FC>[Info]</color></click> <click:run_command:'/sus
-    tp {player}'><color:#00FC00>[TP]</color></click> <click:run_command:'/sus watch
-    {player}'><color:#00A4FC>[Watch]</color></click>
-  list-header: <white>Most flagged players:</white>
-  list-line: <gray>{rank}.</gray> <click:run_command:'/sus {player}'><hover:show_text:'<white>Click
-    for details'>{color}{player}</hover></click> <gray>-</gray> <color:#FCE300>{score}</color>
-    <white>pts</white> <gray>|</gray> <color:#FCE300>{top}</color>{online} <click:run_command:'/sus
-    clear {player}'><hover:show_text:'<white>Delete entry'><color:#FC0000>[x]</color></hover></click>
-  list-empty: <color:#00FC00>Nobody has been flagged yet.</color>
-  online-tag: ' <color:#00FC00>●</color>'
-  no-data: <white>No flags recorded for <color:#FCE300>{player}</color>.</white>
-  cleared: <color:#00FC00>Cleared all sus data of <color:#FCE300>{player}</color>.</color>
-  reloaded: <color:#00FC00>Config reloaded.</color>
-  not-online: <red>{player} is not online.</red>
-  teleported: <color:#00FC00>Staff mode on, teleported to <color:#FCE300>{player}</color>.</color>
-    <white>/staff to go back.</white>
-  watching: <color:#00FC00>Staff mode on, watching <color:#FCE300>{player}</color>.</color>
-    <white>Sneak to stop, /staff to go back.</white>
-  vulcan-missing: <color:#FCE300>No anticheat (GrimAC) is loaded - no flags are being
-    recorded.</color>
-  usage: <white>/sus</white> <gray>-</gray> list <gray>|</gray> <white>/sus <player></white>
-    <gray>|</gray> <white>/sus tp|watch <player></white> <gray>|</gray> <white>/sus
-    clear <player></white> <gray>|</gray> <white>/sus reload</white>
-
-# ------------------------------------------------------------
-#  Banhammer - /banhammer gives it. Right-click switches the mode,
-#  hitting a player catches them: CAUGHT! title, cage, then the punishment.
-# ------------------------------------------------------------
-# Per-player view distance (chunks). Everyone gets 'default'; chickensmp.acplus.viewdistance.<n>
-# (n from 'levels') gives more. The server.properties view-distance is the upper limit.
-view-distance:
-  enabled: true
-  default: 6
-  levels:
-  - 8
-  - 10
-
-# Menu opened on join (after the resource pack loaded, or after the fallback delay).
-join-menu:
-  enabled: true
-  # only the very first time a player joins the server
-  first-join-only: true
-  command: guide
-  fallback-delay-ticks: 100
-
-# Ban animation: /ban, /tempban, /ipban on an online player waits a few seconds while the player
-# is lifted into a red beam with a BANNED title, then the original command runs.
-ban-animation:
-  enabled: true
-  ticks: 70
-
-banhammer:
-  name: <gradient:#ff3b3b:#ff9a3b><bold>BANHAMMER</bold></gradient>
-  # Hit the same player twice within this many seconds to confirm (0 = first hit counts).
-  confirm-seconds: 4
-  # Seconds the caught player stays caged and frozen before the punishment runs.
-  cage-seconds: 60
-  # Blocks for the cage.
-  cage-bars: IRON_BARS
-  cage-floor: OBSIDIAN
-  cage-roof: RED_STAINED_GLASS
-  # Tell everyone who got caught ("" = off). {player} {staff} {mode}
-  broadcast: <dark_red><bold>CAUGHT!</bold></dark_red> <red>{player}</red> <gray>was
-    caught by the</gray> <gradient:#ff3b3b:#ff9a3b><bold>Banhammer</bold></gradient><gray>.</gray>
-  title: <dark_red><bold>CAUGHT!</bold></dark_red>
-  subtitle: <red>You were caught by {staff}</red>
-  # Modes, in the order right-click cycles through them.
-  # command: run as the staff member ({player} = target, "" = none). cage: play the cage animation first.
-  modes:
-  - name: Ban (permanent)
-    color: <dark_red>
-    command: ban {player} Caught cheating by the Banhammer
-    cage: true
-  - name: Ban (30 days)
-    color: <red>
-    command: ban {player} 30d Caught cheating by the Banhammer
-    cage: true
-  - name: Ban (7 days)
-    color: <gold>
-    command: ban {player} 7d Caught cheating by the Banhammer
-    cage: true
-  - name: Cage only (1 minute)
-    color: <color:#FCE300>
-    command: ''
-    cage: true
-  - name: Kick
-    color: <color:#00A4FC>
-    command: kick {player} Caught by the Banhammer
-    cage: false
-
-# ------------------------------------------------------------
-#  Staff mode - /staff: invisible for normal players, fly through blocks
-#  (spectator mode). Inventory, game mode and position come back on /staff.
-# ------------------------------------------------------------
-staff-mode:
-  actionbar: <gradient:#3b7bff:#7cc4ff><bold>STAFF MODE</bold></gradient> <gray>-
-    invisible, /staff to leave</gray>
-  enabled-message: <color:#00FC00>Staff mode on.</color> <gray>Only staff can see
-    you. You can fly through blocks.</gray>
-  disabled-message: <red>Staff mode off.</red> <gray>Your inventory and position are
-    back.</gray>
-  # Fake leave/join messages for normal players when toggling.
-  fake-messages: true
-  fake-quit: <color:#FCE300>{player} left the game</color>
-  fake-join: <color:#FCE300>{player} joined the game</color>
-
-# ------------------------------------------------------------
-#  PvP area - everything in "world" outside the WorldGuard region
-#  "safe-region" (the spawn) is a PvP area. Players can build there;
-#  their blocks disappear again after "block-lifetime-minutes".
-#  The map itself can't be broken (except by chickensmp.acplus.arena.bypass).
-# ------------------------------------------------------------
-arena:
-  enabled: true
-  world: Spawn1
-  safe-region: spawn
-  # Used if WorldGuard is missing: the safe zone as a box.
-  safe-min:
-  - -213
-  - -64
-  - 385
-  safe-max:
-  - -134
-  - 319
-  - 464
-  block-lifetime-minutes: 20
-  # Little particle puff when a block disappears.
-  vanish-effect: true
-  enter-title: <red><bold>PVP AREA</bold></red>
-  enter-subtitle: <gray>Blocks you place disappear after {minutes} minutes</gray>
-  leave-title: <color:#00FC00><bold>SAFE ZONE</bold></color>
-  leave-subtitle: <gray>No PvP at spawn</gray>
-  cant-break: <red>You can only break blocks that players placed here.</red>
-
-# ------------------------------------------------------------
-#  X-ray alerts - GrimAC can't detect X-ray, so we watch mining:
-#  too many separate ore veins in a short time = staff alert + "XRay" flag in /sus.
-#  (Paper's built-in anti-xray is also turned on in config/paper-world-defaults.yml.)
-# ------------------------------------------------------------
-xray-alerts:
-  enabled: true
-  window-minutes: 10
-  # Points per vein; alert when a player reaches alert-points within the window.
-  ores:
-    diamond_ore: 1.0
-    deepslate_diamond_ore: 1.0
-    ancient_debris: 2.0
-    emerald_ore: 0.5
-    deepslate_emerald_ore: 0.5
-  alert-points: 8
-  # Ores above this height are ignored (except ancient debris).
-  max-y: 32
-  alert-cooldown-minutes: 5
-stock-hologram:
-  enabled: false
-  location:
-    world: Spawn1
-    x: -171.54
-    y: -51.0
-    z: 434.21
-
------8<-----
-[15:53:45] read /plugins/ChickenSMPBoards/config.yml (34748 chars)
------8<-----
-# ============================================================
-#  ChickenSMPBoards - interactive leaderboard holograms
+## Worlds Configuration (Optional)
+# Defines the default scoreboards displayed in each world.
+# The plugin uses regular expressions to match world names.
+# Need to test your regex? Try https://regex101.com
 #
-#  Put these placeholders into a FancyHolograms text hologram,
-#  one per line (15 lines):
-#    %chickenboard_<board>_1%  ...  %chickenboard_<board>_15%
+# The order is important: the first pattern that matches a world name will be used.
+# It is recommended to put more specific patterns at the top.
 #
-#  Right-click a board  -> next category
-#  Left-click a board   -> previous category
-#  Shift + right-click  -> shift-click-command
-#  The selection is per player and per board.
-# ============================================================
-
-shift-click-command: leaderboard
-actionbar: '&7Leaderboard &8» {color}&l{label}'
-hint: ''
-
-# Resource-pack glyphs (ChickenSMP pack, font/chickensmp_holo)
-glyphs:
-  medal-1: 
-  medal-2: 
-  medal-3: 
-  divider: 
-  dot-on: 
-  dot-off: 
-  # Border around the board (tinted with the category colour). Empty = no border.
-  frame: 
-
-# The frame is shown on its own text display just behind each board, so it never flickers with the text.
-backdrop:
-  offset: 0.03 # blocks behind the board (negative if it ends up in front)
-  lines: 14 # must match the number of lines in the hologram
-  view-range: 4.0
-
-# Click order. placeholder = EconomyCore leaderboard prefix
-# (%<placeholder>_<rank>_name%, _value, _position).
-categories:
-  kills:
-    label: Kills
-    color: '&#FC0000'
-    glyph: 
-    placeholder: economy_lb_kills
-    your-value: '%economy_kills%'
-  deaths:
-    label: Deaths
-    color: '&#F97603'
-    glyph: 
-    placeholder: economy_lb_deaths
-    your-value: '%economy_deaths%'
-  playtime:
-    label: Playtime
-    color: '&#FCE300'
-    glyph: 
-    placeholder: economy_lb_playtime
-    your-value: '%economy_playtime%'
-  shards:
-    label: Shards
-    color: '&#A303F9'
-    glyph: 
-    placeholder: economy_lb_shards
-    your-value: '%economy_shards%'
-  balance:
-    label: Balance
-    color: '&#00FC00'
-    glyph: 
-    placeholder: economy_lb_balance
-    your-value: '%economy_money%'
-
-# One entry per hologram. Location = the FancyHolograms hologram location.
-# width/height = size of the invisible click area (blocks).
-boards:
-  playtime:
-    category: playtime
-    world: Spawn1
-    x: -170.5
-    y: -50.0
-    z: 441.5
-    width: 4.6
-    height: 4.0
-  shards:
-    category: shards
-    world: Spawn1
-    x: -165.10000610351562
-    y: -52.0
-    z: 405.69268798828125
-    width: 4.6
-    height: 4.0
-  balance:
-    category: balance
-    world: Spawn1
-    x: -180.2506103515625
-    y: -52.0
-    z: 415.81866455078125
-    width: 4.6
-    height: 4.0
-
-# Animated FancyNpcs NPCs (key = FancyNpcs NPC name). The NPC waves its arm now and then,
-# and a shimmering label floats above it (hide the NPC's own name: /npc displayname <npc> <empty>).
-npc-animations:
-  discord:
-    wave-every-ticks: 100000000 # waving disabled
-    title: DISCORD
-    title-style: '&l'
-    color: '&#5865F2'
-    light-color: '&#5865F2'
-    shine-color: '&#FFFFFF'
-    subtitle: |-
-      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
-
-      &#5865F2Information
-      &f⚑ Command: &#5865F2/discord
-
-      &#5865F2&l▶ &n&lCLICK&r &#5865F2&l◀
-    label-height: 1.55 # blocks above the NPC location
-    label-bob: 0 # float up/down amplitude
-    label-scale: 1.25
-    label-background-alpha: 0 # 0-255
-    look: # per player: grows + glows while you look at it
-      enabled: false
-      range: 8.0 # max distance in blocks
-      grow: 1.05 # calm: only a tiny size change
-      grow-ticks: 14 # ticks to grow (20 = 1s)
-      shrink-ticks: 16 # ticks to shrink back
-      radius: 0.7 # how close to the NPC your crosshair has to be
-      center-height: 0.75
-      glow: true
-      glow-color: blue # minecraft color name
-      particles: false
-      sound: true
-      sound-volume: 0.35
-      particle-amount: 8
-      wave: false # no arm waving
-  
-  media:
-    wave-every-ticks: 100000000 # waving disabled
-    title: MEDIA
-    title-style: '&l'
-    color: '&#FC00E3'
-    light-color: '&#FC00E3'
-    shine-color: '&#FFFFFF'
-    subtitle: |-
-      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
-
-      &#FC00E3Information
-      &f⚑ Command: &#FC00E3/media
-
-      &#FC00E3&l▶ &n&lCLICK&r &#FC00E3&l◀
-    label-height: 2.35 # blocks above the NPC location (standing NPC)
-    label-bob: 0
-    label-scale: 1.3
-    label-background-alpha: 0
-    look:
-      enabled: false
-      range: 8.0
-      grow: 1.05 # calm: only a tiny size change
-      grow-ticks: 14
-      shrink-ticks: 16
-      radius: 0.7
-      center-height: 1.0
-      glow: true
-      glow-color: light_purple
-      particle-color: '#FC00E3'
-      particles: false
-      sound: true
-      sound-volume: 0.35
-      particle-amount: 8
-      wave: false # no arm waving
-  settings:
-    wave-every-ticks: 100000000 # waving disabled
-    title: SETTINGS
-    title-style: '&l'
-    color: '&#00A4FC'
-    light-color: '&#00A4FC'
-    shine-color: '&#FFFFFF'
-    subtitle: |-
-      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
-
-      &#00A4FCInformation
-      &f⚑ Command: &#00A4FC/settings
-
-      &#00A4FC&l▶ &n&lCLICK&r &#00A4FC&l◀
-    label-height: 2.35 # blocks above the NPC location (standing NPC)
-    label-bob: 0
-    label-scale: 1.3
-    label-background-alpha: 0
-    look:
-      enabled: false
-      range: 8.0
-      grow: 1.05 # calm: only a tiny size change
-      grow-ticks: 14
-      shrink-ticks: 16
-      radius: 0.7
-      center-height: 1.0
-      glow: true
-      glow-color: aqua
-      particle-color: '#00A4FC'
-      particles: false
-      sound: true
-      sound-volume: 0.35
-      particle-amount: 8
-      wave: false # no arm waving
-  
-  shop:
-    wave-every-ticks: 100000000 # waving disabled
-    title: SHOP
-    title-style: '&l'
-    color: '&#00FC00'
-    light-color: '&#00FC00'
-    shine-color: '&#FFFFFF'
-    subtitle: |-
-      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
-
-      &#00FC00Information
-      &f⚑ Command: &#00FC00/shop
-
-      &#00FC00&l▶ &n&lCLICK&r &#00FC00&l◀
-    label-height: 2.35 # blocks above the NPC location (standing NPC)
-    label-bob: 0
-    label-scale: 1.3
-    label-background-alpha: 0
-    look:
-      enabled: false
-      range: 8.0
-      grow: 1.05 # calm: only a tiny size change
-      grow-ticks: 14
-      shrink-ticks: 16
-      radius: 0.7
-      center-height: 1.0
-      glow: true
-      glow-color: green
-      particle-color: '#00FC00'
-      particles: false
-      sound: true
-      sound-volume: 0.35
-      particle-amount: 8
-      wave: false # no arm waving
-  
-  ah:
-    wave-every-ticks: 100000000 # waving disabled
-    title: AUCTION HOUSE
-    title-style: '&l'
-    color: '&#00A4FC'
-    light-color: '&#00A4FC'
-    shine-color: '&#FFFFFF'
-    subtitle: |-
-      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
-
-      &#00A4FCInformation
-      &f⚑ Command: &#00A4FC/ah
-
-      &#00A4FC&l▶ &n&lCLICK&r &#00A4FC&l◀
-    label-height: 2.35 # blocks above the NPC location (standing NPC)
-    label-bob: 0
-    label-scale: 1.3
-    label-background-alpha: 0
-    look:
-      enabled: false
-      range: 8.0
-      grow: 1.05 # calm: only a tiny size change
-      grow-ticks: 14
-      shrink-ticks: 16
-      radius: 0.7
-      center-height: 1.0
-      glow: true
-      glow-color: gold
-      particle-color: '#00A4FC'
-      particles: false
-      sound: true
-      sound-volume: 0.35
-      particle-amount: 8
-      wave: false # no arm waving
-  
-  daily:
-    wave-every-ticks: 100000000 # waving disabled
-    title: DAILY REWARD
-    title-style: '&l'
-    color: '&#FCE300'
-    light-color: '&#FCE300'
-    shine-color: '&#FFFFFF'
-    subtitle: |-
-      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
-
-      &#FCE300Information
-      &f⚑ Command: &#FCE300/daily
-
-      &#FCE300&l▶ &n&lCLICK&r &#FCE300&l◀
-    label-height: 2.35 # blocks above the NPC location (standing NPC)
-    label-bob: 0
-    label-scale: 1.3
-    label-background-alpha: 0
-    look:
-      enabled: false
-      range: 8.0
-      grow: 1.05 # calm: only a tiny size change
-      grow-ticks: 14
-      shrink-ticks: 16
-      radius: 0.7
-      center-height: 1.0
-      glow: true
-      glow-color: dark_purple
-      particle-color: '#FCE300'
-      particles: false
-      sound: true
-      sound-volume: 0.35
-      particle-amount: 8
-      wave: false # no arm waving
-  
-  orders:
-    wave-every-ticks: 100000000 # waving disabled
-    title: ORDERS
-    title-style: '&l'
-    color: '&#00A4FC'
-    light-color: '&#00A4FC'
-    shine-color: '&#FFFFFF'
-    subtitle: |-
-      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
-
-      &#00A4FCInformation
-      &f⚑ Command: &#00A4FC/orders
-
-      &#00A4FC&l▶ &n&lCLICK&r &#00A4FC&l◀
-    label-height: 2.35 # blocks above the NPC location (standing NPC)
-    label-bob: 0
-    label-scale: 1.3
-    label-background-alpha: 0
-    look:
-      enabled: false
-      range: 8.0
-      grow: 1.05 # calm: only a tiny size change
-      grow-ticks: 14
-      shrink-ticks: 16
-      radius: 0.7
-      center-height: 1.0
-      glow: true
-      glow-color: yellow
-      particle-color: '#00A4FC'
-      particles: false
-      sound: true
-      sound-volume: 0.35
-      particle-amount: 8
-      wave: false # no arm waving
-  
-  rtp:
-    wave-every-ticks: 100000000 # waving disabled
-    title: RANDOM TELEPORT
-    title-style: '&l'
-    color: '&#00A4FC'
-    light-color: '&#00A4FC'
-    shine-color: '&#FFFFFF'
-    subtitle: |-
-      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
-
-      &#00A4FCInformation
-      &f⚑ Command: &#00A4FC/rtp
-
-      &#00A4FC&l▶ &n&lCLICK&r &#00A4FC&l◀
-    label-height: 2.6 # NPC is a click area at the bottom of the globe (y -51.2), globe top is ~2 blocks above it
-    label-bob: 0
-    label-scale: 1.3
-    label-background-alpha: 0
-    look:
-      enabled: false
-      range: 10.0
-      grow: 1.05 # calm: only a tiny size change
-      grow-ticks: 14
-      shrink-ticks: 16
-      radius: 1.2
-      center-height: 6.9
-      glow: false
-      particle-color: '#00A4FC'
-      particles: false
-      sound: true
-      sound-volume: 0.35
-      particle-amount: 8
-      wave: false # no arm waving
-  
-  help:
-    wave-every-ticks: 100000000 # waving disabled
-    title: HELP
-    title-style: '&l'
-    color: '&#00A4FC'
-    light-color: '&#00A4FC'
-    shine-color: '&#FFFFFF'
-    subtitle: |-
-      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
-
-      &#00A4FCInformation
-      &f⚑ Command: &#00A4FC/help
-
-      &#00A4FC&l▶ &n&lCLICK&r &#00A4FC&l◀
-    label-height: 2.35 # blocks above the NPC location (standing NPC)
-    label-bob: 0
-    label-scale: 1.3
-    label-background-alpha: 0
-    look:
-      enabled: false
-      range: 8.0
-      grow: 1.05 # calm: only a tiny size change
-      grow-ticks: 14
-      shrink-ticks: 16
-      radius: 0.7
-      center-height: 1.0
-      glow: true
-      glow-color: red
-      particle-color: '#00A4FC'
-      particles: false
-      sound: true
-      sound-volume: 0.35
-      particle-amount: 8
-      wave: false # no arm waving
-  
-  store:
-    wave-every-ticks: 100000000 # waving disabled
-    title: STORE
-    title-style: '&l'
-    color: '&#00FC00'
-    light-color: '&#00FC00'
-    shine-color: '&#FFFFFF'
-    subtitle: |-
-      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
-
-      &#00FC00Information
-      &f⚑ Command: &#00FC00/store
-
-      &#00FC00&l▶ &n&lCLICK&r &#00FC00&l◀
-    label-height: 2.35 # blocks above the NPC location (standing NPC)
-    label-bob: 0
-    label-scale: 1.3
-    label-background-alpha: 0
-    look:
-      enabled: false
-      range: 8.0
-      grow: 1.05 # calm: only a tiny size change
-      grow-ticks: 14
-      shrink-ticks: 16
-      radius: 0.7
-      center-height: 1.0
-      glow: true
-      glow-color: yellow
-      particle-color: '#00FC00'
-      particles: false
-      sound: true
-      sound-volume: 0.35
-      particle-amount: 8
-      wave: false # no arm waving
-  
-  quests:
-    wave-every-ticks: 100000000 # waving disabled
-    title: QUESTS
-    title-style: '&l'
-    color: '&#00A4FC'
-    light-color: '&#00A4FC'
-    shine-color: '&#FFFFFF'
-    subtitle: |-
-      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
-
-      &#00A4FCInformation
-      &f⚑ Command: &#00A4FC/quests
-
-      &#00A4FC&l▶ &n&lCLICK&r &#00A4FC&l◀
-    label-height: 2.35 # blocks above the NPC location (standing NPC)
-    label-bob: 0
-    label-scale: 1.3
-    label-background-alpha: 0
-    look:
-      enabled: false
-      range: 8.0
-      grow: 1.05 # calm: only a tiny size change
-      grow-ticks: 14
-      shrink-ticks: 16
-      radius: 0.7
-      center-height: 1.0
-      glow: true
-      glow-color: aqua
-      particle-color: '#00A4FC'
-      particles: false
-      sound: true
-      sound-volume: 0.35
-      particle-amount: 8
-      wave: false # no arm waving
-  
-  killeffects:
-    wave-every-ticks: 100000000 # waving disabled
-    title: KILL EFFECTS
-    title-style: '&l'
-    color: '&#FC0000'
-    light-color: '&#FC0000'
-    shine-color: '&#FFFFFF'
-    subtitle: |-
-      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
-
-      &#FC0000Information
-      &f⚑ Command: &#FC0000/ke
-
-      &#FC0000&l▶ &n&lCLICK&r &#FC0000&l◀
-    label-height: 2.35 # blocks above the NPC location (standing NPC)
-    label-bob: 0
-    label-scale: 1.3
-    label-background-alpha: 0
-    look:
-      enabled: false
-      range: 8.0
-      grow: 1.05 # calm: only a tiny size change
-      grow-ticks: 14
-      shrink-ticks: 16
-      radius: 0.7
-      center-height: 1.0
-      glow: true
-      glow-color: dark_purple
-      particle-color: '#FC0000'
-      particles: false
-      sound: true
-      sound-volume: 0.35
-      particle-amount: 8
-      wave: false # no arm waving
-  eventhost:
-    wave-every-ticks: 100000000 # waving disabled
-    title: EVENT HOST
-    title-style: '&l'
-    color: '&#FCE300'
-    light-color: '&#FCE300'
-    shine-color: '&#FFFFFF'
-    subtitle: |-
-      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
-
-      &#FCE300Information
-      &f⚑ Command: &#FCE300/event host
-
-      &#FCE300&l▶ &n&lCLICK&r &#FCE300&l◀
-    label-height: 2.35 # blocks above the NPC location (standing NPC)
-    label-bob: 0
-    label-scale: 1.3
-    label-background-alpha: 0
-    look:
-      enabled: false
-      range: 8.0
-      grow: 1.05 # calm: only a tiny size change
-      grow-ticks: 14
-      shrink-ticks: 16
-      radius: 0.7
-      center-height: 1.0
-      glow: true
-      glow-color: gold
-      particle-color: '#FCE300'
-      particles: false
-      sound: true
-      sound-volume: 0.35
-      particle-amount: 8
-      wave: false # no arm waving
-
-# GUI textures animated by cycling title glyphs (resource pack frames are consecutive chars)
-animated-guis: {} # off since 2026-12-22: calm menus, no title refresh
-
-# Effects for the Crates plugin, recognised by its GUI texture glyphs
-crate-effects:
-  enabled: true
-  confirm-glyph: EA1E # reward confirm menu
-  confirm-slot: 15 # green check
-  reward-slot: 13 # the reward shown in the confirm menu
-  crates: # crate menu glyph -> particle colour
-    EA18: '#00FC00' # basic
-    EA19: '#00A4FC' # plus
-    EA1A: '#00FC99' # core
-    EA1B: '#FCE300' # supreme
-    EA1C: '#FC0000' # crimson
-    EA1D: '#FC00E3' # cherry
-
-# Resource pack skins for plugins whose menus are hard-coded (matched by their InventoryHolder class)
-gui-skins:
-  quests:
-    holder: net.chickensmp.quests.ChickenQuests$QuestGui
-    title: '&f'
-    hide-panes:
-    - BLACK_STAINED_GLASS_PANE
-    - GRAY_STAINED_GLASS_PANE
-
-# Animated items in empty menu slots: rows = first slot of a row of 9 -> item model prefix (+ column 0-8)
-slot-models: {} # off since 2026-12-22 (fish lanes behind the fishing menu)
-
-# Own /rtp menu with big picture tiles (EconomyCore's selector is a packet menu and can't be restyled).
-# Typing the bare command opens it; every slot of a tile runs the tile's command, so EconomyCore teleports
-# and RtpLock checks it. Bedrock players keep EconomyCore's normal menu.
-rtp-menu:
-  enabled: true
-  commands:
-  - rtp
-  permission: economycore.rtp
-  title: '&f'
-  rtplock-config: RtpLock/config.yml
-  tiles:
-    overworld:
-      slots:
-      - 0
-      - 1
-      - 2
-      - 9
-      - 10
-      - 11
-      - 18
-      - 19
-      - 20
-      center: 10
-      command: rtp world
-      name: '&#00FC00&lOVERWORLD'
-      lore:
-      - '&7Overworld'
-      - ''
-      - '&#00FC00Information'
-      - '&fTeleport to a random'
-      - '&flocation in the Overworld'
-      - ''
-      - '&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Teleport'
-    nether:
-      slots:
-      - 3
-      - 4
-      - 5
-      - 12
-      - 13
-      - 14
-      - 21
-      - 22
-      - 23
-      center: 13
-      command: rtp world_nether
-      lock-key: nether
-      name: '&#FC0000&lNETHER'
-      locked-name: '&#FC0000&lNETHER &8- &#FC0000&lLOCKED'
-      lore:
-      - '&7Nether'
-      - ''
-      - '&#FC0000Information'
-      - '&fTeleport to a random'
-      - '&flocation in the Nether'
-      - ''
-      - '&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to Teleport'
-      locked-lore:
-      - '&7This dimension is'
-      - '&7currently &#FC0000&llocked&7.'
-      - ''
-      - '&c✖ RTP not available'
-    end:
-      slots:
-      - 6
-      - 7
-      - 8
-      - 15
-      - 16
-      - 17
-      - 24
-      - 25
-      - 26
-      center: 16
-      command: rtp world_the_end
-      lock-key: end
-      name: '&#CC99FF&lTHE END'
-      locked-name: '&#CC99FF&lTHE END &8- &#FC0000&lLOCKED'
-      lore:
-      - '&7The End'
-      - ''
-      - '&#CC99FFInformation'
-      - '&fTeleport to a random'
-      - '&flocation in The End'
-      - ''
-      - '&#CC99FF▶ &#CC99FF&l&nCLICK&r &#CC99FFto Teleport'
-      locked-lore:
-      - '&7This dimension is'
-      - '&7currently &#FC0000&llocked&7.'
-      - ''
-      - '&c✖ RTP not available'
-
-# Coloured particle spirals around the crate blocks at spawn (location = centre of the crate block)
-crate-idle:
-  enabled: false
-  radius: 0.75
-  crates:
-    basic:
-      location: Spawn1,-202.5,-50.5,413.5
-      color: '#00FC00'
-    plus:
-      location: Spawn1,-201.5,-50.5,410.5
-      color: '#00A4FC'
-    elite:
-      location: Spawn1,-200.5,-50.5,407.5
-      color: '#00FC99'
-    supreme:
-      location: Spawn1,-197.5,-50.5,405.5
-      color: '#FCE300'
-    crimson:
-      location: Spawn1,-194.5,-50.5,405.5
-      color: '#FC0000'
-    cherry:
-      location: Spawn1,-191.5,-50.5,404.5
-      color: '#FC00E3'
-
-# AFK / shards menu (/afkmenu, opened by the AFK NPC). Text goes through PlaceholderAPI; {interval}, {amount},
-# {per-hour}, {kill-amount}, {kill-cooldown} and {status} come from EconomyCore/economy/afk/config.yml.
-afk-menu:
-  enabled: true
-  title: '&f'
-  bedrock-title: '&8AFK Zone'
-  rows: 3
-  refresh-ticks: 20
-  open-sound: minecraft:block.amethyst_block.chime
-  status-on: '&#00FC00Active'
-  status-off: '&#FC0000Paused'
-  items:
-    shards:
-      slot: 11
-      material: AMETHYST_CLUSTER
-      name: '&#A303F9&lYOUR SHARDS'
-      lore:
-      - '&7Balance'
-      - ''
-      - '&#A303F9Information'
-      - '&fYou have &#A303F9%economy_shards% shards&f.'
-      - '&fAFK zone: &#A303F9{amount} &fevery &#A303F9{interval}'
-      - '&fPlayer kill: &#A303F9{kill-amount} shards'
-      - '&7Same player once every {kill-cooldown}'
-    zone:
-      slot: 13
-      material: ENDER_PEARL
-      glint: true
-      command: afk
-      name: '&#A303F9&lAFK ZONE'
-      lore:
-      - '&7Teleport'
-      - ''
-      - '&#A303F9Information'
-      - '&fStand in the &#A303F9AFK zone &fand earn'
-      - '&#A303F9{per-hour} shards per hour &fwithout playing.'
-      - ''
-      - '&#A303F9▶ &fStatus: {status}'
-      - ''
-      - '&#A303F9▶ &#A303F9&l&nCLICK&r &#A303F9to Teleport'
-    shop:
-      slot: 15
-      material: AMETHYST_SHARD
-      command: shop
-      name: '&#A303F9&lSHARD SHOP'
-      lore:
-      - '&7Shop'
-      - ''
-      - '&#A303F9Information'
-      - '&fSpend your shards on special'
-      - '&ftools in the &#A303F9Shard Shop&f.'
-      - ''
-      - '&#A303F9▶ &#A303F9&l&nCLICK&r &#A303F9to Open'
-    info:
-      slot: 22
-      material: BOOK
-      name: '&#00A4FC&lHOW IT WORKS'
-      lore:
-      - '&7Help'
-      - ''
-      - '&#00A4FCInformation'
-      - '&fClick the &#A303F9AFK zone &fabove'
-      - '&fStay inside the zone'
-      - '&fGet &#A303F9{amount} &fshard every &#A303F9{interval}'
-      - '&fThe action bar shows the'
-      - '&ftime until your next shard.'
-
-# Model NPCs: custom 3D models (resource pack item models) shown with item displays, no player entity.
-# Place one with /chickenboards setmodel <name> where you stand (it faces the way you look).
-model-npcs:
-  shardy:
-    location: afk,-30.50,-59.00,12.50,-30.5 # set in game with /chickenboards setmodel shardy
-    command: afkmenu # run by the player on click
-    view-range: 48
-    wake-range: 6.0 # wakes up (eyes open, glows, turns to you) when someone is this close
-    pedestal-model: chickensmp:shardy_pedestal
-    sleep-model: chickensmp:shardy_sleep
-    awake-model: chickensmp:shardy_awake
-    shard-model: chickensmp:shardy_shard
-    fallback-item: AMETHYST_CLUSTER # what Bedrock players (no resource pack) see instead
-    pedestal-scale: 1.2
-    body-scale: 1.6
-    hover: 0.25
-    bob: 0.1
-    shards: 3
-    shard-scale: 0.6
-    shard-radius: 1.15
-    shard-speed: 0.045
-    glow: true
-    glow-color: '#A303F9'
-    particle-color: '#A303F9'
-    face-yaw-offset: 0 # set to 180 if the face ever points away from players
-    hitbox-width: 1.4
-    title: AFK ZONE
-    title-style: '&l'
-    color: '&#A303F9'
-    light-color: '&#A303F9'
-    shine-color: '&#FFFFFF'
-    subtitle: |-
-      &7ꜱᴇʀᴠᴇʀ ɴᴘᴄ
-
-      &#A303F9Information
-      &f⚑ Command: &#A303F9/afkmenu
-
-      &#A303F9&l▶ &n&lCLICK&r &#A303F9&l◀
-    label-scale: 1.3
-    label-background-alpha: 0
-
-# Commands that two plugins register: the typed command is rewritten to the plugin that should handle it
-# (players and console, arguments kept). The other plugin's version stays reachable with its prefix.
-command-redirects:
-  announce: chickensmpac:announce # title + chat + sound; EconomyCore's is /economycore:announce
-  heal: chickensmpac:heal # WorldGuard's is /worldguard:heal
-
-# Tag shop (/tagshop): buy EconomyCore tags with shards. Every tag of tags.yml not in "exclude" is for sale.
-# A tag not listed under "tags" gets default-rarity. Prices are in shards (AFK zone gives 60 per hour).
-tag-shop:
-  enabled: true
-  title: '&8ᴛᴀɢ ꜱʜᴏᴘ'
-  confirm-title: '&8ᴄᴏɴꜰɪʀᴍ ᴘᴜʀᴄʜᴀꜱᴇ'
-  economycore-tags: EconomyCore/economy/tags/tags.yml
-  # rank tags (LuckPerms groups) and special tags are never sold
-  exclude:
-  - dragon
-  - galaxy
-  - king
-  - legend
-  - fire
-  - gold
-  - ocean
-  - verified
-  - xmas26
-  - year2027
-  default-rarity: common
-  rarities:
-    common:
-      name: '&#AAAAAA&lCOMMON'
-      price: 300
-      tab-item: LIGHT_GRAY_DYE
-    rare:
-      name: '&#00A4FC&lRARE'
-      price: 900
-      tab-item: LIGHT_BLUE_DYE
-    epic:
-      name: '&#A303F9&lEPIC'
-      price: 2000
-      tab-item: PURPLE_DYE
-      announce: true
-    legendary:
-      name: '&#FCE300&lLEGENDARY'
-      price: 4500
-      tab-item: GOLD_INGOT
-      announce: true
-  tags:
-    rare:
-    - seawater
-    - hacker
-    - ghost
-    - lava
-    - frost
-    - toxic
-    - sunset
-    - nature
-    - blood
-    - neon
-    - candy
-    - emerald
-    - ruby
-    - arctic
-    - magma
-    - pirate
-    - ninja
-    - sniper
-    - chill
-    - hunter
-    - sakura
-    - cyber
-    - rooster
-    - pro
-    - tryhard
-    - clutch
-    - rizz
-    - sigma
-    - slay
-    - feral
-    - wolf
-    - fox
-    - shark
-    - viper
-    - raven
-    - tiger
-    - lion
-    - wizard
-    - knight
-    - archer
-    - rogue
-    - comet
-    - meteor
-    - thunder
-    - blizzard
-    - aurora
-    - glacier
-    - crystal
-    - amethyst
-    - sapphire
-    - topaz
-    - jade
-    - pearl
-    - copper
-    - glitch
-    - laser
-    - nitro
-    epic:
-    - void
-    - royal
-    - demon
-    - angel
-    - storm
-    - shadow
-    - diamond
-    - venom
-    - titan
-    - wither
-    - nether
-    - ender
-    - og
-    - goated
-    - menace
-    - chaos
-    - savage
-    - beast
-    - samurai
-    - viking
-    - ronin
-    - paladin
-    - mage
-    - assassin
-    - nebula
-    - eclipse
-    - solar
-    - lunar
-    - stellar
-    - quasar
-    - tsunami
-    - tornado
-    - volcano
-    - obsidian
-    - netherite
-    - matrix
-    - turbo
-    legendary:
-    - mythic
-    - phoenix
-    - rainbow
-    - cosmic
-    - chicken
-
-# Server goal: a shared playtime goal shown as a hologram. Every online player adds 1 minute per minute.
-# When goal-hours is reached the reward commands run, then the next goal is goal-hours + next-goal-increase.
-# Place it with /chickenboards goal place (stand where it should float). Progress is in goal.yml.
-server-goal:
-  enabled: true
-  goal-hours: 500
-  next-goal-increase: 250
-  location: Spawn1,-189.50,-46.80,445.50
-  view-range: 48
-  scale: 1.0
-  star-height: 3.1
-  background-alpha: 0
-  bar-length: 42
-  # {banner} {bar} {key} {clock} {trophy} are resource-pack images; {hours} {goal} {percent} {completed} {online}
-  lines:
-  - '{banner}'
-  - ''
-  - ''
-  - '{key} &7Play together to unlock a &#00FC00&lKEY ALL &7for everyone {key}'
-  - ''
-  - '{bar}'
-  - ''
-  - '{clock} &f&l{hours}&7 / &f{goal} &7hours played &8| &#00FC00&l{percent}%'
-  - '{trophy} &7Goals reached: &#FCE300{completed}'
-  # shown while closed (/chickenboards goal close), nothing counts then
-  locked-lines:
-  - '{banner}'
-  - ''
-  - ''
-  - '&#FC0000&lLOCKED'
-  - '&7The server goal opens at the &#FCE300&lserver release&7.'
-  - ''
-  - '{bar}'
-  - ''
-  - '&7Play together to unlock a Key All for everyone'
-  title-done: '&#FCE300&lSERVER GOAL REACHED'
-  subtitle-done: '&fKey all for everyone.'
-  broadcast:
-  - ''
-  - '&#FCE300&lSERVER GOAL REACHED'
-  - '&fTogether you played &#FCE300{hours} hours&f. Everyone gets a &#00FC00Key All&f.'
-  - '&7Next goal: &f{next} hours'
-  - ''
-  reward-commands:
-  - chickenkeyall random 1
-
-# /profile [player]: resource-pack GUI EB51 (use "&8Profile" without the pack)
-profile:
-  title: '&f'
-
-# Release countdown: hologram (place with /chickenboards release place) + boss bar for everyone.
-# Set the time with /chickenboards release set 2026-12-24 18:00 (timezone below). At zero the commands run once.
-release:
-  enabled: true
-  timezone: Europe/Berlin
-  location: Spawn1,-176.50,-44.51,425.50
-  scale: 1.6
-  keep-minutes: 60
-  show-bossbar: true
-  bossbar: '&#FCE300&lSERVER RELEASE &7in &f{time}'
-  lines:
-  - '&#FCE300&lSERVER RELEASE'
-  - ''
-  - '&f&l{time}'
-  - ''
-  - '&7{date}'
-  - '&7Be online for the Key All.'
-  lines-released:
-  - '&#00FC00&lWE ARE LIVE'
-  - ''
-  - '&fWelcome to &#00A4FC&lChickenSMP&f.'
-  title: '&#00FC00&lWE ARE LIVE'
-  subtitle: '&fWelcome to ChickenSMP'
-  broadcast:
-  - ''
-  - '&#00FC00&lCHICKENSMP IS LIVE'
-  - '&fThe server goal is open and everyone gets a &#00FC00Key All&f.'
-  - ''
-  on-release-commands:
-  - chickenboards goal open
-  - chickenkeyall random 1
-
-# Mystery box: every interval-minutes a glowing box appears at a random spot; the first click wins a random reward.
-# Add spots with /chickenboards mysterybox addspot <name> (stand where it should appear).
-mystery-box:
-  enabled: true
-  interval-minutes: 60
-  min-players: 2
-  despawn-minutes: 10
-  item: ENDER_CHEST
-  prefix: '&#00A4FC&lMYSTERY BOX &r&7» &f'
-  label: |-
-    &#00A4FC&lMYSTERY BOX
-    &fClick to open
-  msg-spawn:
-  - '&fA mystery box appeared &#FCE300{spot}&f. The first one to find it wins.'
-  msg-despawn: '&fNobody found the mystery box this time.'
-  msg-won: '&#00FC99{player} &ffound the box and won {reward}&f.'
-  spots: []
-  rewards:
-    money_small:
-      weight: 30
-      name: '&#00FC00$5,000'
-      commands:
-      - moneymanager add %player% 5000
-    money_big:
-      weight: 12
-      name: '&#00FC00$25,000'
-      commands:
-      - moneymanager add %player% 25000
-    shards_small:
-      weight: 20
-      name: '&#A303F9100 Shards'
-      commands:
-      - shardmanager add %player% 100
-    shards_big:
-      weight: 6
-      name: '&#A303F9500 Shards'
-      commands:
-      - shardmanager add %player% 500
-    key_basic:
-      weight: 15
-      name: '&#00FC00a Basic Key'
-      commands:
-      - keymanager add %player% basic 1
-    key_plus:
-      weight: 10
-      name: '&#00A4FCa Plus Key'
-      commands:
-      - keymanager add %player% plus 1
-    key_core:
-      weight: 5
-      name: '&#00FC99an Elite Key'
-      commands:
-      - keymanager add %player% core 1
-    key_supreme:
-      weight: 2
-      name: '&#FCE300a Supreme Key'
-      commands:
-      - keymanager add %player% supreme 1
-
-# Kill streaks: kills in a row without dying. Milestones at first, then every N kills: 3D animation, broadcast, bounty.
-kill-streaks:
-  enabled: true
-  first: 5
-  every: 5
-  shutdown-min: 5
-  reset-on-quit: true
-  bounty-per-milestone: 2500
-  commands:
-  - bountymanager add %player% %bounty%
-  # worlds whose name starts with one of these don't count (events, afk)
-  ignore-worlds:
-  - chickensmp_event_
-  - event_lobby
-  - afk
-  prefix: '&#FC0000&lKILLSTREAK &r&7» &f'
-  actionbar: '&fKillstreak: &#FC0000{streak}'
-  msg-milestone: '&#FC0000{player} &fis on a &#FC0000{streak} killstreak&f. &7Bounty
-    +&#00FC00${bounty}'
-  msg-shutdown: '&#00FC99{killer} &fended the &#FC0000{streak} killstreak &fof &#FC0000{player}&f.'
-
-# Shared by pets and trails. Owned/active cosmetics are saved in cosmetics.yml.
-cosmetics:
-  blank-model: "chickensmp:blank"
-  rarities:
-    common: "&#AAAAAA&lCOMMON"
-    rare: "&#00A4FC&lRARE"
-    epic: "&#A303F9&lEPIC"
-    legendary: "&#FCE300&lLEGENDARY"
-
-# /pets: 3D pets that follow you (models chickensmp:pet_<id>_a/_b in the resource pack).
-# price 0 = not for sale (only /chickenboards pet give <player> <id>, e.g. from crates).
-pets:
-  enabled: true
-  title: "&f\uEAF0\uEB56"
-  prefix: "&#00A4FC&lPETS &r&7» &f"
-  scale: 0.55
-  list:
-    # commons (slots 10-11)
-    chick:
-      name: "&#AAAAAA&lCHICK"
-      rarity: common
-      price: 500
-      slot: 10
-      lore: ["&7A fluffy little chick.", "&7Hops after you everywhere."]
-    bee:
-      name: "&#AAAAAA&lBUZZY"
-      rarity: common
-      price: 600
-      slot: 11
-      flying: true
-      particle: WAX_ON
-      lore: ["&7A round little bumblebee.", "&7Buzzes around your head."]
-    # rares (slots 13-16)
-    ghost:
-      name: "&#00A4FC&lBOO"
-      rarity: rare
-      price: 1200
-      slot: 13
-      flying: true
-      particle: WHITE_ASH
-      lore: ["&7A friendly little ghost.", "&7Floats at your shoulder."]
-    shardy:
-      name: "&#00A4FC&lMINI SHARDY"
-      rarity: rare
-      price: 2000
-      slot: 14
-      flying: true
-      particle: END_ROD
-      lore: ["&7The AFK crystal's little twin."]
-    penguin:
-      name: "&#00A4FC&lWADDLES"
-      rarity: rare
-      price: 1500
-      slot: 15
-      particle: SNOWFLAKE
-      lore: ["&7A tiny penguin in a cosy scarf.", "&7Waddles after you, leaving snow."]
-    axolotl:
-      name: "&#00A4FC&lLOTL"
-      rarity: rare
-      price: 1500
-      slot: 16
-      lore: ["&7A happy pink axolotl.", "&7Always smiling, always wiggling."]
-    # epics (slots 28-29)
-    dragon:
-      name: "&#A303F9&lBABY DRAGON"
-      rarity: epic
-      price: 4000
-      slot: 28
-      flying: true
-      particle: DRAGON_BREATH
-      lore: ["&7Small, but already flies!"]
-    fox:
-      name: "&#A303F9&lEMBER"
-      rarity: epic
-      price: 4500
-      slot: 29
-      particle: SMALL_FLAME
-      lore: ["&7A fox kit with a burning tail.", "&7Leaves little flames behind."]
-    # legendaries (slots 33-34)
-    king:
-      name: "&#FCE300&lKING CLUCK"
-      rarity: legendary
-      price: 8000
-      slot: 33
-      lore: ["&7The ruler of ChickenSMP.", "&7Wears a real gold crown."]
-    phoenix:
-      name: "&#FCE300&lPHOENIX"
-      rarity: legendary
-      price: 10000
-      slot: 34
-      flying: true
-      particle: FLAME
-      lore: ["&7Born from fire, never fades.", "&7Golden wings and a blazing tail."]
-
-# /trails: particle trails behind you while you walk, and a ring around your feet while you stand (bought with shards).
-# Only players with the permission below can use them. Players can hide other people's trails in /settings.
-trails:
-  enabled: true
-  permission: "chickenboards.admin"
-  title: "&f\uEAF0\uEB57"
-  prefix: "&#00A4FC&lTRAILS &r&7» &f"
-  list:
-    flame:   { name: "&#AAAAAA&lFLAME TRAIL",   rarity: common,    price: 750,  slot: 10, icon: BLAZE_POWDER,    lore: ["&7Leave fire in your footsteps."] }
-    love:    { name: "&#AAAAAA&lLOVE TRAIL",    rarity: common,    price: 750,  slot: 11, icon: PINK_DYE,        lore: ["&7Hearts wherever you go."] }
-    frost:   { name: "&#AAAAAA&lFROST TRAIL",   rarity: common,    price: 1000, slot: 12, icon: SNOWBALL,        lore: ["&7Snowflakes and icy sparkles."] }
-    music:   { name: "&#00A4FC&lMUSIC TRAIL",   rarity: rare,      price: 1500, slot: 13, icon: NOTE_BLOCK,      lore: ["&7Colourful notes dance around you."] }
-    cherry:  { name: "&#00A4FC&lSAKURA TRAIL",  rarity: rare,      price: 1500, slot: 14, icon: CHERRY_SAPLING,  lore: ["&7Cherry petals float down behind you."] }
-    ocean:   { name: "&#00A4FC&lOCEAN TRAIL",   rarity: rare,      price: 1500, slot: 15, icon: HEART_OF_THE_SEA, lore: ["&7Bubbles and a deep blue wake."] }
-    fortune: { name: "&#00A4FC&lFORTUNE TRAIL", rarity: rare,      price: 2000, slot: 16, icon: GOLD_NUGGET,     lore: ["&7Gold nuggets pop from your steps."] }
-    cosmic:  { name: "&#A303F9&lCOSMIC TRAIL",  rarity: epic,      price: 3000, slot: 20, icon: AMETHYST_SHARD,  lore: ["&7A swirl of purple and blue stars."] }
-    soul:    { name: "&#A303F9&lSOUL TRAIL",    rarity: epic,      price: 3000, slot: 21, icon: SOUL_LANTERN,    lore: ["&7Blue soul fire and wandering souls."] }
-    ender:   { name: "&#A303F9&lENDER TRAIL",   rarity: epic,      price: 3500, slot: 22, icon: ENDER_EYE,       lore: ["&7Portal energy swirls around you."] }
-    thunder: { name: "&#A303F9&lTHUNDER TRAIL", rarity: epic,      price: 3500, slot: 23, icon: LIGHTNING_ROD,   lore: ["&7A crackling lightning bolt", "&7follows every step."] }
-    rainbow: { name: "&#A303F9&lRAINBOW TRAIL", rarity: epic, price: 4000, slot: 24, icon: PRISMARINE_CRYSTALS, lore: ["&7A shimmering rainbow ribbon."] }
-    celestial: { name: "&#FCE300&lCELESTIAL TRAIL", rarity: legendary, price: 7500, slot: 31, icon: NETHER_STAR, lore: ["&7Golden strands spiral around you,", "&7with a halo while you stand still."] }
-
-# Extra switches added to the EconomyCore /settings menu (its title glyph is menu-char). Saved in cosmetics.yml.
-player-settings:
-  enabled: true
-  menu-char: "EA47"
-  # the live pack has no switch pictures (EB60-EB63) any more, so keep the plain /settings texture
-  texture-switches: false
-  items:
-    customgui:
-      slot: 37
-      material: ITEM_FRAME
-      name: "&#00A4FC&lCUSTOM MENUS"
-      lore: ["&7Display", "", "&#00A4FCInformation", "&fShow the custom menu", "&ftextures (off = plain menus)", "", "&#00A4FC▶ &fStatus: %status%", "", "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Toggle"]
-    pets:
-      slot: 38
-      material: EGG
-      name: "&#00A4FC&lPETS"
-      lore: ["&7Visual", "", "&#00A4FCInformation", "&fSee other players'", "&fpets", "", "&#00A4FC▶ &fStatus: %status%", "", "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Toggle"]
-    trails:
-      slot: 39
-      material: BLAZE_POWDER
-      name: "&#00A4FC&lTRAILS"
-      lore: ["&7Visual", "", "&#00A4FCInformation", "&fSee other players'", "&fparticle trails", "", "&#00A4FC▶ &fStatus: %status%", "", "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Toggle"]
-
------8<-----
-[15:53:45] read /plugins/ChickenSMPChickenRun/config.yml (3105 chars)
------8<-----
-# ChickenSMP Chicken Run: once a week a golden giant chicken spawns at spawn and runs away.
-# Every hit counts. Whoever lands the last hit catches it and wins the big reward.
-
-# When it starts by itself every week.
-schedule:
-  enabled: true
-  day: SATURDAY # MONDAY ... SUNDAY
-  time: '20:00' # 24h clock
-  timezone: Europe/Berlin
-  # no event when fewer players are online
-  min-players: 2
-
-# The countdown before the chicken spawns (also used by /chickenrun start).
-countdown:
-  # the bossbar shows up this many seconds before the start
-  seconds: 600
-  # chat + sound at these seconds left
-  warnings:
-  - 600
-  - 300
-  - 120
-  - 60
-  - 30
-  - 10
-  - 5
-  - 4
-  - 3
-  - 2
-  - 1
-
-# Where the chicken spawns. Set it in game with /chickenrun setspawn. Empty = the spawn of the first world.
-spawn:
-  world: Spawn1
-  x: -170.22
-  y: -51.0
-  z: 423.47
-
-chicken:
-  name: '&#FCE300&lGOLDEN CHICKEN'
-  # how many hits it takes to catch it
-  hits: 30
-  # size (1 = a normal chicken)
-  scale: 3.0
-  # how many seconds players have before it escapes
-  seconds: 300
-  # it runs away from players closer than this many blocks
-  flee-radius: 7.0
-  # how hard it jumps away when hit or chased
-  flee-speed: 0.75
-  # it never runs further than this from its spawn point
-  arena-radius: 28.0
-  # one player can only count a hit every X milliseconds (stops auto-clickers)
-  hit-cooldown-ms: 250
-
-rewards:
-  # the player with the last hit
-  winner:
-    money: 100000
-    commands:
-    - keymanager add {player} supreme 2
-    - keymanager add {player} cherry 1
-  # everyone else who hit it at least min-hits times
-  helpers:
-    min-hits: 3
-    money: 15000
-    commands:
-    - keymanager add {player} plus 1
-
-messages:
-  prefix: '&#00A4FC&lCHICKEN RUN &r&7» &f'
-  next: '%prefix%&fThe next Chicken Run starts &#FCE300%day% at %time%&f. &7(in %left%)'
-  disabled: '%prefix%&fThe weekly Chicken Run is turned off.'
-  warning: '%prefix%&fA &#FCE300&lGOLDEN CHICKEN &fspawns at spawn in &#FCE300%left%&f.
-    Use &#FCE300/spawn&f.'
-  start: '%prefix%&fThe &#FCE300&lGOLDEN CHICKEN &fis loose at spawn! &#FCE300Hit it %hits%
-    times &fto catch it.'
-  caught: '%prefix%&#00FC99%player% &fcaught the &#FCE300&lGOLDEN CHICKEN&f. &7(%hits% hits
-    in total)'
-  escaped: '%prefix%&fThe &#FCE300&lGOLDEN CHICKEN &fescaped! Better luck next week.'
-  helper-reward: '%prefix%&fYou helped with &#FCE300%hits% hits &fand got a reward!'
-  too-few-players: '%prefix%&cNot enough players online, the Chicken Run was skipped.'
-  bossbar-countdown: '&#00A4FC&lCHICKEN RUN &r&fstarts in &#FCE300%left% &7- &f/spawn'
-  bossbar-running: '&#FCE300&lGOLDEN CHICKEN &r&f%left_hits%/%hits% hits &7- &#FCE300%left%
-    &fleft'
-  title: '&#00A4FC&lCHICKEN RUN'
-  title-sub: '&fCatch the golden chicken at &#FCE300/spawn&f.'
-  title-caught: '&#FCE300&l%player%'
-  title-caught-sub: '&fcaught the golden chicken.'
-  spawn-set: '%prefix%&fChicken spawn set here.'
-  reloaded: '%prefix%&fConfig reloaded.'
-  already-running: '&cA Chicken Run is already running.'
-  not-running: '&cNo Chicken Run is running.'
-  stopped: '%prefix%&fChicken Run stopped.'
-
------8<-----
-[15:53:45] read /plugins/ChickenSMPMiniGames/config.yml (557 chars)
------8<-----
-# ChickenSMP minigames at spawn (/minigames)
-# The middle of the play area. Set it in game with /minigames setspawn.
-arena:
-  world: Spawn1
-  x: -170.22
-  y: -51.0
-  z: 423.47
-  radius: 28
-# A random game starts by itself this often (0 = never) when enough players are online.
-auto:
-  minutes: 60
-  min-players: 3
-# Seconds between the announcement and the start.
-countdown: 60
-# How long Loot Rush and Hot Zone last.
-seconds: 90
-# Money for place 1, 2 and 3. With 2 players only place 1 is paid, with 3 players place 1 and 2.
-rewards: [25000, 10000, 5000]
-
------8<-----
-[15:53:45] read /plugins/ChickenSMPNewYear/config.yml (3099 chars)
------8<-----
-# ChickenSMPNewYear: countdown sign at spawn, fireworks at midnight, a key and a tag for everybody who is there.
-# After a change: /newyear reload
-# To see everything before: go to spawn and use /newyear test. Only you see it, and nobody gets a present.
-
-timezone: "Europe/Berlin"
-midnight: "2027-01-01 00:00"
-
-# The big sign. x, y, z = middle of its foot, yaw = where it looks (-90 = east).
-sign:
-  enabled: true
-  world: "Spawn1"
-  x: -212.5
-  y: -51.0
-  z: 419.5
-  yaw: -90.0
-  from: "2026-12-25 00:00"
-  until: "2027-01-02 12:00"
-
-# Chat message so many minutes before midnight. A click on it leads to spawn.
-announce-minutes: [60, 30, 10, 5, 1]
-
-# Console commands so many minutes before midnight, for example 40: "boss start random"
-commands-before:
-  40: "boss start random"
-
-show:
-  # How long the fireworks take.
-  seconds: 240
-  # The night falls for everybody at spawn before the fireworks start. The world itself does not change.
-  night: true
-  # A normal rocket now and then. Bedrock players cannot see the big ones.
-  real-rockets: true
-
-# For everybody who is online at midnight or joins in the minutes after. Once per player.
-rewards:
-  minutes-after: 60
-  commands:
-    - "tagsmanager give %player% year2027"
-    - "keymanager add %player% supreme 1"
-
-# The restart and the key-all at midnight are left out this one time.
-skip:
-  minutes-before: 10
-  restart: true
-  key-all: true
-
-# No countdown and no presents in these worlds.
-blocked-worlds:
-  - "chickenauth_limbo"
-
-messages:
-  announce: "&#00A4FC&lNEW YEAR &r&7» &f2027 starts in &#FCE300%minutes% minute%s%&f. Come to &#FCE300/spawn &ffor the fireworks. Everyone online at midnight gets a &#FCE300Supreme Key &fand the &#FCE3002027 Tag&f."
-  announce-hover: "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto go to Spawn"
-  midnight: "&#00A4FC&lNEW YEAR &r&7» &fHappy New Year! Welcome to &#FCE3002027&f."
-  reward: "&#00A4FC&lNEW YEAR &r&7» &fYou got a &#FCE300Supreme Key &fand the &#FCE3002027 Tag&f. Put it on with &#FCE300/tags&f."
-  info: "&#00A4FC&lNEW YEAR &r&7» &f2027 starts in &#FCE300%time%&f."
-  info-over: "&#00A4FC&lNEW YEAR &r&7» &fHappy New Year!"
-  # Bedrock players see these instead of the pictures.
-  plain: "&#FCE300&l2027 &r&fin &#FCE300%time%"
-  title: "&#FCE300&l%text%"
-  title-below: "&#FCE300&lHAPPY NEW YEAR"
-  # For admins
-  usage: "&cUsage: /newyear"
-  usage-admin: "&7Admin: &f/newyear test [seconds]&7, &fstop&7, &freload"
-  test: "&#00A4FC&lNEW YEAR &r&7» &fTest. Only you can see it. Look at the sign, the fireworks take &#FCE300%seconds% seconds&f."
-  test-end: "&#00A4FC&lNEW YEAR &r&7» &fThe test is over."
-  go-to-spawn: "&cGo to /spawn first."
-  running: "&cIt is already running."
-  too-late: "&cToo close to midnight."
-  not-running: "&cNothing is running."
-  stopped: "&#00A4FC&lNEW YEAR &r&7» &fThe fireworks were stopped."
-  reloaded: "&#00A4FC&lNEW YEAR &r&7» &fReloaded."
-  reloaded-problems: "&#00A4FC&lNEW YEAR &r&7» &fReloaded with &#FC0000%count% &fproblems, see the console."
-  no-permission: "&cYou don't have permission to do that."
-  only-players: "&cOnly players can do that."
-
------8<-----
-[15:53:45] read /plugins/ChickenSMPStatues/config.yml (2322 chars)
------8<-----
-# ChickenSMPStatues. After a change: /statues reload
-
-timezone: Europe/Berlin
-# A new week starts on this day at 00:00.
-new-week: MONDAY
-
-# Middle of the podium on the ground, yaw = where it looks (90 = west). /statues here writes a new place.
-place:
-  world: Spawn1
-  x: -144.0
-  y: -52.0
-  z: 431.5
-  yaw: 180.0
-
-# So long one ranking is shown before the next one comes.
-seconds: 20
-
-# Which rankings, in this order: balance (all the money, like on the board), and for this week kills, money, playtime
-rankings: [balance]
-
-count:
-  # false = players with OP are not in the rankings, because they can give themselves everything
-  op: false
-  # These names are never shown.
-  hidden: []
-  # Kills only count in these worlds, the same victim only once in so many minutes, and never two players with the same IP.
-  kill-worlds: [world, world_nether, world_the_end]
-  same-victim-minutes: 10
-  # Playtime stops after so many minutes without moving.
-  afk-minutes: 5
-
-messages:
-  header: "&#00A4FC&lTOP 3 OF THE WEEK\n%ranking%\n&7New week in &#FCE300%time%"
-  header-balance: "&#00A4FC&lTOP 3 ALL TIME\n&#00FC00&lMONEY"
-  balance: "&#00FC00&lMONEY"
-  kills: "&#FC0000&lKILLS"
-  money: "&#00FC00&lMONEY EARNED"
-  playtime: "&#FCE300&lPLAYTIME"
-  statue: "&#FCE300&l#%place% &r&#00FC99%player%\n%value%"
-  empty: "&#FCE300&l#%place%\n&7Nobody yet"
-  value-balance: "&#00FC00$%value%"
-  value-kills: "&#FC0000%value% &fkills"
-  value-money: "&#00FC00$%value%"
-  value-playtime: "&#FCE300%value%"
-  you-balance: "&#00FC00&lTOP MONEY &r&7» &fYou have &#00FC00$%value% &fand are &#FCE300#%place%&f."
-  you-balance-none: "&#00FC00&lTOP MONEY &r&7» &fYou have &#00FC00$%value%&f."
-  you: "&#00A4FC&lWEEKLY TOP &r&7» &fYour week, it ends in &#FCE300%time%&f:"
-  you-line: "%ranking% &r&8| &f%value% &8| &#FCE300#%place%"
-  you-none: "%ranking% &r&8| &7Nothing yet"
-  not-counted: "&#00A4FC&lWEEKLY TOP &r&7» &fYou are not in the rankings."
-  placed: "&#00A4FC&lWEEKLY TOP &r&7» &fThe podium stands here now."
-  next: "&#00A4FC&lWEEKLY TOP &r&7» &fNow showing %ranking%&f."
-  reloaded: "&#00A4FC&lWEEKLY TOP &r&7» &fReloaded."
-  no-permission: "&cYou don't have permission to do that."
-  only-players: "&cOnly players can do that."
-  usage: "&7Usage: &#FCE300/statues"
-  usage-admin: "&7Usage: &#FCE300/statues &7[here, next, reload]"
-
------8<-----
-[15:53:46] read /plugins/ChickenSMPStocks/config.yml (2023 chars)
------8<-----
-# ChickenSMP share: one share costs price-per-player x players online.
-# 1 player = $1,000, 2 players = $2,000, 20 players = $20,000. Reload: /stocks reload
-
-price-per-player: 1000
-
-# Every internet connection counts once, so nobody can push the price with second accounts.
-count-once-per-connection: true
-# Players in these worlds don't count (they are still logging in).
-ignored-worlds: [chickenauth_limbo]
-
-# Most shares one player can own.
-max-shares: 100
-# Fee on every buy and sell, in percent.
-fee-percent: 1.5
-# After buying, shares can't be sold for this many minutes.
-hold-minutes: 10
-# After a restart the market stays closed for this many minutes, until the players are back.
-open-delay-minutes: 5
-
-# Tell everyone when the share is worth more than ever before (at most every x minutes, 0 = never).
-record-broadcast-minutes: 10
-
-# Hologram with the live price: /stocks hologram set | remove
-hologram:
-  enabled: true
-  world: Spawn1
-  x: -171.54
-  y: -51.0
-  z: 434.21
-
-messages:
-  prefix: "&#00A4FC&lSTOCKS &r&7» &f"
-  bought: "%prefix%Bought &#FCE300%amount% &fshares for &#00FC00$%money%&f. &7Fee: $%fee%"
-  sold: "%prefix%Sold &#FCE300%amount% &fshares for &#00FC00$%money%&f. Profit: %profit%"
-  record: "%prefix%New record. One share is worth &#00FC00$%price% &fwith &#FCE300%players% &fplayers online."
-  worth: "%prefix%Your &#FCE300%amount% &fshares are worth &#00FC00$%money%&f. Profit: %profit%"
-  old-stocks: "%prefix%The old stocks are gone. Yours were sold for &#00FC00$%money%&f."
-  reloaded: "%prefix%Config reloaded."
-  no-economy: "&cThe economy is not available right now."
-  closed: "&cThe market opens in %time%."
-  not-enough-money: "&cYou need $%money% for that."
-  no-shares: "&cYou don't own that many shares."
-  max-shares: "&cYou can own %max% shares at most."
-  hold: "&cYou bought shares a moment ago. You can sell in %time%."
-  price-changed: "&cThe price changed to $%price%. Click again if you still want to."
-  usage: "&cUsage: /stocks [buy <amount> | sell <amount|all> | top]"
-
------8<-----
-[15:53:46] read /plugins/ChickenSMPDungeons/config.yml (981 chars, grep spawn-portal|arrival|world:| x:| y:| z:|yaw|min|max|radius)
------8<-----
-  - sound: minecraft:music_disc.far
-  - sound: minecraft:music_disc.creator_music_box
-  - sound: minecraft:music_disc.mall
-  - sound: minecraft:music_disc.relic
-    - sound: minecraft:music_disc.pigstep
-    - sound: minecraft:music_disc.precipice
-    - sound: minecraft:music_disc.tears
-  # Skin of the Dungeon Master (any Minecraft account name)
-spawn-portal:
-  world: Spawn1
-  # opening, min corner inclusive / max corner exclusive (block coordinates)
-  min:
-  max:
-  arrival:
-max-slots: 6
-party-max: 1000
-time-limit-minutes: 75
-trigger-radius: 16
-    cooldown-minutes: 10
-    cooldown-minutes: 20
-    cooldown-minutes: 45
-    - '&7A huge cave below the world:'
-      mine:
-        name: Old Mine
-        - ZOMBIE:Lost Miner:#5A5A5A
-        - SKELETON:Mine Archer
-      fmine:
-        name: Frozen Mine
-        - ZOMBIE:Frozen Miner:#7FB8D8
-        - STRAY:Mine Archer
-# Loot: MATERIAL[:enchantment:level] min-max weight. Each player has his OWN chest contents.
-    min:
-    max:
------8<-----
-[15:53:46] read /plugins/ChickenSMPLagGuard/config.yml (2782 chars)
------8<-----
-# ChickenSMPLagGuard - stops players from BUILDING lag machines.
-# ChickenSMPAntiLag freezes a machine in one chunk; this plugin limits the parts,
-# also counts the chunks around it and blocks further building where a machine was found.
-
-# No checks in these worlds
-ignored-worlds: [Spawn1]
-
-# How many parts may stand in one chunk / in the 3x3 chunks around it.
-# Only placing is stopped, nothing that already stands is removed. 0 = no limit.
-# "*_COPPER_BULB" = every block that ends like this
-groups:
-  pistons:
-    name: "pistons"
-    chunk: 1024
-    area: 4000
-    blocks: [PISTON, STICKY_PISTON]
-  observers:
-    name: "observers"
-    chunk: 512
-    area: 2000
-    blocks: [OBSERVER]
-  dust:
-    name: "redstone dust"
-    chunk: 1600
-    area: 6400
-    blocks: [REDSTONE_WIRE]
-  repeaters:
-    name: "repeaters/comparators"
-    chunk: 800
-    area: 3200
-    blocks: [REPEATER, COMPARATOR]
-  torches:
-    name: "redstone torches"
-    chunk: 400
-    area: 1600
-    blocks: [REDSTONE_TORCH, REDSTONE_WALL_TORCH]
-  lamps:
-    name: "redstone lamps/bulbs"
-    chunk: 128
-    area: 512
-    blocks: [REDSTONE_LAMP, COPPER_BULB, "*_COPPER_BULB"]
-  noteblocks:
-    name: "note blocks"
-    chunk: 128
-    area: 512
-    blocks: [NOTE_BLOCK]
-  sculk:
-    name: "sculk sensors"
-    chunk: 32
-    area: 96
-    blocks: [SCULK_SENSOR, CALIBRATED_SCULK_SENSOR, SCULK_SHRIEKER]
-  rails:
-    name: "powered rails"
-    chunk: 800
-    area: 3200
-    blocks: [POWERED_RAIL, ACTIVATOR_RAIL, DETECTOR_RAIL]
-  hoppers:
-    name: "hoppers"
-    chunk: 384
-    area: 1600
-    blocks: [HOPPER]
-  dispensers:
-    name: "dispensers/droppers/crafters"
-    chunk: 512
-    area: 1600
-    blocks: [DISPENSER, DROPPER, CRAFTER]
-
-# Item frames and paintings
-hangings:
-  chunk: 64
-
-# Running machines, counted over window-seconds. 0 = off
-activity:
-  window-seconds: 5
-  freeze-seconds: 60
-  # 3x3 chunks together (a machine spread over several chunks)
-  area:
-    redstone: 20000
-    pistons: 4800
-  # one chunk
-  chunk:
-    fluids: 4000
-    dispensers: 1500
-  # One chunk above this: ChickenSMPAntiLag freezes it, LagGuard locks building and reports who built it
-  lock-chunk-from:
-    redstone: 9600
-    pistons: 2300
-  # After a machine was found, nobody can place machine parts there for this long
-  lock-minutes: 10
-
-messages:
-  prefix: "&#00A4FC&lLAGGUARD &r&7» &f"
-  limit-chunk: "&cToo many {name} in this chunk (max {limit})."
-  limit-area: "&cToo many {name} in this area (max {limit})."
-  limit-hanging: "&cToo many item frames/paintings in this chunk (max {limit})."
-  locked: "&cA lag machine was found here. You can place machine parts again in {minutes} min."
-  alert: "&cLag machine &7({type}, {rate}/s) at &f{world} {x}, {z}&7 - {action}. Built by: &f{builders}&7, near: &f{near}&7 &#00A4FC[TP]"
-
------8<-----
-[15:53:46] read /plugins/ChickenSMPWorldLoader/config.yml (290 chars)
------8<-----
-# Worlds loaded before EconomyCore starts. EconomyCore reads saved locations (like /afk)
-# at startup; if the world isn't loaded yet the location is lost until it is set again.
-# Each world must already exist as a folder - nothing new is created.
+# When multiple scoreboards are listed for a single world, the plugin will display
+# the first one in the list for which the player meets all of its conditions.
 worlds:
-  - afk
-  - Spawn1
-  - event_lobby
+  '(?i)^(chickensmp_event_\w+|event_lobby)$': [ 'eventsBedrock', 'events' ]
+  '(?i)^(world|world_nether|world_the_end|spawn1|afk)$': [ 'bedrock', 'default' ]
+
+  # For any world starting with 'survival_', the plugin will first try to show the
+  # 'survival' scoreboard. If the player doesn't meet its conditions, it will then
+  # check and display the 'economy' scoreboard if its conditions are met.
+  # (removed 2026-12-20) '^survival_\w+$': [ 'survival', 'economy' ]
+
+  # Sets the 'worldTheEnd' scoreboard specifically for the default End world.
+  # (removed 2026-12-20) '^world_the_end$': [ 'worldTheEnd' ]
+
+  # The default configuration for all other worlds that don't match the above patterns.
+  # This acts as a fallback to ensure all worlds have the default scoreboard.
+  # (removed 2026-12-20) '[\w\s\-]*': [ 'bedrock', 'default' ]
+
+## Advanced Settings
+# Do not modify unless you know the implications.
+# Changes require a server restart.
+
+# Controls the frequency of the update task in ticks (20 ticks = 1 second).
+taskUpdateTime: 1
+
+# Controls weather the main scoreboard update task runs asynchronously or not.
+scoreboardTaskAsync: true
 
 -----8<-----
-[15:53:46] read /plugins/ChickenSMPGifts/config.yml (5587 chars)
------8<-----
-# Christmas gift hunt at spawn (/gifts). After a change: /gifts reload
-# Admins: /gifts list, tp <number>, set <number> (hides the gift where you stand), check, reset <player>, reload
-enabled: true
-# The gifts disappear at this moment (yyyy-MM-dd HH:mm).
-end: '2026-12-31 23:59'
-timezone: Europe/Berlin
-world: Spawn1
-# This many accounts can collect gifts from the same internet connection (0 = no limit).
-max-accounts-per-ip: 2
-# Cracked and Bedrock accounts cost nothing, so new ones need this much playtime first (0 = off).
-# Bought Java accounts can collect at once.
-new-account-playtime-minutes: 120
-# Blocks. Gifts are only sent to players who are closer than this.
-show-distance: 40
-# A quiet bell when a player gets close to a gift they still miss.
-bell:
-  radius: 9
-  cooldown-seconds: 45
-# Chat reminder for players who still miss gifts (0 = off).
-reminder-minutes: 45
-# Used by the spawn button in the menu.
-spawn-command: spawn
-
-# model = 3D model from the resource pack, item = what Bedrock players see, loot-model = what floats out of the box
-types:
-  red:
-    name: Red Gift
-    color: '&#FC0000'
-    reward: '&#00FC00$500K &f+ &#00A4FCPlus Key'
-    model: chickensmp:gift_red
-    loot-model: chickensmp:gift_coin
-    item: RED_WOOL
-    commands:
-    - moneymanager add %player% 500000
-    - keymanager add %player% plus 1
-  green:
-    name: Green Gift
-    color: '&#00FC00'
-    reward: '&#00FC00$1M &f+ &#00FC99Elite Key'
-    model: chickensmp:gift_green
-    loot-model: chickensmp:gift_coin
-    item: LIME_WOOL
-    commands:
-    - moneymanager add %player% 1000000
-    - keymanager add %player% core 1
-  purple:
-    name: Purple Gift
-    color: '&#A303F9'
-    reward: '&#A303F9250 Shards &f+ &#FCE300Supreme Key'
-    model: chickensmp:gift_purple
-    loot-model: chickensmp:shardy_shard
-    item: PURPLE_WOOL
-    commands:
-    - shardmanager add %player% 250
-    - keymanager add %player% supreme 1
-  gold:
-    name: Gold Gift
-    color: '&#FCE300'
-    reward: '&#00FC00$5M &f+ &#FC0000Crimson Key'
-    model: chickensmp:gift_gold
-    loot-model: chickensmp:gift_coin
-    item: YELLOW_WOOL
-    commands:
-    - moneymanager add %player% 5000000
-    - keymanager add %player% crimson 1
-
-# For players who found every gift. The tag is in EconomyCore/economy/tags/tags.yml.
-all-found:
-  commands:
-  - tagsmanager give %player% xmas26
-  - moneymanager add %player% 5000000
-  - keymanager add %player% cherry 1
-  lore:
-  - "&fFind every gift and get:"
-  - "&#00FC00$5M &f+ &#FC00E3Cherry Key"
-  - "&8[&#FF3B3BX&#FF7070M&#FFA8A8A&#FFFFFFS&#8BE79B2&#2FA5576&8]\ue502&f\ue693 &ftag, only in 2026"
-
-menu:
-  # background picture from the resource pack
-  title: "&f\ueaf0\uecf0"
-  bedrock-title: "&8ɢɪꜰᴛ ʜᴜɴᴛ"
-
-messages:
-  prefix: "&#00A4FC&lGIFTS &r&7» &f"
-  found: "%prefix%You found a %gift% &fwith %reward%&f. &7(%found%/%total%)"
-  too-many-accounts: "&cOnly %max% accounts per connection can collect gifts."
-  new-account: "&cNew account: play &#FCE300%time% &cmore to collect gifts."
-  reminder-new: "%prefix%&#FCE300%total% &fgifts with &#00FC00millions &fand &#FCE300keys &fare hidden at spawn. Use &#FCE300/gifts&f."
-  reminder: "%prefix%You found &#FCE300%found%&f/&#FCE300%total% &fgifts. Use &#FCE300/gifts &ffor hints."
-  all-title: "&#00FC00&lALL GIFTS FOUND"
-  all-subtitle: "&#00FC00$5M &f+ &#FC00E3Cherry Key &f+ &#FCE300XMAS26 &fTag"
-  all-found: "%prefix%You got &#00FC00$5M&f, a &#FC00E3Cherry Key &fand a tag. Equip it with &#FCE300/tags&f."
-  all-broadcast: "%prefix%&#00FC99%player% &ffound all &#FCE300%total% &fgifts. &7(#%place%)"
-  over: "&cThe gift hunt is over."
-  over-broadcast: "%prefix%The gift hunt is over. &#FCE300%finishers% &fplayers found every gift."
-
-# The hiding places. x, y, z = block the gift stands in, yaw = where its front looks.
-gifts:
-  1: {type: red, x: -178, y: -52, z: 430, yaw: 189, hint: 'Next to the RTP globe.'}
-  2: {type: red, x: -148, y: -53, z: 422, yaw: -102, hint: 'At the rocks east of spawn.'}
-  3: {type: red, x: -206, y: -51, z: 432, yaw: 6, hint: 'Under the tree at Kill Effects.'}
-  4: {type: red, x: -179, y: -51, z: 404, yaw: 173, hint: 'Under the vines behind Daily.'}
-  5: {type: red, x: -152, y: -52, z: 388, yaw: 102, hint: 'Behind the waterfall.'}
-  6: {type: red, x: -157, y: -50, z: 457, yaw: -100, hint: 'Next to a plant at the church.'}
-  7: {type: red, x: -183, y: -50, z: 390, yaw: 5, hint: 'In the back of the old ruin.'}
-  8: {type: red, x: -212, y: -50, z: 446, yaw: 191, hint: 'At the red line in the west.'}
-  9: {type: green, x: -154, y: -51, z: 445, yaw: 9, hint: 'At the roots behind the Store.'}
-  10: {type: green, x: -203, y: -52, z: 388, yaw: 78, hint: 'At a tree in the northwest.'}
-  11: {type: green, x: -138, y: -52, z: 392, yaw: 6, hint: 'By a hedge in the northeast.'}
-  12: {type: green, x: -194, y: -49, z: 450, yaw: -97, hint: 'At the roots behind Quests.'}
-  13: {type: green, x: -144, y: -51, z: 454, yaw: 12, hint: 'At the roots in the southeast.'}
-  14: {type: green, x: -172, y: -50, z: 446, yaw: -100, hint: 'Inside the church.'}
-  15: {type: purple, x: -200, y: -52, z: 401, yaw: -85, hint: 'At the roots behind the Crates.'}
-  16: {type: purple, x: -169, y: -51, z: 395, yaw: 101, hint: 'In the snow behind Media.'}
-  17: {type: purple, x: -137, y: -53, z: 407, yaw: 99, hint: 'In a gap far in the east.'}
-  18: {type: purple, x: -169, y: -49, z: 462, yaw: 78, hint: 'Outside, behind the church.'}
-  19: {type: gold, x: -139, y: -59, z: 433, yaw: 96, hint: 'Deep below the rocks.'}
-  20: {type: gold, x: -205, y: -49, z: 458, yaw: -7, hint: 'Down in a gap, southwest.'}
-
------8<-----
-[15:53:47] read /plugins/Multiverse-Inventories/groups.yml (339 chars)
------8<-----
-# Multiverse-Inventories Groups
-  
-# To ADD, DELETE, and EDIT groups use the command /mvinv group.
-# No support will be given for those who manually edit these groups.
-groups:
-  default:
-    worlds:
-    - world
-    - world_the_end
-    - world_nether
-    - spawn1
-    - afk
-    - event_lobby
-    - chickensmp_dungeons
-    shares:
-    - all
-
------8<-----
-[15:53:47] read /plugins/ChickenSMPWinter/config.yml (205 chars)
------8<-----
-# Snow over the whole spawn. /winter on puts it down, /winter off brings the old blocks and biomes back (undo.txt).
-world: Spawn1
-min-x: -269
-max-x: -81
-min-z: 330
-max-z: 518
-# falling snow
-snowfall: true
-
------8<-----
-[15:53:47] read /plugins/Tidal/regions.yml (232 chars)
------8<-----
-regions:
-  Fish:
-    world: Spawn1
-    x1: -173
-    y1: -54
-    z1: 382
-    x2: -135
-    y2: -30
-    z2: 418
-    luck: 1.0
-  Fish2:
-    world: Spawn2
-    x1: -90
-    y1: 50
-    z1: 28
-    x2: -20
-    y2: 95
-    z2: 88
-    luck: 1.0
-
------8<-----
+[15:55:17] > crates list
+    crates list
+    [16:55:16 INFO]: Usage: /crates <reload|lockdown|logs>
+    [16:55:16 INFO]: Leogaus123 issued server command: /support CarbonCPVP
+[15:55:19] waited 2s
+    [16:55:17 INFO]: Leogaus123 issued server command: /support CarbonCPVP
+    [16:55:18 INFO]: Leogaus123 issued server command: /support CarbonCPVP
+[15:55:21] > duel admin status
+    duel admin status
+    [16:55:19 INFO]: DUELS » Queue 0, duels 1
+    [16:55:19 INFO]: flowers FREE -17272 62 -19336, floor 54, wall 102, roof 108
+    [16:55:19 INFO]: canyon USED 11336 95 17048, floor 87, wall 146, roof 152
+    [16:55:19 INFO]: ice FREE -19416 60 -12008, floor 52, wall 99, roof 105
+    [16:55:19 INFO]: savanna FREE 9976 65 -17512, floor 57, wall 104, roof 110
+    [16:55:19 INFO]: snow FREE 6008 62 7816, floor 54, wall 99, roof 105
+    [16:55:20 INFO]: Leogaus123 issued server command: /support CarbonCPVP#
+    [16:55:20 INFO]: [ChickenSMPExtras] [SUPPORT] Leogaus123 (world): CarbonCPVP#
+[15:55:22] waited 1s
+    [16:55:21 INFO]: Vauzet issued server command: /rtp

@@ -1,0 +1,276 @@
+run 52330887823 – holograms and scoreboard worlds (read only)
+
+[15:55:14] server state: running, ram 5.3 GB, disk 65.3 GB
+[15:55:15] read /plugins/FancyHolograms/holograms.yml (3461 chars, grep ^  [A-Za-z0-9_-]+:$|world:)
+-----8<-----
+  Fishing:
+      world: Spawn1
+  playtime:
+      world: Spawn1
+  shards:
+      world: Spawn1
+  balance:
+      world: Spawn1
+  test:
+      world: Spawn1
+  basiccrate:
+      world: Spawn1
+  Pluscrate:
+      world: Spawn1
+  corecrate:
+      world: Spawn1
+  supremecrate:
+      world: Spawn1
+  crimsoncrate:
+      world: Spawn1
+  cherrycrate:
+      world: Spawn1
+  s2_dungeons_sub:
+      world: Spawn2
+  s2_dungeons:
+      world: Spawn2
+  s2_events_sub:
+      world: Spawn2
+  s2_events:
+      world: Spawn2
+  s2_main_sub:
+      world: Spawn2
+  s2_main:
+      world: Spawn2
+  s2_top_balance:
+      world: Spawn2
+  s2_top_balance_list:
+      world: Spawn2
+  s2_top_playtime:
+      world: Spawn2
+  s2_top_playtime_list:
+      world: Spawn2
+  s2_top_shards:
+      world: Spawn2
+  s2_top_shards_list:
+      world: Spawn2
+  s2_top_kills:
+      world: Spawn2
+  s2_top_kills_list:
+      world: Spawn2
+  s2_ranks:
+      world: Spawn2
+  s2_rank_plus_sub:
+      world: Spawn2
+  s2_rank_plus:
+      world: Spawn2
+  s2_rank_core_sub:
+      world: Spawn2
+  s2_rank_core:
+      world: Spawn2
+  s2_rank_supreme_sub:
+      world: Spawn2
+  s2_rank_supreme:
+      world: Spawn2
+  s2_rank_prestige_sub:
+      world: Spawn2
+  s2_rank_prestige:
+      world: Spawn2
+  s2_info:
+      world: Spawn2
+  s2_help_sub:
+      world: Spawn2
+  s2_help:
+      world: Spawn2
+  s2_settings_sub:
+      world: Spawn2
+  s2_settings:
+      world: Spawn2
+  s2_discord_sub:
+      world: Spawn2
+  s2_discord:
+      world: Spawn2
+  s2_media_sub:
+      world: Spawn2
+  s2_media:
+      world: Spawn2
+  s2_shop_sub:
+      world: Spawn2
+  s2_shop:
+      world: Spawn2
+  s2_orders_sub:
+      world: Spawn2
+  s2_orders:
+      world: Spawn2
+  s2_quests_sub:
+      world: Spawn2
+  s2_quests:
+      world: Spawn2
+  s2_killeffects_sub:
+      world: Spawn2
+  s2_killeffects:
+      world: Spawn2
+  s2_ah_sub:
+      world: Spawn2
+  s2_ah:
+      world: Spawn2
+  s2_daily_sub:
+      world: Spawn2
+  s2_daily:
+      world: Spawn2
+  s2_store_sub:
+      world: Spawn2
+  s2_store:
+      world: Spawn2
+  s2_stocks_sub:
+      world: Spawn2
+  s2_stocks:
+      world: Spawn2
+  s2_market_sub:
+      world: Spawn2
+  s2_market:
+      world: Spawn2
+  s2_rtp_sub:
+      world: Spawn2
+  s2_rtp:
+      world: Spawn2
+  s2_duel_sub:
+      world: Spawn2
+  s2_duel:
+      world: Spawn2
+  s2_crate_basic_sub:
+      world: Spawn2
+  s2_crate_basic:
+      world: Spawn2
+  s2_crate_plus_sub:
+      world: Spawn2
+  s2_crate_plus:
+      world: Spawn2
+  s2_crate_core_sub:
+      world: Spawn2
+  s2_crate_core:
+      world: Spawn2
+  s2_crate_supreme_sub:
+      world: Spawn2
+  s2_crate_supreme:
+      world: Spawn2
+  s2_crate_crimson_sub:
+      world: Spawn2
+  s2_crate_crimson:
+      world: Spawn2
+  s2_crate_cherry_sub:
+      world: Spawn2
+  s2_crate_cherry:
+      world: Spawn2
+  s2_crates_sub:
+      world: Spawn2
+  s2_crates:
+      world: Spawn2
+  s2_fishing:
+      world: Spawn2
+  s2_fishing_sub:
+      world: Spawn2
+  s2_onsen_sub:
+      world: Spawn2
+  s2_onsen:
+      world: Spawn2
+  s2_gate_s_in_sub:
+      world: Spawn2
+  s2_gate_s_in:
+      world: Spawn2
+  s2_gate_s_out_sub:
+      world: Spawn2
+  s2_gate_s_out:
+      world: Spawn2
+  s2_gate_w_in_sub:
+      world: Spawn2
+  s2_gate_w_in:
+      world: Spawn2
+  s2_gate_w_out_sub:
+      world: Spawn2
+  s2_gate_w_out:
+      world: Spawn2
+  s2_gate_e_in_sub:
+      world: Spawn2
+  s2_gate_e_in:
+      world: Spawn2
+  s2_gate_e_out_sub:
+      world: Spawn2
+  s2_gate_e_out:
+      world: Spawn2
+-----8<-----
+[15:55:15] read /plugins/EconomyCore/economy/spawn/config.yml (213 chars)
+-----8<-----
+spawn:
+  teleport-delay: 5
+  # If false: all players always spawn at the set spawn, even if they have a bed.
+  # If true: players with a bed respawn there; players without a bed use spawn.
+  use-bed-respawn: true
+
+-----8<-----
+[15:55:15] read /plugins/SimpleScore/config.yml (2154 chars)
+-----8<-----
+## Main Config (https://github.com/RuiPereiraDev/SimpleScore/wiki/Configuration)
+# This is where you can customize some plugin settings and the default world scoreboards.
+
+# (Do not change) Indicates the configuration file format.
+version: 4
+
+# Choose the language for plugin messages (supported: en/English, pt/Portuguese).
+# To use custom messages, refer to the plugin documentation.
+language: en
+
+# Enables automatic checks for plugin updates on startup.
+checkForUpdates: true
+
+## Worlds Configuration (Optional)
+# Defines the default scoreboards displayed in each world.
+# The plugin uses regular expressions to match world names.
+# Need to test your regex? Try https://regex101.com
+#
+# The order is important: the first pattern that matches a world name will be used.
+# It is recommended to put more specific patterns at the top.
+#
+# When multiple scoreboards are listed for a single world, the plugin will display
+# the first one in the list for which the player meets all of its conditions.
+worlds:
+  '(?i)^(chickensmp_event_\w+|event_lobby)$': [ 'eventsBedrock', 'events' ]
+  '(?i)^(world|world_nether|world_the_end|spawn1|afk)$': [ 'bedrock', 'default' ]
+
+  # For any world starting with 'survival_', the plugin will first try to show the
+  # 'survival' scoreboard. If the player doesn't meet its conditions, it will then
+  # check and display the 'economy' scoreboard if its conditions are met.
+  # (removed 2026-12-20) '^survival_\w+$': [ 'survival', 'economy' ]
+
+  # Sets the 'worldTheEnd' scoreboard specifically for the default End world.
+  # (removed 2026-12-20) '^world_the_end$': [ 'worldTheEnd' ]
+
+  # The default configuration for all other worlds that don't match the above patterns.
+  # This acts as a fallback to ensure all worlds have the default scoreboard.
+  # (removed 2026-12-20) '[\w\s\-]*': [ 'bedrock', 'default' ]
+
+## Advanced Settings
+# Do not modify unless you know the implications.
+# Changes require a server restart.
+
+# Controls the frequency of the update task in ticks (20 ticks = 1 second).
+taskUpdateTime: 1
+
+# Controls weather the main scoreboard update task runs asynchronously or not.
+scoreboardTaskAsync: true
+
+-----8<-----
+[15:55:17] > crates list
+    crates list
+    [16:55:16 INFO]: Usage: /crates <reload|lockdown|logs>
+    [16:55:16 INFO]: Leogaus123 issued server command: /support CarbonCPVP
+[15:55:19] waited 2s
+    [16:55:17 INFO]: Leogaus123 issued server command: /support CarbonCPVP
+    [16:55:18 INFO]: Leogaus123 issued server command: /support CarbonCPVP
+[15:55:21] > duel admin status
+    duel admin status
+    [16:55:19 INFO]: DUELS » Queue 0, duels 1
+    [16:55:19 INFO]: flowers FREE -17272 62 -19336, floor 54, wall 102, roof 108
+    [16:55:19 INFO]: canyon USED 11336 95 17048, floor 87, wall 146, roof 152
+    [16:55:19 INFO]: ice FREE -19416 60 -12008, floor 52, wall 99, roof 105
+    [16:55:19 INFO]: savanna FREE 9976 65 -17512, floor 57, wall 104, roof 110
+    [16:55:19 INFO]: snow FREE 6008 62 7816, floor 54, wall 99, roof 105
+    [16:55:20 INFO]: Leogaus123 issued server command: /support CarbonCPVP#
+    [16:55:20 INFO]: [ChickenSMPExtras] [SUPPORT] Leogaus123 (world): CarbonCPVP#
+[15:55:22] waited 1s
+    [16:55:21 INFO]: Vauzet issued server command: /rtp
