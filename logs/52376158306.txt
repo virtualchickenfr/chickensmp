@@ -1,0 +1,58 @@
+run 52376158306 – easy mode
+
+[20:11:30] server state: running, ram 6.6 GB, disk 65.3 GB
+[20:11:32] sha1 /plugins/ChickenSMPDungeons.jar d01742d89d2a955d41bdd1fbc2737d8ff92108ba 1823872
+[20:11:35] sha1 /plugins/ChickenSMPPackHost/pack.zip b87345131a4a9d19142977e9c27a8359f60841a1 9751691
+[20:11:35] backup /plugins/ChickenSMPDungeons/config.yml -> /plugins/ChickenSMPDungeons/config.yml.bak-2026-12-28-easy
+[20:11:36] replace /plugins/ChickenSMPDungeons/config.yml: ^ *- '?SHULKER:Purpur Sentry'?\r?\n -> 
+[20:11:36] replace /plugins/ChickenSMPDungeons/config.yml: ^ *- '?SHULKER:Spire Sentry'?\r?\n -> 
+[20:11:37] replace /plugins/ChickenSMPDungeons/config.yml: ^  chance:\n    normal: 0.25 ->   chance:
+    easy: 0.1
+    normal: 0.25
+[20:11:37] replace /plugins/ChickenSMPDungeons/config.yml: ^(    - '&#FCE3001x Supreme Key'\n) -> $1  easy:
+    name: '&#00A4FC&lEASY'
+    icon: LIGHT_BLUE_DYE
+    mob-health: 0.5
+    mob-damage: 0.6
+    mobs-per-point: 0.7
+    mob-armor: NONE
+    boss-health: 200
+    boss-damage: 0.5
+    cooldown-minutes: 10
+    lives: 5
+    elite-chance: 0
+    strength-level: 0
+    loot-rolls:
+    - 2
+    - 3
+    rewards:
+    - moneymanager add {player} 10000
+    reward-text:
+    - '&#FCE300$$10,000'
+
+[20:11:39] waiting for files, key a9c549093ecfe5e8
+[20:12:07] /plugins/ChickenSMPDungeons.jar.ready: 1824467 bytes, arrived unchanged
+[20:13:36] /plugins/ChickenSMPPackHost/pack.zip.ready: 9676001 bytes, arrived unchanged
+[20:13:37] /plugins/ChickenSMPExtras/updates.yml: 9720 bytes, arrived unchanged
+[20:13:37] read /plugins/ChickenSMPDungeons/config.yml (136 chars, grep SHULKER|easy|EASY|nightmare:|NIGHTMARE|10,000)
+-----8<-----
+    easy: 0.1
+    nightmare: 1.0
+  nightmare:
+    name: '&#FC0000&lNIGHTMARE'
+  easy:
+    name: '&#00A4FC&lEASY'
+    - '&#FCE300$10,000'
+-----8<-----
+[20:13:39] > dungeon admin reload
+    dungeon admin reload
+    [21:13:37 INFO]: DUNGEONS » Config reloaded (max-slots needs a restart).
+[20:13:41] > updates reload
+    updates reload
+    [21:13:39 INFO]: UPDATES » Loaded 12 updates.
+[20:13:42] > dungeon admin status
+    dungeon admin status
+    [21:13:41 INFO]: DUNGEONS » Screens: on (0 players with the GUI pack, sha c8cc6c49)
+    [21:13:41 INFO]: DUNGEONS » Dungeons: 3 ┃ runs: 0 ┃ world: chickensmp_dungeons
+[20:13:44] sha1 /plugins/ChickenSMPDungeons.jar.ready 3f49225ea2ea2000aba32348883b969823810312 1824467
+[20:13:47] sha1 /plugins/ChickenSMPPackHost/pack.zip.ready a86820563cea4a9de2d377fa5934789a2d956a3f 9676001
