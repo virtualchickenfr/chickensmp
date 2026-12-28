@@ -16,6 +16,7 @@
 //          lines marked REDACTED are filled from the live file, contents are never logged (the log branch can be public)
 //      {"follow":{"cmd":"lp bulkupdate users delete ...","match":"(lp bulkupdate confirm \\d+)"}}  run a command, then the command found in its answer
 //      {"idle":600,"max":1}  wait up to N seconds until nobody (or at most max players, two checks in a row) is online, otherwise stop the run here
+//      {"seal":{"key":"<base64 DER public key>","files":["/plugins/x.jar"],"as":"x.bin"}}  download files encrypted
 //      {"recv":300}  private files for the server although this repo is public: the run makes a one-time key pair, puts the public key on
 //          branch xfer-key and waits up to N seconds for the encrypted files on branch xfer-data (made by scripts/panel-send.py)
 import fs from 'node:fs';
@@ -235,6 +236,19 @@ try {
       const name = op.as || op.save.split('/').filter(Boolean).join('__');
       fs.writeFileSync('/tmp/log/files/' + name, buf);
       log(`saved ${op.save} (${buf.length} bytes) -> files/${name}`);
+    } else if (op.seal) {
+      // private files from the server although panel-log can be public: encrypted for the given public key (RSA-OAEP + AES-256-GCM)
+      const pack = {};
+      for (const f of op.seal.files) {
+        const u = JSON.parse(await api('/files/download?file=' + enc(f))).attributes.url;
+        pack[f] = Buffer.from(await (await fetch(u)).arrayBuffer()).toString('base64');
+      }
+      const key = crypto.randomBytes(32), iv = crypto.randomBytes(12), c = crypto.createCipheriv('aes-256-gcm', key, iv);
+      const body = Buffer.concat([c.update(zlib.gzipSync(JSON.stringify(pack))), c.final()]);
+      const k = crypto.publicEncrypt({ key: crypto.createPublicKey({ key: Buffer.from(op.seal.key, 'base64'), format: 'der', type: 'spki' }), oaepHash: 'sha256' }, key);
+      fs.mkdirSync('/tmp/log/files', { recursive: true });
+      fs.writeFileSync('/tmp/log/files/' + op.seal.as, Buffer.concat([k, iv, c.getAuthTag(), body]));
+      log(`sealed ${op.seal.files.length} files -> files/${op.seal.as}`);
     } else if (op.fetch) {
       // download any URL into panel-log/files/ (e.g. the resource pack)
       const buf = Buffer.from(await (await fetch(op.fetch)).arrayBuffer());
