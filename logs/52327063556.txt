@@ -1,0 +1,34 @@
+run 52327063556 – check after restart
+
+[15:33:48] server state: running, ram 4.8 GB, disk 65.3 GB
+[15:33:50] > list
+    list
+    [16:33:48 INFO]: There are 11 of a max of 500 players online: 2acceike, Klopps_der_Mops, ninja6752, dreaaaaammmaaa, Medium10, Arian1402, _EMK4_, CarbonCPVP, Fuzed_d, ItzNezy, ySnqwy
+[15:33:51] waited 1s
+[15:33:51] read /logs/latest.log (1510 chars, grep Done \(|Enabling ChickenSMP(Dungeons|Duels)|Dungeons\]|World unloaded|Couldn.t save|Error occurred|Could not load)
+-----8<-----
+[16:11:16] [Server thread/INFO]: [ChickenSMPDungeons] Loading server plugin ChickenSMPDungeons v1.12.1
+[16:11:27] [Server thread/INFO]: [ChickenSMPDuels] Enabling ChickenSMPDuels v1.2.0
+[16:11:31] [Server thread/INFO]: [ChickenSMPDungeons] Enabling ChickenSMPDungeons v1.12.1
+[16:11:33] [Server thread/INFO]: [ChickenSMPDungeons] Placed 2271 hall edits.
+[16:11:33] [Server thread/INFO]: [ChickenSMPDungeons] ChickenSMPDungeons ready: 3 dungeons, 6 slots each (1493 ms).
+[16:11:38] [Server thread/INFO]: [Geyser-Spigot] Done (4.505s)! Run /geyser help for help!
+[16:11:39] [Server thread/INFO]: Done (41.902s)! For help, type "help"
+[16:25:03] [Server thread/INFO]: [ChickenSMPDungeons] Run #1: frostfang_caverns nightmare slot 0 for [Arian1402, ItzNezy]
+[16:25:03] [Server thread/WARN]: [ChickenSMPDungeons] Task #13163 for ChickenSMPDungeons v1.12.1 generated an exception
+java.lang.IllegalArgumentException: World unloaded
+[16:25:14] [Server thread/INFO]: [ChickenSMPDungeons] Run #2: frostfang_caverns nightmare slot 1 for [Arian1402, ItzNezy]
+[16:25:14] [Server thread/WARN]: [ChickenSMPDungeons] Task #13460 for ChickenSMPDungeons v1.12.1 generated an exception
+java.lang.IllegalArgumentException: World unloaded
+[16:25:36] [Server thread/INFO]: [ChickenSMPDungeons] Run #3: frostfang_caverns nightmare slot 2 for [Arian1402, ItzNezy]
+[16:25:36] [Server thread/WARN]: [ChickenSMPDungeons] Task #13955 for ChickenSMPDungeons v1.12.1 generated an exception
+java.lang.IllegalArgumentException: World unloaded
+-----8<-----
+[15:33:53] > dungeon admin status
+    dungeon admin status
+    [16:33:51 INFO]: DUNGEONS » Screens: on (0 players with the GUI pack, sha c8cc6c49)
+    [16:33:51 INFO]: DUNGEONS » Dungeons: 3 ┃ runs: 3 ┃ world: chickensmp_dungeons
+    [16:33:51 INFO]:   #1 frostfang_caverns nightmare slot 0 STARTING 00:00 mobs 0/0 gate false [Arian1402(3)]
+    [16:33:51 INFO]:   #2 frostfang_caverns nightmare slot 1 STARTING 00:00 mobs 0/0 gate false [Arian1402(3)]
+    [16:33:51 INFO]:   #3 frostfang_caverns nightmare slot 2 STARTING 00:00 mobs 0/0 gate false [Arian1402(3)]
+[15:33:55] waited 2s
