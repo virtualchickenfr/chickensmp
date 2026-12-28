@@ -1,0 +1,141 @@
+run 52290828442 – titan perks
+
+[12:03:11] server state: running, ram 4.6 GB, disk 65.2 GB
+[12:03:13] > lp group elite permission info 1
+    lp group elite permission info 1
+    [13:03:11 INFO]: [LP] elite's Permissions:  (page 1 of 1 - 19 entries)
+    [13:03:11 INFO]: > chickensmp.enderchest 
+    [13:03:11 INFO]: > chickensmp.events.host.monthly.2 
+    [13:03:11 INFO]: > chickensmp.nick.color 
+    [13:03:11 INFO]: > chickensmp.sign.limit.4 
+    [13:03:11 INFO]: > economy.homes.6 
+    [13:03:11 INFO]: > economy.shards.everywhere.amount.5 
+    [13:03:11 INFO]: > economy.util.anvil 
+    [13:03:11 INFO]: > economy.util.cartography 
+    [13:03:11 INFO]: > economy.util.grindstone 
+    [13:03:11 INFO]: > economy.util.loom 
+    [13:03:11 INFO]: > economy.util.smithing 
+    [13:03:11 INFO]: > economy.util.stonecutter 
+    [13:03:11 INFO]: > economy.util.workbench 
+    [13:03:11 INFO]: > economycore.kit.core 
+    [13:03:11 INFO]: > economycore.tag.fire 
+    [13:03:11 INFO]: > economycore.tag.gold 
+    [13:03:11 INFO]: > economycore.tag.ocean 
+    [13:03:11 INFO]: > killeffects.rarity.uncommon 
+    [13:03:11 INFO]: > weight.3 
+[12:03:15] waited 2s
+[12:03:17] > lp group elite permission info 2
+    lp group elite permission info 2
+    [13:03:15 INFO]: [LP] elite's Permissions:  (page 1 of 1 - 19 entries)
+    [13:03:15 INFO]: > chickensmp.enderchest 
+    [13:03:15 INFO]: > chickensmp.events.host.monthly.2 
+    [13:03:15 INFO]: > chickensmp.nick.color 
+    [13:03:15 INFO]: > chickensmp.sign.limit.4 
+    [13:03:15 INFO]: > economy.homes.6 
+    [13:03:15 INFO]: > economy.shards.everywhere.amount.5 
+    [13:03:15 INFO]: > economy.util.anvil 
+    [13:03:15 INFO]: > economy.util.cartography 
+    [13:03:15 INFO]: > economy.util.grindstone 
+    [13:03:15 INFO]: > economy.util.loom 
+    [13:03:15 INFO]: > economy.util.smithing 
+    [13:03:15 INFO]: > economy.util.stonecutter 
+    [13:03:15 INFO]: > economy.util.workbench 
+    [13:03:15 INFO]: > economycore.kit.core 
+    [13:03:15 INFO]: > economycore.tag.fire 
+    [13:03:15 INFO]: > economycore.tag.gold 
+    [13:03:15 INFO]: > economycore.tag.ocean 
+    [13:03:15 INFO]: > killeffects.rarity.uncommon 
+    [13:03:15 INFO]: > weight.3 
+[12:03:19] waited 2s
+    [13:03:17 INFO]: Named entity WitherSkeleton['Spire Guard'/299988, uuid='e9ac79a8-37fc-49d0-bf81-a0f1a3ffb0bb', l='ServerLevel[chickensmp_dungeons]', x=74.44, y=44.00, z=2501.04, cpos=[4, 156], tl=571, v=true] died: Spire Guard was shot by Purpur Archer
+    [13:03:17 INFO]: Named entity Shulker['Spire Sentry'/299978, uuid='44c87fcd-b508-4698-8ce5-36472a63e66b', l='ServerLevel[chickensmp_dungeons]', x=76.50, y=45.00, z=2495.50, cpos=[4, 155], tl=586, v=true] died: Spire Sentry was slain by ItzRealFinley
+    [13:03:18 INFO]: Named entity Skeleton['Purpur Archer'/299981, uuid='5cfe2489-f70c-4c16-bd65-583d6942407c', l='ServerLevel[chickensmp_dungeons]', x=80.82, y=47.47, z=2489.01, cpos=[5, 155], tl=606, v=true] died: Purpur Archer was slain by ItzRealFinley
+[12:03:20] > lp group elite parent info
+    lp group elite parent info
+    [13:03:19 INFO]: [LP] elite's Parents:  (page 1 of 1 - 1 entries)
+    [13:03:19 INFO]: > hero 
+[12:03:21] waited 1s
+[12:03:23] > lp group hero permission info 1
+    lp group hero permission info 1
+    [13:03:21 INFO]: [LP] hero (Plus)'s Permissions:  (page 1 of 1 - 12 entries)
+    [13:03:21 INFO]: > chickensmp.acplus.viewdistance.8 
+    [13:03:21 INFO]: > chickensmp.events.host.monthly.1 
+    [13:03:21 INFO]: > chickensmp.nick.use 
+    [13:03:21 INFO]: > chickensmp.sign.limit.2 
+    [13:03:21 INFO]: > displayname.Plus 
+    [13:03:21 INFO]: > economy.homes.4 
+    [13:03:21 INFO]: > economy.rtp.cooldown.0 
+    [13:03:21 INFO]: > economy.rtp.cooldown.30 
+    [13:03:21 INFO]: > economy.shards.everywhere.amount.3 
+    [13:03:21 INFO]: > economycore.kit.plus 
+    [13:03:21 INFO]: > killeffects.rarity.common 
+    [13:03:21 INFO]: > weight.2 
+[12:03:25] waited 2s
+[12:03:26] > lp group hero permission info 2
+    lp group hero permission info 2
+    [13:03:25 INFO]: [LP] hero (Plus)'s Permissions:  (page 1 of 1 - 12 entries)
+    [13:03:25 INFO]: > chickensmp.acplus.viewdistance.8 
+    [13:03:25 INFO]: > chickensmp.events.host.monthly.1 
+    [13:03:25 INFO]: > chickensmp.nick.use 
+    [13:03:25 INFO]: > chickensmp.sign.limit.2 
+    [13:03:25 INFO]: > displayname.Plus 
+    [13:03:25 INFO]: > economy.homes.4 
+    [13:03:25 INFO]: > economy.rtp.cooldown.0 
+    [13:03:25 INFO]: > economy.rtp.cooldown.30 
+    [13:03:25 INFO]: > economy.shards.everywhere.amount.3 
+    [13:03:25 INFO]: > economycore.kit.plus 
+    [13:03:25 INFO]: > killeffects.rarity.common 
+    [13:03:25 INFO]: > weight.2 
+[12:03:28] waited 2s
+    [13:03:28 INFO]: Fuzed_d issued server command: /payhist 2acceike
+[12:03:29] read /plugins/EconomyCore/economy/menus/rankelite.yml (1736 chars)
+-----8<-----
+# Rank preview: TITAN (opened by the rank NPC at spawn). One item, perks stack with the ranks below. Format: see discord.yml.
+command:
+  - rankelite
+title: "&f\uEAF0\uEA82"
+rows: 3
+open-sound: "minecraft:block.note_block.pling|0.7|1.2"
+
+items:
+
+  rank:
+    SLOT: 13
+    MATERIAL: EMERALD
+    TITLE: "&#00FC00&lTITAN RANK"
+    LORE:
+      - "&7Rank"
+      - ""
+      - "&#00A4FC&lPLUS PERKS"
+      - "&#00A4FC▪ &fPLUS ✦ prefix in chat and tab"
+      - "&#00A4FC▪ &f4 homes"
+      - "&#00A4FC▪ &fNo /rtp cooldown"
+      - "&#00A4FC▪ &fShards everywhere"
+      - "&#00A4FC▪ &fPlus kit every 24h"
+      - "&#00A4FC▪ &f2 item signatures (/sign) a day"
+      - "&#00A4FC▪ &fAll common kill effects"
+      - "&#00A4FC▪ &fHost 1 event a month (/event host)"
+      - ""
+      - "&#00FC00&lTITAN PERKS"
+      - "&#00FC00▪ &fTITAN ❖ prefix in chat and tab"
+      - "&#00FC00▪ &f6 homes"
+      - "&#00FC00▪ &f/craft /anvil /smithing & more"
+      - "&#00FC00▪ &f3 chat tags: Gold, Fire, Ocean"
+      - "&#00FC00▪ &fTitan kit every 24h"
+      - "&#00FC00▪ &f4 item signatures a day"
+      - "&#00FC00▪ &fAll uncommon kill effects"
+      - "&#00FC00▪ &fHost 2 events a month"
+      - ""
+      - "&fPrice: &#00FC00€3.99 &7(one-time, keep forever)"
+      - ""
+      - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Get the Link"
+    ACTIONS:
+      - "[sound] minecraft:ui.button.click volume=1 pitch=1"
+      - "[close]"
+      - "[msg]              &#00FC00&lTITAN RANK"
+      - "[msg] "
+      - "[msg] &fGet &#00FC00Titan &ffor &#00FC00€3.99 &fand keep it forever."
+      - "[msg] "
+      - "[msg]       &#00FC00<click:open_url:'https://store.chickensmp.net'><hover:show_text:'&fClick to open the &#00FC00store'>▶ store.chickensmp.net ◀</hover></click>  "
+
+-----8<-----

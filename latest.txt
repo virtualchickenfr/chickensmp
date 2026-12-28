@@ -1,77 +1,141 @@
-run 52290705171 – builder rank perks
+run 52290828442 – titan perks
 
-[12:02:18] server state: running, ram 4.5 GB, disk 65.2 GB
-[12:02:20] > lp group builder info
-    lp group builder info
-    [13:02:18 INFO]: [LP] > Group Info: builder
-    [13:02:18 INFO]: [LP] - Display Name: Builder
-    [13:02:18 INFO]: [LP] - Weight: 11
-    [13:02:18 INFO]: [LP] - Parent Groups:
-    [13:02:18 INFO]: [LP]     > elite 
-    [13:02:18 INFO]: [LP] - Contextual Data: (mode: server)
-    [13:02:18 INFO]: [LP]     Prefix: "BUILDER ⚒ "
-    [13:02:18 INFO]: [LP]     Suffix: "%economy_tag%"
-    [13:02:18 INFO]: [LP]     Meta: (default=true) (npcrank=BUILDER ⚒ ) (npcrank=TITAN ❖ ) (npcrank=PLUS ✦ ) (npcrank=MEMBER ) (weight=11) (scorerank=BUILDER ⚒) (scorerank=TITAN ❖) (scorerank=PLUS ✦) (scorerank=MEMBER)
-[12:02:22] waited 2s
-    [13:02:20 INFO]: [CheatGuard] Arian1402 failed Fly x1 (1.652 blocks too high, 82 ticks in the air)
-[12:02:23] > lp group builder permission info
-    lp group builder permission info
-    [13:02:22 INFO]: [LP] builder (Builder)'s Permissions:  (page 1 of 1 - 2 entries)
-    [13:02:22 INFO]: > displayname.Builder 
-    [13:02:22 INFO]: > weight.11 
-[12:02:25] waited 2s
-    [13:02:23 INFO]: Named entity Drowned['Lake Drowned'/284394, uuid='41f865ad-528d-44c8-80d4-f1cdd1192372', l='ServerLevel[chickensmp_dungeons]', x=185.55, y=56.92, z=1472.10, cpos=[11, 92], tl=2779, v=true] died: Lake Drowned was slain by Linus3103
-    [13:02:24 INFO]: Named entity Skeleton['✦ ELITE Rift Archer'/293264, uuid='4246776c-3bc7-4470-bae9-7df844a69607', l='ServerLevel[chickensmp_dungeons]', x=143.63, y=56.00, z=2405.66, cpos=[8, 150], tl=974, v=true] died: ✦ ELITE Rift Archer was slain by ItzRealFinley
-    [13:02:24 INFO]: Named entity Stray['Frost Archer'/284424, uuid='9c8e68cb-a0e0-463f-bae8-96b2472966b9', l='ServerLevel[chickensmp_dungeons]', x=183.77, y=52.50, z=1470.43, cpos=[11, 91], tl=2798, v=true] died: Frost Archer was shot by Linus3103
-    [13:02:24 INFO]: Named entity Stray['Frost Archer'/284402, uuid='9080efe1-2422-41f0-9747-e958d02d5c4c', l='ServerLevel[chickensmp_dungeons]', x=184.35, y=52.46, z=1470.25, cpos=[11, 91], tl=2799, v=true] died: Frost Archer was slain by Linus3103
-[12:02:27] > lp group builder parent info
-    [13:02:25 INFO]: Named entity Zombie['✦ ELITE Frozen Ghoul'/283757, uuid='e83ad45d-211c-4cc6-bc9f-f66d6b74b4c2', l='ServerLevel[chickensmp_dungeons]', x=183.77, y=52.06, z=1471.09, cpos=[11, 91], tl=2936, v=true] died: ✦ ELITE Frozen Ghoul was slain by Linus3103
-    lp group builder parent info
-    [13:02:25 INFO]: [LP] builder (Builder)'s Parents:  (page 1 of 1 - 1 entries)
-    [13:02:25 INFO]: > elite 
-    [13:02:26 INFO]: Named entity Stray['✦ ELITE Frost Archer'/284521, uuid='304715db-1326-4ff7-b0a6-bcf285397654', l='ServerLevel[chickensmp_dungeons]', x=183.95, y=52.05, z=1471.44, cpos=[11, 91], tl=2809, v=true] died: ✦ ELITE Frost Archer was slain by Linus3103
-    [13:02:26 INFO]: Named entity Drowned['Lake Drowned'/284401, uuid='0d6b8447-4b19-486d-954b-265eeaaa9378', l='ServerLevel[chickensmp_dungeons]', x=185.12, y=56.00, z=1472.04, cpos=[11, 92], tl=2829, v=true] died: Lake Drowned was slain by Linus3103
-    [13:02:26 INFO]: Named entity Zombie['✦ ELITE Frozen Ghoul'/272378, uuid='f6f44096-e0d9-4142-9e31-0ed765ea113c', l='ServerLevel[chickensmp_dungeons]', x=184.27, y=52.15, z=1470.83, cpos=[11, 91], tl=4799, v=true] died: ✦ ELITE Frozen Ghoul was slain by Linus3103
-    [13:02:26 INFO]: Named entity Stray['✦ ELITE Frost Archer'/283759, uuid='ab7e285c-bf30-4c82-91e2-83f309c01e67', l='ServerLevel[chickensmp_dungeons]', x=184.66, y=52.04, z=1470.85, cpos=[11, 91], tl=2949, v=true] died: ✦ ELITE Frost Archer was slain by Linus3103
-    [13:02:26 INFO]: Named entity Stray['✦ ELITE Frost Archer'/284397, uuid='e020bd64-3b5b-4234-ac5d-19d09e4585cf', l='ServerLevel[chickensmp_dungeons]', x=183.99, y=53.21, z=1471.49, cpos=[11, 91], tl=2834, v=true] died: ✦ ELITE Frost Archer was slain by Linus3103
-[12:02:29] waited 2s
-    [13:02:27 INFO]: Named entity Skeleton['Rift Archer'/293257, uuid='32dea400-23a7-40a1-9e46-d8717c96cd43', l='ServerLevel[chickensmp_dungeons]', x=139.70, y=56.00, z=2407.69, cpos=[8, 150], tl=1042, v=true] died: Rift Archer was speared by Arian1402
-    [13:02:28 INFO]: Named entity Endermite['Void Mite'/293263, uuid='21f38441-29b8-48f2-a1f9-6fa187791e12', l='ServerLevel[chickensmp_dungeons]', x=140.91, y=56.00, z=2401.53, cpos=[8, 150], tl=1051, v=true] died: Void Mite was slain by Globetroper42
-[12:02:31] > lp group builder listmembers
-    lp group builder listmembers
-    [13:02:29 INFO]: [LP] Searching for users and groups who inherit from builder...
-    [13:02:29 INFO]: [LP] Found 1 entries from 1 users and 0 groups.
-    [13:02:29 INFO]: [LP] Showing user entries:    (page 1 of 1 - 1 entries)
-    [13:02:29 INFO]: > globetroper42 
-    [13:02:30 INFO]: Named entity Endermite['Void Mite'/293258, uuid='90ef1bd1-9d16-4612-b654-a9a035d6f444', l='ServerLevel[chickensmp_dungeons]', x=138.21, y=56.00, z=2405.11, cpos=[8, 150], tl=1097, v=true] died: Void Mite was slain by Globetroper42
-[12:02:33] waited 2s
-[12:02:34] > lp listgroups
-    lp listgroups
-    [13:02:33 INFO]: [LP] Showing group entries:    (page 1 of 3 - 22 entries)
-    [13:02:33 INFO]: [LP] Groups: (name, weight, tracks)
-    [13:02:33 INFO]: [LP] -  owner - 200 - staff
-    [13:02:33 INFO]: [LP] -  chickensmp - 199
-    [13:02:33 INFO]: [LP] -  manager - 24 - staff
-    [13:02:33 INFO]: [LP] -  dev - 23
-    [13:02:33 INFO]: [LP] -  admin - 22 - staff
-    [13:02:33 INFO]: [LP] -  socialmedia (SocialMediaManager) - 21
-    [13:02:33 INFO]: [LP] -  sr.mod - 21 - staff
-    [13:02:33 INFO]: [LP] -  mod - 20 - staff
-[12:02:36] waited 2s
-    [13:02:35 INFO]: Named entity Endermite['Void Mite'/298422, uuid='d8228977-3f71-4b97-8edb-455dd732dd8a', l='ServerLevel[chickensmp_dungeons]', x=101.47, y=57.43, z=2413.07, cpos=[6, 150], tl=72, v=true] died: Void Mite was slain by ItzRealFinley
-    [13:02:35 INFO]: Named entity Endermite['Void Mite'/298417, uuid='1cab1d42-e1e4-4103-8305-a9625386c7b0', l='ServerLevel[chickensmp_dungeons]', x=101.86, y=57.53, z=2413.25, cpos=[6, 150], tl=73, v=true] died: Void Mite was slain by ItzRealFinley
-    [13:02:35 INFO]: Named entity Zombie['Void Walker'/298420, uuid='58d2b3ad-99d5-441f-a5d7-c1e527e6ccdb', l='ServerLevel[chickensmp_dungeons]', x=101.86, y=56.40, z=2412.51, cpos=[6, 150], tl=86, v=true] died: Void Walker was slain by Globetroper42
-    [13:02:35 INFO]: Named entity Zombie['Void Walker'/298421, uuid='cf5cb994-e554-4742-bdd2-74780e468629', l='ServerLevel[chickensmp_dungeons]', x=101.90, y=56.58, z=2412.77, cpos=[6, 150], tl=86, v=true] died: Void Walker was slain by Globetroper42
-    [13:02:36 INFO]: Named entity Skeleton['Purpur Archer'/298419, uuid='5751eb59-a962-4c15-94f7-413b50454e61', l='ServerLevel[chickensmp_dungeons]', x=101.67, y=56.62, z=2414.02, cpos=[6, 150], tl=100, v=true] died: Purpur Archer was slain by ItzRealFinley
-[12:02:37] read /logs/latest.log (883 chars, grep tiktok|penguhost|hoster|Enabling ChickenSMPDungeons)
+[12:03:11] server state: running, ram 4.6 GB, disk 65.2 GB
+[12:03:13] > lp group elite permission info 1
+    lp group elite permission info 1
+    [13:03:11 INFO]: [LP] elite's Permissions:  (page 1 of 1 - 19 entries)
+    [13:03:11 INFO]: > chickensmp.enderchest 
+    [13:03:11 INFO]: > chickensmp.events.host.monthly.2 
+    [13:03:11 INFO]: > chickensmp.nick.color 
+    [13:03:11 INFO]: > chickensmp.sign.limit.4 
+    [13:03:11 INFO]: > economy.homes.6 
+    [13:03:11 INFO]: > economy.shards.everywhere.amount.5 
+    [13:03:11 INFO]: > economy.util.anvil 
+    [13:03:11 INFO]: > economy.util.cartography 
+    [13:03:11 INFO]: > economy.util.grindstone 
+    [13:03:11 INFO]: > economy.util.loom 
+    [13:03:11 INFO]: > economy.util.smithing 
+    [13:03:11 INFO]: > economy.util.stonecutter 
+    [13:03:11 INFO]: > economy.util.workbench 
+    [13:03:11 INFO]: > economycore.kit.core 
+    [13:03:11 INFO]: > economycore.tag.fire 
+    [13:03:11 INFO]: > economycore.tag.gold 
+    [13:03:11 INFO]: > economycore.tag.ocean 
+    [13:03:11 INFO]: > killeffects.rarity.uncommon 
+    [13:03:11 INFO]: > weight.3 
+[12:03:15] waited 2s
+[12:03:17] > lp group elite permission info 2
+    lp group elite permission info 2
+    [13:03:15 INFO]: [LP] elite's Permissions:  (page 1 of 1 - 19 entries)
+    [13:03:15 INFO]: > chickensmp.enderchest 
+    [13:03:15 INFO]: > chickensmp.events.host.monthly.2 
+    [13:03:15 INFO]: > chickensmp.nick.color 
+    [13:03:15 INFO]: > chickensmp.sign.limit.4 
+    [13:03:15 INFO]: > economy.homes.6 
+    [13:03:15 INFO]: > economy.shards.everywhere.amount.5 
+    [13:03:15 INFO]: > economy.util.anvil 
+    [13:03:15 INFO]: > economy.util.cartography 
+    [13:03:15 INFO]: > economy.util.grindstone 
+    [13:03:15 INFO]: > economy.util.loom 
+    [13:03:15 INFO]: > economy.util.smithing 
+    [13:03:15 INFO]: > economy.util.stonecutter 
+    [13:03:15 INFO]: > economy.util.workbench 
+    [13:03:15 INFO]: > economycore.kit.core 
+    [13:03:15 INFO]: > economycore.tag.fire 
+    [13:03:15 INFO]: > economycore.tag.gold 
+    [13:03:15 INFO]: > economycore.tag.ocean 
+    [13:03:15 INFO]: > killeffects.rarity.uncommon 
+    [13:03:15 INFO]: > weight.3 
+[12:03:19] waited 2s
+    [13:03:17 INFO]: Named entity WitherSkeleton['Spire Guard'/299988, uuid='e9ac79a8-37fc-49d0-bf81-a0f1a3ffb0bb', l='ServerLevel[chickensmp_dungeons]', x=74.44, y=44.00, z=2501.04, cpos=[4, 156], tl=571, v=true] died: Spire Guard was shot by Purpur Archer
+    [13:03:17 INFO]: Named entity Shulker['Spire Sentry'/299978, uuid='44c87fcd-b508-4698-8ce5-36472a63e66b', l='ServerLevel[chickensmp_dungeons]', x=76.50, y=45.00, z=2495.50, cpos=[4, 155], tl=586, v=true] died: Spire Sentry was slain by ItzRealFinley
+    [13:03:18 INFO]: Named entity Skeleton['Purpur Archer'/299981, uuid='5cfe2489-f70c-4c16-bd65-583d6942407c', l='ServerLevel[chickensmp_dungeons]', x=80.82, y=47.47, z=2489.01, cpos=[5, 155], tl=606, v=true] died: Purpur Archer was slain by ItzRealFinley
+[12:03:20] > lp group elite parent info
+    lp group elite parent info
+    [13:03:19 INFO]: [LP] elite's Parents:  (page 1 of 1 - 1 entries)
+    [13:03:19 INFO]: > hero 
+[12:03:21] waited 1s
+[12:03:23] > lp group hero permission info 1
+    lp group hero permission info 1
+    [13:03:21 INFO]: [LP] hero (Plus)'s Permissions:  (page 1 of 1 - 12 entries)
+    [13:03:21 INFO]: > chickensmp.acplus.viewdistance.8 
+    [13:03:21 INFO]: > chickensmp.events.host.monthly.1 
+    [13:03:21 INFO]: > chickensmp.nick.use 
+    [13:03:21 INFO]: > chickensmp.sign.limit.2 
+    [13:03:21 INFO]: > displayname.Plus 
+    [13:03:21 INFO]: > economy.homes.4 
+    [13:03:21 INFO]: > economy.rtp.cooldown.0 
+    [13:03:21 INFO]: > economy.rtp.cooldown.30 
+    [13:03:21 INFO]: > economy.shards.everywhere.amount.3 
+    [13:03:21 INFO]: > economycore.kit.plus 
+    [13:03:21 INFO]: > killeffects.rarity.common 
+    [13:03:21 INFO]: > weight.2 
+[12:03:25] waited 2s
+[12:03:26] > lp group hero permission info 2
+    lp group hero permission info 2
+    [13:03:25 INFO]: [LP] hero (Plus)'s Permissions:  (page 1 of 1 - 12 entries)
+    [13:03:25 INFO]: > chickensmp.acplus.viewdistance.8 
+    [13:03:25 INFO]: > chickensmp.events.host.monthly.1 
+    [13:03:25 INFO]: > chickensmp.nick.use 
+    [13:03:25 INFO]: > chickensmp.sign.limit.2 
+    [13:03:25 INFO]: > displayname.Plus 
+    [13:03:25 INFO]: > economy.homes.4 
+    [13:03:25 INFO]: > economy.rtp.cooldown.0 
+    [13:03:25 INFO]: > economy.rtp.cooldown.30 
+    [13:03:25 INFO]: > economy.shards.everywhere.amount.3 
+    [13:03:25 INFO]: > economycore.kit.plus 
+    [13:03:25 INFO]: > killeffects.rarity.common 
+    [13:03:25 INFO]: > weight.2 
+[12:03:28] waited 2s
+    [13:03:28 INFO]: Fuzed_d issued server command: /payhist 2acceike
+[12:03:29] read /plugins/EconomyCore/economy/menus/rankelite.yml (1736 chars)
 -----8<-----
-[12:10:46] [Server thread/INFO]: [ChickenSMPPackHost] Serving the resource pack on http://node2.penguhost.com:4309/pack.zip
-[12:10:47] [Server thread/INFO]: [ChickenSMPWebAdmin] Admin website: http://node2.penguhost.com:4309/admin
-[12:10:47] [Server thread/INFO]: [ChickenSMPDungeons] Enabling ChickenSMPDungeons v1.12.1
-[12:10:53] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.channel.nethernet.signaling.AdvertisedAddresses] Advertised address node2.penguhost.com resolves to 212.87.214.90
-[12:11:37] [Server thread/INFO]: _EMK4_ issued server command: /tiktok
-[12:18:44] [Server thread/INFO]: Medium10 issued server command: /tiktok
-[12:45:15] [Server thread/INFO]: .MediumYT7079 issued server command: /hosterr
-[12:45:18] [Server thread/INFO]: .MediumYT7079 issued server command: /hoster
-[13:02:03] [Server thread/INFO]: Fuzed_d issued server command: /tiktok
+# Rank preview: TITAN (opened by the rank NPC at spawn). One item, perks stack with the ranks below. Format: see discord.yml.
+command:
+  - rankelite
+title: "&f\uEAF0\uEA82"
+rows: 3
+open-sound: "minecraft:block.note_block.pling|0.7|1.2"
+
+items:
+
+  rank:
+    SLOT: 13
+    MATERIAL: EMERALD
+    TITLE: "&#00FC00&lTITAN RANK"
+    LORE:
+      - "&7Rank"
+      - ""
+      - "&#00A4FC&lPLUS PERKS"
+      - "&#00A4FC▪ &fPLUS ✦ prefix in chat and tab"
+      - "&#00A4FC▪ &f4 homes"
+      - "&#00A4FC▪ &fNo /rtp cooldown"
+      - "&#00A4FC▪ &fShards everywhere"
+      - "&#00A4FC▪ &fPlus kit every 24h"
+      - "&#00A4FC▪ &f2 item signatures (/sign) a day"
+      - "&#00A4FC▪ &fAll common kill effects"
+      - "&#00A4FC▪ &fHost 1 event a month (/event host)"
+      - ""
+      - "&#00FC00&lTITAN PERKS"
+      - "&#00FC00▪ &fTITAN ❖ prefix in chat and tab"
+      - "&#00FC00▪ &f6 homes"
+      - "&#00FC00▪ &f/craft /anvil /smithing & more"
+      - "&#00FC00▪ &f3 chat tags: Gold, Fire, Ocean"
+      - "&#00FC00▪ &fTitan kit every 24h"
+      - "&#00FC00▪ &f4 item signatures a day"
+      - "&#00FC00▪ &fAll uncommon kill effects"
+      - "&#00FC00▪ &fHost 2 events a month"
+      - ""
+      - "&fPrice: &#00FC00€3.99 &7(one-time, keep forever)"
+      - ""
+      - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Get the Link"
+    ACTIONS:
+      - "[sound] minecraft:ui.button.click volume=1 pitch=1"
+      - "[close]"
+      - "[msg]              &#00FC00&lTITAN RANK"
+      - "[msg] "
+      - "[msg] &fGet &#00FC00Titan &ffor &#00FC00€3.99 &fand keep it forever."
+      - "[msg] "
+      - "[msg]       &#00FC00<click:open_url:'https://store.chickensmp.net'><hover:show_text:'&fClick to open the &#00FC00store'>▶ store.chickensmp.net ◀</hover></click>  "
+
 -----8<-----
