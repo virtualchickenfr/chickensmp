@@ -151,7 +151,7 @@ final class Run {
             members.add(p.getUniqueId());
             active.add(p.getUniqueId());
             names.put(p.getUniqueId(), p.getName());
-            lives.put(p.getUniqueId(), pl.cfg.lives);
+            lives.put(p.getUniqueId(), diff.lives());
             pl.store.setReturn(p.getUniqueId(), p.getLocation());
             pl.store.recordRun(p.getUniqueId(), p.getName());
             pl.runOf.put(p.getUniqueId(), this);
@@ -189,7 +189,7 @@ final class Run {
                 p.playSound(p.getLocation(), Sound.BLOCK_END_PORTAL_SPAWN, 0.5f, 1.4f);
             });
         }
-        broadcast("&fFind the way through the caves, clear the mobs and defeat the boss. Lives: " + Txt.YELLOW + pl.cfg.lives
+        broadcast("&fFind the way through the caves, clear the mobs and defeat the boss. Lives: " + Txt.YELLOW + diff.lives()
             + "&f. Time limit: " + Txt.YELLOW + pl.cfg.timeLimitMin + " min&f.");
         task = Bukkit.getScheduler().runTaskTimer(pl, this::tick, 20L, 10L);
     }
@@ -307,10 +307,12 @@ final class Run {
         // big parties: never more than party-mob-cap times the mobs, above that the mobs get more health instead
         double scale = 1 + pl.cfg.partyScaling * Math.max(0, partySize - 1), more = Math.min(scale, pl.cfg.partyMobCap), tough = scale / more;
         double per = diff.mobsPerPoint() * more;
-        int count = 0;
+        int count = 0, left = pts.size();
         for (int[] pt : pts) {
             int k = (int) Math.floor(per) + (rnd.nextDouble() < per - Math.floor(per) ? 1 : 0);
-            k = Math.max(1, k);
+            left--;
+            if (per >= 1 || (count == 0 && left == 0)) k = Math.max(1, k); // below 1 some points stay empty, but never the whole region
+            if (k == 0) continue;
             Location base = loc(pt);
             w.spawnParticle(Particle.SOUL, base.clone().add(0, 1, 0), 18, 0.4, 0.6, 0.4, 0.02);
             for (int i = 0; i < k; i++) {
@@ -361,7 +363,7 @@ final class Run {
         if (m instanceof Ageable a) a.setAdult();
         if (m instanceof Slime s) s.setSize(2 + rnd.nextInt(2));
         double hpMult = diff.mobHealth() * healthExtra * pl.cfg.mobHealthMult;
-        boolean elite = humanoid(m) && healthExtra >= 1 && rnd.nextDouble() < pl.cfg.eliteChance;
+        boolean elite = humanoid(m) && healthExtra >= 1 && rnd.nextDouble() < diff.eliteChance();
         if (elite) {
             hpMult *= pl.cfg.eliteHealth;
             m.getPersistentDataContainer().set(pl.keyElite, PersistentDataType.BYTE, (byte) 1);
@@ -377,7 +379,7 @@ final class Run {
             m.setHealth(hp.getValue());
         }
         if (pl.cfg.mobsGlow) m.setGlowing(true);
-        int str = elite ? Math.max(pl.cfg.mobStrength, pl.cfg.eliteStrength) : pl.cfg.mobStrength;
+        int str = elite ? Math.max(diff.mobStrength(), pl.cfg.eliteStrength) : diff.mobStrength();
         if (str > 0)
             m.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.STRENGTH, org.bukkit.potion.PotionEffect.INFINITE_DURATION, str - 1, false, false, true));
         AttributeInstance fr = m.getAttribute(Attribute.FOLLOW_RANGE);

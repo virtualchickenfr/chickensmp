@@ -184,7 +184,7 @@ add('sellmulti',3,'Sell Multiplier','9-17',GREEN)
 def dl(*a): return [(cx(k),24,t,None,'c') for k,t in a]
 add('dg_main',3,'Dungeons','18,20,22,26',key={10:ORANGE,13:BLUE,16:PURPLE},labels=dl((10,'Hollow'),(13,'Frost'),(16,'Void')))
 for n,t,c in (('diff_hollow','The Hollow Depths',ORANGE),('diff_frost','Frostfang Caverns',BLUE),('diff_void','The Void Rift',PURPLE)):
-    add('dg_'+n,3,t,'18,26',c,key={10:GREEN,13:YELLOW,16:RED},labels=dl((10,'Normal'),(13,'Hard'),(16,'Nightmare')))
+    add('dg_'+n,3,t,'18,26',c,key={9:BLUE,11:GREEN,13:YELLOW,16:RED},labels=dl((9,'Easy'),(11,'Normal'),(13,'Hard'),(16,'Nightmare')))
 add('dg_loot',3,'Dungeon Loot','0-26',YELLOW);add('dg_secret',3,'Secret Loot','0-26',PURPLE)
 # --- events: every button has its name next to it, options are shown side by side (item models gui/none + gui/sel_* on top)
 NAME=(222,227,235,255);DIM=(122,131,146,255)

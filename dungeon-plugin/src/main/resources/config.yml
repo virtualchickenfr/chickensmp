@@ -70,6 +70,7 @@ relics:
   enabled: true
   # Chance that a player gets a relic instead of bonus loot (0.25 = 25 %)
   chance:
+    easy: 0.1
     normal: 0.25
     hard: 0.5
     nightmare: 1.0
@@ -130,7 +131,26 @@ allowed-commands: [dungeon, dg, dungeons, msg, tell, w, r, reply, m]
 # Worlds you can't start a dungeon from (prefix match)
 blocked-start-worlds: [chickensmp_event_, chickenauth_limbo, event_lobby]
 
+# lives, elite-chance and strength-level of a difficulty replace the general values above (optional)
 difficulties:
+  easy:
+    name: "&#00A4FC&lEASY"
+    icon: LIGHT_BLUE_DYE
+    mob-health: 0.5
+    mob-damage: 0.6
+    mobs-per-point: 0.7
+    mob-armor: NONE
+    boss-health: 200
+    boss-damage: 0.5
+    cooldown-minutes: 10
+    lives: 5
+    elite-chance: 0
+    strength-level: 0
+    loot-rolls: [2, 3]
+    rewards:
+      - "moneymanager add {player} 10000"
+    reward-text:
+      - "&#FCE300$10,000"
   normal:
     name: "&#00FC00&lNORMAL"
     icon: LIME_DYE
@@ -237,9 +257,9 @@ dungeons:
       - "&fBoss: &#A303F9The Void Herald"
     regions:
       chorus: {name: "Chorus Grove", mobs: ["ZOMBIE:Void Walker:#4B2A6B", "SKELETON:Purpur Archer", "ENDERMITE:Void Mite"]}
-      ruins: {name: "Purpur Ruins", mobs: ["SKELETON:Purpur Archer", "HUSK:Ruin Husk", "SHULKER:Purpur Sentry"]}
+      ruins: {name: "Purpur Ruins", mobs: ["SKELETON:Purpur Archer", "HUSK:Ruin Husk"]}
       rift: {name: "The Rift", mobs: ["ZOMBIE:Void Walker:#4B2A6B", "SKELETON:Rift Archer", "ENDERMITE:Void Mite"]}
-      spires: {name: "Obsidian Spires", mobs: ["WITHER_SKELETON:Spire Guard", "SKELETON:Purpur Archer", "SHULKER:Spire Sentry"]}
+      spires: {name: "Obsidian Spires", mobs: ["WITHER_SKELETON:Spire Guard", "SKELETON:Purpur Archer"]}
       tunnels: {name: "Void Tunnels", mobs: ["ZOMBIE:Void Walker:#4B2A6B", "ENDERMITE:Void Mite", "SKELETON:Purpur Archer"]}
 
 # Loot: MATERIAL[:enchantment:level] min-max weight. Each player has his OWN chest contents.

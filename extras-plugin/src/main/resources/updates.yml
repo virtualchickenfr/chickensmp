@@ -2,6 +2,20 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2026-12-28c"
+    title: "EASY DUNGEONS"
+    date: "28 December 2026"
+    entries:
+      - icon: light_blue_dye
+        name: "EASY MODE"
+        text:
+          - "A new difficulty for all three dungeons:"
+          - "weaker mobs, a weaker boss and"
+          - "&#FCE300$10,000 &7for every clear."
+      - icon: end_stone
+        name: "THE VOID RIFT"
+        text:
+          - "There are no more shulkers in this dungeon."
   - id: "2026-12-28b"
     title: "TEAM DUELS"
     date: "28 December 2026"

@@ -139,7 +139,7 @@ final class Menus {
         Holder h = new Holder("diff", dungeon);
         String glyph = dungeon.startsWith("frost") ? Screens.DIFF_FROST : dungeon.startsWith("void") ? Screens.DIFF_VOID : Screens.DIFF_HOLLOW;
         Inventory inv = Bukkit.createInventory(h, 27, Txt.c(pl.screens.title(p, glyph, "&8" + Txt.caps(Txt.plain(dc.name())))));
-        int[] pos = {10, 13, 16, 12, 14};
+        int[] pos = pl.cfg.diffs.size() <= 3 ? new int[] {10, 13, 16} : new int[] {9, 11, 13, 16, 22}; // the frames in the texture (NIGHTMARE needs more room)
         int i = 0;
         Party party = pl.parties.of(p.getUniqueId());
         boolean leader = party == null || party.leader.equals(p.getUniqueId());
@@ -150,7 +150,7 @@ final class Menus {
             lore.add("&7Mob damage: " + Txt.YELLOW + "x" + fmt(df.mobDamage()));
             lore.add("&7Mobs: " + Txt.YELLOW + "x" + fmt(df.mobsPerPoint()));
             lore.add("&7Boss health: " + Txt.YELLOW + (int) df.bossHealth() + " ❤ &8(+" + (int) (pl.cfg.partyScaling * 100) + "% per extra player)");
-            lore.add("&7Lives: " + Txt.YELLOW + pl.cfg.lives + " &7┃ Time: " + Txt.YELLOW + pl.cfg.timeLimitMin + " min");
+            lore.add("&7Lives: " + Txt.YELLOW + df.lives() + " &7┃ Time: " + Txt.YELLOW + pl.cfg.timeLimitMin + " min");
             lore.add("");
             lore.add("&fRewards:");
             for (String r : df.rewardText()) lore.add("&7• " + r);

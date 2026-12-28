@@ -20,7 +20,8 @@ import org.bukkit.inventory.meta.EnchantmentStorageMeta;
 /** Parsed config.yml. */
 final class Cfg {
     record Diff(String id, String name, Material icon, double mobHealth, double mobDamage, double mobsPerPoint, String armor,
-                double bossHealth, double bossDamage, int cooldownMin, int lootMin, int lootMax, List<String> rewards, List<String> rewardText) {}
+                double bossHealth, double bossDamage, int cooldownMin, int lootMin, int lootMax, List<String> rewards, List<String> rewardText,
+                int lives, double eliteChance, int mobStrength) {}
 
     record MobSpec(EntityType type, String name, Color tint) {}
 
@@ -80,8 +81,15 @@ final class Cfg {
             diffs.put(k, new Diff(k, s.getString("name", k), mat(s.getString("icon"), Material.PAPER), s.getDouble("mob-health", 1), s.getDouble("mob-damage", 1),
                 s.getDouble("mobs-per-point", 1), s.getString("mob-armor", "NONE").toUpperCase(Locale.ROOT), s.getDouble("boss-health", 500), s.getDouble("boss-damage", 1),
                 s.getInt("cooldown-minutes", 10), rolls.size() > 0 ? rolls.get(0) : 3, rolls.size() > 1 ? rolls.get(1) : 5,
-                s.getStringList("rewards"), s.getStringList("reward-text")));
+                s.getStringList("rewards"), s.getStringList("reward-text"),
+                Math.max(1, s.getInt("lives", lives)), Math.max(0, Math.min(1, s.getDouble("elite-chance", eliteChance))), s.getInt("strength-level", mobStrength)));
         }
+        // from easy to nightmare, no matter where the entries stand in the file; own ones come after them
+        Map<String, Diff> sorted = new LinkedHashMap<>();
+        for (String id : List.of("easy", "normal", "hard", "nightmare")) if (diffs.containsKey(id)) sorted.put(id, diffs.get(id));
+        sorted.putAll(diffs);
+        diffs.clear();
+        diffs.putAll(sorted);
         ConfigurationSection dn = c.getConfigurationSection("dungeons");
         if (dn != null) for (String k : dn.getKeys(false)) {
             ConfigurationSection s = dn.getConfigurationSection(k);
