@@ -1,0 +1,32 @@
+run 52325877657 – exact save error
+
+[15:27:11] server state: running, ram 4.7 GB, disk 65.3 GB
+[15:27:11] read /logs/latest.log (949 chars, grep Exception|Caused by|Error:|SEVERE|No space|Too many)
+-----8<-----
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 9: gamerule <--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?]
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 9: gamerule <--[HERE]
+[16:25:03] [Server thread/WARN]: [ChickenSMPDungeons] Task #13163 for ChickenSMPDungeons v1.12.1 generated an exception
+java.lang.IllegalArgumentException: World unloaded
+[16:25:14] [Server thread/WARN]: [ChickenSMPDungeons] Task #13460 for ChickenSMPDungeons v1.12.1 generated an exception
+java.lang.IllegalArgumentException: World unloaded
+[16:25:36] [Server thread/WARN]: [ChickenSMPDungeons] Task #13955 for ChickenSMPDungeons v1.12.1 generated an exception
+java.lang.IllegalArgumentException: World unloaded
+-----8<-----
+[15:27:12] ls /plugins/ChickenSMPDungeons
+           21271  2026-12-28T16:07  stats.yml
+             361  2026-12-28T16:07  returns.yml
+               0  2026-12-28T16:07  pending.yml
+           81091  2026-12-28T16:26  lobby-edits.txt
+           10206  2026-12-23T19:50  config.yml.bak-2026-12-23h
+           10210  2026-12-23T19:31  config.yml.bak-2026-12-23g
+           10208  2026-12-23T19:18  config.yml.bak-2026-12-23f
+           10111  2026-12-23T13:22  config.yml.bak-2026-12-23b
+            9315  2026-12-23T09:57  config.yml.bak-2026-12-23
+            8047  2026-12-22T22:38  config.yml.bak-2026-12-22-style
+           10244  2026-12-28T16:11  config.yml
+            5698  2026-12-14T15:32  config copy.yml
+[15:27:12] api GET /resources
+{"object":"stats","attributes":{"current_state":"running","is_suspended":false,"resources":{"memory_bytes":4650094592,"cpu_absolute":295.952,"disk_bytes":65266770609,"network_rx_bytes":108705264,"network_tx_bytes":647054914,"uptime":974500}}}
+[15:27:12] api GET 
+{"object":"server","attributes":{"server_owner":true,"identifier":"b11147a6","internal_id":763,"uuid":"b11147a6-e22b-4975-aea4-6f999547ac73","name":"ChickenSMP","node":"node2","is_node_under_maintenance":false,"nest_id":1,"egg_id":3,"sftp_details":{"ip":"node2.penguhost.com","port":4502},"description":"","limits":{"memory":32000,"swap":-1,"disk":200000,"io":500,"cpu":800,"threads":null,"oom_disabled":false},"invocation":"java $(for a in -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:MaxTenuringThreshold=1 -XX:SurvivorRatio=32 -XX:+ParallelRefProcEnabled -XX:+DisableExplicitGC; do case $a in -Xmn*|-XX:NewSize=*|-XX:VMOptionsFile=*|-XX:Flags=*|@*) ;; *) printf '%s ' $a;; esac; done) -Xms128M -XX:MaxRAMPercentage=85.0 $(L=$(cat \/sys\/fs\/cgroup\/memory.max 2>\/dev\/null); [ \"$L\" -gt 0 ] 2>\/dev\/null && echo -Xmx$(( L \/= 1048576, B = L - 512 - L \/ 20, B = B < L * 6 \/ 10 ? L * 6 \/ 10 : B, P = L * 85 \/ 100, P < B ? P : B ))M) -XX:-AlwaysPreTouch -Dterminal.jline=false -Dterminal.ansi=true -jar server.jar","docker_image":"ghcr.io\/pterodactyl\/yolks:java_25","egg_features":["eula","java_version","pid_limit"],"feature_limits":{"databases":0,"allocations":100,"backups":5},"status":null,"is_suspended":false,"is_installing":false,"is_transferring":false,"relationships":{"allocations":{"object":"list","data":[{"object":"allocation","attributes":{"id":9438,"ip":"0.0.0.0","ip_alias":"node2.penguhost.com","port":4049,"notes":null,"is_default":true}},{"object":"allocation","attributes":{"id":9557,"ip":"0.0.0.0","ip_alias":"node2.penguhost.com","port":4177,"notes":null,"is_default":false}},{"object":"allocation","attributes":{"id":9669,"ip":"0.0.0.0","ip_alias":"node2.penguhost.com","port":4309,"notes":null,"is_default":false}}]},"variables":{"object":"list","data":[{"object":"egg_variable","attributes":{"name":"Minecraft Version","description":"The version of minecraft to download. \r\n\r\nLeave at latest to always get the latest version. Invalid versions will default to latest.","env_variable":"MINECRAFT_VERSION","default_value":"latest","server_value":"latest","is_editable":true,"rules":"nullable|string|max:20"}},{"object":"egg_variable","attributes":{"name":"Server Jar File","description":"The name of the server jarfile to run the server with.","env_variable":"SERVER_JARFILE","default_value":"server.jar","server_value":"server.jar","is_editable":true,"rules":"required|regex:\/^([\\w\\d._-]+)(\\.jar)$\/"}},{"object":"egg_variable","attributes":{"name":"Build Number","description":"The build number for the paper release.\r\n\r\nLeave at latest to always get the latest version. Invalid versions will default to latest.","env_variable":"BUILD_NUMBER","default_value":"latest","server_value":"latest","is_editable":true,"rules":"required|string|max:20"}},{"object":"egg_variable","attributes":{"name":"Java Arguments","description":"Extra Java flags. Memory limits are set by us and always win. Applies on the next start.","env_variable":"JVM_ARGS","default_value":"","server_value":"-XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:MaxTenuringThreshold=1 -XX:SurvivorRatio=32 -XX:+ParallelRefProcEnabled -XX:+DisableExplicitGC","is_editable":true,"rules":"nullable|string|max:500|regex:#^[A-Za-z0-9 ._:=+,\/@-]*$#"}},{"object":"egg_variable","attributes":{"name":"Java Heap (%)","description":"Upper limit for the Java heap in percent of your RAM (30 to 90). Some memory always stays free for Java itself. Applies on the next start.","env_variable":"HEAP_PERCENT","default_value":"85","server_value":"85","is_editable":true,"rules":"required|integer|between:30,90|regex:\/^[0-9]{2}$\/"}}]}}},"meta":{"is_server_owner":true,"user_permissions":["*"]}}
