@@ -1,0 +1,4 @@
+run 52338992763 – fetch own plugins (encrypted)
+
+[16:39:59] server state: running, ram 4.7 GB, disk 65.3 GB
+[16:40:19] sealed 56 files -> files/core.bin
