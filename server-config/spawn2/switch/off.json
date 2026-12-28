@@ -1,0 +1,134 @@
+[
+ {
+  "replace": "/plugins/ChickenSMPSpawn/data.yml",
+  "from": "  world: Spawn2\r?\n  x: 0\\.5\r?\n  y: 65\\.0\r?\n  z: 14\\.5\r?\n  yaw: 180\\.0\r?\n  pitch: 0\\.0(?=\\s*$)",
+  "to": "  world: Spawn1\n  x: -173.5\n  y: -51.0\n  z: 423.5\n  yaw: 90.0\n  pitch: 0.0",
+  "flags": "m"
+ },
+ {
+  "replace": "/plugins/ChickenSMPChickenRun/config.yml",
+  "from": "  world: Spawn2\r?\n  x: 0\\.5\r?\n  y: 65\\.0\r?\n  z: 14\\.5(?=\\s*$)",
+  "to": "  world: Spawn1\n  x: -170.22\n  y: -51.0\n  z: 423.47",
+  "flags": "m"
+ },
+ {
+  "replace": "/plugins/ChickenSMPChickenRun/config.yml",
+  "from": "  arena-radius: 22\\.0(?=\\s*$)",
+  "to": "  arena-radius: 28.0",
+  "flags": "m"
+ },
+ {
+  "replace": "/plugins/ChickenSMPMiniGames/config.yml",
+  "from": "  world: Spawn2\r?\n  x: 0\\.5\r?\n  y: 65\\.0\r?\n  z: 14\\.5\r?\n  radius: 22(?=\\s*$)",
+  "to": "  world: Spawn1\n  x: -170.22\n  y: -51.0\n  z: 423.47\n  radius: 28",
+  "flags": "m"
+ },
+ {
+  "replace": "/plugins/ChickenSMPStatues/config.yml",
+  "from": "  world: Spawn2\r?\n  x: -19\\.5\r?\n  y: 65\\.0\r?\n  z: 14\\.5\r?\n  yaw: -90\\.0(?=\\s*$)",
+  "to": "  world: Spawn1\n  x: -144.0\n  y: -52.0\n  z: 431.5\n  yaw: 180.0",
+  "flags": "m"
+ },
+ {
+  "replace": "/plugins/ChickenSMPStocks/config.yml",
+  "from": "  world: Spawn2\r?\n  x: 70\\.5\r?\n  y: 66\\.0\r?\n  z: 18\\.5(?=\\s*$)",
+  "to": "  world: Spawn1\n  x: -171.54\n  y: -51.0\n  z: 434.21",
+  "flags": "m"
+ },
+ {
+  "replace": "/plugins/ChickenSMPBoards/config.yml",
+  "from": "  location: Spawn2,20\\.50,69\\.80,14\\.50(?=\\s*$)",
+  "to": "  location: Spawn1,-189.50,-46.80,445.50",
+  "flags": "m"
+ },
+ {
+  "replace": "/plugins/ChickenSMPDuels/config.yml",
+  "from": "spawn: \\{world: Spawn2, x: 0\\.5, y: 65\\.0, z: 14\\.5\\}(?=\\s*$)",
+  "to": "spawn: {world: Spawn1, x: -187.5, y: -52.0, z: 425.5}",
+  "flags": "m"
+ },
+ {
+  "replace": "/plugins/ChickenSMPEvents/config.yml",
+  "from": "fallback-worlds: \\[Spawn2, Spawn1, world\\](?=\\s*$)",
+  "to": "fallback-worlds: [Spawn1, world]",
+  "flags": "m"
+ },
+ {
+  "replace": "/plugins/ChickenSMPCPvP/config.yml",
+  "from": "no-warmup-worlds: \\[Spawn2, Spawn1, afk\\](?=\\s*$)",
+  "to": "no-warmup-worlds: [Spawn1, afk]",
+  "flags": "m"
+ },
+ {
+  "replace": "/plugins/ChickenSMPBoss/config.yml",
+  "from": "  ignore-protection: \\[Spawn1, Spawn2\\](?=\\s*$)",
+  "to": "  ignore-protection: [Spawn1]",
+  "flags": "m"
+ },
+ {
+  "replace": "/plugins/ChickenSMPAC-plus/config.yml",
+  "from": "\\n*# spawn2 begin[\\s\\S]*# spawn2 end\\n?",
+  "to": "\n",
+  "flags": ""
+ },
+ {
+  "replace": "/plugins/ChickenSMPDungeons/config.yml",
+  "from": "^spawn-portal:\\n(?:[ #].*\\n)+",
+  "flags": "m",
+  "to": "spawn-portal:\n  enabled: true\n  world: Spawn1\n  # opening, min corner inclusive / max corner exclusive (block coordinates)\n  min:\n  - -137\n  - -59\n  - 436\n  max:\n  - -136\n  - -55\n  - 439\n  axis: z\n  arrival:\n  - -139.5\n  - -59.0\n  - 437.5\n  - 90.0\n  label:\n  - -143.5\n  - -50.8\n  - 437.5\n"
+ },
+ {
+  "cmd": "spawn reload"
+ },
+ {
+  "wait": 2
+ },
+ {
+  "read": "/plugins/ChickenSMPAC-plus/config.yml",
+  "grep": "spawn1|spawn2"
+ },
+ {
+  "read": "/plugins/ChickenSMPBoards/config.yml",
+  "grep": "spawn1|spawn2"
+ },
+ {
+  "read": "/plugins/ChickenSMPBoss/config.yml",
+  "grep": "spawn1|spawn2"
+ },
+ {
+  "read": "/plugins/ChickenSMPCPvP/config.yml",
+  "grep": "spawn1|spawn2"
+ },
+ {
+  "read": "/plugins/ChickenSMPChickenRun/config.yml",
+  "grep": "spawn1|spawn2"
+ },
+ {
+  "read": "/plugins/ChickenSMPDuels/config.yml",
+  "grep": "spawn1|spawn2"
+ },
+ {
+  "read": "/plugins/ChickenSMPDungeons/config.yml",
+  "grep": "spawn1|spawn2"
+ },
+ {
+  "read": "/plugins/ChickenSMPEvents/config.yml",
+  "grep": "spawn1|spawn2"
+ },
+ {
+  "read": "/plugins/ChickenSMPMiniGames/config.yml",
+  "grep": "spawn1|spawn2"
+ },
+ {
+  "read": "/plugins/ChickenSMPSpawn/data.yml",
+  "grep": "spawn1|spawn2"
+ },
+ {
+  "read": "/plugins/ChickenSMPStatues/config.yml",
+  "grep": "spawn1|spawn2"
+ },
+ {
+  "read": "/plugins/ChickenSMPStocks/config.yml",
+  "grep": "spawn1|spawn2"
+ }
+]
