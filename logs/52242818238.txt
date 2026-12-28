@@ -1,0 +1,26 @@
+run 52242818238 – tiktok menu with both accounts
+
+[06:51:49] server state: running, ram 5.1 GB, disk 65.3 GB
+[06:51:49] wrote server-config/EconomyCore/menus/tiktok.yml -> /plugins/EconomyCore/economy/menus/tiktok.yml (1979 chars)
+[06:51:50] sha1 /plugins/EconomyCore/economy/menus/tiktok.yml 13dbffbf1af10705d50e849c7becc22f914ddd43 2002
+[06:51:52] > economy reload
+    economy reload
+    [07:51:50 INFO]: ECONOMY » Config reloaded.
+[06:51:56] waited 4s
+[06:51:58] > tiktok
+    tiktok
+    [07:51:56 INFO]: Unknown or incomplete command. See below for error
+    tiktok<--[HERE]
+[06:52:00] waited 2s
+[06:52:01] > discord
+    discord
+    [07:52:00 INFO]: Only players can open menus.
+[06:52:03] waited 2s
+[06:52:05] > list
+    list
+    [07:52:04 INFO]: There are 5 of a max of 500 players online: .VentedOx8995, .MediumYT7079, Medium10, Fuzed_d, LJ_7
+[06:52:06] waited 1s
+[06:52:08] > serverrestart status
+    serverrestart status
+    [07:52:06 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 12:00 (in 4 hours 7 minutes)
+[06:52:10] waited 2s
