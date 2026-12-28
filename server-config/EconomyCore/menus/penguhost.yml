@@ -1,0 +1,37 @@
+# ============================================================================
+#  Menu: PenguHost (our server host, partner link)
+# ============================================================================
+#  See discord.yml for the full format and the list of available actions.
+# ============================================================================
+
+command:
+  - penguhost
+  - hoster
+title: "&8ᴘᴇɴɢᴜʜᴏꜱᴛ"
+rows: 3
+open-sound: "minecraft:block.note_block.pling|0.7|1.2"
+
+items:
+
+  info:
+    SLOT: 13
+    MATERIAL: LIGHT_BLUE_CANDLE
+    TITLE: "&#00A4FC&lPENGUHOST"
+    LORE:
+      - "&7Partner"
+      - ""
+      - "&#00A4FCInformation"
+      - "&fChickenSMP is hosted by &#00A4FCPenguHost&f."
+      - "&fCode &#FCE300CHICKEN &fgives you &#FCE30015% &foff"
+      - "&fyour own server."
+      - ""
+      - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Get the Link"
+    ACTIONS:
+      - "[sound] minecraft:ui.button.click volume=1 pitch=1"
+      - "[close]"
+      - "[msg]            &#00A4FC&lPENGUHOST"
+      - "[msg] "
+      - "[msg] &fChickenSMP is hosted by &#00A4FCPenguHost&f."
+      - "[msg] &fCode &#FCE300CHICKEN &fgives you &#FCE30015% &foff your own server."
+      - "[msg] "
+      - "[msg]         &#00A4FC<click:open_url:'https://penguhost.com/?ref=CHICKEN'><hover:show_text:'&fClick to open &#FCE300PenguHost'>▶ Click to open ◀</hover></click>  "
