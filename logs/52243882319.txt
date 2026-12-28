@@ -1,0 +1,10 @@
+run 52243882319 – updates sha
+
+[06:59:15] server state: running, ram 5.1 GB, disk 65.3 GB
+[06:59:16] sha1 /plugins/ChickenSMPExtras/updates.yml 7bad1311eb72c6b120bbf8b18c31469f8726982f 8255
+[06:59:17] read /logs/latest.log (420 chars, grep hoster|penguhost)
+-----8<-----
+[00:10:41] [Server thread/INFO]: [ChickenSMPPackHost] Serving the resource pack on http://node2.penguhost.com:4309/pack.zip
+[00:10:42] [Server thread/INFO]: [ChickenSMPWebAdmin] Admin website: http://node2.penguhost.com:4309/admin
+[00:10:48] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.channel.nethernet.signaling.AdvertisedAddresses] Advertised address node2.penguhost.com resolves to 212.87.214.90
+-----8<-----
