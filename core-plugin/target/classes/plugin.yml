@@ -1,0 +1,16 @@
+name: ChickenSMPCore
+version: 1.0.0
+main: net.chickensmp.core.Core
+api-version: '1.21'
+author: ChickenSMP
+description: All small ChickenSMP plugins in one jar
+softdepend: [Auction, ChickenSMPAC, ChickenSMPAC-plus, ChickenSMPAuth, ChickenSMPWorldLoader, Crates, EconomyCore, FancyNpcs, LuckPerms, Maintenance, Multiverse-Core, Order, PlaceholderAPI, TAB, Vault, ViaVersion, WorldGuard, floodgate, packetevents, voicechat]
+loadbefore: [ChickenSMPNewYear, ChickenSMPAdmin, ChickenSMPWebAdmin]
+commands:
+  chickencore:
+    description: Shows which modules are running
+    usage: /chickencore [all]
+    permission: chickensmp.core
+permissions:
+  chickensmp.core:
+    default: op

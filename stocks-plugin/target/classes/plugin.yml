@@ -1,0 +1,18 @@
+name: ChickenSMPStocks
+version: '4.0.0'
+main: net.chickensmp.stocks.StocksPlugin
+api-version: '1.21'
+description: The ChickenSMP share. Its price is $1,000 times the players online (/stocks).
+depend: [Vault]
+softdepend: [EconomyCore]
+
+commands:
+  stocks:
+    description: Buy and sell ChickenSMP shares.
+    usage: /stocks
+    aliases: [stock, market, shares]
+
+permissions:
+  stocks.admin:
+    description: Reload, look at the market and place the hologram.
+    default: op

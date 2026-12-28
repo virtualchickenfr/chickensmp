@@ -1,0 +1,8 @@
+# Snow over the whole spawn. /winter on puts it down, /winter off brings the old blocks and biomes back (undo.txt).
+world: Spawn1
+min-x: -269
+max-x: -81
+min-z: 330
+max-z: 518
+# falling snow
+snowfall: true

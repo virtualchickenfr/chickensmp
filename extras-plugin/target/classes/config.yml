@@ -51,7 +51,7 @@ rewards:
   owner-join:
     # When one of these players joins, everyone who types the claim word (W) within {seconds} gets the money (once per join)
     enabled: true
-    owners: [Fuzed_d, CARBON2834, .Carbon2834, ChickenSMP_]
+    owners: [Fuzed_d, CarbonCPVP, .Carbon2834, ChickenSMP_]
     seconds: 60
     command: "moneymanager add {player} 100000"
     amount-text: "100,000$"
@@ -64,6 +64,12 @@ rewards:
     same-victim-cooldown-seconds: 300
     allow-same-ip: false
     skip-worlds-starting-with: [chickensmp_event_, chickensmp_dungeons, event_lobby, afk]
+
+death-drops:
+  # Items of a dead player lie in a square of size x size blocks around the place of death.
+  # Explosions neither destroy them nor push them out of it.
+  enabled: true
+  size: 2
 
 voice-mute:
   # Players muted with /mute (ChickenSMPAC) can't talk in voice chat either

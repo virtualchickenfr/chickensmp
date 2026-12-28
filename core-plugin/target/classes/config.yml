@@ -1,0 +1,3 @@
+# The small ChickenSMP plugins in one jar. Every module keeps its own folder in plugins/ (config and player data as before).
+# Modules listed here stay off, for example [ChickenSMPLogo]. Needs a restart.
+disabled-modules: []

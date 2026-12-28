@@ -1,6 +1,9 @@
-# Hides glass panes in every chest menu (only what players see - menus still work the same).
+# One look for every chest menu (only what players see - the menus still work the same).
 enabled: true
-# Panes with a real name (buttons) are kept. Only unnamed / blank-named panes are hidden.
-keep-named: true
+# Buttons made of glass panes, arrows and barriers show the icons of the resource pack
+# (chickensmp:gui/confirm, cancel, back, next, ...). The icon comes from the button's name.
+icons: true
+# Dark gray titles become light, because the menus of the resource pack are dark
+light-titles: true
 # Menus whose title contains one of these (colour codes ignored) are left alone
 skip-titles: []

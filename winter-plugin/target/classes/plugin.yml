@@ -1,0 +1,14 @@
+name: ChickenSMPWinter
+version: 1.0.0
+main: dev.winter.Winter
+api-version: '1.21'
+author: ChickenSMP
+description: Snow over the whole spawn, can be removed again
+commands:
+  winter:
+    description: Winter spawn
+    usage: /winter on|off|status
+    permission: chickensmp.winter
+permissions:
+  chickensmp.winter:
+    default: op

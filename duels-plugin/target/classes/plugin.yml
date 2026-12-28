@@ -1,0 +1,22 @@
+name: ChickenSMPDuels
+version: '1.2.0'
+main: net.chickensmp.duels.DuelsPlugin
+api-version: '1.21'
+description: 1v1, 2v2 and 3v3 duels with your own items in big natural arenas. Nobody gets out before it is over.
+load: POSTWORLD
+softdepend: [Multiverse-Core, Floodgate]
+
+commands:
+  duel:
+    description: Find opponents for a 1v1, 2v2 or 3v3, make a team or challenge a player.
+    usage: /duel [player|1v1|2v2|3v3|invite|team|leave|top]
+    aliases: [duels]
+  draw:
+    description: Offer your opponent a draw in a duel, or accept it.
+    usage: /draw
+
+permissions:
+  chickensmp.duels.use:
+    default: true
+  chickensmp.duels.admin:
+    default: op

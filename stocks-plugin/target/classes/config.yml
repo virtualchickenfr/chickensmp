@@ -1,0 +1,46 @@
+# ChickenSMP share: one share costs price-per-player x players online.
+# 1 player = $1,000, 2 players = $2,000, 20 players = $20,000. Reload: /stocks reload
+
+price-per-player: 1000
+
+# Every internet connection counts once, so nobody can push the price with second accounts.
+count-once-per-connection: true
+# Players in these worlds don't count (they are still logging in).
+ignored-worlds: [chickenauth_limbo]
+
+# Most shares one player can own.
+max-shares: 100
+# Fee on every buy and sell, in percent.
+fee-percent: 1.5
+# After buying, shares can't be sold for this many minutes.
+hold-minutes: 10
+# After a restart the market stays closed for this many minutes, until the players are back.
+open-delay-minutes: 5
+
+# Tell everyone when the share is worth more than ever before (at most every x minutes, 0 = never).
+record-broadcast-minutes: 10
+
+# Hologram with the live price: /stocks hologram set | remove
+hologram:
+  enabled: true
+  world: Spawn1
+  x: -162.5
+  y: -52.0
+  z: 433.5
+
+messages:
+  prefix: "&#00A4FC&lSTOCKS &r&7» &f"
+  bought: "%prefix%Bought &#FCE300%amount% &fshares for &#00FC00$%money%&f. &7Fee: $%fee%"
+  sold: "%prefix%Sold &#FCE300%amount% &fshares for &#00FC00$%money%&f. Profit: %profit%"
+  record: "%prefix%New record. One share is worth &#00FC00$%price% &fwith &#FCE300%players% &fplayers online."
+  worth: "%prefix%Your &#FCE300%amount% &fshares are worth &#00FC00$%money%&f. Profit: %profit%"
+  old-stocks: "%prefix%The old stocks are gone. Yours were sold for &#00FC00$%money%&f."
+  reloaded: "%prefix%Config reloaded."
+  no-economy: "&cThe economy is not available right now."
+  closed: "&cThe market opens in %time%."
+  not-enough-money: "&cYou need $%money% for that."
+  no-shares: "&cYou don't own that many shares."
+  max-shares: "&cYou can own %max% shares at most."
+  hold: "&cYou bought shares a moment ago. You can sell in %time%."
+  price-changed: "&cThe price changed to $%price%. Click again if you still want to."
+  usage: "&cUsage: /stocks [buy <amount> | sell <amount|all> | top]"

@@ -1,0 +1,53 @@
+# ChickenSMPFarms - plants grow faster.
+# multiplier: 20 = plants get 20x as many growth ticks as in vanilla (1 = vanilla).
+# A plant is tracked once it was planted by a player or grew once by itself,
+# so old farms join automatically after their next normal growth.
+multiplier: 20
+
+# Worlds where plants do NOT grow faster (regex on the world name).
+disabled-worlds: '^(chickensmp_event_.*|chickensmp_dungeons.*|chickenauth_limbo|event_lobby)$'
+
+# Most plants that are tracked at the same time (protection against abuse).
+max-plants: 300000
+
+# Only grow faster in chunks with a player within this many chunks (vanilla ticks plants near players).
+player-chunk-radius: 8
+
+plants:
+  - KELP
+  - BAMBOO
+  - SUGAR_CANE
+  - CACTUS
+  - WHEAT
+  - CARROTS
+  - POTATOES
+  - BEETROOTS
+  - NETHER_WART
+  - MELON_STEM
+  - PUMPKIN_STEM
+  - COCOA
+  - SWEET_BERRY_BUSH
+  - TWISTING_VINES
+  - WEEPING_VINES
+  - CAVE_VINES
+  - TORCHFLOWER_CROP
+  - PITCHER_CROP
+  - CHORUS_FLOWER
+  - BUDDING_AMETHYST
+  - OAK_SAPLING
+  - SPRUCE_SAPLING
+  - BIRCH_SAPLING
+  - JUNGLE_SAPLING
+  - ACACIA_SAPLING
+  - DARK_OAK_SAPLING
+  - CHERRY_SAPLING
+  - PALE_OAK_SAPLING
+  - MANGROVE_PROPAGULE
+
+# Fast hoppers: one whole stack per tick instead of one item every 8 ticks.
+# Item sorters, hopper clocks and hoppers that feed a crafter are recognised and keep working.
+# spigot.yml has to stay at hopper-transfer 8 and hopper-amount 1.
+hoppers:
+  enabled: true
+  max-per-tick: 3000
+  disabled-worlds: '^(chickensmp_event_.*|chickensmp_duels|chickenauth_limbo)$'

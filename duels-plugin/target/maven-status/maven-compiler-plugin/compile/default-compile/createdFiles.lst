@@ -1,0 +1,12 @@
+net/chickensmp/duels/Teams.class
+net/chickensmp/duels/DuelsPlugin.class
+net/chickensmp/duels/Guard.class
+net/chickensmp/duels/Duel.class
+net/chickensmp/duels/Guard$1.class
+net/chickensmp/duels/Arena$State.class
+net/chickensmp/duels/Duel$State.class
+net/chickensmp/duels/Stats$Row.class
+net/chickensmp/duels/Arena$Change.class
+net/chickensmp/duels/Arena.class
+net/chickensmp/duels/Screens.class
+net/chickensmp/duels/Stats.class

@@ -76,3 +76,13 @@ Funktionieren auch ohne Stimme. Wenn du sprechen willst: eine Datei pro Video, l
 - **8 Three Signs:** 3 signs you should run our TikTok. One: You stop the game to save a clip. Two: You noticed the sound is gone (hier nichts sprechen, der Ton ist aus). Three: This shot is way too long. And it bothers you.
 - **9 First Day:** POV: your first day running our TikTok. You need a boss. You need a meteor. You need a giant chicken. You need it on video. And everyone is in.
 - **10 The Job:** We're hiring a Social Media Manager. You make clips out of this. You post them on TikTok and YouTube. You join our staff team. All we need from you: one good edit.
+
+## Videos 11 bis 15: Social Media Manager gesucht, zweite Runde (Dateien "Hiring 6" bis "Hiring 10")
+
+Auch diese funktionieren ohne Stimme. Am Ende jedes Mal: "Open a ticket on store dot chicken S M P dot net and send your best edit."
+
+- **11 Three Captions:** Caption one: New update is out! Caption two: We added kill effects. Caption three: He joined 4 minutes ago. Same clip. Which one made you stay? If you know why, we need you.
+- **12 Job Interview:** Job interview. Two questions. Where do you cut? Right before it hits. What's wrong with this shot? Nothing happens. Got both? You're in the right place.
+- **13 Your Office:** This is your office. Your coworkers. Your meeting room. Your lunch break. And that's your boss. Sorry. That's your boss.
+- **14 Dont Apply:** Don't apply if you're scared of chickens. Or trains. Or giant hammers. Or if you post once a month. Everyone else: apply.
+- **15 Go Back:** Wait. Go back. There. That's the clip. Saw it before we did? Then apply.

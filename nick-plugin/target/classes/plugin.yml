@@ -1,5 +1,5 @@
 name: ChickenSMPNick
-version: 1.2.1
+version: 1.2.3
 main: net.chickensmp.nick.NickPlugin
 api-version: '1.21'
 author: ChickenSMP

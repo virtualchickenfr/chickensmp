@@ -1,7 +1,9 @@
 net/chickensmp/extras/Updates$Update.class
+net/chickensmp/extras/DeathDrops$Spot.class
 net/chickensmp/extras/VoiceMute.class
 net/chickensmp/extras/Updates$Button.class
 net/chickensmp/extras/Updates.class
+net/chickensmp/extras/DeathDrops.class
 net/chickensmp/extras/Extras$2.class
 net/chickensmp/extras/StaffHelp.class
 net/chickensmp/extras/StaffHelp$Menu.class

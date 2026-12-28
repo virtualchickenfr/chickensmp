@@ -25,6 +25,8 @@ def clip(n,a,b,s,sp):
         for t,p in((.45,-.3),(.9,.3),(1.9,-.5),(2.8,.5),(3.6,-.5)):
             if a+t<T-.8: A('fireworks_launch1',a+max(0,t-.35),.2,pan=p); A('fireworks_blast_far1',a+t+.2,.5,pan=p); A('fireworks_twinkle_far1',a+t+.65,.35,pan=p)
     elif n in('V-v1',): [A('step_snow1' if k%2 else 'step_snow4',a+.15*k,.3,pan=.2*(-1)**k) for k in range(int(L/.15))]
+    elif n=='H-judgement': ev(1.3,'block_beacon_activate',.4,pitch=.8); ev(2.72,'random_explode1',1.0); ev(2.74,'ambient_weather_thunder1',.7); ev(2.76,'random_anvil_land',.5,pitch=.5)
+    elif n=='H-supernova': A('block_end_portal_endportal',a,.25,pitch=1.2,dur=min(L,max(.1,3.7-s)),fout=.1) if s<3.6 else None; ev(3.95,'random_explode1',1.0); ev(3.98,'random_explode4',.8,pitch=.7); ev(4.15,'fireworks_twinkle_far1',.7)
     elif n in('S-1beam','S-2beam'): A('mob_ravager_roar3' if n=='S-2beam' else 'mob_warden_roar_1',a,.4,pitch=.8 if n=='S-2beam' else 1.3,dur=L+.2,fout=.2); ev(1.2,'block_beacon_activate',.7,pitch=1.4); ev(1.25,'item_trident_throw1',.5,pitch=.7)
     elif n in('S-h1',): [A('step_stone1',a+.1+.32*k,.45,pan=.2*(-1)**k) for k in range(int(L/.32))]
     elif n=='S-end': A(wind(L,200,900),a,.5,fin=.3,fout=.1)
@@ -32,7 +34,8 @@ def clip(n,a,b,s,sp):
     elif n=='T1': A(wind(L),a,.4,fin=.2,fout=.2); [A('step_snow1',a+.3*k,.35) for k in range(8)]
 C=d['CUT']
 for n,a,b,s,sp in C:
-    if n!='EDIT': clip(n,a,b,s,sp)
+    if n not in('EDIT','REW','SLOW','CUTS'): clip(n,a,b,s,sp)
+    if n=='CUTS': [clip(q,a+k*.6,a+(k+1)*.6,z,1) for k,(q,z) in enumerate((('S-chest',2.0),('H-kraken',1.0),('S-relicB',2.3),('H-meteor',1.0)))]
     if a and b-a>1: A(whoosh(.45,400,6000,.7),a-.35,.5)
     elif a: A(whoosh(.22,600,7000,.6),a-.13,.35)
 A(whoosh(.9,150,3500,.75),d['END']-.75,.6); A('random_levelup',d['END']+.55,.35); A('random_orb',d['END']+1.6,.6); A('random_orb',d['END']+1.72,.5,pitch=1.26)
@@ -43,6 +46,12 @@ if v==1:
 if v==3: # freeze frame = camera click
     click=filt(rng.standard_normal((int(.05*SR),2)),1500,9000)*np.exp(-np.arange(int(.05*SR))/SR*120)[:,None]
     A(click,3.35,1.6); A(click,3.43,1.2,pitch=.8)
+for q,_,_ in d.get('TAG',[]): A('random_successful_hit',q+.02,.4,pitch=1.4)
+if v==10:
+    A(filt(rng.standard_normal((int(1.5*SR),2)),900,6000)*np.interp(np.arange(int(1.5*SR)),[0,2000,int(1.4*SR),int(1.5*SR)],[0,.35,.5,0])[:,None]*(1+.6*np.sin(np.arange(int(1.5*SR))/SR*2*np.pi*np.linspace(9,22,int(1.5*SR))))[:,None],2.85,.6)
+    A('mob_illusion_illager_mirror_move1',2.4,.5,pitch=.6); A(wind(1.8,100,700),4.8,.8,fin=.2,fout=.1)
+    click=filt(rng.standard_normal((int(.05*SR),2)),1500,9000)*np.exp(-np.arange(int(.05*SR))/SR*120)[:,None]; A(click,6.6,1.6); A(click,6.68,1.2,pitch=.8); A('random_levelup',6.8,.3,pitch=1.3)
+    A('random_explode1',8.2,.9); A('fireworks_twinkle_far1',8.4,.7)
 if 'CLOCK' in d:
     for q,_ in d['CLOCK']: A('random_successful_hit',q+.02,.35,pitch=1.4)
 m=load(f'/home/claude/vid/mus/h{v}.wav')[:int(T*SR)]; m=np.vstack([m,np.zeros((len(fx.x)-len(m),2))]); x=m*.62+fx.x*.5
