@@ -310,7 +310,7 @@ public final class Menus {
     private void tools(Player p, String target) {
         Menu m = new Menu(5, "&8ѕʜᴀʀᴅ ᴛᴏᴏʟѕ » " + target);
         m.set(4, targetHead(target), null);
-        int[] slots = {20, 21, 22, 23, 24};
+        int[] slots = {20, 21, 22, 23, 24, 31};
         for (int i = 0; i < slots.length && i < Tools.IDS.size(); i++) {
             String id = Tools.IDS.get(i);
             ItemStack it = plugin.tools().create(id);

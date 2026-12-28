@@ -2,6 +2,16 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2026-12-29a"
+    title: "SELL AXE"
+    date: "29 December 2026"
+    entries:
+      - icon: golden_axe
+        name: "SELL AXE"
+        text:
+          - "Break a chest or barrel to sell everything"
+          - "inside. The chest stays where it is."
+          - "New in the shard shop for &#A303F95,000 shards&7."
   - id: "2026-12-28c"
     title: "EASY DUNGEONS"
     date: "28 December 2026"

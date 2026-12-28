@@ -1,5 +1,50 @@
-[{"rename":{"root":"/plugins","from":"ChickenSMPDungeons.jar","to":"ChickenSMPDungeons.jar.bak-2026-12-28-easy"}},
-{"rename":{"root":"/plugins","from":"ChickenSMPDungeons.jar.ready","to":"ChickenSMPDungeons.jar"}},
-{"rename":{"root":"/plugins/ChickenSMPPackHost","from":"pack.zip","to":"pack.zip.bak-2026-12-28-easy"}},
-{"rename":{"root":"/plugins/ChickenSMPPackHost","from":"pack.zip.ready","to":"pack.zip"}},
-{"cmd":"packhost apply"},{"cmd":"packhost status"}]
+[
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPAdmin.jar",
+"to": "ChickenSMPAdmin.jar.bak-2026-12-28-sellaxe"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPAdmin.jar.ready",
+"to": "ChickenSMPAdmin.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPDungeons.jar",
+"to": "ChickenSMPDungeons.jar.bak-2026-12-28-easy"
+}
+},
+{
+"rename": {
+"root": "/plugins",
+"from": "ChickenSMPDungeons.jar.ready",
+"to": "ChickenSMPDungeons.jar"
+}
+},
+{
+"rename": {
+"root": "/plugins/ChickenSMPPackHost",
+"from": "pack.zip",
+"to": "pack.zip.bak-2026-12-28-easy"
+}
+},
+{
+"rename": {
+"root": "/plugins/ChickenSMPPackHost",
+"from": "pack.zip.ready",
+"to": "pack.zip"
+}
+},
+{
+"cmd": "packhost apply"
+},
+{
+"cmd": "packhost status"
+}
+]

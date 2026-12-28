@@ -19,6 +19,7 @@ import org.bukkit.event.block.BlockBreakEvent;
 import org.bukkit.event.player.PlayerBucketFillEvent;
 import org.bukkit.event.player.PlayerInteractEvent;
 import org.bukkit.inventory.EquipmentSlot;
+import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.ItemFlag;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.meta.FireworkMeta;
@@ -28,10 +29,10 @@ import org.bukkit.util.RayTraceResult;
 
 import java.util.*;
 
-/** Shard tools: 3x3 pickaxe, 3x3 shovel, tree axe, infinite rocket, sponge bucket. */
+/** Shard tools: 3x3 pickaxe, 3x3 shovel, tree axe, infinite rocket, sponge bucket, sell axe. */
 public final class Tools implements Listener {
 
-    public static final List<String> IDS = List.of("pickaxe", "shovel", "axe", "rocket", "bucket");
+    public static final List<String> IDS = List.of("pickaxe", "shovel", "axe", "rocket", "bucket", "sellaxe");
 
     private final AdminPlugin plugin;
     private final NamespacedKey key;
@@ -44,6 +45,8 @@ public final class Tools implements Listener {
     }
 
     private ConfigurationSection cfg(String id) {
+        // a tool that the server's config.yml doesn't know yet comes from the config inside the jar
+        if (!plugin.getConfig().isSet("tools." + id) && plugin.getConfig().getDefaults() != null) return plugin.getConfig().getDefaults().getConfigurationSection("tools." + id);
         return plugin.getConfig().getConfigurationSection("tools." + id);
     }
 
@@ -177,6 +180,65 @@ public final class Tools implements Listener {
         if (needLeaves && !leaves) return List.of();
         out.sort(Comparator.comparingInt(Block::getY));
         return out;
+    }
+
+    // ---------------------------------------------------------------- sell axe
+
+    private final Map<UUID, Long> sellCooldown = new HashMap<>();
+
+    /** Breaking a chest or barrel sells what is inside, the block stays. HIGHEST: protection plugins decide first. */
+    @EventHandler(priority = EventPriority.HIGHEST, ignoreCancelled = true)
+    public void onSell(BlockBreakEvent e) {
+        Player p = e.getPlayer();
+        if (busy.contains(p.getUniqueId()) || p.isSneaking() || !"sellaxe".equals(id(p.getInventory().getItemInMainHand())) || blockedWorld(p)) return;
+        org.bukkit.block.BlockState st = e.getBlock().getState(false);
+        Inventory inv = st instanceof org.bukkit.block.Chest c ? c.getInventory() : st instanceof org.bukkit.block.Barrel b ? b.getInventory() : null;
+        if (inv == null || st instanceof org.bukkit.loot.Lootable l && l.hasLootTable()) return; // loot chests nobody opened yet break as usual
+        e.setCancelled(true);
+        long now = System.currentTimeMillis();
+        Long last = sellCooldown.put(p.getUniqueId(), now);
+        if (last != null && now - last < 400) return;
+        Map<Material, Long> items = new LinkedHashMap<>();
+        boolean special = false;
+        for (ItemStack it : inv.getStorageContents()) {
+            if (it == null || it.getType().isAir()) continue;
+            if (plain(it)) items.merge(it.getType(), (long) it.getAmount(), Long::sum);
+            else special = true;
+        }
+        Sale.Result r = items.isEmpty() ? null : Sale.sell(plugin, p, items);
+        if (r == null || r.sold().isEmpty()) {
+            p.sendActionBar(Text.c(items.isEmpty() && !special ? "&cThis chest is empty." : "&cNothing in here can be sold."));
+            p.playSound(p.getLocation(), Sound.ENTITY_VILLAGER_NO, 0.7f, 1f);
+            return;
+        }
+        long count = 0;
+        ItemStack[] left = inv.getStorageContents();
+        for (int i = 0; i < left.length; i++) if (left[i] != null && r.sold().contains(left[i].getType()) && plain(left[i])) {
+            count += left[i].getAmount();
+            left[i] = null;
+        }
+        inv.setStorageContents(left);
+        p.sendMessage(Text.c("&#00FC00&lSELL &r&7» &fSold &#FCE300" + Text.num(count) + " &fitems for &#00FC00$" + Text.num(Math.round(r.total() * 100) / 100.0) + "&f."
+            + (special ? " &7Enchanted and special items stay in the chest." : "")));
+        p.playSound(p.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 1f, 1.2f);
+        p.getWorld().spawnParticle(Particle.HAPPY_VILLAGER, e.getBlock().getLocation().add(0.5, 0.9, 0.5), 12, 0.35, 0.25, 0.35, 0);
+        Block b = e.getBlock();
+        plugin.log(p.getName() + " sold " + count + " items with the sell axe at " + b.getWorld().getName() + " " + b.getX() + " " + b.getY() + " " + b.getZ() + " for $" + Text.num(r.total()));
+    }
+
+    /** Enchanted, named, filled or custom items are never sold; damage doesn't matter. */
+    private static boolean plain(ItemStack it) {
+        if (!it.hasItemMeta()) return true;
+        ItemStack c = it.clone();
+        ItemMeta m = c.getItemMeta();
+        if (m instanceof org.bukkit.inventory.meta.Damageable d) d.setDamage(0);
+        c.setItemMeta(m);
+        return c.isSimilar(new ItemStack(it.getType()));
+    }
+
+    @EventHandler
+    public void onQuit(org.bukkit.event.player.PlayerQuitEvent e) {
+        sellCooldown.remove(e.getPlayer().getUniqueId());
     }
 
     // ---------------------------------------------------------------- infinite rocket

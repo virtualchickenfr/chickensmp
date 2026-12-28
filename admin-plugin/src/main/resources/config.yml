@@ -1,7 +1,7 @@
 # ============================================================
 #  ChickenSMPAdmin
 #  /admin = admin menu: ranks, shard tools, spawners, money, shards, key all
-#  /admin give <player> tool <pickaxe|shovel|axe|rocket|bucket> [amount]
+#  /admin give <player> tool <pickaxe|shovel|axe|rocket|bucket|sellaxe> [amount]
 #  /admin give <player> spawner <mob> [amount]      (for shops / crates)
 #  /admin reload
 #  Every admin action is written to plugins/ChickenSMPAdmin/log.txt
@@ -86,6 +86,12 @@ tools:
     radius: 6
     max-blocks: 128
     absorb-lava: true
+  sellaxe:
+    material: GOLDEN_AXE
+    name: "&#00A4FC&lSELL AXE"
+    lore: ["&7Shard Tool", "", "&#00A4FCInformation", "&fBreak a chest or barrel to", "&#FCE300sell everything &finside.", "&fThe chest stays.", "&fSneak to break it."]
+    enchantments: [efficiency:5, unbreaking:3]
+    unbreakable: true
 
 # ------------------------------------------------------------ spawners (mob types + drops in mobs.yml)
 spawners:
