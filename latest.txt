@@ -1,38 +1,14 @@
-run 52259942954 – pack state of players
+run 52260092408 – pack required?
 
-[08:49:14] server state: running, ram 5.3 GB, disk 65.3 GB
-[08:49:14] read /plugins/ChickenSMPDungeons/config.yml (185 chars, grep gui-pack|custom-screens|url|main-pack|delay-ticks|enabled)
+[08:49:57] server state: running, ram 5.3 GB, disk 65.3 GB
+[08:49:58] read /server.properties (83 chars, grep ^require-resource-pack|^resource-pack=)
 -----8<-----
-  enabled: true
-  enabled: true
-  enabled: true
-custom-screens: true
-gui-pack:
-  in-main-pack: true
-  url: https://store.chickensmp.net/pack/dungeons-gui-c8cc6c49.zip
-  delay-ticks: 100
+require-resource-pack=true
+resource-pack=http\://node2.penguhost.com\:4309/pack.zip
 -----8<-----
-[08:49:15] read /logs/latest.log (2712 chars, grep PackHost|resource pack|ResourcePack)
+[08:49:59] read /logs/latest.log (134 chars, grep Boss of run|vanished|Boss ability|Boss model)
 -----8<-----
- - AntiFlood (1.0.0), AttributeSwapFixer (1.0), Auction (1.0.22), AuraOwner (1.0.0), AxiomPaper (6.0.1+1.21.11), CheatGuard (1.2.4), ChickenQuests (1.0.0), ChickenSMPAC (2.2.0), ChickenSMPAC-plus (1.12.0), ChickenSMPAdmin (1.0.0), ChickenSMPAirdrop (1.1.0), ChickenSMPAntiLag (1.0.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPAutoFish (1.0.0), ChickenSMPBloodMoon (1.0.0), ChickenSMPBoards (1.25.2), ChickenSMPBorderFix (1.2.0), ChickenSMPBoss (1.0.5), ChickenSMPCPvP (1.2.1), ChickenSMPChat (1.0.0), ChickenSMPChickenRun (1.0.0), ChickenSMPCodes (1.0.0), ChickenSMPDaily (1.2.0), ChickenSMPDuels (1.1.0), ChickenSMPDungeons (1.12.0), ChickenSMPEnderchest (1.0.0), ChickenSMPEvents (1.17.0), ChickenSMPExtras (1.9.0), ChickenSMPFarms (1.1.0), ChickenSMPGifts (1.1.1), ChickenSMPGuiClean (1.2.0), ChickenSMPInput (1.0.0), ChickenSMPJoinAlert (1.0.0), ChickenSMPKeyAll (1.2.2), ChickenSMPKillEffects (5.0.1), ChickenSMPLagGuard (1.0.0), ChickenSMPLogo (1.0.1), ChickenSMPMiniGames (1.0.0), ChickenSMPMoneyBat (1.0.1), ChickenSMPNewYear (1.0.0), ChickenSMPNick (1.2.3), ChickenSMPNpcFX (1.4.0), ChickenSMPPackHost (1.3.0), ChickenSMPPayHistory (1.0.0), ChickenSMPReferral (1.0.0), ChickenSMPRestart (1.0.0), ChickenSMPShield (1.1.0), ChickenSMPSign (1.3.0), ChickenSMPSpawn (1.0.0), ChickenSMPStatues (1.1.1), ChickenSMPStocks (4.0.0), ChickenSMPTeamColor (1.0.0), ChickenSMPTotemPop (1.0.0), ChickenSMPTpAll (1.0.0), ChickenSMPWebAdmin (1.1.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.0.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.2), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LowestPrefix (1.1.0), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), RtpLock (1.0.1), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
-[00:10:30] [Server thread/INFO]: [ChickenSMPPackHost] Loading server plugin ChickenSMPPackHost v1.3.0
-[00:10:41] [Server thread/INFO]: [ChickenSMPPackHost] Enabling ChickenSMPPackHost v1.3.0
-[00:10:41] [Server thread/INFO]: [ChickenSMPPackHost] Loaded pack.zip: 9523 KB, SHA1 b87345131a4a9d19142977e9c27a8359f60841a1
-[00:10:41] [Server thread/INFO]: [ChickenSMPPackHost] Serving the resource pack on http://node2.penguhost.com:4309/pack.zip
+[01:59:38] [Server thread/INFO]: CHICKENSMP AC » Medium10 vanished.
+[09:47:48] [Server thread/INFO]: CHICKENSMP AC » Fuzed_d vanished.
 -----8<-----
-[08:49:17] > dungeon admin status
-    dungeon admin status
-    [09:49:16 INFO]: DUNGEONS » Screens: on (0 players with the GUI pack, sha c8cc6c49)
-    [09:49:16 INFO]: DUNGEONS » Dungeons: 3 ┃ runs: 0 ┃ world: chickensmp_dungeons
-[08:49:19] waited 2s
-[08:49:21] > list
-    list
-    [09:49:19 INFO]: There are 11 of a max of 500 players online: .VentedOx8995, .MediumYT7079, Medium10, LJ_7, 2acceike, Arian1402, ItzNezy, .SixBeatle8346, KinqV1, UEQEHQDDD, Fuzed_d
-[08:49:22] waited 1s
-[08:49:22] read /claude-board/carbon.md (547 chars, grep oss|pack|Dungeon)
------8<-----
-- `plugins/ChickenSMPPackHost/pack.zip` und `resource-pack-sha1` in `server.properties`: gehören zusammen, nur gemeinsam ändern.
-- 28.12. 00:16 Kürbisturm an das gemeinsame Lager angeschlossen (Trichter im Glasboden, y 263).
-- 26.12. 16:43 ChickenSMPBoss 1.0.5, läuft seit 27.12. 00:10: Gallus geht auch in `Spawn1` und trifft dort Spieler, der Spawn-Schutz selbst bleibt. Alte Dateien: `.bak-2026-12-26`.
-- 25.12. 22:10 ChickenSMPAC-plus 1.11.0 (Banhammer) und neues Texturenpaket. Alte Dateien: `.bak-2026-12-25b` und `pack.zip.bak-2026-12-25e`.
------8<-----
+[08:50:00] sha1 /plugins/ChickenSMPDungeons.jar 347a5de07cc0af4db2e834f131606b79f16f538d 1822106

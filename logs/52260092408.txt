@@ -1,0 +1,14 @@
+run 52260092408 – pack required?
+
+[08:49:57] server state: running, ram 5.3 GB, disk 65.3 GB
+[08:49:58] read /server.properties (83 chars, grep ^require-resource-pack|^resource-pack=)
+-----8<-----
+require-resource-pack=true
+resource-pack=http\://node2.penguhost.com\:4309/pack.zip
+-----8<-----
+[08:49:59] read /logs/latest.log (134 chars, grep Boss of run|vanished|Boss ability|Boss model)
+-----8<-----
+[01:59:38] [Server thread/INFO]: CHICKENSMP AC » Medium10 vanished.
+[09:47:48] [Server thread/INFO]: CHICKENSMP AC » Fuzed_d vanished.
+-----8<-----
+[08:50:00] sha1 /plugins/ChickenSMPDungeons.jar 347a5de07cc0af4db2e834f131606b79f16f538d 1822106
