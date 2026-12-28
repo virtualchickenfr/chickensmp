@@ -1,141 +1,97 @@
-run 52290828442 – titan perks
+run 52317868065 – duels state before 2v2
 
-[12:03:11] server state: running, ram 4.6 GB, disk 65.2 GB
-[12:03:13] > lp group elite permission info 1
-    lp group elite permission info 1
-    [13:03:11 INFO]: [LP] elite's Permissions:  (page 1 of 1 - 19 entries)
-    [13:03:11 INFO]: > chickensmp.enderchest 
-    [13:03:11 INFO]: > chickensmp.events.host.monthly.2 
-    [13:03:11 INFO]: > chickensmp.nick.color 
-    [13:03:11 INFO]: > chickensmp.sign.limit.4 
-    [13:03:11 INFO]: > economy.homes.6 
-    [13:03:11 INFO]: > economy.shards.everywhere.amount.5 
-    [13:03:11 INFO]: > economy.util.anvil 
-    [13:03:11 INFO]: > economy.util.cartography 
-    [13:03:11 INFO]: > economy.util.grindstone 
-    [13:03:11 INFO]: > economy.util.loom 
-    [13:03:11 INFO]: > economy.util.smithing 
-    [13:03:11 INFO]: > economy.util.stonecutter 
-    [13:03:11 INFO]: > economy.util.workbench 
-    [13:03:11 INFO]: > economycore.kit.core 
-    [13:03:11 INFO]: > economycore.tag.fire 
-    [13:03:11 INFO]: > economycore.tag.gold 
-    [13:03:11 INFO]: > economycore.tag.ocean 
-    [13:03:11 INFO]: > killeffects.rarity.uncommon 
-    [13:03:11 INFO]: > weight.3 
-[12:03:15] waited 2s
-[12:03:17] > lp group elite permission info 2
-    lp group elite permission info 2
-    [13:03:15 INFO]: [LP] elite's Permissions:  (page 1 of 1 - 19 entries)
-    [13:03:15 INFO]: > chickensmp.enderchest 
-    [13:03:15 INFO]: > chickensmp.events.host.monthly.2 
-    [13:03:15 INFO]: > chickensmp.nick.color 
-    [13:03:15 INFO]: > chickensmp.sign.limit.4 
-    [13:03:15 INFO]: > economy.homes.6 
-    [13:03:15 INFO]: > economy.shards.everywhere.amount.5 
-    [13:03:15 INFO]: > economy.util.anvil 
-    [13:03:15 INFO]: > economy.util.cartography 
-    [13:03:15 INFO]: > economy.util.grindstone 
-    [13:03:15 INFO]: > economy.util.loom 
-    [13:03:15 INFO]: > economy.util.smithing 
-    [13:03:15 INFO]: > economy.util.stonecutter 
-    [13:03:15 INFO]: > economy.util.workbench 
-    [13:03:15 INFO]: > economycore.kit.core 
-    [13:03:15 INFO]: > economycore.tag.fire 
-    [13:03:15 INFO]: > economycore.tag.gold 
-    [13:03:15 INFO]: > economycore.tag.ocean 
-    [13:03:15 INFO]: > killeffects.rarity.uncommon 
-    [13:03:15 INFO]: > weight.3 
-[12:03:19] waited 2s
-    [13:03:17 INFO]: Named entity WitherSkeleton['Spire Guard'/299988, uuid='e9ac79a8-37fc-49d0-bf81-a0f1a3ffb0bb', l='ServerLevel[chickensmp_dungeons]', x=74.44, y=44.00, z=2501.04, cpos=[4, 156], tl=571, v=true] died: Spire Guard was shot by Purpur Archer
-    [13:03:17 INFO]: Named entity Shulker['Spire Sentry'/299978, uuid='44c87fcd-b508-4698-8ce5-36472a63e66b', l='ServerLevel[chickensmp_dungeons]', x=76.50, y=45.00, z=2495.50, cpos=[4, 155], tl=586, v=true] died: Spire Sentry was slain by ItzRealFinley
-    [13:03:18 INFO]: Named entity Skeleton['Purpur Archer'/299981, uuid='5cfe2489-f70c-4c16-bd65-583d6942407c', l='ServerLevel[chickensmp_dungeons]', x=80.82, y=47.47, z=2489.01, cpos=[5, 155], tl=606, v=true] died: Purpur Archer was slain by ItzRealFinley
-[12:03:20] > lp group elite parent info
-    lp group elite parent info
-    [13:03:19 INFO]: [LP] elite's Parents:  (page 1 of 1 - 1 entries)
-    [13:03:19 INFO]: > hero 
-[12:03:21] waited 1s
-[12:03:23] > lp group hero permission info 1
-    lp group hero permission info 1
-    [13:03:21 INFO]: [LP] hero (Plus)'s Permissions:  (page 1 of 1 - 12 entries)
-    [13:03:21 INFO]: > chickensmp.acplus.viewdistance.8 
-    [13:03:21 INFO]: > chickensmp.events.host.monthly.1 
-    [13:03:21 INFO]: > chickensmp.nick.use 
-    [13:03:21 INFO]: > chickensmp.sign.limit.2 
-    [13:03:21 INFO]: > displayname.Plus 
-    [13:03:21 INFO]: > economy.homes.4 
-    [13:03:21 INFO]: > economy.rtp.cooldown.0 
-    [13:03:21 INFO]: > economy.rtp.cooldown.30 
-    [13:03:21 INFO]: > economy.shards.everywhere.amount.3 
-    [13:03:21 INFO]: > economycore.kit.plus 
-    [13:03:21 INFO]: > killeffects.rarity.common 
-    [13:03:21 INFO]: > weight.2 
-[12:03:25] waited 2s
-[12:03:26] > lp group hero permission info 2
-    lp group hero permission info 2
-    [13:03:25 INFO]: [LP] hero (Plus)'s Permissions:  (page 1 of 1 - 12 entries)
-    [13:03:25 INFO]: > chickensmp.acplus.viewdistance.8 
-    [13:03:25 INFO]: > chickensmp.events.host.monthly.1 
-    [13:03:25 INFO]: > chickensmp.nick.use 
-    [13:03:25 INFO]: > chickensmp.sign.limit.2 
-    [13:03:25 INFO]: > displayname.Plus 
-    [13:03:25 INFO]: > economy.homes.4 
-    [13:03:25 INFO]: > economy.rtp.cooldown.0 
-    [13:03:25 INFO]: > economy.rtp.cooldown.30 
-    [13:03:25 INFO]: > economy.shards.everywhere.amount.3 
-    [13:03:25 INFO]: > economycore.kit.plus 
-    [13:03:25 INFO]: > killeffects.rarity.common 
-    [13:03:25 INFO]: > weight.2 
-[12:03:28] waited 2s
-    [13:03:28 INFO]: Fuzed_d issued server command: /payhist 2acceike
-[12:03:29] read /plugins/EconomyCore/economy/menus/rankelite.yml (1736 chars)
+[14:42:51] server state: running, ram 7.6 GB, disk 65.3 GB
+[14:42:52] sha1 /plugins/ChickenSMPDuels.jar f270499a9af77092a685c6ea0b74a9729ecba5a3 60779
+[14:42:52] read /plugins/ChickenSMPDuels/config.yml (3469 chars)
 -----8<-----
-# Rank preview: TITAN (opened by the rank NPC at spawn). One item, perks stack with the ranks below. Format: see discord.yml.
-command:
-  - rankelite
-title: "&f\uEAF0\uEA82"
-rows: 3
-open-sound: "minecraft:block.note_block.pling|0.7|1.2"
+# ChickenSMP duels: both players fight with their own items, the loser drops everything, the winner takes it.
+# The arenas are natural terrain of this world (fixed seed) with a huge wall around it. They are built once and
+# put back into their old state after every duel.
+world: chickensmp_duels
+seed: 20261223
 
-items:
+# Size of the arenas (radius) and how high the wall stands above the highest ground.
+radius: 48
+wall-height: 30
 
-  rank:
-    SLOT: 13
-    MATERIAL: EMERALD
-    TITLE: "&#00FC00&lTITAN RANK"
-    LORE:
-      - "&7Rank"
-      - ""
-      - "&#00A4FC&lPLUS PERKS"
-      - "&#00A4FC▪ &fPLUS ✦ prefix in chat and tab"
-      - "&#00A4FC▪ &f4 homes"
-      - "&#00A4FC▪ &fNo /rtp cooldown"
-      - "&#00A4FC▪ &fShards everywhere"
-      - "&#00A4FC▪ &fPlus kit every 24h"
-      - "&#00A4FC▪ &f2 item signatures (/sign) a day"
-      - "&#00A4FC▪ &fAll common kill effects"
-      - "&#00A4FC▪ &fHost 1 event a month (/event host)"
-      - ""
-      - "&#00FC00&lTITAN PERKS"
-      - "&#00FC00▪ &fTITAN ❖ prefix in chat and tab"
-      - "&#00FC00▪ &f6 homes"
-      - "&#00FC00▪ &f/craft /anvil /smithing & more"
-      - "&#00FC00▪ &f3 chat tags: Gold, Fire, Ocean"
-      - "&#00FC00▪ &fTitan kit every 24h"
-      - "&#00FC00▪ &f4 item signatures a day"
-      - "&#00FC00▪ &fAll uncommon kill effects"
-      - "&#00FC00▪ &fHost 2 events a month"
-      - ""
-      - "&fPrice: &#00FC00€3.99 &7(one-time, keep forever)"
-      - ""
-      - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Get the Link"
-    ACTIONS:
-      - "[sound] minecraft:ui.button.click volume=1 pitch=1"
-      - "[close]"
-      - "[msg]              &#00FC00&lTITAN RANK"
-      - "[msg] "
-      - "[msg] &fGet &#00FC00Titan &ffor &#00FC00€3.99 &fand keep it forever."
-      - "[msg] "
-      - "[msg]       &#00FC00<click:open_url:'https://store.chickensmp.net'><hover:show_text:'&fClick to open the &#00FC00store'>▶ store.chickensmp.net ◀</hover></click>  "
+arenas:
+  - {id: flowers, name: "Flower Forest", x: -17272, z: -19336}
+  - {id: canyon, name: "Red Canyon", x: 11336, z: 17048}
+  - {id: ice, name: "Ice Spikes", x: -19416, z: -12008}
+  - {id: savanna, name: "Savanna", x: 9976, z: -17512}
+  - {id: snow, name: "Snow Forest", x: 6008, z: 7816}
+
+countdown-seconds: 5
+# Players glow after this time, so nobody can hide.
+glow-after-seconds: 180
+# Nobody won: both go back with their items.
+max-seconds: 600
+# Time for the winner to pick up the loot (/duel leave = go back at once, everything left is collected).
+loot-seconds: 60
+request-seconds: 60
+# No queue and no challenge right after a fight outside.
+combat-seconds: 15
+# At most one "is looking for a duel" message per player in this time.
+announce-seconds: 60
+
+# Everything else is blocked in a duel.
+allowed-commands: [duel, duels, msg, tell, w, r, reply, m, message]
+# Players in these worlds can't start a duel (beginning of the name).
+blocked-worlds: [chickensmp_event_, chickensmp_dungeons, chickensmp_cpvp, chickenauth_limbo, event_lobby]
+# Where players go if there is no way back.
+spawn: {world: Spawn1, x: -187.5, y: -52.0, z: 425.5}
+
+messages:
+  prefix: "&#FC0000&lDUELS &r&7» &f"
+  queue-join: "%prefix%You are in the queue. &7Own items, the winner takes everything. Leave with &#FCE300/duel leave"
+  queue-leave: "%prefix%You left the queue."
+  searching: "%prefix%&#00FC99%player% &fis looking for a duel. "
+  found: "%prefix%Opponent found: &#00FC99%player%&f. Preparing the arena."
+  request-sent: "%prefix%You challenged &#00FC99%player%&f. &7Valid for %seconds% seconds."
+  request: "%prefix%&#00FC99%player% &fchallenges you to a duel. &7Own items, the winner takes everything. "
+  denied: "%prefix%&#00FC99%player% &fdeclined your duel."
+  denied-you: "%prefix%You declined the duel."
+  start: "%prefix%Fight. &7There is no way out until one of you wins or you both agree to a &#FCE300/draw&7."
+  won: "%prefix%You won. &7You have &#FCE300%seconds%s &7to take the loot, then you go back. &#FCE300/duel leave &7ends it now."
+  result: "%prefix%&#00FC99%winner% &fwon a duel against &#00FC99%loser%&f."
+  draw: "%prefix%Nobody won in time. You both keep your items."
+  cancelled: "%prefix%The duel was cancelled. You keep your items."
+  back: "%prefix%You are back."
+  collected: "%prefix%The rest of the loot was put into your inventory."
+  dropped: "%prefix%Your inventory is full. The rest lies at your feet."
+  no-command: "&cYou can't use that command in a duel."
+  no-container: "&cYou can't place containers in a duel."
+  not-here: "&cYou can't start a duel here."
+  in-combat: "&cYou are in combat."
+  in-duel: "&cYou are already in a duel."
+  other-busy: "&c%player% can't duel right now."
+  not-online: "&cThis player is not online."
+  self: "&cYou can't duel yourself."
+  no-request: "&cThere is no open challenge from this player."
+  no-arena: "&cAll arenas are in use. Try again in a moment."
+  preparing: "&cThe arenas are still being built. Try again in a few minutes."
+  nothing: "&cYou are not in a queue."
 
 -----8<-----
+[14:42:52] ls /plugins/ChickenSMPDuels
+            2478  2026-12-28T15:42  stats.yml
+             161  2026-12-28T15:42  returns.yml
+            3431  2026-12-26T22:41  config.yml.bak-2026-12-26
+            3414  2026-12-25T00:47  config.yml.bak-2026-12-25
+            3470  2026-12-26T22:41  config.yml
+             357  2026-12-23T14:36  built.yml
+[14:42:53] sha1 /plugins/ChickenSMPExtras/updates.yml 4c4109e5d865e087741eda5c64c0e2b444489875 8843
+[14:42:53] read /claude-board/carbon.md (307 chars, grep uel)
+-----8<-----
+- Quellcode: Ich habe für ChickenSMPAC-plus 1.11.0 und ChickenSMPAC 2.2.0 meine Änderungen als Quellcode, dazu die fertigen JARs. Beides hebe ich auf. Den ganzen alten Quellcode habe ich nicht, ich habe auf den JARs vom Server aufgebaut. Baut deshalb bitte immer auf den JARs auf, die auf dem Server liegen.
+-----8<-----
+[14:42:54] > duel admin status
+    duel admin status
+    [15:42:53 INFO]: DUELS » Queue 0, duels 1
+    [15:42:53 INFO]: flowers FREE -17272 62 -19336, floor 54, wall 102, roof 108
+    [15:42:53 INFO]: canyon FREE 11336 95 17048, floor 87, wall 146, roof 152
+    [15:42:53 INFO]: ice FREE -19416 60 -12008, floor 52, wall 99, roof 105
+    [15:42:53 INFO]: savanna USED 9976 65 -17512, floor 57, wall 104, roof 110
+    [15:42:53 INFO]: snow FREE 6008 62 7816, floor 54, wall 99, roof 105
+    [15:42:54 INFO]: Named entity Stray['Frost Archer'/1262392, uuid='a989833b-6122-4fc1-a35e-e051bcf32d4c', l='ServerLevel[chickensmp_dungeons]', x=95.28, y=88.00, z=1132.04, cpos=[5, 70], tl=1899, v=true] died: Frost Archer was slain by dreaaaaammmaaa
+[14:42:56] waited 2s
