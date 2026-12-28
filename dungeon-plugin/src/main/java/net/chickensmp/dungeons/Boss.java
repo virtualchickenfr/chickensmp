@@ -634,6 +634,13 @@ abstract class Boss {
         });
     }
 
+    /** Direction with length 1; a random flat one for a player who stands exactly in the middle (normalize() would give NaN). */
+    static Vector unit(Vector v) {
+        if (v.lengthSquared() > 1e-6) return v.normalize();
+        double a = java.util.concurrent.ThreadLocalRandom.current().nextDouble(Math.PI * 2);
+        return new Vector(Math.cos(a), 0, Math.sin(a));
+    }
+
     static Vector turn(Vector cur, Vector want, double maxRad) {
         double ang = cur.angle(want);
         if (Double.isNaN(ang) || ang <= maxRad) return want.clone();
@@ -968,7 +975,7 @@ abstract class Boss {
                         w.playSound(l, Sound.ENTITY_GENERIC_EXPLODE, 1.6f, 0.8f);
                         for (Player p : targets()) if (p.getLocation().distance(l) < 4.5) {
                             hurt(p, 6);
-                            p.setVelocity(p.getLocation().toVector().subtract(l.toVector()).setY(0).normalize().multiply(1.0).setY(0.5));
+                            p.setVelocity(unit(p.getLocation().toVector().subtract(l.toVector()).setY(0)).multiply(1.0).setY(0.5));
                         }
                         freeze(false);
                         cancel();
@@ -1023,7 +1030,7 @@ abstract class Boss {
                                 hurt(p, 9 - d * 0.6);
                                 Vector v = p.getLocation().toVector().subtract(l.toVector()).setY(0);
                                 if (v.lengthSquared() < 0.01) v = new Vector(1, 0, 0);
-                                p.setVelocity(v.normalize().multiply(1.1).setY(0.65));
+                                p.setVelocity(unit(v).multiply(1.1).setY(0.65));
                             }
                         }
                     }
@@ -1079,7 +1086,7 @@ abstract class Boss {
                 Vector v = c.toVector().subtract(p.getLocation().toVector());
                 double d = v.length();
                 if (d < 2 || d > 30) continue;
-                p.setVelocity(v.normalize().multiply(Math.min(1.8, 0.5 + d * 0.08)).setY(0.45));
+                p.setVelocity(unit(v).multiply(Math.min(1.8, 0.5 + d * 0.08)).setY(0.45));
                 w.spawnParticle(Particle.SMOKE, p.getLocation().add(0, 1, 0), 20, 0.3, 0.5, 0.3, 0.02);
                 Txt.bar(p, Txt.RED + "The Warden pulls you in!");
             }
@@ -1281,7 +1288,7 @@ abstract class Boss {
                             w.playSound(fto, Sound.ENTITY_GENERIC_EXPLODE, 1.2f, 1.3f);
                             for (Player p : targets()) if (p.getLocation().distance(fto) < 3.6) {
                                 hurt(p, 9);
-                                p.setVelocity(p.getLocation().toVector().subtract(fto.toVector()).setY(0).normalize().multiply(1.1).setY(0.5));
+                                p.setVelocity(unit(p.getLocation().toVector().subtract(fto.toVector()).setY(0)).multiply(1.1).setY(0.5));
                             }
                         });
                     });
@@ -1414,7 +1421,7 @@ abstract class Boss {
                         double dist = p.getLocation().distance(c);
                         if (dist < 7) {
                             hurt(p, 13 * (1 - dist / 9));
-                            p.setVelocity(p.getLocation().toVector().subtract(c.toVector()).setY(0).normalize().multiply(1.4).setY(0.6));
+                            p.setVelocity(unit(p.getLocation().toVector().subtract(c.toVector()).setY(0)).multiply(1.4).setY(0.6));
                         }
                     }
                     if (core.isValid()) core.remove();
@@ -1806,7 +1813,7 @@ abstract class Boss {
                 p.setFreezeTicks(Math.min(300, p.getFreezeTicks() + 160));
                 Vector v = p.getLocation().toVector().subtract(c.toVector()).setY(0);
                 if (v.lengthSquared() < 0.01) v = new Vector(0, 0, 1);
-                p.setVelocity(v.normalize().multiply(1.3).setY(0.5));
+                p.setVelocity(unit(v).multiply(1.3).setY(0.5));
             }
             return 15;
         }

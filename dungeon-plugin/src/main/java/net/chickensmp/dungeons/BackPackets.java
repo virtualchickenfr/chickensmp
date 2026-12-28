@@ -63,6 +63,11 @@ final class BackPackets {
         }
     }
 
+    /** Mounts entities on another one for a single viewer only. */
+    static void mount(Player v, int vehicle, int[] passengers) {
+        PacketEvents.getAPI().getPlayerManager().sendPacket(v, new WrapperPlayServerSetPassengers(vehicle, passengers));
+    }
+
     void close() {
         PacketEvents.getAPI().getEventManager().unregisterListener(listener);
     }

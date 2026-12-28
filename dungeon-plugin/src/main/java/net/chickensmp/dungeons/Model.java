@@ -14,6 +14,7 @@ import java.util.Map;
 import java.util.UUID;
 import org.bukkit.Bukkit;
 import org.bukkit.Color;
+import org.bukkit.GameMode;
 import org.bukkit.Location;
 import org.bukkit.Material;
 import org.bukkit.block.data.BlockData;
@@ -69,7 +70,10 @@ final class Model {
     final int runId;
     final Map<String, Part> parts = new LinkedHashMap<>();
     final List<Display> all = new ArrayList<>();
-    final Map<UUID, Boolean> viewers = new HashMap<>();
+    /** 0 = block copy, 1 = item models, 2 = item models without the host (spectators would see the invisible mob). */
+    final Map<UUID, Integer> viewers = new HashMap<>();
+    /** Empty display at the height of the parts; spectators get the parts mounted on it instead of on the host. */
+    ItemDisplay carrier;
     float yaw, yOff = Float.NaN, lift;
     boolean dying;
     int flash;
@@ -167,6 +171,10 @@ final class Model {
             }
         }
         for (Display d : all) host.addPassenger(d);
+        carrier = w.spawn(at, ItemDisplay.class, d -> {
+            prep(d, false);
+            d.setTeleportDuration(2);
+        });
         update(1);
     }
 
@@ -186,25 +194,50 @@ final class Model {
         for (Player p : near) {
             seen.add(p.getUniqueId());
             boolean pack = pl.screens.has(p);
-            Boolean was = viewers.get(p.getUniqueId());
-            if (was != null && was == pack) continue;
-            viewers.put(p.getUniqueId(), pack);
-            for (Part pt : parts.values()) {
-                if (pack) {
-                    p.showEntity(pl, pt.pack);
-                    for (BlockDisplay b : pt.fb) p.hideEntity(pl, b);
-                } else {
-                    p.hideEntity(pl, pt.pack);
-                    for (BlockDisplay b : pt.fb) p.showEntity(pl, b);
+            int now = pack && p.getGameMode() == GameMode.SPECTATOR && packets() ? 2 : pack ? 1 : 0;
+            Integer was = viewers.get(p.getUniqueId());
+            if (was == null || was != now) {
+                viewers.put(p.getUniqueId(), now);
+                for (Part pt : parts.values()) {
+                    if (pack) {
+                        p.showEntity(pl, pt.pack);
+                        for (BlockDisplay b : pt.fb) p.hideEntity(pl, b);
+                    } else {
+                        p.hideEntity(pl, pt.pack);
+                        for (BlockDisplay b : pt.fb) p.showEntity(pl, b);
+                    }
+                }
+                if (now == 2) {
+                    p.showEntity(pl, carrier);
+                    p.hideEntity(pl, host);
+                } else if (was != null && was == 2) {
+                    p.showEntity(pl, host); // comes with its real passengers
+                    p.hideEntity(pl, carrier);
                 }
             }
+            if (now == 2 && !dying) {
+                int[] ids = new int[parts.size()];
+                int i = 0;
+                for (Part pt : parts.values()) ids[i++] = pt.pack.getEntityId();
+                BackPackets.mount(p, carrier.getEntityId(), ids);
+            }
         }
-        viewers.keySet().removeIf(u -> {
-            if (seen.contains(u)) return false;
-            Player p = Bukkit.getPlayer(u);
-            if (p != null) for (Display d : all) p.hideEntity(pl, d);
+        viewers.entrySet().removeIf(en -> {
+            if (seen.contains(en.getKey())) return false;
+            Player p = Bukkit.getPlayer(en.getKey());
+            if (p != null) {
+                for (Display d : all) p.hideEntity(pl, d);
+                if (en.getValue() == 2) {
+                    p.hideEntity(pl, carrier);
+                    p.showEntity(pl, host);
+                }
+            }
             return true;
         });
+    }
+
+    private static boolean packets() {
+        return Bukkit.getPluginManager().isPluginEnabled("packetevents");
     }
 
     /** Recomputes every part matrix from the current pose and sends it (interpolated over {@code ticks}). */
@@ -216,6 +249,13 @@ final class Model {
             if (Float.isNaN(yOff) || Math.abs(m - yOff) > 0.01f) yOff = m;
         }
         float base = Float.isNaN(yOff) ? 0 : yOff;
+        if (!dying) {
+            // a teleport of the host turns its passengers too, which would tilt and turn the whole model
+            for (Display d : all) if (d.getYaw() != 0 || d.getPitch() != 0) d.setRotation(0, 0);
+            Location c = upright(host.getLocation());
+            c.setY(c.getY() + base);
+            carrier.teleport(c);
+        }
         Matrix4f root = new Matrix4f().translate(0, -base + lift, 0).rotateY((float) Math.toRadians(-yaw));
         boolean fl = flash > 0;
         for (Part p : parts.values()) {
@@ -297,6 +337,7 @@ final class Model {
 
     void remove() {
         for (Display d : all) if (d.isValid()) d.remove();
+        if (carrier != null && carrier.isValid()) carrier.remove();
     }
 
     boolean alive() {
@@ -304,11 +345,17 @@ final class Model {
         return !all.isEmpty();
     }
 
+    private static Location upright(Location l) {
+        l.setYaw(0);
+        l.setPitch(0);
+        return l;
+    }
+
     /** Re-mount parts that fell off (e.g. after a teleport). */
     void remount() {
         if (dying) return;
         for (Display d : all) if (d.isValid() && d.getVehicle() != host) {
-            d.teleport(host.getLocation());
+            d.teleport(upright(host.getLocation()));
             host.addPassenger(d);
         }
     }
