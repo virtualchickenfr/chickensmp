@@ -1,0 +1,4 @@
+run 52352352624 – core check
+
+[17:55:18] server state: running, ram 6.5 GB, disk 65.3 GB
+[17:55:19] ERROR still players online: 14
