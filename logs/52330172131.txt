@@ -1,0 +1,95 @@
+run 52330172131 – new spawn state
+
+[15:51:11] server state: running, ram 5.1 GB, disk 65.3 GB
+[15:51:11] ls /Spawn2
+              16  2026-12-25T19:11  uid.dat
+               3  2026-12-28T16:11  session.lock
+             326  2026-12-28T16:11  paper-world.yml
+            1587  2026-12-28T16:41  level.dat_old
+            1587  2026-12-28T16:46  level.dat
+    d       4096  2026-12-25T19:14  data
+    d       4096  2026-12-25T20:00  entities
+    d       4096  2026-12-25T23:20  poi
+    d       4096  2026-12-25T19:10  poi-bak-2026-12-25
+    d       4096  2026-12-25T19:54  poi-bak-2026-12-25c
+    d       4096  2026-12-25T22:14  poi-bak-2026-12-25d
+    d       4096  2026-12-25T23:20  region
+    d       4096  2026-12-25T19:10  region-bak-2026-12-25
+    d       4096  2026-12-25T19:54  region-bak-2026-12-25b
+    d       4096  2026-12-25T21:55  region-bak-2026-12-25c
+    d       4096  2026-12-25T22:14  region-bak-2026-12-25d
+[15:51:12] ls /Spawn2/region
+         3223552  2026-12-28T00:10  r.0.0.mca
+         2908160  2026-12-28T00:10  r.0.-1.mca
+         3321856  2026-12-28T00:10  r.-1.0.mca
+         2977792  2026-12-28T00:10  r.-1.-1.mca
+[15:51:13] > mv info Spawn2
+    mv info Spawn2
+    [16:51:12 INFO]: ---- World Info: Spawn2 ----
+    [16:51:12 INFO]: World Key: minecraft:spawn2
+    [16:51:12 INFO]: World Name: Spawn2
+    [16:51:12 INFO]: World Alias: empty
+    [16:51:12 INFO]: World UID: 7dd10f72-e869-43b8-9575-08e5b6773d74
+    [16:51:12 INFO]: Game Mode: SURVIVAL
+    [16:51:12 INFO]: Difficulty: HARD
+    [16:51:12 INFO]: Spawn Location: X: 0 Y: 65 Z: 14 P: 0 Y: -180
+    [16:51:12 INFO]: Respawn World: empty
+    [16:51:12 INFO]: Bed Respawn: true
+    [16:51:12 INFO]: Anchor Respawn: true
+    [16:51:12 INFO]: Seed: -6368977799475055518
+    [16:51:12 INFO]: Environment: NORMAL
+    [16:51:12 INFO]: World Type: FLAT
+    [16:51:12 INFO]: Biome: empty
+    [16:51:12 INFO]: Generator: empty
+    [16:51:12 INFO]: Generator Settings: empty
+    [16:51:12 INFO]: Generate Structures: false
+    [16:51:12 INFO]: Auto Load: true
+    [16:51:12 INFO]: Keep Spawn In Memory: false
+    [16:51:12 INFO]: Entry Fee: FREE!
+    [16:51:12 INFO]: World Scale: 1.0
+    [16:51:12 INFO]: Weather Enabled: true
+    [16:51:12 INFO]: Allow Flight: true
+    [16:51:12 INFO]: Grant Advancements: true
+    [16:51:12 INFO]: Auto Heal: true
+    [16:51:12 INFO]: Hunger Depletes: true
+    [16:51:12 INFO]: PVP Enabled: true
+    [16:51:12 INFO]: Portal Form: ALL
+    [16:51:12 INFO]: Player Limit: -1
+    [16:51:12 INFO]: World Blacklist: empty
+    [16:51:13 INFO]: Medium10 issued server command: /shop
+[15:51:15] waited 2s
+[15:51:17] > rg list -w Spawn2
+    rg list -w Spawn2
+    [16:51:15 INFO]: ------------------- Regions -------------------
+    1. __global__
+    2. spawn
+    [16:51:16 INFO]: DuckWhitAKnife issued server command: /draw
+    [16:51:16 INFO]: 2acceike issued server command: /duel Fuzed_d
+[15:51:19] waited 2s
+[15:51:21] > rg list -w Spawn1
+    rg list -w Spawn1
+    [16:51:19 INFO]: ------------------- Regions -------------------
+    1. __global__
+    2. spawn
+    [16:51:19 INFO]: Fuzed_d issued server command: /duel accept 2acceike
+    [16:51:19 INFO]: [ChickenSMPDuels] Duel 2acceike vs Fuzed_d in canyon
+[15:51:23] waited 2s
+    [16:51:21 INFO]: [ChickenSMPAuth] Premium account verified: CarbonCPVP (6a291609-f975-45de-98eb-6c5bc40cf258)
+    [16:51:21 INFO]: UUID of player CarbonCPVP is 6a291609-f975-45de-98eb-6c5bc40cf258
+[15:51:24] > list
+    list
+    [16:51:23 INFO]: There are 10 of a max of 500 players online: 2acceike, ninja6752, Medium10, _EMK4_, LuxFyl, DuckWhitAKnife, Shxrkki, Leogaus123, Philextreme, Fuzed_d
+[15:51:25] waited 1s
+    [16:51:25 INFO]: [Geyser-Spigot] Player connected with username VentedOx8995 (2259)
+    [16:51:25 INFO]: [Geyser-Spigot] VentedOx8995 (logged in as: VentedOx8995) has connected to the Java server
+    [16:51:25 INFO]: [floodgate] Floodgate player logged in as .VentedOx8995 joined (UUID: 00000000-0000-0000-0009-01f5c27847c5)
+    [16:51:25 INFO]: [+] .VentedOx8995
+    [16:51:25 INFO]: .VentedOx8995[/x.x.x.x:0] logged in with entity id 270411 at ([world]-6.4927287, -63.0, -2555.699989988079)
+[15:51:25] read /claude-board/carbon.md (180 chars, grep pawn)
+-----8<-----
+- 26.12. 16:43 ChickenSMPBoss 1.0.5, läuft seit 27.12. 00:10: Gallus geht auch in `Spawn1` und trifft dort Spieler, der Spawn-Schutz selbst bleibt. Alte Dateien: `.bak-2026-12-26`.
+-----8<-----
+[15:51:26] ls /claude-board
+            1665  2026-12-26T11:23  fuzed.md
+            3523  2026-12-28T00:16  carbon.md
+            1034  2026-12-25T23:26  LIESMICH.md
