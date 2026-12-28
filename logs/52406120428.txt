@@ -1,0 +1,839 @@
+run 52406120428 – after restart
+
+[23:13:04] server state: running, ram 3.2 GB, disk 65.3 GB
+[23:13:06] > chickencore all
+    chickencore all
+    [00:13:05 INFO]: ChickenSMPCore 1.0.0: 36 of 36 modules are on.
+    [00:13:05 INFO]:  ChickenSMPKeyAll: on
+    [00:13:05 INFO]:  ChickenSMPAntiLag: on
+    [00:13:05 INFO]:  ChickenSMPRestart: on
+    [00:13:05 INFO]:  ChickenSMPChickenRun: on
+    [00:13:05 INFO]:  ChickenSMPEnderchest: on
+    [00:13:05 INFO]:  ChickenSMPPayHistory: on
+    [00:13:05 INFO]:  ChickenSMPReferral: on
+    [00:13:05 INFO]:  ChickenSMPBorderFix: on
+    [00:13:05 INFO]:  RtpLock: on
+    [00:13:05 INFO]:  AuraOwner: on
+    [00:13:05 INFO]:  ChickenSMPStocks: on
+    [00:13:05 INFO]:  LowestPrefix: on
+    [00:13:05 INFO]:  ChickenSMPInput: on
+    [00:13:05 INFO]:  ChickenSMPNpcFX: on
+    [00:13:05 INFO]:  ChickenSMPDaily: on
+    [00:13:05 INFO]:  ChickenSMPChat: on
+    [00:13:05 INFO]:  ChickenSMPLagGuard: on
+    [00:13:05 INFO]:  ChickenSMPAutoFish: on
+    [00:13:05 INFO]:  AntiFlood: on
+    [00:13:05 INFO]:  ChickenSMPNick: on
+    [00:13:05 INFO]:  ChickenQuests: on
+    [00:13:05 INFO]:  ChickenSMPTpAll: on
+    [00:13:05 INFO]:  ChickenSMPGuiClean: on
+    [00:13:05 INFO]:  ChickenSMPSpawn: on
+    [00:13:05 INFO]:  ChickenSMPTotemPop: on
+    [00:13:05 INFO]:  ChickenSMPStatues: on
+    [00:13:05 INFO]:  ChickenSMPCodes: on
+    [00:13:05 INFO]:  ChickenSMPMiniGames: on
+    [00:13:05 INFO]:  ChickenSMPJoinAlert: on
+    [00:13:05 INFO]:  ChickenSMPExtras: on
+    [00:13:05 INFO]:  ChickenSMPMoneyBat: on
+    [00:13:05 INFO]:  ChickenSMPFarms: on
+    [00:13:05 INFO]:  ChickenSMPLogo: on
+    [00:13:05 INFO]:  ChickenSMPSign: on
+    [00:13:05 INFO]:  ChickenSMPTeamColor: on
+    [00:13:05 INFO]:  ChickenSMPBloodMoon: on
+[23:13:08] > cmdfilter dump default
+    cmdfilter dump default
+    [00:13:06 INFO]: COMMANDS » Written to plugins/ChickenSMPAC-plus/commands-default.txt
+[23:13:10] > tps
+    tps
+    [00:13:08 INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 20.0
+[23:13:11] > packhost status
+    packhost status
+    [00:13:10 INFO]: Link: http://node2.penguhost.com:4309/pack.zip
+    [00:13:10 INFO]: Pack: 9449 KB, SHA1 84208a70eb8377a1aaa1e81cbfe995ff28b30dc3
+    [00:13:10 INFO]: server.properties matches.
+[23:13:12] read /plugins/ChickenSMPAC-plus/commands-default.txt (80036 chars)
+-----8<-----
+NOPERM AdvancedServerList     advancedserverlist                       [advancedserverlist] | perm=null | hidden-by-filter=false
+NOPERM AdvancedServerList     advancedserverlist:advancedserverlist    [] | perm=null | hidden-by-filter=false
+NOPERM AdvancedServerList     advancedserverlist:asl                   [] | perm=null | hidden-by-filter=false
+NOPERM AdvancedServerList     asl                                      [asl] | perm=null | hidden-by-filter=false
+NOPERM AxiomPaper             axiompaper:axiompaperdebug               [] | perm=null | hidden-by-filter=false
+NOPERM AxiomPaper             axiompaper:axiompapermigrateconfig       [] | perm=null | hidden-by-filter=false
+NOPERM AxiomPaper             axiompaperdebug                          [axiompaperdebug] | perm=null | hidden-by-filter=false
+NOPERM AxiomPaper             axiompapermigrateconfig                  [axiompapermigrateconfig] | perm=null | hidden-by-filter=false
+NOPERM CheatGuard             cheatguard                               [anticheat, cg, cheatguard] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           alts                                     [alts] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           announce                                 [] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           back                                     [back] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           ban                                      [ban] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           banlist                                  [banlist] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           broadcast                                [bc, broadcast] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           chat                                     [chat] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           check                                    [check, lookup] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           chickensmpac                             [chickensmpac, csac, csmpac] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           echestsee                                [echestsee, enderchestsee, endersee] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           fakebase                                 [fakebase, fb] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           feed                                     [feed] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           fly                                      [fly] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           flyspeed                                 [flyspeed] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           freeze                                   [freeze, ss] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           gamemode                                 [gamemode, gm] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           gma                                      [gma] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           gmc                                      [gmc] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           gms                                      [gms] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           gmsp                                     [gmsp] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           heal                                     [] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           history                                  [hist, history] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           invsee                                   [invsee] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           ipban                                    [banip, ipban] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           kick                                     [kick] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           mute                                     [mute] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           near                                     [near] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           punish                                   [p, punish] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           randomtp                                 [randomtp, rtpplayer] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           refund                                   [refund] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           repair                                   [fix, repair] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           report                                   [report] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           reports                                  [reports] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           speed                                    [speed] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           spy                                      [spy] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           staffchat                                [sc, staffchat, stc] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           staffhistory                             [staffhistory] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           tempban                                  [tempban] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           tempmute                                 [tempmute] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           top                                      [top] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           tp                                       [teleport, tp] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           tphere                                   [s, tphere] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           tppos                                    [tppos] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           unban                                    [pardon, unban] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           unmute                                   [unmute] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           unpunish                                 [unpunish] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           unwarn                                   [unwarn] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           vanish                                   [v, vanish] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           warn                                     [warn] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAC           warns                                    [warnings, warns] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAdmin        admin                                    [admin, adminmenu, cadmin] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAirdrop      airdrop                                  [airdrop, airdrops, drop] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAntiLag      antilag                                  [al, antilag, csal, lag] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAntiLag      lagbar                                   [lagbar, tpsbar] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPApp          app                                      [app, applink] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAuth         changepassword                           [changepassword, changepw] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAuth         login                                    [l, login] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPAuth         register                                 [reg, register] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPBloodMoon    bloodmoon                                [bloodmoon, bm] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPBoards       afkmenu                                  [afkmenu] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPBoards       profile                                  [profile] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPBoards       tagshop                                  [tagshop] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPBoards       toggles                                  [playersettings, schalter, toggles] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPBoss         boss                                     [boss] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPCPvP         ffa                                      [cpvp, ffa] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPCPvP         k1                                       [k1] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPCPvP         k2                                       [k2] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPCPvP         k3                                       [k3] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPCPvP         k4                                       [k4] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPCPvP         k5                                       [k5] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPCPvP         k6                                       [k6] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPCPvP         k7                                       [k7] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPCPvP         k8                                       [k8] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPCPvP         k9                                       [k9] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPCPvP         practice                                 [practice] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPChickenRun   chickenrun                               [chickenrun, crun] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPDaily        daily                                    [daily, dailyreward, rewards] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPDuels        draw                                     [draw] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPDuels        duel                                     [duel, duels] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPDungeons     dungeon                                  [dg, dungeon, dungeons] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPEvents       event                                    [event, events] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPExtras       support                                  [helpme, support] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPExtras       updates                                  [changelog, news, update, updates, whatsnew] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPGifts        gifts                                    [gifthunt, gifts, presents] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPKeyAll       chickenkeyall                            [chickenkeyall, ckeyall] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPKillEffects  killeffects                              [ke, kfx, killeffect, killeffects] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPLagGuard     lagguard                                 [lagguard, lg] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPLogo         logo                                     [logo] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPMiniGames    minigames                                [minigame, minigames] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPMoneyBat     moneybat                                 [geldbat, mbat, moneybat] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPNewYear      newyear                                  [newyear] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPNick         realname                                 [realname, whois] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPReferral     referral                                 [invite, ref, refer, referral] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPRestart      serverrestart                            [autorestart, chickenrestart, serverrestart, sr] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPSpawn        setspawn                                 [setspawn] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPSpawn        spawn                                    [hub, lobby] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPStatues      statues                                  [statues, topstatues, weekly] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPStocks       stocks                                   [market, shares, stock, stocks] | perm=null | hidden-by-filter=false
+NOPERM ChickenSMPTeamColor    teamcolor                                [clancolor, teamcolor] | perm=null | hidden-by-filter=false
+NOPERM CoinFlip               coinflip                                 [cf, coinflip, flip] | perm=null | hidden-by-filter=false
+NOPERM CookieClicker          cookie                                   [cc, cookie, cookieclicker, cookies] | perm=null | hidden-by-filter=false
+NOPERM Crates                 cratemanager                             [cm, cratemanager] | perm=null | hidden-by-filter=false
+NOPERM Crates                 crates                                   [crate, crates] | perm=null | hidden-by-filter=false
+NOPERM Crates                 keymanager                               [keymanager, km] | perm=null | hidden-by-filter=false
+NOPERM EconomyCore            msg                                      [msg, pm] | perm=null | hidden-by-filter=false
+NOPERM EconomyCore            reply                                    [r, reply] | perm=null | hidden-by-filter=false
+NOPERM FancyNpcs              fancynpcs                                [fancynpcs] | perm=null | hidden-by-filter=false
+NOPERM FancyNpcs              npc                                      [npc] | perm=null | hidden-by-filter=false
+NOPERM FancyNpcs              npcconvert                               [npcconvert] | perm=null | hidden-by-filter=false
+NOPERM Geyser-Spigot          geyser                                   [geyser] | perm=null | hidden-by-filter=false
+NOPERM Geyser-Spigot          geyser-spigot:geyser                     [] | perm=null | hidden-by-filter=false
+NOPERM Geyser-Spigot          geyser-spigot:mcxboxbroadcast            [] | perm=null | hidden-by-filter=false
+NOPERM Geyser-Spigot          mcxboxbroadcast                          [mcxboxbroadcast] | perm=null | hidden-by-filter=false
+NOPERM GrimAC                 gl                                       [gl] | perm=null | hidden-by-filter=false
+NOPERM GrimAC                 grim                                     [grim] | perm=null | hidden-by-filter=false
+NOPERM GrimAC                 grimac                                   [grimac] | perm=null | hidden-by-filter=false
+NOPERM GrimAC                 grimac:gl                                [] | perm=null | hidden-by-filter=false
+NOPERM GrimAC                 grimac:grim                              [] | perm=null | hidden-by-filter=false
+NOPERM GrimAC                 grimac:grimac                            [] | perm=null | hidden-by-filter=false
+NOPERM LowestPrefix           lowestprefix                             [lowestprefix, lprefix] | perm=null | hidden-by-filter=false
+NOPERM LuckPerms              luckperms                                [lp, luckperms, perm, permission, permissions, perms] | perm=null | hidden-by-filter=false
+NOPERM Multiverse-Core        mv                                       [mv] | perm=null | hidden-by-filter=false
+NOPERM Multiverse-Core        mvinv                                    [mvinv] | perm=null | hidden-by-filter=false
+NOPERM Multiverse-Core        mvp                                      [mvp] | perm=null | hidden-by-filter=false
+NOPERM PlaceholderAPI         placeholderapi                           [papi, placeholderapi] | perm=null | hidden-by-filter=false
+NOPERM SimpleScore            SimpleScore                              [sb, simplescore] | perm=null | hidden-by-filter=false
+NOPERM TAB                    tab                                      [tab] | perm=null | hidden-by-filter=false
+NOPERM Tidal                  fish                                     [fish, fishes, fishing, tidal] | perm=null | hidden-by-filter=false
+NOPERM WorldGuard             god                                      [god] | perm=null | hidden-by-filter=false
+NOPERM WorldGuard             heal                                     [heal] | perm=null | hidden-by-filter=false
+NOPERM WorldGuard             slay                                     [slay] | perm=null | hidden-by-filter=false
+NOPERM WorldGuard             ungod                                    [ungod] | perm=null | hidden-by-filter=false
+NOPERM floodgate              floodgate                                [floodgate] | perm=null | hidden-by-filter=false
+NOPERM floodgate              fwhitelist                               [fwhitelist] | perm=null | hidden-by-filter=false
+NOPERM floodgate              linkaccount                              [linkaccount] | perm=null | hidden-by-filter=false
+NOPERM floodgate              unlinkaccount                            [unlinkaccount] | perm=null | hidden-by-filter=false
+NOPERM server                 about                                    [] | perm=null | hidden-by-filter=true
+NOPERM server                 announce                                 [announce] | perm=null | hidden-by-filter=false
+NOPERM server                 anvil                                    [anvil] | perm=null | hidden-by-filter=false
+NOPERM server                 bossbar                                  [bossbar] | perm=null | hidden-by-filter=false
+NOPERM server                 bukkit:about                             [] | perm=null | hidden-by-filter=false
+NOPERM server                 bukkit:pl                                [] | perm=null | hidden-by-filter=false
+NOPERM server                 bukkit:plugins                           [] | perm=null | hidden-by-filter=false
+NOPERM server                 bukkit:ver                               [] | perm=null | hidden-by-filter=false
+NOPERM server                 bukkit:version                           [] | perm=null | hidden-by-filter=false
+NOPERM server                 cartography                              [carto, cartography] | perm=null | hidden-by-filter=false
+NOPERM server                 craft                                    [craft, workbench] | perm=null | hidden-by-filter=false
+NOPERM server                 discord                                  [discord] | perm=null | hidden-by-filter=false
+NOPERM server                 enderchest                               [ec, ender, enderchest] | perm=null | hidden-by-filter=false
+NOPERM server                 glow                                     [glow] | perm=null | hidden-by-filter=false
+NOPERM server                 grindstone                               [grind, grindstone] | perm=null | hidden-by-filter=false
+NOPERM server                 guide                                    [guide, help] | perm=null | hidden-by-filter=false
+NOPERM server                 icanhasbukkit                            [] | perm=null | hidden-by-filter=true
+NOPERM server                 loom                                     [loom] | perm=null | hidden-by-filter=false
+NOPERM server                 media                                    [media] | perm=null | hidden-by-filter=false
+NOPERM server                 penguhost                                [hoster, penguhost] | perm=null | hidden-by-filter=false
+NOPERM server                 pl                                       [] | perm=null | hidden-by-filter=true
+NOPERM server                 plugins                                  [] | perm=null | hidden-by-filter=true
+NOPERM server                 rank                                     [rank, ranks] | perm=null | hidden-by-filter=false
+NOPERM server                 rankelite                                [rankelite] | perm=null | hidden-by-filter=false
+NOPERM server                 rankplus                                 [rankplus] | perm=null | hidden-by-filter=false
+NOPERM server                 rankprestige                             [rankprestige] | perm=null | hidden-by-filter=false
+NOPERM server                 ranksupreme                              [ranksupreme] | perm=null | hidden-by-filter=false
+NOPERM server                 rules                                    [rules] | perm=null | hidden-by-filter=false
+NOPERM server                 smithing                                 [smithing] | perm=null | hidden-by-filter=false
+NOPERM server                 spawn                                    [spawn] | perm=null | hidden-by-filter=false
+NOPERM server                 stonecutter                              [stonecutter] | perm=null | hidden-by-filter=false
+NOPERM server                 store                                    [store] | perm=null | hidden-by-filter=false
+NOPERM server                 tiktok                                   [tiktok] | perm=null | hidden-by-filter=false
+NOPERM server                 ver                                      [] | perm=null | hidden-by-filter=true
+NOPERM server                 version                                  [] | perm=null | hidden-by-filter=true
+NOPERM voicechat              voicechat                                [voicechat] | perm=null | hidden-by-filter=false
+no     AntiFlood              antiflood                                [antiflood] | perm=antiflood.admin | hidden-by-filter=false
+no     Auction                auctionadmin                             [auctionadmin] | perm=auction.admin | hidden-by-filter=false
+no     AuraOwner              runauraowner                             [runauraowner] | perm=auraowner.admin | hidden-by-filter=false
+no     ChickenQuests          questadmin                               [qa, questadmin] | perm=chickenquests.admin | hidden-by-filter=false
+no     ChickenSMPAC-plus      banhammer                                [banhammer, bh] | perm=chickensmp.acplus.banhammer | hidden-by-filter=false
+no     ChickenSMPAC-plus      cmdfilter                                [cmdfilter] | perm=chickensmp.acplus.cmdfilter | hidden-by-filter=false
+no     ChickenSMPAC-plus      cutscene                                 [cutscene] | perm=chickensmp.acplus.cutscene | hidden-by-filter=false
+no     ChickenSMPAC-plus      staff                                    [sm, staff, staffmode] | perm=chickensmp.acplus.staff | hidden-by-filter=false
+no     ChickenSMPAC-plus      stockholo                                [stockholo] | perm=chickensmp.acplus.stockholo | hidden-by-filter=false
+no     ChickenSMPAC-plus      sus                                      [sus] | perm=chickensmp.acplus.sus | hidden-by-filter=false
+no     ChickenSMPAntiXray     antixray                                 [antixray] | perm=chickensmp.antixray | hidden-by-filter=false
+no     ChickenSMPApp          chickenapp                               [chickenapp] | perm=chickensmp.app.admin | hidden-by-filter=false
+no     ChickenSMPAuth         chickenauth                              [cauth, chickenauth] | perm=chickenauth.admin | hidden-by-filter=false
+no     ChickenSMPAutoFish     autofish                                 [autofish] | perm=chickensmp.acplus.alerts | hidden-by-filter=false
+no     ChickenSMPBoards       chickenboards                            [chickenboards] | perm=chickenboards.admin | hidden-by-filter=false
+no     ChickenSMPBoards       pets                                     [pets] | perm=chickenboards.admin | hidden-by-filter=false
+no     ChickenSMPBoards       trails                                   [trails] | perm=chickenboards.admin | hidden-by-filter=false
+no     ChickenSMPBorderFix    borderfix                                [borderfix] | perm=chickensmp.borderfix | hidden-by-filter=false
+no     ChickenSMPChat         chickenchat                              [chickenchat] | perm=chickensmp.chat.admin | hidden-by-filter=false
+no     ChickenSMPCodes        codes                                    [codeadmin, codes] | perm=codes.admin | hidden-by-filter=false
+no     ChickenSMPCore         chickencore                              [chickencore] | perm=chickensmp.core | hidden-by-filter=false
+no     ChickenSMPEnderchest   ecsee                                    [ecsee] | perm=chickensmp.enderchest.see | hidden-by-filter=false
+no     ChickenSMPExtras       chickentoken                             [chickentoken, ctoken] | perm=chickensmp.extras.admin | hidden-by-filter=false
+no     ChickenSMPExtras       claimkeys                                [claimkeys] | perm=chickensmp.extras.admin | hidden-by-filter=false
+no     ChickenSMPExtras       staffhelp                                [sh, staffcmds, staffcommands, staffhelp] | perm=chickensmp.support.see | hidden-by-filter=false
+no     ChickenSMPFarms        chickenfarms                             [cfarms, chickenfarms] | perm=chickensmp.farms.admin | hidden-by-filter=false
+no     ChickenSMPGuiClean     guiclean                                 [guiclean] | perm=chickensmp.guiclean.admin | hidden-by-filter=false
+no     ChickenSMPInput        inputbox                                 [inputbox] | perm=chickensmp.input.admin | hidden-by-filter=false
+no     ChickenSMPNick         nick                                     [nick, nickname] | perm=chickensmp.nick.use | hidden-by-filter=false
+no     ChickenSMPNpcFX        npcfx                                    [npcfx] | perm=chickensmpnpcfx.admin | hidden-by-filter=false
+no     ChickenSMPPackHost     packhost                                 [packhost] | perm=chickensmppackhost.admin | hidden-by-filter=false
+no     ChickenSMPShield       shield                                   [shield] | perm=chickensmp.shield | hidden-by-filter=false
+no     ChickenSMPTotemPop     totempop                                 [totempop] | perm=chickensmp.totempop | hidden-by-filter=false
+no     ChickenSMPTpAll        tpall                                    [tpall] | perm=chickensmp.tpall | hidden-by-filter=false
+no     ChickenSMPWebAdmin     webadmin                                 [webadmin, webpanel] | perm=chickensmp.web.use | hidden-by-filter=false
+no     ChickenSMPWinter       winter                                   [winter] | perm=chickensmp.winter | hidden-by-filter=false
+no     Chunky                 chunky                                   [chunky, cy] | perm=chunky.command | hidden-by-filter=false
+no     EconomyCore            afkmanager                               [afkmanager] | perm=economycore.admin | hidden-by-filter=false
+no     EconomyCore            announce                                 [] | perm=economycore.admin | hidden-by-filter=false
+no     EconomyCore            bountymanager                            [bountymanager] | perm=economycore.admin | hidden-by-filter=false
+no     EconomyCore            combatmanager                            [combatmanager] | perm=economycore.admin | hidden-by-filter=false
+no     EconomyCore            economy                                  [economy] | perm=economycore.admin | hidden-by-filter=false
+no     EconomyCore            homemanager                              [homemanager] | perm=economycore.admin | hidden-by-filter=false
+no     EconomyCore            kitmanager                               [kitmanager] | perm=economycore.admin | hidden-by-filter=false
+no     EconomyCore            moneymanager                             [moneymanager] | perm=economycore.admin | hidden-by-filter=false
+no     EconomyCore            mythictool                               [mythictool] | perm=economycore.admin | hidden-by-filter=false
+no     EconomyCore            profilemanager                           [profilemanager] | perm=economycore.admin | hidden-by-filter=false
+no     EconomyCore            reminder                                 [reminder] | perm=economycore.admin | hidden-by-filter=false
+no     EconomyCore            rtpmanager                               [rtpmanager] | perm=economycore.admin | hidden-by-filter=false
+no     EconomyCore            shardmanager                             [shardmanager] | perm=economycore.admin | hidden-by-filter=false
+no     EconomyCore            tagsmanager                              [tagsmanager] | perm=economycore.admin | hidden-by-filter=false
+no     EconomyCore            teammanager                              [teammanager] | perm=economycore.admin | hidden-by-filter=false
+no     EconomyCore            worthmanager                             [worthmanager] | perm=economycore.admin | hidden-by-filter=false
+no     Maintenance            maintenance                              [maintenance, mt] | perm=maintenance.command | hidden-by-filter=false
+no     Multiverse-Core        mvsetspawn                               [mvsetspawn] | perm=multiverse.core.spawn.set | hidden-by-filter=false
+no     Multiverse-Core        mvspawn                                  [mvspawn] | perm=@mvspawn | hidden-by-filter=false
+no     Multiverse-Core        mvtp                                     [mvtp] | perm=@mvteleport | hidden-by-filter=false
+no     Order                  orderadmin                               [oadmin, orderadmin] | perm=order.admin | hidden-by-filter=false
+no     RayGuard               rayguard                                 [rayguard] | perm=rayguard.reload | hidden-by-filter=false
+no     RtpLock                lockend                                  [lockend] | perm=rtplock.admin | hidden-by-filter=false
+no     RtpLock                locknether                               [locknether] | perm=rtplock.admin | hidden-by-filter=false
+no     RtpLock                rtplock                                  [rtplock] | perm=rtplock.admin | hidden-by-filter=false
+no     Vault                  vault-convert                            [vault-convert] | perm=vault.admin | hidden-by-filter=false
+no     Vault                  vault-info                               [vault-info] | perm=vault.admin | hidden-by-filter=false
+no     ViaVersion             viaversion                               [viaver, viaversion, vvbukkit] | perm=viaversion.command | hidden-by-filter=false
+no     WorldEdit              .s                                       [.s] | perm=worldedit.scripting.execute | hidden-by-filter=false
+no     WorldEdit              /                                        [,, /] | perm=worldedit.superpickaxe | hidden-by-filter=false
+no     WorldEdit              /calculate                               [/calc, /calculate, /eval, /evaluate, /solve] | perm=worldedit.calc | hidden-by-filter=false
+no     WorldEdit              /center                                  [/center, /middle] | perm=worldedit.region.center | hidden-by-filter=false
+no     WorldEdit              /chunk                                   [/chunk] | perm=worldedit.selection.chunk | hidden-by-filter=false
+no     WorldEdit              /cone                                    [/cone] | perm=worldedit.generation.cone | hidden-by-filter=false
+no     WorldEdit              /contract                                [/contract] | perm=worldedit.selection.contract | hidden-by-filter=false
+no     WorldEdit              /copy                                    [/copy] | perm=worldedit.clipboard.copy | hidden-by-filter=false
+no     WorldEdit              /count                                   [/count] | perm=worldedit.analysis.count | hidden-by-filter=false
+no     WorldEdit              /curve                                   [/curve] | perm=worldedit.region.curve | hidden-by-filter=false
+no     WorldEdit              /cut                                     [/cut] | perm=worldedit.clipboard.cut | hidden-by-filter=false
+no     WorldEdit              /cyl                                     [/cyl] | perm=worldedit.generation.cylinder | hidden-by-filter=false
+no     WorldEdit              /deform                                  [/deform] | perm=worldedit.region.deform | hidden-by-filter=false
+no     WorldEdit              /distr                                   [/distr] | perm=worldedit.analysis.distr | hidden-by-filter=false
+no     WorldEdit              /drain                                   [/drain] | perm=worldedit.drain | hidden-by-filter=false
+no     WorldEdit              /drawsel                                 [/drawsel] | perm=worldedit.drawsel | hidden-by-filter=false
+no     WorldEdit              /expand                                  [/expand] | perm=worldedit.selection.expand | hidden-by-filter=false
+no     WorldEdit              /faces                                   [/faces, /outline] | perm=worldedit.region.faces | hidden-by-filter=false
+no     WorldEdit              /fast                                    [/fast] | perm=worldedit.fast | hidden-by-filter=false
+no     WorldEdit              /feature                                 [/feature] | perm=worldedit.generation.feature | hidden-by-filter=false
+no     WorldEdit              /fill                                    [/fill] | perm=worldedit.fill | hidden-by-filter=false
+no     WorldEdit              /fillr                                   [/fillr] | perm=worldedit.fill.recursive | hidden-by-filter=false
+no     WorldEdit              /flip                                    [/flip, /mirror] | perm=worldedit.clipboard.flip | hidden-by-filter=false
+no     WorldEdit              /flora                                   [/flora] | perm=worldedit.region.flora | hidden-by-filter=false
+no     WorldEdit              /forest                                  [/forest] | perm=worldedit.region.forest | hidden-by-filter=false
+no     WorldEdit              /generate                                [/g, /gen, /generate] | perm=worldedit.generation.shape | hidden-by-filter=false
+no     WorldEdit              /generatebiome                           [/gb, /genbiome, /generatebiome] | perm=worldedit.generation.shape.biome | hidden-by-filter=false
+no     WorldEdit              /hcyl                                    [/hcyl] | perm=worldedit.generation.cylinder | hidden-by-filter=false
+no     WorldEdit              /help                                    [/help] | perm=worldedit.help | hidden-by-filter=false
+no     WorldEdit              /hollow                                  [/hollow] | perm=worldedit.region.hollow | hidden-by-filter=false
+no     WorldEdit              /hpos1                                   [/hpos1] | perm=worldedit.selection.hpos | hidden-by-filter=false
+no     WorldEdit              /hpos2                                   [/hpos2] | perm=worldedit.selection.hpos | hidden-by-filter=false
+no     WorldEdit              /hpyramid                                [/hpyramid] | perm=worldedit.generation.pyramid | hidden-by-filter=false
+no     WorldEdit              /hsphere                                 [/hsphere] | perm=worldedit.generation.sphere | hidden-by-filter=false
+no     WorldEdit              /inset                                   [/inset] | perm=worldedit.selection.inset | hidden-by-filter=false
+no     WorldEdit              /limit                                   [/limit] | perm=worldedit.limit | hidden-by-filter=false
+no     WorldEdit              /line                                    [/line] | perm=worldedit.region.line | hidden-by-filter=false
+no     WorldEdit              /move                                    [/move] | perm=worldedit.region.move | hidden-by-filter=false
+no     WorldEdit              /naturalize                              [/naturalize] | perm=worldedit.region.naturalize | hidden-by-filter=false
+no     WorldEdit              /outset                                  [/outset] | perm=worldedit.selection.outset | hidden-by-filter=false
+no     WorldEdit              /overlay                                 [/overlay] | perm=worldedit.region.overlay | hidden-by-filter=false
+no     WorldEdit              /paste                                   [/paste] | perm=worldedit.clipboard.paste | hidden-by-filter=false
+no     WorldEdit              /perf                                    [/perf] | perm=worldedit.perf | hidden-by-filter=false
+no     WorldEdit              /pos                                     [/pos] | perm=worldedit.selection.pos | hidden-by-filter=false
+no     WorldEdit              /pos1                                    [/pos1] | perm=worldedit.selection.pos | hidden-by-filter=false
+no     WorldEdit              /pos2                                    [/pos2] | perm=worldedit.selection.pos | hidden-by-filter=false
+no     WorldEdit              /pyramid                                 [/pyramid] | perm=worldedit.generation.pyramid | hidden-by-filter=false
+no     WorldEdit              /regen                                   [/regen] | perm=worldedit.regen | hidden-by-filter=false
+no     WorldEdit              /registry                                [/registry] | perm=worldedit.registry | hidden-by-filter=false
+no     WorldEdit              /reorder                                 [/reorder] | perm=worldedit.reorder | hidden-by-filter=false
+no     WorldEdit              /replace                                 [/re, /rep, /replace] | perm=worldedit.region.replace | hidden-by-filter=false
+no     WorldEdit              /replacebiome                            [/replacebiome] | perm=worldedit.biome.set | hidden-by-filter=false
+no     WorldEdit              /revolve                                 [/revolve] | perm=worldedit.revolve | hidden-by-filter=false
+no     WorldEdit              /rotate                                  [/rotate] | perm=worldedit.clipboard.rotate | hidden-by-filter=false
+no     WorldEdit              /sel                                     [/desel, /deselect, /sel, ;] | perm= | hidden-by-filter=false
+no     WorldEdit              /set                                     [/set] | perm=worldedit.region.set | hidden-by-filter=false
+no     WorldEdit              /setbiome                                [/setbiome] | perm=worldedit.biome.set | hidden-by-filter=false
+no     WorldEdit              /shift                                   [/shift] | perm=worldedit.selection.shift | hidden-by-filter=false
+no     WorldEdit              /size                                    [/size] | perm=worldedit.selection.size | hidden-by-filter=false
+no     WorldEdit              /smooth                                  [/smooth] | perm=worldedit.region.smooth | hidden-by-filter=false
+no     WorldEdit              /snowsmooth                              [/snowsmooth] | perm=worldedit.region.snowsmooth | hidden-by-filter=false
+no     WorldEdit              /sphere                                  [/sphere] | perm=worldedit.generation.sphere | hidden-by-filter=false
+no     WorldEdit              /stack                                   [/stack] | perm=worldedit.region.stack | hidden-by-filter=false
+no     WorldEdit              /structure                               [/structure] | perm=worldedit.generation.structure | hidden-by-filter=false
+no     WorldEdit              /timeout                                 [/timeout] | perm=worldedit.timeout | hidden-by-filter=false
+no     WorldEdit              /trim                                    [/trim] | perm=worldedit.selection.trim | hidden-by-filter=false
+no     WorldEdit              /update                                  [/update] | perm=worldedit.update | hidden-by-filter=false
+no     WorldEdit              /walls                                   [/walls] | perm=worldedit.region.walls | hidden-by-filter=false
+no     WorldEdit              /wand                                    [/wand] | perm=worldedit.wand | hidden-by-filter=false
+no     WorldEdit              /watchdog                                [/watchdog] | perm=worldedit.watchdog | hidden-by-filter=false
+no     WorldEdit              /world                                   [/world] | perm=worldedit.world | hidden-by-filter=false
+no     WorldEdit              ascend                                   [asc, ascend] | perm=worldedit.navigation.ascend | hidden-by-filter=false
+no     WorldEdit              biomeinfo                                [biomeinfo] | perm=worldedit.biome.info | hidden-by-filter=false
+no     WorldEdit              biomelist                                [biomelist, biomels] | perm=worldedit.biome.list | hidden-by-filter=false
+no     WorldEdit              brush                                    [/br, /brush, br, brush] | perm= | hidden-by-filter=false
+no     WorldEdit              butcher                                  [butcher] | perm=worldedit.butcher | hidden-by-filter=false
+no     WorldEdit              ceil                                     [ceil] | perm=worldedit.navigation.ceiling | hidden-by-filter=false
+no     WorldEdit              chunkinfo                                [chunkinfo] | perm=worldedit.chunkinfo | hidden-by-filter=false
+no     WorldEdit              clearclipboard                           [clearclipboard] | perm=worldedit.clipboard.clear | hidden-by-filter=false
+no     WorldEdit              clearhistory                             [/clearhistory, clearhistory] | perm=worldedit.history.clear | hidden-by-filter=false
+no     WorldEdit              cs                                       [cs] | perm=worldedit.scripting.execute | hidden-by-filter=false
+no     WorldEdit              cycler                                   [cycler] | perm=worldedit.tool.data-cycler | hidden-by-filter=false
+no     WorldEdit              delchunks                                [delchunks] | perm=worldedit.delchunks | hidden-by-filter=false
+no     WorldEdit              deltree                                  [deltree] | perm=worldedit.tool.deltree | hidden-by-filter=false
+no     WorldEdit              descend                                  [desc, descend] | perm=worldedit.navigation.descend | hidden-by-filter=false
+no     WorldEdit              extinguish                               [/ex, /ext, /extinguish, ex, ext, extinguish] | perm=worldedit.extinguish | hidden-by-filter=false
+no     WorldEdit              farwand                                  [farwand] | perm=worldedit.tool.farwand | hidden-by-filter=false
+no     WorldEdit              fixlava                                  [/fixlava, fixlava] | perm=worldedit.fixlava | hidden-by-filter=false
+no     WorldEdit              fixwater                                 [/fixwater, fixwater] | perm=worldedit.fixwater | hidden-by-filter=false
+no     WorldEdit              floodfill                                [flood, floodfill] | perm=worldedit.tool.flood-fill | hidden-by-filter=false
+no     WorldEdit              forestgen                                [forestgen] | perm=worldedit.generation.forest | hidden-by-filter=false
+no     WorldEdit              gmask                                    [/gmask, gmask] | perm=worldedit.global-mask | hidden-by-filter=false
+no     WorldEdit              green                                    [/green, green] | perm=worldedit.green | hidden-by-filter=false
+no     WorldEdit              info                                     [info] | perm=worldedit.tool.info | hidden-by-filter=false
+no     WorldEdit              jumpto                                   [j, jumpto] | perm=worldedit.navigation.jumpto.command | hidden-by-filter=false
+no     WorldEdit              listchunks                               [listchunks] | perm=worldedit.listchunks | hidden-by-filter=false
+no     WorldEdit              lrbuild                                  [/lrbuild, lrbuild] | perm=worldedit.tool.lrbuild | hidden-by-filter=false
+no     WorldEdit              mask                                     [mask] | perm=worldedit.brush.options.mask | hidden-by-filter=false
+no     WorldEdit              material                                 [/material, material] | perm=worldedit.brush.options.material | hidden-by-filter=false
+no     WorldEdit              navwand                                  [/navwand, navwand] | perm=worldedit.setwand | hidden-by-filter=false
+no     WorldEdit              none                                     [none] | perm= | hidden-by-filter=false
+no     WorldEdit              placement                                [/placement, placement] | perm=worldedit.placement | hidden-by-filter=false
+no     WorldEdit              pumpkins                                 [pumpkins] | perm=worldedit.generation.pumpkins | hidden-by-filter=false
+no     WorldEdit              range                                    [range] | perm=worldedit.brush.options.range | hidden-by-filter=false
+no     WorldEdit              redo                                     [/redo, redo] | perm=worldedit.history.redo;worldedit.history.redo.self | hidden-by-filter=false
+no     WorldEdit              remove                                   [rem, rement, remove] | perm=worldedit.remove | hidden-by-filter=false
+no     WorldEdit              removeabove                              [/removeabove, removeabove] | perm=worldedit.removeabove | hidden-by-filter=false
+no     WorldEdit              removebelow                              [/removebelow, removebelow] | perm=worldedit.removebelow | hidden-by-filter=false
+no     WorldEdit              removenear                               [/removenear, removenear] | perm=worldedit.removenear | hidden-by-filter=false
+no     WorldEdit              repl                                     [repl] | perm=worldedit.tool.replacer | hidden-by-filter=false
+no     WorldEdit              replacenear                              [/replacenear, replacenear] | perm=worldedit.replacenear | hidden-by-filter=false
+no     WorldEdit              restore                                  [/restore, restore] | perm=worldedit.snapshots.restore | hidden-by-filter=false
+no     WorldEdit              schematic                                [/schem, /schematic, schem, schematic] | perm=worldedit.schematic.delete;worldedit.schematic.list;worldedit.clipboard.load;worldedit.schematic.save;worldedit.schematic.formats;worldedit.schematic.load;worldedit.clipboard.save;worldedit.clipboard.share;worldedit.schematic.share | hidden-by-filter=false
+no     WorldEdit              searchitem                               [/l, /search, /searchitem, searchitem] | perm=worldedit.searchitem | hidden-by-filter=false
+no     WorldEdit              selwand                                  [/selwand, selwand] | perm=worldedit.setwand | hidden-by-filter=false
+no     WorldEdit              size                                     [size] | perm=worldedit.brush.options.size | hidden-by-filter=false
+no     WorldEdit              snapshot                                 [snap, snapshot] | perm=worldedit.snapshots.restore;worldedit.snapshots.list | hidden-by-filter=false
+no     WorldEdit              snow                                     [/snow, snow] | perm=worldedit.snow | hidden-by-filter=false
+no     WorldEdit              superpickaxe                             [pickaxe, sp, superpickaxe] | perm=worldedit.superpickaxe.area;worldedit.superpickaxe.recursive;worldedit.superpickaxe | hidden-by-filter=false
+no     WorldEdit              thaw                                     [/thaw, thaw] | perm=worldedit.thaw | hidden-by-filter=false
+no     WorldEdit              thru                                     [thru] | perm=worldedit.navigation.thru.command | hidden-by-filter=false
+no     WorldEdit              toggleeditwand                           [toggleeditwand] | perm=worldedit.wand.toggle | hidden-by-filter=false
+no     WorldEdit              toggleplace                              [/toggleplace, toggleplace] | perm= | hidden-by-filter=false
+no     WorldEdit              tool                                     [tool] | perm= | hidden-by-filter=false
+no     WorldEdit              tracemask                                [tracemask] | perm=worldedit.brush.options.tracemask | hidden-by-filter=false
+no     WorldEdit              tree                                     [tree] | perm=worldedit.tool.tree | hidden-by-filter=false
+no     WorldEdit              undo                                     [/undo, undo] | perm=worldedit.history.undo;worldedit.history.undo.self | hidden-by-filter=false
+no     WorldEdit              unstuck                                  [!, unstuck] | perm=worldedit.navigation.unstuck | hidden-by-filter=false
+no     WorldEdit              up                                       [up] | perm=worldedit.navigation.up | hidden-by-filter=false
+no     WorldEdit              worldedit                                [we, worldedit] | perm= | hidden-by-filter=false
+no     WorldGuard             allowfire                                [allowfire] | perm=worldguard.fire-toggle.stop | hidden-by-filter=false
+no     WorldGuard             halt-activity                            [halt-activity, haltactivity, stoplag] | perm=worldguard.halt-activity | hidden-by-filter=false
+no     WorldGuard             locate                                   [locate] | perm=worldguard.locate | hidden-by-filter=false
+no     WorldGuard             region                                   [region, regions, rg] | perm= | hidden-by-filter=false
+no     WorldGuard             stack                                    [stack] | perm=worldguard.stack | hidden-by-filter=false
+no     WorldGuard             stopfire                                 [stopfire] | perm=worldguard.fire-toggle.stop | hidden-by-filter=false
+no     WorldGuard             worldguard                               [wg, worldguard] | perm=worldguard.running;worldguard.reload;worldguard.profile;worldguard.profile;worldguard.flushstates;worldguard.report;worldguard.flushstates;worldguard.running | hidden-by-filter=false
+no     server                 advancement                              [advancement] | perm=minecraft.command.advancement | hidden-by-filter=false
+no     server                 attribute                                [attribute] | perm=minecraft.command.attribute | hidden-by-filter=false
+no     server                 ban-ip                                   [ban-ip] | perm=minecraft.command.ban-ip | hidden-by-filter=false
+no     server                 clear                                    [clear] | perm=minecraft.command.clear | hidden-by-filter=false
+no     server                 clone                                    [clone] | perm=minecraft.command.clone | hidden-by-filter=false
+no     server                 damage                                   [damage] | perm=minecraft.command.damage | hidden-by-filter=false
+no     server                 data                                     [data] | perm=minecraft.command.data | hidden-by-filter=false
+no     server                 datapack                                 [datapack] | perm=minecraft.command.datapack | hidden-by-filter=false
+no     server                 debug                                    [debug] | perm=minecraft.command.debug | hidden-by-filter=false
+no     server                 defaultgamemode                          [defaultgamemode] | perm=minecraft.command.defaultgamemode | hidden-by-filter=false
+no     server                 deop                                     [deop] | perm=minecraft.command.deop | hidden-by-filter=false
+no     server                 dialog                                   [dialog] | perm=minecraft.command.dialog | hidden-by-filter=false
+no     server                 difficulty                               [difficulty] | perm=minecraft.command.difficulty | hidden-by-filter=false
+no     server                 effect                                   [effect] | perm=minecraft.command.effect | hidden-by-filter=false
+no     server                 enchant                                  [enchant] | perm=minecraft.command.enchant | hidden-by-filter=false
+no     server                 execute                                  [execute] | perm=minecraft.command.execute | hidden-by-filter=false
+no     server                 experience                               [experience] | perm=minecraft.command.experience | hidden-by-filter=false
+no     server                 fancyholograms                           [fancyholograms] | perm=fancyholograms.admin | hidden-by-filter=false
+no     server                 fetchprofile                             [fetchprofile] | perm=minecraft.command.fetchprofile | hidden-by-filter=false
+no     server                 fill                                     [fill] | perm=minecraft.command.fill | hidden-by-filter=false
+no     server                 fillbiome                                [fillbiome] | perm=minecraft.command.fillbiome | hidden-by-filter=false
+no     server                 forceload                                [forceload] | perm=minecraft.command.forceload | hidden-by-filter=false
+no     server                 function                                 [function] | perm=minecraft.command.function | hidden-by-filter=false
+no     server                 gamerule                                 [gamerule] | perm=minecraft.command.gamerule | hidden-by-filter=false
+no     server                 give                                     [give] | perm=minecraft.command.give | hidden-by-filter=false
+no     server                 hologram                                 [fholo, holo, hologram, holograms] | perm=fancyholograms.admin | hidden-by-filter=false
+no     server                 item                                     [item] | perm=minecraft.command.item | hidden-by-filter=false
+no     server                 jfr                                      [jfr] | perm=minecraft.command.jfr | hidden-by-filter=false
+no     server                 kill                                     [kill] | perm=minecraft.command.kill | hidden-by-filter=false
+no     server                 list                                     [list] | perm=minecraft.command.list | hidden-by-filter=false
+no     server                 loot                                     [loot] | perm=minecraft.command.loot | hidden-by-filter=false
+no     server                 minecraft:advancement                    [] | perm=minecraft.command.advancement | hidden-by-filter=false
+no     server                 minecraft:attribute                      [] | perm=minecraft.command.attribute | hidden-by-filter=false
+no     server                 minecraft:ban                            [] | perm=minecraft.command.ban | hidden-by-filter=false
+no     server                 minecraft:ban-ip                         [] | perm=minecraft.command.ban-ip | hidden-by-filter=false
+no     server                 minecraft:banlist                        [] | perm=minecraft.command.banlist | hidden-by-filter=false
+no     server                 minecraft:bossbar                        [] | perm=minecraft.command.bossbar | hidden-by-filter=false
+no     server                 minecraft:clear                          [] | perm=minecraft.command.clear | hidden-by-filter=false
+no     server                 minecraft:clone                          [] | perm=minecraft.command.clone | hidden-by-filter=false
+no     server                 minecraft:damage                         [] | perm=minecraft.command.damage | hidden-by-filter=false
+no     server                 minecraft:data                           [] | perm=minecraft.command.data | hidden-by-filter=false
+no     server                 minecraft:datapack                       [] | perm=minecraft.command.datapack | hidden-by-filter=false
+no     server                 minecraft:debug                          [] | perm=minecraft.command.debug | hidden-by-filter=false
+no     server                 minecraft:defaultgamemode                [] | perm=minecraft.command.defaultgamemode | hidden-by-filter=false
+no     server                 minecraft:deop                           [] | perm=minecraft.command.deop | hidden-by-filter=false
+no     server                 minecraft:dialog                         [] | perm=minecraft.command.dialog | hidden-by-filter=false
+no     server                 minecraft:difficulty                     [] | perm=minecraft.command.difficulty | hidden-by-filter=false
+no     server                 minecraft:effect                         [] | perm=minecraft.command.effect | hidden-by-filter=false
+no     server                 minecraft:enchant                        [] | perm=minecraft.command.enchant | hidden-by-filter=false
+no     server                 minecraft:execute                        [] | perm=minecraft.command.execute | hidden-by-filter=false
+no     server                 minecraft:experience                     [] | perm=minecraft.command.experience | hidden-by-filter=false
+no     server                 minecraft:fetchprofile                   [] | perm=minecraft.command.fetchprofile | hidden-by-filter=false
+no     server                 minecraft:fill                           [] | perm=minecraft.command.fill | hidden-by-filter=false
+no     server                 minecraft:fillbiome                      [] | perm=minecraft.command.fillbiome | hidden-by-filter=false
+no     server                 minecraft:forceload                      [] | perm=minecraft.command.forceload | hidden-by-filter=false
+no     server                 minecraft:function                       [] | perm=minecraft.command.function | hidden-by-filter=false
+no     server                 minecraft:gamemode                       [] | perm=minecraft.command.gamemode | hidden-by-filter=false
+no     server                 minecraft:gamerule                       [] | perm=minecraft.command.gamerule | hidden-by-filter=false
+no     server                 minecraft:give                           [] | perm=minecraft.command.give | hidden-by-filter=false
+no     server                 minecraft:item                           [] | perm=minecraft.command.item | hidden-by-filter=false
+no     server                 minecraft:jfr                            [] | perm=minecraft.command.jfr | hidden-by-filter=false
+no     server                 minecraft:kick                           [] | perm=minecraft.command.kick | hidden-by-filter=false
+no     server                 minecraft:kill                           [] | perm=minecraft.command.kill | hidden-by-filter=false
+no     server                 minecraft:list                           [] | perm=minecraft.command.list | hidden-by-filter=false
+no     server                 minecraft:locate                         [] | perm=minecraft.command.locate | hidden-by-filter=false
+no     server                 minecraft:loot                           [] | perm=minecraft.command.loot | hidden-by-filter=false
+no     server                 minecraft:op                             [] | perm=minecraft.command.op | hidden-by-filter=false
+no     server                 minecraft:pardon                         [] | perm=minecraft.command.pardon | hidden-by-filter=false
+no     server                 minecraft:pardon-ip                      [] | perm=minecraft.command.pardon-ip | hidden-by-filter=false
+no     server                 minecraft:particle                       [] | perm=minecraft.command.particle | hidden-by-filter=false
+no     server                 minecraft:perf                           [] | perm=minecraft.command.perf | hidden-by-filter=false
+no     server                 minecraft:place                          [] | perm=minecraft.command.place | hidden-by-filter=false
+no     server                 minecraft:playsound                      [] | perm=minecraft.command.playsound | hidden-by-filter=false
+no     server                 minecraft:random                         [] | perm=minecraft.command.random | hidden-by-filter=false
+no     server                 minecraft:recipe                         [] | perm=minecraft.command.recipe | hidden-by-filter=false
+no     server                 minecraft:reload                         [] | perm=minecraft.command.reload | hidden-by-filter=false
+no     server                 minecraft:return                         [] | perm=minecraft.command.return | hidden-by-filter=false
+no     server                 minecraft:ride                           [] | perm=minecraft.command.ride | hidden-by-filter=false
+no     server                 minecraft:rotate                         [] | perm=minecraft.command.rotate | hidden-by-filter=false
+no     server                 minecraft:save-all                       [] | perm=minecraft.command.save-all | hidden-by-filter=false
+no     server                 minecraft:save-off                       [] | perm=minecraft.command.save-off | hidden-by-filter=false
+no     server                 minecraft:save-on                        [] | perm=minecraft.command.save-on | hidden-by-filter=false
+no     server                 minecraft:say                            [] | perm=minecraft.command.say | hidden-by-filter=false
+no     server                 minecraft:schedule                       [] | perm=minecraft.command.schedule | hidden-by-filter=false
+no     server                 minecraft:scoreboard                     [] | perm=minecraft.command.scoreboard | hidden-by-filter=false
+no     server                 minecraft:seed                           [] | perm=minecraft.command.seed | hidden-by-filter=false
+no     server                 minecraft:setblock                       [] | perm=minecraft.command.setblock | hidden-by-filter=false
+no     server                 minecraft:setidletimeout                 [] | perm=minecraft.command.setidletimeout | hidden-by-filter=false
+no     server                 minecraft:setworldspawn                  [] | perm=minecraft.command.setworldspawn | hidden-by-filter=false
+no     server                 minecraft:spawnpoint                     [] | perm=minecraft.command.spawnpoint | hidden-by-filter=false
+no     server                 minecraft:spectate                       [] | perm=minecraft.command.spectate | hidden-by-filter=false
+no     server                 minecraft:spreadplayers                  [] | perm=minecraft.command.spreadplayers | hidden-by-filter=false
+no     server                 minecraft:stop                           [] | perm=minecraft.command.stop | hidden-by-filter=false
+no     server                 minecraft:stopsound                      [] | perm=minecraft.command.stopsound | hidden-by-filter=false
+no     server                 minecraft:stopwatch                      [] | perm=minecraft.command.stopwatch | hidden-by-filter=false
+no     server                 minecraft:summon                         [] | perm=minecraft.command.summon | hidden-by-filter=false
+no     server                 minecraft:tag                            [] | perm=minecraft.command.tag | hidden-by-filter=false
+no     server                 minecraft:team                           [] | perm=minecraft.command.team | hidden-by-filter=false
+no     server                 minecraft:teleport                       [] | perm=minecraft.command.teleport | hidden-by-filter=false
+no     server                 minecraft:tellraw                        [] | perm=minecraft.command.tellraw | hidden-by-filter=false
+no     server                 minecraft:test                           [] | perm=minecraft.command.test | hidden-by-filter=false
+no     server                 minecraft:tick                           [] | perm=minecraft.command.tick | hidden-by-filter=false
+no     server                 minecraft:time                           [] | perm=minecraft.command.time | hidden-by-filter=false
+no     server                 minecraft:title                          [] | perm=minecraft.command.title | hidden-by-filter=false
+no     server                 minecraft:tp                             [] | perm=minecraft.command.teleport | hidden-by-filter=false
+no     server                 minecraft:transfer                       [] | perm=minecraft.command.transfer | hidden-by-filter=false
+no     server                 minecraft:version                        [] | perm=minecraft.command.version | hidden-by-filter=false
+no     server                 minecraft:waypoint                       [] | perm=minecraft.command.waypoint | hidden-by-filter=false
+no     server                 minecraft:weather                        [] | perm=minecraft.command.weather | hidden-by-filter=false
+no     server                 minecraft:whitelist                      [] | perm=minecraft.command.whitelist | hidden-by-filter=false
+no     server                 minecraft:worldborder                    [] | perm=minecraft.command.worldborder | hidden-by-filter=false
+no     server                 minecraft:xp                             [] | perm=minecraft.command.experience | hidden-by-filter=false
+no     server                 mspt                                     [mspt] | perm=bukkit.command.mspt | hidden-by-filter=false
+no     server                 op                                       [op] | perm=minecraft.command.op | hidden-by-filter=false
+no     server                 paper                                    [paper] | perm=bukkit.command.paper;bukkit.command.paper.debug;bukkit.command.paper.mobcaps;bukkit.command.paper.playermobcaps;bukkit.command.paper.version;bukkit.command.paper.dumpitem;bukkit.command.paper.chunkinfo;bukkit.command.paper.fixlight;bukkit.command.paper.reload;bukkit.command.paper.dumplisteners;bukkit.command.paper.syncloadinfo;bukkit.command.paper.holderinfo;bukkit.command.paper.heap;bukkit.command.paper.entity;bukkit.command.paper.dumpplugins | hidden-by-filter=false
+no     server                 pardon-ip                                [pardon-ip] | perm=minecraft.command.pardon-ip | hidden-by-filter=false
+no     server                 particle                                 [particle] | perm=minecraft.command.particle | hidden-by-filter=false
+no     server                 perf                                     [perf] | perm=minecraft.command.perf | hidden-by-filter=false
+no     server                 place                                    [place] | perm=minecraft.command.place | hidden-by-filter=false
+no     server                 playsound                                [playsound] | perm=minecraft.command.playsound | hidden-by-filter=false
+no     server                 random                                   [random] | perm=minecraft.command.random | hidden-by-filter=false
+no     server                 recipe                                   [recipe] | perm=minecraft.command.recipe | hidden-by-filter=false
+no     server                 reload                                   [] | perm=bukkit.command.reload | hidden-by-filter=false
+no     server                 reload                                   [reload] | perm=minecraft.command.reload | hidden-by-filter=false
+no     server                 restart                                  [restart] | perm=bukkit.command.restart | hidden-by-filter=false
+no     server                 return                                   [return] | perm=minecraft.command.return | hidden-by-filter=false
+no     server                 ride                                     [ride] | perm=minecraft.command.ride | hidden-by-filter=false
+no     server                 rotate                                   [rotate] | perm=minecraft.command.rotate | hidden-by-filter=false
+no     server                 save-all                                 [save-all] | perm=minecraft.command.save-all | hidden-by-filter=false
+no     server                 save-off                                 [save-off] | perm=minecraft.command.save-off | hidden-by-filter=false
+no     server                 save-on                                  [save-on] | perm=minecraft.command.save-on | hidden-by-filter=false
+no     server                 say                                      [say] | perm=minecraft.command.say | hidden-by-filter=false
+no     server                 schedule                                 [schedule] | perm=minecraft.command.schedule | hidden-by-filter=false
+no     server                 scoreboard                               [scoreboard] | perm=minecraft.command.scoreboard | hidden-by-filter=false
+no     server                 seed                                     [seed] | perm=minecraft.command.seed | hidden-by-filter=false
+no     server                 setblock                                 [setblock] | perm=minecraft.command.setblock | hidden-by-filter=false
+no     server                 setidletimeout                           [setidletimeout] | perm=minecraft.command.setidletimeout | hidden-by-filter=false
+no     server                 setworldspawn                            [setworldspawn] | perm=minecraft.command.setworldspawn | hidden-by-filter=false
+no     server                 spark                                    [] | perm=spark.tickmonitor;spark.gc;spark;spark.activity;spark.profiler;spark.tps;spark.healthreport;spark.heapdump;spark.ping;spark.heapsummary;spark.gcmonitor | hidden-by-filter=false
+no     server                 spark                                    [spark] | perm=spark.tickmonitor;spark.gc;spark;spark.activity;spark.profiler;spark.tps;spark.healthreport;spark.heapdump;spark.ping;spark.heapsummary;spark.gcmonitor | hidden-by-filter=false
+no     server                 spawnpoint                               [spawnpoint] | perm=minecraft.command.spawnpoint | hidden-by-filter=false
+no     server                 spectate                                 [spectate] | perm=minecraft.command.spectate | hidden-by-filter=false
+no     server                 spigot                                   [spigot] | perm=bukkit.command.spigot | hidden-by-filter=false
+no     server                 spreadplayers                            [spreadplayers] | perm=minecraft.command.spreadplayers | hidden-by-filter=false
+no     server                 stop                                     [stop] | perm=minecraft.command.stop | hidden-by-filter=false
+no     server                 stopsound                                [stopsound] | perm=minecraft.command.stopsound | hidden-by-filter=false
+no     server                 stopwatch                                [stopwatch] | perm=minecraft.command.stopwatch | hidden-by-filter=false
+no     server                 summon                                   [summon] | perm=minecraft.command.summon | hidden-by-filter=false
+no     server                 tag                                      [tag] | perm=minecraft.command.tag | hidden-by-filter=false
+no     server                 tellraw                                  [tellraw] | perm=minecraft.command.tellraw | hidden-by-filter=false
+no     server                 test                                     [test] | perm=minecraft.command.test | hidden-by-filter=false
+no     server                 tick                                     [tick] | perm=minecraft.command.tick | hidden-by-filter=false
+no     server                 time                                     [time] | perm=minecraft.command.time | hidden-by-filter=false
+no     server                 timings                                  [timings] | perm=bukkit.command.timings | hidden-by-filter=false
+no     server                 title                                    [title] | perm=minecraft.command.title | hidden-by-filter=false
+no     server                 tps                                      [tps] | perm=bukkit.command.tps | hidden-by-filter=false
+no     server                 transfer                                 [transfer] | perm=minecraft.command.transfer | hidden-by-filter=false
+no     server                 waypoint                                 [waypoint] | perm=minecraft.command.waypoint | hidden-by-filter=false
+no     server                 weather                                  [weather] | perm=minecraft.command.weather | hidden-by-filter=false
+no     server                 whitelist                                [whitelist] | perm=minecraft.command.whitelist | hidden-by-filter=false
+no     server                 worldborder                              [worldborder] | perm=minecraft.command.worldborder | hidden-by-filter=false
+no     server                 xp                                       [xp] | perm=minecraft.command.experience | hidden-by-filter=false
+yes    Auction                ah                                       [ah, auction] | perm=auction.use | hidden-by-filter=false
+yes    ChickenQuests          quests                                   [quest, questlog, quests] | perm=chickenquests.use | hidden-by-filter=false
+yes    ChickenSMPCodes        code                                     [code, redeem] | perm=codes.use | hidden-by-filter=false
+yes    ChickenSMPPayHistory   payhistory                               [payhist, payhistory] | perm=chickensmp.payhistory | hidden-by-filter=false
+yes    ChickenSMPSign         sign                                     [sign] | perm=chickensmp.sign.use | hidden-by-filter=false
+yes    ChickenSMPSign         unsign                                   [unsign] | perm=chickensmp.sign.use | hidden-by-filter=false
+yes    EconomyCore            afk                                      [afk] | perm=economycore.afk | hidden-by-filter=false
+yes    EconomyCore            baltop                                   [baltop] | perm=economycore.leaderboard | hidden-by-filter=false
+yes    EconomyCore            bounty                                   [bounties, bounty] | perm=economycore.bounty | hidden-by-filter=false
+yes    EconomyCore            delhome                                  [delhome] | perm=economycore.home | hidden-by-filter=false
+yes    EconomyCore            home                                     [home] | perm=economycore.home | hidden-by-filter=false
+yes    EconomyCore            homes                                    [homes] | perm=economycore.home | hidden-by-filter=false
+yes    EconomyCore            ignore                                   [ignore] | perm=economycore.ignore | hidden-by-filter=false
+yes    EconomyCore            kit                                      [kit] | perm=economycore.kit | hidden-by-filter=false
+yes    EconomyCore            kits                                     [kits] | perm=economycore.kit | hidden-by-filter=false
+yes    EconomyCore            leaderboard                              [lb, leaderboard, leaderboards] | perm=economycore.leaderboard | hidden-by-filter=false
+yes    EconomyCore            money                                    [money] | perm=economycore.money | hidden-by-filter=false
+yes    EconomyCore            pay                                      [pay] | perm=economycore.pay | hidden-by-filter=false
+yes    EconomyCore            rtp                                      [rtp] | perm=economycore.rtp | hidden-by-filter=false
+yes    EconomyCore            rtpqueue                                 [rtpqueue] | perm=economycore.rtpqueue | hidden-by-filter=false
+yes    EconomyCore            sell                                     [sell] | perm=economycore.sell | hidden-by-filter=false
+yes    EconomyCore            sellhistory                              [sellhistory] | perm=economycore.sell | hidden-by-filter=false
+yes    EconomyCore            sellmulti                                [sellmulti, sellmultiplier] | perm=economycore.sell | hidden-by-filter=false
+yes    EconomyCore            sethome                                  [sethome] | perm=economycore.home | hidden-by-filter=false
+yes    EconomyCore            settings                                 [settings] | perm=economycore.settings | hidden-by-filter=false
+yes    EconomyCore            shards                                   [shards] | perm=economycore.shards | hidden-by-filter=false
+yes    EconomyCore            shop                                     [shop] | perm=economycore.shop | hidden-by-filter=false
+yes    EconomyCore            stats                                    [stats] | perm=economycore.stats | hidden-by-filter=false
+yes    EconomyCore            tags                                     [tags] | perm=economycore.tags | hidden-by-filter=false
+yes    EconomyCore            team                                     [team] | perm=economycore.team | hidden-by-filter=false
+yes    EconomyCore            teamhome                                 [teamhome] | perm=economycore.team | hidden-by-filter=false
+yes    EconomyCore            tpa                                      [tpa] | perm=economycore.tpa | hidden-by-filter=false
+yes    EconomyCore            tpaccept                                 [tpaccept] | perm=economycore.tpa | hidden-by-filter=false
+yes    EconomyCore            tpadeny                                  [tpacancel, tpadeny, tpdeny] | perm=economycore.tpa | hidden-by-filter=false
+yes    EconomyCore            tpahere                                  [tpahere] | perm=economycore.tpa | hidden-by-filter=false
+yes    EconomyCore            tpauto                                   [tpauto] | perm=economycore.tpa | hidden-by-filter=false
+yes    EconomyCore            unignore                                 [unignore] | perm=economycore.ignore | hidden-by-filter=false
+yes    EconomyCore            worth                                    [worth] | perm=economycore.worth | hidden-by-filter=false
+yes    Order                  order                                    [order, orders] | perm=order.use | hidden-by-filter=false
+yes    server                 help                                     [] | perm=bukkit.command.help | hidden-by-filter=false
+yes    server                 me                                       [me] | perm=minecraft.command.me | hidden-by-filter=false
+yes    server                 minecraft:help                           [] | perm=minecraft.command.help | hidden-by-filter=false
+yes    server                 minecraft:me                             [] | perm=minecraft.command.me | hidden-by-filter=false
+yes    server                 minecraft:msg                            [] | perm=minecraft.command.msg | hidden-by-filter=false
+yes    server                 minecraft:teammsg                        [] | perm=minecraft.command.teammsg | hidden-by-filter=false
+yes    server                 minecraft:tell                           [] | perm=minecraft.command.msg | hidden-by-filter=false
+yes    server                 minecraft:tm                             [] | perm=minecraft.command.teammsg | hidden-by-filter=false
+yes    server                 minecraft:trigger                        [] | perm=minecraft.command.trigger | hidden-by-filter=false
+yes    server                 minecraft:w                              [] | perm=minecraft.command.msg | hidden-by-filter=false
+yes    server                 teammsg                                  [teammsg] | perm=minecraft.command.teammsg | hidden-by-filter=false
+yes    server                 tell                                     [tell] | perm=minecraft.command.msg | hidden-by-filter=false
+yes    server                 tm                                       [tm] | perm=minecraft.command.teammsg | hidden-by-filter=false
+yes    server                 trigger                                  [trigger] | perm=minecraft.command.trigger | hidden-by-filter=false
+yes    server                 w                                        [w] | perm=minecraft.command.msg | hidden-by-filter=false
+
+-----8<-----
+[23:13:13] ls /logs
+           82540  2026-12-29T00:13  latest.log
+            4823  2026-12-29T00:10  2026-12-29-1.log.gz
+          305583  2026-12-29T00:00  2026-12-28-5.log.gz
+           44346  2026-12-28T17:17  2026-12-28-4.log.gz
+          260012  2026-12-28T16:10  2026-12-28-3.log.gz
+          216761  2026-12-28T12:10  2026-12-28-2.log.gz
+            5547  2026-12-28T00:10  2026-12-28-1.log.gz
+          801173  2026-12-28T00:00  2026-12-27-6.log.gz
+           26090  2026-12-27T15:09  2026-12-27-5.log.gz
+          242120  2026-12-27T15:03  2026-12-27-4.log.gz
+           72022  2026-12-27T12:10  2026-12-27-3.log.gz
+           32812  2026-12-27T01:26  2026-12-27-2.log.gz
+            6365  2026-12-27T00:10  2026-12-27-1.log.gz
+          642053  2026-12-27T00:00  2026-12-26-5.log.gz
+           39855  2026-12-26T12:10  2026-12-26-4.log.gz
+           19940  2026-12-26T03:11  2026-12-26-3.log.gz
+           25582  2026-12-26T01:27  2026-12-26-2.log.gz
+            5103  2026-12-26T00:10  2026-12-26-1.log.gz
+           20656  2026-12-25T18:17  2026-12-25-9.log.gz
+           32185  2026-12-25T18:09  2026-12-25-8.log.gz
+           17469  2026-12-25T17:22  2026-12-25-7.log.gz
+           43020  2026-12-25T17:16  2026-12-25-6.log.gz
+           33745  2026-12-25T15:19  2026-12-25-5.log.gz
+           27763  2026-12-25T14:12  2026-12-25-4.log.gz
+           97837  2026-12-25T12:10  2026-12-25-3.log.gz
+           26574  2026-12-25T01:00  2026-12-25-2.log.gz
+           22515  2026-12-26T00:00  2026-12-25-12.log.gz
+           92552  2026-12-25T23:33  2026-12-25-11.log.gz
+           16954  2026-12-25T18:18  2026-12-25-10.log.gz
+            4325  2026-12-25T00:10  2026-12-25-1.log.gz
+           27621  2026-12-25T00:00  2026-12-24-8.log.gz
+           16821  2026-12-24T22:00  2026-12-24-7.log.gz
+          165099  2026-12-24T21:59  2026-12-24-6.log.gz
+           43583  2026-12-24T15:47  2026-12-24-5.log.gz
+          100039  2026-12-24T14:25  2026-12-24-4.log.gz
+           81571  2026-12-24T13:02  2026-12-24-3.log.gz
+          228717  2026-12-24T12:10  2026-12-24-2.log.gz
+            9074  2026-12-24T00:10  2026-12-24-1.log.gz
+          295989  2026-12-24T00:00  2026-12-23-9.log.gz
+           22733  2026-12-23T15:18  2026-12-23-8.log.gz
+           17857  2026-12-23T14:35  2026-12-23-7.log.gz
+           15450  2026-12-23T13:50  2026-12-23-6.log.gz
+           17721  2026-12-23T13:23  2026-12-23-5.log.gz
+           15505  2026-12-23T12:10  2026-12-23-4.log.gz
+           14515  2026-12-23T10:10  2026-12-23-3.log.gz
+           14281  2026-12-23T09:58  2026-12-23-2.log.gz
+            5618  2026-12-23T09:32  2026-12-23-1.log.gz
+           13897  2026-12-22T20:20  2026-12-22-9.log.gz
+           16213  2026-12-22T20:04  2026-12-22-8.log.gz
+           15931  2026-12-22T18:51  2026-12-22-7.log.gz
+           15488  2026-12-22T18:24  2026-12-22-6.log.gz
+           13681  2026-12-22T17:53  2026-12-22-5.log.gz
+           16546  2026-12-22T14:30  2026-12-22-4.log.gz
+           17169  2026-12-22T14:11  2026-12-22-3.log.gz
+           14713  2026-12-22T12:10  2026-12-22-2.log.gz
+           20096  2026-12-23T00:00  2026-12-22-16.log.gz
+           21671  2026-12-22T23:12  2026-12-22-15.log.gz
+           14074  2026-12-22T22:41  2026-12-22-14.log.gz
+           17905  2026-12-22T22:33  2026-12-22-13.log.gz
+           61161  2026-12-22T21:20  2026-12-22-12.log.gz
+           59821  2026-12-22T20:55  2026-12-22-11.log.gz
+          115132  2026-12-22T20:49  2026-12-22-10.log.gz
+            2761  2026-12-22T00:10  2026-12-22-1.log.gz
+           48737  2026-12-22T00:00  2026-12-21-5.log.gz
+          126797  2026-12-21T19:29  2026-12-21-4.log.gz
+           57270  2026-12-21T15:40  2026-12-21-3.log.gz
+           23681  2026-12-21T12:10  2026-12-21-2.log.gz
+            3979  2026-12-21T00:10  2026-12-21-1.log.gz
+           33556  2026-12-20T15:01  2026-12-20-9.log.gz
+           44813  2026-12-20T14:24  2026-12-20-8.log.gz
+           27943  2026-12-20T13:33  2026-12-20-7.log.gz
+           43928  2026-12-20T13:12  2026-12-20-6.log.gz
+           31791  2026-12-20T12:37  2026-12-20-5.log.gz
+           42081  2026-12-20T12:10  2026-12-20-4.log.gz
+           46685  2026-12-20T10:59  2026-12-20-3.log.gz
+           19171  2026-12-20T01:55  2026-12-20-2.log.gz
+           42885  2026-12-21T00:00  2026-12-20-13.log.gz
+           84342  2026-12-20T20:56  2026-12-20-12.log.gz
+           53261  2026-12-20T19:45  2026-12-20-11.log.gz
+           97026  2026-12-20T18:40  2026-12-20-10.log.gz
+            3123  2026-12-20T00:10  2026-12-20-1.log.gz
+           17389  2026-12-19T19:05  2026-12-19-9.log.gz
+           29847  2026-12-19T18:59  2026-12-19-8.log.gz
+           16279  2026-12-19T17:51  2026-12-19-7.log.gz
+           17028  2026-12-19T17:42  2026-12-19-6.log.gz
+           20714  2026-12-19T17:30  2026-12-19-5.log.gz
+           15166  2026-12-19T12:10  2026-12-19-4.log.gz
+           13519  2026-12-19T09:53  2026-12-19-3.log.gz
+           15692  2026-12-19T09:47  2026-12-19-2.log.gz
+           72713  2026-12-20T00:00  2026-12-19-10.log.gz
+            3462  2026-12-19T00:10  2026-12-19-1.log.gz
+           11416  2026-12-19T00:00  2026-12-18-4.log.gz
+           18921  2026-12-18T22:36  2026-12-18-3.log.gz
+           14721  2026-12-18T12:10  2026-12-18-2.log.gz
+            3088  2026-12-18T00:10  2026-12-18-1.log.gz
+           20025  2026-12-18T00:00  2026-12-17-3.log.gz
+           15558  2026-12-17T12:10  2026-12-17-2.log.gz
+            3659  2026-12-17T00:10  2026-12-17-1.log.gz
+           32090  2026-12-17T00:00  2026-12-16-3.log.gz
+           16473  2026-12-16T12:10  2026-12-16-2.log.gz
+            2824  2026-12-16T00:10  2026-12-16-1.log.gz
+           15470  2026-12-16T00:00  2026-12-15-8.log.gz
+           22386  2026-12-15T19:58  2026-12-15-7.log.gz
+           20110  2026-12-15T18:07  2026-12-15-6.log.gz
+           21871  2026-12-15T17:02  2026-12-15-5.log.gz
+           15040  2026-12-15T16:21  2026-12-15-4.log.gz
+           24108  2026-12-15T16:15  2026-12-15-3.log.gz
+           14954  2026-12-15T12:10  2026-12-15-2.log.gz
+            3304  2026-12-15T00:10  2026-12-15-1.log.gz
+           39474  2026-12-14T23:36  2026-12-14-9.log.gz
+           12954  2026-12-14T16:07  2026-12-14-8.log.gz
+           17425  2026-12-14T15:49  2026-12-14-7.log.gz
+           14105  2026-12-14T15:02  2026-12-14-6.log.gz
+           29016  2026-12-14T14:51  2026-12-14-5.log.gz
+           16340  2026-12-14T12:10  2026-12-14-4.log.gz
+           12858  2026-12-14T00:20  2026-12-14-3.log.gz
+           12730  2026-12-14T00:12  2026-12-14-2.log.gz
+           11316  2026-12-15T00:00  2026-12-14-10.log.gz
+            2709  2026-12-14T00:10  2026-12-14-1.log.gz
+           14033  2026-12-13T15:15  2026-12-13-9.log.gz
+           12919  2026-12-13T15:06  2026-12-13-8.log.gz
+           12799  2026-12-13T15:01  2026-12-13-7.log.gz
+           13852  2026-12-13T14:57  2026-12-13-6.log.gz
+           15696  2026-12-13T13:58  2026-12-13-5.log.gz
+           14637  2026-12-13T13:51  2026-12-13-4.log.gz
+           34790  2026-12-13T12:10  2026-12-13-3.log.gz
+           10934  2026-12-14T00:00  2026-12-13-25.log.gz
+           13339  2026-12-13T23:51  2026-12-13-24.log.gz
+           15227  2026-12-13T22:40  2026-12-13-23.log.gz
+           14759  2026-12-13T20:06  2026-12-13-22.log.gz
+           13471  2026-12-13T18:13  2026-12-13-21.log.gz
+           14114  2026-12-13T18:05  2026-12-13-20.log.gz
+           12357  2026-12-13T02:18  2026-12-13-2.log.gz
+           13114  2026-12-13T17:37  2026-12-13-19.log.gz
+           13702  2026-12-13T17:33  2026-12-13-18.log.gz
+           14023  2026-12-13T17:26  2026-12-13-17.log.gz
+           12522  2026-12-13T17:16  2026-12-13-16.log.gz
+           13988  2026-12-13T17:00  2026-12-13-15.log.gz
+           13211  2026-12-13T16:10  2026-12-13-14.log.gz
+           13620  2026-12-13T16:05  2026-12-13-13.log.gz
+           13036  2026-12-13T15:34  2026-12-13-12.log.gz
+           13183  2026-12-13T15:26  2026-12-13-11.log.gz
+           14722  2026-12-13T15:18  2026-12-13-10.log.gz
+            2701  2026-12-13T00:10  2026-12-13-1.log.gz
+           15120  2026-12-12T18:22  2026-12-12-9.log.gz
+           15442  2026-12-12T18:08  2026-12-12-8.log.gz
+           13353  2026-12-12T17:55  2026-12-12-7.log.gz
+           14091  2026-12-12T17:49  2026-12-12-6.log.gz
+           15984  2026-12-12T17:25  2026-12-12-5.log.gz
+           13253  2026-12-12T17:11  2026-12-12-4.log.gz
+           20138  2026-12-12T17:07  2026-12-12-3.log.gz
+           12051  2026-12-13T00:00  2026-12-12-26.log.gz
+           15079  2026-12-12T22:53  2026-12-12-25.log.gz
+           13705  2026-12-12T22:33  2026-12-12-24.log.gz
+           13377  2026-12-12T22:26  2026-12-12-23.log.gz
+           13449  2026-12-12T22:21  2026-12-12-22.log.gz
+           14495  2026-12-12T22:12  2026-12-12-21.log.gz
+           13849  2026-12-12T22:06  2026-12-12-20.log.gz
+           16306  2026-12-12T12:10  2026-12-12-2.log.gz
+           14625  2026-12-12T22:03  2026-12-12-19.log.gz
+           14799  2026-12-12T21:58  2026-12-12-18.log.gz
+           24836  2026-12-12T21:53  2026-12-12-17.log.gz
+           18664  2026-12-12T20:34  2026-12-12-16.log.gz
+           15233  2026-12-12T19:54  2026-12-12-15.log.gz
+           14908  2026-12-12T19:50  2026-12-12-14.log.gz
+           15559  2026-12-12T19:45  2026-12-12-13.log.gz
+           18922  2026-12-12T19:19  2026-12-12-12.log.gz
+           13130  2026-12-12T18:36  2026-12-12-11.log.gz
+           16761  2026-12-12T18:33  2026-12-12-10.log.gz
+            2647  2026-12-12T00:10  2026-12-12-1.log.gz
+           19162  2026-12-11T20:19  2026-12-11-9.log.gz
+           12975  2026-12-11T18:37  2026-12-11-8.log.gz
+           25322  2026-12-11T18:35  2026-12-11-7.log.gz
+           16782  2026-12-11T15:59  2026-12-11-6.log.gz
+           13756  2026-12-11T15:56  2026-12-11-5.log.gz
+           19557  2026-12-11T15:48  2026-12-11-4.log.gz
+           16200  2026-12-11T14:34  2026-12-11-3.log.gz
+           15833  2026-12-11T12:10  2026-12-11-2.log.gz
+           17045  2026-12-12T00:00  2026-12-11-10.log.gz
+            2529  2026-12-11T00:10  2026-12-11-1.log.gz
+           11583  2026-12-11T00:00  2026-12-10-2.log.gz
+           13500  2026-12-10T20:41  2026-12-10-1.log.gz
