@@ -1,0 +1,282 @@
+run 52330431631 – find old spawn references (read only)
+
+[15:52:52] server state: running, ram 5.3 GB, disk 65.3 GB
+[15:52:52] ls /plugins/ChickenSMPSpawn
+              95  2026-12-28T16:40  data.yml
+            2342  2026-12-22T22:39  config.yml.bak-2026-12-22-style
+            2306  2026-11-22T14:23  config.yml.bak-2026-11-22
+            2303  2026-11-20T17:34  config.yml.bak-2026-11-20
+            2223  2026-11-18T16:01  config.yml.bak-2026-11-18
+            2321  2026-12-22T22:39  config.yml
+[15:52:52] ls /plugins/EconomyCore/economy
+    d       4096  2026-12-10T20:36  afk
+    d       4096  2026-12-22T22:38  announcement
+    d       4096  2026-12-10T20:36  bounty
+    d       4096  2026-12-26T22:48  chat
+    d       4096  2026-12-10T20:36  combat
+    d       4096  2026-12-10T20:36  homes
+    d       4096  2026-12-10T20:36  keyall
+    d       4096  2026-12-10T20:36  kits
+    d       4096  2026-12-10T20:36  leaderboard
+    d       4096  2026-12-28T07:59  menus
+    d       4096  2026-12-10T20:36  mythictools
+    d       4096  2026-12-10T20:36  pay
+    d       4096  2026-12-10T20:36  rtp
+    d       4096  2026-12-10T20:36  rtpqueue
+    d       4096  2026-12-10T20:36  rtpzone
+    d       4096  2026-12-10T20:36  sell
+    d       4096  2026-12-10T20:36  sellmulti
+    d       4096  2026-12-10T20:36  settings
+    d       4096  2026-12-22T22:39  shop
+    d       4096  2026-12-10T20:36  skins
+    d       4096  2026-12-10T20:36  spawn
+    d       4096  2026-12-10T20:36  stats
+    d       4096  2026-12-25T14:12  tags
+    d       4096  2026-12-10T20:36  team
+    d       4096  2026-12-10T20:36  tpa
+    d       4096  2026-12-10T20:36  util
+    d       4096  2026-12-23T15:00  worth
+[15:52:52] ls /plugins/Tidal
+               0  2026-12-10T20:36  tidal.db-wal.stale-2026-12-10
+          206032  2026-12-28T16:52  tidal.db-wal
+           32768  2026-12-10T20:36  tidal.db-shm.stale-2026-12-10
+           32768  2026-12-28T16:52  tidal.db-shm
+          688128  2026-12-28T16:10  tidal.db
+            1954  2026-12-22T22:38  rods.yml.bak-2026-12-22-style
+            2014  2026-12-25T21:41  rods.yml
+             123  2026-12-25T19:56  regions.yml.bak-2026-12-25
+             232  2026-12-25T21:41  regions.yml
+             676  2026-12-26T16:22  free-rods.yml
+           12279  2026-10-10T18:24  fish.yml
+           17052  2026-12-22T22:38  config.yml.bak-2026-12-22-style
+           17054  2026-12-21T15:53  config.yml.bak-2026-12-21b
+           17052  2026-12-21T14:58  config.yml.bak-2026-12-21
+           16873  2026-11-24T17:48  config.yml.bak-2026-11-24
+           16735  2026-11-22T14:23  config.yml.bak-2026-11-22
+           16361  2026-11-20T17:34  config.yml.bak-2026-11-20
+           16357  2026-10-30T21:57  config.yml.bak
+           18018  2026-12-25T21:41  config.yml
+[15:52:53] ls /plugins/ChickenSMPGifts
+            2191  2026-12-24T13:11  progress.txt.bak-2026-12-24-vor-reset
+           76015  2026-12-28T15:26  progress.txt
+            4933  2026-12-24T13:10  config.yml.bak-2026-12-24-kleine-belohnungen
+            5600  2026-12-24T13:10  config.yml
+[15:52:53] ls /plugins/ChickenSMPStatues
+          165650  2026-12-28T16:51  data.yml
+            2327  2026-12-25T18:24  config.yml.bak-2026-12-25e
+            2329  2026-12-25T18:18  config.yml.bak-2026-12-25d
+            1956  2026-12-25T18:17  config.yml.bak-2026-12-25c
+            1973  2026-12-25T18:12  config.yml.bak-2026-12-25b
+            1972  2026-12-25T18:11  config.yml.bak-2026-12-25
+            2329  2026-12-25T18:24  config.yml
+[15:52:53] ls /plugins/ChickenSMPNewYear
+            3111  2026-12-25T14:13  config.yml
+[15:52:53] read /plugins/ChickenSMPSpawn/spawn.yml: GET /files/contents?file=%2Fplugins%2FChickenSMPSpawn%2Fspawn.yml -> 500 {"errors":[{"code":"DaemonConnectionException",
+[15:52:53] read /plugins/ChickenSMPSpawn/data.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn1
+-----8<-----
+[15:52:53] read /plugins/ChickenSMPAC-plus/config.yml (33 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn1
+    world: Spawn1
+-----8<-----
+[15:52:54] read /plugins/ChickenSMPAirdrop/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:52:54] read /plugins/ChickenSMPAntiLag/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:52:54] read /plugins/ChickenSMPAntiXray/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:52:54] read /plugins/ChickenSMPApp/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:52:54] read /plugins/ChickenSMPAuth/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:52:54] read /plugins/ChickenSMPAutoFish/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:52:55] read /plugins/ChickenSMPBloodMoon/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:52:55] read /plugins/ChickenSMPBoards/config.yml (387 chars, grep spawn1|spawn2)
+-----8<-----
+    world: Spawn1
+    world: Spawn1
+    world: Spawn1
+      location: Spawn1,-202.5,-50.5,413.5
+      location: Spawn1,-201.5,-50.5,410.5
+      location: Spawn1,-200.5,-50.5,407.5
+      location: Spawn1,-197.5,-50.5,405.5
+      location: Spawn1,-194.5,-50.5,405.5
+      location: Spawn1,-191.5,-50.5,404.5
+  location: Spawn1,-189.50,-46.80,445.50
+  location: Spawn1,-176.50,-44.51,425.50
+-----8<-----
+[15:52:55] read /plugins/ChickenSMPBorderFix/config.yml: GET /files/contents?file=%2Fplugins%2FChickenSMPBorderFix%2Fconfig.yml -> 500 {"errors":[{"code":"DaemonConnectionExcept
+[15:52:55] read /plugins/ChickenSMPBoss/config.yml (29 chars, grep spawn1|spawn2)
+-----8<-----
+  ignore-protection: [Spawn1]
+-----8<-----
+[15:52:56] read /plugins/ChickenSMPCPvP/config.yml (31 chars, grep spawn1|spawn2)
+-----8<-----
+no-warmup-worlds: [Spawn1, afk]
+-----8<-----
+[15:52:56] read /plugins/ChickenSMPChickenRun/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn1
+-----8<-----
+[15:52:56] read /plugins/ChickenSMPDuels/config.yml (53 chars, grep spawn1|spawn2)
+-----8<-----
+spawn: {world: Spawn1, x: -187.5, y: -52.0, z: 425.5}
+-----8<-----
+[15:52:56] read /plugins/ChickenSMPDungeons/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn1
+-----8<-----
+[15:52:56] read /plugins/ChickenSMPEvents/config.yml (32 chars, grep spawn1|spawn2)
+-----8<-----
+fallback-worlds: [Spawn1, world]
+-----8<-----
+[15:52:56] read /plugins/ChickenSMPExtras/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:52:57] read /plugins/ChickenSMPGifts/config.yml (13 chars, grep spawn1|spawn2)
+-----8<-----
+world: Spawn1
+-----8<-----
+[15:52:57] read /plugins/ChickenSMPLagGuard/config.yml (24 chars, grep spawn1|spawn2)
+-----8<-----
+ignored-worlds: [Spawn1]
+-----8<-----
+[15:52:57] read /plugins/ChickenSMPMiniGames/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn1
+-----8<-----
+[15:52:57] read /plugins/ChickenSMPNewYear/config.yml (17 chars, grep spawn1|spawn2)
+-----8<-----
+  world: "Spawn1"
+-----8<-----
+[15:52:57] read /plugins/ChickenSMPNpcFX/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:52:57] read /plugins/ChickenSMPStatues/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn1
+-----8<-----
+[15:52:58] read /plugins/ChickenSMPStocks/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn1
+-----8<-----
+[15:52:58] read /plugins/ChickenSMPTeamColor/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:52:58] read /plugins/ChickenSMPWinter/config.yml (13 chars, grep spawn1|spawn2)
+-----8<-----
+world: Spawn1
+-----8<-----
+[15:52:58] read /plugins/ChickenSMPWorldLoader/config.yml (10 chars, grep spawn1|spawn2)
+-----8<-----
+  - Spawn1
+-----8<-----
+[15:52:58] read /plugins/ChickenSMPLogo/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:52:58] read /plugins/ChickenSMPKillEffects/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:52:59] read /plugins/CheatGuard/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:52:59] read /plugins/CookieClicker/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:52:59] read /plugins/CoinFlip/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:52:59] read /plugins/RtpLock/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:53:00] read /plugins/RayGuard/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:53:00] read /plugins/Tidal/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:53:00] read /plugins/SimpleScore/scoreboards.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:53:00] read /plugins/SimpleScore/config.yml (81 chars, grep spawn1|spawn2)
+-----8<-----
+  '(?i)^(world|world_nether|world_the_end|spawn1|afk)$': [ 'bedrock', 'default' ]
+-----8<-----
+[15:53:00] read /plugins/TAB/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:53:01] read /plugins/Multiverse-Inventories/groups.yml (12 chars, grep spawn1|spawn2)
+-----8<-----
+    - spawn1
+-----8<-----
+[15:53:01] read /plugins/Multiverse-Portals/portals.yml (141 chars, grep spawn1|spawn2)
+-----8<-----
+  spawn2_dungeon:
+    location: Spawn2:-28.0,65.0,-43.0:-24.0,69.0,-42.0
+  spawn2_event:
+    location: Spawn2:24.0,65.0,-43.0:28.0,69.0,-42.0
+-----8<-----
+[15:53:01] read /plugins/Multiverse-Core/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:53:01] read /plugins/EconomyCore/economy/config.yml: GET /files/contents?file=%2Fplugins%2FEconomyCore%2Feconomy%2Fconfig.yml -> 500 {"errors":[{"code":"DaemonConnectionExce
+[15:53:02] read /plugins/EconomyCore/economy/rtp/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:53:02] read /plugins/EconomyCore/economy/rtpqueue/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:53:02] read /plugins/EconomyCore/economy/rtpzone/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:53:02] read /plugins/EconomyCore/economy/homes/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:53:02] read /plugins/EconomyCore/economy/combat/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:53:02] read /plugins/Crates/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
+[15:53:03] read /plugins/ChickenQuests/config.yml (0 chars, grep spawn1|spawn2)
+-----8<-----
+
+-----8<-----
