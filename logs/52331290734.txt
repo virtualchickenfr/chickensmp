@@ -1,0 +1,60 @@
+run 52331290734 – Spawn2: scoreboard etc. (additions only, spawn not switched)
+
+[15:57:29] server state: running, ram 5.5 GB, disk 65.3 GB
+[15:57:30] backup /plugins/SimpleScore/config.yml -> /plugins/SimpleScore/config.yml.bak-2026-12-28-spawn2
+[15:57:31] backup /plugins/ChickenSMPLagGuard/config.yml -> /plugins/ChickenSMPLagGuard/config.yml.bak-2026-12-28-spawn2
+[15:57:31] backup /plugins/ChickenSMPWorldLoader/config.yml -> /plugins/ChickenSMPWorldLoader/config.yml.bak-2026-12-28-spawn2
+[15:57:32] backup /plugins/Multiverse-Inventories/groups.yml -> /plugins/Multiverse-Inventories/groups.yml.bak-2026-12-28-spawn2
+[15:57:32] replace /plugins/SimpleScore/config.yml: world_the_end\|spawn1\|afk\) -> world_the_end|spawn1|spawn2|afk)
+[15:57:33] replace /plugins/ChickenSMPLagGuard/config.yml: ^ignored-worlds: \[Spawn1\] -> ignored-worlds: [Spawn1, Spawn2]
+[15:57:33] replace /plugins/ChickenSMPWorldLoader/config.yml: ^  - Spawn1$ ->   - Spawn1
+  - Spawn2
+[15:57:33] replace /plugins/Multiverse-Inventories/groups.yml: ^    - spawn1$ ->     - spawn1
+    - spawn2
+[15:57:35] > simplescore reload
+    execute in minecraft:overworld run data get entity CarbonCPVP Pos
+    [16:57:33 INFO]: ADMIN » Added $500K to Vauzet. New balance: $8.01M.
+    [16:57:33 INFO]: KEYS » add 1 plus key(s) for Vauzet. Balance: 6.
+    [16:57:33 INFO]: CarbonCPVP has the following entity data: [356.6821451365591d, 135.07202871614427d, 1545.6542271060491d]
+    simplescore reload
+    [16:57:34 INFO]: [SimpleScore] Reloading plugin...
+    [16:57:34 INFO]: [SimpleScore] Plugin reloaded.
+    execute in minecraft:overworld run data get entity CarbonCPVP Dimension
+    [16:57:34 INFO]: CarbonCPVP has the following entity data: "minecraft:overworld"
+    antiflood status
+    [16:57:35 INFO]: ANTIFLOOD » Throttled chunks: 0
+    [16:57:35 INFO]: Stopped since the start: 0 flows, 0 buckets, 0 sources
+[15:57:38] waited 3s
+    tps
+    [16:57:35 INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 20.0
+    [16:57:35 INFO]: [ChickenSMPAuth] Premium account verified: DuckWhitAKnife (a6ae6b01-9f3c-4944-b240-f3aa224a223d)
+    [16:57:35 INFO]: UUID of player DuckWhitAKnife is a6ae6b01-9f3c-4944-b240-f3aa224a223d
+    [16:57:37 INFO]: ADMIN » Added $9K to Arian1402. New balance: $47.82M.
+    [16:57:37 INFO]: ADMIN » Added 35 shards to Arian1402. New total: 2K.
+    [16:57:37 INFO]: KEYS » add 2 basic key(s) for Arian1402. Balance: 21.
+[15:57:39] read /plugins/SimpleScore/config.yml (88 chars, grep spawn2)
+-----8<-----
+  '(?i)^(world|world_nether|world_the_end|spawn1|spawn2|afk)$': [ 'bedrock', 'default' ]
+-----8<-----
+[15:57:39] read /plugins/ChickenSMPWorldLoader/config.yml (21 chars, grep spawn)
+-----8<-----
+  - Spawn1
+  - Spawn2
+-----8<-----
+[15:57:40] read /plugins/Multiverse-Inventories/groups.yml (25 chars, grep spawn)
+-----8<-----
+    - spawn1
+    - spawn2
+-----8<-----
+[15:57:40] read /plugins/ChickenSMPSpawn/data.yml (95 chars)
+-----8<-----
+spawn:
+  world: Spawn1
+  x: -173.5
+  y: -51.0
+  z: 423.5
+  yaw: 90.0
+  pitch: 0.0
+players: 301
+
+-----8<-----
