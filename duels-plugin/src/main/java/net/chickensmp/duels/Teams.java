@@ -85,6 +85,7 @@ final class Teams {
         }
         if (!ready(p)) return;
         queue.remove(u);
+        t.forEach(pl.ffa::drop);
         queue.put(u, n);
         tell(t, n == 1 ? pl.msg("queue-join") : pl.msg("queue-join-team", "%mode%", n + "v" + n, "%count%", waiting(n) + "/" + 2 * n));
         p.playSound(p.getLocation(), Sound.BLOCK_NOTE_BLOCK_PLING, 0.7f, 1.4f);
@@ -98,12 +99,13 @@ final class Teams {
         }
     }
 
-    private void unqueue(UUID leader) { if (queue.remove(leader) != null) tell(of(leader), pl.msg("queue-leave")); }
+    void unqueue(UUID leader) { if (queue.remove(leader) != null) tell(of(leader), pl.msg("queue-leave")); }
 
     /** /duel leave: first the queue, then the team. */
     void leave(Player p) {
         UUID u = p.getUniqueId(), l = leader(u);
-        if (queue.containsKey(l)) unqueue(l);
+        if (pl.ffa.has(u)) pl.ffa.leave(p);
+        else if (queue.containsKey(l)) unqueue(l);
         else if (teams.containsKey(u)) leaveTeam(p);
         else pl.fail(p, "nothing");
     }
@@ -301,6 +303,7 @@ final class Teams {
     /** A duel starts: no more waiting and no open challenges. The team stays together. */
     void drop(UUID u) {
         queue.remove(u);
+        pl.ffa.drop(u);
         clear(u);
     }
 

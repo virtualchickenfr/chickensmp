@@ -224,7 +224,7 @@ final class Guard implements Listener {
         Duel d = of(p);
         if (d == null) return;
         switch (d.state) {
-            case LOADING -> d.cancel(false);
+            case LOADING -> { if (d.ffa) d.skip(u); else d.cancel(false); }
             case COUNTDOWN, FIGHT -> {
                 if (server) d.cancel(true);
                 else if (!p.isDead()) {

@@ -226,7 +226,7 @@ final class Arena {
     }
 
     /** Spots on opposite sides, looking at each other: [side][player]. Team members stand next to each other. */
-    Location[][] spots(int n) {
+    List<Location[]> spots(int n) {
         ThreadLocalRandom rnd = ThreadLocalRandom.current();
         for (int i = 0; i < 400; i++) {
             double a = rnd.nextDouble(Math.PI * 2), d = r * (i < 250 ? rnd.nextDouble(0.55, 0.75) : rnd.nextDouble(0.2, 0.8));
@@ -236,7 +236,27 @@ final class Arena {
                 l.setDirection(s[1 - k][0].toVector().subtract(l.toVector()));
                 l.setPitch(0);
             }
-            return s;
+            return List.of(s);
+        }
+        return null;
+    }
+
+    /** Spots for an FFA: all around the middle, everybody as far away from the next one as possible. */
+    List<Location[]> ring(int n) {
+        ThreadLocalRandom rnd = ThreadLocalRandom.current();
+        double step = Math.PI * 2 / n;
+        for (int i = 0; i < 60; i++) {
+            double a = rnd.nextDouble(Math.PI * 2);
+            List<Location[]> l = new ArrayList<>();
+            for (int k = 0; k < n; k++) {
+                Location s = null;
+                for (int t = 0; t < 40 && s == null; t++) s = spot(a + k * step + rnd.nextDouble(-0.2, 0.2) * step, r * rnd.nextDouble(i < 40 ? 0.6 : 0.45, 0.82));
+                if (s == null) break;
+                s.setDirection(new org.bukkit.util.Vector(cx + 0.5 - s.getX(), 0, cz + 0.5 - s.getZ()));
+                s.setPitch(0);
+                l.add(new Location[] {s});
+            }
+            if (l.size() == n) return l;
         }
         return null;
     }

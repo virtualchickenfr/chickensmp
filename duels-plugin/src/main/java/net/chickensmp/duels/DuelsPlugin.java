@@ -37,13 +37,15 @@ import org.bukkit.metadata.MetadataValue;
 import org.bukkit.persistence.PersistentDataType;
 import org.bukkit.plugin.java.JavaPlugin;
 
-/** /duel: 1v1, 2v2 and 3v3 with your own items in a big natural arena, with no way out before it is decided. */
+/** /duel: 1v1, 2v2, 3v3 and FFA with your own items in a big natural arena, with no way out before it is decided. */
 public final class DuelsPlugin extends JavaPlugin {
     private static final LegacyComponentSerializer LEGACY = LegacyComponentSerializer.builder().character('&').hexColors().build();
     World world;
     Stats stats;
     Screens screens;
     Teams teams;
+    Ffa ffa;
+    Loot loot;
     private NamespacedKey dropKey;
     boolean stopping;
     final List<Arena> arenas = new ArrayList<>();
@@ -62,6 +64,9 @@ public final class DuelsPlugin extends JavaPlugin {
         stats = new Stats(this);
         screens = new Screens(this);
         teams = new Teams(this);
+        ffa = new Ffa(this);
+        loot = new Loot(this);
+        getServer().getPluginManager().registerEvents(loot, this);
         dropKey = new NamespacedKey(this, "dropper");
         world = new WorldCreator(getConfig().getString("world", "chickensmp_duels")).seed(getConfig().getLong("seed")).generateStructures(false).createWorld();
         rules(world);
@@ -80,6 +85,7 @@ public final class DuelsPlugin extends JavaPlugin {
         Bukkit.getScheduler().runTaskTimer(this, () -> new HashSet<>(duels.values()).forEach(Duel::second), 20L, 20L);
         Bukkit.getScheduler().runTaskTimer(this, () -> new HashSet<>(duels.values()).forEach(Duel::watch), 1L, 1L);
         Bukkit.getScheduler().runTaskTimer(this, () -> new HashSet<>(duels.values()).forEach(Duel::marks), 4L, 4L);
+        Bukkit.getScheduler().runTaskTimer(this, ffa::second, 20L, 20L);
         Bukkit.getScheduler().runTaskTimer(this, this::tidy, 100L, 100L);
         Bukkit.getScheduler().runTaskLater(this, this::buildNext, 100L);
         for (Player p : Bukkit.getOnlinePlayers()) welcome(p);
@@ -214,7 +220,7 @@ public final class DuelsPlugin extends JavaPlugin {
     boolean begin(List<UUID> a, List<UUID> b) {
         Arena arena = freeArena();
         if (arena == null) return false;
-        Duel d = new Duel(this, arena, a, b);
+        Duel d = new Duel(this, arena, false, List.of(a, b));
         List<UUID> all = new ArrayList<>(a);
         all.addAll(b);
         for (UUID u : all) {
@@ -227,6 +233,20 @@ public final class DuelsPlugin extends JavaPlugin {
             Bukkit.getPlayer(u).sendMessage(own.size() == 1 ? msg("found", "%player%", foes) : msg("found-team", "%mode%", d.size() + "v" + d.size(), "%team%", mates, "%player%", foes));
         }
         getLogger().info("Duel " + String.join(", ", a.stream().map(this::name).toList()) + " vs " + String.join(", ", b.stream().map(this::name).toList()) + " in " + arena.id);
+        d.begin();
+        return true;
+    }
+
+    boolean beginFfa(List<UUID> l) {
+        Arena arena = freeArena();
+        if (arena == null) return false;
+        Duel d = new Duel(this, arena, true, l.stream().map(List::of).toList());
+        for (UUID u : l) {
+            teams.drop(u);
+            duels.put(u, d);
+        }
+        for (UUID u : l) Bukkit.getPlayer(u).sendMessage(msg("ffa-found", "%count%", String.valueOf(l.size()), "%team%", teams.names(l.stream().filter(x -> !x.equals(u)).toList())));
+        getLogger().info("FFA " + String.join(", ", l.stream().map(this::name).toList()) + " in " + arena.id);
         d.begin();
         return true;
     }
@@ -360,7 +380,9 @@ public final class DuelsPlugin extends JavaPlugin {
         }
         switch (sub) {
             case "" -> screens.main(p);
-            case "queue" -> teams.queue(p, a.length > 1 ? Teams.mode(a[1]) : 0);
+            case "ffa" -> ffa.toggle(p);
+            case "loot" -> loot.open(p);
+            case "queue" -> { if (a.length > 1 && a[1].equalsIgnoreCase("ffa")) ffa.toggle(p); else teams.queue(p, a.length > 1 ? Teams.mode(a[1]) : 0); }
             case "1v1", "2v2", "3v3" -> teams.queue(p, Teams.mode(sub));
             case "leave" -> teams.leave(p);
             case "accept" -> { if (a.length < 2) fail(p, "no-request"); else teams.accept(p, a[1]); }
@@ -396,7 +418,7 @@ public final class DuelsPlugin extends JavaPlugin {
                 }
             }
             default -> {
-                s.sendMessage(color(raw("prefix") + "Queue &#FCE300" + teams.waiting() + "&f, duels &#FCE300" + new HashSet<>(duels.values()).size()));
+                s.sendMessage(color(raw("prefix") + "Queue &#FCE300" + teams.waiting() + "&f, FFA &#FCE300" + ffa.status() + "&f, duels &#FCE300" + new HashSet<>(duels.values()).size()));
                 for (Arena x : arenas) s.sendMessage(color("&f" + x.id + " &7" + x.state + " " + x.cx + " " + (x.floor + 8) + " " + x.cz + ", floor " + x.floor + ", wall " + x.wallTop + ", roof " + x.roof));
             }
         }
@@ -408,12 +430,12 @@ public final class DuelsPlugin extends JavaPlugin {
         if (c.getName().equals("draw")) return l;
         boolean admin = s.hasPermission("chickensmp.duels.admin");
         if (a.length == 1) {
-            l.addAll(List.of("queue", "2v2", "3v3", "team", "invite", "leave", "top"));
+            l.addAll(List.of("queue", "2v2", "3v3", "ffa", "loot", "team", "invite", "leave", "top"));
             if (admin) l.add("admin");
             for (Player p : Bukkit.getOnlinePlayers()) if (p != s && (!(s instanceof Player v) || v.canSee(p))) l.add(p.getName());
         } else if (a.length == 2 && admin && a[0].equalsIgnoreCase("admin")) l.addAll(List.of("status", "cancel", "tp", "reload"));
         else if (a.length == 3 && admin && a[1].equalsIgnoreCase("tp")) arenas.forEach(x -> l.add(x.id));
-        else if (a.length == 2 && a[0].equalsIgnoreCase("queue")) l.addAll(List.of("1v1", "2v2", "3v3"));
+        else if (a.length == 2 && a[0].equalsIgnoreCase("queue")) l.addAll(List.of("1v1", "2v2", "3v3", "ffa"));
         else if (a.length == 2 && a[0].equalsIgnoreCase("invite")) for (Player p : Bukkit.getOnlinePlayers()) if (p != s && (!(s instanceof Player v) || v.canSee(p))) l.add(p.getName());
         String t = a[a.length - 1].toLowerCase(Locale.ROOT);
         l.removeIf(x -> !x.toLowerCase(Locale.ROOT).startsWith(t));

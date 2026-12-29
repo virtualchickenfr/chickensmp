@@ -2,6 +2,20 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2026-12-30a"
+    title: "DUEL FFA"
+    date: "30 December 2026"
+    entries:
+      - icon: netherite_axe
+        name: "EVERYONE AGAINST EVERYONE"
+        text:
+          - "Join with &#FCE300/duel ffa&7. With 3 players a"
+          - "one minute timer starts, up to 12 can join."
+      - icon: chest
+        name: "THE LAST ONE TAKES IT ALL"
+        text:
+          - "You fight with your own items. What the winner"
+          - "can't carry waits in &#FCE300/duel loot&7."
   - id: "2026-12-29a"
     title: "SELL AXE"
     date: "29 December 2026"

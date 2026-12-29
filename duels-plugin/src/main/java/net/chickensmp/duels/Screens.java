@@ -30,6 +30,7 @@ final class Screens {
         List<UUID> t = pl.teams.of(u);
         List<DialogBody> body = List.of(text("&fFight with &#FCE300your own items&f. The losing side drops everything.\n&fNo way out until one side wins, logging out is a loss."
             + "\n&fWins &#00FC00" + r.wins() + "   &fLosses &#FC0000" + r.losses() + "   &fStreak &#FCE300" + r.streak()
+            + "\n&fFFA: everyone against everyone. " + pl.ffa.line()
             + (t.size() == 1 ? "" : "\n&fTeam &#00FC99" + pl.teams.names(t))));
         List<DialogInput> in = List.of(DialogInput.text("player", pl.color("&fPlayer name")).width(200).maxLength(20).initial("").build());
         List<ActionButton> b = new ArrayList<>();
@@ -37,9 +38,11 @@ final class Screens {
             int m = n;
             b.add(button((q == n ? "&#FC0000Leave " : "&#00FC00Play ") + n + "v" + n, (x, v) -> pl.teams.queue(x, m)));
         }
+        b.add(button(pl.ffa.has(u) ? "&#FC0000Leave FFA" : "&#00FC00Play FFA", (x, v) -> pl.ffa.toggle(x)));
         b.add(button("&#FCE300Challenge", (x, v) -> { if (v == null || v.isBlank()) main(x); else pl.teams.challenge(x, v.trim()); }));
         b.add(button("&#00FC99Your team", (x, v) -> team(x)));
         b.add(button("&#00A4FCTop duelists", (x, v) -> top(x)));
+        if (pl.loot.has(u)) b.add(button("&#FCE300Your loot", (x, v) -> pl.loot.open(x)));
         show(p, "&#FC0000&lDUELS", body, in, b, 3, button("&fClose", (x, v) -> { }));
     }
 
