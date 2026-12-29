@@ -1,0 +1,45 @@
+run 52634816937 – ffa after restart
+
+[23:14:57] server state: running, ram 3.5 GB, disk 65.4 GB
+[23:14:59] > duel admin status
+    duel admin status
+    [00:14:57 INFO]: DUELS » Queue 0, FFA 0, duels 0
+    [00:14:57 INFO]: flowers FREE -17272 62 -19336, floor 54, wall 102, roof 108
+    [00:14:57 INFO]: canyon FREE 11336 95 17048, floor 87, wall 146, roof 152
+    [00:14:57 INFO]: ice FREE -19416 60 -12008, floor 52, wall 99, roof 105
+    [00:14:57 INFO]: savanna FREE 9976 65 -17512, floor 57, wall 104, roof 110
+    [00:14:57 INFO]: snow FREE 6008 62 7816, floor 54, wall 99, roof 105
+    [00:14:58 INFO]: Medium10 issued server command: /craft
+[23:15:01] > chickencore
+    chickencore
+    [00:14:59 INFO]: ChickenSMPCore 1.0.0: 36 of 36 modules are on.
+[23:15:02] > tps
+    tps
+    [00:15:01 INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 20.0
+[23:15:03] read /logs/latest.log (5455 chars, grep ^(?!.*\d+\.\d+\.\d+\.\d+).*(ChickenSMPDuels|36 of 36|modules are on|/ERROR|Done \(|^\s+at net\.chicken))
+-----8<-----
+[00:10:18] [Paper Plugin Remapper Thread - 1/INFO]: [PluginRemapper] Remapping plugin 'plugins/ChickenSMPDuels.jar'...
+[00:10:19] [Paper Plugin Remapper Thread - 1/INFO]: [PluginRemapper] Done remapping plugin 'plugins/ChickenSMPDuels.jar' in 445ms.
+ - AttributeSwapFixer (1.0), Auction (1.0.22), AxiomPaper (6.0.1+1.21.11), CheatGuard (1.2.4), ChickenSMPAC (2.2.0), ChickenSMPAC-plus (1.12.0), ChickenSMPAdmin (1.1.0), ChickenSMPAirdrop (1.1.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPBoards (1.25.2), ChickenSMPBoss (1.0.5), ChickenSMPCPvP (1.2.1), ChickenSMPCore (1.0.0), ChickenSMPDuels (1.3.0), ChickenSMPDungeons (1.13.0), ChickenSMPEvents (1.17.0), ChickenSMPGifts (1.1.1), ChickenSMPKillEffects (5.0.1), ChickenSMPLagerBot (1.2.0), ChickenSMPNewYear (1.0.0), ChickenSMPPackHost (1.3.0), ChickenSMPShield (1.1.0), ChickenSMPWebAdmin (1.1.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.0.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.2), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), OrbitalStrikeCannon (7.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
+[00:10:36] [Server thread/INFO]: [ChickenSMPDuels] Loading server plugin ChickenSMPDuels v1.3.0
+[00:10:45] [Server thread/ERROR]: [Multiverse-Core] Failed to autoload world 'chickensmp_event_smy399e47': Failure{reason=WORLD_FOLDER_INVALID}: World 'chickensmp_event_smy399e47' folder contents does not seem to be a valid world! Make sure it contains the correct world structure of data and region folders.
+[00:10:49] [Server thread/INFO]: [ChickenSMPDuels] Enabling ChickenSMPDuels v1.3.0
+[00:10:50] [Server thread/INFO]: [ChickenSMPCore] 36 of 36 modules are on.
+[00:10:50] [Server thread/ERROR]: Couldn't load file/orbital-strike-cannon.zip pack metadata: Pack declares support for version newer than 81, but is missing mandatory fields min_format and max_format
+[00:10:52] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:nuke_1_aim_old' from 'orbital:recipe/nuke_1_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
+[00:10:52] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:nuke_1_old' from 'orbital:recipe/nuke_1_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
+[00:10:52] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:nuke_2_aim_old' from 'orbital:recipe/nuke_2_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
+[00:10:52] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:nuke_2_old' from 'orbital:recipe/nuke_2_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
+[00:10:52] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:nuke_3_aim_old' from 'orbital:recipe/nuke_3_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
+[00:10:52] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:nuke_3_old' from 'orbital:recipe/nuke_3_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
+[00:10:52] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:stab_1_aim_old' from 'orbital:recipe/stab_1_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
+[00:10:52] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:stab_1_old' from 'orbital:recipe/stab_1_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
+[00:10:52] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:stab_2_aim_old' from 'orbital:recipe/stab_2_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
+[00:10:52] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:stab_2_old' from 'orbital:recipe/stab_2_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
+[00:10:52] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:stab_3_aim_old' from 'orbital:recipe/stab_3_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
+[00:10:52] [Worker-Main-1/ERROR]: Couldn't parse data file 'orbital:stab_3_old' from 'orbital:recipe/stab_3_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
+[00:10:53] [Server thread/ERROR]: Failed to load function orbital:gr_1_21_6
+[00:11:01] [Server thread/INFO]: [Geyser-Spigot] Done (4.416s)! Run /geyser help for help!
+[00:11:03] [Server thread/INFO]: Done (46.304s)! For help, type "help"
+[00:14:59] [Server thread/INFO]: ChickenSMPCore 1.0.0: 36 of 36 modules are on.
+-----8<-----
