@@ -1,0 +1,70 @@
+run 52570199442 – duels 1.3.0 upload
+
+[17:02:49] server state: running, ram 6.6 GB, disk 65.4 GB
+[17:02:51] waiting for files, key 465096597dd694bf
+[17:03:14] /plugins/ChickenSMPDuels.jar.ready: 89395 bytes, arrived unchanged
+[17:03:14] sha1 /plugins/ChickenSMPDuels.jar.ready bd1e0223c3dd549d7db4ff5291cd5cb400f2b217 89395
+[17:03:16] sha1 /plugins/ChickenSMPDuels.jar 14b9cf8a381d2fa95f6e40ea69783da23c711df4 76000
+[17:03:16] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2026-12-29
+[17:03:17] replace /plugins/ChickenSMPExtras/updates.yml: updates:\n  - id: "2026-12-29a"\n -> updates:
+  - id: "2026-12-30a"
+    title: "DUEL FFA"
+    date: "30 December 2026"
+    entries:
+      - icon: netherite_axe
+        name: "EVERYONE AGAINST EVERYONE"
+        text:
+          - "Join with &#FCE300/duel ffa&7. With 3 players a"
+          - "one minute timer starts, up to 12 can join."
+      - icon: chest
+        name: "THE LAST ONE TAKES IT ALL"
+        text:
+          - "You fight with your own items. What the winner"
+          - "can't carry waits in &#FCE300/duel loot&7."
+  - id: "2026-12-29a"
+
+[17:03:17] read /plugins/ChickenSMPExtras/updates.yml (662 chars, grep id:|title:)
+-----8<-----
+  - id: "2026-12-30a"
+    title: "DUEL FFA"
+  - id: "2026-12-29a"
+    title: "SELL AXE"
+  - id: "2026-12-28c"
+    title: "EASY DUNGEONS"
+  - id: "2026-12-28b"
+    title: "TEAM DUELS"
+  - id: "2026-12-28a"
+    title: "NEW COMMANDS"
+  - id: "2026-12-27b"
+    title: "DEATH DROPS"
+  - id: "2026-12-27a"
+    title: "DUNGEON UPDATE"
+  - id: "2026-12-26b"
+    title: "DRAW IN DUELS"
+  - id: "2026-12-26a"
+    title: "EVENT FIX"
+  - id: "2026-12-25b"
+    title: "AIRDROPS"
+  - id: "2026-12-25"
+    title: "CRYSTAL PVP"
+  - id: "2026-12-24c"
+    title: "FASTER HOPPERS"
+  - id: "2026-12-24b"
+    title: "BLACKWOOD MANOR"
+  - id: "2026-12-23g"
+    title: "THE BIG UPDATE"
+-----8<-----
+[17:03:17] ls /plugins/ChickenSMPExtras
+           10042  2026-12-29T18:03  updates.yml.bak-2026-12-29
+            8255  2026-12-28T07:59  updates.yml.bak-2026-12-28
+            7822  2026-12-27T18:35  updates.yml.bak-2026-12-27b
+            6384  2026-12-26T11:22  updates.yml.bak-2026-12-26
+            5554  2026-12-25T14:12  updates.yml.bak-2026-12-25b
+            4728  2026-12-25T00:50  updates.yml.bak-2026-12-25
+            4446  2026-12-24T17:25  updates.yml.bak-2026-12-24
+            3165  2026-12-23T19:18  updates.yml.bak-2026-12-23f
+            2960  2026-12-23T17:57  updates.yml.bak-2026-12-23e
+           10526  2026-12-29T18:03  updates.yml
+             890  2026-12-24T17:54  config.yml.bak-2026-12-24
+             890  2026-12-22T22:39  config.yml.bak-2026-12-22-style
+            1049  2026-12-24T17:54  config.yml
