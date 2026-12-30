@@ -1,40 +1,62 @@
-run 52798598472 – who is at the old spawn
+run 52799112820 – old spawn -> new spawn
 
-[17:06:22] server state: running, ram 6.1 GB, disk 65.4 GB
-[17:06:24] > list
-    list
-    [18:06:23 INFO]: There are 15 of a max of 500 players online: Z4QO, .VentedOx8995, ItzNezy, LuxFyl, .SixBeatle8346, 2acceike, DuckWhitAKnife, ImZeno, LeBanAFK5, maibproarnoob, CarbonCPVP, Globetroper42, ItzRealFinley, LJ_7, Philextreme
-[17:06:26] > execute as @a at @s if dimension minecraft:spawn1 run data get entity @s Pos
-    execute as @a at @s if dimension minecraft:spawn1 run data get entity @s Pos
-    [18:06:26 INFO]: LuxFyl issued server command: /fish
-[17:06:26] ls /plugins/PlaceholderAPI/expansions
-           13805  2026-09-29T22:48  Expansion-statistic.jar
-           20218  2026-10-26T18:29  Expansion-server.jar
-           22463  2026-09-29T22:48  Expansion-player.jar
-           18961  2026-09-29T22:59  Expansion-luckperms.jar
-            4332  2026-12-21T15:44  ChickenStatsExpansion-1.1.0.jar
-            5557  2026-12-25T20:03  ChickenSpawn2SetupExpansion.jar.disabled
-            6001  2026-12-24T19:58  ChickenRelicEnchantExpansion.jar.disabled
-            4111  2026-12-21T15:45  ChickenPeakExpansion.jar
-            8217  2026-12-23T15:03  ChickenFishSellExpansion.jar
-[17:06:26] ls /plugins/ChickenSMPSpawn
-              95  2026-12-30T14:58  data.yml.bak-vor-spawn2
-              89  2026-12-30T18:00  data.yml
-            2342  2026-12-22T22:39  config.yml.bak-2026-12-22-style
-            2306  2026-11-22T14:23  config.yml.bak-2026-11-22
-            2303  2026-11-20T17:34  config.yml.bak-2026-11-20
-            2223  2026-11-18T16:01  config.yml.bak-2026-11-18
-            2321  2026-12-22T22:39  config.yml
-[17:06:28] > version PlaceholderAPI
-    version PlaceholderAPI
-    [18:06:26 INFO]: PlaceholderAPI version 2.12.3
-    An awesome placeholder provider!
-    Author: HelpChat
-[17:06:28] read /plugins/ChickenSMPDungeons/returns.yml (0 chars, grep Spawn1)
+[17:09:11] server state: running, ram 6.0 GB, disk 65.4 GB
+[17:09:15] /plugins/PlaceholderAPI/expansions/ChickenOldSpawnExpansion.jar: 4453 bytes, arrived unchanged
+[17:09:15] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/ea7f3d38a4ec1415b389ada0a5b4f81f51f7110e/ChickenOldSpawnExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenOldSpawnExpansion.jar
+[17:09:17] waited 2s
+    [18:09:16 INFO]: Globetroper42 issued server command: /fishing
+[17:09:17] sha1 /plugins/PlaceholderAPI/expansions/ChickenOldSpawnExpansion.jar 15798a54d796168a5398c87e35d85997e5108111 4453
+[17:09:17] read /plugins/ChickenSMPSpawn/data.yml (89 chars)
 -----8<-----
+spawn:
+  world: Spawn2
+  x: 0.5
+  y: 65.0
+  z: 14.5
+  yaw: 0.0
+  pitch: 0.0
+players: 353
 
 -----8<-----
-[17:06:28] read /plugins/ChickenSMPDuels/returns.yml (0 chars, grep Spawn1)
------8<-----
-
------8<-----
+[17:09:19] > papi reload
+    papi reload
+    [18:09:18 INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+    [18:09:18 INFO]: [PlaceholderAPI] Fetching available expansion information...
+    [18:09:18 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player ImZeno, which is not a valid number.
+    [18:09:18 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player ItzNezy, which is not a valid number.
+    [18:09:18 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player ItzRealFinley, which is not a valid number.
+    [18:09:18 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player .VentedOx8995, which is not a valid number.
+    [18:09:18 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player LuxFyl, which is not a valid number.
+    [18:09:18 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Philextreme, which is not a valid number.
+    [18:09:18 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player CarbonCPVP, which is not a valid number.
+    [18:09:18 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player DuckWhitAKnife, which is not a valid number.
+    [18:09:18 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player LJ_7, which is not a valid number.
+    [18:09:18 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player .SixBeatle8346, which is not a valid number.
+    [18:09:18 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Globetroper42, which is not a valid number.
+    [18:09:18 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player maibproarnoob, which is not a valid number.
+    [18:09:18 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Z4QO, which is not a valid number.
+    [18:09:18 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player 2acceike, which is not a valid number.
+    [18:09:18 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenfishsell [1.0.0]
+    [18:09:18 INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+    [18:09:18 WARN]: [PlaceholderAPI] Failed to load external expansion chickenpeak. Identifier is already in use.
+    [18:09:18 WARN]: [PlaceholderAPI] Cannot load expansion chickenpeak due to an unknown issue.
+    [18:09:18 WARN]: [PlaceholderAPI] Failed to load external expansion chickenstats. Identifier is already in use.
+    [18:09:18 WARN]: [PlaceholderAPI] Cannot load expansion chickenstats due to an unknown issue.
+    [18:09:18 INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
+    [18:09:18 INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+    [18:09:18 INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
+    [18:09:18 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenoldspawn [1.0.0]
+    [18:09:18 INFO]: 6 placeholder hook(s) registered!
+[17:09:24] waited 5s
+[17:09:26] > papi parse --null %chickenoldspawn_moved%
+    papi parse --null %chickenoldspawn_moved%
+    [18:09:24 INFO]: 0
+[17:09:28] > papi list
+    papi list
+    [18:09:26 INFO]: A total of 30 placeholder hook(s) are active: 
+    antilag, asl, chickenboard, chickenfishsell, chickennick, chickenoldspawn, chickenpeak, chickensmp, chickensmpac, chickenstats
+    coinflip, cookie, crate, crates, economy, grim, keyall, killeffects, lowestprefix, luckperms
+    multiverse-core, player, referral, server, simplescore, statistic, tab, teamcolor, tidal, voicechat
+[17:09:29] > tps
+    tps
+    [18:09:28 INFO]: TPS from last 1m, 5m, 15m: 20.0, 19.7, 19.8
