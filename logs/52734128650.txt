@@ -1,0 +1,98 @@
+run 52734128650 – scoreboard 1D
+
+[10:48:37] server state: running, ram 5.5 GB, disk 65.4 GB
+[10:48:38] replace /plugins/SimpleScore/scoreboards.yml: ^default:\r?\n[\s\S]*?(?=  # Hide scoreboard score numbers) -> default:
+  titles: '&#00A4FC&lCHICKENSMP'
+  scores:
+    14: ' '
+    13: '<head:%player_name%> &f%chickennick_name%%economy_tag%'
+    12: '&#00A4FC⚑ &#AAAAAA%teamcolor_name%'
+    11: '  '
+    10: '&#00FC00$$ &#AAAAAAMoney &#00FC00$$%economy_money%'
+    9: '&#A303F9✦ &#AAAAAAShards &#A303F9%economy_shards%'
+    8: '   '
+    7: '&#FC0000⚔ &#AAAAAAKills &#FC0000%economy_kills%'
+    6: '&#FC0000☠ &#AAAAAAK/D &#FC0000%chickenstats_kd%'
+    5: '&#FCE300⌚ &#AAAAAAPlaytime &#FCE300%economy_playtime%'
+    4: '    '
+    3: '&#AAAAAA%server_online% online &#555555• &#AAAAAA%economy_ping% ms'
+    2: '&#00A4FCstore.chickensmp.net'
+
+[10:48:40] > simplescore reload
+    [11:48:38 INFO]: Klopps_der_Mops issued server command: /sell
+    simplescore reload
+    [11:48:38 INFO]: [SimpleScore] Reloading plugin...
+    [11:48:38 INFO]: [SimpleScore] Plugin reloaded.
+[10:48:42] waited 2s
+    [11:48:41 INFO]: Klopps_der_Mops issued server command: /sell
+[10:48:42] read /plugins/SimpleScore/scoreboards.yml (1864 chars, grep ^default|^  titles|^    [0-9]+: |^[a-z]+)
+-----8<-----
+bedrock:
+  titles: '&#00A4FC&lCHICKENSMP'
+    9: '&#00A4FC%chickennick_plain%'
+    8: '&#00FC00Money &f$%economy_money%'
+    7: '&#A303F9Shards &f%economy_shards%'
+    6: '&#FC0000Kills &f%economy_kills%'
+    5: '&#F97603Deaths &f%economy_deaths%'
+    4: '&#FCE300Time &f%economy_playtime%'
+    3: '&#00A4FCOnline &f%server_online%'
+    2: '&#00FC00Keyall &f%keyall_timer%'
+    1: '&#FC00E3Ping &f%economy_ping%'
+    0: '&#00A4FCstore.chickensmp.net'
+default:
+  titles: '&#00A4FC&lCHICKENSMP'
+    14: ' '
+    13: '<head:%player_name%> &f%chickennick_name%%economy_tag%'
+    12: '&#00A4FC⚑ &#AAAAAA%teamcolor_name%'
+    11: '  '
+    10: '&#00FC00$ &#AAAAAAMoney &#00FC00$%economy_money%'
+    9: '&#A303F9✦ &#AAAAAAShards &#A303F9%economy_shards%'
+    8: '   '
+    7: '&#FC0000⚔ &#AAAAAAKills &#FC0000%economy_kills%'
+    6: '&#FC0000☠ &#AAAAAAK/D &#FC0000%chickenstats_kd%'
+    5: '&#FCE300⌚ &#AAAAAAPlaytime &#FCE300%economy_playtime%'
+    4: '    '
+    3: '&#AAAAAA%server_online% online &#555555• &#AAAAAA%economy_ping% ms'
+    2: '&#00A4FCstore.chickensmp.net'
+worldTheEnd:
+  titles:
+pvp:
+  titles:
+eventsBedrock:
+  titles: '&#00A4FC&lEVENTS'
+    9: ' '
+    8: '&#00FC99%player_name%'
+    7: '  '
+    6: '&#00A4FC⚑ &fJoin: &#FCE300/event'
+    5: '&#00A4FC● &fOnline: &#FCE300%server_online%'
+    4: '&#00A4FC⇄ &fPing: &#FCE300%economy_ping%'
+    3: '   '
+    2: '&7Leave: &#FCE300/event leave'
+    1: '    '
+    0: '&#00A4FCstore.chickensmp.net'
+events:
+  titles: ' '
+    12: '     '
+    11: '      '
+    10: ''
+    9: ' '
+    8: '&#00FC99%player_name%'
+    7: '  '
+    6: '&#00A4FC⚑ &fJoin: &#FCE300/event'
+    5: '&#00A4FC● &fOnline: &#FCE300%server_online%'
+    4: '&#00A4FC⇄ &fPing: &#FCE300%economy_ping%'
+    3: '   '
+    2: '&7Leave: &#FCE300/event leave'
+    1: '    '
+    0: '&#00A4FCstore.chickensmp.net'
+-----8<-----
+[10:48:44] read /logs/latest.log (261 chars, grep ^.11:(4[5-9]|5).*simplescore)
+-----8<-----
+[11:47:56] [Server thread/INFO]: [SimpleScore] Reloading plugin...
+[11:47:56] [Server thread/INFO]: [SimpleScore] Plugin reloaded.
+[11:48:38] [Server thread/INFO]: [SimpleScore] Reloading plugin...
+[11:48:38] [Server thread/INFO]: [SimpleScore] Plugin reloaded.
+-----8<-----
+[10:48:45] > list
+    list
+    [11:48:44 INFO]: There are 10 of a max of 500 players online: .VentedOx8995, Medium10, LJ_7, dreaaaaammmaaa, ItzNezy, Not_Kakashi7, LuxFyl, Klopps_der_Mops, Dxmyzy, ItzRealFinley
