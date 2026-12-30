@@ -80,7 +80,7 @@
  {
   "replace": "/plugins/ChickenSMPSpawn/data.yml",
   "from": "  world: Spawn1\r?\n  x: -173\\.5\r?\n  y: -51\\.0\r?\n  z: 423\\.5\r?\n  yaw: 90\\.0\r?\n  pitch: 0\\.0(?=\\s*$)",
-  "to": "  world: Spawn2\n  x: 0.5\n  y: 65.0\n  z: 14.5\n  yaw: 180.0\n  pitch: 0.0",
+  "to": "  world: Spawn2\n  x: 0.5\n  y: 65.0\n  z: 14.5\n  yaw: 0.0\n  pitch: 0.0",
   "flags": "m"
  },
  {
@@ -154,6 +154,21 @@
   "from": "\\s*$(?![\\s\\S])",
   "to": "\n\n# spawn2 begin\ncutscene:\n  join:\n    center:\n      world: Spawn2\n      x: 0.5\n      y: 65\n      z: 14.5\n    stops:\n    - {name: \"RANKS\", text: \"Plus, Titan, Mythic & Immortal perks\", x: -14.5, y: 65, z: 31.5}\n    - {name: \"MARKET\", text: \"Shop, auction house, orders and stocks\", x: 55.5, y: 65, z: 14.5}\n    - {name: \"RANDOM TELEPORT\", text: \"Jump into the wild and start your base\", x: 0.5, y: 68, z: 62.5}\n    - {name: \"CRATES\", text: \"Open crates with your keys\", x: 58.5, y: 68, z: 60.5}\n    - {name: \"FISHING\", text: \"Catch fish and sell them\", x: -38.5, y: 65, z: 52.5}\n    - {name: \"DUNGEONS & EVENTS\", text: \"Two portals north of the square\", x: 0.5, y: 65, z: -43.5}\nend-lock:\n  send-to-world: Spawn2\n# spawn2 end\n",
   "flags": ""
+ },
+ {
+  "copy": {
+   "path": "/plugins/ChickenSMPNewYear/config.yml",
+   "to": "config.yml.bak-vor-spawn2"
+  }
+ },
+ {
+  "replace": "/plugins/ChickenSMPNewYear/config.yml",
+  "from": "  enabled: true\\n  world: \"Spawn1\"\\n  x: -212\\.5\\n  y: -51\\.0\\n  z: 419\\.5\\n  yaw: -90\\.0",
+  "to": "  enabled: false\n  world: \"Spawn2\"\n  x: 0.5\n  y: 65.0\n  z: 44.5\n  yaw: 180.0",
+  "flags": ""
+ },
+ {
+  "cmd": "newyear reload"
  },
  {
   "cmd": "spawn reload"

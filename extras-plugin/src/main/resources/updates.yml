@@ -2,6 +2,25 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2026-12-30b"
+    title: "NEW SPAWN"
+    date: "30 December 2026"
+    entries:
+      - icon: cherry_sapling
+        name: "THREE TIMES BIGGER"
+        text:
+          - "A castle, a market street with all shops,"
+          - "a fishing lake and the crates in one hall."
+      - icon: end_crystal
+        name: "PVP ZONE"
+        text:
+          - "Everything outside the walls is PvP:"
+          - "an arena, ruins and a bamboo forest."
+      - icon: netherite_sword
+        name: "CRIMSON CRATE"
+        text:
+          - "New items: Crimson Blade, Crimson Mace and"
+          - "Crimson Breaker, more crystals and apples."
   - id: "2026-12-30a"
     title: "DUEL FFA"
     date: "30 December 2026"

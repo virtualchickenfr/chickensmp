@@ -1,0 +1,120 @@
+  s2_sky_logo:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 0.5
+      y: 82.0
+      z: 70.0
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 200
+    visibility: ALL
+    persistent: true
+    scale_x: 11.0
+    scale_y: 11.0
+    scale_z: 11.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&f'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_sky_text:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 0.5
+      y: 79.3
+      z: 70.0
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: 200
+    visibility: ALL
+    persistent: true
+    scale_x: 8.0
+    scale_y: 8.0
+    scale_z: 8.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#FCE300&lchickensmp.net'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_sky_logo_back:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 0.5
+      y: 82.0
+      z: 70.05
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 200
+    visibility: ALL
+    persistent: true
+    scale_x: 11.0
+    scale_y: 11.0
+    scale_z: 11.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&f'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_sky_text_back:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 0.5
+      y: 79.3
+      z: 70.05
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 200
+    visibility: ALL
+    persistent: true
+    scale_x: 8.0
+    scale_y: 8.0
+    scale_z: 8.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#FCE300&lchickensmp.net'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent

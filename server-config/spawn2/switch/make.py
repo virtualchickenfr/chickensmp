@@ -6,7 +6,7 @@ def block(head, old, new):
     """replace the coordinates in a yaml block; old/new = list of 'key: value' lines in order"""
     return head, old, new
 E = [  # file, old lines, new lines (both without regex)
- ('ChickenSMPSpawn/data.yml', ['  world: Spawn1', '  x: -173.5', '  y: -51.0', '  z: 423.5', '  yaw: 90.0', '  pitch: 0.0'], ['  world: Spawn2', '  x: 0.5', '  y: 65.0', '  z: 14.5', '  yaw: 180.0', '  pitch: 0.0']),
+ ('ChickenSMPSpawn/data.yml', ['  world: Spawn1', '  x: -173.5', '  y: -51.0', '  z: 423.5', '  yaw: 90.0', '  pitch: 0.0'], ['  world: Spawn2', '  x: 0.5', '  y: 65.0', '  z: 14.5', '  yaw: 0.0', '  pitch: 0.0']),
  ('ChickenSMPChickenRun/config.yml', ['  world: Spawn1', '  x: -170.22', '  y: -51.0', '  z: 423.47'], ['  world: Spawn2', '  x: 0.5', '  y: 65.0', '  z: 14.5']),
  ('ChickenSMPChickenRun/config.yml', ['  arena-radius: 28.0'], ['  arena-radius: 22.0']),
  ('ChickenSMPMiniGames/config.yml', ['  world: Spawn1', '  x: -170.22', '  y: -51.0', '  z: 423.47', '  radius: 28'], ['  world: Spawn2', '  x: 0.5', '  y: 65.0', '  z: 14.5', '  radius: 22']),
@@ -48,8 +48,12 @@ on = [{'cmd': 'list'}, {'wait': 1}]
 on += [{'copy': {'path': P + f, 'to': name(f)}} for f in files]
 on += [rep(*e) for e in E] + [dungeon_on]
 on += [{'replace': P + 'ChickenSMPAC-plus/config.yml', 'from': r'\s*$(?![\s\S])', 'to': '\n' + TOUR, 'flags': ''}]
+# New Year: no clock at the new spawn (owner, 30 Dec), only the fireworks move
+NY = P + 'ChickenSMPNewYear/config.yml'
+on += [{'copy': {'path': NY, 'to': 'config.yml.bak-' + BAK}}, {'replace': NY, 'from': r'  enabled: true\n  world: "Spawn1"\n  x: -212\.5\n  y: -51\.0\n  z: 419\.5\n  yaw: -90\.0', 'to': '  enabled: false\n  world: "Spawn2"\n  x: 0.5\n  y: 65.0\n  z: 44.5\n  yaw: 180.0', 'flags': ''}, {'cmd': 'newyear reload'}]
+off_ny = [{'replace': NY, 'from': r'  enabled: false\n  world: "Spawn2"\n  x: 0\.5\n  y: 65\.0\n  z: 44\.5\n  yaw: 180\.0', 'to': '  enabled: true\n  world: "Spawn1"\n  x: -212.5\n  y: -51.0\n  z: 419.5\n  yaw: -90.0', 'flags': ''}, {'cmd': 'newyear reload'}]
 on += [{'cmd': 'spawn reload'}, {'wait': 2}] + [{'read': P + f, 'grep': 'spawn1|spawn2'} for f in files]
-off = [rep(f, b, a) for f, a, b in E]
+off = off_ny + [rep(f, b, a) for f, a, b in E]
 off += [{'replace': P + 'ChickenSMPAC-plus/config.yml', 'from': r'\n*# spawn2 begin[\s\S]*# spawn2 end\n?', 'to': '\n', 'flags': ''}]
 off += [{'replace': P + 'ChickenSMPDungeons/config.yml', 'from': dungeon_on['from'], 'flags': 'm', 'to': '@DUNGEON_OLD@'}]
 off += [{'cmd': 'spawn reload'}, {'wait': 2}] + [{'read': P + f, 'grep': 'spawn1|spawn2'} for f in files]

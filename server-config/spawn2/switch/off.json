@@ -1,7 +1,16 @@
 [
  {
+  "replace": "/plugins/ChickenSMPNewYear/config.yml",
+  "from": "  enabled: false\\n  world: \"Spawn2\"\\n  x: 0\\.5\\n  y: 65\\.0\\n  z: 44\\.5\\n  yaw: 180\\.0",
+  "to": "  enabled: true\n  world: \"Spawn1\"\n  x: -212.5\n  y: -51.0\n  z: 419.5\n  yaw: -90.0",
+  "flags": ""
+ },
+ {
+  "cmd": "newyear reload"
+ },
+ {
   "replace": "/plugins/ChickenSMPSpawn/data.yml",
-  "from": "  world: Spawn2\r?\n  x: 0\\.5\r?\n  y: 65\\.0\r?\n  z: 14\\.5\r?\n  yaw: 180\\.0\r?\n  pitch: 0\\.0(?=\\s*$)",
+  "from": "  world: Spawn2\r?\n  x: 0\\.5\r?\n  y: 65\\.0\r?\n  z: 14\\.5\r?\n  yaw: 0\\.0\r?\n  pitch: 0\\.0(?=\\s*$)",
   "to": "  world: Spawn1\n  x: -173.5\n  y: -51.0\n  z: 423.5\n  yaw: 90.0\n  pitch: 0.0",
   "flags": "m"
  },
