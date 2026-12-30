@@ -1,0 +1,10 @@
+run 52765926666 – board
+
+[14:05:01] server state: running, ram 3.5 GB, disk 65.4 GB
+[14:05:04] waiting for files, key 7258417e93ff5b48
+[14:05:26] /claude-board/fuzed.md: 2274 bytes, arrived unchanged
+[14:05:26] read /claude-board/fuzed.md (180 chars, grep Stand|Neuer Spawn)
+-----8<-----
+Stand: 30.12.2026, 15:08
+- 30.12. 15:01 Neuer Spawn `Spawn2` ist live (Neustart 15:00). `Spawn1` bleibt als alte Welt da. Alte configs: `.bak-vor-spawn2`. Configs sind wieder frei.
+-----8<-----
