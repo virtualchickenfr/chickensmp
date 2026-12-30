@@ -1,239 +1,164 @@
-run 52736258015 – scoreboard wave
+run 52750660786 – leaderboards
 
-[11:02:08] server state: running, ram 5.7 GB, disk 65.4 GB
-[11:02:09] backup /plugins/SimpleScore/scoreboards.yml -> /plugins/SimpleScore/scoreboards.yml.bak-2026-12-30c
-[11:02:09] replace /plugins/SimpleScore/scoreboards.yml: (^default:\r?\n(?:  .*\r?\n)*?)    2: '&#00A4FCstore\.chickensmp\.net'\r?\n -> $1    2:
-      - frames:
-        - text: '&#0BA8FCꜱ&#02A5FCᴛ&#00A4FCᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#1AADFCꜱ&#07A7FCᴛ&#01A5FCᴏ&#00A4FCʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#34B6FDꜱ&#12AAFCᴛ&#05A6FCᴏ&#01A4FCʀ&#00A4FCᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#58C3FDꜱ&#27B2FCᴛ&#0DA8FCᴏ&#03A5FCʀ&#00A4FCᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#7ED0FEꜱ&#47BDFDᴛ&#1DAEFCᴏ&#08A7FCʀ&#02A5FCᴇ&#00A4FC.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#99DAFEꜱ&#6ECAFDᴛ&#38B8FDᴏ&#15ABFCʀ&#05A6FCᴇ&#01A4FC.&#00A4FCᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#9FDCFEꜱ&#90D6FEᴛ&#5DC5FDᴏ&#2BB3FDʀ&#0EA9FCᴇ&#03A5FC.&#01A4FCᴄ&#00A4FCʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#8CD5FEꜱ&#A0DCFEᴛ&#83D2FEᴏ&#4DBFFDʀ&#20AFFCᴇ&#0AA7FC.&#02A5FCᴄ&#00A4FCʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#68C9FDꜱ&#97D9FEᴛ&#9CDBFEᴏ&#73CCFDʀ&#3DB9FDᴇ&#17ACFC.&#06A6FCᴄ&#01A4FCʜ&#00A4FCɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#42BBFDꜱ&#79CEFEᴛ&#9EDBFEᴏ&#93D8FEʀ&#63C7FDᴇ&#2FB5FD.&#10AAFCᴄ&#04A5FCʜ&#01A4FCɪ&#00A4FCᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#24B0FCꜱ&#52C1FDᴛ&#87D3FEᴏ&#A0DCFEʀ&#87D3FEᴇ&#52C1FD.&#24B0FCᴄ&#0BA8FCʜ&#02A5FCɪ&#00A4FCᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#10AAFCꜱ&#2FB5FDᴛ&#63C7FDᴏ&#93D8FEʀ&#9EDBFEᴇ&#79CEFE.&#42BBFDᴄ&#1AADFCʜ&#07A7FCɪ&#01A5FCᴄ&#00A4FCᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#06A6FCꜱ&#17ACFCᴛ&#3DB9FDᴏ&#73CCFDʀ&#9CDBFEᴇ&#97D9FE.&#68C9FDᴄ&#34B6FDʜ&#12AAFCɪ&#05A6FCᴄ&#01A4FCᴋ&#00A4FCᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#02A5FCꜱ&#0AA7FCᴛ&#20AFFCᴏ&#4DBFFDʀ&#83D2FEᴇ&#A0DCFE.&#8CD5FEᴄ&#58C3FDʜ&#27B2FCɪ&#0DA8FCᴄ&#03A5FCᴋ&#00A4FCᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#01A4FCꜱ&#03A5FCᴛ&#0EA9FCᴏ&#2BB3FDʀ&#5DC5FDᴇ&#90D6FE.&#9FDCFEᴄ&#7ED0FEʜ&#47BDFDɪ&#1DAEFCᴄ&#08A7FCᴋ&#02A5FCᴇ&#00A4FCɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱ&#01A4FCᴛ&#05A6FCᴏ&#15ABFCʀ&#38B8FDᴇ&#6ECAFD.&#99DAFEᴄʜ&#6ECAFDɪ&#38B8FDᴄ&#15ABFCᴋ&#05A6FCᴇ&#01A4FCɴ&#00A4FCꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛ&#02A5FCᴏ&#08A7FCʀ&#1DAEFCᴇ&#47BDFD.&#7ED0FEᴄ&#9FDCFEʜ&#90D6FEɪ&#5DC5FDᴄ&#2BB3FDᴋ&#0EA9FCᴇ&#03A5FCɴ&#01A4FCꜱ&#00A4FCᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏ&#03A5FCʀ&#0DA8FCᴇ&#27B2FC.&#58C3FDᴄ&#8CD5FEʜ&#A0DCFEɪ&#83D2FEᴄ&#4DBFFDᴋ&#20AFFCᴇ&#0AA7FCɴ&#02A5FCꜱ&#00A4FCᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏ&#01A4FCʀ&#05A6FCᴇ&#12AAFC.&#34B6FDᴄ&#68C9FDʜ&#97D9FEɪ&#9CDBFEᴄ&#73CCFDᴋ&#3DB9FDᴇ&#17ACFCɴ&#06A6FCꜱ&#01A4FCᴍ&#00A4FCᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀ&#01A5FCᴇ&#07A7FC.&#1AADFCᴄ&#42BBFDʜ&#79CEFEɪ&#9EDBFEᴄ&#93D8FEᴋ&#63C7FDᴇ&#2FB5FDɴ&#10AAFCꜱ&#04A5FCᴍ&#01A4FCᴘ&#00A4FC.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ&#02A5FC.&#0BA8FCᴄ&#24B0FCʜ&#52C1FDɪ&#87D3FEᴄ&#A0DCFEᴋ&#87D3FEᴇ&#52C1FDɴ&#24B0FCꜱ&#0BA8FCᴍ&#02A5FCᴘ&#00A4FC.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ&#01A4FC.&#04A5FCᴄ&#10AAFCʜ&#2FB5FDɪ&#63C7FDᴄ&#93D8FEᴋ&#9EDBFEᴇ&#79CEFEɴ&#42BBFDꜱ&#1AADFCᴍ&#07A7FCᴘ&#01A5FC.&#00A4FCɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.&#01A4FCᴄ&#06A6FCʜ&#17ACFCɪ&#3DB9FDᴄ&#73CCFDᴋ&#9CDBFEᴇ&#97D9FEɴ&#68C9FDꜱ&#34B6FDᴍ&#12AAFCᴘ&#05A6FC.&#01A4FCɴ&#00A4FCᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄ&#02A5FCʜ&#0AA7FCɪ&#20AFFCᴄ&#4DBFFDᴋ&#83D2FEᴇ&#A0DCFEɴ&#8CD5FEꜱ&#58C3FDᴍ&#27B2FCᴘ&#0DA8FC.&#03A5FCɴ&#00A4FCᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄ&#01A4FCʜ&#03A5FCɪ&#0EA9FCᴄ&#2BB3FDᴋ&#5DC5FDᴇ&#90D6FEɴ&#9FDCFEꜱ&#7ED0FEᴍ&#47BDFDᴘ&#1DAEFC.&#08A7FCɴ&#02A5FCᴇ&#00A4FCᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜ&#01A4FCɪ&#05A6FCᴄ&#15ABFCᴋ&#38B8FDᴇ&#6ECAFDɴ&#99DAFEꜱᴍ&#6ECAFDᴘ&#38B8FD.&#15ABFCɴ&#05A6FCᴇ&#01A4FCᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪ&#02A5FCᴄ&#08A7FCᴋ&#1DAEFCᴇ&#47BDFDɴ&#7ED0FEꜱ&#9FDCFEᴍ&#90D6FEᴘ&#5DC5FD.&#2BB3FDɴ&#0EA9FCᴇ&#03A5FCᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄ&#03A5FCᴋ&#0DA8FCᴇ&#27B2FCɴ&#58C3FDꜱ&#8CD5FEᴍ&#A0DCFEᴘ&#83D2FE.&#4DBFFDɴ&#20AFFCᴇ&#0AA7FCᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄ&#01A4FCᴋ&#05A6FCᴇ&#12AAFCɴ&#34B6FDꜱ&#68C9FDᴍ&#97D9FEᴘ&#9CDBFE.&#73CCFDɴ&#3DB9FDᴇ&#17ACFCᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋ&#01A5FCᴇ&#07A7FCɴ&#1AADFCꜱ&#42BBFDᴍ&#79CEFEᴘ&#9EDBFE.&#93D8FEɴ&#63C7FDᴇ&#2FB5FDᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇ&#02A5FCɴ&#0BA8FCꜱ&#24B0FCᴍ&#52C1FDᴘ&#87D3FE.&#A0DCFEɴ&#87D3FEᴇ&#52C1FDᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇ&#01A4FCɴ&#04A5FCꜱ&#10AAFCᴍ&#2FB5FDᴘ&#63C7FD.&#93D8FEɴ&#9EDBFEᴇ&#79CEFEᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴ&#01A4FCꜱ&#06A6FCᴍ&#17ACFCᴘ&#3DB9FD.&#73CCFDɴ&#9CDBFEᴇ&#97D9FEᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱ&#02A5FCᴍ&#0AA7FCᴘ&#20AFFC.&#4DBFFDɴ&#83D2FEᴇ&#A0DCFEᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱ&#01A4FCᴍ&#03A5FCᴘ&#0EA9FC.&#2BB3FDɴ&#5DC5FDᴇ&#90D6FEᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍ&#01A4FCᴘ&#05A6FC.&#15ABFCɴ&#38B8FDᴇ&#6ECAFDᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ&#02A5FC.&#08A7FCɴ&#1DAEFCᴇ&#47BDFDᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.&#03A5FCɴ&#0DA8FCᴇ&#27B2FCᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.&#01A4FCɴ&#05A6FCᴇ&#12AAFCᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴ&#01A5FCᴇ&#07A7FCᴛ'
-          visibleFor: 1
-
-[11:02:10] replace /plugins/SimpleScore/scoreboards.yml: (^events:\r?\n(?:  .*\r?\n)*?)    3: '&#00A4FCstore\.chickensmp\.net'\r?\n -> $1    3:
-      - frames:
-        - text: '&#0BA8FCꜱ&#02A5FCᴛ&#00A4FCᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#1AADFCꜱ&#07A7FCᴛ&#01A5FCᴏ&#00A4FCʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#34B6FDꜱ&#12AAFCᴛ&#05A6FCᴏ&#01A4FCʀ&#00A4FCᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#58C3FDꜱ&#27B2FCᴛ&#0DA8FCᴏ&#03A5FCʀ&#00A4FCᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#7ED0FEꜱ&#47BDFDᴛ&#1DAEFCᴏ&#08A7FCʀ&#02A5FCᴇ&#00A4FC.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#99DAFEꜱ&#6ECAFDᴛ&#38B8FDᴏ&#15ABFCʀ&#05A6FCᴇ&#01A4FC.&#00A4FCᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#9FDCFEꜱ&#90D6FEᴛ&#5DC5FDᴏ&#2BB3FDʀ&#0EA9FCᴇ&#03A5FC.&#01A4FCᴄ&#00A4FCʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#8CD5FEꜱ&#A0DCFEᴛ&#83D2FEᴏ&#4DBFFDʀ&#20AFFCᴇ&#0AA7FC.&#02A5FCᴄ&#00A4FCʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#68C9FDꜱ&#97D9FEᴛ&#9CDBFEᴏ&#73CCFDʀ&#3DB9FDᴇ&#17ACFC.&#06A6FCᴄ&#01A4FCʜ&#00A4FCɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#42BBFDꜱ&#79CEFEᴛ&#9EDBFEᴏ&#93D8FEʀ&#63C7FDᴇ&#2FB5FD.&#10AAFCᴄ&#04A5FCʜ&#01A4FCɪ&#00A4FCᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#24B0FCꜱ&#52C1FDᴛ&#87D3FEᴏ&#A0DCFEʀ&#87D3FEᴇ&#52C1FD.&#24B0FCᴄ&#0BA8FCʜ&#02A5FCɪ&#00A4FCᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#10AAFCꜱ&#2FB5FDᴛ&#63C7FDᴏ&#93D8FEʀ&#9EDBFEᴇ&#79CEFE.&#42BBFDᴄ&#1AADFCʜ&#07A7FCɪ&#01A5FCᴄ&#00A4FCᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#06A6FCꜱ&#17ACFCᴛ&#3DB9FDᴏ&#73CCFDʀ&#9CDBFEᴇ&#97D9FE.&#68C9FDᴄ&#34B6FDʜ&#12AAFCɪ&#05A6FCᴄ&#01A4FCᴋ&#00A4FCᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#02A5FCꜱ&#0AA7FCᴛ&#20AFFCᴏ&#4DBFFDʀ&#83D2FEᴇ&#A0DCFE.&#8CD5FEᴄ&#58C3FDʜ&#27B2FCɪ&#0DA8FCᴄ&#03A5FCᴋ&#00A4FCᴇɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#01A4FCꜱ&#03A5FCᴛ&#0EA9FCᴏ&#2BB3FDʀ&#5DC5FDᴇ&#90D6FE.&#9FDCFEᴄ&#7ED0FEʜ&#47BDFDɪ&#1DAEFCᴄ&#08A7FCᴋ&#02A5FCᴇ&#00A4FCɴꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱ&#01A4FCᴛ&#05A6FCᴏ&#15ABFCʀ&#38B8FDᴇ&#6ECAFD.&#99DAFEᴄʜ&#6ECAFDɪ&#38B8FDᴄ&#15ABFCᴋ&#05A6FCᴇ&#01A4FCɴ&#00A4FCꜱᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛ&#02A5FCᴏ&#08A7FCʀ&#1DAEFCᴇ&#47BDFD.&#7ED0FEᴄ&#9FDCFEʜ&#90D6FEɪ&#5DC5FDᴄ&#2BB3FDᴋ&#0EA9FCᴇ&#03A5FCɴ&#01A4FCꜱ&#00A4FCᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏ&#03A5FCʀ&#0DA8FCᴇ&#27B2FC.&#58C3FDᴄ&#8CD5FEʜ&#A0DCFEɪ&#83D2FEᴄ&#4DBFFDᴋ&#20AFFCᴇ&#0AA7FCɴ&#02A5FCꜱ&#00A4FCᴍᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏ&#01A4FCʀ&#05A6FCᴇ&#12AAFC.&#34B6FDᴄ&#68C9FDʜ&#97D9FEɪ&#9CDBFEᴄ&#73CCFDᴋ&#3DB9FDᴇ&#17ACFCɴ&#06A6FCꜱ&#01A4FCᴍ&#00A4FCᴘ.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀ&#01A5FCᴇ&#07A7FC.&#1AADFCᴄ&#42BBFDʜ&#79CEFEɪ&#9EDBFEᴄ&#93D8FEᴋ&#63C7FDᴇ&#2FB5FDɴ&#10AAFCꜱ&#04A5FCᴍ&#01A4FCᴘ&#00A4FC.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ&#02A5FC.&#0BA8FCᴄ&#24B0FCʜ&#52C1FDɪ&#87D3FEᴄ&#A0DCFEᴋ&#87D3FEᴇ&#52C1FDɴ&#24B0FCꜱ&#0BA8FCᴍ&#02A5FCᴘ&#00A4FC.ɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ&#01A4FC.&#04A5FCᴄ&#10AAFCʜ&#2FB5FDɪ&#63C7FDᴄ&#93D8FEᴋ&#9EDBFEᴇ&#79CEFEɴ&#42BBFDꜱ&#1AADFCᴍ&#07A7FCᴘ&#01A5FC.&#00A4FCɴᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.&#01A4FCᴄ&#06A6FCʜ&#17ACFCɪ&#3DB9FDᴄ&#73CCFDᴋ&#9CDBFEᴇ&#97D9FEɴ&#68C9FDꜱ&#34B6FDᴍ&#12AAFCᴘ&#05A6FC.&#01A4FCɴ&#00A4FCᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄ&#02A5FCʜ&#0AA7FCɪ&#20AFFCᴄ&#4DBFFDᴋ&#83D2FEᴇ&#A0DCFEɴ&#8CD5FEꜱ&#58C3FDᴍ&#27B2FCᴘ&#0DA8FC.&#03A5FCɴ&#00A4FCᴇᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄ&#01A4FCʜ&#03A5FCɪ&#0EA9FCᴄ&#2BB3FDᴋ&#5DC5FDᴇ&#90D6FEɴ&#9FDCFEꜱ&#7ED0FEᴍ&#47BDFDᴘ&#1DAEFC.&#08A7FCɴ&#02A5FCᴇ&#00A4FCᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜ&#01A4FCɪ&#05A6FCᴄ&#15ABFCᴋ&#38B8FDᴇ&#6ECAFDɴ&#99DAFEꜱᴍ&#6ECAFDᴘ&#38B8FD.&#15ABFCɴ&#05A6FCᴇ&#01A4FCᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪ&#02A5FCᴄ&#08A7FCᴋ&#1DAEFCᴇ&#47BDFDɴ&#7ED0FEꜱ&#9FDCFEᴍ&#90D6FEᴘ&#5DC5FD.&#2BB3FDɴ&#0EA9FCᴇ&#03A5FCᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄ&#03A5FCᴋ&#0DA8FCᴇ&#27B2FCɴ&#58C3FDꜱ&#8CD5FEᴍ&#A0DCFEᴘ&#83D2FE.&#4DBFFDɴ&#20AFFCᴇ&#0AA7FCᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄ&#01A4FCᴋ&#05A6FCᴇ&#12AAFCɴ&#34B6FDꜱ&#68C9FDᴍ&#97D9FEᴘ&#9CDBFE.&#73CCFDɴ&#3DB9FDᴇ&#17ACFCᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋ&#01A5FCᴇ&#07A7FCɴ&#1AADFCꜱ&#42BBFDᴍ&#79CEFEᴘ&#9EDBFE.&#93D8FEɴ&#63C7FDᴇ&#2FB5FDᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇ&#02A5FCɴ&#0BA8FCꜱ&#24B0FCᴍ&#52C1FDᴘ&#87D3FE.&#A0DCFEɴ&#87D3FEᴇ&#52C1FDᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇ&#01A4FCɴ&#04A5FCꜱ&#10AAFCᴍ&#2FB5FDᴘ&#63C7FD.&#93D8FEɴ&#9EDBFEᴇ&#79CEFEᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴ&#01A4FCꜱ&#06A6FCᴍ&#17ACFCᴘ&#3DB9FD.&#73CCFDɴ&#9CDBFEᴇ&#97D9FEᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱ&#02A5FCᴍ&#0AA7FCᴘ&#20AFFC.&#4DBFFDɴ&#83D2FEᴇ&#A0DCFEᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱ&#01A4FCᴍ&#03A5FCᴘ&#0EA9FC.&#2BB3FDɴ&#5DC5FDᴇ&#90D6FEᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍ&#01A4FCᴘ&#05A6FC.&#15ABFCɴ&#38B8FDᴇ&#6ECAFDᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ&#02A5FC.&#08A7FCɴ&#1DAEFCᴇ&#47BDFDᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.&#03A5FCɴ&#0DA8FCᴇ&#27B2FCᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.&#01A4FCɴ&#05A6FCᴇ&#12AAFCᴛ'
-          visibleFor: 1
-        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴ&#01A5FCᴇ&#07A7FCᴛ'
-          visibleFor: 1
-
-[11:02:12] > simplescore reload
-    simplescore reload
-    [12:02:10 INFO]: [SimpleScore] Reloading plugin...
-    [12:02:10 INFO]: [SimpleScore] Plugin reloaded.
-[11:02:14] waited 2s
-    [12:02:12 INFO]: Named entity WitherSkeleton['Charred Skeleton'/3571382, uuid='45cc9c4e-2fc1-4ed8-aa23-93eb16edca45', l='ServerLevel[chickensmp_dungeons]', x=123.48, y=36.95, z=515.51, cpos=[7, 32], tl=240, v=true] died: Charred Skeleton was slain by LuxFyl
-    [12:02:12 INFO]: Named entity WitherSkeleton['Charred Skeleton'/3571383, uuid='0436478f-d65e-4405-8d7c-810c9b56ae66', l='ServerLevel[chickensmp_dungeons]', x=123.07, y=36.97, z=514.58, cpos=[7, 32], tl=240, v=true] died: Charred Skeleton was slain by LuxFyl
-    [12:02:13 INFO]: Named entity WitherSkeleton['✦ ELITE Charred Skeleton'/3571373, uuid='77f0a045-cacd-4a56-b8a7-8153d170491d', l='ServerLevel[chickensmp_dungeons]', x=121.89, y=36.94, z=515.97, cpos=[7, 32], tl=265, v=true] died: ✦ ELITE Charred Skeleton was slain by LuxFyl
-[11:02:14] read /plugins/SimpleScore/scoreboards.yml (1882 chars, grep ^[a-z]+|^    [0-9]+:|frames)
+[12:32:43] server state: running, ram 7.5 GB, disk 65.4 GB
+[12:32:45] > papi parse --null %economy_lb_balance_1_name%|%economy_lb_balance_1_value%|%economy_lb_kills_1_name%|%economy_lb_playtime_1_name%|%economy_lb_shards_1_name%|%chickenboard_balance_3%
+    papi parse --null %economy_lb_balance_1_name%|%economy_lb_balance_1_value%|%economy_lb_kills_1_name%|%economy_lb_playtime_1_name%|%economy_lb_shards_1_name%|%chickenboard_balance_3%
+    [13:32:44 ERROR]: Command exception: /papi parse --null %economy_lb_balance_1_name%|%economy_lb_balance_1_value%|%economy_lb_kills_1_name%|%economy_lb_playtime_1_name%|%economy_lb_shards_1_name%|%chickenboard_balance_3%
+    org.bukkit.command.CommandException: Unhandled exception executing command 'papi' in plugin PlaceholderAPI v2.12.3
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:47) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	at io.papermc.paper.command.brigadier.bukkit.BukkitCommandNode$BukkitBrigCommand.run(BukkitCommandNode.java:83) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73) ~[brigadier-1.3.10.jar:?]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:104) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.executeCommandInContext(Commands.java:469) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:374) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:362) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:353) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.handleConsoleInputs(DedicatedServer.java:594) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:550) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1833) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1611) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+    Caused by: java.lang.NullPointerException: Cannot invoke "org.bukkit.OfflinePlayer.getUniqueId()" because "<parameter1>" is null
+    	at EconomyCore-1.0.9.jar//l11l1Il11lIIlIIllIIllIlI11lIlIIlII1I1II1lI1I1I1ll1l1lI11111Il1l1l11lll.onRequest(Unknown Source) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.replacer.CharsReplacer.apply(CharsReplacer.java:127) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.PlaceholderAPI.setPlaceholders(PlaceholderAPI.java:68) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluateParseSingular(CommandParse.java:119) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluate(CommandParse.java:58) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.PlaceholderCommandRouter.onCommand(PlaceholderCommandRouter.java:117) ~[?:?]
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	... 20 more
+    [13:32:44 INFO]: An unexpected error occurred trying to execute that command
+[12:32:47] > list
+    list
+    [13:32:46 INFO]: There are 18 of a max of 500 players online: .VentedOx8995, Medium10, LJ_7, LuxFyl, 2acceike, .RangedCave37115, ItzRealFinley, .SixBeatle8346, Z4QO, ItzNezy, DB_ShadowGHG, Dxmyzy, dreaaaaammmaaa, Klopps_der_Mops, LeBanAFK5, Not_Kakashi7, Globetroper42, Chicken_PVP
+    [13:32:46 INFO]: Not_Kakashi7 issued server command: /sell
+    [13:32:47 INFO]: 2acceike issued server command: /tp Chicken
+[12:32:48] read /logs/latest.log (6519 chars, grep ^(?!.*\d+\.\d+\.\d+\.\d+)(?!.*(orbital|issued server|died:|CheatGuard)).*(eaderboard|EconomyCore|Economy|/ERROR|Done \(|database|SQL))
 -----8<-----
-#  - AnimatedLine (an animated line that will animate between the defined frames with the text to display):
-#    - frames: a string, list of strings, or a list of frame objects with the following attributes:
-bedrock:
-    9: '&#00A4FC%chickennick_plain%'
-    8: '&#00FC00Money &f$%economy_money%'
-    7: '&#A303F9Shards &f%economy_shards%'
-    6: '&#FC0000Kills &f%economy_kills%'
-    5: '&#F97603Deaths &f%economy_deaths%'
-    4: '&#FCE300Time &f%economy_playtime%'
-    3: '&#00A4FCOnline &f%server_online%'
-    2: '&#00FC00Keyall &f%keyall_timer%'
-    1: '&#FC00E3Ping &f%economy_ping%'
-    0: '&#00A4FCstore.chickensmp.net'
-default:
-    14: ' '
-    13: '<head:%player_name%> &f%chickennick_name%%economy_tag%'
-    12: '&#00A4FC⚑ &#AAAAAA%teamcolor_name%'
-    11: '  '
-    10: '&#00FC00$ &#AAAAAAMoney &#00FC00$%economy_money%'
-    9: '&#A303F9✦ &#AAAAAAShards &#A303F9%economy_shards%'
-    8: '   '
-    7: '&#FC0000⚔ &#AAAAAAKills &#FC0000%economy_kills%'
-    6: '&#FC0000☠ &#AAAAAAK/D &#FC0000%chickenstats_kd%'
-    5: '&#FCE300⌚ &#AAAAAAPlaytime &#FCE300%economy_playtime%'
-    4: '    '
-    3: '&#AAAAAA%server_online% online &#555555• &#AAAAAA%economy_ping% ms'
-    2:
-      - frames:
-worldTheEnd:
-    - frames:
-          frames:
-pvp:
-eventsBedrock:
-    9: ' '
-    8: '&#00FC99%player_name%'
-    7: '  '
-    6: '&#00A4FC⚑ &fJoin: &#FCE300/event'
-    5: '&#00A4FC● &fOnline: &#FCE300%server_online%'
-    4: '&#00A4FC⇄ &fPing: &#FCE300%economy_ping%'
-    3: '   '
-    2: '&7Leave: &#FCE300/event leave'
-    1: '    '
-    0: '&#00A4FCstore.chickensmp.net'
-events:
-    10: ' '
-    9: '<head:%player_name%> &f%chickennick_name%'
-    8: '  '
-    7: '&#00FC00⚑ &#AAAAAAJoin &#FCE300/event'
-    6: '&#FC0000⚑ &#AAAAAALeave &#FCE300/event leave'
-    5: '   '
-    4: '&#AAAAAA%server_online% online &#555555• &#AAAAAA%economy_ping% ms'
-    3:
-      - frames:
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loading 4 libraries... please wait
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-sync/5.3.0/mongodb-driver-sync-5.3.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/bson/5.3.0/bson-5.3.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-core/5.3.0/mongodb-driver-core-5.3.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/bson-record-codec/5.3.0/bson-record-codec-5.3.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/com/google/protobuf/protobuf-java/4.26.1/protobuf-java-4.26.1.jar
+[00:10:28] [Server thread/INFO]: [SpigotLibraryLoader] [Auction] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+[00:10:28] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+[00:10:36] [Server thread/INFO]: [EconomyCore] Loading server plugin EconomyCore v1.0.9
+[00:10:44] [Server thread/INFO]: [grim-datastore] [grim-datastore] SQLite engine 3.49.1 — using modern dialect
+[00:10:44] [Server thread/INFO]: [grim-datastore] [grim-datastore] History retention is configured but disabled; set database.retention.enabled: true to delete sessions older than 90 days and violations older than 365 days
+[00:10:44] [Server thread/INFO]: [ChickenSMPAC]  v2.1.0 | storage: SQLITE | 8 templates | 13 modules | PlaceholderAPI: hooked | enabled in 126ms
+[00:10:45] [Server thread/ERROR]: [Multiverse-Core] Failed to autoload world 'chickensmp_event_smy399e47': Failure{reason=WORLD_FOLDER_INVALID}: World 'chickensmp_event_smy399e47' folder contents does not seem to be a valid world! Make sure it contains the correct world structure of data and region folders.
+[00:10:46] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Crates-sqlite - Starting...
+[00:10:46] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] Crates-sqlite - Added connection org.sqlite.jdbc4.JDBC4Connection@2678546f
+[00:10:46] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Crates-sqlite - Start completed.
+[00:10:46] [Server thread/INFO]: [Crates] Connected to SQLite successfully.
+[00:10:47] [Server thread/INFO]: [EconomyCore] Enabling EconomyCore v1.0.9
+[00:10:47] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] EconomyCore-sqlite - Starting...
+[00:10:47] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] EconomyCore-sqlite - Added connection org.sqlite.jdbc4.JDBC4Connection@69cec7f4
+[00:10:47] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] EconomyCore-sqlite - Start completed.
+[00:10:47] [Server thread/INFO]: [EconomyCore] Connected to SQLite successfully.
+[00:10:47] [Server thread/INFO]: [EconomyCore] [Kits] Loaded 9 kit(s).
+[00:10:47] [Server thread/INFO]: [EconomyCore] Vault economy hooked.
+[00:10:47] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: economy [1.0.9]
+[00:10:47] [Server thread/INFO]: [EconomyCore] PlaceholderAPI hooked.
+[00:10:48] [Server thread/INFO]: [EconomyCore] PacketEvents hooked — team sign search + client-side worth GUI + mythic tool lore enabled.
+[00:10:48] [Server thread/INFO]: [EconomyCore] EconomyCore v1.0.9 enabled.
+[00:10:48] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Auction-sqlite - Starting...
+[00:10:48] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] Auction-sqlite - Added connection org.sqlite.jdbc4.JDBC4Connection@411216d3
+[00:10:48] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Auction-sqlite - Start completed.
+[00:10:48] [Server thread/INFO]: [Auction] Connected to SQLite successfully.
+[00:10:48] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Order-sqlite - Starting...
+[00:10:48] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] Order-sqlite - Added connection org.sqlite.jdbc4.JDBC4Connection@6791faee
+[00:10:48] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Order-sqlite - Start completed.
+[00:10:48] [Server thread/INFO]: [Order] Connected to SQLite successfully.
+[00:10:49] [Server thread/INFO]: [RtpLock] Auto-detected RTP GUI settings from plugins/EconomyCore/economy/rtp/gui/selector.yml
+[00:10:50] [Server thread/INFO]: [ChickenSMPMoneyBat] ChickenSMPMoneyBat 1.0.1 | economy: EconomyCore
+[00:10:50] [Server thread/INFO]: [ChickenSMPCPvP] EconomyCore's combat rules are off in chickensmp_cpvp (6 listeners).
+[00:10:50] [Server thread/INFO]: [CoinFlip] CoinFlip 2.1.0 | economy: EconomyCore | 0 open bet(s) | 25 players with stats
+[00:10:53] [Server thread/INFO]: [ChickenSMPKillEffects] ChickenSMPKillEffects 5.0.0 | 52 effects | 0 crates | economy: EconomyCore
+[00:10:53] [Server thread/INFO]: [CookieClicker] CookieClicker 1.2.0 | 0 buildings | 7 upgrades | 3 cookie block(s) | economy: EconomyCore
+[00:10:53] [Server thread/INFO]: [Tidal] Tidal 1.0.0 | 100 fish | 13 rods | 2 fishing area(s) | economy: EconomyCore
+[00:11:01] [Server thread/INFO]: [Geyser-Spigot] Done (4.416s)! Run /geyser help for help!
+[00:11:03] [Server thread/INFO]: Done (46.304s)! For help, type "help"
+[13:32:44] [Server thread/ERROR]: Command exception: /papi parse --null %economy_lb_balance_1_name%|%economy_lb_balance_1_value%|%economy_lb_kills_1_name%|%economy_lb_playtime_1_name%|%economy_lb_shards_1_name%|%chickenboard_balance_3%
+	at EconomyCore-1.0.9.jar//l11l1Il11lIIlIIllIIllIlI11lIlIIlII1I1II1lI1I1I1ll1l1lI11111Il1l1l11lll.onRequest(Unknown Source) ~[?:?]
 -----8<-----
-[11:02:15] read /logs/latest.log (130 chars, grep ^.12:.*(SimpleScore))
------8<-----
-[12:02:10] [Server thread/INFO]: [SimpleScore] Reloading plugin...
-[12:02:10] [Server thread/INFO]: [SimpleScore] Plugin reloaded.
------8<-----
+[12:32:49] ls /plugins/EconomyCore/economy/leaderboard
+              52  2026-09-29T20:26  sounds.yml
+    d       4096  2026-12-22T22:39  gui
+[12:32:49] ls /plugins/EconomyCore
+           39470  2026-12-10T20:41  ec-db.tar.gz
+          352256  2026-12-10T20:37  database.db.stale-2026-12-10
+         4124152  2026-12-30T13:30  database.db-wal
+           32768  2026-12-30T13:30  database.db-shm
+         1282048  2026-12-30T12:34  database.db
+    d       4096  2026-12-10T20:36  config
+    d       4096  2026-12-10T20:36  economy
+[12:32:51] > bukkit:help EconomyCore
+    bukkit:help EconomyCore
+    [13:32:49 INFO]: --------- Help: EconomyCore ---------------------------
+    [13:32:49 INFO]: Below is a list of all EconomyCore commands:
+    [13:32:49 INFO]: /afk: Teleport to the AFK area
+    [13:32:49 INFO]: /afkmanager: Manage the AFK location and AFK areas
+    [13:32:49 INFO]: /baltop: View the balance leaderboard
+    [13:32:49 INFO]: /bounty: Manage bounties
+    [13:32:49 INFO]: /bountymanager: Manage player bounties
+    [13:32:49 INFO]: /combatmanager: Admin combat management
+    [13:32:49 INFO]: /delhome: Delete one of your homes
+    [13:32:49 INFO]: /economy: Reload the economy-core configs
+    [13:32:49 INFO]: /economycore:announce: Broadcast an announcement to all players
+    [13:32:49 INFO]: /home: Open home menu
+    [13:32:49 INFO]: /homemanager: View and manage another player's homes
+    [13:32:49 INFO]: /homes: Open home menu
+    [13:32:49 INFO]: /ignore: Toggle ignoring a player's chat and private messages
+    [13:32:49 INFO]: /kit: Open the kit menu or claim a kit
+    [13:32:49 INFO]: /kitmanager: Create, delete, edit, give or reset kits
+    [13:32:49 INFO]: /kits: Open the kit menu
+    [13:32:49 INFO]: /leaderboard: View leaderboards
+    [13:32:49 INFO]: /money: Show your balance or another player's balance
+    [13:32:49 INFO]: /moneymanager: Manage player money
+    [13:32:49 INFO]: /msg: Send a private message
+    [13:32:49 INFO]: /mythictool: Give a player a timed mythic tool
+    [13:32:49 INFO]: /pay: Pay another player
+    [13:32:49 INFO]: /profilemanager: View and manage player profiles
+    [13:32:49 INFO]: /reminder: Send a configured reminder manually
+    [13:32:49 INFO]: /reply: Reply to the last player who messaged you
+    [13:32:49 INFO]: /rtp: Random teleport
+    [13:32:49 INFO]: /rtpmanager: Manage RTP zones
+    [13:32:49 INFO]: /rtpqueue: Random teleport 1v1 queue
+    [13:32:49 INFO]: /sell: Open the sell GUI
+    [13:32:49 INFO]: /sellhistory: View your sell history
+    [13:32:49 INFO]: /sellmulti: View your sell multipliers
+    [13:32:49 INFO]: /sethome: Set a home at your current location
+    [13:32:49 INFO]: /settings: Open your personal settings
+    [13:32:49 INFO]: /shardmanager: Manage player shards
+    [13:32:49 INFO]: /shards: Show your shards or another player's shards
+    [13:32:49 INFO]: /shop: Open the shop
+    [13:32:49 INFO]: /stats: View player statistics
+    [13:32:49 INFO]: /tags: Open the tag menu
+    [13:32:49 INFO]: /tagsmanager: Create, delete, edit, give or remove tags
+    [13:32:49 INFO]: /team: Team management
+    [13:32:49 INFO]: /teamhome: Teleport to team home
+    [13:32:49 INFO]: /teammanager: Admin team management
+    [13:32:49 INFO]: /tpa: Request to teleport to a player
+    [13:32:49 INFO]: /tpaccept: Accept a teleport request
+    [13:32:49 INFO]: /tpadeny: Deny a teleport request
+    [13:32:49 INFO]: /tpahere: Request a player to teleport to you
+    [13:32:49 INFO]: /tpauto: Toggle auto-accepting incoming teleport requests
+    [13:32:49 INFO]: /unignore: Stop ignoring a player
+    [13:32:49 INFO]: /worth: Browse item prices or look up a specific item
+    [13:32:49 INFO]: /worthmanager: Manage item worth prices
+    [13:32:49 INFO]: Globetroper42 issued server command: /airdrop join
+    [13:32:50 INFO]: [CheatGuard] LuxFyl failed Fly x1 (2.729 blocks too high, 65 ticks in the air)

@@ -1,0 +1,164 @@
+run 52750660786 – leaderboards
+
+[12:32:43] server state: running, ram 7.5 GB, disk 65.4 GB
+[12:32:45] > papi parse --null %economy_lb_balance_1_name%|%economy_lb_balance_1_value%|%economy_lb_kills_1_name%|%economy_lb_playtime_1_name%|%economy_lb_shards_1_name%|%chickenboard_balance_3%
+    papi parse --null %economy_lb_balance_1_name%|%economy_lb_balance_1_value%|%economy_lb_kills_1_name%|%economy_lb_playtime_1_name%|%economy_lb_shards_1_name%|%chickenboard_balance_3%
+    [13:32:44 ERROR]: Command exception: /papi parse --null %economy_lb_balance_1_name%|%economy_lb_balance_1_value%|%economy_lb_kills_1_name%|%economy_lb_playtime_1_name%|%economy_lb_shards_1_name%|%chickenboard_balance_3%
+    org.bukkit.command.CommandException: Unhandled exception executing command 'papi' in plugin PlaceholderAPI v2.12.3
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:47) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	at io.papermc.paper.command.brigadier.bukkit.BukkitCommandNode$BukkitBrigCommand.run(BukkitCommandNode.java:83) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73) ~[brigadier-1.3.10.jar:?]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:104) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.executeCommandInContext(Commands.java:469) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:374) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:362) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:353) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.handleConsoleInputs(DedicatedServer.java:594) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:550) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1833) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1611) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+    Caused by: java.lang.NullPointerException: Cannot invoke "org.bukkit.OfflinePlayer.getUniqueId()" because "<parameter1>" is null
+    	at EconomyCore-1.0.9.jar//l11l1Il11lIIlIIllIIllIlI11lIlIIlII1I1II1lI1I1I1ll1l1lI11111Il1l1l11lll.onRequest(Unknown Source) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.replacer.CharsReplacer.apply(CharsReplacer.java:127) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.PlaceholderAPI.setPlaceholders(PlaceholderAPI.java:68) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluateParseSingular(CommandParse.java:119) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluate(CommandParse.java:58) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.PlaceholderCommandRouter.onCommand(PlaceholderCommandRouter.java:117) ~[?:?]
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	... 20 more
+    [13:32:44 INFO]: An unexpected error occurred trying to execute that command
+[12:32:47] > list
+    list
+    [13:32:46 INFO]: There are 18 of a max of 500 players online: .VentedOx8995, Medium10, LJ_7, LuxFyl, 2acceike, .RangedCave37115, ItzRealFinley, .SixBeatle8346, Z4QO, ItzNezy, DB_ShadowGHG, Dxmyzy, dreaaaaammmaaa, Klopps_der_Mops, LeBanAFK5, Not_Kakashi7, Globetroper42, Chicken_PVP
+    [13:32:46 INFO]: Not_Kakashi7 issued server command: /sell
+    [13:32:47 INFO]: 2acceike issued server command: /tp Chicken
+[12:32:48] read /logs/latest.log (6519 chars, grep ^(?!.*\d+\.\d+\.\d+\.\d+)(?!.*(orbital|issued server|died:|CheatGuard)).*(eaderboard|EconomyCore|Economy|/ERROR|Done \(|database|SQL))
+-----8<-----
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loading 4 libraries... please wait
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-sync/5.3.0/mongodb-driver-sync-5.3.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/bson/5.3.0/bson-5.3.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-core/5.3.0/mongodb-driver-core-5.3.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/bson-record-codec/5.3.0/bson-record-codec-5.3.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/com/google/protobuf/protobuf-java/4.26.1/protobuf-java-4.26.1.jar
+[00:10:28] [Server thread/INFO]: [SpigotLibraryLoader] [Auction] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+[00:10:28] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+[00:10:36] [Server thread/INFO]: [EconomyCore] Loading server plugin EconomyCore v1.0.9
+[00:10:44] [Server thread/INFO]: [grim-datastore] [grim-datastore] SQLite engine 3.49.1 — using modern dialect
+[00:10:44] [Server thread/INFO]: [grim-datastore] [grim-datastore] History retention is configured but disabled; set database.retention.enabled: true to delete sessions older than 90 days and violations older than 365 days
+[00:10:44] [Server thread/INFO]: [ChickenSMPAC]  v2.1.0 | storage: SQLITE | 8 templates | 13 modules | PlaceholderAPI: hooked | enabled in 126ms
+[00:10:45] [Server thread/ERROR]: [Multiverse-Core] Failed to autoload world 'chickensmp_event_smy399e47': Failure{reason=WORLD_FOLDER_INVALID}: World 'chickensmp_event_smy399e47' folder contents does not seem to be a valid world! Make sure it contains the correct world structure of data and region folders.
+[00:10:46] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Crates-sqlite - Starting...
+[00:10:46] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] Crates-sqlite - Added connection org.sqlite.jdbc4.JDBC4Connection@2678546f
+[00:10:46] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Crates-sqlite - Start completed.
+[00:10:46] [Server thread/INFO]: [Crates] Connected to SQLite successfully.
+[00:10:47] [Server thread/INFO]: [EconomyCore] Enabling EconomyCore v1.0.9
+[00:10:47] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] EconomyCore-sqlite - Starting...
+[00:10:47] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] EconomyCore-sqlite - Added connection org.sqlite.jdbc4.JDBC4Connection@69cec7f4
+[00:10:47] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] EconomyCore-sqlite - Start completed.
+[00:10:47] [Server thread/INFO]: [EconomyCore] Connected to SQLite successfully.
+[00:10:47] [Server thread/INFO]: [EconomyCore] [Kits] Loaded 9 kit(s).
+[00:10:47] [Server thread/INFO]: [EconomyCore] Vault economy hooked.
+[00:10:47] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: economy [1.0.9]
+[00:10:47] [Server thread/INFO]: [EconomyCore] PlaceholderAPI hooked.
+[00:10:48] [Server thread/INFO]: [EconomyCore] PacketEvents hooked — team sign search + client-side worth GUI + mythic tool lore enabled.
+[00:10:48] [Server thread/INFO]: [EconomyCore] EconomyCore v1.0.9 enabled.
+[00:10:48] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Auction-sqlite - Starting...
+[00:10:48] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] Auction-sqlite - Added connection org.sqlite.jdbc4.JDBC4Connection@411216d3
+[00:10:48] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Auction-sqlite - Start completed.
+[00:10:48] [Server thread/INFO]: [Auction] Connected to SQLite successfully.
+[00:10:48] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Order-sqlite - Starting...
+[00:10:48] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] Order-sqlite - Added connection org.sqlite.jdbc4.JDBC4Connection@6791faee
+[00:10:48] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] Order-sqlite - Start completed.
+[00:10:48] [Server thread/INFO]: [Order] Connected to SQLite successfully.
+[00:10:49] [Server thread/INFO]: [RtpLock] Auto-detected RTP GUI settings from plugins/EconomyCore/economy/rtp/gui/selector.yml
+[00:10:50] [Server thread/INFO]: [ChickenSMPMoneyBat] ChickenSMPMoneyBat 1.0.1 | economy: EconomyCore
+[00:10:50] [Server thread/INFO]: [ChickenSMPCPvP] EconomyCore's combat rules are off in chickensmp_cpvp (6 listeners).
+[00:10:50] [Server thread/INFO]: [CoinFlip] CoinFlip 2.1.0 | economy: EconomyCore | 0 open bet(s) | 25 players with stats
+[00:10:53] [Server thread/INFO]: [ChickenSMPKillEffects] ChickenSMPKillEffects 5.0.0 | 52 effects | 0 crates | economy: EconomyCore
+[00:10:53] [Server thread/INFO]: [CookieClicker] CookieClicker 1.2.0 | 0 buildings | 7 upgrades | 3 cookie block(s) | economy: EconomyCore
+[00:10:53] [Server thread/INFO]: [Tidal] Tidal 1.0.0 | 100 fish | 13 rods | 2 fishing area(s) | economy: EconomyCore
+[00:11:01] [Server thread/INFO]: [Geyser-Spigot] Done (4.416s)! Run /geyser help for help!
+[00:11:03] [Server thread/INFO]: Done (46.304s)! For help, type "help"
+[13:32:44] [Server thread/ERROR]: Command exception: /papi parse --null %economy_lb_balance_1_name%|%economy_lb_balance_1_value%|%economy_lb_kills_1_name%|%economy_lb_playtime_1_name%|%economy_lb_shards_1_name%|%chickenboard_balance_3%
+	at EconomyCore-1.0.9.jar//l11l1Il11lIIlIIllIIllIlI11lIlIIlII1I1II1lI1I1I1ll1l1lI11111Il1l1l11lll.onRequest(Unknown Source) ~[?:?]
+-----8<-----
+[12:32:49] ls /plugins/EconomyCore/economy/leaderboard
+              52  2026-09-29T20:26  sounds.yml
+    d       4096  2026-12-22T22:39  gui
+[12:32:49] ls /plugins/EconomyCore
+           39470  2026-12-10T20:41  ec-db.tar.gz
+          352256  2026-12-10T20:37  database.db.stale-2026-12-10
+         4124152  2026-12-30T13:30  database.db-wal
+           32768  2026-12-30T13:30  database.db-shm
+         1282048  2026-12-30T12:34  database.db
+    d       4096  2026-12-10T20:36  config
+    d       4096  2026-12-10T20:36  economy
+[12:32:51] > bukkit:help EconomyCore
+    bukkit:help EconomyCore
+    [13:32:49 INFO]: --------- Help: EconomyCore ---------------------------
+    [13:32:49 INFO]: Below is a list of all EconomyCore commands:
+    [13:32:49 INFO]: /afk: Teleport to the AFK area
+    [13:32:49 INFO]: /afkmanager: Manage the AFK location and AFK areas
+    [13:32:49 INFO]: /baltop: View the balance leaderboard
+    [13:32:49 INFO]: /bounty: Manage bounties
+    [13:32:49 INFO]: /bountymanager: Manage player bounties
+    [13:32:49 INFO]: /combatmanager: Admin combat management
+    [13:32:49 INFO]: /delhome: Delete one of your homes
+    [13:32:49 INFO]: /economy: Reload the economy-core configs
+    [13:32:49 INFO]: /economycore:announce: Broadcast an announcement to all players
+    [13:32:49 INFO]: /home: Open home menu
+    [13:32:49 INFO]: /homemanager: View and manage another player's homes
+    [13:32:49 INFO]: /homes: Open home menu
+    [13:32:49 INFO]: /ignore: Toggle ignoring a player's chat and private messages
+    [13:32:49 INFO]: /kit: Open the kit menu or claim a kit
+    [13:32:49 INFO]: /kitmanager: Create, delete, edit, give or reset kits
+    [13:32:49 INFO]: /kits: Open the kit menu
+    [13:32:49 INFO]: /leaderboard: View leaderboards
+    [13:32:49 INFO]: /money: Show your balance or another player's balance
+    [13:32:49 INFO]: /moneymanager: Manage player money
+    [13:32:49 INFO]: /msg: Send a private message
+    [13:32:49 INFO]: /mythictool: Give a player a timed mythic tool
+    [13:32:49 INFO]: /pay: Pay another player
+    [13:32:49 INFO]: /profilemanager: View and manage player profiles
+    [13:32:49 INFO]: /reminder: Send a configured reminder manually
+    [13:32:49 INFO]: /reply: Reply to the last player who messaged you
+    [13:32:49 INFO]: /rtp: Random teleport
+    [13:32:49 INFO]: /rtpmanager: Manage RTP zones
+    [13:32:49 INFO]: /rtpqueue: Random teleport 1v1 queue
+    [13:32:49 INFO]: /sell: Open the sell GUI
+    [13:32:49 INFO]: /sellhistory: View your sell history
+    [13:32:49 INFO]: /sellmulti: View your sell multipliers
+    [13:32:49 INFO]: /sethome: Set a home at your current location
+    [13:32:49 INFO]: /settings: Open your personal settings
+    [13:32:49 INFO]: /shardmanager: Manage player shards
+    [13:32:49 INFO]: /shards: Show your shards or another player's shards
+    [13:32:49 INFO]: /shop: Open the shop
+    [13:32:49 INFO]: /stats: View player statistics
+    [13:32:49 INFO]: /tags: Open the tag menu
+    [13:32:49 INFO]: /tagsmanager: Create, delete, edit, give or remove tags
+    [13:32:49 INFO]: /team: Team management
+    [13:32:49 INFO]: /teamhome: Teleport to team home
+    [13:32:49 INFO]: /teammanager: Admin team management
+    [13:32:49 INFO]: /tpa: Request to teleport to a player
+    [13:32:49 INFO]: /tpaccept: Accept a teleport request
+    [13:32:49 INFO]: /tpadeny: Deny a teleport request
+    [13:32:49 INFO]: /tpahere: Request a player to teleport to you
+    [13:32:49 INFO]: /tpauto: Toggle auto-accepting incoming teleport requests
+    [13:32:49 INFO]: /unignore: Stop ignoring a player
+    [13:32:49 INFO]: /worth: Browse item prices or look up a specific item
+    [13:32:49 INFO]: /worthmanager: Manage item worth prices
+    [13:32:49 INFO]: Globetroper42 issued server command: /airdrop join
+    [13:32:50 INFO]: [CheatGuard] LuxFyl failed Fly x1 (2.729 blocks too high, 65 ticks in the air)
