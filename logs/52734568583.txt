@@ -1,0 +1,109 @@
+run 52734568583 – event scoreboard
+
+[10:51:22] server state: running, ram 5.7 GB, disk 65.4 GB
+[10:51:23] backup /plugins/SimpleScore/scoreboards.yml -> /plugins/SimpleScore/scoreboards.yml.bak-2026-12-30b
+[10:51:23] replace /plugins/SimpleScore/scoreboards.yml: ^events:\r?\n[\s\S]*?(?=  default(?:HideNumber|RenderEvery):|  conditions:|  #) -> events:
+  titles: '&#00A4FC&lEVENTS'
+  scores:
+    10: ' '
+    9: '<head:%player_name%> &f%chickennick_name%'
+    8: '  '
+    7: '&#00FC00⚑ &#AAAAAAJoin &#FCE300/event'
+    6: '&#FC0000⚑ &#AAAAAALeave &#FCE300/event leave'
+    5: '   '
+    4: '&#AAAAAA%server_online% online &#555555• &#AAAAAA%economy_ping% ms'
+    3: '&#00A4FCstore.chickensmp.net'
+
+[10:51:25] > simplescore reload
+    simplescore reload
+    [11:51:24 INFO]: [SimpleScore] Reloading plugin...
+    [11:51:24 INFO]: [SimpleScore] Plugin reloaded.
+    [11:51:24 INFO]: AURA » The event is over. 4 players wrote W.
+    [11:51:25 INFO]: [ChickenSMPAntiXray] Chicken_PVP: MODCHECK no answer
+[10:51:27] waited 2s
+    [11:51:26 INFO]: LuxFyl issued server command: /home 2
+[10:51:27] read /plugins/SimpleScore/scoreboards.yml (2363 chars, grep ^[a-z]+|^  titles|^  [a-z]+|^    [0-9]+: )
+-----8<-----
+bedrock:
+  titles: '&#00A4FC&lCHICKENSMP'
+  scores:
+    9: '&#00A4FC%chickennick_plain%'
+    8: '&#00FC00Money &f$%economy_money%'
+    7: '&#A303F9Shards &f%economy_shards%'
+    6: '&#FC0000Kills &f%economy_kills%'
+    5: '&#F97603Deaths &f%economy_deaths%'
+    4: '&#FCE300Time &f%economy_playtime%'
+    3: '&#00A4FCOnline &f%server_online%'
+    2: '&#00FC00Keyall &f%keyall_timer%'
+    1: '&#FC00E3Ping &f%economy_ping%'
+    0: '&#00A4FCstore.chickensmp.net'
+  defaultHideNumber: true
+  defaultRenderEvery: 20
+  conditions: [ 'isBedrock' ]
+default:
+  titles: '&#00A4FC&lCHICKENSMP'
+  scores:
+    14: ' '
+    13: '<head:%player_name%> &f%chickennick_name%%economy_tag%'
+    12: '&#00A4FC⚑ &#AAAAAA%teamcolor_name%'
+    11: '  '
+    10: '&#00FC00$ &#AAAAAAMoney &#00FC00$%economy_money%'
+    9: '&#A303F9✦ &#AAAAAAShards &#A303F9%economy_shards%'
+    8: '   '
+    7: '&#FC0000⚔ &#AAAAAAKills &#FC0000%economy_kills%'
+    6: '&#FC0000☠ &#AAAAAAK/D &#FC0000%chickenstats_kd%'
+    5: '&#FCE300⌚ &#AAAAAAPlaytime &#FCE300%economy_playtime%'
+    4: '    '
+    3: '&#AAAAAA%server_online% online &#555555• &#AAAAAA%economy_ping% ms'
+    2: '&#00A4FCstore.chickensmp.net'
+  defaultHideNumber: true
+  defaultRenderEvery: 20
+  conditions: [ '!isBedrock' ]
+worldTheEnd:
+  titles:
+  scores:
+  defaultHideNumber: false
+  conditions: [ ]
+pvp:
+  titles:
+  scores:
+  defaultHideNumber: true
+  defaultVisibleFor: 200
+  defaultRenderEvery: 20
+  conditions: [ ]
+eventsBedrock:
+  titles: '&#00A4FC&lEVENTS'
+  scores:
+    9: ' '
+    8: '&#00FC99%player_name%'
+    7: '  '
+    6: '&#00A4FC⚑ &fJoin: &#FCE300/event'
+    5: '&#00A4FC● &fOnline: &#FCE300%server_online%'
+    4: '&#00A4FC⇄ &fPing: &#FCE300%economy_ping%'
+    3: '   '
+    2: '&7Leave: &#FCE300/event leave'
+    1: '    '
+    0: '&#00A4FCstore.chickensmp.net'
+  defaultHideNumber: true
+  defaultRenderEvery: 20
+  conditions: [ 'isBedrock' ]
+events:
+  titles: '&#00A4FC&lEVENTS'
+  scores:
+    10: ' '
+    9: '<head:%player_name%> &f%chickennick_name%'
+    8: '  '
+    7: '&#00FC00⚑ &#AAAAAAJoin &#FCE300/event'
+    6: '&#FC0000⚑ &#AAAAAALeave &#FCE300/event leave'
+    5: '   '
+    4: '&#AAAAAA%server_online% online &#555555• &#AAAAAA%economy_ping% ms'
+    3: '&#00A4FCstore.chickensmp.net'
+  defaultHideNumber: true
+  defaultRenderEvery: 20
+  conditions: [ '!isBedrock' ]
+-----8<-----
+[10:51:28] read /logs/latest.log (130 chars, grep ^.11:5.*(SimpleScore))
+-----8<-----
+[11:51:24] [Server thread/INFO]: [SimpleScore] Reloading plugin...
+[11:51:24] [Server thread/INFO]: [SimpleScore] Plugin reloaded.
+-----8<-----
