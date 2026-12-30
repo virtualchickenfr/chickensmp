@@ -1,10 +1,10 @@
-run 52729190892 – backend again
+run 52729601118 – backend again
 
-[10:17:42] server state: running, ram 5.0 GB, disk 65.4 GB
-[10:17:43] read /logs/latest.log (0 chars, grep ^.11:(1[5-9]|[2-5]).*App backend)
+[10:20:40] server state: running, ram 5.0 GB, disk 65.4 GB
+[10:20:42] read /logs/latest.log (0 chars, grep ^.11:(1[5-9]|[2-5]).*App backend)
 -----8<-----
 
 -----8<-----
-[10:17:45] > list
+[10:20:43] > list
     list
-    [11:17:43 INFO]: There are 8 of a max of 500 players online: .VentedOx8995, Medium10, LJ_7, dreaaaaammmaaa, Chicken_PVP, Dxmyzy, 2acceike, ItzNezy
+    [11:20:42 INFO]: There are 7 of a max of 500 players online: .VentedOx8995, Medium10, LJ_7, dreaaaaammmaaa, Dxmyzy, 2acceike, ItzNezy
