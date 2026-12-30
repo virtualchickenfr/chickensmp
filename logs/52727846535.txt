@@ -1,0 +1,24 @@
+run 52727846535 – stalls down
+
+[10:09:28] server state: running, ram 5.0 GB, disk 65.4 GB
+[10:09:30] > execute in minecraft:spawn2 if block 11 66 44 minecraft:barrel unless block 11 65 44 #minecraft:planks unless block 11 65 44 minecraft:barrel run clone 8 66 41 12 70 47 8 65 41 replace force
+    execute in minecraft:spawn2 if block 11 66 44 minecraft:barrel unless block 11 65 44 #minecraft:planks unless block 11 65 44 minecraft:barrel run clone 8 66 41 12 70 47 8 65 41 replace force
+    [11:09:28 INFO]: Successfully cloned 175 block(s)
+    [11:09:29 INFO]: dreaaaaammmaaa issued server command: /rtp
+    [11:09:29 INFO]: dreaaaaammmaaa issued server command: /rtp world
+[10:09:32] > execute in minecraft:spawn2 if block -11 66 44 minecraft:barrel unless block -11 65 44 minecraft:barrel run clone -12 66 41 -8 70 47 -12 65 41 replace force
+    execute in minecraft:spawn2 if block -11 66 44 minecraft:barrel unless block -11 65 44 minecraft:barrel run clone -12 66 41 -8 70 47 -12 65 41 replace force
+[10:09:33] waited 1s
+[10:09:34] > execute in minecraft:spawn2 if block 11 65 44 minecraft:barrel if block 9 65 42 minecraft:spruce_slab if block 9 69 44 minecraft:air if block 9 68 44 minecraft:white_wool
+    execute in minecraft:spawn2 if block 11 65 44 minecraft:barrel if block 9 65 42 minecraft:spruce_slab if block 9 69 44 minecraft:air if block 9 68 44 minecraft:white_wool
+    [11:09:33 INFO]: Test passed
+[10:09:36] > execute in minecraft:spawn2 if block -11 65 44 minecraft:barrel if block -9 65 42 minecraft:spruce_slab if block -9 69 44 minecraft:air if block -9 68 44 minecraft:white_wool
+    execute in minecraft:spawn2 if block -11 65 44 minecraft:barrel if block -9 65 42 minecraft:spruce_slab if block -9 69 44 minecraft:air if block -9 68 44 minecraft:white_wool
+    [11:09:34 INFO]: Test passed
+[10:09:38] > execute in minecraft:spawn2 if blocks 8 65 41 12 65 47 8 66 41 all
+    execute in minecraft:spawn2 if blocks 8 65 41 12 65 47 8 66 41 all
+    [11:09:36 INFO]: Test failed
+[10:09:39] read /logs/latest.log (0 chars, grep Chicken_PVP issued server command: (//|/set|/npc))
+-----8<-----
+
+-----8<-----

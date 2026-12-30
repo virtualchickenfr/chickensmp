@@ -1,71 +1,24 @@
-run 52727672666 – npc away, crate check
+run 52727846535 – stalls down
 
-[10:08:24] server state: running, ram 5.0 GB, disk 65.4 GB
-[10:08:26] > npc remove giftold2
-    npc remove giftold2
-    [11:08:25 INFO]: [FancyNpcs] NPC giftold2 has been removed.
-[10:08:27] waited 1s
-[10:08:29] > fancynpcs save
-    fancynpcs save
-    [11:08:27 INFO]: [FancyNpcs] NPCs have been saved.
-[10:08:31] > execute as @a at @s if dimension minecraft:spawn2 run data get entity @s Pos
-    execute as @a at @s if dimension minecraft:spawn2 run data get entity @s Pos
-    [11:08:29 INFO]: Chicken_PVP has the following entity data: [7.909777500877681d, 65.0d, 20.994066814571852d]
-[10:08:32] > execute as @a at @s if dimension minecraft:spawn2 run data get entity @s Rotation
-    execute as @a at @s if dimension minecraft:spawn2 run data get entity @s Rotation
-    [11:08:31 INFO]: Chicken_PVP has the following entity data: [38.551384f, 14.700126f]
-[10:08:33] read /plugins/Crates/crates/crimson.yml (803 chars, grep title|id:|count|enchantments)
+[10:09:28] server state: running, ram 5.0 GB, disk 65.4 GB
+[10:09:30] > execute in minecraft:spawn2 if block 11 66 44 minecraft:barrel unless block 11 65 44 #minecraft:planks unless block 11 65 44 minecraft:barrel run clone 8 66 41 12 70 47 8 65 41 replace force
+    execute in minecraft:spawn2 if block 11 66 44 minecraft:barrel unless block 11 65 44 #minecraft:planks unless block 11 65 44 minecraft:barrel run clone 8 66 41 12 70 47 8 65 41 replace force
+    [11:09:28 INFO]: Successfully cloned 175 block(s)
+    [11:09:29 INFO]: dreaaaaammmaaa issued server command: /rtp
+    [11:09:29 INFO]: dreaaaaammmaaa issued server command: /rtp world
+[10:09:32] > execute in minecraft:spawn2 if block -11 66 44 minecraft:barrel unless block -11 65 44 minecraft:barrel run clone -12 66 41 -8 70 47 -12 65 41 replace force
+    execute in minecraft:spawn2 if block -11 66 44 minecraft:barrel unless block -11 65 44 minecraft:barrel run clone -12 66 41 -8 70 47 -12 65 41 replace force
+[10:09:33] waited 1s
+[10:09:34] > execute in minecraft:spawn2 if block 11 65 44 minecraft:barrel if block 9 65 42 minecraft:spruce_slab if block 9 69 44 minecraft:air if block 9 68 44 minecraft:white_wool
+    execute in minecraft:spawn2 if block 11 65 44 minecraft:barrel if block 9 65 42 minecraft:spruce_slab if block 9 69 44 minecraft:air if block 9 68 44 minecraft:white_wool
+    [11:09:33 INFO]: Test passed
+[10:09:36] > execute in minecraft:spawn2 if block -11 65 44 minecraft:barrel if block -9 65 42 minecraft:spruce_slab if block -9 69 44 minecraft:air if block -9 68 44 minecraft:white_wool
+    execute in minecraft:spawn2 if block -11 65 44 minecraft:barrel if block -9 65 42 minecraft:spruce_slab if block -9 69 44 minecraft:air if block -9 68 44 minecraft:white_wool
+    [11:09:34 INFO]: Test passed
+[10:09:38] > execute in minecraft:spawn2 if blocks 8 65 41 12 65 47 8 66 41 all
+    execute in minecraft:spawn2 if blocks 8 65 41 12 65 47 8 66 41 all
+    [11:09:36 INFO]: Test failed
+[10:09:39] read /logs/latest.log (0 chars, grep Chicken_PVP issued server command: (//|/set|/npc))
 -----8<-----
-  title: "&f\uEAF0\uEA1C"
-  TITLE: ' '
-    id: minecraft:netherite_sword
-    count: 1
-      minecraft:enchantments: '{"minecraft:fire_aspect":2,"minecraft:looting":3,"minecraft:mending":1,"minecraft:sharpness":5,"minecraft:sweeping_edge":3,"minecraft:unbreaking":3}'
-    id: minecraft:mace
-    count: 1
-      minecraft:enchantments: '{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:mending":1,"minecraft:unbreaking":3,"minecraft:wind_burst":3}'
-    id: minecraft:mace
-    count: 1
-      minecraft:enchantments: '{"minecraft:breach":4,"minecraft:fire_aspect":2,"minecraft:mending":1,"minecraft:unbreaking":3}'
-    id: minecraft:enchanted_golden_apple
-    count: 6
-    id: minecraft:end_crystal
-    count: 64
-    id: minecraft:respawn_anchor
-    count: 16
-    id: minecraft:beacon
-    count: 1
------8<-----
-[10:08:33] read /plugins/Crates/crates/crimson.yml.bak-2026-12-30 (215 chars, grep id:)
------8<-----
-    id: minecraft:mace
-    id: minecraft:end_crystal
-    id: minecraft:beacon
-    id: minecraft:respawn_anchor
-    id: minecraft:netherite_ingot
-    id: minecraft:fishing_rod
-    id: minecraft:enchanted_golden_apple
------8<-----
-[10:08:34] read /logs/latest.log (2257 chars, grep ^(?!.*\d+\.\d+\.\d+\.\d+).*(crimson|\[Crates\]|Reloaded .*crate))
------8<-----
-[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loading 4 libraries... please wait
-[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar
-[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
-[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
-[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/com/google/protobuf/protobuf-java/4.26.1/protobuf-java-4.26.1.jar
-[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-sync/5.3.0/mongodb-driver-sync-5.3.0.jar
-[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/mongodb/bson/5.3.0/bson-5.3.0.jar
-[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-core/5.3.0/mongodb-driver-core-5.3.0.jar
-[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/mongodb/bson-record-codec/5.3.0/bson-record-codec-5.3.0.jar
-[00:10:36] [Server thread/INFO]: [Crates] Loading server plugin Crates v1.0.1
-[00:10:46] [Server thread/INFO]: [Crates] Enabling Crates v1.0.1
-[00:10:46] [Server thread/INFO]: [Crates] Loaded 7 crates.
-[00:10:46] [Server thread/INFO]: [Crates] Connected to SQLite successfully.
-[00:10:46] [Server thread/INFO]: [Crates] Loaded 12 crate bindings.
-[00:10:46] [Server thread/INFO]: [Crates] Crates enabled.
-[00:10:49] [Server thread/INFO]: [ChickenSMPKeyAll] ChickenSMPKeyAll 1.2.2 | keys: basic, plus, core, supreme, crimson, cherry | auto: every 60 min, next in 49:11
-[01:33:06] [Folia Async Scheduler Thread #133/INFO]: KEYS » add 1 crimson key(s) for skyxlair. Balance: 1.
-[11:06:50] [Server thread/INFO]: [Crates] Loaded 7 crates.
-[11:06:50] [Server thread/INFO]: [Crates] Loaded 12 crate bindings.
-[11:06:50] [Server thread/INFO]: [Crates] Crates reloaded.
+
 -----8<-----
