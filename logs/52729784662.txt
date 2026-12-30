@@ -1,0 +1,5 @@
+run 52729784662 – board
+
+[10:21:24] server state: running, ram 5.0 GB, disk 65.4 GB
+[10:21:26] waiting for files, key 8daeb5760aecdd19
+[10:21:38] /claude-board/fuzed.md: 2345 bytes, arrived unchanged
