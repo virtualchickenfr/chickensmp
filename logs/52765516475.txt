@@ -1,0 +1,143 @@
+run 52765516475 – after 15:00
+
+[14:02:38] server state: running, ram 3.4 GB, disk 65.5 GB
+[14:02:40] > list
+    list
+    [15:02:39 INFO]: [ChickenSMPAuth] Premium account verified: dreaaaaammmaaa (0a72bc98-7557-41ae-92d0-df44e6015723)
+    [15:02:39 INFO]: UUID of player dreaaaaammmaaa is 0a72bc98-7557-41ae-92d0-df44e6015723
+    [15:02:39 INFO]: There are 6 of a max of 500 players online: Not_Kakashi7, 2acceike, Chicken_PVP, CarbonCPVP, Klopps_der_Mops, DuckWhitAKnife
+[14:02:42] > chickencore
+    chickencore
+    [15:02:40 INFO]: ChickenSMPCore 1.0.0: 36 of 36 modules are on.
+[14:02:44] > tps
+    tps
+    [15:02:42 INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 20.0
+    [15:02:43 INFO]: [+] dreaaaaammmaaa
+    [15:02:43 INFO]: dreaaaaammmaaa[/x.x.x.x:14058] logged in with entity id 2228 at ([world]-11.780752279129546, 13.0, 544.3500351986165)
+    [15:02:43 INFO]: [voicechat] Received secret request of dreaaaaammmaaa (20)
+    [15:02:43 INFO]: [voicechat] Sent secret to dreaaaaammmaaa
+    [15:02:44 INFO]: [voicechat] Successfully authenticated player 0a72bc98-7557-41ae-92d0-df44e6015723
+[14:02:45] > spawn
+    spawn
+    [15:02:44 INFO]: SPAWN » Only players can do that.
+    [15:02:45 INFO]: [voicechat] Successfully validated connection of player 0a72bc98-7557-41ae-92d0-df44e6015723
+    [15:02:45 INFO]: [voicechat] Player dreaaaaammmaaa (0a72bc98-7557-41ae-92d0-df44e6015723) successfully connected to voice chat
+[14:02:47] > newyear
+    newyear
+    [15:02:45 INFO]: NEW YEAR » 2027 starts in 1d 8h 57m 15s.
+    [15:02:45 INFO]: Admin: /newyear test [seconds], stop, reload
+[14:02:49] > gifts
+    gifts
+    [15:02:47 INFO]: GIFTS » /gifts list, check, reset <player>, reload
+    [15:02:47 INFO]: Klopps_der_Mops issued server command: /duel
+    [15:02:48 INFO]: DuckWhitAKnife issued server command: /spawn
+[14:02:50] > packhost status
+    packhost status
+    [15:02:49 INFO]: Link: http://node2.penguhost.com:4309/pack.zip
+    [15:02:49 INFO]: Pack: 9449 KB, SHA1 84208a70eb8377a1aaa1e81cbfe995ff28b30dc3
+    [15:02:49 INFO]: server.properties matches.
+    [15:02:50 INFO]: dreaaaaammmaaa issued server command: /spawn
+[14:02:52] > stocks info
+    stocks info
+    [15:02:50 INFO]: STOCKS » Price $7,000, players counted 7/7, shares sold 781, record $22,000, opens in 3m 10s
+[14:02:54] > npc list
+    npc list
+    [15:02:52 INFO]: ------------------  List Query Result  ------------------
+    
+    [15:02:52 INFO]:  1. ah (-161.52, -52.00, 437.49 in Spawn1)
+    [15:02:52 INFO]:  2. ah2 (33.50, 65.00, 24.50 in Spawn2)
+    [15:02:52 INFO]:  3. daily (-175.08, -52.00, 413.51 in Spawn1)
+    [15:02:52 INFO]:  4. daily2 (48.50, 65.00, 24.50 in Spawn2)
+    [15:02:52 INFO]:  5. discord (-175.53, -48.00, 440.50 in Spawn1)
+    [15:02:52 INFO]:  6. discord2 (13.50, 65.00, 31.50 in Spawn2)
+    [15:02:52 INFO]:  7. duel2 (11.50, 65.00, 71.50 in Spawn2)
+    [15:02:52 INFO]:  8. eventhost (-14.50, -43.00, 92.50 in event_lobby)
+    [15:02:52 INFO]:  9. fish2 (-20.50, 65.00, 55.50 in Spawn2)
+    [15:02:52 INFO]:  10. help (-196.50, -50.94, 431.50 in Spawn1)
+    [15:02:52 INFO]:  11. help2 (21.50, 65.00, 31.50 in Spawn2)
+    [15:02:52 INFO]:  12. killeffects (-209.82, -50.94, 428.25 in Spawn1)
+    [15:02:52 INFO]:  13. killeffects2 (78.50, 65.00, 4.50 in Spawn2)
+    [15:02:52 INFO]:  14. media (-168.50, -51.00, 406.50 in Spawn1)
+    [15:02:52 INFO]:  15. media2 (9.50, 65.00, 31.50 in Spawn2)
+    [15:02:52 INFO]:  16. orders (-159.41, -52.00, 438.51 in Spawn1)
+    [15:02:52 INFO]:  17. orders2 (48.50, 65.00, 4.50 in Spawn2)
+    [15:02:52 INFO]:  18. quests (-194.01, -51.00, 437.00 in Spawn1)
+    [15:02:52 INFO]:  19. quests2 (63.50, 65.00, 4.50 in Spawn2)
+    [15:02:52 INFO]:  20. rank_core (-186.65, -52.00, 408.14 in Spawn1)
+    [15:02:52 INFO]:  21. rank_plus (-188.10, -52.00, 407.04 in Spawn1)
+    [15:02:52 INFO]:  22. rank_prestige (-183.45, -52.00, 410.85 in Spawn1)
+    [15:02:52 INFO]:  23. rank_supreme (-185.05, -52.00, 409.72 in Spawn1)
+    [15:02:52 INFO]:  24. rank_your (-189.70, -52.00, 405.95 in Spawn1)
+    [15:02:52 INFO]:  25. rankcore2 (-12.50, 65.00, 31.50 in Spawn2)
+    [15:02:52 INFO]:  26. rankplus2 (-8.50, 65.00, 31.50 in Spawn2)
+    [15:02:52 INFO]:  27. rankprestige2 (-20.50, 65.00, 31.50 in Spawn2)
+    [15:02:52 INFO]:  28. ranksupreme2 (-16.50, 65.00, 31.50 in Spawn2)
+    [15:02:52 INFO]:  29. rtp (-175.63, -51.20, 434.25 in Spawn1)
+    [15:02:52 INFO]:  30. rtp2 (0.50, 68.30, 62.50 in Spawn2)
+    [15:02:52 INFO]:  31. settings (-203.33, -52.00, 416.67 in Spawn1)
+    [15:02:52 INFO]:  32. settings2 (17.50, 65.00, 31.50 in Spawn2)
+    [15:02:52 INFO]:  33. shop (-183.33, -52.00, 417.00 in Spawn1)
+    [15:02:52 INFO]:  34. shop2 (33.50, 65.00, 4.50 in Spawn2)
+    [15:02:52 INFO]:  35. stocks2 (78.50, 65.00, 24.50 in Spawn2)
+    [15:02:52 INFO]:  36. store (-156.59, -52.00, 439.70 in Spawn1)
+    [15:02:52 INFO]:  37. store2 (63.50, 65.00, 24.50 in Spawn2)
+    [15:02:52 INFO]: 
+    ----------  Showing · 37 out of total · 37 entries  ----------
+    [15:02:53 INFO]: TOKEN ✹ Klopps_der_Mops: duel 1vs
+[14:02:55] > mv list
+    mv list
+    [15:02:54 INFO]: ====[ Multiverse World List ]====
+    [15:02:54 INFO]: Spawn1 - NORMAL
+    [15:02:54 INFO]: Spawn2 - NORMAL
+    [15:02:54 INFO]: afk - NORMAL
+    [15:02:54 INFO]: chickenauth_limbo - NORMAL
+    [15:02:54 INFO]: chickensmp_cpvp - NORMAL
+    [15:02:54 INFO]: chickensmp_duels - NORMAL
+    [15:02:54 INFO]: chickensmp_dungeons - NORMAL
+    [15:02:54 INFO]: event_lobby - NORMAL
+    [15:02:54 INFO]: world - NORMAL
+    [15:02:54 INFO]: world_nether - NETHER
+    [15:02:54 INFO]: world_the_end - THE_END
+    [15:02:54 INFO]: chickensmp_event_smy399e47 - UNLOADED
+    [15:02:54 INFO]: dreaaaaammmaaa issued server command: /duel queue 1v1
+    [15:02:54 INFO]: [ChickenSMPDuels] Duel Klopps_der_Mops vs dreaaaaammmaaa in savanna
+[14:02:57] > serverrestart status
+    serverrestart status
+    [15:02:55 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 00:00 (in 8 hours 57 minutes)
+    [15:02:56 INFO]: [ChickenSMPAuth] Premium account verified: Medium10 (30a15720-6a97-466d-b7ed-d9a64dbbc5b1)
+    [15:02:56 INFO]: UUID of player Medium10 is 30a15720-6a97-466d-b7ed-d9a64dbbc5b1
+[14:02:59] > duel admin status
+    duel admin status
+    [15:02:57 INFO]: DUELS » Queue 0, FFA 0, duels 1
+    [15:02:57 INFO]: flowers FREE -17272 62 -19336, floor 54, wall 102, roof 108
+    [15:02:57 INFO]: canyon FREE 11336 95 17048, floor 87, wall 146, roof 152
+    [15:02:57 INFO]: ice FREE -19416 60 -12008, floor 52, wall 99, roof 105
+    [15:02:57 INFO]: savanna USED 9976 65 -17512, floor 57, wall 104, roof 110
+    [15:02:57 INFO]: snow FREE 6008 62 7816, floor 54, wall 99, roof 105
+[14:02:59] read /logs/latest.log (3026 chars, grep ^(?!.*\d+\.\d+\.\d+\.\d+)(?!.*(orbital|died:|moved |AdvancedServerList|MineSkin|OFFLINE|authenticate usern|hackers)).*(/ERROR|/WARN|Exception|^\s+at net\.chicken|Done \(|tatue|hickenRun|MiniGames|NewYear|Gift))
+-----8<-----
+[15:00:47] [Server thread/INFO]: [ChickenSMPGifts] Loading server plugin ChickenSMPGifts v1.1.1
+[15:00:47] [Server thread/INFO]: [ChickenSMPNewYear] Loading server plugin ChickenSMPNewYear v1.0.0
+[15:00:50] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[15:00:54] [Server thread/WARN]: [GrimAC] GrimAC has detected that you have installed ViaBackwards on a 1.21.2+ server.
+[15:00:54] [Server thread/WARN]: [GrimAC] This setup is currently unsupported and you will experience issues with older clients using vehicles.
+[15:00:55] [Server thread/ERROR]: [Multiverse-Core] Failed to autoload world 'chickensmp_event_smy399e47': Failure{reason=WORLD_FOLDER_INVALID}: World 'chickensmp_event_smy399e47' folder contents does not seem to be a valid world! Make sure it contains the correct world structure of data and region folders.
+[15:00:56] [ForkJoinPool.commonPool-worker-1/WARN]: [FancyNpcs] 
+[15:01:01] [Server thread/INFO]: [ChickenSMPGifts] Enabling ChickenSMPGifts v1.1.1
+[15:01:01] [Server thread/INFO]: [ChickenSMPGifts] 20 gifts, 88 players so far, 52 found all, not running
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 9: gamerule <--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?]
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Incorrect argument for command at position 9: gamerule <--[HERE]
+[15:01:03] [Server thread/INFO]: [ChickenSMPNewYear] Enabling ChickenSMPNewYear v1.0.0
+[15:01:10] [Server thread/INFO]: [Geyser-Spigot] Done (4.328s)! Run /geyser help for help!
+[15:01:11] [MCXboxBroadcast Thread-1/WARN]: [Geyser-Spigot] Extension MCXboxBroadcast loads class reactor.netty.http.client.HttpClient from an external source. This can change at any time and break the extension, additionally to potentially causing unexpected behaviour!
+[15:01:11] [Craft Scheduler Thread - 6 - SimpleScore/WARN]: [SimpleScore] New version (v4.4.1) available. Download at:
+[15:01:11] [Craft Scheduler Thread - 6 - SimpleScore/WARN]: [SimpleScore] https://modrinth.com/plugin/simplescore
+[15:01:11] [Craft Scheduler Thread - 7 - Maintenance/WARN]: [Maintenance] Newest version available: Version 5.1.1, you're on 5.1.0
+[15:01:13] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.13.2, you're on: 5.13.0
+[15:01:13] [Server thread/INFO]: Done (44.315s)! For help, type "help"
+[15:01:14] [Paper Async Task Handler Thread - 1/WARN]: *** You are running an outdated version of Minecraft, which is 6 release(s) and 1 build(s) behind!
+[15:01:14] [Paper Async Task Handler Thread - 1/WARN]: *** Please update to the latest stable version on https://papermc.io/downloads/paper ***
+[15:02:45] [Server thread/INFO]: Admin: /newyear test [seconds], stop, reload
+[15:02:47] [Server thread/INFO]: GIFTS » /gifts list, check, reset <player>, reload
+-----8<-----
