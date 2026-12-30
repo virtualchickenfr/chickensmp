@@ -1,0 +1,191 @@
+run 52727499334 – spawn back to old
+
+[10:07:19] server state: running, ram 5.0 GB, disk 65.4 GB
+[10:07:21] > serverrestart cancel
+    serverrestart cancel
+    [11:07:19 INFO]: RESTART » The restart was cancelled.
+[10:07:21] replace /plugins/ChickenSMPSpawn/data.yml:   world: Spawn2?
+  x: 0\.5?
+  y: 65\.0?
+  z: 14\.5?
+  yaw: 180\.0?
+  pitch: 0\.0(?=\s*$) ->   world: Spawn1
+  x: -173.5
+  y: -51.0
+  z: 423.5
+  yaw: 90.0
+  pitch: 0.0
+[10:07:23] > spawn reload
+    [11:07:21 INFO]: Chicken_PVP issued server command: /spawn
+    spawn reload
+    [11:07:22 INFO]: SPAWN » Reloaded. Spawn: Spawn1 -174 -51 423
+[10:07:24] replace /plugins/ChickenSMPChickenRun/config.yml:   world: Spawn2?
+  x: 0\.5?
+  y: 65\.0?
+  z: 14\.5(?=\s*$) ->   world: Spawn1
+  x: -170.22
+  y: -51.0
+  z: 423.47
+[10:07:24] replace /plugins/ChickenSMPChickenRun/config.yml:   arena-radius: 22\.0(?=\s*$) ->   arena-radius: 28.0
+[10:07:24] replace /plugins/ChickenSMPMiniGames/config.yml:   world: Spawn2?
+  x: 0\.5?
+  y: 65\.0?
+  z: 14\.5?
+  radius: 22(?=\s*$) ->   world: Spawn1
+  x: -170.22
+  y: -51.0
+  z: 423.47
+  radius: 28
+[10:07:25] replace /plugins/ChickenSMPStatues/config.yml:   world: Spawn2?
+  x: -19\.5?
+  y: 65\.0?
+  z: 14\.5?
+  yaw: -90\.0(?=\s*$) ->   world: Spawn1
+  x: -144.0
+  y: -52.0
+  z: 431.5
+  yaw: 180.0
+[10:07:25] replace /plugins/ChickenSMPStocks/config.yml:   world: Spawn2?
+  x: 70\.5?
+  y: 66\.0?
+  z: 18\.5(?=\s*$) ->   world: Spawn1
+  x: -171.54
+  y: -51.0
+  z: 434.21
+[10:07:26] replace /plugins/ChickenSMPBoards/config.yml:   location: Spawn2,20\.50,69\.80,14\.50(?=\s*$) ->   location: Spawn1,-189.50,-46.80,445.50
+[10:07:26] replace /plugins/ChickenSMPDuels/config.yml: spawn: \{world: Spawn2, x: 0\.5, y: 65\.0, z: 14\.5\}(?=\s*$) -> spawn: {world: Spawn1, x: -187.5, y: -52.0, z: 425.5}
+[10:07:27] replace /plugins/ChickenSMPEvents/config.yml: fallback-worlds: \[Spawn2, Spawn1, world\](?=\s*$) -> fallback-worlds: [Spawn1, world]
+[10:07:28] replace /plugins/ChickenSMPCPvP/config.yml: no-warmup-worlds: \[Spawn2, Spawn1, afk\](?=\s*$) -> no-warmup-worlds: [Spawn1, afk]
+[10:07:28] replace /plugins/ChickenSMPBoss/config.yml:   ignore-protection: \[Spawn1, Spawn2\](?=\s*$) ->   ignore-protection: [Spawn1]
+[10:07:29] replace /plugins/ChickenSMPAC-plus/config.yml: \n*# spawn2 begin[\s\S]*# spawn2 end\n? -> 
+
+[10:07:29] replace /plugins/ChickenSMPDungeons/config.yml: ^spawn-portal:\n(?:[ #].*\n)+ -> spawn-portal:
+  enabled: true
+  world: Spawn1
+  # opening, min corner inclusive / max corner exclusive (block coordinates)
+  min:
+  - -137
+  - -59
+  - 436
+  max:
+  - -136
+  - -55
+  - 439
+  axis: z
+  arrival:
+  - -139.5
+  - -59.0
+  - 437.5
+  - 90.0
+  label:
+  - -143.5
+  - -50.8
+  - 437.5
+
+[10:07:30] replace /plugins/ChickenSMPNewYear/config.yml:   world: "Spawn2"
+  x: 0\.5
+  y: 65\.0
+  z: -4\.5
+  yaw: 0\.0 ->   world: "Spawn1"
+  x: -212.5
+  y: -51.0
+  z: 419.5
+  yaw: -90.0
+[10:07:31] > newyear reload
+    newyear reload
+    [11:07:30 INFO]: NEW YEAR » Reloaded.
+[10:07:32] replace /plugins/ChickenSMPExtras/updates.yml:   - id: "2026-12-30b"[\s\S]*?(?=  - id: "2026-12-30a") -> 
+[10:07:34] > serverrestart status
+    serverrestart status
+    [11:07:32 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 12:00 (in 52 minutes)
+[10:07:35] > spawn
+    spawn
+    [11:07:34 INFO]: SPAWN » Only players can do that.
+[10:07:35] read /plugins/ChickenSMPSpawn/data.yml (95 chars)
+-----8<-----
+spawn:
+  world: Spawn1
+  x: -173.5
+  y: -51.0
+  z: 423.5
+  yaw: 90.0
+  pitch: 0.0
+players: 343
+
+-----8<-----
+[10:07:36] read /plugins/ChickenSMPExtras/updates.yml (306 chars, grep id:)
+-----8<-----
+  - id: "2026-12-30a"
+  - id: "2026-12-29a"
+  - id: "2026-12-28c"
+  - id: "2026-12-28b"
+  - id: "2026-12-28a"
+  - id: "2026-12-27b"
+  - id: "2026-12-27a"
+  - id: "2026-12-26b"
+  - id: "2026-12-26a"
+  - id: "2026-12-25b"
+  - id: "2026-12-25"
+  - id: "2026-12-24c"
+  - id: "2026-12-24b"
+  - id: "2026-12-23g"
+-----8<-----
+[10:07:36] read /plugins/ChickenSMPAC-plus/config.yml (33 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn1
+    world: Spawn1
+-----8<-----
+[10:07:36] read /plugins/ChickenSMPBoards/config.yml (387 chars, grep spawn1|spawn2)
+-----8<-----
+    world: Spawn1
+    world: Spawn1
+    world: Spawn1
+      location: Spawn1,-202.5,-50.5,413.5
+      location: Spawn1,-201.5,-50.5,410.5
+      location: Spawn1,-200.5,-50.5,407.5
+      location: Spawn1,-197.5,-50.5,405.5
+      location: Spawn1,-194.5,-50.5,405.5
+      location: Spawn1,-191.5,-50.5,404.5
+  location: Spawn1,-189.50,-46.80,445.50
+  location: Spawn1,-176.50,-44.51,425.50
+-----8<-----
+[10:07:36] read /plugins/ChickenSMPBoss/config.yml (29 chars, grep spawn1|spawn2)
+-----8<-----
+  ignore-protection: [Spawn1]
+-----8<-----
+[10:07:37] read /plugins/ChickenSMPCPvP/config.yml (31 chars, grep spawn1|spawn2)
+-----8<-----
+no-warmup-worlds: [Spawn1, afk]
+-----8<-----
+[10:07:37] read /plugins/ChickenSMPChickenRun/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn1
+-----8<-----
+[10:07:37] read /plugins/ChickenSMPDuels/config.yml (53 chars, grep spawn1|spawn2)
+-----8<-----
+spawn: {world: Spawn1, x: -187.5, y: -52.0, z: 425.5}
+-----8<-----
+[10:07:38] read /plugins/ChickenSMPDungeons/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn1
+-----8<-----
+[10:07:38] read /plugins/ChickenSMPEvents/config.yml (32 chars, grep spawn1|spawn2)
+-----8<-----
+fallback-worlds: [Spawn1, world]
+-----8<-----
+[10:07:38] read /plugins/ChickenSMPMiniGames/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn1
+-----8<-----
+[10:07:38] read /plugins/ChickenSMPSpawn/data.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn1
+-----8<-----
+[10:07:38] read /plugins/ChickenSMPStatues/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn1
+-----8<-----
+[10:07:39] read /plugins/ChickenSMPStocks/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn1
+-----8<-----
