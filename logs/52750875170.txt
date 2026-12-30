@@ -1,0 +1,23 @@
+run 52750875170 – leaderboards 3
+
+[12:34:00] server state: running, ram 7.5 GB, disk 65.4 GB
+[12:34:02] > papi parse Medium10 %economy_lb_balance_1_name%|%economy_lb_balance_1_value%|%economy_lb_kills_1_name%|%economy_lb_playtime_1_name%|%economy_lb_shards_1_name%
+    papi parse Medium10 %economy_lb_balance_1_name%|%economy_lb_balance_1_value%|%economy_lb_kills_1_name%|%economy_lb_playtime_1_name%|%economy_lb_shards_1_name%
+    [13:34:01 INFO]: N/A|N/A|N/A|N/A|N/A
+    [13:34:01 INFO]: Named entity Spider['Cave Spider'/4414705, uuid='7359a981-293d-46f9-9064-5f00fedf2c64', l='ServerLevel[chickensmp_dungeons]', x=110.32, y=38.63, z=510.30, cpos=[6, 31], tl=167, v=true] died: Cave Spider was slain by ItzRealFinley
+[12:34:02] ls /plugins/EconomyCore/config
+            1252  2026-09-29T20:26  database.yml
+             626  2026-11-13T16:20  config.yml.bak-2026-11-13
+             625  2026-11-13T16:20  config.yml
+[12:34:03] read /plugins/EconomyCore/config/config.yml (19 chars, grep (?:eaderboard|EADERBOARD|refresh|REFRESH|cache|CACHE|INTERVAL|interval))
+-----8<-----
+  leaderboard: true
+-----8<-----
+[12:34:04] > bukkit:help profilemanager
+    bukkit:help profilemanager
+    [13:34:03 INFO]: --------- Help: /profilemanager -----------------------
+    [13:34:03 INFO]: Description: View and manage player profiles
+    [13:34:03 INFO]: Usage: /profilemanager <view|edit|wipe> <player> [...]
+[12:34:06] > profilemanager
+    profilemanager
+    [13:34:04 INFO]: Only players can use this command.

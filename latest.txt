@@ -1,69 +1,23 @@
-run 52750785186 – leaderboards 2
+run 52750875170 – leaderboards 3
 
-[12:33:27] server state: running, ram 7.5 GB, disk 65.4 GB
-[12:33:29] > papi parse Medium10 %economy_lb_balance_1_name%|%economy_lb_balance_1_value%|%economy_lb_balance_position%|%economy_lb_kills_1_name%|%economy_lb_kills_1_value%|%economy_lb_playtime_1_name%|%economy_lb_shards_1_name%|%economy_money%
-    [13:33:27 INFO]: Named entity Skeleton['Root Archer'/4408240, uuid='38738584-29e7-472b-b794-b09be13cc003', l='ServerLevel[chickensmp_dungeons]', x=65.30, y=52.06, z=466.98, cpos=[4, 29], tl=401, v=true] died: Root Archer was slain by ItzRealFinley
-    papi parse Medium10 %economy_lb_balance_1_name%|%economy_lb_balance_1_value%|%economy_lb_balance_position%|%economy_lb_kills_1_name%|%economy_lb_kills_1_value%|%economy_lb_playtime_1_name%|%economy_lb_shards_1_name%|%economy_money%
-    [13:33:27 INFO]: N/A|N/A|N/A|N/A|N/A|N/A|N/A|839.64M
-    [13:33:27 WARN]: Klopps_der_Mops moved wrongly!
-    [13:33:28 WARN]: Klopps_der_Mops moved wrongly!
-[12:33:30] > papi parse Medium10 %chickenboard_balance_3%
-    [13:33:29 INFO]: ADMIN » Added 250 shards to DB_ShadowGHG. New total: 250.
-    [13:33:29 INFO]: KEYS » add 1 supreme key(s) for DB_ShadowGHG. Balance: 1.
-    papi parse Medium10 %chickenboard_balance_3%
-    [13:33:29 INFO]: &f &8- - -
-[12:33:31] read /logs/latest.log (3511 chars, grep ^.1[1-3]:(?!.*\d+\.\d+\.\d+\.\d+)(?!.*(orbital|died:|CheatGuard|App backend)).*(WARN|ERROR|locked|SQLITE))
+[12:34:00] server state: running, ram 7.5 GB, disk 65.4 GB
+[12:34:02] > papi parse Medium10 %economy_lb_balance_1_name%|%economy_lb_balance_1_value%|%economy_lb_kills_1_name%|%economy_lb_playtime_1_name%|%economy_lb_shards_1_name%
+    papi parse Medium10 %economy_lb_balance_1_name%|%economy_lb_balance_1_value%|%economy_lb_kills_1_name%|%economy_lb_playtime_1_name%|%economy_lb_shards_1_name%
+    [13:34:01 INFO]: N/A|N/A|N/A|N/A|N/A
+    [13:34:01 INFO]: Named entity Spider['Cave Spider'/4414705, uuid='7359a981-293d-46f9-9064-5f00fedf2c64', l='ServerLevel[chickensmp_dungeons]', x=110.32, y=38.63, z=510.30, cpos=[6, 31], tl=167, v=true] died: Cave Spider was slain by ItzRealFinley
+[12:34:02] ls /plugins/EconomyCore/config
+            1252  2026-09-29T20:26  database.yml
+             626  2026-11-13T16:20  config.yml.bak-2026-11-13
+             625  2026-11-13T16:20  config.yml
+[12:34:03] read /plugins/EconomyCore/config/config.yml (19 chars, grep (?:eaderboard|EADERBOARD|refresh|REFRESH|cache|CACHE|INTERVAL|interval))
 -----8<-----
-[11:31:29] [Server thread/WARN]: Dxmyzy moved wrongly!
-[11:31:30] [Server thread/WARN]: Dxmyzy moved wrongly!
-[11:32:14] [Server thread/WARN]: dreaaaaammmaaa moved wrongly!
-[11:47:40] [Server thread/WARN]: Not_Kakashi7 moved too quickly! -9.568017888444956,0.41999998688697815,-3.586560132636805
-[12:01:24] [Server thread/WARN]: LuxFyl moved too quickly! -6.353821595650928,2.0554624345250474,7.6615183695973315
-[12:03:14] [Server thread/WARN]: 2acceike moved too quickly! 9.924788271615398,-1.2468000194787976,-1.2135472623067471
-[12:07:40] [Server thread/WARN]: Klopps_der_Mops moved wrongly!
-[12:10:50] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] =======================================================================
-[12:10:50] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] You are running an outdated version of AdvancedServerList!
-[12:10:50] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] 
-[12:10:50] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] Your version: 5.9.0
-[12:10:50] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] Modrinth:     6.0.0-b4
-[12:10:50] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] 
-[12:10:50] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] WARNING!
-[12:10:50] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] This is a beta version and may contain breaking changes and/or bugs!
-[12:10:50] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] 
-[12:10:50] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] Download the latest version from here:
-[12:10:50] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] https://modrinth.com/plugin/advancedserverlist/version/V5nwDcJ4
-[12:10:50] [ForkJoinPool.commonPool-worker-1/WARN]: [AdvancedServerList] =======================================================================
-[12:18:24] [Server thread/WARN]: Chicken_PVP moved wrongly!
-[12:18:26] [Server thread/WARN]: Chicken_PVP moved wrongly!
-[12:22:11] [Server thread/WARN]: Schlaubi_2 moved too quickly! -8.488734157730505,1.0,-5.642132337094154
-[13:01:23] [Server thread/WARN]: Z4QO moved too quickly! 15.454929432698464,0.44952067497143133,-26.73043988239897
-[13:01:23] [Server thread/WARN]: LuxFyl moved too quickly! 10.852288583482732,0.18970334025372892,8.84159949708146
-[13:07:02] [Netty Epoll IO #3/WARN]: Failed to deliver packet, sending fallback clientbound/minecraft:system_chat
-[13:22:02] [Netty Epoll IO #3/WARN]: Failed to deliver packet, sending fallback clientbound/minecraft:system_chat
-[13:22:02] [Netty Epoll IO #3/WARN]: Failed to deliver packet, sending fallback clientbound/minecraft:system_chat
-[13:22:02] [Netty Epoll IO #3/WARN]: Failed to deliver packet, sending fallback clientbound/minecraft:system_chat
-[13:22:27] [Server thread/WARN]: omer_2163 moved too quickly! -12.296607749679254,-1.0230881091015362,2.0227728282301882
-[13:29:10] [Server thread/WARN]: DB_ShadowGHG moved wrongly!
-[13:29:11] [Server thread/WARN]: DB_ShadowGHG moved wrongly!
-[13:32:44] [Server thread/ERROR]: Command exception: /papi parse --null %economy_lb_balance_1_name%|%economy_lb_balance_1_value%|%economy_lb_kills_1_name%|%economy_lb_playtime_1_name%|%economy_lb_shards_1_name%|%chickenboard_balance_3%
-[13:32:44] [Server thread/INFO]: An unexpected error occurred trying to execute that command
-[13:33:27] [Server thread/WARN]: Klopps_der_Mops moved wrongly!
-[13:33:28] [Server thread/WARN]: Klopps_der_Mops moved wrongly!
+  leaderboard: true
 -----8<-----
-[12:33:32] read /logs/latest.log (1201 chars, grep ^.1[1-3]:.*issued server command: /(economy|papi|plugman|reload|stop|profilemanager|moneymanager|shardmanager|leaderboard|baltop|fancyholograms|hologram|serverrestart|sr|npc|mv|lp|timings|spark))
------8<-----
-[12:00:03] [Server thread/INFO]: Chicken_PVP issued server command: /mvtp Spawn2
-[12:06:44] [Server thread/INFO]: Chicken_PVP issued server command: /sr cancel
-[12:25:09] [Server thread/INFO]: Chicken_PVP issued server command: /mvtp Spawn2
-[12:26:19] [Server thread/INFO]: Chicken_PVP issued server command: /mvtp Spawn2
-[12:29:33] [Server thread/INFO]: Dxmyzy issued server command: /baltop
-[12:45:45] [Server thread/INFO]: Chicken_PVP issued server command: /mvtp Spawn2
-[12:51:14] [Server thread/INFO]: Z4QO issued server command: /baltop
-[13:01:59] [Server thread/INFO]: Dxmyzy issued server command: /baltop
-[13:04:19] [Server thread/INFO]: ItzNezy issued server command: /baltop
-[13:08:43] [Server thread/INFO]: ItzNezy issued server command: /baltop
-[13:31:45] [Server thread/INFO]: Chicken_PVP issued server command: /profilemanager edit Chicken_PVP playtime add 15f
-[13:31:47] [Server thread/INFO]: Chicken_PVP issued server command: /profilemanager edit Chicken_PVP playtime add 15d
-[13:33:23] [Server thread/INFO]: Chicken_PVP issued server command: /lp user Medium10 parent remove sr.mod
-[13:33:31] [Server thread/INFO]: Chicken_PVP issued server command: /lp user Medium10 parent add mod
------8<-----
+[12:34:04] > bukkit:help profilemanager
+    bukkit:help profilemanager
+    [13:34:03 INFO]: --------- Help: /profilemanager -----------------------
+    [13:34:03 INFO]: Description: View and manage player profiles
+    [13:34:03 INFO]: Usage: /profilemanager <view|edit|wipe> <player> [...]
+[12:34:06] > profilemanager
+    profilemanager
+    [13:34:04 INFO]: Only players can use this command.
