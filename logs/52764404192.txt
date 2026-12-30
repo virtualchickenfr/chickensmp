@@ -1,0 +1,11 @@
+run 52764404192 – normal rails
+
+[13:55:47] server state: running, ram 7.5 GB, disk 65.4 GB
+[13:55:48] backup /plugins/EconomyCore/economy/shop/shop.yml -> /plugins/EconomyCore/economy/shop/shop.yml.bak-2026-12-30
+[13:55:50] replace /plugins/EconomyCore/economy/shop/shop.yml: ^  POWERED-RAIL-ITEM:(\r?\n)    CURRENCY: MONEY(\r?\n)    MATERIAL: "POWERED_RAIL"(\r?\n)    DISPLAY-NAME: "&fPowered Rail"(\r?\n)    SLOT: 22(\r?\n)    PRICE-PER-UNIT: 75\.0 ->   RAIL-ITEM:$1    CURRENCY: MONEY$2    MATERIAL: "RAIL"$3    DISPLAY-NAME: "&fRail"$4    SLOT: 22$5    PRICE-PER-UNIT: 25.0
+[13:55:50] read /plugins/EconomyCore/economy/shop/shop.yml (60 chars, grep RAIL|Rail)
+-----8<-----
+  RAIL-ITEM:
+    MATERIAL: "RAIL"
+    DISPLAY-NAME: "&fRail"
+-----8<-----
