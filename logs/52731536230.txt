@@ -1,0 +1,21 @@
+run 52731536230 – gift hunt end
+
+[10:32:27] server state: running, ram 5.3 GB, disk 65.4 GB
+[10:32:27] ls /plugins/ChickenSMPGifts
+            2191  2026-12-24T13:11  progress.txt.bak-2026-12-24-vor-reset
+           90542  2026-12-30T11:24  progress.txt
+            4933  2026-12-24T13:10  config.yml.bak-2026-12-24-kleine-belohnungen
+            5600  2026-12-24T13:10  config.yml
+[10:32:28] read /plugins/ChickenSMPGifts/config.yml (379 chars, grep 2026-|2027-|until|ends?:|end-|enabled|timezone|usage|over|#.*(reload|end|over))
+-----8<-----
+# Christmas gift hunt at spawn (/gifts). After a change: /gifts reload
+# Admins: /gifts list, tp <number>, set <number> (hides the gift where you stand), check, reset <player>, reload
+enabled: true
+end: '2026-12-31 23:59'
+timezone: Europe/Berlin
+  over: "&cThe gift hunt is over."
+  over-broadcast: "%prefix%The gift hunt is over. &#FCE300%finishers% &fplayers found every gift."
+-----8<-----
+[10:32:29] > gifts
+    gifts
+    [11:32:28 INFO]: GIFTS » /gifts list, check, reset <player>, reload
