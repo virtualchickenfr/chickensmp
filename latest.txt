@@ -1,522 +1,239 @@
-run 52735675148 – tab now
+run 52736258015 – scoreboard wave
 
-[10:58:32] server state: running, ram 5.6 GB, disk 65.4 GB
-[10:58:33] read /plugins/TAB/config.yml (11243 chars)
+[11:02:08] server state: running, ram 5.7 GB, disk 65.4 GB
+[11:02:09] backup /plugins/SimpleScore/scoreboards.yml -> /plugins/SimpleScore/scoreboards.yml.bak-2026-12-30c
+[11:02:09] replace /plugins/SimpleScore/scoreboards.yml: (^default:\r?\n(?:  .*\r?\n)*?)    2: '&#00A4FCstore\.chickensmp\.net'\r?\n -> $1    2:
+      - frames:
+        - text: '&#0BA8FCꜱ&#02A5FCᴛ&#00A4FCᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#1AADFCꜱ&#07A7FCᴛ&#01A5FCᴏ&#00A4FCʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#34B6FDꜱ&#12AAFCᴛ&#05A6FCᴏ&#01A4FCʀ&#00A4FCᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#58C3FDꜱ&#27B2FCᴛ&#0DA8FCᴏ&#03A5FCʀ&#00A4FCᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#7ED0FEꜱ&#47BDFDᴛ&#1DAEFCᴏ&#08A7FCʀ&#02A5FCᴇ&#00A4FC.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#99DAFEꜱ&#6ECAFDᴛ&#38B8FDᴏ&#15ABFCʀ&#05A6FCᴇ&#01A4FC.&#00A4FCᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#9FDCFEꜱ&#90D6FEᴛ&#5DC5FDᴏ&#2BB3FDʀ&#0EA9FCᴇ&#03A5FC.&#01A4FCᴄ&#00A4FCʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#8CD5FEꜱ&#A0DCFEᴛ&#83D2FEᴏ&#4DBFFDʀ&#20AFFCᴇ&#0AA7FC.&#02A5FCᴄ&#00A4FCʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#68C9FDꜱ&#97D9FEᴛ&#9CDBFEᴏ&#73CCFDʀ&#3DB9FDᴇ&#17ACFC.&#06A6FCᴄ&#01A4FCʜ&#00A4FCɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#42BBFDꜱ&#79CEFEᴛ&#9EDBFEᴏ&#93D8FEʀ&#63C7FDᴇ&#2FB5FD.&#10AAFCᴄ&#04A5FCʜ&#01A4FCɪ&#00A4FCᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#24B0FCꜱ&#52C1FDᴛ&#87D3FEᴏ&#A0DCFEʀ&#87D3FEᴇ&#52C1FD.&#24B0FCᴄ&#0BA8FCʜ&#02A5FCɪ&#00A4FCᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#10AAFCꜱ&#2FB5FDᴛ&#63C7FDᴏ&#93D8FEʀ&#9EDBFEᴇ&#79CEFE.&#42BBFDᴄ&#1AADFCʜ&#07A7FCɪ&#01A5FCᴄ&#00A4FCᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#06A6FCꜱ&#17ACFCᴛ&#3DB9FDᴏ&#73CCFDʀ&#9CDBFEᴇ&#97D9FE.&#68C9FDᴄ&#34B6FDʜ&#12AAFCɪ&#05A6FCᴄ&#01A4FCᴋ&#00A4FCᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#02A5FCꜱ&#0AA7FCᴛ&#20AFFCᴏ&#4DBFFDʀ&#83D2FEᴇ&#A0DCFE.&#8CD5FEᴄ&#58C3FDʜ&#27B2FCɪ&#0DA8FCᴄ&#03A5FCᴋ&#00A4FCᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#01A4FCꜱ&#03A5FCᴛ&#0EA9FCᴏ&#2BB3FDʀ&#5DC5FDᴇ&#90D6FE.&#9FDCFEᴄ&#7ED0FEʜ&#47BDFDɪ&#1DAEFCᴄ&#08A7FCᴋ&#02A5FCᴇ&#00A4FCɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱ&#01A4FCᴛ&#05A6FCᴏ&#15ABFCʀ&#38B8FDᴇ&#6ECAFD.&#99DAFEᴄʜ&#6ECAFDɪ&#38B8FDᴄ&#15ABFCᴋ&#05A6FCᴇ&#01A4FCɴ&#00A4FCꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛ&#02A5FCᴏ&#08A7FCʀ&#1DAEFCᴇ&#47BDFD.&#7ED0FEᴄ&#9FDCFEʜ&#90D6FEɪ&#5DC5FDᴄ&#2BB3FDᴋ&#0EA9FCᴇ&#03A5FCɴ&#01A4FCꜱ&#00A4FCᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏ&#03A5FCʀ&#0DA8FCᴇ&#27B2FC.&#58C3FDᴄ&#8CD5FEʜ&#A0DCFEɪ&#83D2FEᴄ&#4DBFFDᴋ&#20AFFCᴇ&#0AA7FCɴ&#02A5FCꜱ&#00A4FCᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏ&#01A4FCʀ&#05A6FCᴇ&#12AAFC.&#34B6FDᴄ&#68C9FDʜ&#97D9FEɪ&#9CDBFEᴄ&#73CCFDᴋ&#3DB9FDᴇ&#17ACFCɴ&#06A6FCꜱ&#01A4FCᴍ&#00A4FCᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀ&#01A5FCᴇ&#07A7FC.&#1AADFCᴄ&#42BBFDʜ&#79CEFEɪ&#9EDBFEᴄ&#93D8FEᴋ&#63C7FDᴇ&#2FB5FDɴ&#10AAFCꜱ&#04A5FCᴍ&#01A4FCᴘ&#00A4FC.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ&#02A5FC.&#0BA8FCᴄ&#24B0FCʜ&#52C1FDɪ&#87D3FEᴄ&#A0DCFEᴋ&#87D3FEᴇ&#52C1FDɴ&#24B0FCꜱ&#0BA8FCᴍ&#02A5FCᴘ&#00A4FC.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ&#01A4FC.&#04A5FCᴄ&#10AAFCʜ&#2FB5FDɪ&#63C7FDᴄ&#93D8FEᴋ&#9EDBFEᴇ&#79CEFEɴ&#42BBFDꜱ&#1AADFCᴍ&#07A7FCᴘ&#01A5FC.&#00A4FCɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.&#01A4FCᴄ&#06A6FCʜ&#17ACFCɪ&#3DB9FDᴄ&#73CCFDᴋ&#9CDBFEᴇ&#97D9FEɴ&#68C9FDꜱ&#34B6FDᴍ&#12AAFCᴘ&#05A6FC.&#01A4FCɴ&#00A4FCᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄ&#02A5FCʜ&#0AA7FCɪ&#20AFFCᴄ&#4DBFFDᴋ&#83D2FEᴇ&#A0DCFEɴ&#8CD5FEꜱ&#58C3FDᴍ&#27B2FCᴘ&#0DA8FC.&#03A5FCɴ&#00A4FCᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄ&#01A4FCʜ&#03A5FCɪ&#0EA9FCᴄ&#2BB3FDᴋ&#5DC5FDᴇ&#90D6FEɴ&#9FDCFEꜱ&#7ED0FEᴍ&#47BDFDᴘ&#1DAEFC.&#08A7FCɴ&#02A5FCᴇ&#00A4FCᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜ&#01A4FCɪ&#05A6FCᴄ&#15ABFCᴋ&#38B8FDᴇ&#6ECAFDɴ&#99DAFEꜱᴍ&#6ECAFDᴘ&#38B8FD.&#15ABFCɴ&#05A6FCᴇ&#01A4FCᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪ&#02A5FCᴄ&#08A7FCᴋ&#1DAEFCᴇ&#47BDFDɴ&#7ED0FEꜱ&#9FDCFEᴍ&#90D6FEᴘ&#5DC5FD.&#2BB3FDɴ&#0EA9FCᴇ&#03A5FCᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄ&#03A5FCᴋ&#0DA8FCᴇ&#27B2FCɴ&#58C3FDꜱ&#8CD5FEᴍ&#A0DCFEᴘ&#83D2FE.&#4DBFFDɴ&#20AFFCᴇ&#0AA7FCᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄ&#01A4FCᴋ&#05A6FCᴇ&#12AAFCɴ&#34B6FDꜱ&#68C9FDᴍ&#97D9FEᴘ&#9CDBFE.&#73CCFDɴ&#3DB9FDᴇ&#17ACFCᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋ&#01A5FCᴇ&#07A7FCɴ&#1AADFCꜱ&#42BBFDᴍ&#79CEFEᴘ&#9EDBFE.&#93D8FEɴ&#63C7FDᴇ&#2FB5FDᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇ&#02A5FCɴ&#0BA8FCꜱ&#24B0FCᴍ&#52C1FDᴘ&#87D3FE.&#A0DCFEɴ&#87D3FEᴇ&#52C1FDᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇ&#01A4FCɴ&#04A5FCꜱ&#10AAFCᴍ&#2FB5FDᴘ&#63C7FD.&#93D8FEɴ&#9EDBFEᴇ&#79CEFEᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴ&#01A4FCꜱ&#06A6FCᴍ&#17ACFCᴘ&#3DB9FD.&#73CCFDɴ&#9CDBFEᴇ&#97D9FEᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱ&#02A5FCᴍ&#0AA7FCᴘ&#20AFFC.&#4DBFFDɴ&#83D2FEᴇ&#A0DCFEᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱ&#01A4FCᴍ&#03A5FCᴘ&#0EA9FC.&#2BB3FDɴ&#5DC5FDᴇ&#90D6FEᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍ&#01A4FCᴘ&#05A6FC.&#15ABFCɴ&#38B8FDᴇ&#6ECAFDᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ&#02A5FC.&#08A7FCɴ&#1DAEFCᴇ&#47BDFDᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.&#03A5FCɴ&#0DA8FCᴇ&#27B2FCᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.&#01A4FCɴ&#05A6FCᴇ&#12AAFCᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴ&#01A5FCᴇ&#07A7FCᴛ'
+          visibleFor: 1
+
+[11:02:10] replace /plugins/SimpleScore/scoreboards.yml: (^events:\r?\n(?:  .*\r?\n)*?)    3: '&#00A4FCstore\.chickensmp\.net'\r?\n -> $1    3:
+      - frames:
+        - text: '&#0BA8FCꜱ&#02A5FCᴛ&#00A4FCᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#1AADFCꜱ&#07A7FCᴛ&#01A5FCᴏ&#00A4FCʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#34B6FDꜱ&#12AAFCᴛ&#05A6FCᴏ&#01A4FCʀ&#00A4FCᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#58C3FDꜱ&#27B2FCᴛ&#0DA8FCᴏ&#03A5FCʀ&#00A4FCᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#7ED0FEꜱ&#47BDFDᴛ&#1DAEFCᴏ&#08A7FCʀ&#02A5FCᴇ&#00A4FC.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#99DAFEꜱ&#6ECAFDᴛ&#38B8FDᴏ&#15ABFCʀ&#05A6FCᴇ&#01A4FC.&#00A4FCᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#9FDCFEꜱ&#90D6FEᴛ&#5DC5FDᴏ&#2BB3FDʀ&#0EA9FCᴇ&#03A5FC.&#01A4FCᴄ&#00A4FCʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#8CD5FEꜱ&#A0DCFEᴛ&#83D2FEᴏ&#4DBFFDʀ&#20AFFCᴇ&#0AA7FC.&#02A5FCᴄ&#00A4FCʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#68C9FDꜱ&#97D9FEᴛ&#9CDBFEᴏ&#73CCFDʀ&#3DB9FDᴇ&#17ACFC.&#06A6FCᴄ&#01A4FCʜ&#00A4FCɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#42BBFDꜱ&#79CEFEᴛ&#9EDBFEᴏ&#93D8FEʀ&#63C7FDᴇ&#2FB5FD.&#10AAFCᴄ&#04A5FCʜ&#01A4FCɪ&#00A4FCᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#24B0FCꜱ&#52C1FDᴛ&#87D3FEᴏ&#A0DCFEʀ&#87D3FEᴇ&#52C1FD.&#24B0FCᴄ&#0BA8FCʜ&#02A5FCɪ&#00A4FCᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#10AAFCꜱ&#2FB5FDᴛ&#63C7FDᴏ&#93D8FEʀ&#9EDBFEᴇ&#79CEFE.&#42BBFDᴄ&#1AADFCʜ&#07A7FCɪ&#01A5FCᴄ&#00A4FCᴋᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#06A6FCꜱ&#17ACFCᴛ&#3DB9FDᴏ&#73CCFDʀ&#9CDBFEᴇ&#97D9FE.&#68C9FDᴄ&#34B6FDʜ&#12AAFCɪ&#05A6FCᴄ&#01A4FCᴋ&#00A4FCᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#02A5FCꜱ&#0AA7FCᴛ&#20AFFCᴏ&#4DBFFDʀ&#83D2FEᴇ&#A0DCFE.&#8CD5FEᴄ&#58C3FDʜ&#27B2FCɪ&#0DA8FCᴄ&#03A5FCᴋ&#00A4FCᴇɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#01A4FCꜱ&#03A5FCᴛ&#0EA9FCᴏ&#2BB3FDʀ&#5DC5FDᴇ&#90D6FE.&#9FDCFEᴄ&#7ED0FEʜ&#47BDFDɪ&#1DAEFCᴄ&#08A7FCᴋ&#02A5FCᴇ&#00A4FCɴꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱ&#01A4FCᴛ&#05A6FCᴏ&#15ABFCʀ&#38B8FDᴇ&#6ECAFD.&#99DAFEᴄʜ&#6ECAFDɪ&#38B8FDᴄ&#15ABFCᴋ&#05A6FCᴇ&#01A4FCɴ&#00A4FCꜱᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛ&#02A5FCᴏ&#08A7FCʀ&#1DAEFCᴇ&#47BDFD.&#7ED0FEᴄ&#9FDCFEʜ&#90D6FEɪ&#5DC5FDᴄ&#2BB3FDᴋ&#0EA9FCᴇ&#03A5FCɴ&#01A4FCꜱ&#00A4FCᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏ&#03A5FCʀ&#0DA8FCᴇ&#27B2FC.&#58C3FDᴄ&#8CD5FEʜ&#A0DCFEɪ&#83D2FEᴄ&#4DBFFDᴋ&#20AFFCᴇ&#0AA7FCɴ&#02A5FCꜱ&#00A4FCᴍᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏ&#01A4FCʀ&#05A6FCᴇ&#12AAFC.&#34B6FDᴄ&#68C9FDʜ&#97D9FEɪ&#9CDBFEᴄ&#73CCFDᴋ&#3DB9FDᴇ&#17ACFCɴ&#06A6FCꜱ&#01A4FCᴍ&#00A4FCᴘ.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀ&#01A5FCᴇ&#07A7FC.&#1AADFCᴄ&#42BBFDʜ&#79CEFEɪ&#9EDBFEᴄ&#93D8FEᴋ&#63C7FDᴇ&#2FB5FDɴ&#10AAFCꜱ&#04A5FCᴍ&#01A4FCᴘ&#00A4FC.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ&#02A5FC.&#0BA8FCᴄ&#24B0FCʜ&#52C1FDɪ&#87D3FEᴄ&#A0DCFEᴋ&#87D3FEᴇ&#52C1FDɴ&#24B0FCꜱ&#0BA8FCᴍ&#02A5FCᴘ&#00A4FC.ɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ&#01A4FC.&#04A5FCᴄ&#10AAFCʜ&#2FB5FDɪ&#63C7FDᴄ&#93D8FEᴋ&#9EDBFEᴇ&#79CEFEɴ&#42BBFDꜱ&#1AADFCᴍ&#07A7FCᴘ&#01A5FC.&#00A4FCɴᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.&#01A4FCᴄ&#06A6FCʜ&#17ACFCɪ&#3DB9FDᴄ&#73CCFDᴋ&#9CDBFEᴇ&#97D9FEɴ&#68C9FDꜱ&#34B6FDᴍ&#12AAFCᴘ&#05A6FC.&#01A4FCɴ&#00A4FCᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄ&#02A5FCʜ&#0AA7FCɪ&#20AFFCᴄ&#4DBFFDᴋ&#83D2FEᴇ&#A0DCFEɴ&#8CD5FEꜱ&#58C3FDᴍ&#27B2FCᴘ&#0DA8FC.&#03A5FCɴ&#00A4FCᴇᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄ&#01A4FCʜ&#03A5FCɪ&#0EA9FCᴄ&#2BB3FDᴋ&#5DC5FDᴇ&#90D6FEɴ&#9FDCFEꜱ&#7ED0FEᴍ&#47BDFDᴘ&#1DAEFC.&#08A7FCɴ&#02A5FCᴇ&#00A4FCᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜ&#01A4FCɪ&#05A6FCᴄ&#15ABFCᴋ&#38B8FDᴇ&#6ECAFDɴ&#99DAFEꜱᴍ&#6ECAFDᴘ&#38B8FD.&#15ABFCɴ&#05A6FCᴇ&#01A4FCᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪ&#02A5FCᴄ&#08A7FCᴋ&#1DAEFCᴇ&#47BDFDɴ&#7ED0FEꜱ&#9FDCFEᴍ&#90D6FEᴘ&#5DC5FD.&#2BB3FDɴ&#0EA9FCᴇ&#03A5FCᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄ&#03A5FCᴋ&#0DA8FCᴇ&#27B2FCɴ&#58C3FDꜱ&#8CD5FEᴍ&#A0DCFEᴘ&#83D2FE.&#4DBFFDɴ&#20AFFCᴇ&#0AA7FCᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄ&#01A4FCᴋ&#05A6FCᴇ&#12AAFCɴ&#34B6FDꜱ&#68C9FDᴍ&#97D9FEᴘ&#9CDBFE.&#73CCFDɴ&#3DB9FDᴇ&#17ACFCᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋ&#01A5FCᴇ&#07A7FCɴ&#1AADFCꜱ&#42BBFDᴍ&#79CEFEᴘ&#9EDBFE.&#93D8FEɴ&#63C7FDᴇ&#2FB5FDᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇ&#02A5FCɴ&#0BA8FCꜱ&#24B0FCᴍ&#52C1FDᴘ&#87D3FE.&#A0DCFEɴ&#87D3FEᴇ&#52C1FDᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇ&#01A4FCɴ&#04A5FCꜱ&#10AAFCᴍ&#2FB5FDᴘ&#63C7FD.&#93D8FEɴ&#9EDBFEᴇ&#79CEFEᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴ&#01A4FCꜱ&#06A6FCᴍ&#17ACFCᴘ&#3DB9FD.&#73CCFDɴ&#9CDBFEᴇ&#97D9FEᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱ&#02A5FCᴍ&#0AA7FCᴘ&#20AFFC.&#4DBFFDɴ&#83D2FEᴇ&#A0DCFEᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱ&#01A4FCᴍ&#03A5FCᴘ&#0EA9FC.&#2BB3FDɴ&#5DC5FDᴇ&#90D6FEᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍ&#01A4FCᴘ&#05A6FC.&#15ABFCɴ&#38B8FDᴇ&#6ECAFDᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ&#02A5FC.&#08A7FCɴ&#1DAEFCᴇ&#47BDFDᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.&#03A5FCɴ&#0DA8FCᴇ&#27B2FCᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.&#01A4FCɴ&#05A6FCᴇ&#12AAFCᴛ'
+          visibleFor: 1
+        - text: '&#00A4FCꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴ&#01A5FCᴇ&#07A7FCᴛ'
+          visibleFor: 1
+
+[11:02:12] > simplescore reload
+    simplescore reload
+    [12:02:10 INFO]: [SimpleScore] Reloading plugin...
+    [12:02:10 INFO]: [SimpleScore] Plugin reloaded.
+[11:02:14] waited 2s
+    [12:02:12 INFO]: Named entity WitherSkeleton['Charred Skeleton'/3571382, uuid='45cc9c4e-2fc1-4ed8-aa23-93eb16edca45', l='ServerLevel[chickensmp_dungeons]', x=123.48, y=36.95, z=515.51, cpos=[7, 32], tl=240, v=true] died: Charred Skeleton was slain by LuxFyl
+    [12:02:12 INFO]: Named entity WitherSkeleton['Charred Skeleton'/3571383, uuid='0436478f-d65e-4405-8d7c-810c9b56ae66', l='ServerLevel[chickensmp_dungeons]', x=123.07, y=36.97, z=514.58, cpos=[7, 32], tl=240, v=true] died: Charred Skeleton was slain by LuxFyl
+    [12:02:13 INFO]: Named entity WitherSkeleton['✦ ELITE Charred Skeleton'/3571373, uuid='77f0a045-cacd-4a56-b8a7-8153d170491d', l='ServerLevel[chickensmp_dungeons]', x=121.89, y=36.94, z=515.97, cpos=[7, 32], tl=265, v=true] died: ✦ ELITE Charred Skeleton was slain by LuxFyl
+[11:02:14] read /plugins/SimpleScore/scoreboards.yml (1882 chars, grep ^[a-z]+|^    [0-9]+:|frames)
 -----8<-----
-# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer
-header-footer:
-  enabled: true
-  designs:
-    events:
-      display-condition: "inEvent"
-      header:
-        - ""
-        - ""
-        - ""
-        - "&f\uE201"
-        - "&#00A4FC&lEVENTS"
-        - ""
-        - "&fJoin the next event with &#FCE300/event"
-        - "&#00A4FC⚑ &fIn this world: &#FCE300%worldonline%   &8┃   &#00A4FC● &fOnline: &#FCE300%online%   &8┃   &#00A4FC★ &fPing: &#FCE300%ping%ms"
-        - ""
-      footer:
-        - ""
-        - " &7Leave with &#FCE300/event leave"
-        - ""
-        - " &8» &#00A4FC&lꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ"
-        - ""
-        - "&7Hosted by &#5BC0FF&lᴘᴇɴɢᴜʜᴏꜱᴛ"
-        - ""
-    bedrock:
-      display-condition: "%bedrock%=true"
-      header:
-        - ""
-        - "<#00A4FC>&lCHICKENSMP</#A0DCFE>"
-        - "&7Season II"
-        - ""
-        - "&fWelcome back, &#FCE300%player%"
-        - "&#FCE300☻ &fOnline: &#FCE300%online%&#AAAAAA/%server_max_players%   &8┃   &#F97603★ &fPing: &#F97603%ping%ms   &8┃   &#FC00E3✹ &fJoined: &#FC00E3%server_unique_joins%   &8┃   &#00FC00▲ &fPeak: &#00FC00%chickenpeak_count%"
-        - ""
-      footer:
-        - ""
-        - " &#FC0000&lᴋᴇʏᴀʟʟ &8» &fFree keys in &#FCE300%keyall_timer%"
-        - ""
-        - " &8» &#00A4FC&lꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ"
-        - ""
-        - "&7Hosted by &#5BC0FF&lᴘᴇɴɢᴜʜᴏꜱᴛ"
-        - "&fCode &#FCE300&lCHICKEN &f= &#FCE300&l15% OFF &7at penguhost.com"
-        - ""
-    default:
-      header:
-        - ""
-        - ""
-        - ""
-        - "&f\uE201"
-        - "&7Season II"
-        - ""
-        - "&fWelcome back, &#FCE300%player%"
-        - "&#FCE300☻ &fOnline: &#FCE300%online%&#AAAAAA/%server_max_players%   &8┃   &#F97603★ &fPing: &#F97603%ping%ms   &8┃   &#FC00E3✹ &fJoined: &#FC00E3%server_unique_joins%   &8┃   &#00FC00▲ &fPeak: &#00FC00%chickenpeak_count%"
-        - ""
-      footer:
-        - ""
-        - " &#FC0000&lᴋᴇʏᴀʟʟ &8» &fFree keys in &#FCE300%keyall_timer%"
-        - ""
-        - " &8» &#00A4FC&lꜱᴛᴏʀᴇ.ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ"
-        - ""
-        - "&7Hosted by &#5BC0FF&lᴘᴇɴɢᴜʜᴏꜱᴛ"
-        - "&fCode &#FCE300&lCHICKEN &f= &#FCE300&l15% OFF &7at penguhost.com"
-        - ""
-# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting
-tablist-name-formatting:
-  enabled: true
-  disable-condition: '%world%=disabledworld'
-
-# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags
-scoreboard-teams:
-  enabled: true
-  enable-collision: true
-  invisible-nametags: false
-  # https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist
-  # CarbonCPVP immer ganz oben (2026-12-21), danach nach Rang
-  sorting-types:
-    - "PLACEHOLDER:%condition:ganzoben%:1,2"
-    - "PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight%"
-  case-sensitive-sorting: true
-  can-see-friendly-invisibles: false
-  disable-condition: '%world%=disabledworld'
-
-# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Playerlist-Objective
-playerlist-objective:
-  enabled: false
-  value: "%ping%"
-  fancy-value: "&#F97603⭐ &f%ping%&#AAAAAAms"
-  title: "TAB" # Only visible on Bedrock Edition
-  render-type: INTEGER
-  disable-condition: '%world%=disabledworld'
-
-# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname
-belowname-objective:
-  enabled: true
-  value: "0"
-  fancy-value: "%animation:below_wechsel%"
-  fancy-value-default: ""
-  title: ""
-  disable-condition: '%world%=disabledworld'
-
-# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix
-prevent-spectator-effect:
-  enabled: false
-
-# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar
-bossbar:
-  enabled: true
-  toggle-command: /bossbar
-  remember-toggle-choice: true
-  hidden-by-default: false
-  bars:
-    # (top logo bar off, owner 2026-12-09) ChickenSMPLogo:
-    #   style: "PROGRESS"
-    #   color: "WHITE"
-    #   progress: "100"
-    #   text: ""
-    #   display-condition: "%bedrock%=false"
-    ChickenSMP:
-      style: "PROGRESS"
-      color: "%animation:csmp_bar_color%"
-      progress: "%animation:csmp_bar_progress%"
-      text: "%animation:csmp_bar_text%"
-
-# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard
-scoreboard:
-  enabled: false
-  toggle-command: /sb
-  remember-toggle-choice: false
-  hidden-by-default: false
-  delay-on-join-milliseconds: 0
-  scoreboards:
-    scoreboard-1.20.3+:
-      title: "<#E0B11E>MyServer</#FF0000>"
-      display-condition: "%player-version-id%>=765;%bedrock%=false" # Only display it to players using 1.20.3+ AND NOT bedrock edition
-      lines:
-        - "&7%date%"
-        - "%animation:MyAnimation1%"
-        - "&6Online:"
-        - "* &eOnline&7:||%online%"
-        - "* &eCurrent World&7:||%worldonline%"
-        - "* &eStaff&7:||%staffonline%"
-        - ""
-        - "&6Personal Info:"
-        - "* &bRank&7:||%group%"
-        - "* &bPing&7:||%ping%&8ms"
-        - "* &bWorld&7:||%world%"
-        - "%animation:MyAnimation1%"
-    scoreboard:
-      title: "<#E0B11E>MyServer</#FF0000>"
-      lines:
-        - "&7%date%"
-        - "%animation:MyAnimation1%"
-        - "&6Online:"
-        - "* &eOnline&7: &f%online%"
-        - "* &eCurrent World&7: &f%worldonline%"
-        - "* &eStaff&7: &f%staffonline%"
-        - ""
-        - "&6Personal Info:"
-        - "* &bRank&7: &f%group%"
-        - "* &bPing&7: &f%ping%&8ms"
-        - "* &bWorld&7: &f%world%"
-        - "%animation:MyAnimation1%"
-
-# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout
-layout:
-  enabled: false
-  direction: COLUMNS
-  default-skin: mineskin:37e93c8e12cd426cb28fce31969e0674
-  enable-remaining-players-text: true
-  remaining-players-text: '&7... and &#FCE300%s &7more'
-  empty-slot-ping-value: 0
-  layouts:
-    default:
-      slot-count: 80
-      fixed-slots:
-        - '1|&#FC0000&l☬ STAFF'
-        - '11|&r'
-        - '12|&#F97603&l♛ IMMORTAL'
-        - '21|&#A303F9&l✺ MYTHIC'
-        - '31|&r'
-        - '32|&#00FC00&l❖ TITAN'
-        - '41|&#00A4FC&l✦ PLUS'
-        - '51|&r'
-        - '52|&#AAAAAA&l● MEMBERS'
-      groups:
-        staff:
-          display-condition: "permission:chickensmp.app.codeonly"
-          slots:
-            - 2-10
-        prestige:
-          display-condition: "permission:group.prestige"
-          slots:
-            - 13-20
-        supreme:
-          display-condition: "permission:group.titan"
-          slots:
-            - 22-30
-        elite:
-          display-condition: "permission:group.elite"
-          slots:
-            - 33-40
-        plus:
-          display-condition: "permission:group.hero"
-          slots:
-            - 42-50
-        members:
-          slots:
-            - 53-80
-
-# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Ping-Spoof
-ping-spoof:
-  enabled: false
-  value: 0
-
-# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist
-global-playerlist:
-  enabled: false
-  display-others-as-spectators: false
-  display-vanished-players-as-spectators: true
-  isolate-unlisted-servers: false
-  update-latency: false
-  spy-servers:
-    - spyserver1
-    - spyserver2
-  server-groups:
-    lobbies:
-      - lobby1
-      - lobby2
-    group2:
-      - server1
-      - server2
-
-placeholders:
-  date-format: "dd.MM.yyyy"
-  time-format: "[HH:mm:ss / h:mm a]"
-  time-offset: 0
-  register-tab-expansion: true
-  locale: en-US
-
-# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements
-placeholder-output-replacements:
-  "%server_online%":
-    "1": ""
-    "2": ""
-    "3": ""
-    "4": ""
-    "5": ""
-    "6": ""
-    "7": ""
-    "8": ""
-    "9": ""
-    "10": ""
-    "11": ""
-    "12": ""
-    "13": ""
-    "14": ""
-    "15": ""
-    "16": ""
-    "17": ""
-    "18": ""
-    "19": ""
-    "20": ""
-    "else": ""
-  "%essentials_vanished%":
-    "yes": "&7| Vanished"
-    "no": ""
-
-# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders
-conditions:
-  ganzoben:
-    conditions:
-      - "%player%=CarbonCPVP"
-    type: AND
-    true: "1"
-    false: "2"
-  inEvent:
-    conditions:
-      - "%world%|-chickensmp_event_"
-      - "%world%=event_lobby"
-    type: OR
-  nick: # use it with %condition:nick%
-    conditions:
-      - "%player%=%essentials_nickname%"
-    true: "%player%"
-    false: "~%essentials_nickname%"
-
-placeholder-refresh-intervals:
-  default-refresh-interval: 500
-  "%server_uptime%": 1000
-  "%server_tps_1_colored%": 1000
-  "%server_unique_joins%": 5000
-  "%player_health%": 200
-  "%player_ping%": 1000
-  "%vault_prefix%": 1000
-  "%rel_factionsuuid_relation_color%": 1000
-
-# assigning groups by permission nodes instead of taking them from permission plugin
-assign-groups-by-permissions: false
-
-# if the option above is true, all groups are taken based on permissions and the one higher in this list is used as primary
-# Warning! This is not sorting list and has nothing to do with sorting players in tablist!
-primary-group-finding-list:
-  - Owner
-  - Admin
-  - Mod
-  - Helper
-  - default
-
-# Refresh interval (in milliseconds) of:
-# - Permission checks in conditions / sorting
-# - Group retrieving from permission plugin for sorting / per-group properties
-permission-refresh-interval: 1000
-
-# Unlocks extra console messages
-debug: false
-
-# https://github.com/NEZNAMY/TAB/wiki/MySQL
-mysql:
-  enabled: false
-  host: 127.0.0.1
-  port: 3306
-  database: tab
-  username: user
-  password: password
-  useSSL: true
-
-# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Multi-server-support
-proxy-support:
-  enabled: true
-  channel-name-suffix: "TAB"
-  # Supported types: PLUGIN, REDIS, RABBITMQ
-  type: PLUGIN
-  plugin:
-    # Compatible plugins: RedisBungee
-    # If enabled and compatible plugin is found, hook is enabled to work with proxied players
-    name: RedisBungee
-  redis:
-    url: 'redis://:password@localhost:6379/0'
-  rabbitmq:
-    exchange: 'plugin'
-    url: 'amqp://guest:guest@localhost:5672/%2F'
-
-components:
-  minimessage-support: true
-  disable-shadow-for-heads: true
-
-# Internal value, do not change this
-config-version: 6
-
-########################################################################
-# BUKKIT ONLY - THE FOLLOWING SECTION IS ONLY FOR BACKEND INSTALLATION #
-########################################################################
-
-# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist
-per-world-playerlist:
-  enabled: false
-  # players with tab.staff will always see all players
-  allow-bypass-permission: false
-  # players in these worlds will always see all players
-  ignore-effect-in-worlds:
-    - ignoredworld
-    - build
-  shared-playerlist-world-groups:
-    lobby:
-      - lobby1
-      - lobby2
-    minigames:
-      - paintball
-      - bedwars
-
-compensate-for-packetevents-bug: false
-
-#####################################################################
-# PROXY ONLY - THE FOLLOWING SECTION IS ONLY FOR PROXY INSTALLATION #
-#####################################################################
-
-# Take permissions and groups from backend server instead of proxy
-use-bukkit-permissions-manager: false
-
-# Sometimes server might be using offline uuids in tablist instead of online, such as disabling waterfall's tablist rewrite option
-# If you experience tablist formatting not working, toggle this option (set it to opposite value)
-# Only affects proxies with online mode enabled
-use-online-uuid-in-tablist: true
-
+#  - AnimatedLine (an animated line that will animate between the defined frames with the text to display):
+#    - frames: a string, list of strings, or a list of frame objects with the following attributes:
+bedrock:
+    9: '&#00A4FC%chickennick_plain%'
+    8: '&#00FC00Money &f$%economy_money%'
+    7: '&#A303F9Shards &f%economy_shards%'
+    6: '&#FC0000Kills &f%economy_kills%'
+    5: '&#F97603Deaths &f%economy_deaths%'
+    4: '&#FCE300Time &f%economy_playtime%'
+    3: '&#00A4FCOnline &f%server_online%'
+    2: '&#00FC00Keyall &f%keyall_timer%'
+    1: '&#FC00E3Ping &f%economy_ping%'
+    0: '&#00A4FCstore.chickensmp.net'
+default:
+    14: ' '
+    13: '<head:%player_name%> &f%chickennick_name%%economy_tag%'
+    12: '&#00A4FC⚑ &#AAAAAA%teamcolor_name%'
+    11: '  '
+    10: '&#00FC00$ &#AAAAAAMoney &#00FC00$%economy_money%'
+    9: '&#A303F9✦ &#AAAAAAShards &#A303F9%economy_shards%'
+    8: '   '
+    7: '&#FC0000⚔ &#AAAAAAKills &#FC0000%economy_kills%'
+    6: '&#FC0000☠ &#AAAAAAK/D &#FC0000%chickenstats_kd%'
+    5: '&#FCE300⌚ &#AAAAAAPlaytime &#FCE300%economy_playtime%'
+    4: '    '
+    3: '&#AAAAAA%server_online% online &#555555• &#AAAAAA%economy_ping% ms'
+    2:
+      - frames:
+worldTheEnd:
+    - frames:
+          frames:
+pvp:
+eventsBedrock:
+    9: ' '
+    8: '&#00FC99%player_name%'
+    7: '  '
+    6: '&#00A4FC⚑ &fJoin: &#FCE300/event'
+    5: '&#00A4FC● &fOnline: &#FCE300%server_online%'
+    4: '&#00A4FC⇄ &fPing: &#FCE300%economy_ping%'
+    3: '   '
+    2: '&7Leave: &#FCE300/event leave'
+    1: '    '
+    0: '&#00A4FCstore.chickensmp.net'
+events:
+    10: ' '
+    9: '<head:%player_name%> &f%chickennick_name%'
+    8: '  '
+    7: '&#00FC00⚑ &#AAAAAAJoin &#FCE300/event'
+    6: '&#FC0000⚑ &#AAAAAALeave &#FCE300/event leave'
+    5: '   '
+    4: '&#AAAAAA%server_online% online &#555555• &#AAAAAA%economy_ping% ms'
+    3:
+      - frames:
 -----8<-----
-[10:58:33] read /plugins/ChickenSMPTabGroups/config.yml (867 chars)
+[11:02:15] read /logs/latest.log (130 chars, grep ^.12:.*(SimpleScore))
 -----8<-----
-# Tab list categories. One header per rank, shown only while at least one
-# player of that rank is online (and visible to the viewer).
-refresh-ticks: 20
-# Text of a header. %prefix% = the LuckPerms prefix of the group (or the text below), %count% = players.
-header-format: '%prefix%&7(%count%)'
-# Ranks from top to bottom. Value = header text, '' = use the group's LuckPerms prefix.
-ranks:
-  chickensmp: ''
-  owner: ''
-  manager: ''
-  dev: ''
-  admin: ''
-  sr.mod: ''
-  socialmedia: ''
-  mod: ''
-  helper: ''
-  jr.helper: ''
-  famous: ''
-  builder: ''
-  designer: ''
-  servermedia: ''
-  media: ''
-  token: ''
-  booster: ''
-  prestige: ''
-  titan: ''
-  elite: ''
-  hero: ''
-  default: '&#AAAAAA&lMEMBER '
-# Old groups that count as another rank
-aliases:
-  supreme: titan
-  core: elite
-  '+': hero
-# Ping bars shown next to a header
-header-latency: 0
-empty-latency: -1
-
+[12:02:10] [Server thread/INFO]: [SimpleScore] Reloading plugin...
+[12:02:10] [Server thread/INFO]: [SimpleScore] Plugin reloaded.
 -----8<-----
-[10:58:33] read /plugins/TAB/animations.yml (896 chars, grep ^[a-zA-Z_-]+:|change-interval)
------8<-----
-  change-interval: 100
-ServerName:
-  change-interval: 300
-web:
-  change-interval: 200
-vote:
-  change-interval: 1000
-Welcome:
-  change-interval: 400
-time:
-  change-interval: 3000
-barcolors:
-  change-interval: 1000
-below_wechsel:
-  change-interval: 100
-tab_title:
-  change-interval: 200
-footer_glow:
-  change-interval: 100
-footer_menu:
-  change-interval: 3000
-  change-interval: 3000
-  change-interval: 3000
-bossbar_text:
-  change-interval: 150
-owner-enchant:
-  change-interval: 100
-dev-enchant:
-  change-interval: 100
-teamleader-enchant:
-  change-interval: 100
-csmp_divider:
-  change-interval: 50
-csmp_ip:
-  change-interval: 100
-csmp_season:
-  change-interval: 50
-csmp_info:
-  change-interval: 100
-csmp_bar_text:
-  change-interval: 100
-csmp_bar_color:
-  change-interval: 100
-csmp_bar_progress:
-  change-interval: 100
-fishing_title:
-  change-interval: 100
-chickensmp-enchant:
-  change-interval: 100
------8<-----
-[10:58:34] ls /plugins/TAB
-             154  2026-09-29T20:30  users.yml
-            1148  2026-12-04T16:45  skincache.yml
-              16  2026-12-25T00:21  playerdata.yml
-           10353  2026-09-29T20:30  placeholder-errors.log
-            4943  2026-09-29T20:30  messages.yml
-             854  2026-12-12T17:10  groups.yml.bak-2026-12-12-tagbadge
-             859  2026-12-12T21:40  groups.yml.bak-2026-12-12
-             844  2026-12-11T20:19  groups.yml.bak-2026-12-11
-             598  2026-11-25T20:35  groups.yml.bak-2026-11-25
-             972  2026-12-12T21:40  groups.yml
-            8924  2026-10-31T00:03  config.yml.bak4
-            8918  2026-10-30T23:57  config.yml.bak3
-            8770  2026-10-30T23:49  config.yml.bak2
-           11188  2026-12-21T15:30  config.yml.bak-2026-12-21-carbon
-           11396  2026-12-21T15:44  config.yml.bak-2026-12-21
-           10440  2026-12-20T18:14  config.yml.bak-2026-12-20
-           10440  2026-12-18T22:27  config.yml.bak-2026-12-18-plus
-            9653  2026-12-15T16:40  config.yml.bak-2026-12-15
-            9711  2026-12-12T20:28  config.yml.bak-2026-12-12
-            9777  2026-12-11T17:24  config.yml.bak-2026-12-11c
-            9783  2026-12-11T16:15  config.yml.bak-2026-12-11b
-            9958  2026-12-11T16:05  config.yml.bak-2026-12-11
-            9957  2026-12-10T14:55  config.yml.bak-2026-12-10
-            9908  2026-12-09T17:01  config.yml.bak-2026-12-09b
-            9758  2026-12-09T16:15  config.yml.bak-2026-12-09
-            9286  2026-12-04T16:45  config.yml.bak-2026-12-04
-            9286  2026-11-24T20:21  config.yml.bak-2026-11-24
-            8723  2026-10-30T17:57  config.yml.bak
-           11512  2026-12-21T15:45  config.yml
-         3213136  2026-12-21T15:45  anti-override.log
-          129033  2026-12-17T18:07  animations.yml.bak-2026-12-17
-          121277  2026-12-12T21:40  animations.yml.bak-2026-12-12
-          121277  2026-12-10T14:54  animations.yml.bak-2026-12-10
-          121277  2026-11-24T20:21  animations.yml.bak-2026-11-24b
-          121277  2026-11-24T19:34  animations.yml.bak-2026-11-24
-          105595  2026-11-22T17:38  animations.yml.bak-2026-11-22
-          137276  2026-10-30T17:57  animations.yml.bak
-          129129  2026-12-17T18:07  animations.yml
