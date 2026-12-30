@@ -34,17 +34,12 @@ export function Join({ t }) {
   );
 }
 
-const Buy = ({ t, k, children, cls = 'btn line' }) => <a class={cls} href={DISCORD} target="_blank" rel="noopener" data-track={`buy_${k.toLowerCase().replace(/[^a-z]+/g, '_')}`}>{children}</a>;
+// free = asking for a free rank, works while the shop is still closed
+const Buy = ({ t, k, children, cls = 'btn line', free }) => STORE_SOON && !free ? <button type="button" class="btn shut" disabled title={t('shut')}>{children}</button> : <a class={cls} href={DISCORD} target="_blank" rel="noopener" data-track={`buy_${k.toLowerCase().replace(/[^a-z]+/g, '_')}`}>{children}</a>;
 
 const amount = (n, lang) => n.toLocaleString(lang === 'de' ? 'de-DE' : 'en-US');
 
 export function Store({ lang, t }) {
-  if (STORE_SOON) return (
-    <>
-      <Head art="void" h={t('storeH')} p={t('soonP')} />
-      <section class="pad snow"><div class="wrap"><a class="btn fire" href={DISCORD} target="_blank" rel="noopener" data-track="discord"><Ico n="discord" />{t('soonDc')}</a></div></section>
-    </>
-  );
   const parts = (b) => [
     ...(b.rank ? [t('bRank', { n: b.rank })] : []),
     ...(b.keys.length > 1 ? [t('bEvery')] : b.keys.map(([k, n]) => `${n} ${t('bKeys', { n: k.replace(' Key', '') })}`)),
@@ -53,7 +48,7 @@ export function Store({ lang, t }) {
   const cell = (v) => (v === true ? <span class="yes"><Ico n="check" s={18} /><span class="vh">{t('included')}</span></span> : v === false ? <span class="no"><span class="vh">{t('notIncluded')}</span></span> : /^c[A-Z]/.test(v) ? t(v) : v);
   return (
     <>
-      <Head art="void" h={t('storeH')} p={t('storeP')} />
+      <Head art="void" h={t('storeH')} p={t(STORE_SOON ? 'soonP' : 'storeP')}>{STORE_SOON ? <div class="row"><a class="btn fire big" href={DISCORD} target="_blank" rel="noopener" data-track="discord"><Ico n="discord" />{t('soonDc')}</a></div> : null}</Head>
       {SALE.on && <section class="pad sale snow" data-sale><div class="wrap sale-in">
         <div><h2>{t('saleH')}</h2><p>{t('saleP')}</p></div>
         <p class="off"><b>−30%</b><span data-countdown data-many={t('saleDays')} data-one={t('saleDay')} /></p>
@@ -80,18 +75,18 @@ export function Store({ lang, t }) {
         <div class="sec"><h2>{t('keyH')}</h2><p>{t('keyP')}</p></div>
         <table class="keys"><thead><tr><th scope="col"><span class="vh">Key</span></th><th scope="col">{t('key1')}</th><th scope="col">{t('key5')}</th><th><span class="vh">{t('buyKey')}</span></th></tr></thead>
           <tbody>{KEYS.map((k) => <tr style={`--c:${k.color}`}><th scope="row"><i />{k.name}</th><td><Price p={k.price} /></td><td><Price p={k.perks[1].split(':')[1]} /></td><td><Buy t={t} k={k.name}>{t('buyKey')}</Buy></td></tr>)}</tbody></table>
-        <div class="sec" id="shards"><h2>{t('shH')}</h2><p>{t('shP')}</p></div>
+        <div class="sec" id="shards"><h2>{t('sdH')}</h2><p>{t('sdP')}</p></div>
         <table class="keys"><thead><tr><th scope="col">Shards</th><th scope="col">{t('shPrice')}</th><th><span class="vh">{t('buyKey')}</span></th></tr></thead>
           <tbody>{SHARDS.map(([n, p]) => <tr style="--c:#a303f9"><th scope="row"><i />{amount(n, lang)}</th><td><LaunchPrice t={t} p={p} /></td><td><Buy t={t} k={`shards_${'abcde'[SHARDS.findIndex((x) => x[0] === n)]}`}>{t('buyKey')}</Buy></td></tr>)}</tbody></table>
       </div></section>
       <section class="pad"><div class="wrap cols">
         <div class="sec"><h2>{t('freeH')}</h2><p>{t('freeP')}</p></div>
-        <div class="two">{EXTRAS.map((e) => <article style={`--c:${e.color}`}><h3>{e.name}</h3><p>{t(e.desc)}</p><ul>{e.perks.map((k) => <li>{t(k)}</li>)}</ul><Buy t={t} k={e.name}>{t('ask')}</Buy></article>)}</div>
+        <div class="two">{EXTRAS.map((e) => <article style={`--c:${e.color}`}><h3>{e.name}</h3><p>{t(e.desc)}</p><ul>{e.perks.map((k) => <li>{t(k)}</li>)}</ul><Buy t={t} k={e.name} free>{t('ask')}</Buy></article>)}</div>
       </div></section>
-      <section class="pad snow"><div class="wrap cols">
+      {STORE_SOON ? null : <section class="pad snow"><div class="wrap cols">
         <h2>{t('howH')}</h2>
         <div><ol class="how">{t('how').map((x) => <li>{x}</li>)}</ol><a class="btn fire" href={DISCORD} target="_blank" rel="noopener" data-track="discord"><Ico n="discord" />{t('openTicket')}</a><p class="note">{t('termsA')} <a href="/terms">{t('terms')}</a> {t('and')} <a href="/privacy">{t('privacy')}</a>.</p></div>
-      </div></section>
+      </div></section>}
     </>
   );
 }
