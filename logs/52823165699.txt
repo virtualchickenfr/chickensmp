@@ -1,0 +1,843 @@
+run 52823165699 – why refused
+
+[19:26:10] server state: running, ram 7.1 GB, disk 65.3 GB
+[19:26:12] read /logs/latest.log (52335 chars, grep (Linus3103|CarbonCPVP).*(ban|kick|unban|warn|block|refus|deny|Kicked|punish|whitelist)|issued server command: /(ban|tempban|ipban|unban|kick|unpunish|punish|maintenance|shield|antixray|whitelist)|^(Reason|Grund|Expires|Duration|Appeal|Banned|You are|ID).*|(Shield|AntiXray|CheatGuard|ChickenSMPAC)\].*(Linus|CarbonCPVP))
+-----8<-----
+You are not using the latest version of the FancyNpcs plugin.
+[15:30:35] [Server thread/INFO]: Medium10 issued server command: /kick dreaaaaammmaaa
+Reason: Breaking the server rules
+[15:31:51] [Server thread/INFO]: Medium10 issued server command: /kick dreaaaaammmaaa
+Reason: Breaking the server rules
+[16:30:42] [Server thread/INFO]: Chicken_PVP issued server command: /ban Linus3103 3d @hacking
+[16:30:42] [Server thread/INFO]: CHICKENSMP AC » Linus3103 was banned for 1mo by Chicken_PVP. (Unfair advantage (hacked client)) #JSQ5NG
+[17:22:46] [Server thread/INFO]: Medium10 issued server command: /banlist
+[17:23:10] [Server thread/INFO]: Medium10 issued server command: /banlist 2
+[17:23:15] [Server thread/INFO]: Medium10 issued server command: /banlist 3
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 23h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[17:24:06] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 23h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 23h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[17:24:18] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 23h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 22h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 22h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[17:40:21] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 22h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[17:41:09] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 22h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 22h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[17:46:02] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 22h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 22h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[17:50:25] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 22h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[17:59:16] [Server thread/INFO]: CarbonCPVP issued server command: /ban Chicken_PVP 1s
+[17:59:16] [Server thread/INFO]: [ChickenSMPAC-plus] Ban animation: CarbonCPVP -> /ban Chicken_PVP 1s
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: CarbonCPVP
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:06:01] [Server thread/INFO]: CarbonCPVP issued server command: /kick Chicken_PVP for being to cute komm c
+Reason: for being to cute komm c
+[18:09:10] [Server thread/INFO]: CarbonCPVP issued server command: /kick Chicken_PVP for being to cute komm c
+[18:09:12] [Server thread/INFO]: CarbonCPVP issued server command: /kick Chicken_PVP for being to cute komm c
+[18:09:13] [Server thread/INFO]: CarbonCPVP issued server command: /kick Chicken_PVP for being to cute komm c
+[18:09:13] [Server thread/INFO]: CarbonCPVP issued server command: /kick Chicken_PVP for being to cute komm c
+[18:09:14] [Server thread/INFO]: CarbonCPVP issued server command: /kick Chicken_PVP for being to cute komm c
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:30:59] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:33:37] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:36:16] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:42:15] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:42:19] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:42:23] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:42:27] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:42:31] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:42:35] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:42:40] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:42:44] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:42:49] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:42:53] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:42:57] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:43:01] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:43:05] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:43:09] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:43:13] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:43:18] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:43:22] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:43:26] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:43:30] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:43:34] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:43:38] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:43:42] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:55:12] [Server thread/INFO]: CarbonCPVP issued server command: /give CarbonCPVP minecraft:command_block 1
+[18:55:12] [Server thread/INFO]: [CarbonCPVP: Gave 1 [Command Block] to CarbonCPVP]
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:55:38] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #FYHX8U
+[18:55:40] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #AULGZZ
+[18:55:41] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #PYPAF3
+[18:55:43] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #H95JCW
+[18:55:44] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #GDGSG3
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:55:45] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP tried to join but is banned. #GDGSG3
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:55:45] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #6YKN5P
+[18:55:46] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #26JLWG
+[18:55:47] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #PRBN6N
+[18:56:00] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #7ELX7F
+[18:56:03] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #UW6Q2H
+[18:56:09] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #WA4FYE
+[18:56:10] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #R4LVQH
+[18:56:12] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #T9FQTM
+[18:56:14] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #9T5NRE
+[18:56:15] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #NZ69K4
+[18:56:17] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #JUYG6Z
+[18:56:21] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #FJ8PWN
+[18:56:23] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #HSYSMW
+[18:56:24] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #ACEZGB
+[18:56:25] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #YNBTS2
+[18:56:29] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #8NMAB7
+[18:56:30] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #U3ERPV
+[18:56:38] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #JVAPJ9
+[18:56:39] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #EECF4L
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:56:50] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #WMGCYP
+[18:56:56] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #FMA2FR
+[18:56:57] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #3WG9S5
+[18:56:58] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #322VH6
+[18:56:59] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #PX8LBH
+[18:57:00] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #4GNG8D
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:57:01] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP tried to join but is banned. #4GNG8D
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:57:01] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #XRDPRK
+[18:57:03] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #REE533
+[18:57:04] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #WAA9NR
+[18:57:05] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #CY83HB
+[18:57:06] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #KQPU7T
+[18:57:07] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #NDF655
+[18:57:10] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #ESSJHS
+[18:57:11] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #HT726A
+[18:57:12] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #DUNEWP
+[18:57:13] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #KRP3LY
+[18:57:14] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #DJVRMP
+[18:57:15] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #T9STLR
+[18:57:16] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #7QYK98
+[18:57:17] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #7HRY6L
+[18:57:18] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #CQNQ2F
+[18:57:20] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #LJY7G2
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:57:20] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP tried to join but is banned. #LJY7G2
+[18:57:20] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #DHE5MM
+[18:57:22] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #END9FZ
+[18:57:22] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #TE9YRT
+[18:57:23] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #QN2QEW
+[18:57:24] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #MUSYYA
+[18:57:25] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #KVH4BL
+[18:57:26] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #UTWSDM
+[18:57:27] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #BMPNBZ
+[18:57:28] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #NXQKTH
+[18:57:30] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #CABSD9
+[18:57:31] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #A7ZUX8
+[18:57:32] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #EFCDMX
+[18:57:33] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #6EWUAV
+[18:57:34] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #FP3GXK
+[18:57:35] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #9FCJXF
+[18:57:36] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #UZ2JU3
+[18:57:37] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #REST76
+[18:57:38] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #8M3NV3
+[18:57:39] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #FJVZC7
+[18:57:40] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #NHDE4P
+[18:57:41] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #MWKUWW
+[18:57:42] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #TFRTLN
+[18:57:43] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #95QR9G
+[18:57:44] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #WDNQ5E
+[18:57:45] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #BGSDM8
+[18:57:46] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #5MGK9W
+[18:57:48] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #MCAZPP
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:57:48] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP tried to join but is banned. #MCAZPP
+[18:57:49] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #L5NHVE
+[18:57:50] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #3HP3G6
+[18:57:51] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #559PT2
+[18:57:52] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #LHBCRP
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:57:52] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP tried to join but is banned. #LHBCRP
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:57:53] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #E8XWUG
+[18:57:54] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #YXAH5U
+[18:57:55] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #PRZEF7
+[18:57:56] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #CQ8MWM
+[18:57:57] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #JAJ8Z4
+[18:57:58] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #LKB8SR
+[18:57:59] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #MUQPJC
+[18:58:00] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #3CM8F5
+[18:58:01] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #U9CGW6
+[18:58:02] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #QQGAN7
+[18:58:04] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #NKZ25T
+[18:58:05] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #QJS67G
+[18:58:06] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #9LXFVC
+[18:58:07] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #JJJP35
+[18:58:08] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #4CZ7FS
+[18:58:09] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #93XGFG
+[18:58:10] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #KBLVX5
+[18:58:11] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #87HFTK
+[18:58:12] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #BYM8UK
+[18:58:13] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #FF5ZNM
+[18:58:14] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #BLG5TC
+[18:58:15] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #3JQ5ZC
+[18:58:16] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #MZRYMT
+[18:58:17] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #Y9FQV6
+[18:58:18] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #C5BWCV
+[18:58:19] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #GEBFLW
+[18:58:20] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #5JGPBS
+[18:58:21] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #33H3ZV
+[18:58:22] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #N77P2B
+[18:58:23] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #892ZBP
+[18:58:24] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #VHNYRZ
+[18:58:25] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #RZRQ9D
+[18:58:26] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #PAJXHC
+[18:58:27] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #HB9S5P
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[18:58:37] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #C9B9Z8
+[18:58:40] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #4ZVN2B
+[18:58:42] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #6BSFRP
+[18:58:43] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #NCNBJ3
+[18:58:52] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #6AYCR3
+[18:58:53] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #JW3LJM
+[18:58:54] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #USECPS
+[18:58:55] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #MP8VD5
+[18:58:56] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #EHLNA2
+[18:58:58] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #NWNERX
+[18:58:59] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #Y8PA5J
+[18:59:00] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #E8B3VD
+[18:59:01] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #ZQF6ZC
+[18:59:02] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #ZTJSSG
+[18:59:03] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #FMVM7X
+[18:59:04] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #RUFSZP
+[18:59:06] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #RZVS4Y
+[18:59:07] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #W7PRQW
+[18:59:08] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #GFUN3Y
+[18:59:09] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #TYWZHF
+[18:59:10] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #BRTH2C
+[18:59:11] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #T4Y4CM
+[18:59:13] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #7ZRMT4
+[18:59:20] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #KQW22U
+[18:59:21] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #HL2UQN
+[18:59:23] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #RYHQRP
+[18:59:25] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #C5JC4F
+[18:59:26] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #QYJ6J3
+[18:59:27] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #7YC3QF
+[18:59:29] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #3T76X6
+[18:59:32] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #FHHLRF
+[18:59:33] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #8DRZPZ
+[18:59:34] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #PDFJED
+[18:59:35] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #R2YQC4
+[18:59:36] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #9Q72RC
+[18:59:37] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #XXSPGB
+[18:59:39] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #LXC6VS
+[18:59:40] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #UKLMEF
+[18:59:41] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #KX5BAL
+[18:59:42] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #R6GU39
+[18:59:43] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #57SFSK
+[18:59:45] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #DHA46N
+[18:59:46] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #9UEGB2
+[18:59:47] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #AXZ8HR
+[18:59:48] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #8T9Y4J
+[18:59:49] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #JWGK4H
+[18:59:51] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #X38RGC
+[18:59:52] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #VKJ9G7
+[18:59:53] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #AS24HV
+[18:59:57] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #LGAXLF
+[18:59:58] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #ZV6PAL
+[18:59:59] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #6FQ7LY
+[19:00:00] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #SP8UWP
+[19:00:10] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #R6GFWT
+[19:00:13] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #UJ8VY8
+[19:00:14] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #7KUBGM
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[19:00:14] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP tried to join but is banned. #7KUBGM
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[19:00:15] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #JGEUWN
+[19:00:16] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #H2UZJ9
+[19:00:19] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #2K4CUE
+[19:00:20] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #YNHURD
+[19:00:27] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #5JUR63
+[19:00:29] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #RMLHLM
+[19:00:41] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #KH2NYK
+[19:00:42] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #E7ZQD6
+[19:00:43] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #6W89YV
+[19:00:44] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #3348US
+[19:00:45] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #66Q4YT
+[19:00:46] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #FWPLY8
+[19:00:47] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #7W28P7
+[19:00:48] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #QYC6F9
+[19:00:49] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #YDGQCV
+[19:00:53] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #ZARDAR
+[19:00:55] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #T87C7P
+[19:00:56] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #AQGR65
+[19:00:57] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #ZS2X43
+[19:01:05] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #GPYDQ6
+[19:01:06] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #RXRBSS
+[19:01:07] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #NCVCAM
+[19:01:11] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #3WX6MB
+[19:01:12] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #M7Y52N
+[19:01:13] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #QTN29A
+[19:01:15] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #TN75XG
+[19:01:15] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #UST2QD
+[19:01:16] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #N8DXEL
+[19:01:30] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #R5EKWF
+[19:01:32] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #GRZAJY
+[19:01:33] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #K49EPA
+[19:01:47] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #9WUFN4
+[19:01:54] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #FV4A2N
+[19:01:55] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #YJUPD4
+[19:02:08] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #8B8BZU
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[19:02:08] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP tried to join but is banned. #8B8BZU
+You are temporarily banned from ChickenSMP.
+Reason: Breaking the server rules
+Banned by: Console
+Expires in: 0s
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[19:02:09] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #Q5ZM2Y
+[19:02:10] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #EAEYKQ
+[19:02:13] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #ZQVJZF
+[19:02:14] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #T2FKNM
+[19:02:15] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #SVB68E
+[19:02:16] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #CKHK8M
+[19:02:23] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #RRVRXX
+[19:02:24] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #AYV5Y2
+[19:02:25] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #2UM9P6
+[19:02:31] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #KP9UCF
+[19:02:32] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #R8KLL2
+[19:02:35] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #P7BGRV
+[19:02:39] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #KZ8KFP
+[19:02:47] [Server thread/INFO]: CHICKENSMP AC » CarbonCPVP was banned for 1s by Console. (Breaking the server rules) #LGCZ5A
+[19:03:19] [Server thread/INFO]: CarbonCPVP issued server command: /banhammer
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[19:25:10] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[19:25:15] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 21h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[19:54:02] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[20:12:34] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[20:12:39] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[20:12:43] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[20:12:47] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[20:12:51] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[20:12:55] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[20:13:00] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[20:13:04] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+[20:13:08] [Server thread/INFO]: CHICKENSMP AC » Linus3103 tried to join but is banned. #JSQ5NG
+You are temporarily banned from ChickenSMP.
+Reason: Unfair advantage (hacked client)
+Banned by: Chicken_PVP
+Expires in: 4w 1d 20h
+Appeal at store.chickensmp.net (Tickets → Appeal)
+-----8<-----
+[19:26:13] > history Linus3103
+    history Linus3103
+    [20:26:12 INFO]:            HISTORY » Linus3103 (31 total, page 1/4)           
+    [20:26:12 INFO]:  #JSQ5NG Temp-Ban 1mo | Unfair advantage (hacked client) | by Chicken_PVP | Dec 30, 2026 16:30 ● Active
+    [20:26:12 INFO]:  #W4SBKX Temp-Ban 1w | Caught cheating by the Banhammer | by Chicken_PVP | Dec 29, 2026 22:25 ● Revoked by Chicken_PVP
+    [20:26:12 INFO]:  #SUYF4P Temp-Ban 1000y | Breaking the server rules | by CarbonCPVP | Dec 29, 2026 21:56 ● Revoked by CarbonCPVP
+    [20:26:12 INFO]:  #8WNM47 Kick  | Caught by the Banhammer | by Medium10 | Dec 29, 2026 21:53 ● Kick
+    [20:26:12 INFO]:  #VX6TGP Kick  | Caught by the Banhammer | by Medium10 | Dec 29, 2026 21:53 ● Kick
+    [20:26:12 INFO]:  #D7GDKX Temp-Ban 1s | Breaking the server rules | by CarbonCPVP | Dec 29, 2026 21:53 ● Expired
+    [20:26:12 INFO]:  #52DBGW Temp-Ban 1w | Caught cheating by the Banhammer | by CarbonCPVP | Dec 29, 2026 21:46 ● Revoked by CarbonCPVP
+    [20:26:12 INFO]:  #DS6UL7 Kick  | Breaking the server rules | by Medium10 | Dec 29, 2026 21:45 ● Kick
+    [20:26:12 INFO]:  Next page: /history Linus3103 2 text
+[19:26:15] > history CarbonCPVP
+    history CarbonCPVP
+    [20:26:14 INFO]:            HISTORY » CarbonCPVP (252 total, page 1/32)           
+    [20:26:14 INFO]:  #LGCZ5A Temp-Ban 1s | Breaking the server rules | by Console | Dec 30, 2026 19:02 ● Expired
+    [20:26:14 INFO]:  #KZ8KFP Temp-Ban 1s | Breaking the server rules | by Console | Dec 30, 2026 19:02 ● Expired
+    [20:26:14 INFO]:  #P7BGRV Temp-Ban 1s | Breaking the server rules | by Console | Dec 30, 2026 19:02 ● Expired
+    [20:26:14 INFO]:  #R8KLL2 Temp-Ban 1s | Breaking the server rules | by Console | Dec 30, 2026 19:02 ● Expired
+    [20:26:14 INFO]:  #KP9UCF Temp-Ban 1s | Breaking the server rules | by Console | Dec 30, 2026 19:02 ● Expired
+    [20:26:14 INFO]:  #2UM9P6 Temp-Ban 1s | Breaking the server rules | by Console | Dec 30, 2026 19:02 ● Expired
+    [20:26:14 INFO]:  #AYV5Y2 Temp-Ban 1s | Breaking the server rules | by Console | Dec 30, 2026 19:02 ● Expired
+    [20:26:14 INFO]:  #RRVRXX Temp-Ban 1s | Breaking the server rules | by Console | Dec 30, 2026 19:02 ● Expired
+    [20:26:14 INFO]:  Next page: /history CarbonCPVP 2 text
+[19:26:17] waited 2s
+[19:26:19] > list
+    list
+    [20:26:17 INFO]: There are 17 of a max of 500 players online: Z4QO, .VentedOx8995, LuxFyl, .SixBeatle8346, DuckWhitAKnife, ItzNezy, 2acceike, Medium10, Fischpower11, .MediumYT7079, Philextreme, LJ_7, Globetroper42, Quiif, Qwer1234545, Bennybua, ItzPinguTime
+    [20:26:18 INFO]: LuxFyl issued server command: /order bones
