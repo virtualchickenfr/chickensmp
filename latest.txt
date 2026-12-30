@@ -1,191 +1,71 @@
-run 52727499334 – spawn back to old
+run 52727672666 – npc away, crate check
 
-[10:07:19] server state: running, ram 5.0 GB, disk 65.4 GB
-[10:07:21] > serverrestart cancel
-    serverrestart cancel
-    [11:07:19 INFO]: RESTART » The restart was cancelled.
-[10:07:21] replace /plugins/ChickenSMPSpawn/data.yml:   world: Spawn2?
-  x: 0\.5?
-  y: 65\.0?
-  z: 14\.5?
-  yaw: 180\.0?
-  pitch: 0\.0(?=\s*$) ->   world: Spawn1
-  x: -173.5
-  y: -51.0
-  z: 423.5
-  yaw: 90.0
-  pitch: 0.0
-[10:07:23] > spawn reload
-    [11:07:21 INFO]: Chicken_PVP issued server command: /spawn
-    spawn reload
-    [11:07:22 INFO]: SPAWN » Reloaded. Spawn: Spawn1 -174 -51 423
-[10:07:24] replace /plugins/ChickenSMPChickenRun/config.yml:   world: Spawn2?
-  x: 0\.5?
-  y: 65\.0?
-  z: 14\.5(?=\s*$) ->   world: Spawn1
-  x: -170.22
-  y: -51.0
-  z: 423.47
-[10:07:24] replace /plugins/ChickenSMPChickenRun/config.yml:   arena-radius: 22\.0(?=\s*$) ->   arena-radius: 28.0
-[10:07:24] replace /plugins/ChickenSMPMiniGames/config.yml:   world: Spawn2?
-  x: 0\.5?
-  y: 65\.0?
-  z: 14\.5?
-  radius: 22(?=\s*$) ->   world: Spawn1
-  x: -170.22
-  y: -51.0
-  z: 423.47
-  radius: 28
-[10:07:25] replace /plugins/ChickenSMPStatues/config.yml:   world: Spawn2?
-  x: -19\.5?
-  y: 65\.0?
-  z: 14\.5?
-  yaw: -90\.0(?=\s*$) ->   world: Spawn1
-  x: -144.0
-  y: -52.0
-  z: 431.5
-  yaw: 180.0
-[10:07:25] replace /plugins/ChickenSMPStocks/config.yml:   world: Spawn2?
-  x: 70\.5?
-  y: 66\.0?
-  z: 18\.5(?=\s*$) ->   world: Spawn1
-  x: -171.54
-  y: -51.0
-  z: 434.21
-[10:07:26] replace /plugins/ChickenSMPBoards/config.yml:   location: Spawn2,20\.50,69\.80,14\.50(?=\s*$) ->   location: Spawn1,-189.50,-46.80,445.50
-[10:07:26] replace /plugins/ChickenSMPDuels/config.yml: spawn: \{world: Spawn2, x: 0\.5, y: 65\.0, z: 14\.5\}(?=\s*$) -> spawn: {world: Spawn1, x: -187.5, y: -52.0, z: 425.5}
-[10:07:27] replace /plugins/ChickenSMPEvents/config.yml: fallback-worlds: \[Spawn2, Spawn1, world\](?=\s*$) -> fallback-worlds: [Spawn1, world]
-[10:07:28] replace /plugins/ChickenSMPCPvP/config.yml: no-warmup-worlds: \[Spawn2, Spawn1, afk\](?=\s*$) -> no-warmup-worlds: [Spawn1, afk]
-[10:07:28] replace /plugins/ChickenSMPBoss/config.yml:   ignore-protection: \[Spawn1, Spawn2\](?=\s*$) ->   ignore-protection: [Spawn1]
-[10:07:29] replace /plugins/ChickenSMPAC-plus/config.yml: \n*# spawn2 begin[\s\S]*# spawn2 end\n? -> 
-
-[10:07:29] replace /plugins/ChickenSMPDungeons/config.yml: ^spawn-portal:\n(?:[ #].*\n)+ -> spawn-portal:
-  enabled: true
-  world: Spawn1
-  # opening, min corner inclusive / max corner exclusive (block coordinates)
-  min:
-  - -137
-  - -59
-  - 436
-  max:
-  - -136
-  - -55
-  - 439
-  axis: z
-  arrival:
-  - -139.5
-  - -59.0
-  - 437.5
-  - 90.0
-  label:
-  - -143.5
-  - -50.8
-  - 437.5
-
-[10:07:30] replace /plugins/ChickenSMPNewYear/config.yml:   world: "Spawn2"
-  x: 0\.5
-  y: 65\.0
-  z: -4\.5
-  yaw: 0\.0 ->   world: "Spawn1"
-  x: -212.5
-  y: -51.0
-  z: 419.5
-  yaw: -90.0
-[10:07:31] > newyear reload
-    newyear reload
-    [11:07:30 INFO]: NEW YEAR » Reloaded.
-[10:07:32] replace /plugins/ChickenSMPExtras/updates.yml:   - id: "2026-12-30b"[\s\S]*?(?=  - id: "2026-12-30a") -> 
-[10:07:34] > serverrestart status
-    serverrestart status
-    [11:07:32 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 12:00 (in 52 minutes)
-[10:07:35] > spawn
-    spawn
-    [11:07:34 INFO]: SPAWN » Only players can do that.
-[10:07:35] read /plugins/ChickenSMPSpawn/data.yml (95 chars)
+[10:08:24] server state: running, ram 5.0 GB, disk 65.4 GB
+[10:08:26] > npc remove giftold2
+    npc remove giftold2
+    [11:08:25 INFO]: [FancyNpcs] NPC giftold2 has been removed.
+[10:08:27] waited 1s
+[10:08:29] > fancynpcs save
+    fancynpcs save
+    [11:08:27 INFO]: [FancyNpcs] NPCs have been saved.
+[10:08:31] > execute as @a at @s if dimension minecraft:spawn2 run data get entity @s Pos
+    execute as @a at @s if dimension minecraft:spawn2 run data get entity @s Pos
+    [11:08:29 INFO]: Chicken_PVP has the following entity data: [7.909777500877681d, 65.0d, 20.994066814571852d]
+[10:08:32] > execute as @a at @s if dimension minecraft:spawn2 run data get entity @s Rotation
+    execute as @a at @s if dimension minecraft:spawn2 run data get entity @s Rotation
+    [11:08:31 INFO]: Chicken_PVP has the following entity data: [38.551384f, 14.700126f]
+[10:08:33] read /plugins/Crates/crates/crimson.yml (803 chars, grep title|id:|count|enchantments)
 -----8<-----
-spawn:
-  world: Spawn1
-  x: -173.5
-  y: -51.0
-  z: 423.5
-  yaw: 90.0
-  pitch: 0.0
-players: 343
-
+  title: "&f\uEAF0\uEA1C"
+  TITLE: ' '
+    id: minecraft:netherite_sword
+    count: 1
+      minecraft:enchantments: '{"minecraft:fire_aspect":2,"minecraft:looting":3,"minecraft:mending":1,"minecraft:sharpness":5,"minecraft:sweeping_edge":3,"minecraft:unbreaking":3}'
+    id: minecraft:mace
+    count: 1
+      minecraft:enchantments: '{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:mending":1,"minecraft:unbreaking":3,"minecraft:wind_burst":3}'
+    id: minecraft:mace
+    count: 1
+      minecraft:enchantments: '{"minecraft:breach":4,"minecraft:fire_aspect":2,"minecraft:mending":1,"minecraft:unbreaking":3}'
+    id: minecraft:enchanted_golden_apple
+    count: 6
+    id: minecraft:end_crystal
+    count: 64
+    id: minecraft:respawn_anchor
+    count: 16
+    id: minecraft:beacon
+    count: 1
 -----8<-----
-[10:07:36] read /plugins/ChickenSMPExtras/updates.yml (306 chars, grep id:)
+[10:08:33] read /plugins/Crates/crates/crimson.yml.bak-2026-12-30 (215 chars, grep id:)
 -----8<-----
-  - id: "2026-12-30a"
-  - id: "2026-12-29a"
-  - id: "2026-12-28c"
-  - id: "2026-12-28b"
-  - id: "2026-12-28a"
-  - id: "2026-12-27b"
-  - id: "2026-12-27a"
-  - id: "2026-12-26b"
-  - id: "2026-12-26a"
-  - id: "2026-12-25b"
-  - id: "2026-12-25"
-  - id: "2026-12-24c"
-  - id: "2026-12-24b"
-  - id: "2026-12-23g"
+    id: minecraft:mace
+    id: minecraft:end_crystal
+    id: minecraft:beacon
+    id: minecraft:respawn_anchor
+    id: minecraft:netherite_ingot
+    id: minecraft:fishing_rod
+    id: minecraft:enchanted_golden_apple
 -----8<-----
-[10:07:36] read /plugins/ChickenSMPAC-plus/config.yml (33 chars, grep spawn1|spawn2)
+[10:08:34] read /logs/latest.log (2257 chars, grep ^(?!.*\d+\.\d+\.\d+\.\d+).*(crimson|\[Crates\]|Reloaded .*crate))
 -----8<-----
-  world: Spawn1
-    world: Spawn1
------8<-----
-[10:07:36] read /plugins/ChickenSMPBoards/config.yml (387 chars, grep spawn1|spawn2)
------8<-----
-    world: Spawn1
-    world: Spawn1
-    world: Spawn1
-      location: Spawn1,-202.5,-50.5,413.5
-      location: Spawn1,-201.5,-50.5,410.5
-      location: Spawn1,-200.5,-50.5,407.5
-      location: Spawn1,-197.5,-50.5,405.5
-      location: Spawn1,-194.5,-50.5,405.5
-      location: Spawn1,-191.5,-50.5,404.5
-  location: Spawn1,-189.50,-46.80,445.50
-  location: Spawn1,-176.50,-44.51,425.50
------8<-----
-[10:07:36] read /plugins/ChickenSMPBoss/config.yml (29 chars, grep spawn1|spawn2)
------8<-----
-  ignore-protection: [Spawn1]
------8<-----
-[10:07:37] read /plugins/ChickenSMPCPvP/config.yml (31 chars, grep spawn1|spawn2)
------8<-----
-no-warmup-worlds: [Spawn1, afk]
------8<-----
-[10:07:37] read /plugins/ChickenSMPChickenRun/config.yml (15 chars, grep spawn1|spawn2)
------8<-----
-  world: Spawn1
------8<-----
-[10:07:37] read /plugins/ChickenSMPDuels/config.yml (53 chars, grep spawn1|spawn2)
------8<-----
-spawn: {world: Spawn1, x: -187.5, y: -52.0, z: 425.5}
------8<-----
-[10:07:38] read /plugins/ChickenSMPDungeons/config.yml (15 chars, grep spawn1|spawn2)
------8<-----
-  world: Spawn1
------8<-----
-[10:07:38] read /plugins/ChickenSMPEvents/config.yml (32 chars, grep spawn1|spawn2)
------8<-----
-fallback-worlds: [Spawn1, world]
------8<-----
-[10:07:38] read /plugins/ChickenSMPMiniGames/config.yml (15 chars, grep spawn1|spawn2)
------8<-----
-  world: Spawn1
------8<-----
-[10:07:38] read /plugins/ChickenSMPSpawn/data.yml (15 chars, grep spawn1|spawn2)
------8<-----
-  world: Spawn1
------8<-----
-[10:07:38] read /plugins/ChickenSMPStatues/config.yml (15 chars, grep spawn1|spawn2)
------8<-----
-  world: Spawn1
------8<-----
-[10:07:39] read /plugins/ChickenSMPStocks/config.yml (15 chars, grep spawn1|spawn2)
------8<-----
-  world: Spawn1
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loading 4 libraries... please wait
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/com/google/protobuf/protobuf-java/4.26.1/protobuf-java-4.26.1.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-sync/5.3.0/mongodb-driver-sync-5.3.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/mongodb/bson/5.3.0/bson-5.3.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-core/5.3.0/mongodb-driver-core-5.3.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/mongodb/bson-record-codec/5.3.0/bson-record-codec-5.3.0.jar
+[00:10:36] [Server thread/INFO]: [Crates] Loading server plugin Crates v1.0.1
+[00:10:46] [Server thread/INFO]: [Crates] Enabling Crates v1.0.1
+[00:10:46] [Server thread/INFO]: [Crates] Loaded 7 crates.
+[00:10:46] [Server thread/INFO]: [Crates] Connected to SQLite successfully.
+[00:10:46] [Server thread/INFO]: [Crates] Loaded 12 crate bindings.
+[00:10:46] [Server thread/INFO]: [Crates] Crates enabled.
+[00:10:49] [Server thread/INFO]: [ChickenSMPKeyAll] ChickenSMPKeyAll 1.2.2 | keys: basic, plus, core, supreme, crimson, cherry | auto: every 60 min, next in 49:11
+[01:33:06] [Folia Async Scheduler Thread #133/INFO]: KEYS » add 1 crimson key(s) for skyxlair. Balance: 1.
+[11:06:50] [Server thread/INFO]: [Crates] Loaded 7 crates.
+[11:06:50] [Server thread/INFO]: [Crates] Loaded 12 crate bindings.
+[11:06:50] [Server thread/INFO]: [Crates] Crates reloaded.
 -----8<-----
