@@ -1,0 +1,241 @@
+run 52764761563 – new spawn on 15:00
+
+[13:57:57] server state: running, ram 7.5 GB, disk 65.4 GB
+[13:57:59] > list
+    list
+    [14:57:58 INFO]: There are 15 of a max of 500 players online: .VentedOx8995, LJ_7, 2acceike, .SixBeatle8346, Z4QO, ItzNezy, Medium10, Not_Kakashi7, ySnqwy, DB_ShadowGHG, dreaaaaammmaaa, Klopps_der_Mops, Bennybua, Chicken_PVP, CarbonCPVP
+    [14:57:59 INFO]: ySnqwy issued server command: /tags
+[13:58:00] waited 1s
+[13:58:01] backup /plugins/ChickenSMPAC-plus/config.yml -> /plugins/ChickenSMPAC-plus/config.yml.bak-vor-spawn2
+[13:58:01] backup /plugins/ChickenSMPBoards/config.yml -> /plugins/ChickenSMPBoards/config.yml.bak-vor-spawn2
+[13:58:02] backup /plugins/ChickenSMPBoss/config.yml -> /plugins/ChickenSMPBoss/config.yml.bak-vor-spawn2
+[13:58:02] backup /plugins/ChickenSMPCPvP/config.yml -> /plugins/ChickenSMPCPvP/config.yml.bak-vor-spawn2
+[13:58:03] backup /plugins/ChickenSMPChickenRun/config.yml -> /plugins/ChickenSMPChickenRun/config.yml.bak-vor-spawn2
+[13:58:03] backup /plugins/ChickenSMPDuels/config.yml -> /plugins/ChickenSMPDuels/config.yml.bak-vor-spawn2
+[13:58:03] backup /plugins/ChickenSMPDungeons/config.yml -> /plugins/ChickenSMPDungeons/config.yml.bak-vor-spawn2
+[13:58:04] backup /plugins/ChickenSMPEvents/config.yml -> /plugins/ChickenSMPEvents/config.yml.bak-vor-spawn2
+[13:58:04] backup /plugins/ChickenSMPMiniGames/config.yml -> /plugins/ChickenSMPMiniGames/config.yml.bak-vor-spawn2
+[13:58:04] backup /plugins/ChickenSMPSpawn/data.yml -> /plugins/ChickenSMPSpawn/data.yml.bak-vor-spawn2
+[13:58:05] backup /plugins/ChickenSMPStatues/config.yml -> /plugins/ChickenSMPStatues/config.yml.bak-vor-spawn2
+[13:58:05] backup /plugins/ChickenSMPStocks/config.yml -> /plugins/ChickenSMPStocks/config.yml.bak-vor-spawn2
+[13:58:05] replace /plugins/ChickenSMPSpawn/data.yml:   world: Spawn1?
+  x: -173\.5?
+  y: -51\.0?
+  z: 423\.5?
+  yaw: 90\.0?
+  pitch: 0\.0(?=\s*$) ->   world: Spawn2
+  x: 0.5
+  y: 65.0
+  z: 14.5
+  yaw: 0.0
+  pitch: 0.0
+[13:58:06] replace /plugins/ChickenSMPChickenRun/config.yml:   world: Spawn1?
+  x: -170\.22?
+  y: -51\.0?
+  z: 423\.47(?=\s*$) ->   world: Spawn2
+  x: 0.5
+  y: 65.0
+  z: 14.5
+[13:58:06] replace /plugins/ChickenSMPChickenRun/config.yml:   arena-radius: 28\.0(?=\s*$) ->   arena-radius: 22.0
+[13:58:06] replace /plugins/ChickenSMPMiniGames/config.yml:   world: Spawn1?
+  x: -170\.22?
+  y: -51\.0?
+  z: 423\.47?
+  radius: 28(?=\s*$) ->   world: Spawn2
+  x: 0.5
+  y: 65.0
+  z: 14.5
+  radius: 22
+[13:58:07] replace /plugins/ChickenSMPStatues/config.yml:   world: Spawn1?
+  x: -144\.0?
+  y: -52\.0?
+  z: 431\.5?
+  yaw: 180\.0(?=\s*$) ->   world: Spawn2
+  x: -19.5
+  y: 65.0
+  z: 14.5
+  yaw: -90.0
+[13:58:07] replace /plugins/ChickenSMPStocks/config.yml:   world: Spawn1?
+  x: -171\.54?
+  y: -51\.0?
+  z: 434\.21(?=\s*$) ->   world: Spawn2
+  x: 70.5
+  y: 66.0
+  z: 18.5
+[13:58:08] replace /plugins/ChickenSMPBoards/config.yml:   location: Spawn1,-189\.50,-46\.80,445\.50(?=\s*$) ->   location: Spawn2,20.50,69.80,14.50
+[13:58:08] replace /plugins/ChickenSMPDuels/config.yml: spawn: \{world: Spawn1, x: -187\.5, y: -52\.0, z: 425\.5\}(?=\s*$) -> spawn: {world: Spawn2, x: 0.5, y: 65.0, z: 14.5}
+[13:58:08] replace /plugins/ChickenSMPEvents/config.yml: fallback-worlds: \[Spawn1, world\](?=\s*$) -> fallback-worlds: [Spawn2, Spawn1, world]
+[13:58:09] replace /plugins/ChickenSMPCPvP/config.yml: no-warmup-worlds: \[Spawn1, afk\](?=\s*$) -> no-warmup-worlds: [Spawn2, Spawn1, afk]
+[13:58:09] replace /plugins/ChickenSMPBoss/config.yml:   ignore-protection: \[Spawn1\](?=\s*$) ->   ignore-protection: [Spawn1, Spawn2]
+[13:58:09] replace /plugins/ChickenSMPDungeons/config.yml: ^spawn-portal:\n(?:[ #].*\n)+ -> spawn-portal:
+  # Spawn2: Multiverse-Portals opens the hall, this is only the way back
+  enabled: false
+  world: Spawn2
+  arrival: [-25.5, 65.0, -37.5, 0.0]
+
+[13:58:10] replace /plugins/ChickenSMPAC-plus/config.yml: \s*$(?![\s\S]) -> 
+
+# spawn2 begin
+cutscene:
+  join:
+    center:
+      world: Spawn2
+      x: 0.5
+      y: 65
+      z: 14.5
+    stops:
+    - {name: "RANKS", text: "Plus, Titan, Mythic & Immortal perks", x: -14.5, y: 65, z: 31.5}
+    - {name: "MARKET", text: "Shop, auction house, orders and stocks", x: 55.5, y: 65, z: 14.5}
+    - {name: "RANDOM TELEPORT", text: "Jump into the wild and start your base", x: 0.5, y: 68, z: 62.5}
+    - {name: "CRATES", text: "Open crates with your keys", x: 58.5, y: 68, z: 60.5}
+    - {name: "FISHING", text: "Catch fish and sell them", x: -38.5, y: 65, z: 52.5}
+    - {name: "DUNGEONS & EVENTS", text: "Two portals north of the square", x: 0.5, y: 65, z: -43.5}
+end-lock:
+  send-to-world: Spawn2
+# spawn2 end
+
+[13:58:10] backup /plugins/ChickenSMPNewYear/config.yml -> /plugins/ChickenSMPNewYear/config.yml.bak-vor-spawn2
+[13:58:10] replace /plugins/ChickenSMPNewYear/config.yml:   enabled: true\n  world: "Spawn1"\n  x: -212\.5\n  y: -51\.0\n  z: 419\.5\n  yaw: -90\.0 ->   enabled: false
+  world: "Spawn2"
+  x: 0.5
+  y: 65.0
+  z: 44.5
+  yaw: 180.0
+[13:58:12] > newyear reload
+    newyear reload
+    [14:58:11 INFO]: NEW YEAR » Reloaded.
+    [14:58:11 INFO]: RESTART » Server restart in 2 minutes.
+[13:58:14] > spawn reload
+    spawn reload
+    [14:58:12 INFO]: SPAWN » Reloaded. Spawn: Spawn2 0 65 14
+[13:58:16] waited 2s
+[13:58:16] read /plugins/ChickenSMPAC-plus/config.yml (105 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn1
+    world: Spawn1
+# spawn2 begin
+      world: Spawn2
+  send-to-world: Spawn2
+# spawn2 end
+-----8<-----
+[13:58:16] read /plugins/ChickenSMPBoards/config.yml (383 chars, grep spawn1|spawn2)
+-----8<-----
+    world: Spawn1
+    world: Spawn1
+    world: Spawn1
+      location: Spawn1,-202.5,-50.5,413.5
+      location: Spawn1,-201.5,-50.5,410.5
+      location: Spawn1,-200.5,-50.5,407.5
+      location: Spawn1,-197.5,-50.5,405.5
+      location: Spawn1,-194.5,-50.5,405.5
+      location: Spawn1,-191.5,-50.5,404.5
+  location: Spawn2,20.50,69.80,14.50
+  location: Spawn1,-176.50,-44.51,425.50
+-----8<-----
+[13:58:17] read /plugins/ChickenSMPBoss/config.yml (37 chars, grep spawn1|spawn2)
+-----8<-----
+  ignore-protection: [Spawn1, Spawn2]
+-----8<-----
+[13:58:17] read /plugins/ChickenSMPCPvP/config.yml (39 chars, grep spawn1|spawn2)
+-----8<-----
+no-warmup-worlds: [Spawn2, Spawn1, afk]
+-----8<-----
+[13:58:17] read /plugins/ChickenSMPChickenRun/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn2
+-----8<-----
+[13:58:17] read /plugins/ChickenSMPDuels/config.yml (48 chars, grep spawn1|spawn2)
+-----8<-----
+spawn: {world: Spawn2, x: 0.5, y: 65.0, z: 14.5}
+-----8<-----
+[13:58:17] read /plugins/ChickenSMPDungeons/config.yml (88 chars, grep spawn1|spawn2)
+-----8<-----
+  # Spawn2: Multiverse-Portals opens the hall, this is only the way back
+  world: Spawn2
+-----8<-----
+[13:58:18] read /plugins/ChickenSMPEvents/config.yml (40 chars, grep spawn1|spawn2)
+-----8<-----
+fallback-worlds: [Spawn2, Spawn1, world]
+-----8<-----
+[13:58:18] read /plugins/ChickenSMPMiniGames/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn2
+-----8<-----
+[13:58:18] read /plugins/ChickenSMPSpawn/data.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn2
+-----8<-----
+[13:58:18] read /plugins/ChickenSMPStatues/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn2
+-----8<-----
+[13:58:18] read /plugins/ChickenSMPStocks/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn2
+-----8<-----
+[13:58:18] replace /plugins/ChickenSMPExtras/updates.yml: ^updates:\r?\n(?=  - id: "2026-12-30a") -> updates:
+  - id: "2026-12-30b"
+    title: "NEW SPAWN"
+    date: "30 December 2026"
+    entries:
+      - icon: cherry_sapling
+        name: "THREE TIMES BIGGER"
+        text:
+          - "A castle, a market street with all shops,"
+          - "a fishing lake and the crates in one hall."
+      - icon: end_crystal
+        name: "PVP ZONE"
+        text:
+          - "Everything outside the walls is PvP:"
+          - "an arena, ruins and a bamboo forest."
+      - icon: netherite_sword
+        name: "CRIMSON CRATE"
+        text:
+          - "New items: Crimson Blade, Crimson Mace and"
+          - "Crimson Breaker, more crystals and apples."
+
+[13:58:19] read /plugins/ChickenSMPExtras/updates.yml (707 chars, grep   - id:|title:)
+-----8<-----
+  - id: "2026-12-30b"
+    title: "NEW SPAWN"
+  - id: "2026-12-30a"
+    title: "DUEL FFA"
+  - id: "2026-12-29a"
+    title: "SELL AXE"
+  - id: "2026-12-28c"
+    title: "EASY DUNGEONS"
+  - id: "2026-12-28b"
+    title: "TEAM DUELS"
+  - id: "2026-12-28a"
+    title: "NEW COMMANDS"
+  - id: "2026-12-27b"
+    title: "DEATH DROPS"
+  - id: "2026-12-27a"
+    title: "DUNGEON UPDATE"
+  - id: "2026-12-26b"
+    title: "DRAW IN DUELS"
+  - id: "2026-12-26a"
+    title: "EVENT FIX"
+  - id: "2026-12-25b"
+    title: "AIRDROPS"
+  - id: "2026-12-25"
+    title: "CRYSTAL PVP"
+  - id: "2026-12-24c"
+    title: "FASTER HOPPERS"
+  - id: "2026-12-24b"
+    title: "BLACKWOOD MANOR"
+  - id: "2026-12-23g"
+    title: "THE BIG UPDATE"
+-----8<-----
+[13:58:19] read /plugins/ChickenSMPSpawn/data.yml (89 chars)
+-----8<-----
+spawn:
+  world: Spawn2
+  x: 0.5
+  y: 65.0
+  z: 14.5
+  yaw: 0.0
+  pitch: 0.0
+players: 352
+
+-----8<-----
