@@ -1,0 +1,61 @@
+run 52725875737 – crate look
+
+[09:57:17] server state: running, ram 5.0 GB, disk 65.4 GB
+[09:57:19] > list
+    list
+    [10:57:18 INFO]: There are 7 of a max of 500 players online: .VentedOx8995, Medium10, LJ_7, dreaaaaammmaaa, 2acceike, Dxmyzy, Chicken_PVP
+[09:57:19] ls /plugins/Crates
+             302  2026-09-29T23:55  sounds.yml
+            3501  2026-09-29T23:55  messages.yml
+             357  2026-12-24T18:27  database.yml.bak-2026-12-24
+             384  2026-12-24T18:27  database.yml
+            4152  2026-12-30T10:56  database.db-wal
+           32768  2026-12-30T10:56  database.db-shm
+           94208  2026-12-30T10:47  database.db
+             620  2026-10-02T18:53  config.yml
+    d       4096  2026-12-22T22:38  crates
+    d       4096  2026-12-10T20:36  gui
+    d      32768  2026-12-30T00:10  logs
+[09:57:19] ls /plugins/Crates/crates
+            3421  2026-10-30T17:45  supreme.yml.bak
+            4781  2026-12-26T18:04  supreme.yml
+             884  2026-12-22T22:38  plust.yml.bak-2026-12-22-style
+             892  2026-12-22T22:38  plust.yml
+            3340  2026-10-30T17:45  plus.yml.bak
+            3348  2026-10-30T17:45  plus.yml
+            4392  2026-10-30T17:45  crimson.yml.bak
+            4397  2026-10-30T17:45  crimson.yml
+            3288  2026-10-30T17:45  core.yml.bak
+            3438  2026-12-26T18:00  core.yml
+            4509  2026-10-30T17:45  cherry.yml.bak
+           11541  2026-12-27T13:23  cherry.yml
+            3128  2026-10-30T17:45  basic.yml.bak
+            3135  2026-10-30T17:45  basic.yml
+[09:57:20] ls /plugins/EconomyCore/economy
+    d       4096  2026-12-10T20:36  afk
+    d       4096  2026-12-22T22:38  announcement
+    d       4096  2026-12-10T20:36  bounty
+    d       4096  2026-12-26T22:48  chat
+    d       4096  2026-12-10T20:36  combat
+    d       4096  2026-12-10T20:36  homes
+    d       4096  2026-12-10T20:36  keyall
+    d       4096  2026-12-10T20:36  kits
+    d       4096  2026-12-10T20:36  leaderboard
+    d       4096  2026-12-28T07:59  menus
+    d       4096  2026-12-10T20:36  mythictools
+    d       4096  2026-12-10T20:36  pay
+    d       4096  2026-12-10T20:36  rtp
+    d       4096  2026-12-10T20:36  rtpqueue
+    d       4096  2026-12-10T20:36  rtpzone
+    d       4096  2026-12-10T20:36  sell
+    d       4096  2026-12-10T20:36  sellmulti
+    d       4096  2026-12-10T20:36  settings
+    d       4096  2026-12-28T22:41  shop
+    d       4096  2026-12-10T20:36  skins
+    d       4096  2026-12-10T20:36  spawn
+    d       4096  2026-12-10T20:36  stats
+    d       4096  2026-12-25T14:12  tags
+    d       4096  2026-12-10T20:36  team
+    d       4096  2026-12-10T20:36  tpa
+    d       4096  2026-12-10T20:36  util
+    d       4096  2026-12-23T15:00  worth
