@@ -1,0 +1,13 @@
+run 52763412850 – restart announcement
+
+[13:50:10] server state: running, ram 7.5 GB, disk 65.4 GB
+[13:50:12] > serverrestart start
+    serverrestart start
+    [14:50:10 INFO]: 
+    [14:50:10 INFO]: RESTART » The server restarts in 10 minutes.
+    [14:50:10 INFO]: 
+    [14:50:10 INFO]: [ChickenSMPRestart] Manual restart in 10 minutes.
+[13:50:14] > serverrestart status
+    serverrestart status
+    [14:50:12 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 00:00 (in 9 hours 9 minutes)
+    [14:50:12 INFO]: RESTART » A restart is running: 9 minutes 59 seconds left.
