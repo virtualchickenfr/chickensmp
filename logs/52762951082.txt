@@ -1,0 +1,27 @@
+run 52762951082 – before 15:00
+
+[13:47:04] server state: running, ram 7.5 GB, disk 65.4 GB
+[13:47:04] read /claude-board/carbon.md (245 chars, grep Stand:|Läuft gerade|nicht anfassen|^- 30|pawn)
+-----8<-----
+Stand: 29.12.2026, 14:17
+## Läuft gerade
+## Bitte nicht anfassen
+- 26.12. 16:43 ChickenSMPBoss 1.0.5, läuft seit 27.12. 00:10: Gallus geht auch in `Spawn1` und trifft dort Spieler, der Spawn-Schutz selbst bleibt. Alte Dateien: `.bak-2026-12-26`.
+-----8<-----
+[13:47:06] > serverrestart status
+    serverrestart status
+    [14:47:04 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 00:00 (in 9 hours 12 minutes)
+[13:47:08] > list
+    [14:47:06 INFO]: 2acceike issued server command: /sell
+    list
+    [14:47:06 INFO]: There are 14 of a max of 500 players online: .VentedOx8995, LJ_7, 2acceike, .SixBeatle8346, Z4QO, ItzNezy, Chicken_PVP, Medium10, Not_Kakashi7, ySnqwy, DB_ShadowGHG, dreaaaaammmaaa, JokubasHero, Klopps_der_Mops
+[13:47:09] > gifts
+    gifts
+    [14:47:08 INFO]: GIFTS » /gifts list, check, reset <player>, reload
+    [14:47:09 INFO]: 2acceike issued server command: /sell
+[13:47:11] > bukkit:help serverrestart
+    bukkit:help serverrestart
+    [14:47:09 INFO]: --------- Help: /serverrestart ------------------------
+    [14:47:09 INFO]: Description: Show, start, cancel or skip server restarts
+    [14:47:09 INFO]: Usage: /serverrestart [status|start|now|cancel|skip|reload]
+    [14:47:09 INFO]: Aliases: sr, autorestart, chickenrestart
