@@ -1,0 +1,61 @@
+run 52727393457 – crimson crate
+
+[10:06:42] server state: running, ram 5.0 GB, disk 65.4 GB
+[10:06:42] backup /plugins/Crates/crates/crimson.yml -> /plugins/Crates/crates/crimson.yml.bak-2026-12-30
+[10:06:44] waiting for files, key 7853e9b671e4058f
+[10:06:50] /plugins/Crates/crates/crimson.yml: 3120 bytes, arrived unchanged
+[10:06:52] > crates reload
+    crates reload
+    [11:06:50 INFO]: [Crates] Loaded 7 crates.
+    [11:06:50 INFO]: [Crates] Loaded 12 crate bindings.
+    [11:06:50 INFO]: [Crates] Crates reloaded.
+    [11:06:50 INFO]: CRATES » Reloaded.
+    [11:06:51 INFO]: Named entity Endermite['Void Mite'/3220734, uuid='a7630466-5d9f-4804-abca-cede156c8397', l='ServerLevel[chickensmp_dungeons]', x=126.21, y=55.00, z=2359.58, cpos=[7, 147], tl=374, v=true] died: Void Mite was slain by dreaaaaammmaaa
+    [11:06:51 INFO]: Named entity Endermite['Void Mite'/3220729, uuid='96f93bc6-2189-4265-9533-72320ab88abf', l='ServerLevel[chickensmp_dungeons]', x=129.32, y=56.00, z=2358.35, cpos=[8, 147], tl=376, v=true] died: Void Mite was burned to a crisp while fighting dreaaaaammmaaa
+[10:06:55] waited 3s
+    [11:06:54 INFO]: Chicken_PVP issued server command: /spawn
+[10:06:55] read /plugins/Crates/crates/crimson.yml (803 chars, grep title|id:|count|enchantments)
+-----8<-----
+  title: "&f\uEAF0\uEA1C"
+  TITLE: ' '
+    id: minecraft:netherite_sword
+    count: 1
+      minecraft:enchantments: '{"minecraft:fire_aspect":2,"minecraft:looting":3,"minecraft:mending":1,"minecraft:sharpness":5,"minecraft:sweeping_edge":3,"minecraft:unbreaking":3}'
+    id: minecraft:mace
+    count: 1
+      minecraft:enchantments: '{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:mending":1,"minecraft:unbreaking":3,"minecraft:wind_burst":3}'
+    id: minecraft:mace
+    count: 1
+      minecraft:enchantments: '{"minecraft:breach":4,"minecraft:fire_aspect":2,"minecraft:mending":1,"minecraft:unbreaking":3}'
+    id: minecraft:enchanted_golden_apple
+    count: 6
+    id: minecraft:end_crystal
+    count: 64
+    id: minecraft:respawn_anchor
+    count: 16
+    id: minecraft:beacon
+    count: 1
+-----8<-----
+[10:06:56] read /logs/latest.log (2257 chars, grep ^(?!.*\d+\.\d+\.\d+\.\d+).*(crimson|\[Crates\]|ItemStack|SkullMeta))
+-----8<-----
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loading 4 libraries... please wait
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/com/google/protobuf/protobuf-java/4.26.1/protobuf-java-4.26.1.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-sync/5.3.0/mongodb-driver-sync-5.3.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/mongodb/bson/5.3.0/bson-5.3.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-core/5.3.0/mongodb-driver-core-5.3.0.jar
+[00:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Crates] Loaded library /home/container/libraries/org/mongodb/bson-record-codec/5.3.0/bson-record-codec-5.3.0.jar
+[00:10:36] [Server thread/INFO]: [Crates] Loading server plugin Crates v1.0.1
+[00:10:46] [Server thread/INFO]: [Crates] Enabling Crates v1.0.1
+[00:10:46] [Server thread/INFO]: [Crates] Loaded 7 crates.
+[00:10:46] [Server thread/INFO]: [Crates] Connected to SQLite successfully.
+[00:10:46] [Server thread/INFO]: [Crates] Loaded 12 crate bindings.
+[00:10:46] [Server thread/INFO]: [Crates] Crates enabled.
+[00:10:49] [Server thread/INFO]: [ChickenSMPKeyAll] ChickenSMPKeyAll 1.2.2 | keys: basic, plus, core, supreme, crimson, cherry | auto: every 60 min, next in 49:11
+[01:33:06] [Folia Async Scheduler Thread #133/INFO]: KEYS » add 1 crimson key(s) for skyxlair. Balance: 1.
+[11:06:50] [Server thread/INFO]: [Crates] Loaded 7 crates.
+[11:06:50] [Server thread/INFO]: [Crates] Loaded 12 crate bindings.
+[11:06:50] [Server thread/INFO]: [Crates] Crates reloaded.
+-----8<-----
