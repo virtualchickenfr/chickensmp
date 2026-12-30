@@ -1,0 +1,204 @@
+run 52726339913 – before the spawn switch
+
+[10:00:36] server state: running, ram 5.0 GB, disk 65.4 GB
+[10:00:37] read /claude-board/carbon.md (245 chars, grep Stand:|Läuft gerade|nicht anfassen|^- 30|Spawn)
+-----8<-----
+Stand: 29.12.2026, 14:17
+## Läuft gerade
+## Bitte nicht anfassen
+- 26.12. 16:43 ChickenSMPBoss 1.0.5, läuft seit 27.12. 00:10: Gallus geht auch in `Spawn1` und trifft dort Spieler, der Spawn-Schutz selbst bleibt. Alte Dateien: `.bak-2026-12-26`.
+-----8<-----
+[10:00:39] > list
+    list
+    [11:00:37 INFO]: There are 7 of a max of 500 players online: .VentedOx8995, Medium10, LJ_7, dreaaaaammmaaa, 2acceike, Dxmyzy, Chicken_PVP
+[10:00:40] > bukkit:help ChickenSMPGifts
+    bukkit:help ChickenSMPGifts
+    [11:00:39 INFO]: --------- Help: ChickenSMPGifts -----------------------
+    [11:00:39 INFO]: Below is a list of all ChickenSMPGifts commands:
+    [11:00:39 INFO]: /gifts: Gift hunt at spawn
+[10:00:42] > bukkit:help FancyNpcs
+    bukkit:help FancyNpcs
+    [11:00:41 INFO]: --------- Help: FancyNpcs -----------------------------
+    [11:00:41 INFO]: Below is a list of all FancyNpcs commands:
+    [11:00:41 INFO]: /fancynpcs: 
+    [11:00:41 INFO]: /npc: 
+    [11:00:41 INFO]: /npcconvert: 
+[10:00:44] > mv info Spawn2
+    mv info Spawn2
+    [11:00:42 INFO]: ---- World Info: Spawn2 ----
+    [11:00:42 INFO]: World Key: minecraft:spawn2
+    [11:00:42 INFO]: World Name: Spawn2
+    [11:00:42 INFO]: World Alias: empty
+    [11:00:42 INFO]: World UID: 7dd10f72-e869-43b8-9575-08e5b6773d74
+    [11:00:42 INFO]: Game Mode: SURVIVAL
+    [11:00:42 INFO]: Difficulty: HARD
+    [11:00:42 INFO]: Spawn Location: X: 0 Y: 65 Z: 14 P: 0 Y: -180
+    [11:00:42 INFO]: Respawn World: empty
+    [11:00:42 INFO]: Bed Respawn: true
+    [11:00:42 INFO]: Anchor Respawn: true
+    [11:00:42 INFO]: Seed: -6368977799475055518
+    [11:00:42 INFO]: Environment: NORMAL
+    [11:00:42 INFO]: World Type: FLAT
+    [11:00:42 INFO]: Biome: empty
+    [11:00:42 INFO]: Generator: empty
+    [11:00:42 INFO]: Generator Settings: empty
+    [11:00:42 INFO]: Generate Structures: false
+    [11:00:42 INFO]: Auto Load: true
+    [11:00:42 INFO]: Keep Spawn In Memory: false
+    [11:00:42 INFO]: Entry Fee: FREE!
+    [11:00:42 INFO]: World Scale: 1.0
+    [11:00:42 INFO]: Weather Enabled: true
+    [11:00:42 INFO]: Allow Flight: true
+    [11:00:42 INFO]: Grant Advancements: true
+    [11:00:42 INFO]: Auto Heal: true
+    [11:00:42 INFO]: Hunger Depletes: true
+    [11:00:42 INFO]: PVP Enabled: true
+    [11:00:42 INFO]: Portal Form: ALL
+    [11:00:42 INFO]: Player Limit: -1
+    [11:00:42 INFO]: World Blacklist: empty
+[10:00:46] > execute in minecraft:spawn1 positioned -212.5 -46 419.5 as @e[distance=..14,type=!player] run data get entity @s Pos
+    execute in minecraft:spawn1 positioned -212.5 -46 419.5 as @e[distance=..14,type=!player] run data get entity @s Pos
+    [11:00:44 INFO]: Marker has the following entity data: [-202.5d, -50.5d, 413.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Text Display has the following entity data: [-209.82d, -48.589999999999996d, 428.25d]
+    [11:00:44 INFO]: Text Display has the following entity data: [-212.5d, -46.0d, 419.5d]
+    [11:00:44 INFO]: Text Display has the following entity data: [-203.33391783239514d, -49.65d, 416.66746433038213d]
+[10:00:47] > execute in minecraft:spawn1 positioned -212.5 -46 419.5 as @e[distance=..14,type=!player] run data get entity @s transformation.scale
+    execute in minecraft:spawn1 positioned -212.5 -46 419.5 as @e[distance=..14,type=!player] run data get entity @s transformation.scale
+    [11:00:46 INFO]: Item Display has the following entity data: [6.5f, 6.5f, 6.5f]
+    [11:00:46 INFO]: Item Display has the following entity data: [2.3f, 2.3f, 2.3f]
+    [11:00:46 INFO]: Item Display has the following entity data: [2.3f, 2.3f, 2.3f]
+    [11:00:46 INFO]: Item Display has the following entity data: [2.3f, 2.3f, 2.3f]
+    [11:00:46 INFO]: Item Display has the following entity data: [2.3f, 2.3f, 2.3f]
+    [11:00:46 INFO]: Item Display has the following entity data: [6.0f, 6.0f, 6.0f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Text Display has the following entity data: [1.3f, 1.3f, 1.3f]
+    [11:00:46 INFO]: Text Display has the following entity data: [3.5f, 3.5f, 3.5f]
+    [11:00:46 INFO]: Text Display has the following entity data: [1.3f, 1.3f, 1.3f]
+[10:00:49] > execute in minecraft:spawn2 if loaded 0 64 0
+    execute in minecraft:spawn2 if loaded 0 64 0
+    [11:00:47 INFO]: Test passed
+[10:00:51] > npc list
+    npc list
+    [11:00:49 INFO]: ------------------  List Query Result  ------------------
+    
+    [11:00:49 INFO]:  1. ah (-161.52, -52.00, 437.49 in Spawn1)
+    [11:00:49 INFO]:  2. ah2 (33.50, 65.00, 24.50 in Spawn2)
+    [11:00:49 INFO]:  3. daily (-175.08, -52.00, 413.51 in Spawn1)
+    [11:00:49 INFO]:  4. daily2 (48.50, 65.00, 24.50 in Spawn2)
+    [11:00:49 INFO]:  5. discord (-175.53, -48.00, 440.50 in Spawn1)
+    [11:00:49 INFO]:  6. discord2 (13.50, 65.00, 31.50 in Spawn2)
+    [11:00:49 INFO]:  7. duel2 (11.50, 65.00, 71.50 in Spawn2)
+    [11:00:49 INFO]:  8. eventhost (-14.50, -43.00, 92.50 in event_lobby)
+    [11:00:49 INFO]:  9. fish2 (-20.50, 65.00, 55.50 in Spawn2)
+    [11:00:49 INFO]:  10. help (-196.50, -50.94, 431.50 in Spawn1)
+    [11:00:49 INFO]:  11. help2 (21.50, 65.00, 31.50 in Spawn2)
+    [11:00:49 INFO]:  12. killeffects (-209.82, -50.94, 428.25 in Spawn1)
+    [11:00:49 INFO]:  13. killeffects2 (78.50, 65.00, 4.50 in Spawn2)
+    [11:00:49 INFO]:  14. media (-168.50, -51.00, 406.50 in Spawn1)
+    [11:00:49 INFO]:  15. media2 (9.50, 65.00, 31.50 in Spawn2)
+    [11:00:49 INFO]:  16. orders (-159.41, -52.00, 438.51 in Spawn1)
+    [11:00:49 INFO]:  17. orders2 (48.50, 65.00, 4.50 in Spawn2)
+    [11:00:49 INFO]:  18. quests (-194.01, -51.00, 437.00 in Spawn1)
+    [11:00:49 INFO]:  19. quests2 (63.50, 65.00, 4.50 in Spawn2)
+    [11:00:49 INFO]:  20. rank_core (-186.65, -52.00, 408.14 in Spawn1)
+    [11:00:49 INFO]:  21. rank_plus (-188.10, -52.00, 407.04 in Spawn1)
+    [11:00:49 INFO]:  22. rank_prestige (-183.45, -52.00, 410.85 in Spawn1)
+    [11:00:49 INFO]:  23. rank_supreme (-185.05, -52.00, 409.72 in Spawn1)
+    [11:00:49 INFO]:  24. rank_your (-189.70, -52.00, 405.95 in Spawn1)
+    [11:00:49 INFO]:  25. rankcore2 (-12.50, 65.00, 31.50 in Spawn2)
+    [11:00:49 INFO]:  26. rankplus2 (-8.50, 65.00, 31.50 in Spawn2)
+    [11:00:49 INFO]:  27. rankprestige2 (-20.50, 65.00, 31.50 in Spawn2)
+    [11:00:49 INFO]:  28. ranksupreme2 (-16.50, 65.00, 31.50 in Spawn2)
+    [11:00:49 INFO]:  29. rtp (-175.63, -51.20, 434.25 in Spawn1)
+    [11:00:49 INFO]:  30. rtp2 (0.50, 68.30, 62.50 in Spawn2)
+    [11:00:49 INFO]:  31. settings (-203.33, -52.00, 416.67 in Spawn1)
+    [11:00:49 INFO]:  32. settings2 (17.50, 65.00, 31.50 in Spawn2)
+    [11:00:49 INFO]:  33. shop (-183.33, -52.00, 417.00 in Spawn1)
+    [11:00:49 INFO]:  34. shop2 (33.50, 65.00, 4.50 in Spawn2)
+    [11:00:49 INFO]:  35. stocks2 (78.50, 65.00, 24.50 in Spawn2)
+    [11:00:49 INFO]:  36. store (-156.59, -52.00, 439.70 in Spawn1)
+    [11:00:49 INFO]:  37. store2 (63.50, 65.00, 24.50 in Spawn2)
+    [11:00:49 INFO]: 
+    ----------  Showing · 37 out of total · 37 entries  ----------
+[10:00:51] read /plugins/ChickenSMPSpawn/data.yml (95 chars)
+-----8<-----
+spawn:
+  world: Spawn1
+  x: -173.5
+  y: -51.0
+  z: 423.5
+  yaw: 90.0
+  pitch: 0.0
+players: 343
+
+-----8<-----
+[10:00:52] read /plugins/ChickenSMPExtras/updates.yml (306 chars, grep id:)
+-----8<-----
+  - id: "2026-12-30a"
+  - id: "2026-12-29a"
+  - id: "2026-12-28c"
+  - id: "2026-12-28b"
+  - id: "2026-12-28a"
+  - id: "2026-12-27b"
+  - id: "2026-12-27a"
+  - id: "2026-12-26b"
+  - id: "2026-12-26a"
+  - id: "2026-12-25b"
+  - id: "2026-12-25"
+  - id: "2026-12-24c"
+  - id: "2026-12-24b"
+  - id: "2026-12-23g"
+-----8<-----

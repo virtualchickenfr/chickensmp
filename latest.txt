@@ -1,415 +1,204 @@
-run 52725949726 – crate contents
+run 52726339913 – before the spawn switch
 
-[09:57:48] server state: running, ram 5.0 GB, disk 65.4 GB
-[09:57:49] read /plugins/Crates/crates/crimson.yml (4317 chars)
+[10:00:36] server state: running, ram 5.0 GB, disk 65.4 GB
+[10:00:37] read /claude-board/carbon.md (245 chars, grep Stand:|Läuft gerade|nicht anfassen|^- 30|Spawn)
 -----8<-----
-# Crate 'crimson'.
-#
-# Structure:
-#   rewards.<N>: reward number N (1..). Small block per reward.
-#     slot: inventory slot 0..53 where the reward renders.
-#     type: ITEM     -> items.<name> is given to the player.
-#           COMMANDS -> commands: run as console; items.<name> is
-#                       the item shown in preview and confirm.
-#     requires-inventory-space: true refuses the redeem when the
-#                               player has no free slot.
-#   items.<name>: reusable ItemStack definitions referenced by
-#                 reward.item or reward.display.
-#
-# %player% and %uuid% are substituted in command lines.
-#
-# filler.SLOTS is the list of slots that get the filler item. An empty
-# list means no filler is rendered.
-
-gui:
-  title: "&f\uEAF0\uEA1C"
-  rows: 3
-filler:
-  MATERIAL: BLACK_STAINED_GLASS_PANE
-  TITLE: ' '
-  LORE: []
-  SLOTS: []
-rewards:
-  '1':
-    slot: 10
-    requires-inventory-space: true
-    type: ITEM
-  '2':
-    slot: 11
-    requires-inventory-space: true
-    type: ITEM
-  '3':
-    slot: 12
-    requires-inventory-space: true
-    type: ITEM
-  '4':
-    slot: 13
-    requires-inventory-space: true
-    type: ITEM
-  '5':
-    slot: 14
-    requires-inventory-space: true
-    type: ITEM
-  '6':
-    slot: 15
-    requires-inventory-space: true
-    type: ITEM
-  '7':
-    slot: 16
-    requires-inventory-space: true
-    type: ITEM
-items:
-  reward-1:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:mace
-    count: 1
-    components:
-      minecraft:repair_cost: '7'
-      minecraft:enchantments: '{"minecraft:density":5,"minecraft:mending":1,"minecraft:unbreaking":3,"minecraft:wind_burst":3}'
-    schema_version: 1
-  reward-2:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:end_crystal
-    count: 32
-    schema_version: 1
-  reward-3:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:beacon
-    count: 1
-    schema_version: 1
-  reward-4:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:respawn_anchor
-    count: 5
-    schema_version: 1
-  reward-5:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:netherite_ingot
-    count: 4
-    schema_version: 1
-  reward-6:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:fishing_rod
-    count: 1
-    components:
-      minecraft:item_model: '"tidal:rod/celestial"'
-      minecraft:unbreakable: '{}'
-      minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Luck      ",underlined:0b},{color:"green",italic:0b,text:"■■■■■■"},{color:"dark_gray",italic:0b,text:"■■■■
-        "},{color:"white",italic:0b,text:"+90%"}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Speed     ",underlined:0b},{color:"green",italic:0b,text:"■■■■■■■■"},{color:"dark_gray",italic:0b,text:"■■
-        "},{color:"white",italic:0b,text:"+50%"}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Treasure  ",underlined:0b},{color:"green",italic:0b,text:"■■■■■■"},{color:"dark_gray",italic:0b,text:"■■■■
-        "},{color:"white",italic:0b,text:"+15%"}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Double    ",underlined:0b},{color:"green",italic:0b,text:"■■■■■"},{color:"dark_gray",italic:0b,text:"■■■■■
-        "},{color:"white",italic:0b,text:"15%"}],text:""},"",{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Luck:
-        rarer fish  |  Speed: faster bites",underlined:0b}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Treasure:
-        money catches  |  Double: 2 fish",underlined:0b}],text:""}]'
-      minecraft:tooltip_display: '{hidden_components:["minecraft:unbreakable","minecraft:attribute_modifiers","minecraft:enchantments"]}'
-      minecraft:custom_name: '{extra:[{bold:0b,color:"blue",italic:0b,obfuscated:0b,strikethrough:0b,text:"Celestial
-        Rod",underlined:0b}],text:""}'
-      minecraft:custom_data: '{PublicBukkitValues:{"tidal:rod":"celestial"}}'
-    schema_version: 1
-  reward-7:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:enchanted_golden_apple
-    count: 5
-    schema_version: 1
-
+Stand: 29.12.2026, 14:17
+## Läuft gerade
+## Bitte nicht anfassen
+- 26.12. 16:43 ChickenSMPBoss 1.0.5, läuft seit 27.12. 00:10: Gallus geht auch in `Spawn1` und trifft dort Spieler, der Spawn-Schutz selbst bleibt. Alte Dateien: `.bak-2026-12-26`.
 -----8<-----
-[09:57:49] read /plugins/Crates/crates/supreme.yml (4697 chars)
+[10:00:39] > list
+    list
+    [11:00:37 INFO]: There are 7 of a max of 500 players online: .VentedOx8995, Medium10, LJ_7, dreaaaaammmaaa, 2acceike, Dxmyzy, Chicken_PVP
+[10:00:40] > bukkit:help ChickenSMPGifts
+    bukkit:help ChickenSMPGifts
+    [11:00:39 INFO]: --------- Help: ChickenSMPGifts -----------------------
+    [11:00:39 INFO]: Below is a list of all ChickenSMPGifts commands:
+    [11:00:39 INFO]: /gifts: Gift hunt at spawn
+[10:00:42] > bukkit:help FancyNpcs
+    bukkit:help FancyNpcs
+    [11:00:41 INFO]: --------- Help: FancyNpcs -----------------------------
+    [11:00:41 INFO]: Below is a list of all FancyNpcs commands:
+    [11:00:41 INFO]: /fancynpcs: 
+    [11:00:41 INFO]: /npc: 
+    [11:00:41 INFO]: /npcconvert: 
+[10:00:44] > mv info Spawn2
+    mv info Spawn2
+    [11:00:42 INFO]: ---- World Info: Spawn2 ----
+    [11:00:42 INFO]: World Key: minecraft:spawn2
+    [11:00:42 INFO]: World Name: Spawn2
+    [11:00:42 INFO]: World Alias: empty
+    [11:00:42 INFO]: World UID: 7dd10f72-e869-43b8-9575-08e5b6773d74
+    [11:00:42 INFO]: Game Mode: SURVIVAL
+    [11:00:42 INFO]: Difficulty: HARD
+    [11:00:42 INFO]: Spawn Location: X: 0 Y: 65 Z: 14 P: 0 Y: -180
+    [11:00:42 INFO]: Respawn World: empty
+    [11:00:42 INFO]: Bed Respawn: true
+    [11:00:42 INFO]: Anchor Respawn: true
+    [11:00:42 INFO]: Seed: -6368977799475055518
+    [11:00:42 INFO]: Environment: NORMAL
+    [11:00:42 INFO]: World Type: FLAT
+    [11:00:42 INFO]: Biome: empty
+    [11:00:42 INFO]: Generator: empty
+    [11:00:42 INFO]: Generator Settings: empty
+    [11:00:42 INFO]: Generate Structures: false
+    [11:00:42 INFO]: Auto Load: true
+    [11:00:42 INFO]: Keep Spawn In Memory: false
+    [11:00:42 INFO]: Entry Fee: FREE!
+    [11:00:42 INFO]: World Scale: 1.0
+    [11:00:42 INFO]: Weather Enabled: true
+    [11:00:42 INFO]: Allow Flight: true
+    [11:00:42 INFO]: Grant Advancements: true
+    [11:00:42 INFO]: Auto Heal: true
+    [11:00:42 INFO]: Hunger Depletes: true
+    [11:00:42 INFO]: PVP Enabled: true
+    [11:00:42 INFO]: Portal Form: ALL
+    [11:00:42 INFO]: Player Limit: -1
+    [11:00:42 INFO]: World Blacklist: empty
+[10:00:46] > execute in minecraft:spawn1 positioned -212.5 -46 419.5 as @e[distance=..14,type=!player] run data get entity @s Pos
+    execute in minecraft:spawn1 positioned -212.5 -46 419.5 as @e[distance=..14,type=!player] run data get entity @s Pos
+    [11:00:44 INFO]: Marker has the following entity data: [-202.5d, -50.5d, 413.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Item Display has the following entity data: [-212.5d, -51.0d, 419.5d]
+    [11:00:44 INFO]: Text Display has the following entity data: [-209.82d, -48.589999999999996d, 428.25d]
+    [11:00:44 INFO]: Text Display has the following entity data: [-212.5d, -46.0d, 419.5d]
+    [11:00:44 INFO]: Text Display has the following entity data: [-203.33391783239514d, -49.65d, 416.66746433038213d]
+[10:00:47] > execute in minecraft:spawn1 positioned -212.5 -46 419.5 as @e[distance=..14,type=!player] run data get entity @s transformation.scale
+    execute in minecraft:spawn1 positioned -212.5 -46 419.5 as @e[distance=..14,type=!player] run data get entity @s transformation.scale
+    [11:00:46 INFO]: Item Display has the following entity data: [6.5f, 6.5f, 6.5f]
+    [11:00:46 INFO]: Item Display has the following entity data: [2.3f, 2.3f, 2.3f]
+    [11:00:46 INFO]: Item Display has the following entity data: [2.3f, 2.3f, 2.3f]
+    [11:00:46 INFO]: Item Display has the following entity data: [2.3f, 2.3f, 2.3f]
+    [11:00:46 INFO]: Item Display has the following entity data: [2.3f, 2.3f, 2.3f]
+    [11:00:46 INFO]: Item Display has the following entity data: [6.0f, 6.0f, 6.0f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Item Display has the following entity data: [1.6f, 1.6f, 1.6f]
+    [11:00:46 INFO]: Text Display has the following entity data: [1.3f, 1.3f, 1.3f]
+    [11:00:46 INFO]: Text Display has the following entity data: [3.5f, 3.5f, 3.5f]
+    [11:00:46 INFO]: Text Display has the following entity data: [1.3f, 1.3f, 1.3f]
+[10:00:49] > execute in minecraft:spawn2 if loaded 0 64 0
+    execute in minecraft:spawn2 if loaded 0 64 0
+    [11:00:47 INFO]: Test passed
+[10:00:51] > npc list
+    npc list
+    [11:00:49 INFO]: ------------------  List Query Result  ------------------
+    
+    [11:00:49 INFO]:  1. ah (-161.52, -52.00, 437.49 in Spawn1)
+    [11:00:49 INFO]:  2. ah2 (33.50, 65.00, 24.50 in Spawn2)
+    [11:00:49 INFO]:  3. daily (-175.08, -52.00, 413.51 in Spawn1)
+    [11:00:49 INFO]:  4. daily2 (48.50, 65.00, 24.50 in Spawn2)
+    [11:00:49 INFO]:  5. discord (-175.53, -48.00, 440.50 in Spawn1)
+    [11:00:49 INFO]:  6. discord2 (13.50, 65.00, 31.50 in Spawn2)
+    [11:00:49 INFO]:  7. duel2 (11.50, 65.00, 71.50 in Spawn2)
+    [11:00:49 INFO]:  8. eventhost (-14.50, -43.00, 92.50 in event_lobby)
+    [11:00:49 INFO]:  9. fish2 (-20.50, 65.00, 55.50 in Spawn2)
+    [11:00:49 INFO]:  10. help (-196.50, -50.94, 431.50 in Spawn1)
+    [11:00:49 INFO]:  11. help2 (21.50, 65.00, 31.50 in Spawn2)
+    [11:00:49 INFO]:  12. killeffects (-209.82, -50.94, 428.25 in Spawn1)
+    [11:00:49 INFO]:  13. killeffects2 (78.50, 65.00, 4.50 in Spawn2)
+    [11:00:49 INFO]:  14. media (-168.50, -51.00, 406.50 in Spawn1)
+    [11:00:49 INFO]:  15. media2 (9.50, 65.00, 31.50 in Spawn2)
+    [11:00:49 INFO]:  16. orders (-159.41, -52.00, 438.51 in Spawn1)
+    [11:00:49 INFO]:  17. orders2 (48.50, 65.00, 4.50 in Spawn2)
+    [11:00:49 INFO]:  18. quests (-194.01, -51.00, 437.00 in Spawn1)
+    [11:00:49 INFO]:  19. quests2 (63.50, 65.00, 4.50 in Spawn2)
+    [11:00:49 INFO]:  20. rank_core (-186.65, -52.00, 408.14 in Spawn1)
+    [11:00:49 INFO]:  21. rank_plus (-188.10, -52.00, 407.04 in Spawn1)
+    [11:00:49 INFO]:  22. rank_prestige (-183.45, -52.00, 410.85 in Spawn1)
+    [11:00:49 INFO]:  23. rank_supreme (-185.05, -52.00, 409.72 in Spawn1)
+    [11:00:49 INFO]:  24. rank_your (-189.70, -52.00, 405.95 in Spawn1)
+    [11:00:49 INFO]:  25. rankcore2 (-12.50, 65.00, 31.50 in Spawn2)
+    [11:00:49 INFO]:  26. rankplus2 (-8.50, 65.00, 31.50 in Spawn2)
+    [11:00:49 INFO]:  27. rankprestige2 (-20.50, 65.00, 31.50 in Spawn2)
+    [11:00:49 INFO]:  28. ranksupreme2 (-16.50, 65.00, 31.50 in Spawn2)
+    [11:00:49 INFO]:  29. rtp (-175.63, -51.20, 434.25 in Spawn1)
+    [11:00:49 INFO]:  30. rtp2 (0.50, 68.30, 62.50 in Spawn2)
+    [11:00:49 INFO]:  31. settings (-203.33, -52.00, 416.67 in Spawn1)
+    [11:00:49 INFO]:  32. settings2 (17.50, 65.00, 31.50 in Spawn2)
+    [11:00:49 INFO]:  33. shop (-183.33, -52.00, 417.00 in Spawn1)
+    [11:00:49 INFO]:  34. shop2 (33.50, 65.00, 4.50 in Spawn2)
+    [11:00:49 INFO]:  35. stocks2 (78.50, 65.00, 24.50 in Spawn2)
+    [11:00:49 INFO]:  36. store (-156.59, -52.00, 439.70 in Spawn1)
+    [11:00:49 INFO]:  37. store2 (63.50, 65.00, 24.50 in Spawn2)
+    [11:00:49 INFO]: 
+    ----------  Showing · 37 out of total · 37 entries  ----------
+[10:00:51] read /plugins/ChickenSMPSpawn/data.yml (95 chars)
 -----8<-----
-# Crate 'supreme'.
-#
-# Structure:
-#   rewards.<N>: reward number N (1..). Small block per reward.
-#     slot: inventory slot 0..53 where the reward renders.
-#     type: ITEM     -> items.<name> is given to the player.
-#           COMMANDS -> commands: run as console; items.<name> is
-#                       the item shown in preview and confirm.
-#     requires-inventory-space: true refuses the redeem when the
-#                               player has no free slot.
-#   items.<name>: reusable ItemStack definitions referenced by
-#                 reward.item or reward.display.
-#
-# %player% and %uuid% are substituted in command lines.
-#
-# filler.SLOTS is the list of slots that get the filler item. An empty
-# list means no filler is rendered.
-
-gui:
-  title: '&f'
-  rows: 3
-filler:
-  MATERIAL: BLACK_STAINED_GLASS_PANE
-  TITLE: ' '
-  LORE: []
-  SLOTS: []
-rewards:
-  '1':
-    slot: 10
-    requires-inventory-space: true
-    type: ITEM
-  '2':
-    slot: 11
-    requires-inventory-space: true
-    type: ITEM
-  '3':
-    slot: 12
-    requires-inventory-space: true
-    type: ITEM
-  '4':
-    slot: 13
-    requires-inventory-space: true
-    type: ITEM
-  '5':
-    slot: 14
-    requires-inventory-space: true
-    type: ITEM
-  '6':
-    slot: 15
-    requires-inventory-space: true
-    type: ITEM
-  '7':
-    slot: 16
-    requires-inventory-space: true
-    type: ITEM
-items:
-  reward-1:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:fishing_rod
-    count: 1
-    components:
-      minecraft:item_model: '"tidal:rod/celestial"'
-      minecraft:unbreakable: '{}'
-      minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Luck      ",underlined:0b},{color:"green",italic:0b,text:"■■■■■■"},{color:"dark_gray",italic:0b,text:"■■■■
-        "},{color:"white",italic:0b,text:"+90%"}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Speed     ",underlined:0b},{color:"green",italic:0b,text:"■■■■■■■■"},{color:"dark_gray",italic:0b,text:"■■
-        "},{color:"white",italic:0b,text:"+50%"}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Treasure  ",underlined:0b},{color:"green",italic:0b,text:"■■■■■■"},{color:"dark_gray",italic:0b,text:"■■■■
-        "},{color:"white",italic:0b,text:"+15%"}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Double    ",underlined:0b},{color:"green",italic:0b,text:"■■■■■"},{color:"dark_gray",italic:0b,text:"■■■■■
-        "},{color:"white",italic:0b,text:"15%"}],text:""},"",{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Luck:
-        rarer fish  |  Speed: faster bites",underlined:0b}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Treasure:
-        money catches  |  Double: 2 fish",underlined:0b}],text:""}]'
-      minecraft:custom_name: '{extra:[{bold:0b,color:"blue",italic:0b,obfuscated:0b,strikethrough:0b,text:"Celestial
-        Rod",underlined:0b}],text:""}'
-      minecraft:tooltip_display: '{hidden_components:["minecraft:unbreakable","minecraft:attribute_modifiers","minecraft:enchantments"]}'
-      minecraft:custom_data: '{PublicBukkitValues:{"tidal:rod":"celestial"}}'
-    schema_version: 1
-  reward-2:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:end_crystal
-    count: 32
-    schema_version: 1
-  reward-3:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:enchanted_golden_apple
-    count: 3
-    schema_version: 1
-  reward-4:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:mace
-    count: 1
-    components:
-      minecraft:repair_cost: '7'
-      minecraft:enchantments: '{"minecraft:density":5,"minecraft:mending":1,"minecraft:unbreaking":3,"minecraft:wind_burst":3}'
-    schema_version: 1
-  reward-5:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:bow
-    count: 1
-    components:
-      minecraft:enchantments: '{"minecraft:flame":1,"minecraft:mending":1,"minecraft:power":5,"minecraft:punch":2}'
-    schema_version: 1
-  reward-6:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:trident
-    count: 1
-    components:
-      minecraft:enchantments: '{"minecraft:mending":1,"minecraft:riptide":3,"minecraft:unbreaking":3}'
-    schema_version: 1
-  reward-7:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:netherite_pickaxe
-    count: 1
-    components:
-      minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:mending":1,"minecraft:silk_touch":1,"minecraft:unbreaking":3}'
-    schema_version: 1
+spawn:
+  world: Spawn1
+  x: -173.5
+  y: -51.0
+  z: 423.5
+  yaw: 90.0
+  pitch: 0.0
+players: 343
 
 -----8<-----
-[09:57:49] read /plugins/Crates/crates/cherry.yml (11537 chars)
+[10:00:52] read /plugins/ChickenSMPExtras/updates.yml (306 chars, grep id:)
 -----8<-----
-# Crate 'cherry'.
-#
-# Structure:
-#   rewards.<N>: reward number N (1..). Small block per reward.
-#     slot: inventory slot 0..53 where the reward renders.
-#     type: ITEM     -> items.<name> is given to the player.
-#           COMMANDS -> commands: run as console; items.<name> is
-#                       the item shown in preview and confirm.
-#     requires-inventory-space: true refuses the redeem when the
-#                               player has no free slot.
-#   items.<name>: reusable ItemStack definitions referenced by
-#                 reward.item or reward.display.
-#
-# %player% and %uuid% are substituted in command lines.
-#
-# filler.SLOTS is the list of slots that get the filler item. An empty
-# list means no filler is rendered.
-
-gui:
-  title: '&f'
-  rows: 3
-filler:
-  MATERIAL: BLACK_STAINED_GLASS_PANE
-  TITLE: ' '
-  LORE: []
-  SLOTS: []
-rewards:
-  '1':
-    slot: 10
-    requires-inventory-space: true
-    type: ITEM
-  '2':
-    slot: 11
-    requires-inventory-space: true
-    type: ITEM
-  '3':
-    slot: 12
-    requires-inventory-space: true
-    type: ITEM
-  '4':
-    slot: 13
-    requires-inventory-space: true
-    type: ITEM
-  '5':
-    slot: 14
-    requires-inventory-space: true
-    type: ITEM
-  '6':
-    slot: 15
-    requires-inventory-space: true
-    type: ITEM
-  '7':
-    slot: 16
-    requires-inventory-space: true
-    type: ITEM
-items:
-  reward-1:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:spawner
-    count: 5
-    components:
-      minecraft:lore: '[{color:"gray",italic:0b,text:"Virtual Spawner"},{italic:0b,text:""},{color:"#E6E6E6",italic:0b,text:"Information"},{extra:[{color:"white",text:"Place
-        it to collect "},{color:"#FCE300",text:"Skeleton "},{color:"white",text:"drops."}],italic:0b,text:""},{color:"white",italic:0b,text:"Right-click
-        a placed one to stack."},{extra:[{color:"white",text:"Needs a "},{color:"#FCE300",text:"Silk
-        Touch "},{color:"white",text:"pickaxe to break."}],italic:0b,text:""}]'
-      minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:unbreakable","minecraft:can_break","minecraft:can_place_on","minecraft:written_book_content","minecraft:banner_patterns","minecraft:fireworks","minecraft:pot_decorations","minecraft:jukebox_playable","minecraft:block_state","minecraft:block_entity_data","minecraft:tropical_fish/pattern","minecraft:container_loot","minecraft:bundle_contents","minecraft:map_id","minecraft:container","minecraft:firework_explosion","minecraft:potion_contents","minecraft:instrument","minecraft:charged_projectiles","minecraft:bees","minecraft:painting/variant","minecraft:dyed_color","minecraft:trim","minecraft:stored_enchantments"]}'
-      minecraft:custom_name: '{bold:1b,color:"#E6E6E6",italic:0b,text:"SKELETON SPAWNER"}'
-      minecraft:custom_data: '{PublicBukkitValues:{"chickensmpadmin:spawner":"skeleton"}}'
-    schema_version: 1
-  reward-2:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:spawner
-    count: 5
-    components:
-      minecraft:lore: '[{color:"gray",italic:0b,text:"Virtual Spawner"},{italic:0b,text:""},{color:"#D8D8D8",italic:0b,text:"Information"},{extra:[{color:"white",text:"Place
-        it to collect "},{color:"#FCE300",text:"Iron Golem "},{color:"white",text:"drops."}],italic:0b,text:""},{color:"white",italic:0b,text:"Right-click
-        a placed one to stack."},{extra:[{color:"white",text:"Needs a "},{color:"#FCE300",text:"Silk
-        Touch "},{color:"white",text:"pickaxe to break."}],italic:0b,text:""}]'
-      minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:unbreakable","minecraft:can_break","minecraft:can_place_on","minecraft:written_book_content","minecraft:banner_patterns","minecraft:fireworks","minecraft:pot_decorations","minecraft:jukebox_playable","minecraft:block_state","minecraft:block_entity_data","minecraft:tropical_fish/pattern","minecraft:container_loot","minecraft:bundle_contents","minecraft:map_id","minecraft:container","minecraft:firework_explosion","minecraft:potion_contents","minecraft:instrument","minecraft:charged_projectiles","minecraft:bees","minecraft:painting/variant","minecraft:dyed_color","minecraft:trim","minecraft:stored_enchantments"]}'
-      minecraft:custom_name: '{bold:1b,color:"#D8D8D8",italic:0b,text:"IRON GOLEM
-        SPAWNER"}'
-      minecraft:custom_data: '{PublicBukkitValues:{"chickensmpadmin:spawner":"iron_golem"}}'
-    schema_version: 1
-  reward-3:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:netherite_pickaxe
-    count: 1
-    components:
-      minecraft:lore: '[{color:"gray",italic:0b,text:"Shard Tool"},{italic:0b,text:""},{color:"#00A4FC",italic:0b,text:"Information"},{extra:[{color:"white",text:"Mines
-        a "},{color:"#FCE300",text:"3x3 "},{color:"white",text:"area."}],italic:0b,text:""},{color:"white",italic:0b,text:"Sneak
-        to mine one block."}]'
-      minecraft:unbreakable: '{}'
-      minecraft:enchantment_glint_override: 1b
-      minecraft:tooltip_display: '{hidden_components:["minecraft:unbreakable","minecraft:attribute_modifiers","minecraft:bees","minecraft:instrument","minecraft:container_loot","minecraft:tropical_fish/pattern","minecraft:block_entity_data","minecraft:bundle_contents","minecraft:firework_explosion","minecraft:charged_projectiles","minecraft:fireworks","minecraft:jukebox_playable","minecraft:block_state","minecraft:banner_patterns","minecraft:painting/variant","minecraft:potion_contents","minecraft:written_book_content","minecraft:pot_decorations","minecraft:container","minecraft:map_id"]}'
-      minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:fortune":3,"minecraft:unbreaking":3}'
-      minecraft:custom_name: '{bold:1b,color:"#00A4FC",italic:0b,text:"3X3 PICKAXE"}'
-      minecraft:custom_data: '{PublicBukkitValues:{"chickensmpadmin:tool":"pickaxe"}}'
-    schema_version: 1
-  reward-4:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:netherite_shovel
-    count: 1
-    components:
-      minecraft:lore: '[{color:"gray",italic:0b,text:"Shard Tool"},{italic:0b,text:""},{color:"#00A4FC",italic:0b,text:"Information"},{extra:[{color:"white",text:"Digs
-        a "},{color:"#FCE300",text:"3x3 "},{color:"white",text:"area."}],italic:0b,text:""},{color:"white",italic:0b,text:"Sneak
-        to dig one block."}]'
-      minecraft:unbreakable: '{}'
-      minecraft:enchantment_glint_override: 1b
-      minecraft:tooltip_display: '{hidden_components:["minecraft:unbreakable","minecraft:attribute_modifiers","minecraft:bees","minecraft:instrument","minecraft:container_loot","minecraft:tropical_fish/pattern","minecraft:block_entity_data","minecraft:bundle_contents","minecraft:firework_explosion","minecraft:charged_projectiles","minecraft:fireworks","minecraft:jukebox_playable","minecraft:block_state","minecraft:banner_patterns","minecraft:painting/variant","minecraft:potion_contents","minecraft:written_book_content","minecraft:pot_decorations","minecraft:container","minecraft:map_id"]}'
-      minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:unbreaking":3}'
-      minecraft:custom_name: '{bold:1b,color:"#00A4FC",italic:0b,text:"3X3 SHOVEL"}'
-      minecraft:custom_data: '{PublicBukkitValues:{"chickensmpadmin:tool":"shovel"}}'
-    schema_version: 1
-  reward-5:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:netherite_axe
-    count: 1
-    components:
-      minecraft:lore: '[{color:"gray",italic:0b,text:"Shard Tool"},{italic:0b,text:""},{color:"#00A4FC",italic:0b,text:"Information"},{extra:[{color:"white",text:"Fells
-        a "},{color:"#FCE300",text:"whole tree"},{color:"white",text:"."}],italic:0b,text:""},{color:"white",italic:0b,text:"Sneak
-        to chop one log."}]'
-      minecraft:unbreakable: '{}'
-      minecraft:enchantment_glint_override: 1b
-      minecraft:tooltip_display: '{hidden_components:["minecraft:unbreakable","minecraft:attribute_modifiers","minecraft:bees","minecraft:instrument","minecraft:container_loot","minecraft:tropical_fish/pattern","minecraft:block_entity_data","minecraft:bundle_contents","minecraft:firework_explosion","minecraft:charged_projectiles","minecraft:fireworks","minecraft:jukebox_playable","minecraft:block_state","minecraft:banner_patterns","minecraft:painting/variant","minecraft:potion_contents","minecraft:written_book_content","minecraft:pot_decorations","minecraft:container","minecraft:map_id"]}'
-      minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:unbreaking":3}'
-      minecraft:custom_name: '{bold:1b,color:"#00A4FC",italic:0b,text:"TREE AXE"}'
-      minecraft:custom_data: '{PublicBukkitValues:{"chickensmpadmin:tool":"axe"}}'
-    schema_version: 1
-  reward-6:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:firework_rocket
-    count: 1
-    components:
-      minecraft:lore: '[{color:"gray",italic:0b,text:"Shard Tool"},{italic:0b,text:""},{color:"#00A4FC",italic:0b,text:"Information"},{extra:[{color:"white",text:"Boost
-        your elytra "},{color:"#FCE300",text:"forever"},{color:"white",text:"."}],italic:0b,text:""},{color:"white",italic:0b,text:"Is
-        never used up."}]'
-      minecraft:unbreakable: '{}'
-      minecraft:enchantment_glint_override: 1b
-      minecraft:tooltip_display: '{hidden_components:["minecraft:unbreakable","minecraft:attribute_modifiers","minecraft:bees","minecraft:instrument","minecraft:container_loot","minecraft:tropical_fish/pattern","minecraft:block_entity_data","minecraft:bundle_contents","minecraft:firework_explosion","minecraft:charged_projectiles","minecraft:fireworks","minecraft:jukebox_playable","minecraft:block_state","minecraft:banner_patterns","minecraft:painting/variant","minecraft:potion_contents","minecraft:written_book_content","minecraft:pot_decorations","minecraft:container","minecraft:map_id"]}'
-      minecraft:custom_name: '{bold:1b,color:"#00A4FC",italic:0b,text:"INFINITE ROCKET"}'
-      minecraft:custom_data: '{PublicBukkitValues:{"chickensmpadmin:tool":"rocket"}}'
-      minecraft:fireworks: '{flight_duration:3b}'
-    schema_version: 1
-  reward-7:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:bucket
-    count: 1
-    components:
-      minecraft:lore: '[{color:"gray",italic:0b,text:"Shard Tool"},{italic:0b,text:""},{color:"#00A4FC",italic:0b,text:"Information"},{color:"white",italic:0b,text:"Removes
-        water and lava"},{extra:[{color:"white",text:"nearby like a "},{color:"#FCE300",text:"sponge"},{color:"white",text:"."}],italic:0b,text:""}]'
-      minecraft:unbreakable: '{}'
-      minecraft:enchantment_glint_override: 1b
-      minecraft:tooltip_display: '{hidden_components:["minecraft:unbreakable","minecraft:attribute_modifiers","minecraft:bees","minecraft:instrument","minecraft:container_loot","minecraft:tropical_fish/pattern","minecraft:block_entity_data","minecraft:bundle_contents","minecraft:firework_explosion","minecraft:charged_projectiles","minecraft:fireworks","minecraft:jukebox_playable","minecraft:block_state","minecraft:banner_patterns","minecraft:painting/variant","minecraft:potion_contents","minecraft:written_book_content","minecraft:pot_decorations","minecraft:container","minecraft:map_id"]}'
-      minecraft:custom_name: '{bold:1b,color:"#00A4FC",italic:0b,text:"SPONGE BUCKET"}'
-      minecraft:custom_data: '{PublicBukkitValues:{"chickensmpadmin:tool":"bucket"}}'
-    schema_version: 1
-
+  - id: "2026-12-30a"
+  - id: "2026-12-29a"
+  - id: "2026-12-28c"
+  - id: "2026-12-28b"
+  - id: "2026-12-28a"
+  - id: "2026-12-27b"
+  - id: "2026-12-27a"
+  - id: "2026-12-26b"
+  - id: "2026-12-26a"
+  - id: "2026-12-25b"
+  - id: "2026-12-25"
+  - id: "2026-12-24c"
+  - id: "2026-12-24b"
+  - id: "2026-12-23g"
 -----8<-----
-[09:57:50] ERROR Invalid regular expression: /(?i)crimson|(?i)supreme/i: Invalid group
