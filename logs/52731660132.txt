@@ -1,0 +1,14 @@
+run 52731660132 – gift hunt ends at 15
+
+[10:33:05] server state: running, ram 5.3 GB, disk 65.4 GB
+[10:33:05] backup /plugins/ChickenSMPGifts/config.yml -> /plugins/ChickenSMPGifts/config.yml.bak-2026-12-30
+[10:33:05] replace /plugins/ChickenSMPGifts/config.yml: ^end: .2026-12-31 23:59. -> end: '2026-12-30 15:00'
+[10:33:07] > gifts reload
+    gifts reload
+    [11:33:06 INFO]: GIFTS » Reloaded. 20 gifts, running.
+[10:33:08] waited 1s
+[10:33:08] read /plugins/ChickenSMPGifts/config.yml (37 chars, grep ^end|^enabled)
+-----8<-----
+enabled: true
+end: '2026-12-30 15:00'
+-----8<-----
