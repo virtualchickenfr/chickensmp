@@ -1,184 +1,37 @@
-run 52728117494 – sky hologram
+run 52728262915 – hologram check
 
-[10:11:07] server state: running, ram 5.0 GB, disk 65.4 GB
-[10:11:09] > fancyholograms save
-    fancyholograms save
-    [11:11:07 INFO]: Saved all holograms
-[10:11:10] backup /plugins/FancyHolograms/holograms.yml -> /plugins/FancyHolograms/holograms.yml.bak-2026-12-30
-[10:11:11] replace /plugins/FancyHolograms/holograms.yml: ^holograms:\r?\n -> holograms:
-  s2_sky_logo:
-    type: TEXT
-    location:
-      world: Spawn2
-      x: 0.5
-      y: 82.0
-      z: 70.0
-      yaw: 180.0
-      pitch: 0.0
-    visibility_distance: 200
-    visibility: ALL
-    persistent: true
-    scale_x: 11.0
-    scale_y: 11.0
-    scale_z: 11.0
-    translation_x: 0.0
-    translation_y: 0.0
-    translation_z: 0.0
-    shadow_radius: 0.0
-    shadow_strength: 1.0
-    block_brightness: 15
-    sky_brightness: 15
-    billboard: fixed
-    text:
-    - '&f'
-    text_shadow: false
-    see_through: false
-    text_alignment: center
-    update_text_interval: -1
-    background: transparent
-  s2_sky_text:
-    type: TEXT
-    location:
-      world: Spawn2
-      x: 0.5
-      y: 79.3
-      z: 70.0
-      yaw: 180.0
-      pitch: 0.0
-    visibility_distance: 200
-    visibility: ALL
-    persistent: true
-    scale_x: 8.0
-    scale_y: 8.0
-    scale_z: 8.0
-    translation_x: 0.0
-    translation_y: 0.0
-    translation_z: 0.0
-    shadow_radius: 0.0
-    shadow_strength: 1.0
-    block_brightness: 15
-    sky_brightness: 15
-    billboard: fixed
-    text:
-    - '&#FCE300&lchickensmp.net'
-    text_shadow: false
-    see_through: false
-    text_alignment: center
-    update_text_interval: -1
-    background: transparent
-  s2_sky_logo_back:
-    type: TEXT
-    location:
-      world: Spawn2
-      x: 0.5
-      y: 82.0
-      z: 70.05
-      yaw: 0.0
-      pitch: 0.0
-    visibility_distance: 200
-    visibility: ALL
-    persistent: true
-    scale_x: 11.0
-    scale_y: 11.0
-    scale_z: 11.0
-    translation_x: 0.0
-    translation_y: 0.0
-    translation_z: 0.0
-    shadow_radius: 0.0
-    shadow_strength: 1.0
-    block_brightness: 15
-    sky_brightness: 15
-    billboard: fixed
-    text:
-    - '&f'
-    text_shadow: false
-    see_through: false
-    text_alignment: center
-    update_text_interval: -1
-    background: transparent
-  s2_sky_text_back:
-    type: TEXT
-    location:
-      world: Spawn2
-      x: 0.5
-      y: 79.3
-      z: 70.05
-      yaw: 0.0
-      pitch: 0.0
-    visibility_distance: 200
-    visibility: ALL
-    persistent: true
-    scale_x: 8.0
-    scale_y: 8.0
-    scale_z: 8.0
-    translation_x: 0.0
-    translation_y: 0.0
-    translation_z: 0.0
-    shadow_radius: 0.0
-    shadow_strength: 1.0
-    block_brightness: 15
-    sky_brightness: 15
-    billboard: fixed
-    text:
-    - '&#FCE300&lchickensmp.net'
-    text_shadow: false
-    see_through: false
-    text_alignment: center
-    update_text_interval: -1
-    background: transparent
-
-[10:11:13] > fancyholograms reload
-    fancyholograms reload
-    [11:11:11 INFO]: Reloaded config and holograms
-[10:11:15] waited 2s
-[10:11:16] > hologram info s2_sky_logo
-    hologram info s2_sky_logo
-    [11:11:15 INFO]: Information about the s2_sky_logo hologram:
-    [11:11:15 INFO]: Name: s2_sky_logo
-    [11:11:15 INFO]: Type: TEXT
-    [11:11:15 INFO]: Location: Spawn2 0.5 / 82.0 / 70.0
-    [11:11:15 INFO]: Visibility distance: 200 blocks
-    [11:11:15 INFO]: Scale: x11.0
-    [11:11:15 INFO]: Billboard: FIXED
-    [11:11:15 INFO]: Shadow radius: 0.0
-    [11:11:15 INFO]: Shadow strength: 1.0
-    [11:11:15 INFO]: Text: 
-    [11:11:15 INFO]:   &f
-    [11:11:15 INFO]: Background: #0
-    [11:11:15 INFO]: Text alignment: CENTER
-    [11:11:15 INFO]: See through: disabled
-    [11:11:15 INFO]: Text shadow: disabled
-    [11:11:15 INFO]: Update text interval: not updating
-[10:11:18] > hologram list
+[10:12:00] server state: running, ram 5.0 GB, disk 65.4 GB
+[10:12:02] > hologram list
     hologram list
-    [11:11:17 INFO]: List of holograms:
-    [11:11:17 INFO]: Page 1/10
-    [11:11:17 INFO]:  - s2_top_kills (18.5/70.12/-2.96 in Spawn2)
-    [11:11:17 INFO]:  - s2_store (63.5/68.84/22.96 in Spawn2)
-    [11:11:17 INFO]:  - s2_ranks (-14.5/70.2/32.96 in Spawn2)
-    [11:11:17 INFO]:  - s2_events (26.5/70.86/-32.96 in Spawn2)
-    [11:11:17 INFO]:  - s2_help_sub (21.5/68.08/32.96 in Spawn2)
-    [11:11:17 INFO]:  - playtime (-169.47/-49.81/441.65 in Spawn1)
-    [11:11:17 INFO]:  - s2_crate_plus (61.96/71.45/54.5 in Spawn2)
-    [11:11:17 INFO]:  - s2_orders (48.5/68.84/6.04 in Spawn2)
-    [11:11:17 INFO]:  - s2_stocks_sub (78.5/68.42/22.96 in Spawn2)
-    [11:11:17 INFO]:  - s2_crate_core (61.96/71.45/58.5 in Spawn2)
-[10:11:19] read /plugins/FancyHolograms/holograms.yml (69 chars, grep s2_sky)
+    [11:12:01 INFO]: List of holograms:
+    [11:12:01 INFO]: Page 1/10
+    [11:12:01 INFO]:  - s2_top_kills (18.5/70.12/-2.96 in Spawn2)
+    [11:12:01 INFO]:  - s2_store (63.5/68.84/22.96 in Spawn2)
+    [11:12:01 INFO]:  - s2_ranks (-14.5/70.2/32.96 in Spawn2)
+    [11:12:01 INFO]:  - s2_events (26.5/70.86/-32.96 in Spawn2)
+    [11:12:01 INFO]:  - s2_help_sub (21.5/68.08/32.96 in Spawn2)
+    [11:12:01 INFO]:  - playtime (-169.47/-49.81/441.65 in Spawn1)
+    [11:12:01 INFO]:  - s2_crate_plus (61.96/71.45/54.5 in Spawn2)
+    [11:12:01 INFO]:  - s2_orders (48.5/68.84/6.04 in Spawn2)
+    [11:12:01 INFO]:  - s2_stocks_sub (78.5/68.42/22.96 in Spawn2)
+    [11:12:01 INFO]:  - s2_crate_core (61.96/71.45/58.5 in Spawn2)
+[10:12:03] read /plugins/FancyHolograms/holograms.yml (69 chars, grep s2_sky)
 -----8<-----
   s2_sky_logo:
   s2_sky_text:
   s2_sky_logo_back:
   s2_sky_text_back:
 -----8<-----
-[10:11:19] ls /plugins/FancyHolograms
-           66748  2026-12-30T11:11  holograms.yml.bak-2026-12-30
-           64502  2026-12-26T14:38  holograms.yml.bak-2026-12-26
-           64487  2026-12-25T23:27  holograms.yml.bak-2026-12-25c
-            8498  2026-12-25T19:56  holograms.yml.bak-2026-12-25
-            8669  2026-12-12T22:07  holograms.yml.bak-2026-12-12
-           13622  2026-10-30T16:45  holograms.yml.bak
-           69200  2026-12-30T11:11  holograms.yml
-             105  2026-12-30T00:10  featureFlags.yml
-              18  2026-10-04T23:21  config_old.yml
-            1049  2026-12-30T11:11  config.yml
-    d       4096  2026-12-30T00:10  logs
+[10:12:03] read /logs/latest.log (700 chars, grep ^(?!.*\d+\.\d+\.\d+\.\d+).*(ologram).*(ERROR|WARN|oad|ave))
+-----8<-----
+[00:10:36] [Server thread/INFO]: [FancyHolograms] Loading server plugin FancyHolograms v2.12.0
+[00:10:36] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully loaded FancyHolograms version 2.12.0
+[00:10:49] [FancyLogger/INFO]: [FancyHolograms] (ForkJoinPool.commonPool-worker-1) WARN: 
+[00:10:54] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Unloading holograms for world chickensmp_dungeons
+[00:10:55] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world chickensmp_dungeons
+[00:11:03] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world chickensmp_event_smy9bl14t
+-----8<-----
+[10:12:05] > list
+    list
+    [11:12:03 INFO]: There are 8 of a max of 500 players online: .VentedOx8995, Medium10, LJ_7, dreaaaaammmaaa, Chicken_PVP, Dxmyzy, 2acceike, ItzNezy
+    [11:12:04 INFO]: ItzNezy issued server command: /daily

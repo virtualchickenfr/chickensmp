@@ -1,0 +1,37 @@
+run 52728262915 – hologram check
+
+[10:12:00] server state: running, ram 5.0 GB, disk 65.4 GB
+[10:12:02] > hologram list
+    hologram list
+    [11:12:01 INFO]: List of holograms:
+    [11:12:01 INFO]: Page 1/10
+    [11:12:01 INFO]:  - s2_top_kills (18.5/70.12/-2.96 in Spawn2)
+    [11:12:01 INFO]:  - s2_store (63.5/68.84/22.96 in Spawn2)
+    [11:12:01 INFO]:  - s2_ranks (-14.5/70.2/32.96 in Spawn2)
+    [11:12:01 INFO]:  - s2_events (26.5/70.86/-32.96 in Spawn2)
+    [11:12:01 INFO]:  - s2_help_sub (21.5/68.08/32.96 in Spawn2)
+    [11:12:01 INFO]:  - playtime (-169.47/-49.81/441.65 in Spawn1)
+    [11:12:01 INFO]:  - s2_crate_plus (61.96/71.45/54.5 in Spawn2)
+    [11:12:01 INFO]:  - s2_orders (48.5/68.84/6.04 in Spawn2)
+    [11:12:01 INFO]:  - s2_stocks_sub (78.5/68.42/22.96 in Spawn2)
+    [11:12:01 INFO]:  - s2_crate_core (61.96/71.45/58.5 in Spawn2)
+[10:12:03] read /plugins/FancyHolograms/holograms.yml (69 chars, grep s2_sky)
+-----8<-----
+  s2_sky_logo:
+  s2_sky_text:
+  s2_sky_logo_back:
+  s2_sky_text_back:
+-----8<-----
+[10:12:03] read /logs/latest.log (700 chars, grep ^(?!.*\d+\.\d+\.\d+\.\d+).*(ologram).*(ERROR|WARN|oad|ave))
+-----8<-----
+[00:10:36] [Server thread/INFO]: [FancyHolograms] Loading server plugin FancyHolograms v2.12.0
+[00:10:36] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully loaded FancyHolograms version 2.12.0
+[00:10:49] [FancyLogger/INFO]: [FancyHolograms] (ForkJoinPool.commonPool-worker-1) WARN: 
+[00:10:54] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Unloading holograms for world chickensmp_dungeons
+[00:10:55] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world chickensmp_dungeons
+[00:11:03] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world chickensmp_event_smy9bl14t
+-----8<-----
+[10:12:05] > list
+    list
+    [11:12:03 INFO]: There are 8 of a max of 500 players online: .VentedOx8995, Medium10, LJ_7, dreaaaaammmaaa, Chicken_PVP, Dxmyzy, 2acceike, ItzNezy
+    [11:12:04 INFO]: ItzNezy issued server command: /daily
