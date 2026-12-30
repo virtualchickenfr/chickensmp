@@ -1,0 +1,185 @@
+run 52727169825 – crates
+
+[10:05:33] server state: running, ram 5.0 GB, disk 65.4 GB
+[10:05:35] > serverrestart start
+    [11:05:32 INFO]: Named entity Husk['✦ ELITE Ruin Husk'/3215379, uuid='d3bfb07c-a064-4fab-a533-a6b5ee38ae57', l='ServerLevel[chickensmp_dungeons]', x=152.34, y=72.00, z=2260.72, cpos=[9, 141], tl=510, v=true] died: ✦ ELITE Ruin Husk was smashed by dreaaaaammmaaa
+    serverrestart start
+    [11:05:33 INFO]: 
+    [11:05:33 INFO]: RESTART » The server restarts in 10 minutes.
+    [11:05:33 INFO]: 
+    [11:05:33 INFO]: [ChickenSMPRestart] Manual restart in 10 minutes.
+[10:05:35] read /plugins/Crates/crates/basic.yml (982 chars, grep ^    id:|^    count:|minecraft:enchantments:)
+-----8<-----
+    id: minecraft:diamond_helmet
+    count: 1
+      minecraft:enchantments: '{"minecraft:protection":3,"minecraft:unbreaking":2}'
+    id: minecraft:diamond_chestplate
+    count: 1
+      minecraft:enchantments: '{"minecraft:protection":3,"minecraft:unbreaking":2}'
+    id: minecraft:diamond_leggings
+    count: 1
+      minecraft:enchantments: '{"minecraft:protection":3,"minecraft:unbreaking":2}'
+    id: minecraft:diamond_boots
+    count: 1
+      minecraft:enchantments: '{"minecraft:protection":3,"minecraft:unbreaking":2}'
+    id: minecraft:diamond_sword
+    count: 1
+      minecraft:enchantments: '{"minecraft:sharpness":4,"minecraft:sweeping_edge":1,"minecraft:unbreaking":2}'
+    id: minecraft:diamond_pickaxe
+    count: 1
+      minecraft:enchantments: '{"minecraft:efficiency":2,"minecraft:mending":1,"minecraft:unbreaking":2}'
+    id: minecraft:diamond_axe
+    count: 1
+      minecraft:enchantments: '{"minecraft:efficiency":2,"minecraft:mending":1,"minecraft:unbreaking":2}'
+-----8<-----
+[10:05:35] read /plugins/Crates/crates/plus.yml (1064 chars, grep ^    id:|^    count:|minecraft:enchantments:)
+-----8<-----
+    id: minecraft:diamond_helmet
+    count: 1
+      minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+    id: minecraft:diamond_chestplate
+    count: 1
+      minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+    id: minecraft:diamond_leggings
+    count: 1
+      minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+    id: minecraft:diamond_boots
+    count: 1
+      minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+    id: minecraft:diamond_sword
+    count: 1
+      minecraft:enchantments: '{"minecraft:mending":1,"minecraft:sharpness":5,"minecraft:unbreaking":3}'
+    id: minecraft:diamond_pickaxe
+    count: 1
+      minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:mending":1,"minecraft:unbreaking":3}'
+    id: minecraft:diamond_axe
+    count: 1
+      minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:mending":1,"minecraft:unbreaking":3}'
+-----8<-----
+[10:05:35] read /plugins/Crates/crates/core.yml (1127 chars, grep ^    id:|^    count:|minecraft:enchantments:)
+-----8<-----
+    id: minecraft:netherite_helmet
+    count: 1
+      minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+    id: minecraft:netherite_chestplate
+    count: 1
+      minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+    id: minecraft:netherite_leggings
+    count: 1
+      minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+    id: minecraft:netherite_boots
+    count: 1
+      minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+    id: minecraft:netherite_sword
+    count: 1
+      minecraft:enchantments: '{"minecraft:mending":1,"minecraft:sharpness":5,"minecraft:sweeping_edge":3,"minecraft:unbreaking":3}'
+    id: minecraft:netherite_pickaxe
+    count: 1
+      minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:mending":1,"minecraft:unbreaking":3}'
+    id: minecraft:netherite_spear
+    count: 1
+      minecraft:enchantments: '{"minecraft:lunge":3,"minecraft:mending":1,"minecraft:sharpness":5,"minecraft:unbreaking":3}'
+-----8<-----
+[10:05:37] > bukkit:help Crates
+    bukkit:help Crates
+    [11:05:36 INFO]: --------- Help: Crates --------------------------------
+    [11:05:36 INFO]: Below is a list of all Crates commands:
+    [11:05:36 INFO]: /cratemanager: Admin crate management (create, bind, unbind, edit, delete).
+    [11:05:36 INFO]: /crates: Admin crate command (reload, lockdown, logs).
+    [11:05:36 INFO]: /keymanager: Admin key management (add, remove, set).
+[10:05:39] > crates
+    crates
+    [11:05:37 INFO]: Usage: /crates <reload|lockdown|logs>
+    [11:05:37 INFO]: Named entity Husk['✦ ELITE Ruin Husk'/3215375, uuid='6b857392-85ec-405a-bcf7-f0e04b01b57d', l='ServerLevel[chickensmp_dungeons]', x=157.52, y=72.00, z=2260.91, cpos=[9, 141], tl=608, v=true] died: ✦ ELITE Ruin Husk was smashed by dreaaaaammmaaa
+    [11:05:37 INFO]: [CheatGuard] dreaaaaammmaaa failed Fly x2.7 (1.652 blocks too high, 127 ticks in the air)
+[10:05:39] read /plugins/EconomyCore/economy/shop/shop.yml (2499 chars, grep crimson|keymanager|^ {4,8}PRICE|cherry)
+-----8<-----
+    PRICE-PER-UNIT: 150.0
+    PRICE-PER-UNIT: 75.0
+    PRICE-PER-UNIT: 200.0
+    PRICE-PER-UNIT: 750.0
+    PRICE-PER-UNIT: 1000.0
+    PRICE-PER-UNIT: 150.0
+    PRICE-PER-UNIT: 75.0
+    PRICE-PER-UNIT: 75.0
+    PRICE-PER-UNIT: 400.0
+    PRICE-PER-UNIT: 150.0
+    PRICE-PER-UNIT: 75.0
+    PRICE-PER-UNIT: 100.0
+    PRICE-PER-UNIT: 1000.0
+    PRICE-PER-UNIT: 100.0
+    PRICE-PER-UNIT: 40.0
+    PRICE-PER-UNIT: 75.0
+    PRICE-PER-UNIT: 750.0
+    PRICE-PER-UNIT: 400.0
+    PRICE-PER-UNIT: 40.0
+    PRICE-PER-UNIT: 150.0
+    PRICE-PER-UNIT: 160.0
+    PRICE-PER-UNIT: 150.0
+    PRICE-PER-UNIT: 200.0
+    PRICE-PER-UNIT: 120.0
+    PRICE-PER-UNIT: 820.0
+    PRICE-PER-UNIT: 200.0
+    PRICE-PER-UNIT: 150.0
+    PRICE-PER-UNIT: 75.0
+    PRICE-PER-UNIT: 190.0
+    PRICE-PER-UNIT: 150.0
+    PRICE-PER-UNIT: 400.0
+    PRICE-PER-UNIT: 380.0
+    PRICE-PER-UNIT: 190.0
+    PRICE-PER-UNIT: 280.0
+    PRICE-PER-UNIT: 300.0
+    PRICE-PER-UNIT: 400.0
+    PRICE-PER-UNIT: 100.0
+    PRICE-PER-UNIT: 2000.0
+    PRICE-PER-UNIT: 120.0
+    PRICE-PER-UNIT: 150.0
+    PRICE-PER-UNIT: 150.0
+    PRICE-PER-UNIT: 150.0
+    PRICE-PER-UNIT: 1000.0
+    PRICE-PER-UNIT: 150.0
+    PRICE-PER-UNIT: 300.0
+    PRICE-PER-UNIT: 5000.0
+    PRICE-PER-UNIT: 4000.0
+    PRICE-PER-UNIT: 150.0
+    PRICE-PER-UNIT: 75.0
+    PRICE-PER-UNIT: 30.0
+    PRICE-PER-UNIT: 10000.0
+    PRICE-PER-UNIT: 10000.0
+    PRICE-PER-UNIT: 10000.0
+    PRICE-PER-UNIT: 10000.0
+    PRICE-PER-UNIT: 10000.0
+    PRICE-PER-UNIT: 2000.0
+    PRICE-PER-UNIT: 2000.0
+    PRICE-PER-UNIT: 3000.0
+    PRICE-PER-UNIT: 7500.0
+    PRICE-PER-UNIT: 1000.0
+    PRICE-PER-UNIT: 10000.0
+    PRICE-PER-UNIT: 2000.0
+    PRICE-PER-UNIT: 2000.0
+    PRICE-PER-UNIT: 8000.0
+    PRICE-PER-UNIT: 120000.0
+    PRICE-PER-UNIT: 300.0
+    COMMAND: "keymanager add %username% basic %amount%"
+    PRICE-PER-UNIT: 700.0
+    COMMAND: "keymanager add %username% plus %amount%"
+    PRICE-PER-UNIT: 1500.0
+    COMMAND: "keymanager add %username% core %amount%"
+    PRICE-PER-UNIT: 2500.0
+    COMMAND: "keymanager add %username% supreme %amount%"
+    DISPLAY-NAME: "&#FC0000&lCRIMSON KEY"
+    PRICE-PER-UNIT: 3000.0
+    COMMAND: "keymanager add %username% crimson %amount%"
+      - "&fA key for the Crimson crate"
+    PRICE-PER-UNIT: 350.0
+    PRICE-PER-UNIT: 500.0
+    PRICE-PER-UNIT: 625.0
+    PRICE-PER-UNIT: 1000.0
+    PRICE-PER-UNIT: 1500.0
+    PRICE-PER-UNIT: 3500.0
+    PRICE-PER-UNIT: 2000.0
+    PRICE-PER-UNIT: 2500.0
+    PRICE-PER-UNIT: 3000.0
+    PRICE-PER-UNIT: 1500.0
+    PRICE-PER-UNIT: 5000.0
+-----8<-----
