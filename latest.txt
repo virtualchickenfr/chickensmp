@@ -1,24 +1,287 @@
-run 52726721174 – tree at the help npc
+run 52726895836 – new spawn on
 
-[10:02:33] server state: running, ram 5.0 GB, disk 65.4 GB
-[10:02:35] > execute in minecraft:spawn2 run fill 19 65 23 27 75 33 minecraft:air replace minecraft:cherry_leaves
-    [11:02:33 INFO]: Dxmyzy issued server command: /dungeon accept 2acceike
-    execute in minecraft:spawn2 run fill 19 65 23 27 75 33 minecraft:air replace minecraft:cherry_leaves
-    [11:02:33 INFO]: Successfully filled 50 block(s)
-[10:02:36] > execute in minecraft:spawn2 run fill 20 65 24 26 75 31 minecraft:air replace minecraft:cherry_wood
-    execute in minecraft:spawn2 run fill 20 65 24 26 75 31 minecraft:air replace minecraft:cherry_wood
-    [11:02:35 INFO]: Successfully filled 17 block(s)
-[10:02:38] > execute in minecraft:spawn2 run fill 20 65 25 26 67 31 minecraft:air
-    execute in minecraft:spawn2 run fill 20 65 25 26 67 31 minecraft:air
-    [11:02:37 INFO]: Successfully filled 40 block(s)
-    [11:02:38 INFO]: TOKEN ✹ Dxmyzy: gear nioch gerade
-[10:02:40] > execute in minecraft:spawn2 run fill 17 64 25 27 64 31 minecraft:polished_andesite replace minecraft:grass_block
-    execute in minecraft:spawn2 run fill 17 64 25 27 64 31 minecraft:polished_andesite replace minecraft:grass_block
-    [11:02:38 INFO]: Successfully filled 28 block(s)
-[10:02:42] > execute in minecraft:spawn2 if block 23 65 28 minecraft:air
-    execute in minecraft:spawn2 if block 23 65 28 minecraft:air
-    [11:02:40 INFO]: Test passed
-    [11:02:41 INFO]: Dxmyzy issued server command: /shop
-[10:02:43] > execute in minecraft:spawn2 run kill @e[type=item,x=15,y=63,z=20,dx=14,dy=12,dz=14]
-    execute in minecraft:spawn2 run kill @e[type=item,x=15,y=63,z=20,dx=14,dy=12,dz=14]
-    [11:02:42 INFO]: Killed 6 entities
+[10:03:40] server state: running, ram 5.0 GB, disk 65.4 GB
+[10:03:42] > list
+    list
+    [11:03:41 INFO]: There are 7 of a max of 500 players online: .VentedOx8995, Medium10, LJ_7, dreaaaaammmaaa, 2acceike, Dxmyzy, Chicken_PVP
+    [11:03:41 INFO]: Named entity Endermite['Void Mite'/3208812, uuid='34acbc6c-e579-4ede-910b-8db7828661aa', l='ServerLevel[chickensmp_dungeons]', x=60.65, y=94.00, z=2119.72, cpos=[3, 132], tl=437, v=true] died: Void Mite was slain by dreaaaaammmaaa
+[10:03:43] waited 1s
+[10:03:44] backup /plugins/ChickenSMPAC-plus/config.yml -> /plugins/ChickenSMPAC-plus/config.yml.bak-vor-spawn2
+[10:03:45] backup /plugins/ChickenSMPBoards/config.yml -> /plugins/ChickenSMPBoards/config.yml.bak-vor-spawn2
+[10:03:45] backup /plugins/ChickenSMPBoss/config.yml -> /plugins/ChickenSMPBoss/config.yml.bak-vor-spawn2
+[10:03:46] backup /plugins/ChickenSMPCPvP/config.yml -> /plugins/ChickenSMPCPvP/config.yml.bak-vor-spawn2
+[10:03:46] backup /plugins/ChickenSMPChickenRun/config.yml -> /plugins/ChickenSMPChickenRun/config.yml.bak-vor-spawn2
+[10:03:47] backup /plugins/ChickenSMPDuels/config.yml -> /plugins/ChickenSMPDuels/config.yml.bak-vor-spawn2
+[10:03:47] backup /plugins/ChickenSMPDungeons/config.yml -> /plugins/ChickenSMPDungeons/config.yml.bak-vor-spawn2
+[10:03:48] backup /plugins/ChickenSMPEvents/config.yml -> /plugins/ChickenSMPEvents/config.yml.bak-vor-spawn2
+[10:03:48] backup /plugins/ChickenSMPMiniGames/config.yml -> /plugins/ChickenSMPMiniGames/config.yml.bak-vor-spawn2
+[10:03:48] backup /plugins/ChickenSMPSpawn/data.yml -> /plugins/ChickenSMPSpawn/data.yml.bak-vor-spawn2
+[10:03:49] backup /plugins/ChickenSMPStatues/config.yml -> /plugins/ChickenSMPStatues/config.yml.bak-vor-spawn2
+[10:03:49] backup /plugins/ChickenSMPStocks/config.yml -> /plugins/ChickenSMPStocks/config.yml.bak-vor-spawn2
+[10:03:50] replace /plugins/ChickenSMPSpawn/data.yml:   world: Spawn1?
+  x: -173\.5?
+  y: -51\.0?
+  z: 423\.5?
+  yaw: 90\.0?
+  pitch: 0\.0(?=\s*$) ->   world: Spawn2
+  x: 0.5
+  y: 65.0
+  z: 14.5
+  yaw: 180.0
+  pitch: 0.0
+[10:03:50] replace /plugins/ChickenSMPChickenRun/config.yml:   world: Spawn1?
+  x: -170\.22?
+  y: -51\.0?
+  z: 423\.47(?=\s*$) ->   world: Spawn2
+  x: 0.5
+  y: 65.0
+  z: 14.5
+[10:03:51] replace /plugins/ChickenSMPChickenRun/config.yml:   arena-radius: 28\.0(?=\s*$) ->   arena-radius: 22.0
+[10:03:51] replace /plugins/ChickenSMPMiniGames/config.yml:   world: Spawn1?
+  x: -170\.22?
+  y: -51\.0?
+  z: 423\.47?
+  radius: 28(?=\s*$) ->   world: Spawn2
+  x: 0.5
+  y: 65.0
+  z: 14.5
+  radius: 22
+[10:03:52] replace /plugins/ChickenSMPStatues/config.yml:   world: Spawn1?
+  x: -144\.0?
+  y: -52\.0?
+  z: 431\.5?
+  yaw: 180\.0(?=\s*$) ->   world: Spawn2
+  x: -19.5
+  y: 65.0
+  z: 14.5
+  yaw: -90.0
+[10:03:52] replace /plugins/ChickenSMPStocks/config.yml:   world: Spawn1?
+  x: -171\.54?
+  y: -51\.0?
+  z: 434\.21(?=\s*$) ->   world: Spawn2
+  x: 70.5
+  y: 66.0
+  z: 18.5
+[10:03:53] replace /plugins/ChickenSMPBoards/config.yml:   location: Spawn1,-189\.50,-46\.80,445\.50(?=\s*$) ->   location: Spawn2,20.50,69.80,14.50
+[10:03:54] replace /plugins/ChickenSMPDuels/config.yml: spawn: \{world: Spawn1, x: -187\.5, y: -52\.0, z: 425\.5\}(?=\s*$) -> spawn: {world: Spawn2, x: 0.5, y: 65.0, z: 14.5}
+[10:03:54] replace /plugins/ChickenSMPEvents/config.yml: fallback-worlds: \[Spawn1, world\](?=\s*$) -> fallback-worlds: [Spawn2, Spawn1, world]
+[10:03:55] replace /plugins/ChickenSMPCPvP/config.yml: no-warmup-worlds: \[Spawn1, afk\](?=\s*$) -> no-warmup-worlds: [Spawn2, Spawn1, afk]
+[10:03:55] replace /plugins/ChickenSMPBoss/config.yml:   ignore-protection: \[Spawn1\](?=\s*$) ->   ignore-protection: [Spawn1, Spawn2]
+[10:03:56] replace /plugins/ChickenSMPDungeons/config.yml: ^spawn-portal:\n(?:[ #].*\n)+ -> spawn-portal:
+  # Spawn2: Multiverse-Portals opens the hall, this is only the way back
+  enabled: false
+  world: Spawn2
+  arrival: [-25.5, 65.0, -37.5, 0.0]
+
+[10:03:56] replace /plugins/ChickenSMPAC-plus/config.yml: \s*$(?![\s\S]) -> 
+
+# spawn2 begin
+cutscene:
+  join:
+    center:
+      world: Spawn2
+      x: 0.5
+      y: 65
+      z: 14.5
+    stops:
+    - {name: "RANKS", text: "Plus, Titan, Mythic & Immortal perks", x: -14.5, y: 65, z: 31.5}
+    - {name: "MARKET", text: "Shop, auction house, orders and stocks", x: 55.5, y: 65, z: 14.5}
+    - {name: "RANDOM TELEPORT", text: "Jump into the wild and start your base", x: 0.5, y: 68, z: 62.5}
+    - {name: "CRATES", text: "Open crates with your keys", x: 58.5, y: 68, z: 60.5}
+    - {name: "FISHING", text: "Catch fish and sell them", x: -38.5, y: 65, z: 52.5}
+    - {name: "DUNGEONS & EVENTS", text: "Two portals north of the square", x: 0.5, y: 65, z: -43.5}
+end-lock:
+  send-to-world: Spawn2
+# spawn2 end
+
+[10:03:58] > spawn reload
+    spawn reload
+    [11:03:56 INFO]: SPAWN » Reloaded. Spawn: Spawn2 0 65 14
+    [11:03:57 INFO]: Named entity Skeleton['Purpur Archer'/3210317, uuid='05cdc6ff-3c14-40a8-9bc2-dde67e673b2f', l='ServerLevel[chickensmp_dungeons]', x=88.29, y=82.00, z=2149.30, cpos=[5, 134], tl=223, v=true] died: Purpur Archer was smashed by dreaaaaammmaaa
+[10:04:00] waited 2s
+    [11:03:59 INFO]: [ChickenSMPDungeons] Run #18: void_rift nightmare slot 1 for [2acceike, Dxmyzy]
+    [11:03:59 INFO]: Named entity Zombie['Void Walker'/3210326, uuid='02755137-889f-4af2-b905-c0be677f4135', l='ServerLevel[chickensmp_dungeons]', x=88.48, y=83.00, z=2142.81, cpos=[5, 133], tl=271, v=true] died: Void Walker was smashed by dreaaaaammmaaa
+    [11:04:00 INFO]: [CheatGuard] dreaaaaammmaaa failed Fly x1 (1.558 blocks too high, 73 ticks in the air)
+[10:04:00] backup /plugins/ChickenSMPNewYear/config.yml -> /plugins/ChickenSMPNewYear/config.yml.bak-vor-spawn2
+[10:04:01] replace /plugins/ChickenSMPNewYear/config.yml:   world: "Spawn1"
+  x: -212\.5
+  y: -51\.0
+  z: 419\.5
+  yaw: -90\.0 ->   world: "Spawn2"
+  x: 0.5
+  y: 65.0
+  z: -4.5
+  yaw: 0.0
+[10:04:03] > newyear reload
+    newyear reload
+    [11:04:02 INFO]: NEW YEAR » Reloaded.
+    [11:04:02 INFO]: Named entity Endermite['Void Mite'/3211118, uuid='a94231f4-2e84-4798-bf45-25466bf0387f', l='ServerLevel[chickensmp_dungeons]', x=555.22, y=98.00, z=2092.09, cpos=[34, 130], tl=35, v=true] died: Void Mite was slain by Dxmyzy
+    [11:04:02 INFO]: Named entity Endermite['Void Mite'/3211119, uuid='dce9d7d5-46de-4380-8f8e-b94ac64be07a', l='ServerLevel[chickensmp_dungeons]', x=557.47, y=98.94, z=2091.83, cpos=[34, 130], tl=35, v=true] died: Void Mite was slain by Dxmyzy
+[10:04:04] replace /plugins/ChickenSMPExtras/updates.yml: updates:\n  - id: "2026-12-30a"\n -> updates:
+  - id: "2026-12-30b"
+    title: "NEW SPAWN"
+    date: "30 December 2026"
+    entries:
+      - icon: cherry_sapling
+        name: "THREE TIMES BIGGER"
+        text:
+          - "A castle, a market street with all shops,"
+          - "a fishing lake and the crates in one hall."
+      - icon: netherite_sword
+        name: "PVP ZONE"
+        text:
+          - "Everything outside the walls is PvP:"
+          - "an arena, ruins and a bamboo forest."
+      - icon: chest_minecart
+        name: "GIFT HUNT"
+        text:
+          - "The gifts are still at the old spawn. Click"
+          - "the &#FCE300Gift Hunt &7NPC on the square to go there."
+  - id: "2026-12-30a"
+
+[10:04:06] > npc create giftold2 --location 10.5 65 4.5 --world Spawn2
+    npc create giftold2 --location 10.5 65 4.5 --world Spawn2
+    [11:04:04 INFO]: [FancyNpcs] NPC giftold2 has been created.
+    [11:04:04 INFO]: Named entity Skeleton['Purpur Archer'/3211120, uuid='127eff22-447c-46fe-b5a8-524bb2c44b74', l='ServerLevel[chickensmp_dungeons]', x=554.32, y=99.00, z=2093.70, cpos=[34, 130], tl=92, v=true] died: Purpur Archer was slain by Dxmyzy
+[10:04:08] waited 2s
+    [11:04:06 INFO]: Named entity Endermite['Void Mite'/3210320, uuid='5857a91d-3a57-4eb7-aeb2-b23df3ebf91a', l='ServerLevel[chickensmp_dungeons]', x=90.81, y=85.07, z=2145.10, cpos=[5, 134], tl=405, v=true] died: Void Mite was slain by dreaaaaammmaaa
+    [11:04:06 INFO]: Named entity Endermite['Void Mite'/3210325, uuid='8712e967-3345-4d20-8d93-a162a16a4aa2', l='ServerLevel[chickensmp_dungeons]', x=90.82, y=85.12, z=2145.26, cpos=[5, 134], tl=405, v=true] died: Void Mite was slain by dreaaaaammmaaa
+    [11:04:06 INFO]: Named entity Endermite['Void Mite'/3210323, uuid='88d8227f-1039-46fc-ac31-ac8b28c8c62c', l='ServerLevel[chickensmp_dungeons]', x=90.40, y=84.97, z=2145.00, cpos=[5, 134], tl=405, v=true] died: Void Mite was slain by dreaaaaammmaaa
+[10:04:09] > npc displayname giftold2 <#FC0000><b>GIFT HUNT</b></#FC0000><newline><white>Click to go to the old spawn
+    npc displayname giftold2 <#FC0000><b>GIFT HUNT</b></#FC0000><newline><white>Click to go to the old spawn
+    [11:04:08 INFO]: [FancyNpcs] NPC giftold2 is now using GIFT HUNT
+    Click to go to the old spawn as their display name.
+[10:04:10] waited 1s
+    [11:04:10 INFO]: Named entity Endermite['Void Mite'/3211113, uuid='817383c5-53ec-471c-9a59-2c8eb2bf1625', l='ServerLevel[chickensmp_dungeons]', x=571.83, y=98.35, z=2117.50, cpos=[35, 132], tl=192, v=true] died: Void Mite was slain by 2acceike
+[10:04:12] > npc skin giftold2 ChickenSMP_
+    npc skin giftold2 ChickenSMP_
+    [11:04:10 INFO]: [FancyNpcs] NPC giftold2 is now using the ChickenSMP_ skin.
+    [11:04:11 INFO]: [ChickenSMPBloodMoon] Blood moon over. Paid $0 and 0 keys to 0 players.
+    [11:04:12 INFO]: Named entity Skeleton['Purpur Archer'/3135856, uuid='a34b985a-e08f-4ade-8fed-170422809fa9', l='ServerLevel[chickensmp_dungeons]', x=89.63, y=82.00, z=2148.30, cpos=[5, 134], tl=3258, v=true] died: Purpur Archer was slain by dreaaaaammmaaa
+[10:04:13] waited 1s
+[10:04:15] > npc turn_to_player giftold2 true
+    npc turn_to_player giftold2 true
+    [11:04:13 INFO]: [FancyNpcs] NPC giftold2 is now turning to player.
+    [11:04:15 INFO]: Named entity Skeleton['Purpur Archer'/3211114, uuid='424f65f4-193e-4b31-add9-528786dce99b', l='ServerLevel[chickensmp_dungeons]', x=575.39, y=96.00, z=2110.47, cpos=[35, 131], tl=291, v=true] died: Purpur Archer was slain by 2acceike
+[10:04:16] waited 1s
+[10:04:18] > npc collidable giftold2 false
+    npc collidable giftold2 false
+    [11:04:16 INFO]: [FancyNpcs] NPC giftold2 is no longer collidable.
+    [11:04:16 INFO]: Named entity Skeleton['Purpur Archer'/3210318, uuid='d811bcdb-7451-4151-8615-49575d7abbd0', l='ServerLevel[chickensmp_dungeons]', x=90.44, y=81.00, z=2166.84, cpos=[5, 135], tl=609, v=true] died: Purpur Archer was smashed by dreaaaaammmaaa
+    [11:04:16 INFO]: [CheatGuard] dreaaaaammmaaa failed Fly x1.4 (1.606 blocks too high, 63 ticks in the air)
+    [11:04:17 INFO]: Named entity Zombie['✦ ELITE Void Walker'/3211116, uuid='5052587b-ab74-499c-a296-1f6f83537a0d', l='ServerLevel[chickensmp_dungeons]', x=573.39, y=95.00, z=2117.72, cpos=[35, 132], tl=331, v=true] died: ✦ ELITE Void Walker was slain by Dxmyzy
+[10:04:19] waited 1s
+[10:04:20] > npc action giftold2 ANY_CLICK add console_command execute in minecraft:spawn1 run minecraft:tp {player} -173.5 -51 423.5 90 0
+    npc action giftold2 ANY_CLICK add console_command execute in minecraft:spawn1 run minecraft:tp {player} -173.5 -51 423.5 90 0
+    [11:04:19 INFO]: [FancyNpcs] Action has been added. There are 1 actions in total.
+    [11:04:19 INFO]: Named entity Endermite['Void Mite'/3210324, uuid='aed1b21b-1a71-4a04-8112-981f8371f35c', l='ServerLevel[chickensmp_dungeons]', x=88.48, y=81.00, z=2162.32, cpos=[5, 135], tl=658, v=true] died: Void Mite was smashed by dreaaaaammmaaa
+    [11:04:19 INFO]: [CheatGuard] dreaaaaammmaaa failed Fly x2.4 (1.652 blocks too high, 112 ticks in the air)
+    [11:04:19 INFO]: Named entity Skeleton['Purpur Archer'/3211112, uuid='42663d6d-48fd-4226-97d2-5cbd6ab1e1e5', l='ServerLevel[chickensmp_dungeons]', x=568.30, y=95.00, z=2122.57, cpos=[35, 132], tl=381, v=true] died: Purpur Archer was slain by 2acceike
+    [11:04:20 INFO]: Named entity Zombie['Void Walker'/3211115, uuid='8e4c3549-47a0-4280-a28c-aa6e15145fae', l='ServerLevel[chickensmp_dungeons]', x=571.99, y=95.00, z=2116.87, cpos=[35, 132], tl=394, v=true] died: Void Walker was slain by Dxmyzy
+[10:04:21] waited 1s
+[10:04:23] > npc info giftold2
+    npc info giftold2
+    [11:04:21 INFO]: 
+    Identifier: 8b3148bc-2b15-4a6c-bd37-72231ad4c4a9
+    Creator: 00000000-0000 (Unknown)
+    Name: giftold2
+    Display Name: GIFT HUNT
+    Click to go to the old spawn
+    Type: Player
+    Location: 10.5, 65, 4.5 in Spawn2
+    Glow: Disabled
+    Turns to Player: True
+    Shown in TAB: False
+    Collidable: False
+    Skin Mirroring: False
+    Interaction Cooldown: Disabled
+    Scale: x1.0
+    Visibility Distance: Default (512)
+    Equipment: [Click Here]
+    Attributes: [Click Here]
+    There are 1 actions associated with this NPC.
+    Can't find what you're looking for?
+    Open the chat window to see all information.
+    
+[10:04:25] > fancynpcs save
+    fancynpcs save
+    [11:04:23 INFO]: [FancyNpcs] NPCs have been saved.
+    [11:04:23 INFO]: Named entity Skeleton['Purpur Archer'/3211117, uuid='a619b128-63a6-4757-8ded-a9bd72008d49', l='ServerLevel[chickensmp_dungeons]', x=574.21, y=95.00, z=2116.28, cpos=[35, 132], tl=460, v=true] died: Purpur Archer was slain by 2acceike
+    [11:04:24 INFO]: Named entity Endermite['Void Mite'/3210321, uuid='8273e977-a0b4-4c90-9a92-dd6b294d3c38', l='ServerLevel[chickensmp_dungeons]', x=94.83, y=82.91, z=2180.10, cpos=[5, 136], tl=760, v=true] died: Void Mite was slain by dreaaaaammmaaa
+[10:04:26] > serverrestart status
+    serverrestart status
+    [11:04:25 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 12:00 (in 55 minutes)
+    [11:04:25 INFO]: Dxmyzy lost connection: Disconnected
+    [11:04:25 INFO]: [voicechat] Disconnecting client Dxmyzy
+    [11:04:25 INFO]: [-] Dxmyzy
+    [11:04:25 WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:04:28] > bukkit:help serverrestart
+    bukkit:help serverrestart
+    [11:04:27 INFO]: --------- Help: /serverrestart ------------------------
+    [11:04:27 INFO]: Description: Show, start, cancel or skip server restarts
+    [11:04:27 INFO]: Usage: /serverrestart [status|start|now|cancel|skip|reload]
+    [11:04:27 INFO]: Aliases: sr, autorestart, chickenrestart
+[10:04:28] read /plugins/ChickenSMPAC-plus/config.yml (105 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn1
+    world: Spawn1
+# spawn2 begin
+      world: Spawn2
+  send-to-world: Spawn2
+# spawn2 end
+-----8<-----
+[10:04:29] read /plugins/ChickenSMPBoards/config.yml (383 chars, grep spawn1|spawn2)
+-----8<-----
+    world: Spawn1
+    world: Spawn1
+    world: Spawn1
+      location: Spawn1,-202.5,-50.5,413.5
+      location: Spawn1,-201.5,-50.5,410.5
+      location: Spawn1,-200.5,-50.5,407.5
+      location: Spawn1,-197.5,-50.5,405.5
+      location: Spawn1,-194.5,-50.5,405.5
+      location: Spawn1,-191.5,-50.5,404.5
+  location: Spawn2,20.50,69.80,14.50
+  location: Spawn1,-176.50,-44.51,425.50
+-----8<-----
+[10:04:29] read /plugins/ChickenSMPBoss/config.yml (37 chars, grep spawn1|spawn2)
+-----8<-----
+  ignore-protection: [Spawn1, Spawn2]
+-----8<-----
+[10:04:30] read /plugins/ChickenSMPCPvP/config.yml (39 chars, grep spawn1|spawn2)
+-----8<-----
+no-warmup-worlds: [Spawn2, Spawn1, afk]
+-----8<-----
+[10:04:30] read /plugins/ChickenSMPChickenRun/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn2
+-----8<-----
+[10:04:30] read /plugins/ChickenSMPDuels/config.yml (48 chars, grep spawn1|spawn2)
+-----8<-----
+spawn: {world: Spawn2, x: 0.5, y: 65.0, z: 14.5}
+-----8<-----
+[10:04:30] read /plugins/ChickenSMPDungeons/config.yml (88 chars, grep spawn1|spawn2)
+-----8<-----
+  # Spawn2: Multiverse-Portals opens the hall, this is only the way back
+  world: Spawn2
+-----8<-----
+[10:04:31] read /plugins/ChickenSMPEvents/config.yml (40 chars, grep spawn1|spawn2)
+-----8<-----
+fallback-worlds: [Spawn2, Spawn1, world]
+-----8<-----
+[10:04:31] read /plugins/ChickenSMPMiniGames/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn2
+-----8<-----
+[10:04:31] read /plugins/ChickenSMPSpawn/data.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn2
+-----8<-----
+[10:04:31] read /plugins/ChickenSMPStatues/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn2
+-----8<-----
+[10:04:31] read /plugins/ChickenSMPStocks/config.yml (15 chars, grep spawn1|spawn2)
+-----8<-----
+  world: Spawn2
+-----8<-----
