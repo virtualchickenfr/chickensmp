@@ -1,37 +1,217 @@
-run 52728262915 – hologram check
+run 52728488510 – backend 403
 
-[10:12:00] server state: running, ram 5.0 GB, disk 65.4 GB
-[10:12:02] > hologram list
-    hologram list
-    [11:12:01 INFO]: List of holograms:
-    [11:12:01 INFO]: Page 1/10
-    [11:12:01 INFO]:  - s2_top_kills (18.5/70.12/-2.96 in Spawn2)
-    [11:12:01 INFO]:  - s2_store (63.5/68.84/22.96 in Spawn2)
-    [11:12:01 INFO]:  - s2_ranks (-14.5/70.2/32.96 in Spawn2)
-    [11:12:01 INFO]:  - s2_events (26.5/70.86/-32.96 in Spawn2)
-    [11:12:01 INFO]:  - s2_help_sub (21.5/68.08/32.96 in Spawn2)
-    [11:12:01 INFO]:  - playtime (-169.47/-49.81/441.65 in Spawn1)
-    [11:12:01 INFO]:  - s2_crate_plus (61.96/71.45/54.5 in Spawn2)
-    [11:12:01 INFO]:  - s2_orders (48.5/68.84/6.04 in Spawn2)
-    [11:12:01 INFO]:  - s2_stocks_sub (78.5/68.42/22.96 in Spawn2)
-    [11:12:01 INFO]:  - s2_crate_core (61.96/71.45/58.5 in Spawn2)
-[10:12:03] read /plugins/FancyHolograms/holograms.yml (69 chars, grep s2_sky)
+[10:13:35] server state: running, ram 5.0 GB, disk 65.4 GB
+[10:13:37] read /logs/latest.log (27961 chars, grep App backend)
 -----8<-----
-  s2_sky_logo:
-  s2_sky_text:
-  s2_sky_logo_back:
-  s2_sky_text_back:
+[00:10:57] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:10:57] [ForkJoinPool.commonPool-worker-1/INFO]: [ChickenSMPApp] Could not connect to the app backend: HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:11:33] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:12:05] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:12:06] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:12:07] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:12:08] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:12:10] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:12:11] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:12:12] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:12:14] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:12:15] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:12:16] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:12:18] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:13:32] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:13:41] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:16:33] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:17:22] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:21:34] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:26:34] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:31:35] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:33:17] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:35:21] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:35:39] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:36:35] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:41:35] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:42:33] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:46:38] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:50:49] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:51:38] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:53:12] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[00:56:40] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:00:16] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:01:41] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:02:33] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:06:02] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:06:13] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:06:42] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:08:00] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:10:06] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:11:42] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:16:43] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:16:44] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:18:07] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:21:44] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:26:03] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:26:44] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:31:40] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:31:44] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:34:08] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:36:45] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:39:56] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:41:46] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:46:30] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:46:45] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:47:02] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:48:29] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:50:30] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:50:44] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:51:46] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:56:28] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:56:46] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[01:57:18] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:00:09] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:01:50] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:02:05] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:02:07] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:06:51] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:11:03] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:11:51] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:14:40] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:16:52] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:21:52] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:26:44] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:26:53] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:30:43] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:31:22] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:31:47] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:31:53] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:36:53] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:41:53] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:46:54] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:51:54] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[02:56:54] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:00:55] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:01:54] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:06:54] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:08:45] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:10:46] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:11:43] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:11:55] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:16:55] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:21:55] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:26:56] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:31:57] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:33:20] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:36:59] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:39:30] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:41:23] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:41:59] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:47:00] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:52:00] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[03:57:01] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[04:02:03] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[04:02:11] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[04:07:03] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[04:12:09] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[04:17:10] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[04:21:49] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[04:22:01] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[04:22:10] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[04:27:11] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[04:32:12] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[04:37:12] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[04:42:12] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[04:47:13] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[04:52:13] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[04:57:13] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[05:02:13] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[05:07:14] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[05:12:14] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[05:14:05] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[05:17:14] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[05:22:14] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[05:27:19] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[05:32:20] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[05:37:20] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[05:42:20] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[05:47:20] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[05:52:20] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[05:53:07] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[05:57:21] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[06:02:21] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[06:07:21] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[06:12:21] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[06:17:21] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[06:22:21] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[06:27:21] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[06:32:22] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[06:37:22] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[06:42:22] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[06:47:22] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[06:52:22] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[06:52:39] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[06:57:22] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[07:02:22] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[07:03:15] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[07:07:22] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[07:12:22] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[07:17:22] [ForkJoinPool.commonPool-worker-2/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[07:19:35] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[07:22:22] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[07:27:22] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[07:32:23] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[07:37:23] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[07:42:23] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[07:47:23] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[07:52:23] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[07:57:23] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[08:02:23] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[08:07:24] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[08:12:24] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[08:17:24] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[08:18:54] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[08:22:24] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[08:27:24] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[08:32:24] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[08:37:24] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[08:42:24] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[08:47:24] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[08:52:24] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[08:57:24] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[09:02:24] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[09:07:24] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[09:12:24] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[09:17:26] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[09:22:26] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[09:27:26] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[09:32:02] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[09:32:26] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[09:37:26] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[09:42:26] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[09:47:26] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[09:52:26] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[09:54:03] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[09:57:26] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:02:26] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:07:26] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:08:35] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:12:26] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:17:27] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:22:28] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:27:28] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:32:14] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:32:28] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:36:27] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:37:28] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:38:07] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:42:28] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:47:28] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:52:29] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[10:57:29] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[11:02:29] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[11:04:25] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[11:07:29] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[11:08:55] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
+[11:12:29] [ForkJoinPool.commonPool-worker-1/WARN]: [ChickenSMPApp] App backend answered HTTP 403 {"error":"ip","ip":"x.x.x.x"}
 -----8<-----
-[10:12:03] read /logs/latest.log (700 chars, grep ^(?!.*\d+\.\d+\.\d+\.\d+).*(ologram).*(ERROR|WARN|oad|ave))
------8<-----
-[00:10:36] [Server thread/INFO]: [FancyHolograms] Loading server plugin FancyHolograms v2.12.0
-[00:10:36] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully loaded FancyHolograms version 2.12.0
-[00:10:49] [FancyLogger/INFO]: [FancyHolograms] (ForkJoinPool.commonPool-worker-1) WARN: 
-[00:10:54] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Unloading holograms for world chickensmp_dungeons
-[00:10:55] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world chickensmp_dungeons
-[00:11:03] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world chickensmp_event_smy9bl14t
------8<-----
-[10:12:05] > list
+[10:13:38] > list
+    [11:13:37 INFO]: dreaaaaammmaaa issued server command: /shop
     list
-    [11:12:03 INFO]: There are 8 of a max of 500 players online: .VentedOx8995, Medium10, LJ_7, dreaaaaammmaaa, Chicken_PVP, Dxmyzy, 2acceike, ItzNezy
-    [11:12:04 INFO]: ItzNezy issued server command: /daily
+    [11:13:37 INFO]: There are 8 of a max of 500 players online: .VentedOx8995, Medium10, LJ_7, dreaaaaammmaaa, Chicken_PVP, Dxmyzy, 2acceike, ItzNezy
