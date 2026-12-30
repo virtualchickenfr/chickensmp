@@ -190,21 +190,16 @@ eventsBedrock:
   conditions: [ 'isBedrock' ]
 
 events:
-  titles: ' '
+  titles: '&#00A4FC&lEVENTS'
   scores:
-    12: '     '
-    11: '      '
-    10: ''
-    9: ' '
-    8: '&#00FC99%player_name%'
-    7: '  '
-    6: '&#00A4FC⚑ &fJoin: &#FCE300/event'
-    5: '&#00A4FC● &fOnline: &#FCE300%server_online%'
-    4: '&#00A4FC⇄ &fPing: &#FCE300%economy_ping%'
-    3: '   '
-    2: '&7Leave: &#FCE300/event leave'
-    1: '    '
-    0: '&#00A4FCstore.chickensmp.net'
+    10: ' '
+    9: '<head:%player_name%> &f%chickennick_name%'
+    8: '  '
+    7: '&#00FC00⚑ &#AAAAAAJoin &#FCE300/event'
+    6: '&#FC0000⚑ &#AAAAAALeave &#FCE300/event leave'
+    5: '   '
+    4: '&#AAAAAA%server_online% online &#555555• &#AAAAAA%economy_ping% ms'
+    3: '&#00A4FCstore.chickensmp.net'
   defaultHideNumber: true
   defaultRenderEvery: 20
   conditions: [ '!isBedrock' ]
