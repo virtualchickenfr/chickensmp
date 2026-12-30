@@ -1,0 +1,24 @@
+run 52726721174 – tree at the help npc
+
+[10:02:33] server state: running, ram 5.0 GB, disk 65.4 GB
+[10:02:35] > execute in minecraft:spawn2 run fill 19 65 23 27 75 33 minecraft:air replace minecraft:cherry_leaves
+    [11:02:33 INFO]: Dxmyzy issued server command: /dungeon accept 2acceike
+    execute in minecraft:spawn2 run fill 19 65 23 27 75 33 minecraft:air replace minecraft:cherry_leaves
+    [11:02:33 INFO]: Successfully filled 50 block(s)
+[10:02:36] > execute in minecraft:spawn2 run fill 20 65 24 26 75 31 minecraft:air replace minecraft:cherry_wood
+    execute in minecraft:spawn2 run fill 20 65 24 26 75 31 minecraft:air replace minecraft:cherry_wood
+    [11:02:35 INFO]: Successfully filled 17 block(s)
+[10:02:38] > execute in minecraft:spawn2 run fill 20 65 25 26 67 31 minecraft:air
+    execute in minecraft:spawn2 run fill 20 65 25 26 67 31 minecraft:air
+    [11:02:37 INFO]: Successfully filled 40 block(s)
+    [11:02:38 INFO]: TOKEN ✹ Dxmyzy: gear nioch gerade
+[10:02:40] > execute in minecraft:spawn2 run fill 17 64 25 27 64 31 minecraft:polished_andesite replace minecraft:grass_block
+    execute in minecraft:spawn2 run fill 17 64 25 27 64 31 minecraft:polished_andesite replace minecraft:grass_block
+    [11:02:38 INFO]: Successfully filled 28 block(s)
+[10:02:42] > execute in minecraft:spawn2 if block 23 65 28 minecraft:air
+    execute in minecraft:spawn2 if block 23 65 28 minecraft:air
+    [11:02:40 INFO]: Test passed
+    [11:02:41 INFO]: Dxmyzy issued server command: /shop
+[10:02:43] > execute in minecraft:spawn2 run kill @e[type=item,x=15,y=63,z=20,dx=14,dy=12,dz=14]
+    execute in minecraft:spawn2 run kill @e[type=item,x=15,y=63,z=20,dx=14,dy=12,dz=14]
+    [11:02:42 INFO]: Killed 6 entities
