@@ -203,8 +203,8 @@ public final class Menus {
             String cat = (String) r[0];
             List<Rank> list = ranks(cat);
             if (list.isEmpty()) continue;
-            m.set(row * 9 + 1, button((Material) r[3], (String) r[4], (String) r[1], "Category", List.of(r[2] + ".")), null);
-            for (int i = 0; i < list.size() && i < 6; i++) {
+            m.set(row * 9, button((Material) r[3], (String) r[4], (String) r[1], "Category", List.of(r[2] + ".")), null);
+            for (int i = 0; i < list.size() && i < 8; i++) {
                 Rank rank = list.get(i);
                 boolean has = t != null && t.hasPermission("group." + rank.group());
                 String col = Text.last(rank.colors());
@@ -215,7 +215,7 @@ public final class Menus {
                 ItemStack it = Text.item(rank.material(), rankTitle(rank), Text.lore(r[1].toString().replace("Ranks", "Rank"), col, info,
                         Text.action(Text.GREEN, "LEFT-CLICK", "to Give"), Text.action(Text.RED, "RIGHT-CLICK", "to Remove")));
                 Text.glow(it, has);
-                m.set(row * 9 + 2 + i, it, (q, c) -> {
+                m.set(row * 9 + 1 + i, it, (q, c) -> {
                     if (rank.category().equals("staff") && !perm(q, "ranks.staff")) return;
                     if (c.isRightClick()) removeRank(q, target, rank);
                     else durations(q, target, rank);

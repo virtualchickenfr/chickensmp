@@ -153,7 +153,7 @@ b.once('spawn', async () => {
     const head3 = w.slots.findIndex((s, i) => i < 45 && s && s.name === 'player_head');
     w = await click(w, head3);
     ok(w && title(w).includes('ʀᴀɴᴋѕ'), 'ranks menu opens');
-    w = await click(w, 11); // first store rank (Plus)
+    w = await click(w, 10); // first store rank (Plus)
     ok(w && w.slots.some(s => s && s.name === 'clock'), 'duration menu opens');
     const clock = w.slots.findIndex((s, i) => i < 36 && s && s.name === 'clock');
     w = await click(w, clock + 1);   // 1d

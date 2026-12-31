@@ -15,7 +15,7 @@ async function cmd(...args) {
 }
 const ALLOWED_IPS = (process.env.MC_SERVER_IPS || '45.93.248.37').split(',').map((x) => x.trim());
 
-const STAFF_GROUPS = ['owner', 'dev', 'manager', 'admin', 'sr.mod', 'mod', 'helper', 'jr.helper', 'socialmedia'];
+const STAFF_GROUPS = ['owner', 'dev', 'manager', 'admin', 'sr.mod', 'mod', 'jr.mod', 'sr.helper', 'helper', 'jr.helper', 'socialmedia'];
 const CODE_ABC = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 
 function cors(res) {

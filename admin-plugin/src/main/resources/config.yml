@@ -19,11 +19,13 @@ ranks:
     elite:    { name: "Titan",    colors: "00FC99:00FC00", symbol: "❖", item: EMERALD }
     titan:    { name: "Mythic",   colors: "FC00E3:A303F9", symbol: "✺", item: NETHERITE_INGOT }
     prestige: { name: "Immortal", colors: "FCE300:FC0000", symbol: "♛", item: NETHER_STAR }
-  staff:
-    jr.helper: { name: "Jr. Helper", colors: "00FC00", symbol: "✚", item: WOODEN_SWORD }
+  staff:  # no dots in the keys (YAML paths): groups with a dot go into "group"
+    jr-helper: { group: jr.helper, name: "Jr. Helper", colors: "00FC00", symbol: "✚", item: WOODEN_SWORD }
     helper:    { name: "Helper",     colors: "00FC00", symbol: "✚", item: STONE_SWORD }
+    sr-helper: { group: sr.helper, name: "Sr. Helper", colors: "00FC00", symbol: "✚", item: GOLDEN_SWORD }
+    jr-mod:    { group: jr.mod, name: "Jr. Mod",    colors: "00A4FC", symbol: "⚔", item: COPPER_SWORD }
     mod:       { name: "Mod",        colors: "00A4FC", symbol: "⚔", item: IRON_SWORD }
-    sr.mod:    { name: "Sr. Mod",    colors: "00A4FC", symbol: "⚔", item: DIAMOND_SWORD }
+    sr-mod:    { group: sr.mod, name: "Sr. Mod",    colors: "00A4FC", symbol: "⚔", item: DIAMOND_SWORD }
     admin:     { name: "Admin",      colors: "FC0000", symbol: "⚡", item: NETHERITE_SWORD }
     manager:   { name: "Manager",    colors: "A303F9", symbol: "✪", item: MACE }
   other:

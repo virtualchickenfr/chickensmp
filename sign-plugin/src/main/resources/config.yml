@@ -35,6 +35,8 @@ frame-colors:
   - {group: socialmedia, colors: "#ff5fa2:#ffaf8e"}
   - {group: sr.mod, colors: "#5555ff"}
   - {group: mod, colors: "#5555ff"}
+  - {group: jr.mod, colors: "#5555ff"}
+  - {group: sr.helper, colors: "#55ff55"}
   - {group: helper, colors: "#55ff55"}
   - {group: jr.helper, colors: "#55ff55"}
   - {group: servermedia, colors: "#ff6ed8:#8a5cff"}
