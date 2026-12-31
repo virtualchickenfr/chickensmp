@@ -1,0 +1,40 @@
+run 52913304872 – spear cooldown off
+
+[06:06:56] server state: running, ram 4.7 GB, disk 65.3 GB
+[06:06:56] backup /plugins/EconomyCore/economy/combat/config.yml -> /plugins/EconomyCore/economy/combat/config.yml.bak-2026-12-31
+[06:06:57] replace /plugins/EconomyCore/economy/combat/config.yml: ^(  lunge-cooldown:\r?\n\s+enabled:) true -> $1 false
+[06:06:57] read /plugins/EconomyCore/economy/combat/config.yml (146 chars, grep cooldown:|enabled:)
+-----8<-----
+  pearl-cooldown:
+    enabled: true
+  trident-cooldown:
+    enabled: true
+  lunge-cooldown:
+    enabled: false
+    enabled: true
+    enabled: true
+-----8<-----
+[06:06:57] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2026-12-31c
+[06:06:58] replace /plugins/ChickenSMPExtras/updates.yml: ^updates:\r?\n -> updates:
+  - id: "2026-12-31c"
+    title: "SPEAR COOLDOWN"
+    date: "31 December 2026"
+    entries:
+      - icon: diamond_spear
+        name: "NO MORE WAITING"
+        text:
+          - "Lunge has no cooldown in combat any more."
+
+[06:06:59] > economy reload
+    economy reload
+    [07:06:58 INFO]: ECONOMY » Config reloaded.
+[06:07:02] waited 3s
+[06:07:04] > updates reload
+    updates reload
+    [07:07:03 INFO]: UPDATES » Loaded 18 updates.
+[06:07:06] waited 2s
+    [07:07:06 INFO]: .Qweaxxy issued server command: /sell
+[06:07:07] replace /claude-board/fuzed.md: ^## Fertig\r?\n -> ## Fertig
+- 31.12. 07:10 Speer-Cooldown (Lunge) im Kampf ist aus: EconomyCore `combat/config.yml`, `lunge-cooldown.enabled: false`.
+
+[06:07:07] replace /claude-board/fuzed.md: ^Stand: .*$ -> Stand: 31.12.2026, 07:10
