@@ -2,6 +2,15 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2026-12-31d"
+    title: "CLEANER SCREEN"
+    date: "31 December 2026"
+    entries:
+      - icon: knowledge_book
+        name: "NO MORE ADVANCEMENTS"
+        text:
+          - "Advancements no longer show up in chat"
+          - "or in the corner of your screen."
   - id: "2026-12-31c"
     title: "SPEAR COOLDOWN"
     date: "31 December 2026"
