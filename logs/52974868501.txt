@@ -1,0 +1,71 @@
+run 52974868501 – what happened to cracked joins
+
+[13:40:41] server state: running, ram 7.5 GB, disk 65.3 GB
+[13:40:42] log /logs/latest.log (946 chars, grep (beroyt2y|Numaandar|zoktaykingom).*(lost connection|joined|left the|logged in with|moved|banned|kick|Unknown)|\[[+-]\] (beroyt2y|Numaandar|zoktaykingom)|(BAN|KICK|SHIELD|ANTI).*(beroyt2y|Numaandar|zoktaykingom))
+-----8<-----
+[14:04:03] [Server thread/INFO]: [+] beroyt2y
+[14:04:03] [Server thread/INFO]: beroyt2y[/x.x.x.x:54872] logged in with entity id 1057162 at ([world]-339.8992097338878, 66.0, -380.5656680686625)
+[14:04:25] [Server thread/INFO]: beroyt2y lost connection: Disconnected
+[14:04:25] [Server thread/INFO]: [-] beroyt2y
+[14:12:48] [Server thread/INFO]: [+] Numaandar
+[14:12:48] [Server thread/INFO]: Numaandar[/x.x.x.x:52338] logged in with entity id 1144274 at ([world]-143.77312446875206, -51.875, 428.85241692721655)
+[14:17:53] [Server thread/INFO]: Numaandar lost connection: Disconnected
+[14:17:53] [Server thread/INFO]: [-] Numaandar
+[14:35:27] [Server thread/INFO]: [+] zoktaykingom
+[14:35:27] [Server thread/INFO]: zoktaykingom[/x.x.x.x:29504] logged in with entity id 1331069 at ([world]1.5, 70.0, -2.5)
+[14:35:31] [Server thread/INFO]: zoktaykingom lost connection: Disconnected
+[14:35:31] [Server thread/INFO]: [-] zoktaykingom
+-----8<-----
+[13:40:42] log /logs/2026-12-31-5.log.gz (104 chars, grep UUID of player \S+ is [0-9a-f]{8}-[0-9a-f]{4}-3|Registered cracked account)
+-----8<-----
+[11:01:05] [User Authenticator #25/INFO]: UUID of player salat15 is 0e7af232-5747-33a2-ad13-52ace2e8d657
+-----8<-----
+[13:40:43] log /logs/2026-12-30-3.log.gz (842 chars, grep UUID of player \S+ is [0-9a-f]{8}-[0-9a-f]{4}-3|Registered cracked account)
+-----8<-----
+[15:03:59] [User Authenticator #4/INFO]: UUID of player beroyt2y is feb4e307-45f5-35ff-809a-d24a444abe8d
+[15:15:15] [User Authenticator #7/INFO]: UUID of player nvtp5374 is 7a600b4e-5c9d-3c69-a4d7-335b4a7eab48
+[18:32:14] [User Authenticator #46/INFO]: UUID of player JEEVESH34216 is 29ddd8ff-f8bd-3e5a-bbc5-6253eb993f60
+[19:55:11] [User Authenticator #68/INFO]: UUID of player salat15 is 0e7af232-5747-33a2-ad13-52ace2e8d657
+[19:55:48] [Server thread/INFO]: [ChickenSMPAuth] Registered cracked account salat15 from x.x.x.x
+[23:07:56] [User Authenticator #110/INFO]: UUID of player kompota0 is c92e10af-87a4-359e-926d-117586959398
+[23:08:44] [Server thread/INFO]: [ChickenSMPAuth] Registered cracked account kompota0 from x.x.x.x
+[23:14:57] [Server thread/INFO]: [ChickenSMPAuth] Registered cracked account Z4QO from x.x.x.x
+-----8<-----
+[13:40:43] log /logs/2026-12-30-2.log.gz (1497 chars, grep UUID of player \S+ is [0-9a-f]{8}-[0-9a-f]{4}-3|Registered cracked account)
+-----8<-----
+[03:55:43] [User Authenticator #35/INFO]: UUID of player senpai_spider07 is afc5610d-e8c9-31eb-b0ee-ee3c9487879b
+[03:58:59] [Server thread/INFO]: [ChickenSMPAuth] Registered cracked account senpai_spider07 from x.x.x.x
+[09:10:18] [User Authenticator #45/INFO]: UUID of player myheartMC is cbbcd0f7-1ded-3a52-8319-9858c2fd505d
+[09:41:17] [User Authenticator #46/INFO]: UUID of player SPKTm is 43123d90-1dd1-3e0a-8276-30c1f3ed1aff
+[09:43:23] [Server thread/INFO]: [ChickenSMPAuth] Registered cracked account SPKTm from x.x.x.x
+[10:36:15] [User Authenticator #51/INFO]: UUID of player SPKTm is 43123d90-1dd1-3e0a-8276-30c1f3ed1aff
+[11:07:43] [User Authenticator #55/INFO]: UUID of player binyahmet67 is 9a6f8ed6-dcf9-30b6-b01a-4ba884a10b6e
+[11:08:38] [Server thread/INFO]: [ChickenSMPAuth] Registered cracked account binyahmet67 from x.x.x.x
+[12:33:43] [User Authenticator #69/INFO]: UUID of player binyahmet60 is f2e99c52-b207-35d9-9527-439fc82457fd
+[12:35:25] [Server thread/INFO]: [ChickenSMPAuth] Registered cracked account binyahmet60 from x.x.x.x
+[12:52:32] [User Authenticator #74/INFO]: UUID of player omer_2163 is fa4d30a6-6bc5-30a4-a851-18e86a4e49a0
+[12:52:57] [Server thread/INFO]: [ChickenSMPAuth] Registered cracked account omer_2163 from x.x.x.x
+[14:24:46] [User Authenticator #94/INFO]: UUID of player Tadok5512 is 96e90f70-eee1-3b53-bb38-09f197a46f72
+[14:25:32] [Server thread/INFO]: [ChickenSMPAuth] Registered cracked account Tadok5512 from x.x.x.x
+-----8<-----
+[13:40:43] log /logs/2026-12-29-4.log.gz (1912 chars, grep UUID of player \S+ is [0-9a-f]{8}-[0-9a-f]{4}-3|Registered cracked account)
+-----8<-----
+[13:25:06] [User Authenticator #13/INFO]: UUID of player Efe061046 is 6dc431b1-abd0-33fc-955d-bd8c98ffe20a
+[13:25:56] [Server thread/INFO]: [ChickenSMPAuth] Registered cracked account Efe061046 from x.x.x.x
+[14:32:33] [Server thread/INFO]: [ChickenSMPAuth] Registered cracked account DuckWhitAKnife from x.x.x.x
+[14:49:17] [User Authenticator #26/INFO]: UUID of player Ebubusbeys2552 is 8a7ffd0a-e6a8-3675-a55a-f7a7e47bef93
+[16:15:05] [User Authenticator #43/INFO]: UUID of player 07MEH07 is c314f891-c023-3fe8-b7fa-e5a1f92157d7
+[16:17:26] [User Authenticator #44/INFO]: UUID of player 07MEH07 is c314f891-c023-3fe8-b7fa-e5a1f92157d7
+[16:18:10] [Server thread/INFO]: [ChickenSMPAuth] Registered cracked account 07MEH07 from x.x.x.x
+[16:20:32] [User Authenticator #45/INFO]: UUID of player Hastop is e302fde0-6c97-39a1-91f1-1a72000eed0c
+[16:21:12] [User Authenticator #45/INFO]: UUID of player 07MEH07 is c314f891-c023-3fe8-b7fa-e5a1f92157d7
+[16:21:47] [Server thread/INFO]: [ChickenSMPAuth] Registered cracked account Hastop from x.x.x.x
+[16:22:47] [User Authenticator #46/INFO]: UUID of player Hastop is e302fde0-6c97-39a1-91f1-1a72000eed0c
+[16:29:53] [User Authenticator #47/INFO]: UUID of player 07MEH07 is c314f891-c023-3fe8-b7fa-e5a1f92157d7
+[16:30:07] [User Authenticator #47/INFO]: UUID of player Hastop is e302fde0-6c97-39a1-91f1-1a72000eed0c
+[19:32:16] [User Authenticator #90/INFO]: UUID of player salihbabboo is 11fe8786-8359-35aa-81de-1b6da4938776
+[19:52:56] [User Authenticator #98/INFO]: UUID of player egeemn1378 is 412220c0-9770-324c-882a-b9287d69e7ba
+[19:54:42] [Server thread/INFO]: [ChickenSMPAuth] Registered cracked account egeemn1378 from x.x.x.x
+[19:55:28] [User Authenticator #99/INFO]: UUID of player salihbabboo is 11fe8786-8359-35aa-81de-1b6da4938776
+[20:57:00] [User Authenticator #116/INFO]: UUID of player cugulemi is 57b7d570-42c3-3719-a873-811e4ba06295
+-----8<-----
