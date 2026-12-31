@@ -1,0 +1,4 @@
+run 52904480311 – staff rank details
+
+[04:53:23] server state: running, ram 3.2 GB, disk 65.3 GB
+[04:53:23] ERROR Invalid regular expression: /(?i)helper|famous|^\s+mod|sr\.mod|  socialmedia/i: Invalid group
