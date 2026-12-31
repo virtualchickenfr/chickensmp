@@ -1,5 +1,5 @@
 name: ChickenSMPAdmin
-version: 1.1.0
+version: 1.1.1
 main: net.chickensmp.admin.AdminPlugin
 api-version: '1.21'
 author: ChickenSMP
