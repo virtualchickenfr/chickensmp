@@ -1,0 +1,16 @@
+run 52906942338 – board
+
+[05:13:52] server state: running, ram 4.2 GB, disk 65.3 GB
+[05:13:52] replace /claude-board/fuzed.md: ^## Fertig\r?\n -> ## Fertig
+- 31.12. 06:15 Neue Teamränge `sr.helper` (Gewicht 18, Bann bis 3 Tage) und `jr.mod` (Gewicht 19, Bann bis 7 Tage). `helper` hat jetzt 17, `jr.helper` 16, `mod` erbt von `jr.mod`. Neue Grenzen stehen in `ChickenSMPAC/config.yml` unter `limits`. ChickenSMPAdmin 1.1.1 lädt beim nächsten Neustart.
+
+[05:13:53] replace /claude-board/fuzed.md: ^Stand: .*$ -> Stand: 31.12.2026, 06:15
+[05:13:54] > lp group sr.helper parent info
+    lp group sr.helper parent info
+    [06:13:53 INFO]: [LP] sr.helper's Parents:  (page 1 of 1 - 1 entries)
+    [06:13:53 INFO]: > helper 
+[05:13:56] waited 2s
+[05:13:58] > sr status
+    sr status
+    [06:13:57 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 12:00 (in 5 hours 46 minutes)
+[05:14:00] waited 2s
