@@ -1,0 +1,41 @@
+run 52998120244 – check
+
+[16:18:16] server state: running, ram 8.4 GB, disk 65.4 GB
+[16:18:18] > tps
+    tps
+    [17:18:17 INFO]: TPS from last 1m, 5m, 15m: 20.0, 19.7, 19.8
+[16:18:20] waited 2s
+[16:18:22] > papi parse --null %chickennoadv_hidden%
+    papi parse --null %chickennoadv_hidden%
+    [17:18:20 INFO]: 2
+    [17:18:21 INFO]: DuckWhitAKnife issued server command: /rtp
+    [17:18:22 INFO]: ninja6752 issued server command: /shop
+[16:18:24] waited 2s
+    [17:18:22 INFO]: DuckWhitAKnife issued server command: /rtp world_nether
+[16:18:26] > papi parse --null %chickenpeak_count% %chickenoldspawn_moved%
+    papi parse --null %chickenpeak_count% %chickenoldspawn_moved%
+    [17:18:24 INFO]: 28 0
+    [17:18:25 INFO]: Qwer1234545 issued server command: /home
+[16:18:27] waited 1s
+[16:18:28] log /logs/latest.log (5185 chars, grep ^\[17:(1[6-9]|2\d).*(has made the advancement|Can.t keep up|ERROR|Exception|Watchdog|sort))
+-----8<-----
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player .Wtapper2804, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Bennybua, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player CarbonCPVP, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player .VentedOx8995, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Bre4z87, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Linus3103, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player DuckWhitAKnife, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Porschegt3rs_13, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Medium10, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player ninja6752, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player 2acceike, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Jandorxx, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Qwer1234545, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Fischpower11, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player ItzNezy, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player ItzPinguTime, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Z4QO, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Chicken_PVP, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Philextreme, which is not a valid number.
+-----8<-----

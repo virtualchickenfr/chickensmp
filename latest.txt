@@ -1,96 +1,41 @@
-run 52997857187 – no advancements
+run 52998120244 – check
 
-[16:16:35] server state: running, ram 8.1 GB, disk 65.4 GB
-[16:16:38] /plugins/PlaceholderAPI/expansions/ChickenNoAdvancementsExpansion.jar: 5076 bytes, arrived unchanged
-[16:16:38] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/dd72224b0041886d81f6063035f20f62929a2416/ChickenNoAdvancementsExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenNoAdvancementsExpansion.jar
-[16:16:40] > papi reload
-    papi reload
-    [17:16:39 INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
-    [17:16:39 INFO]: [PlaceholderAPI] Fetching available expansion information...
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player .Wtapper2804, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Bennybua, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player CarbonCPVP, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player .VentedOx8995, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Bre4z87, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Linus3103, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player DuckWhitAKnife, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Porschegt3rs_13, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Medium10, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player ninja6752, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player 2acceike, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Jandorxx, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Qwer1234545, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Fischpower11, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player ItzNezy, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player ItzPinguTime, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Z4QO, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Chicken_PVP, which is not a valid number.
-    [17:16:39 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Philextreme, which is not a valid number.
-    [17:16:39 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenfishsell [1.0.0]
-    [17:16:39 INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
-    [17:16:39 WARN]: [PlaceholderAPI] Failed to load external expansion chickenpeak. Identifier is already in use.
-    [17:16:39 WARN]: [PlaceholderAPI] Cannot load expansion chickenpeak due to an unknown issue.
-    [17:16:39 WARN]: [PlaceholderAPI] Failed to load external expansion chickenstats. Identifier is already in use.
-    [17:16:39 WARN]: [PlaceholderAPI] Cannot load expansion chickenstats due to an unknown issue.
-    [17:16:39 INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
-    [17:16:39 INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
-    [17:16:39 INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
-    [17:16:39 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenbuywave [1.0.0]
-    [17:16:39 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickennoadv [1.0.0]
-    [17:16:39 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenoldspawn [1.1.0]
-    [17:16:39 INFO]: 8 placeholder hook(s) registered!
-[16:16:46] waited 6s
-    [17:16:40 INFO]: Medium10 issued server command: /ec
-    [17:16:43 INFO]: CarbonCPVP issued server command: /home
-    [17:16:46 INFO]: Linus3103 issued server command: /ah
-[16:16:47] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2026-12-31d
-[16:16:48] replace /plugins/ChickenSMPExtras/updates.yml: ^updates:\r?\n -> updates:
-  - id: "2026-12-31d"
-    title: "CLEANER SCREEN"
-    date: "31 December 2026"
-    entries:
-      - icon: knowledge_book
-        name: "NO MORE ADVANCEMENTS"
-        text:
-          - "Advancements no longer show up in chat"
-          - "or in the corner of your screen."
-
-[16:16:49] > updates reload
-    updates reload
-    [17:16:48 INFO]: UPDATES » Loaded 19 updates.
-    [17:16:49 INFO]: Qwer1234545 issued server command: /tp Carbon
-[16:16:51] waited 2s
-[16:16:52] replace /claude-board/fuzed.md: ^## Fertig\r?\n -> ## Fertig
-- 31.12. 17:20 Advancements werden nicht mehr angezeigt (Chat und Fenster oben rechts): PlaceholderAPI-Erweiterung `ChickenNoAdvancementsExpansion.jar`. Der Fortschritt wird weiter gespeichert.
-
-[16:16:52] replace /claude-board/fuzed.md: ^Stand: .*$ -> Stand: 31.12.2026, 17:20
-[16:16:54] > papi parse --null %chickennoadv_hidden%
-    papi parse --null %chickennoadv_hidden%
-    [17:16:52 INFO]: 0
-    [17:16:53 INFO]: CarbonCPVP issued server command: /home
-    [17:16:53 INFO]: .Wtapper2804 issued server command: /shop
-[16:16:56] waited 2s
-    [17:16:54 INFO]: Medium10 issued server command: /tpa Linus3103
-[16:16:57] > execute in minecraft:chickensmp_duels run gamerule show_advancement_messages
-    execute in minecraft:chickensmp_duels run gamerule show_advancement_messages
-[16:16:58] waited 1s
-[16:17:00] > papi parse --null %chickenbuywave_open%
-    papi parse --null %chickenbuywave_open%
-    [17:16:59 INFO]: Gamerule show_advancement_messages is currently set to: false
-    [17:16:59 INFO]: false
-    [17:16:59 INFO]: ItzPinguTime issued server command: /ec#
-    [17:16:59 WARN]: Chicken_PVP moved too quickly! -15.946477152509033,0.6764708761442719,-6.009782372551854
-    [17:16:59 WARN]: Qwer1234545 moved too quickly! 21.16937072827659,-2.79673560066869,0.44907398819304944
-    [17:16:59 WARN]: 2acceike moved too quickly! 10.084741845759254,-1.0,0.6848571254811304
-    [17:16:59 WARN]: Bre4z87 moved too quickly! -9.106831781638903,-0.6982407249357578,4.253273713980548
-    [17:16:59 WARN]: Porschegt3rs_13 moved too quickly! 16.42159263393305,1.0,7.793836536175284
-    [17:16:59 WARN]: Chicken_PVP moved too quickly! -15.87614618275984,1.1212968405391948,-5.849268867830688
-    [17:16:59 INFO]: CarbonCPVP issued server command: /home
-[16:17:01] waited 1s
-    [17:17:00 INFO]: ItzPinguTime issued server command: /ec
-[16:17:03] > tps
+[16:18:16] server state: running, ram 8.4 GB, disk 65.4 GB
+[16:18:18] > tps
     tps
-    [17:17:01 INFO]: TPS from last 1m, 5m, 15m: 18.4, 19.6, 19.8
-    [17:17:02 INFO]: .Wtapper2804 issued server command: /shop
-[16:17:05] waited 2s
-    [17:17:04 INFO]: Linus3103 issued server command: /shop
+    [17:18:17 INFO]: TPS from last 1m, 5m, 15m: 20.0, 19.7, 19.8
+[16:18:20] waited 2s
+[16:18:22] > papi parse --null %chickennoadv_hidden%
+    papi parse --null %chickennoadv_hidden%
+    [17:18:20 INFO]: 2
+    [17:18:21 INFO]: DuckWhitAKnife issued server command: /rtp
+    [17:18:22 INFO]: ninja6752 issued server command: /shop
+[16:18:24] waited 2s
+    [17:18:22 INFO]: DuckWhitAKnife issued server command: /rtp world_nether
+[16:18:26] > papi parse --null %chickenpeak_count% %chickenoldspawn_moved%
+    papi parse --null %chickenpeak_count% %chickenoldspawn_moved%
+    [17:18:24 INFO]: 28 0
+    [17:18:25 INFO]: Qwer1234545 issued server command: /home
+[16:18:27] waited 1s
+[16:18:28] log /logs/latest.log (5185 chars, grep ^\[17:(1[6-9]|2\d).*(has made the advancement|Can.t keep up|ERROR|Exception|Watchdog|sort))
+-----8<-----
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player .Wtapper2804, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Bennybua, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player CarbonCPVP, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player .VentedOx8995, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Bre4z87, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Linus3103, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player DuckWhitAKnife, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Porschegt3rs_13, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Medium10, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player ninja6752, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player 2acceike, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Jandorxx, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Qwer1234545, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Fischpower11, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player ItzNezy, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player ItzPinguTime, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Z4QO, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Chicken_PVP, which is not a valid number.
+[17:16:39] [TAB Processing Thread/INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Philextreme, which is not a valid number.
+-----8<-----
