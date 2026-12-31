@@ -1,563 +1,98 @@
-run 52893415968 – log
+run 52893514713 – shield
 
-[03:23:21] server state: running, ram 5.0 GB, disk 65.3 GB
-[03:23:22] read /logs/latest.log (56504 chars, grep /sr|RESTART|Can.t keep up|ran out|watchdog|moved too)
+[03:24:29] server state: running, ram 5.0 GB, disk 65.3 GB
+[03:24:30] read /plugins/ChickenSMPShield/shield.log (1709 chars)
 -----8<-----
-[03:23:04] [Server thread/INFO]: [ChickenSMPRestart] ChickenSMPRestart 1.0.0 | restart announcements at 00:00, 12:00 (Europe/Berlin), restart 10 min later | next: 12:00 (in 8 hours 36 minutes)
-[03:32:28] [Async Chat Thread - #4/INFO]: [Not Secure] .Qweaxxy: oder is das bugged weil es mittem im restart war
-[03:42:23] [Server thread/WARN]: .Qweaxxy moved too quickly! -11.863127999999996,-1.2538899999999984,2.4984059999999957
-[04:01:25] [Server thread/WARN]: .Qweaxxy moved too quickly! -8.084499999999935,1.2911100000000033,7.272500000000036
-[04:01:25] [Server thread/WARN]: LJ_7 moved too quickly! 13.64919711912313,-1.203264399331303,16.977820949538625
-[04:12:15] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 1.21.11-132-c5eb079 (MC: 1.21.11) ---
-[04:12:15] [Paper Watchdog Thread/ERROR]: The server has not responded for 10 seconds! Creating thread dump
-[04:12:15] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:12:15] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
-[04:12:15] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:12:15] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
-[04:12:15] [Paper Watchdog Thread/ERROR]: 	PID: 53 | Suspended: false | Native: true | State: RUNNABLE
-[04:12:15] [Paper Watchdog Thread/ERROR]: 	Stack:
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write0(Native Method)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write(UnixFileDispatcherImpl.java:65)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:102)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:72)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.implWrite(FileChannelImpl.java:355)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.write(FileChannelImpl.java:335)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.writeFully(ChannelOutputStream.java:68)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.write(ChannelOutputStream.java:105)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:123)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:203)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:184)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.util.zip.DeflaterOutputStream.close(DeflaterOutputStream.java:320)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:190)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:190)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:87)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:80)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.PlayerDataStorage.save(PlayerDataStorage.java:41)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList.save(PlayerList.java:416)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList.lambda$saveAll$2(PlayerList.java:956)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList$$Lambda/0x00000000594b0fa8.get(Unknown Source)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		io.papermc.paper.util.MCUtil.ensureMain(MCUtil.java:149)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList.saveAll(PlayerList.java:950)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1629)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000000057059b30.run(Unknown Source)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.runWith(Thread.java:1487)
-[04:12:15] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.run(Thread.java:1474)
-[04:12:15] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:12:15] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH ---
-[04:12:15] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:12:20] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 1.21.11-132-c5eb079 (MC: 1.21.11) ---
-[04:12:20] [Paper Watchdog Thread/ERROR]: The server has not responded for 15 seconds! Creating thread dump
-[04:12:20] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:12:20] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
-[04:12:20] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:12:20] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
-[04:12:20] [Paper Watchdog Thread/ERROR]: 	PID: 53 | Suspended: false | Native: true | State: RUNNABLE
-[04:12:20] [Paper Watchdog Thread/ERROR]: 	Stack:
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write0(Native Method)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write(UnixFileDispatcherImpl.java:65)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:102)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:72)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.implWrite(FileChannelImpl.java:355)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.write(FileChannelImpl.java:335)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.writeFully(ChannelOutputStream.java:68)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.write(ChannelOutputStream.java:105)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:123)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:203)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:184)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.util.zip.DeflaterOutputStream.close(DeflaterOutputStream.java:320)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:190)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:190)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:87)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:80)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.PlayerDataStorage.save(PlayerDataStorage.java:41)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList.save(PlayerList.java:416)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList.lambda$saveAll$2(PlayerList.java:956)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList$$Lambda/0x00000000594b0fa8.get(Unknown Source)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		io.papermc.paper.util.MCUtil.ensureMain(MCUtil.java:149)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList.saveAll(PlayerList.java:950)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1629)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000000057059b30.run(Unknown Source)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.runWith(Thread.java:1487)
-[04:12:20] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.run(Thread.java:1474)
-[04:12:20] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:12:20] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH ---
-[04:12:20] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:12:21] [Server thread/WARN]: Medium10 moved too quickly! 8.281035810810863,2.0,5.596304818020144
-[04:12:21] [Server thread/WARN]: LJ_7 moved too quickly! -2.4875215248947313,-12.136654993836714,5.128209123693296
-[04:14:02] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 1.21.11-132-c5eb079 (MC: 1.21.11) ---
-[04:14:02] [Paper Watchdog Thread/ERROR]: The server has not responded for 10 seconds! Creating thread dump
-[04:14:02] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:14:02] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
-[04:14:02] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:14:02] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
-[04:14:02] [Paper Watchdog Thread/ERROR]: 	PID: 53 | Suspended: false | Native: true | State: RUNNABLE
-[04:14:02] [Paper Watchdog Thread/ERROR]: 	Stack:
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write0(Native Method)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write(UnixFileDispatcherImpl.java:65)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:102)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:72)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.implWrite(FileChannelImpl.java:355)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.write(FileChannelImpl.java:335)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.writeFully(ChannelOutputStream.java:68)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.write(ChannelOutputStream.java:105)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:123)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:203)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:184)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.util.zip.DeflaterOutputStream.close(DeflaterOutputStream.java:320)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:190)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:190)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:87)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:80)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.saveLevelData(LevelStorageSource.java:521)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.saveDataTag(LevelStorageSource.java:513)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.level.ServerLevel.saveIncrementally(ServerLevel.java:1433)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1633)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000000057059b30.run(Unknown Source)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.runWith(Thread.java:1487)
-[04:14:02] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.run(Thread.java:1474)
-[04:14:02] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:14:02] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH ---
-[04:14:02] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:14:07] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 1.21.11-132-c5eb079 (MC: 1.21.11) ---
-[04:14:07] [Paper Watchdog Thread/ERROR]: The server has not responded for 15 seconds! Creating thread dump
-[04:14:07] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:14:07] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
-[04:14:07] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:14:07] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
-[04:14:07] [Paper Watchdog Thread/ERROR]: 	PID: 53 | Suspended: false | Native: true | State: RUNNABLE
-[04:14:07] [Paper Watchdog Thread/ERROR]: 	Stack:
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write0(Native Method)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write(UnixFileDispatcherImpl.java:65)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:102)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:72)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.implWrite(FileChannelImpl.java:355)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.write(FileChannelImpl.java:335)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.writeFully(ChannelOutputStream.java:68)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.write(ChannelOutputStream.java:105)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:123)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:203)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:184)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.util.zip.DeflaterOutputStream.close(DeflaterOutputStream.java:320)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:190)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:190)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:87)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:80)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.saveLevelData(LevelStorageSource.java:521)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.saveDataTag(LevelStorageSource.java:513)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.level.ServerLevel.saveIncrementally(ServerLevel.java:1433)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1633)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000000057059b30.run(Unknown Source)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.runWith(Thread.java:1487)
-[04:14:07] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.run(Thread.java:1474)
-[04:14:07] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:14:07] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH ---
-[04:14:07] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:14:12] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 1.21.11-132-c5eb079 (MC: 1.21.11) ---
-[04:14:12] [Paper Watchdog Thread/ERROR]: The server has not responded for 20 seconds! Creating thread dump
-[04:14:12] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:14:12] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
-[04:14:12] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:14:12] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
-[04:14:12] [Paper Watchdog Thread/ERROR]: 	PID: 53 | Suspended: false | Native: true | State: RUNNABLE
-[04:14:12] [Paper Watchdog Thread/ERROR]: 	Stack:
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write0(Native Method)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write(UnixFileDispatcherImpl.java:65)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:102)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:72)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.implWrite(FileChannelImpl.java:355)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.write(FileChannelImpl.java:335)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.writeFully(ChannelOutputStream.java:68)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.write(ChannelOutputStream.java:105)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:123)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:203)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.util.zip.DeflaterOutputStream.flush(DeflaterOutputStream.java:378)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:204)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.DataOutputStream.flush(DataOutputStream.java:142)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:184)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:87)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:80)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.saveLevelData(LevelStorageSource.java:521)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.saveDataTag(LevelStorageSource.java:513)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.level.ServerLevel.saveIncrementally(ServerLevel.java:1433)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1633)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000000057059b30.run(Unknown Source)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.runWith(Thread.java:1487)
-[04:14:12] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.run(Thread.java:1474)
-[04:14:12] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:14:12] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH ---
-[04:14:12] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:14:17] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 1.21.11-132-c5eb079 (MC: 1.21.11) ---
-[04:14:17] [Paper Watchdog Thread/ERROR]: The server has not responded for 25 seconds! Creating thread dump
-[04:14:17] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:14:17] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
-[04:14:17] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:14:17] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
-[04:14:17] [Paper Watchdog Thread/ERROR]: 	PID: 53 | Suspended: false | Native: true | State: RUNNABLE
-[04:14:17] [Paper Watchdog Thread/ERROR]: 	Stack:
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write0(Native Method)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write(UnixFileDispatcherImpl.java:65)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:102)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:72)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.implWrite(FileChannelImpl.java:355)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.write(FileChannelImpl.java:335)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.writeFully(ChannelOutputStream.java:68)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.write(ChannelOutputStream.java:105)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:123)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:203)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:184)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.util.zip.DeflaterOutputStream.close(DeflaterOutputStream.java:320)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:190)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:190)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:87)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:80)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.saveLevelData(LevelStorageSource.java:521)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.saveDataTag(LevelStorageSource.java:513)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.level.ServerLevel.saveIncrementally(ServerLevel.java:1433)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1633)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000000057059b30.run(Unknown Source)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.runWith(Thread.java:1487)
-[04:14:17] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.run(Thread.java:1474)
-[04:14:17] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:14:17] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH ---
-[04:14:17] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:16:26] [Server thread/WARN]: LJ_7 moved too quickly! 9.77628201681489,0.8453942827204486,2.3353566769412737
-[04:17:20] [Server thread/INFO]: RESTART » The server restarts in 5 minutes.
-[04:17:20] [Server thread/INFO]: [ChickenSMPRestart] Manual restart in 5 minutes.
-[04:18:04] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 1.21.11-132-c5eb079 (MC: 1.21.11) ---
-[04:18:04] [Paper Watchdog Thread/ERROR]: The server has not responded for 10 seconds! Creating thread dump
-[04:18:04] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:18:04] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
-[04:18:04] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:18:04] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
-[04:18:04] [Paper Watchdog Thread/ERROR]: 	PID: 53 | Suspended: false | Native: true | State: RUNNABLE
-[04:18:04] [Paper Watchdog Thread/ERROR]: 	Stack:
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write0(Native Method)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write(UnixFileDispatcherImpl.java:65)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:102)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:72)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.implWrite(FileChannelImpl.java:355)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.write(FileChannelImpl.java:335)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.writeFully(ChannelOutputStream.java:68)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.write(ChannelOutputStream.java:105)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:123)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:203)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:184)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.util.zip.DeflaterOutputStream.close(DeflaterOutputStream.java:320)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:190)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:190)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:87)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:80)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.PlayerDataStorage.save(PlayerDataStorage.java:41)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList.save(PlayerList.java:416)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList.lambda$saveAll$2(PlayerList.java:956)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList$$Lambda/0x00000000594b0fa8.get(Unknown Source)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		io.papermc.paper.util.MCUtil.ensureMain(MCUtil.java:149)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList.saveAll(PlayerList.java:950)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1629)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000000057059b30.run(Unknown Source)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.runWith(Thread.java:1487)
-[04:18:04] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.run(Thread.java:1474)
-[04:18:04] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:18:04] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH ---
-[04:18:04] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:18:09] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 1.21.11-132-c5eb079 (MC: 1.21.11) ---
-[04:18:09] [Paper Watchdog Thread/ERROR]: The server has not responded for 15 seconds! Creating thread dump
-[04:18:09] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:18:09] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
-[04:18:09] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:18:09] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
-[04:18:09] [Paper Watchdog Thread/ERROR]: 	PID: 53 | Suspended: false | Native: true | State: RUNNABLE
-[04:18:09] [Paper Watchdog Thread/ERROR]: 	Stack:
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write0(Native Method)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write(UnixFileDispatcherImpl.java:65)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:102)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:72)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.implWrite(FileChannelImpl.java:355)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.write(FileChannelImpl.java:335)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.writeFully(ChannelOutputStream.java:68)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.write(ChannelOutputStream.java:105)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:123)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:203)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:184)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.util.zip.DeflaterOutputStream.close(DeflaterOutputStream.java:320)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:190)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:190)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:87)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:80)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.PlayerDataStorage.save(PlayerDataStorage.java:41)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList.save(PlayerList.java:416)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList.lambda$saveAll$2(PlayerList.java:956)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList$$Lambda/0x00000000594b0fa8.get(Unknown Source)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		io.papermc.paper.util.MCUtil.ensureMain(MCUtil.java:149)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList.saveAll(PlayerList.java:950)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1629)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000000057059b30.run(Unknown Source)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.runWith(Thread.java:1487)
-[04:18:09] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.run(Thread.java:1474)
-[04:18:09] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:18:09] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH ---
-[04:18:09] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:18:12] [Server thread/WARN]: .Qweaxxy moved too quickly! 0.0,10.166120000000006,0.0
-[04:18:12] [Server thread/WARN]: LJ_7 moved too quickly! 0.6127228668857754,0.7531999805212024,10.15262827694005
-[04:19:20] [Server thread/INFO]: RESTART » Server restart in 3 minutes.
-[04:19:56] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 1.21.11-132-c5eb079 (MC: 1.21.11) ---
-[04:19:56] [Paper Watchdog Thread/ERROR]: The server has not responded for 10 seconds! Creating thread dump
-[04:19:56] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:19:56] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
-[04:19:56] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:19:56] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
-[04:19:56] [Paper Watchdog Thread/ERROR]: 	PID: 53 | Suspended: false | Native: true | State: RUNNABLE
-[04:19:56] [Paper Watchdog Thread/ERROR]: 	Stack:
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write0(Native Method)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write(UnixFileDispatcherImpl.java:65)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:102)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:72)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.implWrite(FileChannelImpl.java:355)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.write(FileChannelImpl.java:335)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.writeFully(ChannelOutputStream.java:68)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.write(ChannelOutputStream.java:105)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:123)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:203)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.util.zip.DeflaterOutputStream.flush(DeflaterOutputStream.java:378)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:204)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.DataOutputStream.flush(DataOutputStream.java:142)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:184)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:87)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:80)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.saveLevelData(LevelStorageSource.java:521)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.saveDataTag(LevelStorageSource.java:513)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.level.ServerLevel.saveIncrementally(ServerLevel.java:1433)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1633)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000000057059b30.run(Unknown Source)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.runWith(Thread.java:1487)
-[04:19:56] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.run(Thread.java:1474)
-[04:19:56] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:19:56] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH ---
-[04:19:56] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:20:01] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 1.21.11-132-c5eb079 (MC: 1.21.11) ---
-[04:20:01] [Paper Watchdog Thread/ERROR]: The server has not responded for 15 seconds! Creating thread dump
-[04:20:01] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:20:01] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
-[04:20:01] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:20:01] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
-[04:20:01] [Paper Watchdog Thread/ERROR]: 	PID: 53 | Suspended: false | Native: true | State: RUNNABLE
-[04:20:01] [Paper Watchdog Thread/ERROR]: 	Stack:
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.fs.UnixNativeDispatcher.unlink0(Native Method)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.fs.UnixNativeDispatcher.unlink(UnixNativeDispatcher.java:141)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.fs.UnixFileSystemProvider.implDelete(UnixFileSystemProvider.java:258)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.fs.AbstractFileSystemProvider.deleteIfExists(AbstractFileSystemProvider.java:110)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.nio.file.Files.deleteIfExists(Files.java:1087)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		net.minecraft.util.Util$7.getAsBoolean(Util.java:804)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		net.minecraft.util.Util.executeInSequence(Util.java:849)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		net.minecraft.util.Util.runWithRetries(Util.java:860)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		net.minecraft.util.Util.safeReplaceOrMoveFile(Util.java:877)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		net.minecraft.util.Util.safeReplaceFile(Util.java:872)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.saveLevelData(LevelStorageSource.java:524)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.saveDataTag(LevelStorageSource.java:513)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.level.ServerLevel.saveIncrementally(ServerLevel.java:1433)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1633)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000000057059b30.run(Unknown Source)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.runWith(Thread.java:1487)
-[04:20:01] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.run(Thread.java:1474)
-[04:20:01] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:20:01] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH ---
-[04:20:01] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:20:06] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 1.21.11-132-c5eb079 (MC: 1.21.11) ---
-[04:20:06] [Paper Watchdog Thread/ERROR]: The server has not responded for 20 seconds! Creating thread dump
-[04:20:06] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:20:06] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
-[04:20:06] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:20:06] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
-[04:20:06] [Paper Watchdog Thread/ERROR]: 	PID: 53 | Suspended: false | Native: true | State: RUNNABLE
-[04:20:06] [Paper Watchdog Thread/ERROR]: 	Stack:
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write0(Native Method)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write(UnixFileDispatcherImpl.java:65)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:102)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:72)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.implWrite(FileChannelImpl.java:355)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.write(FileChannelImpl.java:335)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.writeFully(ChannelOutputStream.java:68)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.write(ChannelOutputStream.java:105)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:123)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:203)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:184)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.util.zip.DeflaterOutputStream.close(DeflaterOutputStream.java:320)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:190)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:190)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:87)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:80)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.saveLevelData(LevelStorageSource.java:521)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.saveDataTag(LevelStorageSource.java:513)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.level.ServerLevel.saveIncrementally(ServerLevel.java:1433)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1633)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000000057059b30.run(Unknown Source)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.runWith(Thread.java:1487)
-[04:20:06] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.run(Thread.java:1474)
-[04:20:06] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:20:06] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH ---
-[04:20:06] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:20:11] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 1.21.11-132-c5eb079 (MC: 1.21.11) ---
-[04:20:11] [Paper Watchdog Thread/ERROR]: The server has not responded for 25 seconds! Creating thread dump
-[04:20:11] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:20:11] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
-[04:20:11] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:20:11] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
-[04:20:11] [Paper Watchdog Thread/ERROR]: 	PID: 53 | Suspended: false | Native: true | State: RUNNABLE
-[04:20:11] [Paper Watchdog Thread/ERROR]: 	Stack:
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write0(Native Method)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.UnixFileDispatcherImpl.write(UnixFileDispatcherImpl.java:65)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:102)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.IOUtil.write(IOUtil.java:72)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.implWrite(FileChannelImpl.java:355)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.FileChannelImpl.write(FileChannelImpl.java:335)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.writeFully(ChannelOutputStream.java:68)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/sun.nio.ch.ChannelOutputStream.write(ChannelOutputStream.java:105)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:123)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:203)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.util.zip.DeflaterOutputStream.flush(DeflaterOutputStream.java:378)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:204)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.DataOutputStream.flush(DataOutputStream.java:142)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.io.FilterOutputStream.close(FilterOutputStream.java:184)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:87)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtIo.writeCompressed(NbtIo.java:80)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.saveLevelData(LevelStorageSource.java:521)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.saveDataTag(LevelStorageSource.java:513)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.level.ServerLevel.saveIncrementally(ServerLevel.java:1433)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1633)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000000057059b30.run(Unknown Source)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.runWith(Thread.java:1487)
-[04:20:11] [Paper Watchdog Thread/ERROR]: 		java.base@x.x.x.x/java.lang.Thread.run(Thread.java:1474)
-[04:20:11] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:20:11] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH ---
-[04:20:11] [Paper Watchdog Thread/ERROR]: ------------------------------
-[04:20:21] [Server thread/INFO]: RESTART » Server restart in 2 minutes.
-[04:20:50] [Server thread/WARN]: LJ_7 moved too quickly! 0.5192025594655831,-17.166109260938214,0.47816121588380156
-[04:21:20] [Server thread/INFO]: RESTART » Server restart in 1 minute.
-[04:21:50] [Server thread/INFO]: RESTART » Server restart in 30 seconds.
-[04:21:54] [Server thread/INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 12:00 (in 7 hours 38 minutes)
-[04:21:54] [Server thread/INFO]: RESTART » A restart is running: 26 seconds left.
-[04:22:05] [Server thread/INFO]: RESTART » Server restart in 15 seconds.
-[04:22:10] [Server thread/INFO]: RESTART » Server restart in 10 seconds.
-[04:22:11] [Server thread/INFO]: Chicken_PVP issued server command: /sr skip
-[04:22:15] [Server thread/INFO]: RESTART » Server restart in 5 seconds.
-[04:22:16] [Server thread/INFO]: RESTART » Server restart in 4 seconds.
-[04:22:17] [Server thread/INFO]: RESTART » Server restart in 3 seconds.
-[04:22:18] [Server thread/WARN]: LJ_7 moved too quickly! 0.08317662350827959,20.520000457763672,0.35131551173935804
-[04:22:18] [Server thread/INFO]: RESTART » Server restart in 2 seconds.
-[04:22:19] [Server thread/INFO]: Chicken_PVP issued server command: /sr cancel
-[04:22:19] [Server thread/INFO]: RESTART » The restart was cancelled.
-[04:22:42] [Server thread/INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 12:00 (in 7 hours 37 minutes) (skipped)
+2026-12-22 14:32:51 BLOCK x.x.x.x 60s too many connections
+2026-12-23 15:00:03 BLOCK x.x.x.x 60s logins broken off
+2026-12-23 15:01:06 BLOCK 167.233.141.33 60s logins broken off
+2026-12-23 15:02:11 BLOCK 167.233.141.33 600s logins broken off
+2026-12-23 15:12:23 BLOCK 167.233.141.33 3600s too many connections
+2026-12-23 15:18:52 BLOCK 167.233.141.33 60s too many connections
+2026-12-23 15:20:19 BLOCK 167.233.141.33 600s logins broken off
+2026-12-23 21:19:07 BLOCK 167.233.141.33 60s not a Minecraft client
+2026-12-24 03:12:35 BLOCK x.x.x.x 60s not a Minecraft client
+2026-12-24 12:10:51 BLOCK x.x.x.x 60s logins broken off
+2026-12-25 03:03:49 BLOCK x.x.x.x 60s not a Minecraft client
+2026-12-26 03:02:20 BLOCK x.x.x.x 60s not a Minecraft client
+2026-12-26 12:44:01 BLOCK x.x.x.x 60s no handshake
+2026-12-26 12:45:14 BLOCK x.x.x.x 600s no handshake
+2026-12-27 01:27:30 BLOCK x.x.x.x 60s logins broken off
+2026-12-27 03:09:05 BLOCK x.x.x.x 60s not a Minecraft client
+2026-12-27 22:27:36 BLOCK x.x.x.x 60s logins broken off
+2026-12-28 03:21:41 BLOCK x.x.x.x 60s not a Minecraft client
+2026-12-28 12:10:55 BLOCK x.x.x.x 60s too many connections
+2026-12-28 17:18:09 BLOCK x.x.x.x 60s logins broken off
+2026-12-29 03:11:25 BLOCK x.x.x.x 60s not a Minecraft client
+2026-12-29 16:30:12 BLOCK x.x.x.x 60s no handshake
+2026-12-29 23:00:20 BLOCK x.x.x.x 60s logins broken off
+2026-12-30 03:03:37 BLOCK x.x.x.x 60s not a Minecraft client
+2026-12-30 16:55:26 BLOCK x.x.x.x 60s no handshake
+2026-12-30 20:23:10 BLOCK x.x.x.x 60s logins broken off
+2026-12-31 03:11:25 BLOCK x.x.x.x 60s not a Minecraft client
+
 -----8<-----
-[03:23:23] ls /plugins/.paper-remapped
-         1193351  2026-12-10T20:36  worldguard-bukkit-7.0.17.jar
-          931425  2026-12-10T20:41  voicechat-bukkit-2.6.18.jar
-          191981  2026-12-10T20:36  multiverse-portals-5.3.0.jar
-         1826013  2026-12-10T20:36  multiverse-inventories-5.3.6.jar
-         4674294  2026-12-10T20:36  multiverse-core-5.8.1.jar
-         2687442  2026-12-10T20:36  mongodb-driver-5.8.0+2026-05-29-all.jar
-            7360  2026-12-31T03:23  index.json
-        11690192  2026-12-10T20:36  floodgate-spigot.jar
-            5046  2026-12-10T20:36  attributeswapfixer-1.0.jar
-          272697  2026-12-10T20:36  Vault.jar
-           86631  2026-12-20T13:33  Tidal-1.0.1-chickensmp.jar
-         8358640  2026-12-10T20:36  TAB v6.0.3 - Vanilla.jar
-         1494962  2026-12-10T20:36  RayGuard-1.4.6.jar
-         1160274  2026-12-10T20:36  PlaceholderAPI-2.12.3.jar
-         1760638  2026-12-10T20:36  Order-1.0.24.jar
-           36297  2026-12-28T16:11  OrbitalStrikeCannon-7.0.jar
-          233709  2026-12-10T20:36  Maintenance-Paper-5.1.0.jar
-          233709  2026-12-10T20:36  Maintenance-Paper-5.1.0 (1).jar
-            3326  2026-12-10T20:36  FakeMaxPlayers-1.0 (1) - Kopie.jar
-         2784168  2026-12-10T20:36  EconomyCore-1.0.9.jar
-         1583728  2026-12-10T20:36  Crates-1.0.1.jar
-           89727  2026-12-27T00:10  CookieClicker-1.2.2-chickensmp.jar
-           72987  2026-12-10T20:36  CoinFlip-2.1.0-chickensmp.jar
-            4611  2026-12-10T20:36  ChickenSMPWorldLoader.jar
-           13810  2026-12-23T10:10  ChickenSMPWinter.jar
-           38066  2026-12-25T17:16  ChickenSMPWebAdmin-1.1.0.jar
-           13645  2026-12-22T21:20  ChickenSMPPackHost-1.3.0.jar
-            9522  2026-12-29T00:33  ChickenSMPLagerBot-1.2.0.jar
-          257929  2026-12-25T17:17  ChickenSMPKillEffects-5.0.1.jar
-           39912  2026-12-24T21:59  ChickenSMPGifts-1.1.1.jar
-          567390  2026-12-26T12:10  ChickenSMPEvents.jar
-         1823492  2026-12-29T00:10  ChickenSMPDungeons.jar
-           89508  2026-12-30T00:10  ChickenSMPDuels.jar
-          138118  2026-12-27T00:10  ChickenSMPBoss-1.0.5.jar
-          113957  2026-12-20T20:56  ChickenSMPBoards-1.0.0.jar
-           53590  2026-12-13T15:15  ChickenSMPAuth.jar
-           19729  2026-12-20T19:45  ChickenSMPApp.jar
-           26460  2026-12-22T18:24  ChickenSMPAntiXray-1.0.0.jar
-           88449  2026-12-29T00:10  ChickenSMPAdmin.jar
-          146554  2026-12-27T12:10  ChickenSMPAC-plus.jar
-          254331  2026-12-25T23:33  ChickenSMPAC-2.2.0.jar
-         2331507  2026-12-27T12:10  CheatGuard-1.2.4.jar
-         1755786  2026-12-10T20:36  Auction-1.0.22.jar
-    d       4096  2026-12-31T03:23  extra-plugins
-    d       4096  2026-12-31T03:23  libraries
-    d       4096  2026-12-10T20:36  mappings
-    d       4096  2026-12-10T20:36  remap-classpath
-    d       4096  2026-12-31T03:23  unknown-origin
-[03:23:24] > tps
-    tps
-    [04:23:23 INFO]: TPS from last 1m, 5m, 15m: 19.7, 17.6, 17.7
-[03:23:25] waited 1s
-    [04:23:25 INFO]: AIRDROP » The crate has landed at X -2554 Z 3430.
+[03:24:30] read /plugins/ChickenSMPShield/config.yml (2146 chars)
+-----8<-----
+# ChickenSMPShield: protection against connection floods and bots.
+# It works before the game does anything for a connection, so blocked ones cost almost nothing.
+# It cannot stop an attack that fills the whole internet line of the host. Only the host can.
+# Bedrock players come in through Geyser and are not checked here.
+# Private addresses (a gateway of the host) are never limited or blocked.
+# Reload with /shield reload
+
+# Emergency switch: true turns the protection off without removing the plugin.
+lockdown: false
+
+# Limits for one IP address (IPv6: one /64 network, that is one household).
+address:
+  # Connections open at the same time. Every online player uses one.
+  max-open: 8
+  # Logins of one address that are not finished yet.
+  max-logins: 6
+  # So many connections at once are fine, for example refreshing the server list...
+  burst: 20
+  # ...and so many come back every second.
+  per-second: 1.0
+
+# Logins that are not finished yet, for all addresses together.
+max-pending-logins: 500
+
+# How long a connection may take.
+timeouts:
+  first-packet-seconds: 6
+  server-list-seconds: 15
+  # Waiting for Mojang counts too. Downloading the resource pack does not.
+  login-seconds: 35
+
+# An address gets strikes for bad behaviour. At this number it is blocked for a while.
+block:
+  strikes: 10
+  # One strike is forgotten after this time.
+  strike-decay-seconds: 10
+  # First block, second block, ... The last value repeats. Starts again after a day.
+  seconds: [60, 600, 3600, 21600]
+
+# Addresses of players who stayed online for more than 5 minutes.
+trusted:
+  days: 30
+  # Their limits are higher by this factor, and they can always join during an attack.
+  factor: 3
+
+# Attack mode: only trusted addresses and a few new ones per second get in.
+attack:
+  # Connections per second, for all addresses together...
+  connections-per-second: 30
+  # ...for this long. Four times as many start it at once.
+  after-seconds: 3
+  # Ends after so much time without an attack.
+  quiet-seconds: 60
+  new-players-per-second: 5
+
+alerts:
+  # Tell the team about new blocks (at most every 15 seconds). Attacks are always reported.
+  blocks: true
+
+-----8<-----
+[03:24:30] api GET /backups
+{"object":"list","data":[{"object":"backup","attributes":{"uuid":"d0b92902-9ac0-4920-9d2b-5f62fad2095b","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-27 04:07:34","ignored_files":[],"checksum":"sha1:2e4faf996f5150ffafefa4d967a68ac4c74cf313","bytes":50734033632,"created_at":"2026-12-27T04:07:34+01:00","completed_at":"2026-12-27T04:17:07+01:00"}},{"object":"backup","attributes":{"uuid":"535d363f-1708-4286-b1dc-d797e8dca098","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-28 04:07:35","ignored_files":[],"checksum":"sha1:b5702ed6a24a4eef0de6f79a2901c3ebc250af7a","bytes":50901142825,"created_at":"2026-12-28T04:07:35+01:00","completed_at":"2026-12-28T04:16:48+01:00"}},{"object":"backup","attributes":{"uuid":"ecd4a739-e7c5-4d92-a99c-a25c70ec6341","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-29 04:07:33","ignored_files":[],"checksum":"sha1:9da923c747c2da9637026e349cb1d9059e3c6e23","bytes":50978219298,"created_at":"2026-12-29T04:07:33+01:00","completed_at":"2026-12-29T04:21:20+01:00"}},{"object":"backup","attributes":{"uuid":"8433f474-b5ac-4c90-9264-2136c9847e8a","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-30 04:07:34","ignored_files":[],"checksum":"sha1:ce011c54d5a751723ea2c83f7446e2ea7e7a3fd9","bytes":51037276171,"created_at":"2026-12-30T04:07:34+01:00","completed_at":"2026-12-30T04:18:44+01:00"}},{"object":"backup","attributes":{"uuid":"0467091e-5eb5-4bd3-87cf-52b9bae5ba87","is_successful":false,"is_locked":false,"name":"Backup at 2026-12-31 04:07:32","ignored_files":[],"checksum":null,"bytes":0,"created_at":"2026-12-31T04:07:32+01:00","completed_at":null}}],"meta":{"backup_count":5,"pagination":{"total":5,"count":5,"per_page":20,"current_page":1,"total_pages":1,"links":{}}}}
