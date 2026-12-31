@@ -1,0 +1,67 @@
+run 52888370325 – afk messages
+
+[02:43:13] server state: running, ram 4.1 GB, disk 65.3 GB
+[02:43:13] read /plugins/EconomyCore/economy/afk/messages.yml (934 chars)
+-----8<-----
+messages:
+  no-afk-set: "&cAFK location has not been set yet."
+  afk-set: "&#00A4FC&lAFK &r&7» &fAFK location has been set."
+  teleporting: "&#00A4FC&lAFK &r&7» &fTeleporting to AFK..."
+  already-teleporting: "&cYou are already teleporting."
+  zone-created: "&#00A4FC&lAFK &r&7» &fAFK zone &#FCE300%name% &fcreated."
+  zone-deleted: "&#00A4FC&lAFK &r&7» &fAFK zone &#FCE300%name% &fdeleted."
+  zone-not-found: "&cAFK zone not found."
+  wand-given: "&#00A4FC&lAFK &r&7» &fLeft-click to set corner 1, right-click to set corner 2."
+  pos1-set: "&#00A4FC&lAFK &r&7» &fCorner 1 set at &#FCE300%x%, %y%, %z%&f."
+  pos2-set: "&#00A4FC&lAFK &r&7» &fCorner 2 set at &#FCE300%x%, %y%, %z%&f."
+  both-corners-needed: "&cSet both corners first."
+  # Action bar message shown to players in AFK zone — %time% = formatted countdown
+  actionbar: "&7Next shard in &#A303F9%time%&7."
+  shard-reward: "&#A303F9&lAFK &r&7» &f+&#A303F9%amount% &fshards."
+
+-----8<-----
+[02:43:14] found /plugins/EconomyCore/config/config.yml:29  afk: true
+[02:43:15] found /plugins/EconomyCore/economy/afk/messages.yml:2  no-afk-set: "&cAFK location has not been set yet."
+[02:43:15] found /plugins/EconomyCore/economy/afk/messages.yml:3  afk-set: "&#00A4FC&lAFK &r&7» &fAFK location has been set."
+[02:43:15] found /plugins/EconomyCore/economy/afk/messages.yml:4  teleporting: "&#00A4FC&lAFK &r&7» &fTeleporting to AFK..."
+[02:43:15] found /plugins/EconomyCore/economy/afk/messages.yml:6  zone-created: "&#00A4FC&lAFK &r&7» &fAFK zone &#FCE300%name% &fcreated."
+[02:43:15] found /plugins/EconomyCore/economy/afk/messages.yml:7  zone-deleted: "&#00A4FC&lAFK &r&7» &fAFK zone &#FCE300%name% &fdeleted."
+[02:43:15] found /plugins/EconomyCore/economy/afk/messages.yml:8  zone-not-found: "&cAFK zone not found."
+[02:43:15] found /plugins/EconomyCore/economy/afk/messages.yml:9  wand-given: "&#00A4FC&lAFK &r&7» &fLeft-click to set corner 1, right-click to set corner 2."
+[02:43:15] found /plugins/EconomyCore/economy/afk/messages.yml:10  pos1-set: "&#00A4FC&lAFK &r&7» &fCorner 1 set at &#FCE300%x%, %y%, %z%&f."
+[02:43:15] found /plugins/EconomyCore/economy/afk/messages.yml:11  pos2-set: "&#00A4FC&lAFK &r&7» &fCorner 2 set at &#FCE300%x%, %y%, %z%&f."
+[02:43:15] found /plugins/EconomyCore/economy/afk/messages.yml:13  # Action bar message shown to players in AFK zone — %time% = formatted countdown
+[02:43:15] found /plugins/EconomyCore/economy/afk/messages.yml:15  shard-reward: "&#A303F9&lAFK &r&7» &f+&#A303F9%amount% &fshards."
+[02:43:15] found /plugins/EconomyCore/economy/afk/config.yml:1  afk:
+[02:43:15] found /plugins/EconomyCore/economy/afk/config.yml:4  # enabled: false = players get NO shards while standing in an AFK zone.
+[02:43:15] found /plugins/EconomyCore/economy/afk/config.yml:9  # Shards everywhere: earn shards anywhere on the server, not just in AFK zones.
+[02:43:15] found /plugins/EconomyCore/economy/afk/config.yml:14  # the HIGHEST value wins. This amount also applies inside AFK zones (it beats
+[02:43:15] found /plugins/EconomyCore/economy/afk/config.yml:15  # afk.reward.shards-per-interval there too).
+[02:43:40] found /plugins/EconomyCore/economy/rtpzone/config.yml:6  #  Create/delete zones in-game like AFK areas:
+[02:43:58] find done: 112 files read, 18 lines
+[02:43:58] ls /plugins/LuckPerms/libs
+           92255  2026-09-29T20:29  okio-1.17.6.jar
+           97466  2026-09-29T20:29  okio-1.17.6-remapped.jar
+          430488  2026-09-29T20:29  okhttp-3.14.9.jar
+          453064  2026-09-29T20:29  okhttp-3.14.9-remapped.jar
+           19126  2026-09-29T20:29  jar-relocator-1.7.jar
+         2543012  2026-09-29T20:29  h2-driver-2.1.214.jar
+           11782  2026-09-29T20:28  event-3.0.0.jar
+           12678  2026-09-29T20:28  event-3.0.0-remapped.jar
+           16338  2026-09-29T20:28  commodore-file-1.0.jar
+           17475  2026-09-29T20:28  commodore-file-1.0-remapped.jar
+           22050  2026-09-29T20:28  commodore-2.2.jar
+           23076  2026-09-29T20:28  commodore-2.2-remapped.jar
+          906581  2026-09-29T20:28  caffeine-3.2.0.jar
+          909228  2026-09-29T20:28  caffeine-3.2.0-remapped.jar
+         8469021  2026-09-29T20:28  bytebuddy-1.15.11.jar
+         8825731  2026-09-29T20:28  bytebuddy-1.15.11-remapped.jar
+           73498  2026-09-29T20:27  asm-commons-9.8.jar
+          126113  2026-09-29T20:27  asm-9.8.jar
+          162195  2026-09-29T20:27  adventure-platform-bukkit-4.21.1.jar
+          166205  2026-09-29T20:27  adventure-platform-bukkit-4.21.1-remapped.jar
+           45392  2026-09-29T20:27  adventure-platform-4.21.1.jar
+           47226  2026-09-29T20:27  adventure-platform-4.21.1-remapped.jar
+          918294  2026-09-29T20:27  adventure-4.21.1.jar
+          941914  2026-09-29T20:27  adventure-4.21.1-remapped.jar
+[02:44:00] sealed 1 files -> files/l.bin
