@@ -1,0 +1,39 @@
+run 52889613383 – files
+
+[02:53:14] server state: running, ram 4.6 GB, disk 65.3 GB
+[02:53:15] renamed /plugins/ChickenSMPWorldLoader.jar -> ChickenSMPWorldLoader.jar.bak-2026-12-31
+[02:53:16] waiting for files, key d92e4b9a2ca33e34
+[02:53:23] //afk-neu.zip: 1126951 bytes, arrived unchanged
+[02:53:24] /plugins/ChickenSMPWorldLoader/swap.yml.ready: 851 bytes, arrived unchanged
+[02:53:24] /plugins/ChickenSMPWorldLoader/afk2-src.zip: 14788 bytes, arrived unchanged
+[02:53:25] /plugins/ChickenSMPWorldLoader.jar: 10565 bytes, arrived unchanged
+[02:53:27] waited 2s
+[02:53:27] api POST /files/decompress
+
+[02:53:31] waited 4s
+[02:53:31] api POST /files/chmod
+
+[02:53:32] api POST /files/chmod
+
+[02:53:32] api POST /files/chmod
+
+[02:53:32] api POST /files/chmod
+
+[02:53:32] api POST /files/chmod
+
+[02:53:33] sha1 /plugins/ChickenSMPWorldLoader.jar 0b0eba71eba23430ff0304dbebbb997f7f4893d9 10565
+[02:53:33] api GET /files/list?directory=%2Fafk-neu
+{"object":"list","data":[{"object":"file_object","attributes":{"name":"paper-world.yml","mode":"-rw-rw-rw-","mode_bits":"666","size":322,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-31T03:53:32+01:00","modified_at":"2026-12-31T03:52:38+01:00"}},{"object":"file_object","attributes":{"name":"level.dat","mode":"-rw-------","mode_bits":"600","size":1579,"is_file":true,"is_symlink":false,"mimetype":"application\/gzip","created_at":"2026-12-31T03:53:27+01:00","modified_at":"2026-12-31T03:52:38+01:00"}},{"object":"file_object","attributes":{"name":"data","mode":"drwxr-xr-x","mode_bits":"755","size":4096,"is_file":false,"is_symlink":false,"mimetype":"inode\/directory","created_at":"2026-12-31T03:53:27+01:00","modified_at":"2026-12-31T03:53:27+01:00"}},{"object":"file_object","attributes":{"name":"poi","mode":"drwxr-xr-x","mode_bits":"755","size":4096,"is_file":false,"is_symlink":false,"mimetype":"inode\/directory","created_at":"2026-12-31T03:53:27+01:00","modified_at":"2026-12-31T03:53:27+01:00"}},{"object":"file_object","attributes":{"name":"region","mode":"drwxr-xr-x","mode_bits":"755","size":4096,"is_file":false,"is_symlink":false,"mimetype":"inode\/directory","created_at":"2026-12-31T03:53:27+01:00","modified_at":"2026-12-31T03:53:27+01:00"}}]}
+[02:53:33] ls /afk-neu/region
+         2408448  2026-12-31T03:52  r.0.0.mca
+         2387968  2026-12-31T03:52  r.0.-1.mca
+         2396160  2026-12-31T03:52  r.-1.0.mca
+         2404352  2026-12-31T03:52  r.-1.-1.mca
+[02:53:33] ls /plugins/ChickenSMPWorldLoader
+             851  2026-12-31T03:53  swap.yml.ready
+             290  2026-12-28T16:57  config.yml.bak-2026-12-28-spawn2
+             301  2026-12-28T16:57  config.yml
+           14788  2026-12-31T03:53  afk2-src.zip
+[02:53:35] > list
+    list
+    [03:53:33 INFO]: There are 6 of a max of 500 players online: Philextreme, Medium10, Leogaus123, .MediumYT7079, .Qweaxxy, LJ_7
