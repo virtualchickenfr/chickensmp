@@ -74,7 +74,7 @@ public final class ChickenKillGuard extends PlaceholderExpansion implements List
         m.put("new-player-minutes", 30);
         m.put("same-connection-counts", false);
         m.put("alert-staff-after", 10);
-        m.put("listeners", "EconomyCore,net.chickensmp.extras.Rewards");
+        m.put("listeners", "EconomyCore,net.chickensmp.extras.Rewards,net.chickensmp.quests.");
         return m;
     }
 
@@ -110,7 +110,7 @@ public final class ChickenKillGuard extends PlaceholderExpansion implements List
     private void wrap() {
         if (timer == null) return;
         HandlerList h = PlayerDeathEvent.getHandlerList();
-        String[] names = String.valueOf(get("listeners", "EconomyCore,net.chickensmp.extras.Rewards")).split("\\s*,\\s*");
+        String[] names = String.valueOf(get("listeners", "EconomyCore,net.chickensmp.extras.Rewards,net.chickensmp.quests.")).split("\\s*,\\s*");
         for (RegisteredListener l : h.getRegisteredListeners()) {
             if (wrapped.containsKey(l) || l.getListener() == this) continue;
             boolean mine = false;

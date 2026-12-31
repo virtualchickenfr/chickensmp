@@ -30,8 +30,8 @@ import java.util.UUID;
 import java.util.regex.Pattern;
 
 /**
- * Fast hoppers: a hopper that moves something runs the normal game code once per tick with a whole stack instead of one item every
- * 8 ticks. The game does every move itself (slots, sides, furnaces, shulker boxes), only the amount and the waiting time change.
+ * Fast hoppers: a hopper that moves something runs the normal game code with a whole stack and then waits ticks-per-stack ticks (less for
+ * less than a stack, so mixed items are never slower than in the normal game). The game does every move itself (slots, sides, furnaces, shulker boxes), only the amount and the waiting time change.
  * <p>
  * spigot.yml stays at 1 item / 8 ticks, so everything that relies on it is left alone:
  * item sorters (filter hopper read by a comparator, the hopper above and the one below it) are fast too, but never move so much that the
@@ -42,13 +42,15 @@ final class Hoppers implements Listener {
     private enum Role { FREE, FILTER, ABOVE, BELOW, NORMAL }
 
     private static final BlockFace[] SIDES = {BlockFace.NORTH, BlockFace.EAST, BlockFace.SOUTH, BlockFace.WEST};
-    private static final int KEEP = 20, STACK = 64;
+    private static final int STACK = 64;
+    private int keep = 32, per = 20;
 
     private static final class Active {
         final Block block;
         final Object level, be, pos, spigot;
         Role role;
         int until;       // last tick of the boost, every move renews it
+        int next, looked; // when it may move again, when its role was looked up
         int hold, seen;  // hopper above a filter: how long it has been waiting, and what the filter held then
         Active(Block block, Object level, Object be, Object pos, Object spigot) { this.block = block; this.level = level; this.be = be; this.pos = pos; this.spigot = spigot; }
     }
@@ -62,6 +64,7 @@ final class Hoppers implements Listener {
     private int max, tick;
     private boolean on, busy;
     private long moves, last;
+    private int most; // biggest amount in the current step
     // game code
     private Method tickMethod, suck, eject, getEntity, removed, state;
     private Field cooldown, amount, spigotField;
@@ -71,6 +74,8 @@ final class Hoppers implements Listener {
 
     void load() {
         on = plugin.getConfig().getBoolean("hoppers.enabled", true);
+        per = Math.max(1, plugin.getConfig().getInt("hoppers.ticks-per-stack", 20));
+        keep = Math.max(20, per + 12);
         max = plugin.getConfig().getInt("hoppers.max-per-tick", 3000);
         disabled = Pattern.compile(plugin.getConfig().getString("hoppers.disabled-worlds", "^(chickensmp_event_.*|chickensmp_duels|chickenauth_limbo)$"));
         active.clear();
@@ -102,12 +107,12 @@ final class Hoppers implements Listener {
     String stats() {
         int[] n = new int[Role.values().length];
         for (Map<Long, Active> m : active.values()) for (Active a : m.values()) n[a.role.ordinal()]++;
-        return on ? n[0] + " fast hoppers, " + (n[1] + n[2] + n[3]) + " in item sorters, " + last + " stack moves in the last second" : "fast hoppers are off";
+        return on ? n[0] + " fast hoppers (" + per + " ticks per stack), " + (n[1] + n[2] + n[3]) + " in item sorters, " + last + " stack moves in the last second" : "fast hoppers are off";
     }
 
     // ------------------------------------------------------------------ which hoppers are moving something
     @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
-    public void onMove(InventoryMoveItemEvent e) { if (!busy) seen(e.getInitiator()); }
+    public void onMove(InventoryMoveItemEvent e) { if (busy) most = Math.max(most, e.getItem().getAmount()); else seen(e.getInitiator()); }
 
     @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
     public void onPickup(InventoryPickupItemEvent e) { if (!busy) seen(e.getInventory()); }
@@ -117,7 +122,7 @@ final class Hoppers implements Listener {
         Block b = h.getBlock();
         Map<Long, Active> m = active.get(b.getWorld().getUID());
         Active a = m == null ? null : m.get(b.getBlockKey());
-        if (a != null) a.until = tick + KEEP;
+        if (a != null) a.until = tick + keep;
         else fresh.add(b);
     }
 
@@ -130,7 +135,7 @@ final class Hoppers implements Listener {
         if (be == null || !cooldown.getDeclaringClass().isInstance(be)) return;
         Active a = new Active(b, level, be, pos, spigotField.get(level));
         a.role = role(b);
-        a.until = tick + KEEP;
+        a.until = tick + keep;
         m.put(b.getBlockKey(), a);
     }
 
@@ -189,7 +194,9 @@ final class Hoppers implements Listener {
                     for (Iterator<Active> j = m.values().iterator(); j.hasNext(); ) {
                         Active a = j.next();
                         if (tick > a.until || (boolean) removed.invoke(a.be)) { j.remove(); continue; }
+                        if (tick < a.next) continue;
                         if (left-- <= 0) break;
+                        most = 0;
                         if (!step(a)) j.remove();
                     }
                     if (m.isEmpty()) i.remove();
@@ -208,7 +215,7 @@ final class Hoppers implements Listener {
 
     private boolean step(Active a) throws ReflectiveOperationException {
         if (!a.block.getWorld().isChunkLoaded(a.block.getX() >> 4, a.block.getZ() >> 4) || a.block.getType() != Material.HOPPER) return false;
-        if ((tick + a.block.hashCode()) % 10 == 0) a.role = role(a.block); // something was built next to it
+        if (tick - a.looked >= 10) { a.role = role(a.block); a.looked = tick; } // something was built next to it
         if (a.role == Role.NORMAL || !enabled(a.block)) {
             if (a.role == Role.BELOW) learn(a.block.getRelative(BlockFace.UP));
             return true;
@@ -219,10 +226,9 @@ final class Hoppers implements Listener {
                 learn(a.block.getRelative(BlockFace.DOWN));
                 if (waits(a)) { // the filter first takes out what it wants, so nothing slips past
                     cooldown.setInt(a.be, 3);
-                    a.until = tick + KEEP;
+                    a.until = tick + keep;
                 } else {
-                    whole(a);
-                    if (cooldown.getInt(a.be) < 2) cooldown.setInt(a.be, 2);
+                    if (!whole(a) && cooldown.getInt(a.be) < 2) cooldown.setInt(a.be, 2);
                 }
             }
             case FILTER -> {
@@ -254,10 +260,19 @@ final class Hoppers implements Listener {
     private interface Move { Object run() throws ReflectiveOperationException; }
 
     /** The normal hopper tick (push, then pull), with a whole stack and without waiting. */
-    private void whole(Active a) throws ReflectiveOperationException {
+    private boolean whole(Active a) throws ReflectiveOperationException {
         cooldown.setInt(a.be, 1);
-        count(a, limited(a, STACK, () -> { tickMethod.invoke(null, a.level, a.pos, state.invoke(a.be), a.be); return cooldown.getInt(a.be) > 0; }));
+        boolean moved = limited(a, STACK, () -> { tickMethod.invoke(null, a.level, a.pos, state.invoke(a.be), a.be); return cooldown.getInt(a.be) > 0; });
+        count(a, moved);
+        if (moved) a.next = tick + pause(Math.min(per, 8));
+        else if (per > 1) a.next = tick + 4;
+        // the game's own hopper waits as long as ours, otherwise it would move single items in between
+        if (moved) cooldown.setInt(a.be, Math.max(1, a.next - tick + 1));
+        return moved;
     }
+
+    /** A stack takes ticks-per-stack ticks, less takes less. */
+    private int pause(int min) { return Math.max(min, (int) Math.ceil(per * Math.min(most, STACK) / (double) STACK)); }
 
     private boolean limited(Active a, int n, Move move) throws ReflectiveOperationException {
         int before = amount.getInt(a.spigot);
@@ -272,7 +287,8 @@ final class Hoppers implements Listener {
     private void count(Active a, boolean moved) {
         if (!moved) return;
         moves++;
-        a.until = tick + KEEP;
+        a.until = tick + keep;
+        a.next = tick + pause(1);
     }
 
     private static boolean enabled(Block hopper) { return ((org.bukkit.block.data.type.Hopper) hopper.getBlockData()).isEnabled(); }
