@@ -100,7 +100,9 @@ async function until(text, timeout = 240) {
 }
 
 // same redaction as when the prepared configs were made: secrets never leave the server
-const red = (t) => t.replace(/\r\n/g, '\n').split('\n').map((l) => (/(password|passwd|secret|token|webhook|api[-_]?key|mongodb(\+srv)?:\/\/|username|license)\s*["']?\s*:/i.test(l) && !/^\s*#/.test(l) && !/(%|&#)/.test(l)) || /discord(app)?\.com\/api\/webhooks/i.test(l) ? l.replace(/:.*/, ': "REDACTED"') : l).join('\n');
+// login data: never read into the log
+const PRIVATE = /ChickenSMPAuth\/(?!config\.yml)|AuthMe\/(?!config\.yml)|floodgate\/.*\.pem|users?\.(yml|json|db)$|\.(pem|key|db)$/i;
+const red = (t) => t.replace(/\r\n/g, '\n').split('\n').map((l) => (/(password|passwd|hash|salt|secret|token|webhook|api[-_]?key|mongodb(\+srv)?:\/\/|username|license)\s*["']?\s*:/i.test(l) && !/^\s*#/.test(l) && !/(%|&#)/.test(l)) || /discord(app)?\.com\/api\/webhooks/i.test(l) ? l.replace(/:.*/, ': "REDACTED"') : l).join('\n');
 const sha1 = (b) => crypto.createHash('sha1').update(b).digest('hex');
 function mergeCfg(live, next) {
   const pool = {};
@@ -216,6 +218,7 @@ try {
       for (const f of d) out.push(`    ${f.attributes.is_file ? ' ' : 'd'} ${String(f.attributes.size).padStart(10)}  ${f.attributes.modified_at.slice(0, 16)}  ${f.attributes.name}`);
     } else if (op.read) {
       let t;
+      if (PRIVATE.test(op.read)) { log(`read ${op.read}: refused, account data never goes into the log`); continue; }
       try { t = await api('/files/contents?file=' + enc(op.read)); } catch (e) { log(`read ${op.read}: ${e.message.slice(0, 120)}`); continue; }
       if (op.grep) t = t.split('\n').filter((l) => new RegExp(op.grep, 'i').test(l)).join('\n');
       log(`read ${op.read} (${t.length} chars${op.grep ? ', grep ' + op.grep : ''})`);
@@ -307,7 +310,7 @@ try {
       for (const dir of op.recolor.dirs) { try { await walk('plugins/' + dir); } catch (e) { log('skip dir ' + dir + ': ' + e.message.slice(0, 80)); } }
       log(`recolor done: ${files} files, ${repl} codes`);
     } else if (op.find) {
-      const f = op.find, re = new RegExp(f.text, 'i'), ext = new RegExp('\\.(' + (f.ext || 'yml|yaml|json|toml|txt|conf|properties') + ')$', 'i');
+      const f = op.find; if (!f || typeof f.text !== 'string' || f.text.length < 3) throw new Error('find needs {"text": …} with at least 3 characters'); const re = new RegExp(f.text, 'i'), ext = new RegExp('\\.(' + (f.ext || 'yml|yaml|json|toml|txt|conf|properties') + ')$', 'i');
       const no = /^(data|userdata|players?|playerdata|users|saves|backups?|worlds|cache|libs|libraries|logs?|lang|locales?|translations|layouts|stats|\.paper-remapped|bstats)$/i;
       let seen = 0, hits = 0;
       const walk = async (dir, d) => {
@@ -317,13 +320,13 @@ try {
         for (const a of list) {
           const p = (dir === '/' ? '' : dir) + '/' + a.name;
           if (!a.is_file) { if (d > 0 && !no.test(a.name)) await walk(p, d - 1); continue; }
-          if (!ext.test(a.name) || /cache|^log/i.test(a.name) || a.size > 400000 || a.size < 5) continue;
+          if (PRIVATE.test(p) || !ext.test(a.name) || /cache|^log/i.test(a.name) || a.size > 400000 || a.size < 5) continue;
           await sleep(120);
           let t;
           try { t = await api('/files/contents?file=' + enc(p)); } catch { continue; }
           seen++;
           if (!re.test(t)) continue;
-          red(t).split('\n').forEach((l, i) => { if (re.test(l)) { hits++; log(`found ${p}:${i + 1}  ${l.trim().slice(0, 160)}`); } });
+          red(t).split('\n').forEach((l, i) => { if (re.test(l) && ++hits <= 400) { log(`found ${p}:${i + 1}  ${l.trim().slice(0, 160)}`); } });
         }
       };
       for (const dir of f.dirs || ['/plugins']) await walk(dir, f.depth ?? 2);
