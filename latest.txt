@@ -1,190 +1,244 @@
-run 52904553688 – staff rank details
+run 52904688364 – read
 
-[04:54:03] server state: running, ram 3.2 GB, disk 65.3 GB
-[04:54:04] read plugins/EconomyCore/economy/chat/chat.yml (58 chars, grep helper|famous|^ +mod|sr\.mod|  socialmedia)
+[04:55:12] server state: running, ram 3.2 GB, disk 65.3 GB
+[04:55:13] read plugins/EconomyCore/economy/chat/chat.yml (1872 chars, grep ^    "|FORMAT|^  [A-Z])
 -----8<-----
+  JOIN-LEAVE:
+  FIRST-JOIN-MESSAGE:
+  # Format of a chat message, per LuckPerms primary group. The section named like the
+  #   %tag%      the tag the player has equipped in /tags, wrapped in placeholder.format
+  GROUPS:
+      FORMAT: "&#00A4FC&lC&#16ABFC&lH&#2CB2FC&lI&#42B9FD&lC&#58C0FD&lK&#6EC7FD&lE&#84CEFD&lN&#8FD3FE&lS&#98D8FE&lM&#A0DCFE&lP &r%name% &8» &f%message%"
+      FORMAT: "&#1EB8E9&lᴏᴡɴᴇʀ &#1EB8E9&l☬ &r%name% &8» &d%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "manager":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "dev":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "socialmedia":
+      FORMAT: "%prefix%%name% &8» &7%message%"
     "sr.mod":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "mod":
+      FORMAT: "%prefix%%name% &8» &7%message%"
     "helper":
+      FORMAT: "%prefix%%name% &8» &7%message%"
     "jr.helper":
+      FORMAT: "%prefix%%name% &8» &7%message%"
     "famous":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "builder":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "designer":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "servermedia":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "media":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "token":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "booster":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "prestige":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "titan":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "elite":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "hero":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "supreme":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "core":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "+":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%&7%name% &8» &7%message%"
+  LANGUAGE-FILTER:
+  ANTI-REPEAT:
+  PING:
+  IGNORE:
 -----8<-----
-[04:54:05] > lp group helper permission info 2
-    lp group helper permission info 2
-    [05:54:04 INFO]: [LP] helper's Permissions:  (page 2 of 2 - 21 entries)
-    [05:54:04 INFO]: > grim.spectate 
-    [05:54:04 INFO]: > weight.19 
-[04:54:07] waited 2s
-[04:54:09] > lp group mod permission info 2
-    lp group mod permission info 2
-    [05:54:07 INFO]: [LP] mod's Permissions:  (page 2 of 2 - 20 entries)
-    [05:54:07 INFO]: > weight.20 
-[04:54:11] waited 2s
-[04:54:13] > lp group jr.helper permission info
-    lp group jr.helper permission info
-    [05:54:11 INFO]: [LP] jr.helper's Permissions:  (page 1 of 2 - 26 entries)
-    [05:54:11 INFO]: > chickensmp.acplus.alerts 
-    [05:54:11 INFO]: > chickensmp.acplus.bypass 
-    [05:54:11 INFO]: > chickensmp.acplus.see 
-    [05:54:11 INFO]: > chickensmp.app.codeonly 
-    [05:54:11 INFO]: > chickensmp.joinalert.see 
-    [05:54:11 INFO]: > chickensmp.support.see 
-    [05:54:11 INFO]: > chickensmpac.chat.clear 
-    [05:54:11 INFO]: > chickensmpac.check 
-    [05:54:11 INFO]: > chickensmpac.history 
-    [05:54:11 INFO]: > chickensmpac.kick 
-    [05:54:11 INFO]: > chickensmpac.limit.helper 
-    [05:54:11 INFO]: > chickensmpac.mute 
-    [05:54:11 INFO]: > chickensmpac.near 
-    [05:54:11 INFO]: > chickensmpac.notify 
-    [05:54:11 INFO]: > chickensmpac.reports.review 
-    [05:54:11 INFO]: > chickensmpac.staffchat 
-    [05:54:11 INFO]: > chickensmpac.tempmute 
-    [05:54:11 INFO]: > chickensmpac.vanish.see 
-    [05:54:11 INFO]: > chickensmpac.warn 
-[04:54:15] waited 2s
-[04:54:16] > lp group jr.helper permission info 2
-    lp group jr.helper permission info 2
-    [05:54:15 INFO]: [LP] jr.helper's Permissions:  (page 2 of 2 - 26 entries)
-    [05:54:15 INFO]: > chickensmpac.warns 
-    [05:54:15 INFO]: > grim.alerts 
-    [05:54:15 INFO]: > grim.alerts.enable-on-join 
-    [05:54:15 INFO]: > moddetector.alerts 
-    [05:54:15 INFO]: > tab.seevanished 
-    [05:54:15 INFO]: > tab.staff 
-    [05:54:15 INFO]: > weight.18 
-[04:54:18] waited 2s
-[04:54:20] > lp group sr.mod permission info
-    lp group sr.mod permission info
-    [05:54:19 INFO]: [LP] sr.mod's Permissions:  (page 1 of 1 - 13 entries)
-    [05:54:19 INFO]: > chickensmpac.check.ip 
-    [05:54:19 INFO]: > chickensmpac.fakebase 
-    [05:54:19 INFO]: > chickensmpac.inspect.bypass 
-    [05:54:19 INFO]: > chickensmpac.ipban 
-    [05:54:19 INFO]: > chickensmpac.limit.admin 
-    [05:54:19 INFO]: > chickensmpac.limit.moderator 
-    [05:54:19 INFO]: > chickensmpac.staffhistory 
-    [05:54:19 INFO]: > chickensmpac.tp.offline 
-    [05:54:19 INFO]: > chickensmpac.tp.others 
-    [05:54:19 INFO]: > chickensmpac.unpunish 
-    [05:54:19 INFO]: > chickensmpac.vanish.other 
-    [05:54:19 INFO]: > chickensmpantilag.alerts 
-    [05:54:19 INFO]: > weight.21 
-[04:54:22] waited 2s
-[04:54:22] ls plugins/ChickenSMPAC
-            1744  2026-10-20T21:46  sounds.yml
-         1219552  2026-12-31T05:49  punishments.db-wal
-           32768  2026-12-31T05:50  punishments.db-shm
-        34570240  2026-12-31T05:36  punishments.db
-           24746  2026-12-25T22:58  messages.yml.bak-2026-12-25-farm
-           24153  2026-12-22T22:39  messages.yml.bak-2026-12-22-style
-           24209  2026-11-26T13:15  messages.yml.bak-2026-11-26
-           23267  2026-11-22T14:23  messages.yml.bak-2026-11-22
-           22611  2026-11-20T17:34  messages.yml.bak-2026-11-20
-           24758  2026-12-25T22:58  messages.yml
-               0  2026-12-31T05:36  fakebases.yml
-           12899  2026-12-25T00:46  config.yml.bak-2026-12-25
-           12827  2026-12-22T22:39  config.yml.bak-2026-12-22-style
-           12740  2026-11-13T17:12  config.yml.bak-2026-11-13
-           12719  2026-11-12T15:09  config.yml.bak-2026-11-12
-           13166  2026-12-25T00:46  config.yml
-[04:54:23] read plugins/ChickenSMPAC/config.yml (833 chars, grep limit|helper|moderator|max-|duration|\d+[dhm]\b)
+[04:55:13] read plugins/ChickenSMPAC/config.yml (5019 chars, grep ^limits|^  [a-z]+: \d+[dh]|^#|^$)
 -----8<-----
-  expire-after: 30d
-  # Format: "<ban|mute|kick|ipban> [duration]"
-    3: "mute 1h"
-    5: "ban 1d"
-    7: "ban 7d"
+# ============================================================
+#   ____             _   _
+#  | __ )  __ _ ___| |_(_) ___  _ __
+#  |  _ \ / _` / __| __| |/ _ \| '_ \
+#  | |_) | (_| \__ \ |_| | (_) | | | |
+#  |____/ \__,_|___/\__|_|\___/|_| |_|
+#
+#  ChickenSMPAC - Punishment System for Paper 1.21.x
+#  All texts live in messages.yml
+# ============================================================
+
+# ------------------------------------------------------------
+# Modules - switch off anything you don't need.
+# When teleports / gamemodes are off, /tp and /gamemode fall back to vanilla.
+# ------------------------------------------------------------
+
+# Shown on ban screens and in Discord logs.
+
+# Shown on the ban screen as {appeal}. Leave empty to hide.
+
+# Date format for history, ban screens etc. (Java SimpleDateFormat)
+
+# Reason used when staff don't type one.
+
+# Length of punishment IDs (4-10). Example: #K7Q2XM
+
+# Allow punishing players who never joined (looks them up via Mojang).
+
+# ------------------------------------------------------------
+# Storage: sqlite (zero setup) or mysql (MySQL / MariaDB, for networks)
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# Who sees punishment announcements?
+#   true  = whole server sees it
+#   false = staff only (chickensmpac.notify)
+# The -s flag always makes it staff-only.
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# Login
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# Alt detection
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# /check
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# Mutes
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# Warnings
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
 # Duration limits per rank.
 # Give a staff member the permission chickensmpac.limit.<name> to cap the
+# longest ban/mute they can issue. "perm" = no cap.
 # Ops and chickensmpac.limit.bypass ignore limits.
+# ------------------------------------------------------------
 limits:
   helper: 1d
   moderator: 30d
+
+# Suggestions shown in tab completion for reasons.
+
+# ------------------------------------------------------------
+# Templates (punishment ladders) - used by /punish <player> (GUI)
+# and by commands with @name, e.g. /ban Steve @hacking
+#
 # Each step is "<ban|ipban|mute|warn|kick> [duration]".
-      - "ban 30d"
-      - "ban 7d"
-      - "ban 30d"
-      - "ban 3d"
-      - "ban 14d"
-      - "mute 30m"
-      - "mute 6h"
-      - "mute 3d"
-      - "mute 1h"
-      - "mute 1d"
-      - "mute 7d"
-      - "ban 7d"
-      - "mute 1d"
-      - "ban 7d"
-      - "ban 1d"
-  # Example: "ban {player} 30d Logged out while frozen"
-    max-percent: 60
-    mute-duration: 10m
-  near-max-radius: 500
-  max-reason-length: 100
-  despawn-after: 5m
-  max-bases: 10
-  chest-max-stacks: 8
+# The 1st offence uses step 1, the 2nd offence step 2, ...
+# After the last step, the last step repeats.
+# permission: optional, only staff with it can use the template.
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# PlaceholderAPI  (%chickensmpac_...%) - see README for the full list
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# GUI
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# Staff chat
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# Vanish
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# Freeze
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# Spy
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# Chat control (/chat) and filters
+# ------------------------------------------------------------
+
+
+# ------------------------------------------------------------
+# Utilities
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# Reports
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# Refund (inventory snapshots)
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# Fake bases (/fakebase) - random decoy bases with a spawner that never
+# spawns, an ender chest and a chest. Non-staff players who open or break
+# them trigger a staff alert (great for catching x-ray users).
+# ------------------------------------------------------------
+
+# ------------------------------------------------------------
+# Discord webhook logging
+# ------------------------------------------------------------
+
 -----8<-----
-[04:54:23] read plugins/ChickenSMPAdmin/config.yml (446 chars, grep helper|mod\b|famous)
+[04:55:13] read plugins/ChickenSMPTabGroups/config.yml (867 chars)
 -----8<-----
-    jr.helper: { name: "Jr. Helper", colors: "00FC00", symbol: "✚", item: WOODEN_SWORD }
-    helper:    { name: "Helper",     colors: "00FC00", symbol: "✚", item: STONE_SWORD }
-    mod:       { name: "Mod",        colors: "00A4FC", symbol: "⚔", item: IRON_SWORD }
-    sr.mod:    { name: "Sr. Mod",    colors: "00A4FC", symbol: "⚔", item: DIAMOND_SWORD }
-    famous:       { name: "Famous",       colors: "FC00E3", symbol: "★", item: NETHER_STAR }
------8<-----
-[04:54:23] read plugins/ChickenSMPTabGroups/config.yml (159 chars, grep helper|mod\b|famous|ranks)
------8<-----
+# Tab list categories. One header per rank, shown only while at least one
+# player of that rank is online (and visible to the viewer).
+refresh-ticks: 20
+# Text of a header. %prefix% = the LuckPerms prefix of the group (or the text below), %count% = players.
+header-format: '%prefix%&7(%count%)'
 # Ranks from top to bottom. Value = header text, '' = use the group's LuckPerms prefix.
 ranks:
+  chickensmp: ''
+  owner: ''
+  manager: ''
+  dev: ''
+  admin: ''
   sr.mod: ''
+  socialmedia: ''
   mod: ''
   helper: ''
   jr.helper: ''
   famous: ''
+  builder: ''
+  designer: ''
+  servermedia: ''
+  media: ''
+  token: ''
+  booster: ''
+  prestige: ''
+  titan: ''
+  elite: ''
+  hero: ''
+  default: '&#AAAAAA&lMEMBER '
+# Old groups that count as another rank
+aliases:
+  supreme: titan
+  core: elite
+  '+': hero
+# Ping bars shown next to a header
+header-latency: 0
+empty-latency: -1
+
 -----8<-----
-[04:54:24] read plugins/ChickenSMPSign/config.yml (194 chars, grep helper|mod\b|famous)
------8<-----
-  - {group: sr.mod, colors: "#00A4FC"}
-  - {group: mod, colors: "#00A4FC"}
-  - {group: helper, colors: "#00FC00"}
-  - {group: jr.helper, colors: "#00FC00"}
-  - {group: famous, colors: "#FC00E3"}
------8<-----
-[04:54:24] read plugins/TAB/groups.yml (960 chars, grep .)
------8<-----
-#Owner:
-#  tabprefix: "&0&l[&a&lOwner&0&l] &a"
-#  tagprefix: "&2&lOwner &a"
-chickensmp:
-  tabprefix: "%animation:chickensmp-enchant% &r"
-  tagprefix: "%animation:chickensmp-enchant% &r"
-owner:
-  tabprefix: "%animation:owner-enchant% &#1EB8E9&l☬ &r"
-  tagprefix: "%animation:owner-enchant% &#1EB8E9&l☬ &r"
-dev:
-  tabprefix: "%animation:dev-enchant% &#00A4FC&l⚙ &r"
-  tagprefix: "%animation:dev-enchant% &#00A4FC&l⚙ &r"
-Player:
-  tabprefix: "&0&l[&7&lPlayer&0&l] &3"
-  tagprefix: "&2&lPlayer &3"
- # default settings for all groups, all groups will take properties from this section unless player's primary group overrides a specific setting
-_DEFAULT_:
-  tabprefix: "%luckperms-prefix%"
-  tagprefix: "%luckperms-prefix%"
-  customtabname: "%chickennick_name%"
-  tabsuffix: "%luckperms-suffix%"
-  tagsuffix: "%chickenboard_tagbadge%"
-per-world:
-  world1:
-    Owner:
-      tabprefix: "&0&l[&a&lOwner&0&l] &a"
-      tagprefix: "&2&lOwner &a"
------8<-----
-[04:54:24] read plugins/LowestPrefix/config.yml (222 chars, grep helper|mod\b|format)
------8<-----
-chat-format:
-  # true  = LowestPrefix formats the chat itself and overrides other chat plugins.
-  # false = leave chat to your chat plugin, put %lowestprefix_prefix% in its format.
-  format: "{prefix}{name}&8: &f{message}"
------8<-----
+[04:55:15] > lp user Philextreme parent info
+    lp user Philextreme parent info
+    [05:55:13 INFO]: [LP] philextreme's Parents:  (page 1 of 1 - 2 entries)
+    [05:55:13 INFO]: > token 
+    [05:55:13 INFO]: -    expires in 2 days 14 hours 8 minutes 8 seconds
+    [05:55:13 INFO]: > default 
+[04:55:17] waited 2s
