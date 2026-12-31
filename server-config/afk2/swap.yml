@@ -1,0 +1,15 @@
+# read once by ChickenSMPWorldLoader at the next start (as plugins/ChickenSMPWorldLoader/swap.yml): the new AFK world takes the place of the old one
+world: afk
+with: afk-neu
+replace:
+  - file: plugins/ChickenSMPBoards/config.yml
+    from: 'location: afk,-30.50,-59.00,12.50,-30.5'
+    to: 'location: afk,-19.50,65.00,7.50,116.6'
+  - file: plugins/ChickenSMPWorldLoader/config.yml
+    from: "worlds:\n  - afk\n"
+    to: "arrival:\n  afk: {below-y: 49, x: -33.5, y: 65, z: 0.5, yaw: -90, pitch: -14}\nworlds:\n  - afk\n"
+sqlite:
+  file: plugins/EconomyCore/database.db
+  updates:
+    - "UPDATE server_data SET data = '{\"world\":\"afk\",\"x\":-33.5,\"y\":65.0,\"z\":0.5,\"yaw\":-90.0,\"pitch\":-14.0}' WHERE key_ = 'afk_location'"
+    - "UPDATE afk_zones SET min_x = -50, min_y = 48, min_z = -50, max_x = 50, max_y = 125, max_z = 50 WHERE name = 'afk'"
