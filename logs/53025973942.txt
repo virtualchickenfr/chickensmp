@@ -1,0 +1,83 @@
+run 53025973942 – order config
+
+[19:32:42] server state: running, ram 7.9 GB, disk 65.4 GB
+[19:32:42] ls /plugins/Order
+             247  2026-09-29T23:55  sounds.yml
+           36864  2026-12-31T20:32  orders.db
+            2472  2026-09-29T23:55  messages.yml
+             483  2026-09-29T23:55  database.yml
+            1132  2026-09-29T23:55  config.yml
+    d       4096  2026-12-22T20:04  gui
+    d       4096  2026-12-10T20:36  gui_backup_original
+    d      36864  2026-12-31T12:10  logs
+[19:32:42] read /plugins/Order/config.yml (1132 chars)
+-----8<-----
+order:
+  min-price-per-item: 1.0
+  max-price-per-item: 100000000.0
+  # How many active orders a single player may have at once. Any number works.
+  slots: 5
+
+  # How long a new order stays on the marketplace, in hours. 168 = 7 days.
+  # When it runs out the unfilled part is refunded to the buyer.
+  listing-duration-hours: 168
+
+  # How long the buyer may still collect already-delivered items after the listing
+  # ran out, in hours. 48 = 2 days. When this runs out the order is deleted and any
+  # uncollected items are gone.
+  claim-duration-hours: 48
+
+  # Announce every newly created order to the whole server (item, amount, price/item).
+  broadcast-create: true
+
+# Emergency lockdown. When true, the whole plugin is frozen: no GUIs open,
+# no deliveries, no order creation. Applies to everyone, admins included.
+# Toggle with /orderadmin lockdown.
+lockdown: false
+
+# Forensic audit log. Writes every order action, delivery, collect and money move
+# to plugins/Order/logs/latest.log. The previous log is gzipped on each startup.
+# Nothing is written to the console or the database. Toggle with /orderadmin logs.
+logging: false
+
+-----8<-----
+[19:32:42] ls /plugins/EconomyCore
+           39470  2026-12-10T20:41  ec-db.tar.gz
+          352256  2026-12-10T20:37  database.db.stale-2026-12-10
+         4124152  2026-12-31T20:31  database.db-wal
+           32768  2026-12-31T20:31  database.db-shm
+         1499136  2026-12-31T18:55  database.db
+    d       4096  2026-12-10T20:36  config
+    d       4096  2026-12-10T20:36  economy
+[19:32:42] ls /plugins/EconomyCore/economy/sell
+             103  2026-09-29T20:26  sounds.yml
+              38  2026-09-29T20:26  messages.yml
+              54  2026-09-29T20:26  config.yml
+    d       4096  2026-12-10T20:36  history
+[19:32:43] read /plugins/EconomyCore/economy/sell/config.yml (39 chars)
+-----8<-----
+gui:
+  title: "&8ꜱᴇʟʟ ɪᴛᴇᴍꜱ"
+  rows: 4
+
+-----8<-----
+[19:32:44] > plugins
+    plugins
+    [20:32:43 INFO]: ℹ Server Plugins (59):
+    [20:32:43 INFO]: Paper Plugins (3):
+    [20:32:43 INFO]:  - AdvancedServerList, FancyHolograms, FancyNpcs
+    [20:32:43 INFO]: Bukkit Plugins (56):
+    [20:32:43 INFO]:  - AttributeSwapFixer, Auction, AxiomPaper, CheatGuard, ChickenSMPAC, ChickenSMPAC-plus, ChickenSMPAdmin, ChickenSMPAirdrop, ChickenSMPAntiXray, ChickenSMPApp
+    [20:32:43 INFO]:  ChickenSMPAuth, ChickenSMPBoards, ChickenSMPBoss, ChickenSMPCore, ChickenSMPCPvP, ChickenSMPDuels, ChickenSMPDungeons, ChickenSMPEvents, ChickenSMPGifts, ChickenSMPKillEffects
+    [20:32:43 INFO]:  ChickenSMPLagerBot, ChickenSMPNewYear, ChickenSMPPackHost, ChickenSMPShield, ChickenSMPWebAdmin, ChickenSMPWinter, ChickenSMPWorldLoader, Chunky, CoinFlip, CookieClicker
+    [20:32:43 INFO]:  Crates, EconomyCore, FakeMaxPlayers, floodgate, Geyser-Spigot, GrimAC, LuckPerms, Maintenance, mongodb-driver, Multiverse-Core
+    [20:32:43 INFO]:  Multiverse-Inventories, Multiverse-Portals, Order, packetevents, PlaceholderAPI, RayGuard, SimpleScore, TAB, Tidal, Vault
+    [20:32:43 INFO]:  ViaBackwards, ViaRewind, ViaVersion, voicechat, WorldEdit, WorldGuard
+    [20:32:44 INFO]: 2acceike issued server command: /vanish
+    [20:32:44 INFO]: CHICKENSMP AC » 2acceike vanished.
+    [20:32:44 INFO]: Named entity Zombie['Frozen Ghoul'/4141002, uuid='8adc4f9e-11b3-4a97-91c6-9e1008c62aae', l='ServerLevel[chickensmp_dungeons]', x=111.67, y=77.35, z=1525.98, cpos=[6, 95], tl=231, v=true] died: Frozen Ghoul was slain by Philextreme
+[19:32:46] waited 2s
+    [20:32:44 INFO]: Named entity Zombie['Frozen Ghoul'/4141003, uuid='4dcd2a4e-1993-4660-ade2-2b3fd4dada88', l='ServerLevel[chickensmp_dungeons]', x=111.28, y=77.60, z=1526.02, cpos=[6, 95], tl=238, v=true] died: Frozen Ghoul was slain by Philextreme
+    [20:32:45 INFO]: Named entity Zombie['Frozen Ghoul'/4141004, uuid='ad634791-b7d2-452f-8996-5f7fc1e44743', l='ServerLevel[chickensmp_dungeons]', x=110.73, y=77.44, z=1526.07, cpos=[6, 95], tl=246, v=true] died: Frozen Ghoul was slain by Philextreme
+    [20:32:46 INFO]: Named entity Zombie['Frozen Ghoul'/4141005, uuid='ecd7b879-1978-4272-a7b2-62af399055ed', l='ServerLevel[chickensmp_dungeons]', x=101.14, y=81.00, z=1521.53, cpos=[6, 95], tl=259, v=true] died: Frozen Ghoul was slain by DuckWhitAKnife
+    [20:32:46 INFO]: Dxmyzy issued server command: /sell
