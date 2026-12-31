@@ -1,0 +1,5 @@
+run 52888849723 – sealed files
+
+[02:47:18] server state: running, ram 4.2 GB, disk 65.3 GB
+[02:47:30] sealed 14 files -> files/l.bin
+[02:47:30] sealed 2 files -> files/m.bin
