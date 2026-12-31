@@ -1,0 +1,19 @@
+run 52894308986 – notes
+
+[03:30:31] server state: running, ram 3.3 GB, disk 65.3 GB
+[03:30:32] replace /claude-board/fuzed.md: Stand: 31\.12\.2026, 03:58 -> Stand: 31.12.2026, 04:32
+[03:30:32] replace /claude-board/fuzed.md: - 31\.12\. 03:53 `ChickenSMPWorldLoader[^\n]* -> - 31.12. 04:27 Neue AFK-Welt läuft, sie heißt weiter `afk` (alte Welt: `afk-alt-2026-12-31-0427`). Bitte nicht ankündigen. `ChickenSMPWorldLoader` ist jetzt 1.1.0.
+- 31.12. 04:27 `ChickenSMPShield-1.1.0.jar` fehlte und ist wieder drin.
+[03:30:32] read /plugins/WorldGuard/worlds/afk/regions.yml (257 chars, grep build|pvp|invincible)
+-----8<-----
+            invincible: allow, snow-fall: deny, ice-melt: deny, leaf-decay: deny,
+            chorus-fruit-teleport: deny, lighter: deny, pvp: deny, block-place: deny,
+            creeper-explosion: deny, build: deny, fall-damage: deny, potion-splash: deny,
+-----8<-----
+[03:30:34] > tps
+    tps
+    [04:30:32 INFO]: TPS from last 1m, 5m, 15m: 19.8, 19.9, 19.9
+[03:30:36] > list
+    list
+    [04:30:34 INFO]: There are 5 of a max of 500 players online: Leogaus123, .Qweaxxy, Medium10, Philextreme, LJ_7
+[03:30:37] waited 1s

@@ -1,71 +1,19 @@
-run 52894162600 – afk check
+run 52894308986 – notes
 
-[03:29:25] server state: running, ram 3.2 GB, disk 65.3 GB
-[03:29:27] > execute in minecraft:afk run forceload add -20 7
-    execute in minecraft:afk run forceload add -20 7
-    [04:29:26 INFO]: Marked chunk [-2, 0] in minecraft:afk to be force loaded
-[03:29:31] waited 4s
-    [04:29:29 INFO]: HELPER ✚ vyxorv: holy
-[03:29:33] > execute in minecraft:afk positioned -19.5 65 7.5 run data get entity @e[distance=..4,limit=1,sort=nearest] Pos
-    execute in minecraft:afk positioned -19.5 65 7.5 run data get entity @e[distance=..4,limit=1,sort=nearest] Pos
-    [04:29:32 INFO]: Interaction has the following entity data: [-19.5d, 65.0d, 7.5d]
-[03:29:35] > execute in minecraft:afk positioned -19.5 65 7.5 if entity @e[distance=..5]
-    execute in minecraft:afk positioned -19.5 65 7.5 if entity @e[distance=..5]
-    [04:29:33 INFO]: Test passed. Count: 10
-[03:29:36] > execute in minecraft:afk run time query daytime
-    execute in minecraft:afk run time query daytime
-    [04:29:35 INFO]: The time is 14700
-    [04:29:35 INFO]: HELPER ✚ vyxorv: mogged the last 1
-[03:29:38] > rg flag -w afk __global__ -h 3
-    rg flag -w afk __global__ -h 3
-    [04:29:37 INFO]: Too few arguments.
-    [04:29:37 INFO]: /region flag [-e] <id> <flag> [-w world] [-g group] [value]
-[03:29:40] > mv info afk
-    mv info afk
-    [04:29:38 INFO]: ---- World Info: afk ----
-    [04:29:38 INFO]: World Key: minecraft:afk
-    [04:29:38 INFO]: World Name: afk
-    [04:29:38 INFO]: World Alias: empty
-    [04:29:38 INFO]: World UID: e9619ef2-0fc0-442d-815e-d520ce38c6f8
-    [04:29:38 INFO]: Game Mode: SURVIVAL
-    [04:29:38 INFO]: Difficulty: HARD
-    [04:29:38 INFO]: Spawn Location: X: 0 Y: -60 Z: 0 P: 0 Y: 0
-    [04:29:38 INFO]: Respawn World: empty
-    [04:29:38 INFO]: Bed Respawn: true
-    [04:29:38 INFO]: Anchor Respawn: true
-    [04:29:38 INFO]: Seed: -8378600005659620014
-    [04:29:38 INFO]: Environment: NORMAL
-    [04:29:38 INFO]: World Type: FLAT
-    [04:29:38 INFO]: Biome: empty
-    [04:29:38 INFO]: Generator: empty
-    [04:29:38 INFO]: Generator Settings: empty
-    [04:29:38 INFO]: Generate Structures: false
-    [04:29:38 INFO]: Auto Load: true
-    [04:29:38 INFO]: Keep Spawn In Memory: false
-    [04:29:38 INFO]: Entry Fee: FREE!
-    [04:29:38 INFO]: World Scale: 1.0
-    [04:29:38 INFO]: Weather Enabled: true
-    [04:29:38 INFO]: Allow Flight: false
-    [04:29:38 INFO]: Grant Advancements: true
-    [04:29:38 INFO]: Auto Heal: true
-    [04:29:38 INFO]: Hunger Depletes: true
-    [04:29:38 INFO]: PVP Enabled: true
-    [04:29:38 INFO]: Portal Form: ALL
-    [04:29:38 INFO]: Player Limit: -1
-    [04:29:38 INFO]: World Blacklist: empty
-[03:29:41] waited 1s
-[03:29:42] > execute in minecraft:afk run forceload remove -20 7
-    execute in minecraft:afk run forceload remove -20 7
-    [04:29:41 INFO]: Unmarked chunk [-2, 0] in minecraft:afk for force loading
-[03:29:44] > sr
-    sr
-    [04:29:43 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 12:00 (in 7 hours 30 minutes)
-[03:29:46] > shield status
-    shield status
-    [04:29:44 INFO]: SHIELD » Protection is active.
-    [04:29:44 INFO]: Connections per second: 0 (peak 7)
-    [04:29:44 INFO]: Accepted: 22, refused: 0
-    [04:29:44 INFO]: Blocked: 0, trusted: 236, logging in: 0
-[03:29:47] waited 1s
-[03:29:47] api GET /backups
-{"object":"list","data":[{"object":"backup","attributes":{"uuid":"d0b92902-9ac0-4920-9d2b-5f62fad2095b","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-27 04:07:34","ignored_files":[],"checksum":"sha1:2e4faf996f5150ffafefa4d967a68ac4c74cf313","bytes":50734033632,"created_at":"2026-12-27T04:07:34+01:00","completed_at":"2026-12-27T04:17:07+01:00"}},{"object":"backup","attributes":{"uuid":"535d363f-1708-4286-b1dc-d797e8dca098","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-28 04:07:35","ignored_files":[],"checksum":"sha1:b5702ed6a24a4eef0de6f79a2901c3ebc250af7a","bytes":50901142825,"created_at":"2026-12-28T04:07:35+01:00","completed_at":"2026-12-28T04:16:48+01:00"}},{"object":"backup","attributes":{"uuid":"ecd4a739-e7c5-4d92-a99c-a25c70ec6341","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-29 04:07:33","ignored_files":[],"checksum":"sha1:9da923c747c2da9637026e349cb1d9059e3c6e23","bytes":50978219298,"created_at":"2026-12-29T04:07:33+01:00","completed_at":"2026-12-29T04:21:20+01:00"}},{"object":"backup","attributes":{"uuid":"8433f474-b5ac-4c90-9264-2136c9847e8a","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-30 04:07:34","ignored_files":[],"checksum":"sha1:ce011c54d5a751723ea2c83f7446e2ea7e7a3fd9","bytes":51037276171,"created_at":"2026-12-30T04:07:34+01:00","completed_at":"2026-12-30T04:18:44+01:00"}},{"object":"backup","attributes":{"uuid":"0467091e-5eb5-4bd3-87cf-52b9bae5ba87","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-31 04:07:32","ignored_files":[],"checksum":"sha1:141640d1534856d751a21cd7bb558ec7b28438cc","bytes":51082606769,"created_at":"2026-12-31T04:07:32+01:00","completed_at":"2026-12-31T04:25:36+01:00"}}],"meta":{"backup_count":5,"pagination":{"total":5,"count":5,"per_page":20,"current_page":1,"total_pages":1,"links":{}}}}
+[03:30:31] server state: running, ram 3.3 GB, disk 65.3 GB
+[03:30:32] replace /claude-board/fuzed.md: Stand: 31\.12\.2026, 03:58 -> Stand: 31.12.2026, 04:32
+[03:30:32] replace /claude-board/fuzed.md: - 31\.12\. 03:53 `ChickenSMPWorldLoader[^\n]* -> - 31.12. 04:27 Neue AFK-Welt läuft, sie heißt weiter `afk` (alte Welt: `afk-alt-2026-12-31-0427`). Bitte nicht ankündigen. `ChickenSMPWorldLoader` ist jetzt 1.1.0.
+- 31.12. 04:27 `ChickenSMPShield-1.1.0.jar` fehlte und ist wieder drin.
+[03:30:32] read /plugins/WorldGuard/worlds/afk/regions.yml (257 chars, grep build|pvp|invincible)
+-----8<-----
+            invincible: allow, snow-fall: deny, ice-melt: deny, leaf-decay: deny,
+            chorus-fruit-teleport: deny, lighter: deny, pvp: deny, block-place: deny,
+            creeper-explosion: deny, build: deny, fall-damage: deny, potion-splash: deny,
+-----8<-----
+[03:30:34] > tps
+    tps
+    [04:30:32 INFO]: TPS from last 1m, 5m, 15m: 19.8, 19.9, 19.9
+[03:30:36] > list
+    list
+    [04:30:34 INFO]: There are 5 of a max of 500 players online: Leogaus123, .Qweaxxy, Medium10, Philextreme, LJ_7
+[03:30:37] waited 1s
