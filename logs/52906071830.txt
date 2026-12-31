@@ -1,0 +1,4 @@
+run 52906071830 – configs for sr.helper and jr.mod
+
+[05:06:54] server state: running, ram 3.2 GB, disk 65.3 GB
+[05:06:54] ERROR GET /files/contents?file=undefined -> 500 {"errors":[{"code":"DaemonConnectionException","status":"500","detail":"There was an error while communicating with the machine running this server. This error has been logged, please try again. (code: 500) (request_id: 86f83403-e6e8-4e8a-bd87-1a99ac0d3c6b)"}]}
