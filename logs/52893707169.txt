@@ -1,0 +1,29 @@
+run 52893707169 – shield + restart
+
+[03:26:01] server state: running, ram 5.0 GB, disk 65.3 GB
+[03:26:03] /plugins/ChickenSMPShield-1.1.0.jar: 30026 bytes, arrived unchanged
+[03:26:03] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/d9ba7280b7064341eeca95d72227e95c230db84f/files/Shield.jar -> /plugins/ChickenSMPShield-1.1.0.jar
+[03:26:06] waited 3s
+[03:26:07] sha1 /plugins/ChickenSMPShield-1.1.0.jar 4ff9513276172b67e2bec65179c23fd2faf0a300 30026
+[03:26:07] ls /plugins/ChickenSMPWorldLoader
+             851  2026-12-31T03:53  swap.yml
+             290  2026-12-28T16:57  config.yml.bak-2026-12-28-spawn2
+             301  2026-12-28T16:57  config.yml
+           14788  2026-12-31T03:53  afk2-src.zip
+         1126951  2026-12-31T03:53  afk-neu.zip
+[03:26:09] > sr start 1m
+    [04:26:07 INFO]: MINIGAMES » HOT ZONE starts at /spawn in 10s! Stand inside the moving circle!
+    sr start 1m
+    [04:26:07 INFO]: 
+    [04:26:07 INFO]: RESTART » The server restarts in 1 minute.
+    [04:26:07 INFO]: 
+    [04:26:07 INFO]: [ChickenSMPRestart] Manual restart in 1 minute.
+[03:26:10] waited 1s
+[03:26:11] > sr
+    sr
+    [04:26:10 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 12:00 (in 7 hours 33 minutes) (skipped)
+    [04:26:10 INFO]: RESTART » A restart is running: 58 seconds left.
+    [04:26:10 INFO]: LJ_7 lost connection: Disconnected
+    [04:26:10 INFO]: [voicechat] Disconnecting client LJ_7
+    [04:26:10 INFO]: [-] vyxorv
+[03:26:12] waited 1s
