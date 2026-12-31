@@ -1,0 +1,11 @@
+run 52892648059 – restart
+
+[03:17:19] server state: running, ram 4.9 GB, disk 65.3 GB
+[03:17:19] renamed /plugins/ChickenSMPWorldLoader/swap.yml.ready -> swap.yml
+[03:17:21] > sr start 5m
+    sr start 5m
+    [04:17:20 INFO]: 
+    [04:17:20 INFO]: RESTART » The server restarts in 5 minutes.
+    [04:17:20 INFO]: 
+    [04:17:20 INFO]: [ChickenSMPRestart] Manual restart in 5 minutes.
+[03:17:22] waited 1s
