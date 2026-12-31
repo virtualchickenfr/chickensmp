@@ -1,0 +1,266 @@
+run 52997429833 – advancement messages off
+
+[16:13:44] server state: running, ram 8.6 GB, disk 65.4 GB
+[16:13:46] > execute in minecraft:spawn2 run gamerule show_advancement_messages false
+    execute in minecraft:spawn2 run gamerule show_advancement_messages false
+    [17:13:45 INFO]: Gamerule show_advancement_messages is now set to: false
+[16:13:47] waited 1s
+[16:13:49] > execute in minecraft:afk run gamerule show_advancement_messages false
+    execute in minecraft:afk run gamerule show_advancement_messages false
+    [17:13:47 INFO]: Gamerule show_advancement_messages is now set to: false
+    [17:13:48 INFO]: 2acceike issued server command: /ec
+[16:13:50] waited 1s
+[16:13:52] > execute in minecraft:event_lobby run gamerule show_advancement_messages false
+    execute in minecraft:event_lobby run gamerule show_advancement_messages false
+    [17:13:50 INFO]: Gamerule show_advancement_messages is now set to: false
+[16:13:53] waited 1s
+[16:13:54] > execute in minecraft:chickensmp_duels run gamerule show_advancement_messages false
+    execute in minecraft:chickensmp_duels run gamerule show_advancement_messages false
+    [17:13:53 INFO]: Gamerule show_advancement_messages is now set to: false
+[16:13:55] waited 1s
+[16:13:56] log /logs/latest.log (23499 chars, grep ^\[15:(2|3[0-5]).*(Premium account verified|UUID of player|Registered cracked|\[[+-]\] |ANTI|SHIELD|banned|kick))
+-----8<-----
+[15:20:53] [Netty Epoll IO #0/INFO]: [ChickenSMPAuth] Premium account verified: Magenta_Ice (f504daf9-f9ad-4c28-a8ce-cd0191c32f69)
+[15:20:53] [User Authenticator #47/INFO]: UUID of player Magenta_Ice is f504daf9-f9ad-4c28-a8ce-cd0191c32f69
+[15:21:02] [Server thread/INFO]: [+] Magenta_Ice
+[15:21:47] [Netty Epoll IO #2/INFO]: [ChickenSMPAuth] Premium account verified: ItzNezy (68f1bd89-6481-4769-b2b4-6ac7c992076e)
+[15:21:47] [User Authenticator #47/INFO]: UUID of player ItzNezy is 68f1bd89-6481-4769-b2b4-6ac7c992076e
+[15:21:55] [Netty Epoll IO #2/INFO]: [ChickenSMPAuth] Premium account verified: ConsoleClientDoG (83e7b394-ccba-4df0-9124-6dc6cb9c998e)
+[15:21:55] [User Authenticator #47/INFO]: UUID of player ConsoleClientDoG is 83e7b394-ccba-4df0-9124-6dc6cb9c998e
+[15:21:55] [Server thread/INFO]: [+] ConsoleClientDoG
+[15:22:09] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: cdLynxb32 (6fe82414-64c8-442f-a432-353f81be41d1)
+[15:22:09] [User Authenticator #47/INFO]: UUID of player cdLynxb32 is 6fe82414-64c8-442f-a432-353f81be41d1
+[15:22:10] [Server thread/INFO]: [+] cdLynxb32
+[15:22:11] [Server thread/INFO]: [+] ItzNezy
+[15:22:15] [Server thread/INFO]: [-] cdLynxb32
+[15:22:16] [Netty Epoll IO #3/INFO]: [ChickenSMPAuth] Premium account verified: ravanaGrimuw1 (649f9fa9-1574-4872-bc7a-1ab942b2d405)
+[15:22:16] [User Authenticator #47/INFO]: UUID of player ravanaGrimuw1 is 649f9fa9-1574-4872-bc7a-1ab942b2d405
+[15:22:16] [Server thread/INFO]: [+] ravanaGrimuw1
+[15:22:21] [Server thread/INFO]: [-] ConsoleClientDoG
+[15:22:21] [Server thread/INFO]: CHICKENSMP AC » ConsoleClientDoG was permanently banned by Chicken_PVP. (gng) #JUS94D
+[15:22:22] [Server thread/INFO]: [ChickenSMPAC-plus] Removed ConsoleClientDoG from /sus (banned).
+[15:22:25] [Netty Epoll IO #0/INFO]: [ChickenSMPAuth] Premium account verified: cdLynxb32 (6fe82414-64c8-442f-a432-353f81be41d1)
+[15:22:26] [User Authenticator #47/INFO]: UUID of player cdLynxb32 is 6fe82414-64c8-442f-a432-353f81be41d1
+[15:22:26] [Server thread/INFO]: [+] cdLynxb32
+[15:22:26] [Server thread/INFO]: CHICKENSMP AC » ⚠ cdLynxb32 shares an IP with 1 banned account(s): ConsoleClientDoG
+[15:22:31] [Netty Epoll IO #2/INFO]: [ChickenSMPAuth] Premium account verified: EFAFlux0l3 (3daaa655-7b40-47c8-bee3-b391f29c78bc)
+[15:22:33] [User Authenticator #47/INFO]: UUID of player EFAFlux0l3 is 3daaa655-7b40-47c8-bee3-b391f29c78bc
+[15:22:34] [Server thread/INFO]: [+] EFAFlux0l3
+[15:22:34] [Server thread/INFO]: CHICKENSMP AC » ⚠ EFAFlux0l3 shares an IP with 1 banned account(s): ConsoleClientDoG
+[15:22:42] [Server thread/INFO]: [-] ravanaGrimuw1
+[15:22:42] [Server thread/INFO]: CHICKENSMP AC » ravanaGrimuw1 was banned for 1d by Chicken_PVP. (spawm) #D8CKHN
+[15:22:42] [Server thread/INFO]: [ChickenSMPAC-plus] Removed ravanaGrimuw1 from /sus (banned).
+[15:22:44] [Server thread/INFO]: [ChickenSMPAntiXray] ItzNezy: MODCHECK no answer
+[15:22:47] [Netty Epoll IO #0/INFO]: [ChickenSMPAuth] Premium account verified: byy80c (050f972e-dbd0-4576-ab7d-44fef6900763)
+[15:22:47] [User Authenticator #47/INFO]: UUID of player byy80c is 050f972e-dbd0-4576-ab7d-44fef6900763
+[15:22:48] [Server thread/INFO]: [+] byy80c
+[15:22:48] [Server thread/INFO]: CHICKENSMP AC » ⚠ byy80c shares an IP with 2 banned account(s): ravanaGrimuw1, ConsoleClientDoG
+[15:22:53] [Server thread/INFO]: [-] Magenta_Ice
+[15:22:53] [Server thread/INFO]: [-] cdLynxb32
+[15:22:53] [Server thread/INFO]: [-] EFAFlux0l3
+[15:22:53] [Server thread/INFO]: [-] byy80c
+[15:22:53] [Server thread/INFO]: CHICKENSMP AC » EFAFlux0l3 was IP-banned by Chicken_PVP. (Breaking the server rules) #W4DSHG
+[15:23:08] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: EFAFlux0l3 (3daaa655-7b40-47c8-bee3-b391f29c78bc)
+[15:23:08] [User Authenticator #47/INFO]: UUID of player EFAFlux0l3 is 3daaa655-7b40-47c8-bee3-b391f29c78bc
+[15:23:08] [Server thread/INFO]: CHICKENSMP AC » EFAFlux0l3 tried to join but is banned. #W4DSHG
+[15:23:17] [Netty Epoll IO #3/INFO]: [ChickenSMPAuth] Premium account verified: ConsoleClientDoG (83e7b394-ccba-4df0-9124-6dc6cb9c998e)
+[15:23:17] [User Authenticator #47/INFO]: UUID of player ConsoleClientDoG is 83e7b394-ccba-4df0-9124-6dc6cb9c998e
+[15:23:17] [Server thread/INFO]: CHICKENSMP AC » ConsoleClientDoG tried to join but is banned. #JUS94D
+[15:23:27] [Netty Epoll IO #3/INFO]: [ChickenSMPAuth] Premium account verified: Dusk_Dolphin (39590b1a-d5e5-4cd5-baf3-204759c58487)
+[15:23:27] [User Authenticator #47/INFO]: UUID of player Dusk_Dolphin is 39590b1a-d5e5-4cd5-baf3-204759c58487
+[15:23:33] [Server thread/INFO]: [+] Dusk_Dolphin
+[15:23:33] [Server thread/INFO]: CHICKENSMP AC » ⚠ Dusk_Dolphin shares an IP with 2 banned account(s): ConsoleClientDoG, EFAFlux0l3
+[15:23:34] [Netty Epoll IO #2/INFO]: [ChickenSMPAuth] Premium account verified: Wolf2979 (1c87a839-430e-4256-a2d4-c6a295a2fec8)
+[15:23:34] [User Authenticator #47/INFO]: UUID of player Wolf2979 is 1c87a839-430e-4256-a2d4-c6a295a2fec8
+[15:23:34] [Server thread/INFO]: [+] Wolf2979
+[15:23:34] [Server thread/INFO]: CHICKENSMP AC » ⚠ Wolf2979 shares an IP with 2 banned account(s): ConsoleClientDoG, EFAFlux0l3
+[15:23:44] [Server thread/INFO]: [-] Wolf2979
+[15:23:44] [Server thread/INFO]: CHICKENSMP AC » Wolf2979 was permanently banned by Chicken_PVP. (Breaking the server rules) #572GZW
+[15:23:44] [Server thread/INFO]: [ChickenSMPAC-plus] Removed Wolf2979 from /sus (banned).
+[15:23:50] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: ravanaWingdot (b201df96-1cf5-423b-9130-e8382076d012)
+[15:23:51] [User Authenticator #47/INFO]: UUID of player ravanaWingdot is b201df96-1cf5-423b-9130-e8382076d012
+[15:23:51] [Server thread/INFO]: [+] ravanaWingdot
+[15:23:51] [Server thread/INFO]: CHICKENSMP AC » ⚠ ravanaWingdot shares an IP with 3 banned account(s): Wolf2979, ConsoleClientDoG, EFAFlux0l3
+[15:24:04] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: byy80c (050f972e-dbd0-4576-ab7d-44fef6900763)
+[15:24:04] [User Authenticator #47/INFO]: UUID of player byy80c is 050f972e-dbd0-4576-ab7d-44fef6900763
+[15:24:04] [Server thread/INFO]: [+] byy80c
+[15:24:04] [Server thread/INFO]: CHICKENSMP AC » ⚠ byy80c shares an IP with 4 banned account(s): Wolf2979, ConsoleClientDoG, EFAFlux0l3, ravanaGrimuw1
+[15:24:06] [Server thread/INFO]: [-] ravanaWingdot
+[15:24:06] [Server thread/INFO]: CHICKENSMP AC » ravanaWingdot was permanently banned by Chicken_PVP. (Breaking the server rules) #ZNSTG4
+[15:24:10] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: EFAVoid2z5 (568402d0-d868-4bda-a916-63e45570e160)
+[15:24:10] [User Authenticator #47/INFO]: UUID of player EFAVoid2z5 is 568402d0-d868-4bda-a916-63e45570e160
+[15:24:11] [Server thread/INFO]: [+] EFAVoid2z5
+[15:24:11] [Server thread/INFO]: CHICKENSMP AC » ⚠ EFAVoid2z5 shares an IP with 4 banned account(s): ravanaWingdot, Wolf2979, ConsoleClientDoG, EFAFlux0l3
+[15:24:20] [Server thread/INFO]: [-] byy80c
+[15:24:20] [Server thread/INFO]: CHICKENSMP AC » byy80c was permanently banned by Chicken_PVP. (Breaking the server rules) #T4476E
+[15:24:23] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: ConsoleClientBiJ (6c6a51d5-9bdd-4a1e-91c0-dddc063f0ca3)
+[15:24:23] [User Authenticator #47/INFO]: UUID of player ConsoleClientBiJ is 6c6a51d5-9bdd-4a1e-91c0-dddc063f0ca3
+[15:24:24] [Server thread/INFO]: [+] ConsoleClientBiJ
+[15:24:24] [Server thread/INFO]: CHICKENSMP AC » ⚠ ConsoleClientBiJ shares an IP with 5 banned account(s): byy80c, ravanaWingdot, Wolf2979, ConsoleClientDoG, EFAFlux0l3
+[15:24:29] [Server thread/INFO]: [-] EFAVoid2z5
+[15:24:29] [Server thread/INFO]: CHICKENSMP AC » EFAVoid2z5 was permanently banned by Chicken_PVP. (Breaking the server rules) #YQGV7J
+[15:24:29] [Server thread/INFO]: [ChickenSMPAC-plus] Removed EFAVoid2z5 from /sus (banned).
+[15:24:32] [Netty Epoll IO #2/INFO]: [ChickenSMPAuth] Premium account verified: byy80c (050f972e-dbd0-4576-ab7d-44fef6900763)
+[15:24:32] [User Authenticator #47/INFO]: UUID of player byy80c is 050f972e-dbd0-4576-ab7d-44fef6900763
+[15:24:32] [Server thread/INFO]: CHICKENSMP AC » byy80c tried to join but is banned. #T4476E
+[15:24:32] [Netty Epoll IO #3/INFO]: [ChickenSMPAuth] Premium account verified: ManuOG (cf0c4a89-cbfe-403c-9c8e-d37480d2273a)
+[15:24:32] [User Authenticator #47/INFO]: UUID of player ManuOG is cf0c4a89-cbfe-403c-9c8e-d37480d2273a
+[15:24:39] [Netty Epoll IO #3/INFO]: [ChickenSMPAuth] Premium account verified: EFAVoid2z5 (568402d0-d868-4bda-a916-63e45570e160)
+[15:24:39] [User Authenticator #47/INFO]: UUID of player EFAVoid2z5 is 568402d0-d868-4bda-a916-63e45570e160
+[15:24:39] [Server thread/INFO]: [-] ConsoleClientBiJ
+[15:24:39] [Server thread/INFO]: [-] Dusk_Dolphin
+[15:24:39] [Server thread/INFO]: CHICKENSMP AC » ConsoleClientBiJ was IP-banned by Chicken_PVP. (Breaking the server rules) #4MJMLC
+[15:24:39] [Server thread/INFO]: CHICKENSMP AC » EFAVoid2z5 tried to join but is banned. #YQGV7J
+[15:24:57] [Server thread/INFO]: [+] ManuOG
+[15:24:59] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: ConsoleClientBiJ (6c6a51d5-9bdd-4a1e-91c0-dddc063f0ca3)
+[15:24:59] [User Authenticator #47/INFO]: UUID of player ConsoleClientBiJ is 6c6a51d5-9bdd-4a1e-91c0-dddc063f0ca3
+[15:24:59] [Server thread/INFO]: CHICKENSMP AC » ConsoleClientBiJ tried to join but is banned. #4MJMLC
+[15:25:05] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: cdLynxb32 (6fe82414-64c8-442f-a432-353f81be41d1)
+[15:25:06] [User Authenticator #47/INFO]: UUID of player cdLynxb32 is 6fe82414-64c8-442f-a432-353f81be41d1
+[15:25:06] [Server thread/INFO]: [+] cdLynxb32
+[15:25:06] [Server thread/INFO]: CHICKENSMP AC » ⚠ cdLynxb32 shares an IP with 5 banned account(s): ConsoleClientBiJ, byy80c, ConsoleClientDoG, EFAFlux0l3, ravanaGrimuw1
+[15:25:17] [Server thread/INFO]: [-] cdLynxb32
+[15:25:17] [Server thread/INFO]: CHICKENSMP AC » cdLynxb32 was IP-banned by Chicken_PVP. (Breaking the server rules) #26P6EZ
+[15:25:29] [Netty Epoll IO #3/INFO]: [ChickenSMPAuth] Premium account verified: cdLynxb32 (6fe82414-64c8-442f-a432-353f81be41d1)
+[15:25:29] [User Authenticator #47/INFO]: UUID of player cdLynxb32 is 6fe82414-64c8-442f-a432-353f81be41d1
+[15:25:29] [Server thread/INFO]: CHICKENSMP AC » cdLynxb32 tried to join but is banned. #26P6EZ
+[15:25:40] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: PublicLogs0145 (7582ebd4-5641-4cf8-8fdb-570d7fabd9de)
+[15:25:40] [User Authenticator #47/INFO]: UUID of player PublicLogs0145 is 7582ebd4-5641-4cf8-8fdb-570d7fabd9de
+[15:25:40] [Server thread/INFO]: CHICKENSMP AC » PublicLogs0145 tried to join but is banned. #26P6EZ
+[15:26:02] [Server thread/INFO]: _EMK4_ issued server command: /kick Klopps_der_Mops
+[15:26:02] [Server thread/INFO]: [-] Klopps_der_Mops
+[15:26:02] [Server thread/INFO]: CHICKENSMP AC » Klopps_der_Mops was kicked by _EMK4_. (Breaking the server rules)
+[15:26:08] [Netty Epoll IO #2/INFO]: [ChickenSMPAuth] Premium account verified: Klopps_der_Mops (c1fc1a66-44ed-4a0b-8b37-1fd18f193073)
+[15:26:08] [User Authenticator #47/INFO]: UUID of player Klopps_der_Mops is c1fc1a66-44ed-4a0b-8b37-1fd18f193073
+[15:26:09] [Server thread/INFO]: [+] Klopps_der_Mops
+[15:26:31] [Server thread/INFO]: [-] Chicken
+[15:26:42] [Server thread/INFO]: _EMK4_ issued server command: /kick gonner
+[15:26:43] [Netty Epoll IO #0/INFO]: [ChickenSMPAuth] Premium account verified: Chicken_PVP (8aae6529-3b81-4583-b85a-dc5da92c6ddd)
+[15:26:43] [User Authenticator #47/INFO]: UUID of player Chicken_PVP is 8aae6529-3b81-4583-b85a-dc5da92c6ddd
+[15:26:47] [Server thread/INFO]: [+] Chicken
+[15:26:51] [Netty Epoll IO #0/INFO]: [ChickenSMPAuth] Premium account verified: PublicLogs0145 (7582ebd4-5641-4cf8-8fdb-570d7fabd9de)
+[15:26:51] [User Authenticator #47/INFO]: UUID of player PublicLogs0145 is 7582ebd4-5641-4cf8-8fdb-570d7fabd9de
+[15:26:56] [Server thread/INFO]: [+] PublicLogs0145
+[15:26:56] [Server thread/INFO]: CHICKENSMP AC » ⚠ PublicLogs0145 shares an IP with 2 banned account(s): cdLynxb32, ConsoleClientBiJ
+[15:27:14] [Netty Epoll IO #0/INFO]: [ChickenSMPAuth] Premium account verified: Wolf2979 (1c87a839-430e-4256-a2d4-c6a295a2fec8)
+[15:27:14] [User Authenticator #47/INFO]: UUID of player Wolf2979 is 1c87a839-430e-4256-a2d4-c6a295a2fec8
+[15:27:14] [Server thread/INFO]: CHICKENSMP AC » Wolf2979 tried to join but is banned. #572GZW
+[15:27:19] [Server thread/INFO]: [ChickenSMPAntiXray] Chicken_PVP: MODCHECK no answer
+[15:27:23] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: ravanaGrimuw1 (649f9fa9-1574-4872-bc7a-1ab942b2d405)
+[15:27:23] [User Authenticator #47/INFO]: UUID of player ravanaGrimuw1 is 649f9fa9-1574-4872-bc7a-1ab942b2d405
+[15:27:23] [Server thread/INFO]: CHICKENSMP AC » ravanaGrimuw1 tried to join but is banned. #D8CKHN
+[15:27:32] [Server thread/INFO]: _EMK4_ issued server command: /kick dreaaaaammmaaa
+[15:27:32] [Server thread/INFO]: [-] Gonner
+[15:27:32] [Server thread/INFO]: CHICKENSMP AC » dreaaaaammmaaa was kicked by _EMK4_. (Breaking the server rules)
+[15:27:39] [Netty Epoll IO #3/INFO]: [ChickenSMPAuth] Premium account verified: dreaaaaammmaaa (0a72bc98-7557-41ae-92d0-df44e6015723)
+[15:27:39] [User Authenticator #47/INFO]: UUID of player dreaaaaammmaaa is 0a72bc98-7557-41ae-92d0-df44e6015723
+[15:27:40] [Netty Epoll IO #0/INFO]: [ChickenSMPAuth] Premium account verified: lomlSwiftv6h (8ce31025-7d35-4e07-841c-4ba323651829)
+[15:27:40] [User Authenticator #47/INFO]: UUID of player lomlSwiftv6h is 8ce31025-7d35-4e07-841c-4ba323651829
+[15:27:41] [Server thread/INFO]: [+] lomlSwiftv6h
+[15:27:41] [Server thread/INFO]: CHICKENSMP AC » ⚠ lomlSwiftv6h shares an IP with 2 banned account(s): ravanaGrimuw1, Wolf2979
+[15:27:43] [Server thread/INFO]: [+] Gonner
+[15:27:57] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: ravanaWildfb9 (c27bcf5c-e46a-48ea-b72c-fb92feee4abf)
+[15:27:57] [User Authenticator #47/INFO]: UUID of player ravanaWildfb9 is c27bcf5c-e46a-48ea-b72c-fb92feee4abf
+[15:27:59] [Server thread/INFO]: [+] ravanaWildfb9
+[15:27:59] [Server thread/INFO]: CHICKENSMP AC » ⚠ ravanaWildfb9 shares an IP with 2 banned account(s): ravanaGrimuw1, Wolf2979
+[15:28:02] [Server thread/INFO]: [-] ravanaWildfb9
+[15:28:14] [Netty Epoll IO #0/INFO]: [ChickenSMPAuth] Premium account verified: cdPulsetwg (e5aa5a0e-978a-4ec8-b2f3-6a977f71488c)
+[15:28:14] [User Authenticator #47/INFO]: UUID of player cdPulsetwg is e5aa5a0e-978a-4ec8-b2f3-6a977f71488c
+[15:28:14] [Server thread/INFO]: [+] cdPulsetwg
+[15:28:14] [Server thread/INFO]: CHICKENSMP AC » ⚠ cdPulsetwg shares an IP with 2 banned account(s): ravanaGrimuw1, Wolf2979
+[15:28:30] [Netty Epoll IO #2/INFO]: [ChickenSMPAuth] Premium account verified: cartiBolt3el (7af7fe6a-aaf5-4300-9d0c-995095959596)
+[15:28:30] [User Authenticator #47/INFO]: UUID of player cartiBolt3el is 7af7fe6a-aaf5-4300-9d0c-995095959596
+[15:28:31] [Server thread/INFO]: [+] cartiBolt3el
+[15:28:31] [Server thread/INFO]: CHICKENSMP AC » ⚠ cartiBolt3el shares an IP with 2 banned account(s): ravanaGrimuw1, Wolf2979
+[15:28:34] [Server thread/INFO]: [-] cartiBolt3el
+[15:28:38] [Server thread/INFO]: _EMK4_ issued server command: /kick Klopps_der_Mops
+[15:28:38] [Server thread/INFO]: [-] Klopps_der_Mops
+[15:28:38] [Server thread/INFO]: CHICKENSMP AC » Klopps_der_Mops was kicked by _EMK4_. (Breaking the server rules)
+[15:28:46] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: cartiBolt3el (7af7fe6a-aaf5-4300-9d0c-995095959596)
+[15:28:46] [User Authenticator #47/INFO]: UUID of player cartiBolt3el is 7af7fe6a-aaf5-4300-9d0c-995095959596
+[15:28:46] [Server thread/INFO]: [+] cartiBolt3el
+[15:28:46] [Server thread/INFO]: CHICKENSMP AC » ⚠ cartiBolt3el shares an IP with 2 banned account(s): ravanaGrimuw1, Wolf2979
+[15:28:51] [Netty Epoll IO #2/INFO]: [ChickenSMPAuth] Premium account verified: Klopps_der_Mops (c1fc1a66-44ed-4a0b-8b37-1fd18f193073)
+[15:28:51] [User Authenticator #47/INFO]: UUID of player Klopps_der_Mops is c1fc1a66-44ed-4a0b-8b37-1fd18f193073
+[15:28:52] [Server thread/INFO]: [+] Klopps_der_Mops
+[15:28:58] [Netty Epoll IO #0/INFO]: [ChickenSMPAuth] Premium account verified: DarkClouds58 (00470b23-4a6a-4e80-93ff-8c8329c93a9f)
+[15:28:58] [User Authenticator #47/INFO]: UUID of player DarkClouds58 is 00470b23-4a6a-4e80-93ff-8c8329c93a9f
+[15:28:59] [Server thread/INFO]: [+] DarkClouds58
+[15:28:59] [Server thread/INFO]: CHICKENSMP AC » ⚠ DarkClouds58 shares an IP with 2 banned account(s): ravanaGrimuw1, Wolf2979
+[15:29:03] [Server thread/INFO]: _EMK4_ issued server command: /kick Klopps_der_Mops
+[15:29:03] [Server thread/INFO]: [-] Klopps_der_Mops
+[15:29:03] [Server thread/INFO]: CHICKENSMP AC » Klopps_der_Mops was kicked by _EMK4_. (Breaking the server rules)
+[15:29:04] [Netty Epoll IO #0/INFO]: [ChickenSMPAuth] Premium account verified: btc_percrujfats7 (301dc7be-2106-4796-9c6b-72f1ca03c0f4)
+[15:29:04] [User Authenticator #47/INFO]: UUID of player btc_percrujfats7 is 301dc7be-2106-4796-9c6b-72f1ca03c0f4
+[15:29:05] [Server thread/INFO]: [+] btc_percrujfats7
+[15:29:05] [Server thread/INFO]: CHICKENSMP AC » ⚠ btc_percrujfats7 shares an IP with 2 banned account(s): ravanaGrimuw1, Wolf2979
+[15:29:06] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: Klopps_der_Mops (c1fc1a66-44ed-4a0b-8b37-1fd18f193073)
+[15:29:06] [User Authenticator #47/INFO]: UUID of player Klopps_der_Mops is c1fc1a66-44ed-4a0b-8b37-1fd18f193073
+[15:29:07] [Server thread/INFO]: [+] Klopps_der_Mops
+[15:29:18] [Netty Epoll IO #0/INFO]: [ChickenSMPAuth] Premium account verified: G00nIronotxCat (8d7bdb07-73ba-4727-bfc8-20b3cc0f867e)
+[15:29:18] [User Authenticator #47/INFO]: UUID of player G00nIronotxCat is 8d7bdb07-73ba-4727-bfc8-20b3cc0f867e
+[15:29:18] [Server thread/INFO]: [ChickenSMPAntiXray] cartiBolt3el: MODCHECK no answer
+[15:29:19] [Server thread/INFO]: [+] G00nIronotxCat
+[15:29:19] [Server thread/INFO]: CHICKENSMP AC » ⚠ G00nIronotxCat shares an IP with 2 banned account(s): ravanaGrimuw1, Wolf2979
+[15:29:22] [Server thread/INFO]: [-] G00nIronotxCat
+[15:29:24] [Netty Epoll IO #0/INFO]: [ChickenSMPAuth] Premium account verified: cdGoldb5i (d71fd9df-f8e4-42c9-a89b-b8c0d655ea22)
+[15:29:24] [User Authenticator #47/INFO]: UUID of player cdGoldb5i is d71fd9df-f8e4-42c9-a89b-b8c0d655ea22
+[15:29:24] [Server thread/INFO]: [+] cdGoldb5i
+[15:29:24] [Server thread/INFO]: CHICKENSMP AC » ⚠ cdGoldb5i shares an IP with 2 banned account(s): ravanaGrimuw1, Wolf2979
+[15:29:34] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: G00nIronotxCat (8d7bdb07-73ba-4727-bfc8-20b3cc0f867e)
+[15:29:34] [User Authenticator #47/INFO]: UUID of player G00nIronotxCat is 8d7bdb07-73ba-4727-bfc8-20b3cc0f867e
+[15:29:34] [Server thread/INFO]: [+] G00nIronotxCat
+[15:29:34] [Server thread/INFO]: CHICKENSMP AC » ⚠ G00nIronotxCat shares an IP with 2 banned account(s): ravanaGrimuw1, Wolf2979
+[15:30:06] [Server thread/INFO]: [ChickenSMPAntiXray] G00nIronotxCat: MODCHECK no answer
+[15:30:14] [Server thread/INFO]: [ChickenSMPAntiXray] lomlSwiftv6h: MODCHECK no answer
+[15:30:47] [Server thread/INFO]: [ChickenSMPAntiXray] cdPulsetwg: MODCHECK no answer
+[15:31:00] [Server thread/INFO]: [-] cdPulsetwg
+[15:31:00] [Server thread/INFO]: CHICKENSMP AC » cdPulsetwg was banned for 1m by 2acceike. (Breaking the server rules) #WMAJ6E
+[15:31:00] [Server thread/INFO]: [ChickenSMPAC-plus] Removed cdPulsetwg from /sus (banned).
+[15:31:06] [Server thread/INFO]: [ChickenSMPAntiXray] cdGoldb5i: MODCHECK no answer
+[15:31:10] [Server thread/INFO]: [-] cdGoldb5i
+[15:31:10] [Server thread/INFO]: CHICKENSMP AC » cdGoldb5i was banned for 1m by 2acceike. (Breaking the server rules) #FCYVVL
+[15:31:10] [Server thread/INFO]: [ChickenSMPAC-plus] Removed cdGoldb5i from /sus (banned).
+[15:31:18] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: cdCoreakq (321e7ed6-d973-4d02-9969-c2978a43d9af)
+[15:31:18] [User Authenticator #48/INFO]: UUID of player cdCoreakq is 321e7ed6-d973-4d02-9969-c2978a43d9af
+[15:31:19] [Server thread/INFO]: [+] cdCoreakq
+[15:31:19] [Server thread/INFO]: CHICKENSMP AC » ⚠ cdCoreakq shares an IP with 4 banned account(s): cdGoldb5i, cdPulsetwg, ravanaGrimuw1, Wolf2979
+[15:31:32] [Server thread/INFO]: [ChickenSMPAntiXray] DarkClouds58: MODCHECK no answer
+[15:31:38] [Server thread/INFO]: [ChickenSMPAntiXray] btc_percrujfats7: MODCHECK no answer
+[15:31:39] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: cdPulsetwg (e5aa5a0e-978a-4ec8-b2f3-6a977f71488c)
+[15:31:39] [User Authenticator #48/INFO]: UUID of player cdPulsetwg is e5aa5a0e-978a-4ec8-b2f3-6a977f71488c
+[15:31:39] [Server thread/INFO]: CHICKENSMP AC » cdPulsetwg tried to join but is banned. #WMAJ6E
+[15:32:01] [Server thread/INFO]: [-] ManuOG
+[15:32:05] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: DarkCloudBearc4g (3b8d610f-b41c-4b0e-a8e5-5479043c2ca7)
+[15:32:05] [User Authenticator #48/INFO]: UUID of player DarkCloudBearc4g is 3b8d610f-b41c-4b0e-a8e5-5479043c2ca7
+[15:32:06] [Server thread/INFO]: [+] DarkCloudBearc4g
+[15:32:06] [Server thread/INFO]: CHICKENSMP AC » ⚠ DarkCloudBearc4g shares an IP with 3 banned account(s): cdGoldb5i, ravanaGrimuw1, Wolf2979
+[15:32:10] [Server thread/INFO]: [-] DarkCloudBearc4g
+[15:32:12] [Netty Epoll IO #3/INFO]: [ChickenSMPAuth] Premium account verified: CortexCloud1bh (dbf696bd-a62c-46aa-aa74-7a95e1b34a6c)
+[15:32:12] [User Authenticator #48/INFO]: UUID of player CortexCloud1bh is dbf696bd-a62c-46aa-aa74-7a95e1b34a6c
+[15:32:13] [Server thread/INFO]: [+] CortexCloud1bh
+[15:32:13] [Server thread/INFO]: CHICKENSMP AC » ⚠ CortexCloud1bh shares an IP with 2 banned account(s): ravanaGrimuw1, Wolf2979
+[15:32:24] [Server thread/INFO]: [-] CortexCloud1bh
+[15:32:24] [Server thread/INFO]: CHICKENSMP AC » CortexCloud1bh was banned for 1m by 2acceike. (Breaking the server rules) #WLLWYB
+[15:32:25] [Netty Epoll IO #0/INFO]: [ChickenSMPAuth] Premium account verified: cdIron0n4 (095274b3-4e0f-4ed6-91a7-a9faf889a102)
+[15:32:25] [User Authenticator #48/INFO]: UUID of player cdIron0n4 is 095274b3-4e0f-4ed6-91a7-a9faf889a102
+[15:32:26] [Server thread/INFO]: [+] cdIron0n4
+[15:32:26] [Server thread/INFO]: CHICKENSMP AC » ⚠ cdIron0n4 shares an IP with 3 banned account(s): CortexCloud1bh, ravanaGrimuw1, Wolf2979
+[15:32:28] [Server thread/INFO]: [-] G00nIronotxCat
+[15:32:28] [Server thread/INFO]: CHICKENSMP AC » G00nIronotxCat was banned for 1m by 2acceike. (Breaking the server rules) #G9SMRD
+[15:32:31] [Netty Epoll IO #2/INFO]: [ChickenSMPAuth] Premium account verified: EFABlademq9 (2bc42226-9e78-4d8b-aea5-a28e772e962d)
+[15:32:31] [User Authenticator #48/INFO]: UUID of player EFABlademq9 is 2bc42226-9e78-4d8b-aea5-a28e772e962d
+[15:32:31] [Server thread/INFO]: [+] EFABlademq9
+[15:32:31] [Server thread/INFO]: CHICKENSMP AC » ⚠ EFABlademq9 shares an IP with 4 banned account(s): CortexCloud1bh, G00nIronotxCat, ravanaGrimuw1, Wolf2979
+[15:33:07] [Server thread/INFO]: [-] CoGo3105
+[15:33:52] [Server thread/INFO]: [ChickenSMPAntiXray] cdCoreakq: MODCHECK no answer
+[15:34:59] [Server thread/INFO]: [ChickenSMPAntiXray] cdIron0n4: MODCHECK no answer
+[15:35:04] [Server thread/INFO]: [ChickenSMPAntiXray] EFABlademq9: MODCHECK no answer
+[15:35:35] [Netty Epoll IO #1/INFO]: [ChickenSMPAuth] Premium account verified: Bennybua (0e7f18da-76db-4164-9f3b-d52592bde7cd)
+[15:35:35] [User Authenticator #49/INFO]: UUID of player Bennybua is 0e7f18da-76db-4164-9f3b-d52592bde7cd
+[15:35:37] [Server thread/INFO]: [+] Bennybua
+-----8<-----
+[16:13:58] > list
+    list
+    [17:13:56 INFO]: There are 20 of a max of 500 players online: Z4QO, .VentedOx8995, DuckWhitAKnife, Medium10, Qwer1234545, ItzNezy, Bre4z87, Linus3103, ninja6752, 2acceike, Bennybua, .Wtapper2804, Philextreme, ItzPinguTime, Porschegt3rs_13, CarbonCPVP, Chicken_PVP, Jandorxx, Fischpower11, ilyashh
+[16:13:59] waited 1s
