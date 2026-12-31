@@ -1,80 +1,20 @@
-run 53030081124 – board + first sales
+run 53030342952 – wait for the first sale
 
-[20:03:45] server state: running, ram 7.6 GB, disk 65.4 GB
-[20:03:45] replace [object Object]: GET /files/contents?file=%5Bobject%20Object%5D -> 500 {"errors":[{"code":"DaemonConnectionException","status":"500","det
-[20:03:47] > updates reload
-    updates reload
-    [21:03:45 INFO]: UPDATES » Loaded 20 updates.
-[20:05:02] waited 75s
-    [21:03:51 INFO]: Klopps_der_Mops issued server command: /spawn
-    [21:04:02 INFO]: Philextreme issued server command: /kit
-    [21:04:12 INFO]: [ChickenSMPAuth] Premium account verified: LJ_7 (e92e911c-9651-4d28-b9d4-b04df28abbf3)
-    [21:04:12 INFO]: UUID of player LJ_7 is e92e911c-9651-4d28-b9d4-b04df28abbf3
-    [21:04:18 INFO]: DuckWhitAKnife issued server command: /kits
-    [21:04:19 INFO]: Klopps_der_Mops issued server command: /ah
-    [21:04:28 INFO]: [+] vyxorv
-    [21:04:28 INFO]: LJ_7[/x.x.x.x:55957] logged in with entity id 4393928 at ([Spawn2]-33.45013110745761, 60.30215920989383, 60.20170624484522)
-    [21:04:28 INFO]: [voicechat] Received secret request of LJ_7 (20)
-    [21:04:28 INFO]: [voicechat] Sent secret to LJ_7
-    [21:04:28 INFO]: [voicechat] Successfully authenticated player e92e911c-9651-4d28-b9d4-b04df28abbf3
-    [21:04:29 INFO]: DuckWhitAKnife issued server command: /kits
-    [21:04:29 INFO]: Klopps_der_Mops issued server command: /rtp
-    [21:04:29 INFO]: [voicechat] Successfully validated connection of player e92e911c-9651-4d28-b9d4-b04df28abbf3
-    [21:04:29 INFO]: [voicechat] Player LJ_7 (e92e911c-9651-4d28-b9d4-b04df28abbf3) successfully connected to voice chat
-    [21:04:30 INFO]: Klopps_der_Mops issued server command: /rtp world
-    [21:04:33 INFO]: LJ_7 issued server command: /ec
-    [21:04:40 INFO]: Klopps_der_Mops issued server command: /rtp
-    [21:04:41 INFO]: Klopps_der_Mops issued server command: /rtp world
-    [21:04:43 INFO]: Philextreme issued server command: /kit
-    [21:04:46 INFO]: Philextreme issued server command: /kit
-    [21:04:48 INFO]: LJ_7 issued server command: /shop
-    [21:04:59 INFO]: Philextreme issued server command: /kit
-    [21:05:01 INFO]: DuckWhitAKnife issued server command: /sell
-[20:05:04] log /logs/latest.log (5119 chars, grep OrderSell\]|Exception|Order\] )
+[20:05:39] server state: running, ram 7.6 GB, disk 65.4 GB
+[20:13:59] not seen within 500s: OrderSell\]
+[20:14:02] waited 3s
+[20:14:03] log /logs/latest.log (893 chars, grep OrderSell\])
 -----8<-----
-[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loading 4 libraries... please wait
-[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar
-[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
-[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/xerial/sqlite-jdbc/x.x.x.x/sqlite-jdbc-3.47.1.0.jar
-[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
-[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/com/google/protobuf/protobuf-java/4.26.1/protobuf-java-4.26.1.jar
-[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-sync/5.3.0/mongodb-driver-sync-5.3.0.jar
-[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/mongodb/bson/5.3.0/bson-5.3.0.jar
-[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-core/5.3.0/mongodb-driver-core-5.3.0.jar
-[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/mongodb/bson-record-codec/5.3.0/bson-record-codec-5.3.0.jar
-[12:10:34] [Server thread/INFO]: [Order] Loading server plugin Order v1.0.24
-[12:10:45] [Server thread/INFO]: [Order] Enabling Order v1.0.24
-[12:10:45] [Server thread/INFO]: [Order] Connected to SQLite successfully.
-[12:10:45] [Folia Async Scheduler Thread #0/INFO]: [Order] Loaded 16 orders.
-[12:10:45] [Server thread/INFO]: [Order] Order v1.0.24 enabled.
-java.util.concurrent.TimeoutException: Login timed out
-[12:27:03] [Folia Async Scheduler Thread #37/ERROR]: [Order] CRITICAL: failed to persist collect of 64x for order 34a05a16-cc1e-4766-a445-d8570569353f after 5 attempts. In-memory state is authoritative; a restart before the DB catches up will re-expose these items.
-[12:27:03] [Folia Async Scheduler Thread #43/ERROR]: [Order] CRITICAL: failed to persist collect of 64x for order 34a05a16-cc1e-4766-a445-d8570569353f after 5 attempts. In-memory state is authoritative; a restart before the DB catches up will re-expose these items.
-[12:27:03] [Folia Async Scheduler Thread #28/ERROR]: [Order] CRITICAL: failed to persist collect of 64x for order 34a05a16-cc1e-4766-a445-d8570569353f after 5 attempts. In-memory state is authoritative; a restart before the DB catches up will re-expose these items.
-[12:27:03] [Folia Async Scheduler Thread #44/ERROR]: [Order] CRITICAL: failed to persist collect of 64x for order 34a05a16-cc1e-4766-a445-d8570569353f after 5 attempts. In-memory state is authoritative; a restart before the DB catches up will re-expose these items.
-[12:27:03] [Folia Async Scheduler Thread #40/ERROR]: [Order] CRITICAL: failed to persist collect of 64x for order 34a05a16-cc1e-4766-a445-d8570569353f after 5 attempts. In-memory state is authoritative; a restart before the DB catches up will re-expose these items.
-[12:27:03] [Folia Async Scheduler Thread #27/ERROR]: [Order] CRITICAL: failed to persist collect of 64x for order 34a05a16-cc1e-4766-a445-d8570569353f after 5 attempts. In-memory state is authoritative; a restart before the DB catches up will re-expose these items.
-[12:27:03] [Folia Async Scheduler Thread #39/ERROR]: [Order] CRITICAL: failed to persist collect of 64x for order 34a05a16-cc1e-4766-a445-d8570569353f after 5 attempts. In-memory state is authoritative; a restart before the DB catches up will re-expose these items.
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
-com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+[21:05:10] [Server thread/INFO]: [ChickenOrderSell] Philextreme: 8 TOTEM_OF_UNDYING to the order of qtqrs for $4,000 ($500 each, 10 ticks, order d50bcdfc-36b3-435c-a0d5-1966168b0622)
+[21:06:30] [Server thread/INFO]: [ChickenOrderSell] Philextreme: 3 TOTEM_OF_UNDYING to the order of qtqrs for $1,500 ($500 each, 11 ticks, order d50bcdfc-36b3-435c-a0d5-1966168b0622)
+[21:09:36] [Server thread/INFO]: [ChickenOrderSell] DB_ShadowGHG: 3 BONE to the order of Medium10 for $12 ($4 each, 9 ticks, order 394e9769-d17c-478c-92ee-40e38e216c94)
+[21:09:57] [Server thread/INFO]: [ChickenOrderSell] ItzNezy: 7 GUNPOWDER to the order of Philextreme for $7,000 ($1,000 each, 18 ticks, order b0dae9d0-92ef-4a09-950d-fa9d83ea3461)
+[21:09:57] [Server thread/INFO]: [ChickenOrderSell] ItzNezy: 4 TOTEM_OF_UNDYING to the order of qtqrs for $2,000 ($500 each, 18 ticks, order d50bcdfc-36b3-435c-a0d5-1966168b0622)
 -----8<-----
-[20:05:05] > papi parse --null N=%chickenordersell_items%_%chickenordersell_money%
+[20:14:05] > papi parse --null N=%chickenordersell_items%_%chickenordersell_money%
     papi parse --null N=%chickenordersell_items%_%chickenordersell_money%
-    [21:05:04 INFO]: N=0_0
-[20:05:06] waited 1s
+    [21:14:04 INFO]: N=25_14512
+[20:14:07] > tps
+    tps
+    [21:14:05 INFO]: TPS from last 1m, 5m, 15m: 20.0, 19.9, 19.9
+[20:14:08] waited 1s
