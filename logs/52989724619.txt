@@ -1,0 +1,4 @@
+run 52989724619 – luckperms after editor
+
+[15:22:01] server state: running, ram 7.6 GB, disk 65.4 GB
+[15:22:03] ERROR terminated
