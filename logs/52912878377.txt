@@ -1,0 +1,41 @@
+run 52912878377 – spear cooldown
+
+[06:03:30] server state: running, ram 4.7 GB, disk 65.3 GB
+[06:03:30] read /claude-board/carbon.md (24 chars, grep Stand|spear|Speer|cooldown)
+-----8<-----
+Stand: 29.12.2026, 14:17
+-----8<-----
+[06:03:31] ls /plugins/EconomyCore/economy
+    d       4096  2026-12-10T20:36  afk
+    d       4096  2026-12-22T22:38  announcement
+    d       4096  2026-12-10T20:36  bounty
+    d       4096  2026-12-31T06:08  chat
+    d       4096  2026-12-10T20:36  combat
+    d       4096  2026-12-10T20:36  homes
+    d       4096  2026-12-10T20:36  keyall
+    d       4096  2026-12-10T20:36  kits
+    d       4096  2026-12-10T20:36  leaderboard
+    d       4096  2026-12-28T07:59  menus
+    d       4096  2026-12-10T20:36  mythictools
+    d       4096  2026-12-10T20:36  pay
+    d       4096  2026-12-10T20:36  rtp
+    d       4096  2026-12-10T20:36  rtpqueue
+    d       4096  2026-12-10T20:36  rtpzone
+    d       4096  2026-12-10T20:36  sell
+    d       4096  2026-12-10T20:36  sellmulti
+    d       4096  2026-12-10T20:36  settings
+    d       4096  2026-12-30T14:55  shop
+    d       4096  2026-12-10T20:36  skins
+    d       4096  2026-12-10T20:36  spawn
+    d       4096  2026-12-10T20:36  stats
+    d       4096  2026-12-25T14:12  tags
+    d       4096  2026-12-10T20:36  team
+    d       4096  2026-12-10T20:36  tpa
+    d       4096  2026-12-10T20:36  util
+    d       4096  2026-12-23T15:00  worth
+[06:03:37] found /plugins/EconomyCore/economy/combat/messages.yml:9  action-bar-lunge: "&fLunge: &#FC0000%time%"
+[06:03:37] found /plugins/EconomyCore/economy/combat/config.yml:36  # Spear cooldown that only exists inside combat. "Lunge" is the 1.21.11 spear
+[06:03:37] found /plugins/EconomyCore/economy/combat/config.yml:38  # first-use-starts-cooldown model as pearl/trident: the first Lunge jab while
+[06:03:37] found /plugins/EconomyCore/economy/combat/config.yml:42  # Legitimate PvP knockback within 500ms is preserved. Outside of combat spears
+[06:03:37] found /plugins/EconomyCore/economy/combat/config.yml:44  lunge-cooldown:
+[06:04:31] find done: 145 files read, 5 lines
