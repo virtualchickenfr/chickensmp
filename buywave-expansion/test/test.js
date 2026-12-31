@@ -1,0 +1,30 @@
+// needs a local Paper server with PlaceholderAPI and a plugin whose /moneymanager logs "PAID <args>"; SRV = its folder, with a fifo "in" and out.log
+const m=require('mineflayer'),fs=require('fs');const S=process.env.SRV||'/tmp/srv';const w=t=>new Promise(r=>setTimeout(r,t));
+const c=s=>fs.appendFileSync(S+'/in',s+'\n');const log=()=>fs.readFileSync(S+'/out.log','utf8');const paid=()=>(log().match(/PAID .*/g)||[]);
+let bad=0;const ok=(n,v)=>{console.log((v?'ok   ':'FAIL ')+n);if(!v)bad++};
+const bot=n=>new Promise(r=>{const b=m.createBot({host:'127.0.0.1',port:25599,username:n,version:'1.21.11'});b.msgs=[];b.on('message',x=>b.msgs.push(x.toString()));b.on('error',e=>console.log(n,e.message));b.once('spawn',()=>r(b))});
+const J='/plugins/PlaceholderAPI/expansions/ChickenBuyWaveExpansion.jar';
+(async()=>{
+ const a=await bot('Admin1'),p=await bot('Play1'),q=await bot('Play2'),z=await bot('Play3');await w(1000);c('op Admin1');
+ fs.copyFileSync(__dirname+'/../target/ChickenBuyWaveExpansion.jar',S+J);c('papi reload');await w(3000);
+ const tab=async(b,t)=>{try{return (await b.tabComplete(t)).map(x=>x.match||x)}catch(e){return []}};
+ ok('admin sees the command',(await tab(a,'/buyw')).some(x=>x.includes('buywave')));
+ ok('player does not see it',!(await tab(p,'/buyw')).some(x=>x.includes('buywave')));
+ p.chat('/buywave');await w(700);ok('player can not start it',!log().includes('[BuyWave] started'));
+ p.chat('w');await w(500);ok('W without a wave pays nothing',paid().length===0);
+ a.chat('/buywave Play1 Immortal');await w(1000);
+ ok('announcement',p.msgs.some(x=>x.includes('Play1 just bought Immortal')));
+ a.chat('/buywave');await w(500);ok('second one is refused',a.msgs.some(x=>x.includes('already running')));
+ p.chat('w');q.chat('GG!');z.chat('what is going on');await w(1000);p.chat('gg');await w(500);
+ ok('W and GG paid once each',paid().length===2&&paid().some(x=>x==='PAID add Play1 1000000')&&paid().some(x=>x==='PAID add Play2 1000000'));
+ z.chat('g');await w(400);ok('other text pays nothing',paid().length===2);
+ z.chat('WWW gg');await w(700);ok('WWW gg counts',paid().length===3);
+ a.chat('/buywave stop');await w(700);ok('stop',p.msgs.some(x=>x.includes('3 players got $1,000,000')));
+ a.chat('w');await w(500);ok('nothing after the end',paid().length===3);
+ a.chat('/buywave');await w(700);p.chat('Gg');await w(700);ok('new wave pays again',paid().length===4&&p.msgs.some(x=>x.includes('Someone just supported')));
+ c('papi reload');await w(3000);c('papi reload');await w(3000);
+ c('buywave');await w(700);q.chat('w');await w(700);ok('still works once after reloads',paid().length===5);
+ const t0=Date.now();while(!/over, 1 players paid[\s\S]*over, 1 players paid/.test(log())&&Date.now()-t0<65000)await w(1000);
+ ok('ends by itself after 60 s',/over, 1 players paid[\s\S]*over, 1 players paid/.test(log()));
+ ok('no exceptions',!/Exception/.test(log().replace(/.*UnknownHost.*|.*IOException.*/g,'')));
+ console.log(p.msgs.slice(-14).join('\n'));console.log(bad?bad+' FAILED':'ALL PASSED');process.exit(bad)})();
