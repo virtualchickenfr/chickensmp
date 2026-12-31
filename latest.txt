@@ -1,86 +1,94 @@
-run 52905726814 – sr.helper
+run 52905886471 – jr.mod
 
-[05:04:02] server state: running, ram 3.2 GB, disk 65.3 GB
-[05:04:04] > lp export ranks-before-2026-12-31
-    lp export ranks-before-2026-12-31
-    [06:04:03 INFO]: [LP] EXPORT > Gathering group data...
-    [06:04:03 INFO]: [LP] EXPORT > Gathering track data...
-    [06:04:03 INFO]: [LP] EXPORT > Gathering user data...
-    [06:04:03 INFO]: [LP] EXPORT > Finding a list of unique users to export.
-    [06:04:03 INFO]: [LP] EXPORT > Found 44 unique users to export.
-    [06:04:03 INFO]: [LP] EXPORT > Finished gathering data, writing file...
-    [06:04:03 INFO]: [LP] Successfully exported to /home/container/plugins/LuckPerms/ranks-before-2026-12-31.json.gz.
-[05:04:10] waited 6s
-[05:04:12] > lp group jr.helper setweight 16
-    lp group jr.helper setweight 16
-    [06:04:11 INFO]: [LP] Set weight to 16 for group jr.helper.
-[05:04:13] waited 1s
-[05:04:15] > lp group jr.helper meta setprefix 16 "&#00FC00&lJR.HELPER ✚ &r"
-    lp group jr.helper meta setprefix 16 "&#00FC00&lJR.HELPER ✚ &r"
-    [06:04:14 INFO]: [LP] jr.helper had prefix 'JR.HELPER ✚ ' set at a priority of 16 in context global.
-[05:04:16] waited 1s
-[05:04:18] > lp group helper setweight 17
-    lp group helper setweight 17
-    [06:04:16 INFO]: [LP] Set weight to 17 for group helper.
-[05:04:19] waited 1s
-[05:04:20] > lp group helper meta setprefix 17 "&#00FC00&lHELPER ✚ &r"
-    lp group helper meta setprefix 17 "&#00FC00&lHELPER ✚ &r"
-    [06:04:19 INFO]: [LP] helper had prefix 'HELPER ✚ ' set at a priority of 17 in context global.
-[05:04:21] waited 1s
-[05:04:23] > lp creategroup sr.helper
-    lp creategroup sr.helper
-    [06:04:22 INFO]: [LP] sr.helper was successfully created.
-[05:04:24] waited 1s
-[05:04:26] > lp group sr.helper setweight 18
-    lp group sr.helper setweight 18
-    [06:04:24 INFO]: [LP] Set weight to 18 for group sr.helper.
-[05:04:27] waited 1s
-[05:04:29] > lp group sr.helper parent set helper
-    lp group sr.helper parent set helper
-    [06:04:27 INFO]: [LP] sr.helper had their existing parent groups cleared, and now only inherits helper in context global.
-[05:04:30] waited 1s
-[05:04:31] > lp group sr.helper meta setprefix 18 "&#00FC00&lSR.HELPER ✚ &r"
-    lp group sr.helper meta setprefix 18 "&#00FC00&lSR.HELPER ✚ &r"
-    [06:04:30 INFO]: [LP] sr.helper had prefix 'SR.HELPER ✚ ' set at a priority of 18 in context global.
-[05:04:32] waited 1s
-    [06:04:31 INFO]: [Geyser-Spigot] Player connected with username Qweaxxy (2259)
-    [06:04:31 INFO]: [Geyser-Spigot] Qweaxxy (logged in as: Qweaxxy) has connected to the Java server
-    [06:04:32 INFO]: [floodgate] Floodgate player logged in as .Qweaxxy joined (UUID: 00000000-0000-0000-0009-01f2909a2aec)
-    [06:04:32 INFO]: [+] .Qweaxxy
-    [06:04:32 INFO]: .Qweaxxy[/[x:x]:0] logged in with entity id 4608 at ([world]1531.3882, 698.1292073255138, -7906.3765)
-[05:04:34] > lp group sr.helper meta set npcrank "<#00FC00><b>SR.HELPER ✚</b> "
-    lp group sr.helper meta set npcrank "<#00FC00><b>SR.HELPER ✚</b> "
-    [06:04:32 INFO]: [LP] Set meta key 'npcrank' to 'SR.HELPER ✚ ' for sr.helper in context global.
-    [06:04:33 INFO]: Chicken_PVP issued server command: /invsee .Qweaxxy
-[05:04:35] waited 1s
-[05:04:37] > lp group sr.helper meta set scorerank "&#00FC00&lSR.HELPER ✚"
-    lp group sr.helper meta set scorerank "&#00FC00&lSR.HELPER ✚"
-    [06:04:35 INFO]: [LP] Set meta key 'scorerank' to 'SR.HELPER ✚' for sr.helper in context global.
-[05:04:38] waited 1s
-[05:04:39] > lp group sr.helper permission set chickensmpac.limit.sr-helper true
-    lp group sr.helper permission set chickensmpac.limit.sr-helper true
-    [06:04:38 INFO]: [LP] Set chickensmpac.limit.sr-helper to true for sr.helper in context global.
-[05:04:40] waited 1s
-    [06:04:39 WARN]: .Qweaxxy was kicked for floating too long!
-    [06:04:39 INFO]: .Qweaxxy lost connection: Flying is not enabled on this server
-    [06:04:39 INFO]: [Geyser-Spigot] Qweaxxy has disconnected from the Java server because of Flying is not enabled on this server
-    [06:04:39 INFO]: [floodgate] Floodgate player logged in as .Qweaxxy disconnected
-    [06:04:39 INFO]: [voicechat] Disconnecting client .Qweaxxy
-    [06:04:39 INFO]: [-] .Qweaxxy
-    [06:04:40 INFO]: Chicken_PVP issued server command: /ecsee .Qweaxxy
-[05:04:42] > lp group sr.helper permission set chickensmpac.invsee.use true
-    lp group sr.helper permission set chickensmpac.invsee.use true
-    [06:04:40 INFO]: [LP] Set chickensmpac.invsee.use to true for sr.helper in context global.
-[05:04:43] waited 1s
-[05:04:45] > lp group sr.helper permission set chickensmpac.tphere true
-    lp group sr.helper permission set chickensmpac.tphere true
-    [06:04:43 INFO]: [LP] Set chickensmpac.tphere to true for sr.helper in context global.
-[05:04:46] waited 1s
-[05:04:47] > lp group sr.helper permission set chickensmpac.tppos true
-    lp group sr.helper permission set chickensmpac.tppos true
-    [06:04:46 INFO]: [LP] Set chickensmpac.tppos to true for sr.helper in context global.
-[05:04:48] waited 1s
-[05:04:50] > lp group sr.helper permission set grim.history true
-    lp group sr.helper permission set grim.history true
-    [06:04:48 INFO]: [LP] Set grim.history to true for sr.helper in context global.
-[05:04:51] waited 1s
+[05:05:20] server state: running, ram 3.2 GB, disk 65.3 GB
+[05:05:22] > lp creategroup jr.mod
+    lp creategroup jr.mod
+    [06:05:21 INFO]: [LP] jr.mod was successfully created.
+[05:05:23] waited 1s
+[05:05:25] > lp group jr.mod setweight 19
+    lp group jr.mod setweight 19
+    [06:05:23 INFO]: [LP] Set weight to 19 for group jr.mod.
+[05:05:26] waited 1s
+[05:05:27] > lp group jr.mod parent set sr.helper
+    lp group jr.mod parent set sr.helper
+    [06:05:26 INFO]: [LP] jr.mod had their existing parent groups cleared, and now only inherits sr.helper in context global.
+[05:05:28] waited 1s
+[05:05:30] > lp group jr.mod parent add titan
+    lp group jr.mod parent add titan
+    [06:05:29 INFO]: [LP] jr.mod now inherits permissions from titan (Mythic) in context global.
+[05:05:31] waited 1s
+[05:05:33] > lp group jr.mod meta setprefix 19 "&#00A4FC&lJR.MOD ⚔ &r"
+    lp group jr.mod meta setprefix 19 "&#00A4FC&lJR.MOD ⚔ &r"
+    [06:05:31 INFO]: [LP] jr.mod had prefix 'JR.MOD ⚔ ' set at a priority of 19 in context global.
+[05:05:34] waited 1s
+[05:05:35] > lp group jr.mod meta set npcrank "<#00A4FC><b>JR.MOD ⚔</b> "
+    lp group jr.mod meta set npcrank "<#00A4FC><b>JR.MOD ⚔</b> "
+    [06:05:34 INFO]: [LP] Set meta key 'npcrank' to 'JR.MOD ⚔ ' for jr.mod in context global.
+[05:05:36] waited 1s
+[05:05:38] > lp group jr.mod meta set scorerank "&#00A4FC&lJR.MOD ⚔"
+    lp group jr.mod meta set scorerank "&#00A4FC&lJR.MOD ⚔"
+    [06:05:36 INFO]: [LP] Set meta key 'scorerank' to 'JR.MOD ⚔' for jr.mod in context global.
+[05:05:39] waited 1s
+[05:05:41] > lp group jr.mod permission set chickensmpac.limit.jr-moderator true
+    lp group jr.mod permission set chickensmpac.limit.jr-moderator true
+    [06:05:39 INFO]: [LP] Set chickensmpac.limit.jr-moderator to true for jr.mod in context global.
+[05:05:42] waited 1s
+[05:05:43] > lp group jr.mod permission set chickensmpac.ban true
+    lp group jr.mod permission set chickensmpac.ban true
+    [06:05:42 INFO]: [LP] Set chickensmpac.ban to true for jr.mod in context global.
+[05:05:44] waited 1s
+[05:05:46] > lp group jr.mod permission set chickensmpac.silent true
+    lp group jr.mod permission set chickensmpac.silent true
+    [06:05:44 INFO]: [LP] Set chickensmpac.silent to true for jr.mod in context global.
+[05:05:47] waited 1s
+[05:05:49] > lp group jr.mod permission set chickensmpac.randomtp true
+    lp group jr.mod permission set chickensmpac.randomtp true
+    [06:05:47 INFO]: [LP] Set chickensmpac.randomtp to true for jr.mod in context global.
+[05:05:50] waited 1s
+[05:05:51] > lp group jr.mod permission set chickensmpac.top true
+    lp group jr.mod permission set chickensmpac.top true
+    [06:05:50 INFO]: [LP] Set chickensmpac.top to true for jr.mod in context global.
+[05:05:52] waited 1s
+[05:05:54] > lp group jr.mod permission set chickensmp.enderchest.see true
+    lp group jr.mod permission set chickensmp.enderchest.see true
+    [06:05:52 INFO]: [LP] Set chickensmp.enderchest.see to true for jr.mod in context global.
+[05:05:55] waited 1s
+[05:05:57] > lp group jr.mod permission set grim.log true
+    lp group jr.mod permission set grim.log true
+    [06:05:55 INFO]: [LP] Set grim.log to true for jr.mod in context global.
+[05:05:58] waited 1s
+[05:05:59] > lp group mod parent add jr.mod
+    lp group mod parent add jr.mod
+    [06:05:58 INFO]: [LP] mod now inherits permissions from jr.mod in context global.
+[05:06:00] waited 1s
+[05:06:02] > lp group mod parent remove helper
+    lp group mod parent remove helper
+    [06:06:00 INFO]: [LP] mod no longer inherits permissions from helper in context global.
+[05:06:03] waited 1s
+[05:06:05] > lp track staff insert sr.helper 3
+    lp track staff insert sr.helper 3
+    [06:06:03 INFO]: [LP] Group sr.helper was inserted into track staff at position 3.
+    [06:06:03 INFO]: [LP] jr.helper ---> helper ---> sr.helper ---> mod ---> sr.mod ---> admin ---> manager ---> owner
+    [06:06:04 INFO]: [Geyser-Spigot] Player connected with username Qweaxxy (2259)
+    [06:06:04 INFO]: [Geyser-Spigot] Qweaxxy (logged in as: Qweaxxy) has connected to the Java server
+    [06:06:04 INFO]: [floodgate] Floodgate player logged in as .Qweaxxy joined (UUID: 00000000-0000-0000-0009-01f2909a2aec)
+    [06:06:04 INFO]: [+] .Qweaxxy
+    [06:06:04 INFO]: .Qweaxxy[/[x:x]:0] logged in with entity id 4862 at ([world]1531.3882, 690.662930555272, -7906.3765)
+[05:06:06] waited 1s
+[05:06:07] > lp track staff insert jr.mod 4
+    lp track staff insert jr.mod 4
+    [06:06:06 INFO]: [LP] Group jr.mod was inserted into track staff at position 4.
+    [06:06:06 INFO]: [LP] jr.helper ---> helper ---> sr.helper ---> jr.mod ---> mod ---> sr.mod ---> admin ---> manager ---> owner
+    [06:06:06 INFO]: Chicken_PVP issued server command: /tp .Qweaxxy Fuzed
+[05:06:08] waited 1s
+[05:06:10] > lp track staff info
+    lp track staff info
+    [06:06:08 INFO]: [LP] > Showing Track: staff
+    [06:06:08 INFO]: [LP] - Path: jr.helper ---> helper ---> sr.helper ---> jr.mod ---> mod ---> sr.mod ---> admin ---> manager ---> owner
+[05:06:11] waited 1s
+[05:06:12] > lp group mod parent info
+    lp group mod parent info
+    [06:06:11 INFO]: [LP] mod's Parents:  (page 1 of 1 - 2 entries)
+    [06:06:11 INFO]: > jr.mod 
+    [06:06:11 INFO]: > prestige 
+[05:06:13] waited 1s
