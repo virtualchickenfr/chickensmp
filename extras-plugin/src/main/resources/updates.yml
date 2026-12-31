@@ -2,6 +2,16 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2026-12-31f"
+    title: "FAIR KILLS"
+    date: "31 December 2026"
+    entries:
+      - icon: iron_sword
+        name: "NO MORE KILL FARMING"
+        text:
+          - "The same player only counts once every 10 minutes"
+          - "and 5 times a day, for kills, shards and bounties."
+          - "New players in their first 30 minutes do not count."
   - id: "2026-12-31e"
     title: "SMART SELLING"
     date: "31 December 2026"

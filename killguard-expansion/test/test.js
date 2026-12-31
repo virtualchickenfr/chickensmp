@@ -1,0 +1,26 @@
+// needs a Paper server with EconomyCore, ChickenSMPExtras, PlaceholderAPI and the built expansion
+const m=require('mineflayer'),fs=require('fs'),net=require('net');const s=t=>new Promise(r=>setTimeout(r,t));
+const D=process.env.SRV||'/tmp/srvo',PORT=+(process.env.PORT||25597);const con=c=>fs.appendFileSync(D+'/in',c+'\n');
+const log=()=>fs.readFileSync(D+'/out.log','utf8').replace(/\x1b\[[0-9;]*m/g,'');const ask=async c=>{const n=log().length;con(c);await s(600);return log().slice(n)};
+const set=async o=>{const f=D+'/plugins/PlaceholderAPI/config.yml';let t=fs.readFileSync(f,'utf8');for(const k in o)t=t.replace(new RegExp('(chickenkillguard:[\\s\\S]*?'+k+': ).*'),'$1'+o[k]);fs.writeFileSync(f,t);con('papi reload');await s(4000)};
+let fail=0;const ok=(n,v)=>{console.log(v?'ok  ':'FAIL',n);if(!v)fail++};
+const join=(n,ip)=>new Promise(r=>{const b=m.createBot({username:n,auth:'offline',version:'1.21.11',connect:c=>{const k=net.connect({host:'127.0.0.1',port:PORT,localAddress:ip});c.setSocket(k)}});b.said=[];b.on('messagestr',t=>{b.said.push(t);if(/count|KILLS|shards/i.test(t))console.log('   ',n,'<',t)});b.on('kicked',e=>console.log('kicked',JSON.stringify(e)));b.on('error',e=>console.log(e.message));b.once('spawn',()=>r(b))});
+const kills=async n=>+((await ask(`papi parse ${n} K=%economy_kills%;`)).match(/K=(\d+);/)||[])[1];
+const vanilla=async()=>{con('save-all');await s(900);let n=0;for(const f of fs.readdirSync(D+'/world/stats'))if(fs.statSync(D+'/world/stats/'+f).mtimeMs>T0)n+=JSON.parse(fs.readFileSync(D+'/world/stats/'+f)).stats['minecraft:custom']?.['minecraft:player_kills']||0;return n};const T0=Date.now();
+(async()=>{const id=Math.random().toString(36).slice(2,6),K='Kill'+id,V='Vic'+id,W='Wic'+id;
+ fs.rmSync(D+'/plugins/PlaceholderAPI/chickenkillguard.txt',{force:true});await set({'new-player-minutes':30,'same-victim-minutes':10,'same-victim-per-day':5});
+ const k=await join(K,'127.0.0.2'),v=await join(V,'127.0.0.3'),w=await join(W,'127.0.0.2');await s(2500);
+ const hit=async(a,b)=>{await s(700);con(`effect clear ${b}`);await s(100);con(`damage ${b} 1000 minecraft:player_attack by ${a}`);await s(900)};
+ const kill=async(b)=>{const x=await kills(K),y=await vanilla(K);k.said.length=0;await hit(K,b);await s(500);return [(await kills(K))-x,(await vanilla(K))-y]};
+ let r=await kill(V);ok('new player does not count '+r,r[0]==0&&r[1]==0&&k.said.some(t=>/still new here/.test(t)));
+ await set({'new-player-minutes':0});
+ r=await kill(V);ok('first kill counts '+r,r[0]==1&&r[1]==1);ok('shards for it',k.said.some(t=>/75 shards/.test(t)));
+ r=await kill(V);ok('same victim again does not count '+r,r[0]==0&&r[1]==0);ok('no shards',!k.said.some(t=>/shards/.test(t)));
+ r=await kill(W);ok('same connection does not count '+r,r[0]==0&&r[1]==0);
+ await set({'same-victim-minutes':0,'same-victim-per-day':3});
+ await kill(V);await kill(V);r=await kill(V);ok('daily limit, also after a reload '+r,r[0]==0);
+ const x=await kills(V);await hit(V,K);await s(500);ok('the other way round counts',(await kills(V))-x==1);
+ await set({'same-victim-minutes':10,'same-victim-per-day':5});con(`op ${W}`);await s(300);for(let i=0;i<10;i++)await kill(V);ok('staff is told',w.said.some(t=>/might be farming/.test(t)));con(`deop ${W}`);
+ await set({'same-victim-minutes':0,'same-victim-per-day':999});con('papi unregister chickenkillguard');await s(3000);r=await kill(V);ok('unloaded: counts like before '+r,r[0]==1);con('papi reload');
+ console.log(log().split('\n').filter(l=>/KillGuard|Exception/.test(l)).slice(0,14).join('\n').slice(0,2500));
+ console.log(fail?fail+' FAILED':'ALL PASSED');process.exit(fail)})();
