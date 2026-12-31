@@ -1,0 +1,166 @@
+run 52989934251 – staff track back
+
+[15:23:22] server state: running, ram 7.6 GB, disk 65.4 GB
+[15:23:24] > lp track staff insert sr.helper 3
+    lp track staff insert sr.helper 3
+    [16:23:22 INFO]: [LP] Group sr.helper was inserted into track staff at position 3.
+    [16:23:22 INFO]: [LP] jr.helper ---> helper ---> sr.helper ---> mod ---> sr.mod ---> admin ---> manager ---> owner
+[15:23:26] waited 2s
+    [16:23:24 INFO]: ItzPinguTime issued server command: /home
+[15:23:28] > lp track staff insert jr.mod 4
+    [16:23:26 INFO]: ItzNezy issued server command: /ec
+    lp track staff insert jr.mod 4
+    [16:23:26 INFO]: [LP] Group jr.mod was inserted into track staff at position 4.
+    [16:23:26 INFO]: [LP] jr.helper ---> helper ---> sr.helper ---> jr.mod ---> mod ---> sr.mod ---> admin ---> manager ---> owner
+[15:23:30] waited 2s
+[15:23:32] > lp track staff info
+    lp track staff info
+    [16:23:30 INFO]: [LP] > Showing Track: staff
+    [16:23:30 INFO]: [LP] - Path: jr.helper ---> helper ---> sr.helper ---> jr.mod ---> mod ---> sr.mod ---> admin ---> manager ---> owner
+    [16:23:31 INFO]: Dxmyzy issued server command: /shop
+[15:23:34] waited 2s
+    [16:23:32 INFO]: Klopps_der_Mops issued server command: /spawn
+[15:23:35] > lp listgroups 2
+    [16:23:33 INFO]: ItzNezy issued server command: /ec
+    lp listgroups 2
+    [16:23:34 INFO]: [LP] Showing group entries:    (page 2 of 3 - 24 entries)
+    [16:23:34 INFO]: [LP] Groups: (name, weight, tracks)
+    [16:23:34 INFO]: [LP] -  jr.mod - 19 - staff
+    [16:23:34 INFO]: [LP] -  sr.helper - 18 - staff
+    [16:23:34 INFO]: [LP] -  helper - 17 - staff
+    [16:23:34 INFO]: [LP] -  jr.helper - 16 - staff
+    [16:23:34 INFO]: [LP] -  famous (Famous) - 12
+    [16:23:34 INFO]: [LP] -  builder (Builder) - 11
+    [16:23:34 INFO]: [LP] -  designer (Designer) - 10
+    [16:23:34 INFO]: [LP] -  servermedia (MediaPlus) - 9
+    [16:23:35 INFO]: [ChickenSMPAdmin] [Log] ItzNezy placed a skeleton spawner at world;2549;96;2363
+[15:23:37] waited 2s
+    [16:23:36 INFO]: [ChickenSMPAdmin] [Log] ItzNezy stacked 5 onto skeleton spawner world;2549;96;2363 (now 6)
+    [16:23:36 INFO]: Chicken_PVP issued server command: /tp Carbon Chicken_PVP
+    [16:23:36 INFO]: [ChickenSMPAdmin] [Log] ItzNezy broke 6x skeleton spawner at world;2549;96;2363 (removed)
+[15:23:39] > lp listgroups 3
+    lp listgroups 3
+    [16:23:37 INFO]: [LP] Showing group entries:    (page 3 of 3 - 24 entries)
+    [16:23:37 INFO]: [LP] Groups: (name, weight, tracks)
+    [16:23:37 INFO]: [LP] -  media - 8
+    [16:23:37 INFO]: [LP] -  token (Token) - 7 - ranks
+    [16:23:37 INFO]: [LP] -  booster - 6
+    [16:23:37 INFO]: [LP] -  prestige (Immortal) - 5 - ranks
+    [16:23:37 INFO]: [LP] -  titan (Mythic) - 4 - ranks
+    [16:23:37 INFO]: [LP] -  elite - 3 - ranks
+    [16:23:37 INFO]: [LP] -  hero (Plus) - 2 - ranks
+    [16:23:37 INFO]: [LP] -  default - 0 - ranks
+    [16:23:38 INFO]: ItzNezy issued server command: /ec
+[15:23:41] waited 2s
+[15:23:43] > lp group sr.helper permission info
+    lp group sr.helper permission info
+    [16:23:41 INFO]: [LP] sr.helper's Permissions:  (page 1 of 1 - 6 entries)
+    [16:23:41 INFO]: > chickensmpac.invsee.use 
+    [16:23:41 INFO]: > chickensmpac.limit.sr-helper 
+    [16:23:41 INFO]: > chickensmpac.tphere 
+    [16:23:41 INFO]: > chickensmpac.tppos 
+    [16:23:41 INFO]: > grim.history 
+    [16:23:41 INFO]: > weight.18 
+    [16:23:42 INFO]: CarbonCPVP issued server command: /tp ItzPinguTime
+[15:23:45] waited 2s
+    [16:23:43 INFO]: ItzNezy issued server command: /home 4
+[15:23:46] > lp group jr.mod permission info
+    lp group jr.mod permission info
+    [16:23:45 INFO]: [LP] jr.mod's Permissions:  (page 1 of 1 - 8 entries)
+    [16:23:45 INFO]: > chickensmp.enderchest.see 
+    [16:23:45 INFO]: > chickensmpac.ban 
+    [16:23:45 INFO]: > chickensmpac.limit.jr-moderator 
+    [16:23:45 INFO]: > chickensmpac.randomtp 
+    [16:23:45 INFO]: > chickensmpac.silent 
+    [16:23:45 INFO]: > chickensmpac.top 
+    [16:23:45 INFO]: > grim.log 
+    [16:23:45 INFO]: > weight.19 
+    [16:23:46 INFO]: dreaaaaammmaaa issued server command: /sell
+[15:23:48] waited 2s
+    [16:23:47 INFO]: DuckWhitAKnife issued server command: /sell
+[15:23:50] > lp group sr.helper parent info
+    lp group sr.helper parent info
+    [16:23:49 INFO]: [LP] sr.helper's Parents:  (page 1 of 1 - 1 entries)
+    [16:23:49 INFO]: > helper 
+[15:23:52] waited 2s
+[15:23:54] > lp group jr.mod parent info
+    lp group jr.mod parent info
+    [16:23:52 INFO]: [LP] jr.mod's Parents:  (page 1 of 1 - 2 entries)
+    [16:23:52 INFO]: > sr.helper 
+    [16:23:52 INFO]: > titan 
+[15:23:56] waited 2s
+[15:23:58] > lp group mod parent info
+    lp group mod parent info
+    [16:23:56 INFO]: [LP] mod's Parents:  (page 1 of 1 - 2 entries)
+    [16:23:56 INFO]: > jr.mod 
+    [16:23:56 INFO]: > prestige 
+[15:24:00] waited 2s
+[15:24:01] > lp group sr.helper meta info
+    lp group sr.helper meta info
+    [16:24:00 INFO]: [LP] sr.helper's Prefixes
+    [16:24:00 INFO]: [LP] -> 18 - 'SR.HELPER ✚ ' (inherited from self) 
+    [16:24:00 INFO]: [LP] -> 17 - 'HELPER ✚ ' (inherited from helper) 
+    [16:24:00 INFO]: [LP] -> 16 - 'JR.HELPER ✚ ' (inherited from jr.helper) 
+    [16:24:00 INFO]: [LP] -> 3 - 'TITAN ❖ ' (inherited from elite) 
+    [16:24:00 INFO]: [LP] -> 2 - 'PLUS ✦ ' (inherited from hero) 
+    [16:24:00 INFO]: [LP] -> 1 - '' (inherited from default) 
+    [16:24:00 INFO]: [LP] sr.helper's Suffixes
+    [16:24:00 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from default) 
+    [16:24:00 INFO]: [LP] sr.helper's Meta
+    [16:24:00 INFO]: [LP] -> npcrank = 'SR.HELPER ✚ ' (inherited from self) 
+    [16:24:00 INFO]: [LP] -> scorerank = 'SR.HELPER ✚' (inherited from self) 
+    [16:24:00 INFO]: [LP] -> npcrank = 'HELPER ✚ ' (inherited from helper) 
+    [16:24:00 INFO]: [LP] -> scorerank = 'HELPER ✚' (inherited from helper) 
+    [16:24:00 INFO]: [LP] -> npcrank = 'JR.HELPER ✚ ' (inherited from jr.helper) 
+    [16:24:00 INFO]: [LP] -> scorerank = 'JR.HELPER ✚' (inherited from jr.helper) 
+    [16:24:00 INFO]: [LP] -> npcrank = 'TITAN ❖ ' (inherited from elite) 
+    [16:24:00 INFO]: [LP] -> scorerank = 'TITAN ❖' (inherited from elite) 
+    [16:24:00 INFO]: [LP] -> npcrank = 'PLUS ✦ ' (inherited from hero) 
+    [16:24:00 INFO]: [LP] -> scorerank = 'PLUS ✦' (inherited from hero) 
+    [16:24:00 INFO]: [LP] -> default = 'true' (inherited from default) 
+    [16:24:00 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from default) 
+    [16:24:00 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from default) 
+[15:24:03] waited 2s
+[15:24:05] > lp group jr.mod meta info
+    lp group jr.mod meta info
+    [16:24:03 INFO]: [LP] jr.mod's Prefixes
+    [16:24:03 INFO]: [LP] -> 19 - 'JR.MOD ⚔ ' (inherited from self) 
+    [16:24:03 INFO]: [LP] -> 18 - 'SR.HELPER ✚ ' (inherited from sr.helper) 
+    [16:24:03 INFO]: [LP] -> 17 - 'HELPER ✚ ' (inherited from helper) 
+    [16:24:03 INFO]: [LP] -> 16 - 'JR.HELPER ✚ ' (inherited from jr.helper) 
+    [16:24:03 INFO]: [LP] -> 4 - 'MYTHIC ✺ ' (inherited from titan) 
+    [16:24:03 INFO]: [LP] -> 3 - 'TITAN ❖ ' (inherited from elite) 
+    [16:24:03 INFO]: [LP] -> 2 - 'PLUS ✦ ' (inherited from hero) 
+    [16:24:03 INFO]: [LP] -> 1 - '' (inherited from default) 
+    [16:24:03 INFO]: [LP] jr.mod's Suffixes
+    [16:24:03 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from default) 
+    [16:24:03 INFO]: [LP] jr.mod's Meta
+    [16:24:03 INFO]: [LP] -> npcrank = 'JR.MOD ⚔ ' (inherited from self) 
+    [16:24:03 INFO]: [LP] -> scorerank = 'JR.MOD ⚔' (inherited from self) 
+    [16:24:03 INFO]: [LP] -> npcrank = 'SR.HELPER ✚ ' (inherited from sr.helper) 
+    [16:24:03 INFO]: [LP] -> scorerank = 'SR.HELPER ✚' (inherited from sr.helper) 
+    [16:24:03 INFO]: [LP] -> npcrank = 'HELPER ✚ ' (inherited from helper) 
+    [16:24:03 INFO]: [LP] -> scorerank = 'HELPER ✚' (inherited from helper) 
+    [16:24:03 INFO]: [LP] -> npcrank = 'JR.HELPER ✚ ' (inherited from jr.helper) 
+    [16:24:03 INFO]: [LP] -> scorerank = 'JR.HELPER ✚' (inherited from jr.helper) 
+    [16:24:03 INFO]: [LP] -> npcrank = 'TITAN ❖ ' (inherited from elite) 
+    [16:24:03 INFO]: [LP] -> scorerank = 'TITAN ❖' (inherited from elite) 
+    [16:24:03 INFO]: [LP] -> npcrank = 'PLUS ✦ ' (inherited from hero) 
+    [16:24:03 INFO]: [LP] -> scorerank = 'PLUS ✦' (inherited from hero) 
+    [16:24:03 INFO]: [LP] -> default = 'true' (inherited from default) 
+    [16:24:03 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from default) 
+    [16:24:03 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from default) 
+    [16:24:03 INFO]: [LP] -> npcrank = 'MYTHIC ✺ ' (inherited from titan) 
+    [16:24:03 INFO]: [LP] -> scorerank = 'MYTHIC ✺' (inherited from titan) 
+[15:24:07] waited 2s
+[15:24:09] > lp user lj_7 parent info
+    lp user lj_7 parent info
+    [16:24:07 INFO]: [LP] lj_7's Parents:  (page 1 of 1 - 5 entries)
+    [16:24:07 INFO]: > token 
+    [16:24:07 INFO]: -    expires in 6 days 3 hours 41 minutes 17 seconds
+    [16:24:07 INFO]: > helper 
+    [16:24:07 INFO]: -    expires in 3 days 15 hours 36 minutes 34 seconds
+    [16:24:07 INFO]: > default 
+    [16:24:07 INFO]: > jr.mod 
+    [16:24:07 INFO]: > sr.helper 
+[15:24:11] waited 2s

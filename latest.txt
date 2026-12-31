@@ -1,163 +1,166 @@
-run 52989803741 – luckperms after editor
+run 52989934251 – staff track back
 
-[15:22:28] server state: running, ram 7.6 GB, disk 65.4 GB
-[15:22:30] log /logs/latest.log (780 chars, grep ^\[16:(1[5-9]|2\d).*(\[LP\]|LuckPerms|webeditor|/lp ))
------8<-----
-[16:18:22] [Server thread/INFO]: Chicken_PVP issued server command: /lp editor
-[16:19:37] [Server thread/INFO]: Chicken_PVP issued server command: /lp applyedits lW9oODBXDv
-[16:20:04] [Server thread/INFO]: Chicken_PVP issued server command: /lp applyedits lW9oODBXDv --force
-[16:20:04] [luckperms-command-executor/INFO]: [LP] LOG > (Chicken_PVP) [G] (owner)
-[16:20:04] [luckperms-command-executor/INFO]: [LP] LOG > webeditor add rayguard.bypass true
-[16:20:04] [luckperms-command-executor/INFO]: [LP] LOG > (Chicken_PVP) [T] (staff)
-[16:20:04] [luckperms-command-executor/INFO]: [LP] LOG > webeditor remove sr.helper
-[16:20:04] [luckperms-command-executor/INFO]: [LP] LOG > (Chicken_PVP) [T] (staff)
-[16:20:04] [luckperms-command-executor/INFO]: [LP] LOG > webeditor remove jr.mod
------8<-----
-[15:22:31] > list
-    list
-    [16:22:30 INFO]: There are 17 of a max of 500 players online: Z4QO, .VentedOx8995, DuckWhitAKnife, ItzPinguTime, Philextreme, Fischpower11, Bennybua, Medium10, DB_ShadowGHG, .Qweaxxy, ItzNezy, Dxmyzy, ziadrown, dreaaaaammmaaa, xFvNoah, Chicken_PVP, Klopps_der_Mops
-[15:22:32] waited 1s
-[15:22:34] > lp listgroups
-    lp listgroups
-    [16:22:32 INFO]: [LP] Showing group entries:    (page 1 of 3 - 24 entries)
-    [16:22:33 INFO]: [LP] Groups: (name, weight, tracks)
-    [16:22:33 INFO]: [LP] -  owner - 200 - staff
-    [16:22:33 INFO]: [LP] -  chickensmp - 199
-    [16:22:33 INFO]: [LP] -  manager - 24 - staff
-    [16:22:33 INFO]: [LP] -  dev - 23
-    [16:22:33 INFO]: [LP] -  admin - 22 - staff
-    [16:22:33 INFO]: [LP] -  socialmedia (SocialMediaManager) - 21
-    [16:22:33 INFO]: [LP] -  sr.mod - 21 - staff
-    [16:22:33 INFO]: [LP] -  mod - 20 - staff
-[15:22:36] waited 2s
-[15:22:38] > lp track staff info
+[15:23:22] server state: running, ram 7.6 GB, disk 65.4 GB
+[15:23:24] > lp track staff insert sr.helper 3
+    lp track staff insert sr.helper 3
+    [16:23:22 INFO]: [LP] Group sr.helper was inserted into track staff at position 3.
+    [16:23:22 INFO]: [LP] jr.helper ---> helper ---> sr.helper ---> mod ---> sr.mod ---> admin ---> manager ---> owner
+[15:23:26] waited 2s
+    [16:23:24 INFO]: ItzPinguTime issued server command: /home
+[15:23:28] > lp track staff insert jr.mod 4
+    [16:23:26 INFO]: ItzNezy issued server command: /ec
+    lp track staff insert jr.mod 4
+    [16:23:26 INFO]: [LP] Group jr.mod was inserted into track staff at position 4.
+    [16:23:26 INFO]: [LP] jr.helper ---> helper ---> sr.helper ---> jr.mod ---> mod ---> sr.mod ---> admin ---> manager ---> owner
+[15:23:30] waited 2s
+[15:23:32] > lp track staff info
     lp track staff info
-    [16:22:36 INFO]: [LP] > Showing Track: staff
-    [16:22:36 INFO]: [LP] - Path: jr.helper ---> helper ---> mod ---> sr.mod ---> admin ---> manager ---> owner
-[15:22:40] waited 2s
-    [16:22:38 INFO]: ItzNezy issued server command: /home 4
-[15:22:41] > lp track ranks info
-    lp track ranks info
-    [16:22:40 INFO]: [ChickenSMPAuth] Premium account verified: CarbonCPVP (6a291609-f975-45de-98eb-6c5bc40cf258)
-    [16:22:40 INFO]: UUID of player CarbonCPVP is 6a291609-f975-45de-98eb-6c5bc40cf258
-    [16:22:40 INFO]: [LP] > Showing Track: ranks
-    [16:22:40 INFO]: [LP] - Path: default ---> hero ---> elite ---> titan ---> prestige ---> token
-[15:22:43] waited 2s
-[15:22:45] > lp log recent 1
-    lp log recent 1
-    [16:22:44 INFO]: [LP] Showing recent actions  (page 1 of 209)
-    [16:22:44 INFO]: [LP] #1 (2m 40s ago) (Chicken_PVP) [T] (staff)
-    [16:22:44 INFO]: [LP] > webeditor remove jr.mod
-    [16:22:44 INFO]: [LP] #2 (2m 40s ago) (Chicken_PVP) [T] (staff)
-    [16:22:44 INFO]: [LP] > webeditor remove sr.helper
-    [16:22:44 INFO]: [LP] #3 (2m 40s ago) (Chicken_PVP) [G] (owner)
-    [16:22:44 INFO]: [LP] > webeditor add rayguard.bypass true
-    [16:22:44 INFO]: [LP] #4 (1h 36m 10s ago) (Console) [U] (medium10)
-    [16:22:44 INFO]: [LP] > parent addtemp token 1w
-    [16:22:44 INFO]: [LP] #5 (1h 59m 14s ago) (Chicken_PVP) [U] (linus3103)
-    [16:22:44 INFO]: [LP] > parent set default
-    [16:22:44 INFO]: [LP] #6 (2h 3m 39s ago) (Chicken_PVP) [U] (_emk4_)
-    [16:22:44 INFO]: [LP] > parent add helper
-    [16:22:44 INFO]: [LP] #7 (3h 59m 40s ago) (Console) [U] (itzrealfinley)
-    [16:22:44 INFO]: [LP] > parent addtemp token 2w 6d 1h 2m 37s
-    [16:22:44 INFO]: [LP] #8 (8h 32m 13s ago) (Chicken_PVP) [U] (lj_7)
-    [16:22:44 INFO]: [LP] > parent add jr.mod
-    [16:22:44 INFO]: [LP] #9 (9h 14m 23s ago) (Chicken_PVP) [U] (lj_7)
-    [16:22:44 INFO]: [LP] > parent add sr.helper
-    [16:22:44 INFO]: [LP] #10 (10h 16m 38s ago) (Console) [T] (staff)
-    [16:22:44 INFO]: [LP] > insert jr.mod 4
-[15:22:48] waited 3s
-    [16:22:46 INFO]: [Geyser-Spigot] Player connected with username SlidTadpole4970 (2259)
-    [16:22:46 INFO]: [Geyser-Spigot] SlidTadpole4970 (logged in as: SlidTadpole4970) has connected to the Java server
-    [16:22:46 INFO]: [floodgate] Floodgate player logged in as .SlidTadpole4970 joined (UUID: 00000000-0000-0000-0009-01f5e8c7b1de)
-    [16:22:46 INFO]: [+] .SlidTadpole4970
-    [16:22:46 INFO]: .SlidTadpole4970[/x.x.x.x:0] logged in with entity id 2243469 at ([Spawn2]-7.41171, 73.5, 32.811657)
-    [16:22:48 INFO]: [+] Carbon
-    [16:22:48 INFO]: CarbonCPVP[/x.x.x.x:60271] logged in with entity id 2242643 at ([Spawn2]-5.844507534965707, 65.0, 8.886133055513891)
-[15:22:50] > lp log recent 2
-    lp log recent 2
-    [16:22:48 INFO]: [LP] Showing recent actions  (page 2 of 209)
-    [16:22:48 INFO]: [LP] #11 (10h 16m 45s ago) (Console) [T] (staff)
-    [16:22:48 INFO]: [LP] > insert sr.helper 3
-    [16:22:48 INFO]: [LP] #12 (10h 16m 48s ago) (Console) [G] (mod)
-    [16:22:48 INFO]: [LP] > parent remove helper
-    [16:22:48 INFO]: [LP] #13 (10h 16m 50s ago) (Console) [G] (mod)
-    [16:22:48 INFO]: [LP] > parent add jr.mod
-    [16:22:48 INFO]: [LP] #14 (10h 16m 53s ago) (Console) [G] (jr.mod)
-    [16:22:48 INFO]: [LP] > permission set grim.log true
-    [16:22:48 INFO]: [LP] #15 (10h 16m 56s ago) (Console) [G] (jr.mod)
-    [16:22:48 INFO]: [LP] > permission set chickensmp.enderchest.see true
-    [16:22:48 INFO]: [LP] #16 (10h 16m 58s ago) (Console) [G] (jr.mod)
-    [16:22:48 INFO]: [LP] > permission set chickensmpac.top true
-    [16:22:48 INFO]: [LP] #17 (10h 17m 1s ago) (Console) [G] (jr.mod)
-    [16:22:48 INFO]: [LP] > permission set chickensmpac.randomtp true
-    [16:22:48 INFO]: [LP] #18 (10h 17m 4s ago) (Console) [G] (jr.mod)
-    [16:22:48 INFO]: [LP] > permission set chickensmpac.silent true
-    [16:22:48 INFO]: [LP] #19 (10h 17m 6s ago) (Console) [G] (jr.mod)
-    [16:22:48 INFO]: [LP] > permission set chickensmpac.ban true
-    [16:22:48 INFO]: [LP] #20 (10h 17m 9s ago) (Console) [G] (jr.mod)
-    [16:22:48 INFO]: [LP] > permission set chickensmpac.limit.jr-moderator true
-    [16:22:49 INFO]: AURA » Owner CarbonCPVP joined. Write W in chat within 30s to get a reward.
-    [16:22:49 INFO]: [voicechat] Received secret request of CarbonCPVP (20)
-    [16:22:49 INFO]: [voicechat] Sent secret to CarbonCPVP
-    [16:22:50 INFO]: 
-    [16:22:50 INFO]:   ☬ OWNER ONLINE ☬
-    [16:22:50 INFO]:   CarbonCPVP just joined! Type W in the next 60s to get 100,000$!
-    [16:22:50 INFO]: 
-    [16:22:50 INFO]: ItzNezy issued server command: /rtp
-[15:22:53] waited 3s
-    [16:22:51 INFO]: ItzNezy issued server command: /rtp world
-    [16:22:51 INFO]: [voicechat] Successfully authenticated player 6a291609-f975-45de-98eb-6c5bc40cf258
-    [16:22:51 INFO]: TOKEN ✹ ItzNezy: w
-    [16:22:51 INFO]: ADMIN » Added $100K to ItzNezy. New balance: $123.98M.
-    [16:22:52 INFO]: MEDIA ▶ xFvNoah: W
-    [16:22:52 INFO]: ADMIN » Added $100K to xFvNoah. New balance: $292.24K.
-    [16:22:52 INFO]: [voicechat] Successfully validated connection of player 6a291609-f975-45de-98eb-6c5bc40cf258
-    [16:22:52 INFO]: [voicechat] Player CarbonCPVP (6a291609-f975-45de-98eb-6c5bc40cf258) successfully connected to voice chat
-    [16:22:52 INFO]: ADMIN » Added $100K to DB_ShadowGHG. New balance: $11.03M.
-    [16:22:52 INFO]: Klopps_der_Mops issued server command: /team
-[15:22:53] ls /plugins/LuckPerms
-            3160  2026-12-27T19:18  whitecheck2.json.gz
-            4850  2026-12-26T22:53  whitecheck.json.gz
-            5199  2026-12-21T14:37  undefined.json.gz
-            3114  2026-11-25T20:35  staff-2026-11-25b.json.gz
-            3218  2026-11-24T19:32  staff-2026-11-24.json.gz
-            5441  2026-12-21T14:26  rebuild-plan-2026-12-21-13-26.json.gz
-            2759  2026-11-22T16:05  ranks-check.json.gz
-            5387  2026-12-22T23:00  ranks-before-removal-2026-12-22.json.gz
-            3519  2026-12-18T22:26  ranks-before-plus-2026-12-18.json.gz
-            4910  2026-12-20T13:52  ranks-before-designer-2026-12-20.json.gz
-            5326  2026-12-31T06:04  ranks-before-2026-12-31.json.gz
-            3150  2026-12-11T16:02  ranks-before-2026-12-11.json.gz
-            2628  2026-11-22T16:03  ranks-after-step1.json.gz
-            4965  2026-12-20T13:53  ranks-after-designer-2026-12-20.json.gz
-            3040  2026-12-20T18:09  ranks-after-2026-12-20.json.gz
-            3036  2026-12-20T18:06  ranks-2026-12-20.json.gz
-            2385  2026-11-22T16:01  ranks-2026-11-22.json.gz
-            2097  2026-11-17T13:47  prefix-check2.json.gz
-            2084  2026-11-15T10:15  prefix-check.json.gz
-            2075  2026-11-14T18:27  perms-check.json.gz
-            2041  2026-11-14T17:36  perms-after-2026-11-14.json.gz
-            1066  2026-11-14T17:33  perms-2026-11-14.json.gz
-            2954  2026-12-17T18:07  owner-before-2026-12-17.json.gz
-            2528  2026-11-18T16:11  media-users.json.gz
-            2104  2026-11-18T16:11  media-check.json.gz
-           50822  2026-12-11T12:10  luckperms-h2-v2.trace.db
-         1150976  2026-12-31T16:20  luckperms-h2-v2.mv.db
-              53  2026-09-29T20:27  contexts.json
-           37469  2026-09-29T20:27  config.yml
-            3106  2026-12-10T14:51  cmdcheck.json.gz
-            3545  2026-11-22T19:09  chk1795370945370.json.gz
-            3545  2026-11-22T19:08  chk1795370923606.json.gz
-            3492  2026-11-22T19:08  chk1795370898626.json.gz
-            3518  2026-11-22T19:07  chk1795370846650.json.gz
-            3518  2026-11-22T17:11  chk1795363856800.json.gz
-            3519  2026-11-22T17:10  chk1795363799226.json.gz
-            3519  2026-11-22T16:46  chk1795362353595.json.gz
-            2862  2026-11-22T16:30  chk1795361424004.json.gz
-            2846  2026-11-22T16:19  chk1795360754583.json.gz
-            2835  2026-11-22T16:16  chk1795360550558.json.gz
-            3030  2026-12-12T22:00  caps-before-2026-12-12.json.gz
-           24540  2026-12-12T22:00  caps-before-2026-12-12.json
-    d       4096  2026-12-10T20:36  libs
-    d       4096  2026-12-10T20:37  translations
+    [16:23:30 INFO]: [LP] > Showing Track: staff
+    [16:23:30 INFO]: [LP] - Path: jr.helper ---> helper ---> sr.helper ---> jr.mod ---> mod ---> sr.mod ---> admin ---> manager ---> owner
+    [16:23:31 INFO]: Dxmyzy issued server command: /shop
+[15:23:34] waited 2s
+    [16:23:32 INFO]: Klopps_der_Mops issued server command: /spawn
+[15:23:35] > lp listgroups 2
+    [16:23:33 INFO]: ItzNezy issued server command: /ec
+    lp listgroups 2
+    [16:23:34 INFO]: [LP] Showing group entries:    (page 2 of 3 - 24 entries)
+    [16:23:34 INFO]: [LP] Groups: (name, weight, tracks)
+    [16:23:34 INFO]: [LP] -  jr.mod - 19 - staff
+    [16:23:34 INFO]: [LP] -  sr.helper - 18 - staff
+    [16:23:34 INFO]: [LP] -  helper - 17 - staff
+    [16:23:34 INFO]: [LP] -  jr.helper - 16 - staff
+    [16:23:34 INFO]: [LP] -  famous (Famous) - 12
+    [16:23:34 INFO]: [LP] -  builder (Builder) - 11
+    [16:23:34 INFO]: [LP] -  designer (Designer) - 10
+    [16:23:34 INFO]: [LP] -  servermedia (MediaPlus) - 9
+    [16:23:35 INFO]: [ChickenSMPAdmin] [Log] ItzNezy placed a skeleton spawner at world;2549;96;2363
+[15:23:37] waited 2s
+    [16:23:36 INFO]: [ChickenSMPAdmin] [Log] ItzNezy stacked 5 onto skeleton spawner world;2549;96;2363 (now 6)
+    [16:23:36 INFO]: Chicken_PVP issued server command: /tp Carbon Chicken_PVP
+    [16:23:36 INFO]: [ChickenSMPAdmin] [Log] ItzNezy broke 6x skeleton spawner at world;2549;96;2363 (removed)
+[15:23:39] > lp listgroups 3
+    lp listgroups 3
+    [16:23:37 INFO]: [LP] Showing group entries:    (page 3 of 3 - 24 entries)
+    [16:23:37 INFO]: [LP] Groups: (name, weight, tracks)
+    [16:23:37 INFO]: [LP] -  media - 8
+    [16:23:37 INFO]: [LP] -  token (Token) - 7 - ranks
+    [16:23:37 INFO]: [LP] -  booster - 6
+    [16:23:37 INFO]: [LP] -  prestige (Immortal) - 5 - ranks
+    [16:23:37 INFO]: [LP] -  titan (Mythic) - 4 - ranks
+    [16:23:37 INFO]: [LP] -  elite - 3 - ranks
+    [16:23:37 INFO]: [LP] -  hero (Plus) - 2 - ranks
+    [16:23:37 INFO]: [LP] -  default - 0 - ranks
+    [16:23:38 INFO]: ItzNezy issued server command: /ec
+[15:23:41] waited 2s
+[15:23:43] > lp group sr.helper permission info
+    lp group sr.helper permission info
+    [16:23:41 INFO]: [LP] sr.helper's Permissions:  (page 1 of 1 - 6 entries)
+    [16:23:41 INFO]: > chickensmpac.invsee.use 
+    [16:23:41 INFO]: > chickensmpac.limit.sr-helper 
+    [16:23:41 INFO]: > chickensmpac.tphere 
+    [16:23:41 INFO]: > chickensmpac.tppos 
+    [16:23:41 INFO]: > grim.history 
+    [16:23:41 INFO]: > weight.18 
+    [16:23:42 INFO]: CarbonCPVP issued server command: /tp ItzPinguTime
+[15:23:45] waited 2s
+    [16:23:43 INFO]: ItzNezy issued server command: /home 4
+[15:23:46] > lp group jr.mod permission info
+    lp group jr.mod permission info
+    [16:23:45 INFO]: [LP] jr.mod's Permissions:  (page 1 of 1 - 8 entries)
+    [16:23:45 INFO]: > chickensmp.enderchest.see 
+    [16:23:45 INFO]: > chickensmpac.ban 
+    [16:23:45 INFO]: > chickensmpac.limit.jr-moderator 
+    [16:23:45 INFO]: > chickensmpac.randomtp 
+    [16:23:45 INFO]: > chickensmpac.silent 
+    [16:23:45 INFO]: > chickensmpac.top 
+    [16:23:45 INFO]: > grim.log 
+    [16:23:45 INFO]: > weight.19 
+    [16:23:46 INFO]: dreaaaaammmaaa issued server command: /sell
+[15:23:48] waited 2s
+    [16:23:47 INFO]: DuckWhitAKnife issued server command: /sell
+[15:23:50] > lp group sr.helper parent info
+    lp group sr.helper parent info
+    [16:23:49 INFO]: [LP] sr.helper's Parents:  (page 1 of 1 - 1 entries)
+    [16:23:49 INFO]: > helper 
+[15:23:52] waited 2s
+[15:23:54] > lp group jr.mod parent info
+    lp group jr.mod parent info
+    [16:23:52 INFO]: [LP] jr.mod's Parents:  (page 1 of 1 - 2 entries)
+    [16:23:52 INFO]: > sr.helper 
+    [16:23:52 INFO]: > titan 
+[15:23:56] waited 2s
+[15:23:58] > lp group mod parent info
+    lp group mod parent info
+    [16:23:56 INFO]: [LP] mod's Parents:  (page 1 of 1 - 2 entries)
+    [16:23:56 INFO]: > jr.mod 
+    [16:23:56 INFO]: > prestige 
+[15:24:00] waited 2s
+[15:24:01] > lp group sr.helper meta info
+    lp group sr.helper meta info
+    [16:24:00 INFO]: [LP] sr.helper's Prefixes
+    [16:24:00 INFO]: [LP] -> 18 - 'SR.HELPER ✚ ' (inherited from self) 
+    [16:24:00 INFO]: [LP] -> 17 - 'HELPER ✚ ' (inherited from helper) 
+    [16:24:00 INFO]: [LP] -> 16 - 'JR.HELPER ✚ ' (inherited from jr.helper) 
+    [16:24:00 INFO]: [LP] -> 3 - 'TITAN ❖ ' (inherited from elite) 
+    [16:24:00 INFO]: [LP] -> 2 - 'PLUS ✦ ' (inherited from hero) 
+    [16:24:00 INFO]: [LP] -> 1 - '' (inherited from default) 
+    [16:24:00 INFO]: [LP] sr.helper's Suffixes
+    [16:24:00 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from default) 
+    [16:24:00 INFO]: [LP] sr.helper's Meta
+    [16:24:00 INFO]: [LP] -> npcrank = 'SR.HELPER ✚ ' (inherited from self) 
+    [16:24:00 INFO]: [LP] -> scorerank = 'SR.HELPER ✚' (inherited from self) 
+    [16:24:00 INFO]: [LP] -> npcrank = 'HELPER ✚ ' (inherited from helper) 
+    [16:24:00 INFO]: [LP] -> scorerank = 'HELPER ✚' (inherited from helper) 
+    [16:24:00 INFO]: [LP] -> npcrank = 'JR.HELPER ✚ ' (inherited from jr.helper) 
+    [16:24:00 INFO]: [LP] -> scorerank = 'JR.HELPER ✚' (inherited from jr.helper) 
+    [16:24:00 INFO]: [LP] -> npcrank = 'TITAN ❖ ' (inherited from elite) 
+    [16:24:00 INFO]: [LP] -> scorerank = 'TITAN ❖' (inherited from elite) 
+    [16:24:00 INFO]: [LP] -> npcrank = 'PLUS ✦ ' (inherited from hero) 
+    [16:24:00 INFO]: [LP] -> scorerank = 'PLUS ✦' (inherited from hero) 
+    [16:24:00 INFO]: [LP] -> default = 'true' (inherited from default) 
+    [16:24:00 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from default) 
+    [16:24:00 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from default) 
+[15:24:03] waited 2s
+[15:24:05] > lp group jr.mod meta info
+    lp group jr.mod meta info
+    [16:24:03 INFO]: [LP] jr.mod's Prefixes
+    [16:24:03 INFO]: [LP] -> 19 - 'JR.MOD ⚔ ' (inherited from self) 
+    [16:24:03 INFO]: [LP] -> 18 - 'SR.HELPER ✚ ' (inherited from sr.helper) 
+    [16:24:03 INFO]: [LP] -> 17 - 'HELPER ✚ ' (inherited from helper) 
+    [16:24:03 INFO]: [LP] -> 16 - 'JR.HELPER ✚ ' (inherited from jr.helper) 
+    [16:24:03 INFO]: [LP] -> 4 - 'MYTHIC ✺ ' (inherited from titan) 
+    [16:24:03 INFO]: [LP] -> 3 - 'TITAN ❖ ' (inherited from elite) 
+    [16:24:03 INFO]: [LP] -> 2 - 'PLUS ✦ ' (inherited from hero) 
+    [16:24:03 INFO]: [LP] -> 1 - '' (inherited from default) 
+    [16:24:03 INFO]: [LP] jr.mod's Suffixes
+    [16:24:03 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from default) 
+    [16:24:03 INFO]: [LP] jr.mod's Meta
+    [16:24:03 INFO]: [LP] -> npcrank = 'JR.MOD ⚔ ' (inherited from self) 
+    [16:24:03 INFO]: [LP] -> scorerank = 'JR.MOD ⚔' (inherited from self) 
+    [16:24:03 INFO]: [LP] -> npcrank = 'SR.HELPER ✚ ' (inherited from sr.helper) 
+    [16:24:03 INFO]: [LP] -> scorerank = 'SR.HELPER ✚' (inherited from sr.helper) 
+    [16:24:03 INFO]: [LP] -> npcrank = 'HELPER ✚ ' (inherited from helper) 
+    [16:24:03 INFO]: [LP] -> scorerank = 'HELPER ✚' (inherited from helper) 
+    [16:24:03 INFO]: [LP] -> npcrank = 'JR.HELPER ✚ ' (inherited from jr.helper) 
+    [16:24:03 INFO]: [LP] -> scorerank = 'JR.HELPER ✚' (inherited from jr.helper) 
+    [16:24:03 INFO]: [LP] -> npcrank = 'TITAN ❖ ' (inherited from elite) 
+    [16:24:03 INFO]: [LP] -> scorerank = 'TITAN ❖' (inherited from elite) 
+    [16:24:03 INFO]: [LP] -> npcrank = 'PLUS ✦ ' (inherited from hero) 
+    [16:24:03 INFO]: [LP] -> scorerank = 'PLUS ✦' (inherited from hero) 
+    [16:24:03 INFO]: [LP] -> default = 'true' (inherited from default) 
+    [16:24:03 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from default) 
+    [16:24:03 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from default) 
+    [16:24:03 INFO]: [LP] -> npcrank = 'MYTHIC ✺ ' (inherited from titan) 
+    [16:24:03 INFO]: [LP] -> scorerank = 'MYTHIC ✺' (inherited from titan) 
+[15:24:07] waited 2s
+[15:24:09] > lp user lj_7 parent info
+    lp user lj_7 parent info
+    [16:24:07 INFO]: [LP] lj_7's Parents:  (page 1 of 1 - 5 entries)
+    [16:24:07 INFO]: > token 
+    [16:24:07 INFO]: -    expires in 6 days 3 hours 41 minutes 17 seconds
+    [16:24:07 INFO]: > helper 
+    [16:24:07 INFO]: -    expires in 3 days 15 hours 36 minutes 34 seconds
+    [16:24:07 INFO]: > default 
+    [16:24:07 INFO]: > jr.mod 
+    [16:24:07 INFO]: > sr.helper 
+[15:24:11] waited 2s
