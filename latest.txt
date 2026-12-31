@@ -1,4 +1,190 @@
-run 52904480311 – staff rank details
+run 52904553688 – staff rank details
 
-[04:53:23] server state: running, ram 3.2 GB, disk 65.3 GB
-[04:53:23] ERROR Invalid regular expression: /(?i)helper|famous|^\s+mod|sr\.mod|  socialmedia/i: Invalid group
+[04:54:03] server state: running, ram 3.2 GB, disk 65.3 GB
+[04:54:04] read plugins/EconomyCore/economy/chat/chat.yml (58 chars, grep helper|famous|^ +mod|sr\.mod|  socialmedia)
+-----8<-----
+    "sr.mod":
+    "helper":
+    "jr.helper":
+    "famous":
+-----8<-----
+[04:54:05] > lp group helper permission info 2
+    lp group helper permission info 2
+    [05:54:04 INFO]: [LP] helper's Permissions:  (page 2 of 2 - 21 entries)
+    [05:54:04 INFO]: > grim.spectate 
+    [05:54:04 INFO]: > weight.19 
+[04:54:07] waited 2s
+[04:54:09] > lp group mod permission info 2
+    lp group mod permission info 2
+    [05:54:07 INFO]: [LP] mod's Permissions:  (page 2 of 2 - 20 entries)
+    [05:54:07 INFO]: > weight.20 
+[04:54:11] waited 2s
+[04:54:13] > lp group jr.helper permission info
+    lp group jr.helper permission info
+    [05:54:11 INFO]: [LP] jr.helper's Permissions:  (page 1 of 2 - 26 entries)
+    [05:54:11 INFO]: > chickensmp.acplus.alerts 
+    [05:54:11 INFO]: > chickensmp.acplus.bypass 
+    [05:54:11 INFO]: > chickensmp.acplus.see 
+    [05:54:11 INFO]: > chickensmp.app.codeonly 
+    [05:54:11 INFO]: > chickensmp.joinalert.see 
+    [05:54:11 INFO]: > chickensmp.support.see 
+    [05:54:11 INFO]: > chickensmpac.chat.clear 
+    [05:54:11 INFO]: > chickensmpac.check 
+    [05:54:11 INFO]: > chickensmpac.history 
+    [05:54:11 INFO]: > chickensmpac.kick 
+    [05:54:11 INFO]: > chickensmpac.limit.helper 
+    [05:54:11 INFO]: > chickensmpac.mute 
+    [05:54:11 INFO]: > chickensmpac.near 
+    [05:54:11 INFO]: > chickensmpac.notify 
+    [05:54:11 INFO]: > chickensmpac.reports.review 
+    [05:54:11 INFO]: > chickensmpac.staffchat 
+    [05:54:11 INFO]: > chickensmpac.tempmute 
+    [05:54:11 INFO]: > chickensmpac.vanish.see 
+    [05:54:11 INFO]: > chickensmpac.warn 
+[04:54:15] waited 2s
+[04:54:16] > lp group jr.helper permission info 2
+    lp group jr.helper permission info 2
+    [05:54:15 INFO]: [LP] jr.helper's Permissions:  (page 2 of 2 - 26 entries)
+    [05:54:15 INFO]: > chickensmpac.warns 
+    [05:54:15 INFO]: > grim.alerts 
+    [05:54:15 INFO]: > grim.alerts.enable-on-join 
+    [05:54:15 INFO]: > moddetector.alerts 
+    [05:54:15 INFO]: > tab.seevanished 
+    [05:54:15 INFO]: > tab.staff 
+    [05:54:15 INFO]: > weight.18 
+[04:54:18] waited 2s
+[04:54:20] > lp group sr.mod permission info
+    lp group sr.mod permission info
+    [05:54:19 INFO]: [LP] sr.mod's Permissions:  (page 1 of 1 - 13 entries)
+    [05:54:19 INFO]: > chickensmpac.check.ip 
+    [05:54:19 INFO]: > chickensmpac.fakebase 
+    [05:54:19 INFO]: > chickensmpac.inspect.bypass 
+    [05:54:19 INFO]: > chickensmpac.ipban 
+    [05:54:19 INFO]: > chickensmpac.limit.admin 
+    [05:54:19 INFO]: > chickensmpac.limit.moderator 
+    [05:54:19 INFO]: > chickensmpac.staffhistory 
+    [05:54:19 INFO]: > chickensmpac.tp.offline 
+    [05:54:19 INFO]: > chickensmpac.tp.others 
+    [05:54:19 INFO]: > chickensmpac.unpunish 
+    [05:54:19 INFO]: > chickensmpac.vanish.other 
+    [05:54:19 INFO]: > chickensmpantilag.alerts 
+    [05:54:19 INFO]: > weight.21 
+[04:54:22] waited 2s
+[04:54:22] ls plugins/ChickenSMPAC
+            1744  2026-10-20T21:46  sounds.yml
+         1219552  2026-12-31T05:49  punishments.db-wal
+           32768  2026-12-31T05:50  punishments.db-shm
+        34570240  2026-12-31T05:36  punishments.db
+           24746  2026-12-25T22:58  messages.yml.bak-2026-12-25-farm
+           24153  2026-12-22T22:39  messages.yml.bak-2026-12-22-style
+           24209  2026-11-26T13:15  messages.yml.bak-2026-11-26
+           23267  2026-11-22T14:23  messages.yml.bak-2026-11-22
+           22611  2026-11-20T17:34  messages.yml.bak-2026-11-20
+           24758  2026-12-25T22:58  messages.yml
+               0  2026-12-31T05:36  fakebases.yml
+           12899  2026-12-25T00:46  config.yml.bak-2026-12-25
+           12827  2026-12-22T22:39  config.yml.bak-2026-12-22-style
+           12740  2026-11-13T17:12  config.yml.bak-2026-11-13
+           12719  2026-11-12T15:09  config.yml.bak-2026-11-12
+           13166  2026-12-25T00:46  config.yml
+[04:54:23] read plugins/ChickenSMPAC/config.yml (833 chars, grep limit|helper|moderator|max-|duration|\d+[dhm]\b)
+-----8<-----
+  expire-after: 30d
+  # Format: "<ban|mute|kick|ipban> [duration]"
+    3: "mute 1h"
+    5: "ban 1d"
+    7: "ban 7d"
+# Duration limits per rank.
+# Give a staff member the permission chickensmpac.limit.<name> to cap the
+# Ops and chickensmpac.limit.bypass ignore limits.
+limits:
+  helper: 1d
+  moderator: 30d
+# Each step is "<ban|ipban|mute|warn|kick> [duration]".
+      - "ban 30d"
+      - "ban 7d"
+      - "ban 30d"
+      - "ban 3d"
+      - "ban 14d"
+      - "mute 30m"
+      - "mute 6h"
+      - "mute 3d"
+      - "mute 1h"
+      - "mute 1d"
+      - "mute 7d"
+      - "ban 7d"
+      - "mute 1d"
+      - "ban 7d"
+      - "ban 1d"
+  # Example: "ban {player} 30d Logged out while frozen"
+    max-percent: 60
+    mute-duration: 10m
+  near-max-radius: 500
+  max-reason-length: 100
+  despawn-after: 5m
+  max-bases: 10
+  chest-max-stacks: 8
+-----8<-----
+[04:54:23] read plugins/ChickenSMPAdmin/config.yml (446 chars, grep helper|mod\b|famous)
+-----8<-----
+    jr.helper: { name: "Jr. Helper", colors: "00FC00", symbol: "✚", item: WOODEN_SWORD }
+    helper:    { name: "Helper",     colors: "00FC00", symbol: "✚", item: STONE_SWORD }
+    mod:       { name: "Mod",        colors: "00A4FC", symbol: "⚔", item: IRON_SWORD }
+    sr.mod:    { name: "Sr. Mod",    colors: "00A4FC", symbol: "⚔", item: DIAMOND_SWORD }
+    famous:       { name: "Famous",       colors: "FC00E3", symbol: "★", item: NETHER_STAR }
+-----8<-----
+[04:54:23] read plugins/ChickenSMPTabGroups/config.yml (159 chars, grep helper|mod\b|famous|ranks)
+-----8<-----
+# Ranks from top to bottom. Value = header text, '' = use the group's LuckPerms prefix.
+ranks:
+  sr.mod: ''
+  mod: ''
+  helper: ''
+  jr.helper: ''
+  famous: ''
+-----8<-----
+[04:54:24] read plugins/ChickenSMPSign/config.yml (194 chars, grep helper|mod\b|famous)
+-----8<-----
+  - {group: sr.mod, colors: "#00A4FC"}
+  - {group: mod, colors: "#00A4FC"}
+  - {group: helper, colors: "#00FC00"}
+  - {group: jr.helper, colors: "#00FC00"}
+  - {group: famous, colors: "#FC00E3"}
+-----8<-----
+[04:54:24] read plugins/TAB/groups.yml (960 chars, grep .)
+-----8<-----
+#Owner:
+#  tabprefix: "&0&l[&a&lOwner&0&l] &a"
+#  tagprefix: "&2&lOwner &a"
+chickensmp:
+  tabprefix: "%animation:chickensmp-enchant% &r"
+  tagprefix: "%animation:chickensmp-enchant% &r"
+owner:
+  tabprefix: "%animation:owner-enchant% &#1EB8E9&l☬ &r"
+  tagprefix: "%animation:owner-enchant% &#1EB8E9&l☬ &r"
+dev:
+  tabprefix: "%animation:dev-enchant% &#00A4FC&l⚙ &r"
+  tagprefix: "%animation:dev-enchant% &#00A4FC&l⚙ &r"
+Player:
+  tabprefix: "&0&l[&7&lPlayer&0&l] &3"
+  tagprefix: "&2&lPlayer &3"
+ # default settings for all groups, all groups will take properties from this section unless player's primary group overrides a specific setting
+_DEFAULT_:
+  tabprefix: "%luckperms-prefix%"
+  tagprefix: "%luckperms-prefix%"
+  customtabname: "%chickennick_name%"
+  tabsuffix: "%luckperms-suffix%"
+  tagsuffix: "%chickenboard_tagbadge%"
+per-world:
+  world1:
+    Owner:
+      tabprefix: "&0&l[&a&lOwner&0&l] &a"
+      tagprefix: "&2&lOwner &a"
+-----8<-----
+[04:54:24] read plugins/LowestPrefix/config.yml (222 chars, grep helper|mod\b|format)
+-----8<-----
+chat-format:
+  # true  = LowestPrefix formats the chat itself and overrides other chat plugins.
+  # false = leave chat to your chat plugin, put %lowestprefix_prefix% in its format.
+  format: "{prefix}{name}&8: &f{message}"
+-----8<-----
