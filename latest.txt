@@ -1,130 +1,71 @@
-run 52894007428 – after restart
+run 52894162600 – afk check
 
-[03:28:22] server state: running, ram 3.3 GB, disk 65.3 GB
-[03:28:23] read /logs/latest.log (9602 chars, grep WorldLoader\]|ChickenSMPShield\]|EconomyCore\]|Done \(|36 of|ERROR|WARN.*Boards|Could not load npc)
------8<-----
-[04:27:35] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loading 4 libraries... please wait
-[04:27:35] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-sync/5.3.0/mongodb-driver-sync-5.3.0.jar
-[04:27:35] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/bson/5.3.0/bson-5.3.0.jar
-[04:27:35] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-core/5.3.0/mongodb-driver-core-5.3.0.jar
-[04:27:35] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/mongodb/bson-record-codec/5.3.0/bson-record-codec-5.3.0.jar
-[04:27:35] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar
-[04:27:35] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
-[04:27:35] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/org/xerial/sqlite-jdbc/x.x.x.x/sqlite-jdbc-3.47.1.0.jar
-[04:27:35] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
-[04:27:35] [Server thread/INFO]: [SpigotLibraryLoader] [EconomyCore] Loaded library /home/container/libraries/com/google/protobuf/protobuf-java/4.26.1/protobuf-java-4.26.1.jar
-[04:27:39] [Server thread/INFO]: [ChickenSMPWorldLoader] Loading server plugin ChickenSMPWorldLoader v1.1.0
-[04:27:42] [Server thread/INFO]: [EconomyCore] Loading server plugin EconomyCore v1.0.9
-[04:27:42] [Server thread/INFO]: [ChickenSMPShield] Loading server plugin ChickenSMPShield v1.1.0
-[04:27:47] [Server thread/INFO]: [ChickenSMPWorldLoader] Enabling ChickenSMPWorldLoader v1.1.0
-[04:27:47] [Server thread/INFO]: [ChickenSMPWorldLoader] World 'afk' was replaced by 'afk-neu'. The old one is kept as afk-alt-2026-12-31-0427.
-[04:27:47] [Server thread/INFO]: [ChickenSMPWorldLoader] Loaded afk early (37 ms).
-[04:27:47] [Server thread/WARN]: [ChickenSMPWorldLoader] World folder 'Spawn1' not found - skipped.
-[04:27:47] [Server thread/INFO]: [ChickenSMPWorldLoader] Loaded Spawn2 early (27 ms).
-[04:27:47] [Server thread/INFO]: [ChickenSMPWorldLoader] Loaded event_lobby early (22 ms).
-[04:27:49] [Server thread/ERROR]: [Multiverse-Core] Failed to autoload world 'chickensmp_event_smy399e47': Failure{reason=WORLD_FOLDER_INVALID}: World 'chickensmp_event_smy399e47' folder contents does not seem to be a valid world! Make sure it contains the correct world structure of data and region folders.
-[04:27:51] [Server thread/INFO]: [EconomyCore] Enabling EconomyCore v1.0.9
-[04:27:51] [Server thread/INFO]: [EconomyCore] Connected to SQLite successfully.
-[04:27:51] [Server thread/INFO]: [EconomyCore] [Kits] Loaded 9 kit(s).
-[04:27:51] [Server thread/INFO]: [EconomyCore] Vault economy hooked.
-[04:27:51] [Server thread/INFO]: [EconomyCore] PlaceholderAPI hooked.
-[04:27:51] [Server thread/INFO]: [EconomyCore] PacketEvents hooked — team sign search + client-side worth GUI + mythic tool lore enabled.
-[04:27:51] [Server thread/INFO]: [EconomyCore] EconomyCore v1.0.9 enabled.
-[04:27:53] [Server thread/INFO]: [ChickenSMPCore] 36 of 36 modules are on.
-[04:27:53] [Server thread/INFO]: [ChickenSMPShield] Enabling ChickenSMPShield v1.1.0
-[04:27:53] [Server thread/INFO]: [ChickenSMPShield] Shield active on 1 port(s), 236 trusted addresses
-[04:27:54] [Server thread/ERROR]: Couldn't load file/orbital-strike-cannon.zip pack metadata: Pack declares support for version newer than 81, but is missing mandatory fields min_format and max_format
-[04:27:55] [Worker-Main-2/ERROR]: Couldn't parse data file 'orbital:nuke_1_aim_old' from 'orbital:recipe/nuke_1_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
-[04:27:55] [Worker-Main-2/ERROR]: Couldn't parse data file 'orbital:nuke_1_old' from 'orbital:recipe/nuke_1_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
-[04:27:55] [Worker-Main-2/ERROR]: Couldn't parse data file 'orbital:nuke_2_aim_old' from 'orbital:recipe/nuke_2_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
-[04:27:55] [Worker-Main-2/ERROR]: Couldn't parse data file 'orbital:nuke_2_old' from 'orbital:recipe/nuke_2_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
-[04:27:55] [Worker-Main-2/ERROR]: Couldn't parse data file 'orbital:nuke_3_aim_old' from 'orbital:recipe/nuke_3_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
-[04:27:55] [Worker-Main-2/ERROR]: Couldn't parse data file 'orbital:nuke_3_old' from 'orbital:recipe/nuke_3_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
-[04:27:55] [Worker-Main-2/ERROR]: Couldn't parse data file 'orbital:stab_1_aim_old' from 'orbital:recipe/stab_1_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
-[04:27:55] [Worker-Main-2/ERROR]: Couldn't parse data file 'orbital:stab_1_old' from 'orbital:recipe/stab_1_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
-[04:27:55] [Worker-Main-2/ERROR]: Couldn't parse data file 'orbital:stab_2_aim_old' from 'orbital:recipe/stab_2_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
-[04:27:55] [Worker-Main-2/ERROR]: Couldn't parse data file 'orbital:stab_2_old' from 'orbital:recipe/stab_2_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
-[04:27:55] [Worker-Main-2/ERROR]: Couldn't parse data file 'orbital:stab_3_aim_old' from 'orbital:recipe/stab_3_aim_old.json': DataResult.Error['Map entry 'R' : Not a string: {"item":"minecraft:redstone"}; List must have contents']
-[04:27:55] [Worker-Main-2/ERROR]: Couldn't parse data file 'orbital:stab_3_old' from 'orbital:recipe/stab_3_old.json': DataResult.Error['Map entry 'T' : Not a string: {"item":"minecraft:tnt"}; List must have contents']
-[04:27:55] [Server thread/ERROR]: Failed to load function orbital:gr_1_21_6
-[04:28:01] [Server thread/INFO]: [Geyser-Spigot] Done (3.616s)! Run /geyser help for help!
-[04:28:02] [Server thread/INFO]: Done (36.817s)! For help, type "help"
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc '23c46521-66e0-4927-b5fd-4d510f703f89', because the world 'Spawn1' is not loaded
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc 'd105766e-8253-4fd7-b87b-487a3cec21db', because the world 'Spawn1' is not loaded
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc 'f07f7b7d-8972-4d36-8880-6c6c1342bfbc', because the world 'Spawn1' is not loaded
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc 'ccfe1d2f-109a-4915-a864-01d257c4fd66', because the world 'Spawn1' is not loaded
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc 'd7961537-b766-4fa5-bd0c-a232c0ebebe9', because the world 'Spawn1' is not loaded
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc '5bfdaf27-b05b-41ba-a586-7af358e3beb2', because the world 'Spawn1' is not loaded
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc '0023e217-034c-4908-8bc9-6f1763d91d5a', because the world 'Spawn1' is not loaded
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc 'd9da868a-8aea-41a4-8df6-aa9b293bbe1d', because the world 'Spawn1' is not loaded
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc 'e9abf35f-cf88-4661-be79-3faea27948ac', because the world 'Spawn1' is not loaded
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc 'f5f51601-f1c1-4a2f-baa1-3614c84f98ce', because the world 'Spawn1' is not loaded
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc '640ad552-c8c3-41d8-86c4-e2ba5877b452', because the world 'Spawn1' is not loaded
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc 'd1410e7a-7422-467f-b60a-9a785fa2edc3', because the world 'Spawn1' is not loaded
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc 'b0c2a9db-038a-49e3-b3f6-64ee3a19f54f', because the world 'Spawn1' is not loaded
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc 'ac460d4d-fc9e-4de8-944d-973a46690ea4', because the world 'Spawn1' is not loaded
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc '99b7408b-a661-409d-8d7a-894691dc8331', because the world 'Spawn1' is not loaded
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc '2cab842a-1b85-467f-8af3-624578f444f5', because the world 'Spawn1' is not loaded
-[04:28:07] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc 'fa674583-fd89-4100-9867-ade5f57a5ee3', because the world 'Spawn1' is not loaded
------8<-----
-[03:28:23] ls /plugins/ChickenSMPWorldLoader
-             851  2026-12-31T03:53  swap-done-2026-12-31-0427.yml
-             301  2026-12-31T04:27  config.yml.bak-2026-12-31-0427
-             290  2026-12-28T16:57  config.yml.bak-2026-12-28-spawn2
-             378  2026-12-31T04:27  config.yml
-           14788  2026-12-31T03:53  afk2-src.zip
-         1126951  2026-12-31T03:53  afk-neu.zip
-[03:28:23] ls /afk
-              16  2026-12-31T04:27  uid.dat
-               3  2026-12-31T04:27  session.lock
-             320  2026-12-31T04:27  paper-world.yml
-            1579  2026-12-31T03:52  level.dat
-    d       4096  2026-12-31T03:53  data
-    d       4096  2026-12-31T03:53  poi
-    d       4096  2026-12-31T03:53  region
-[03:28:25] > tps
-    tps
-    [04:28:24 INFO]: TPS from last 1m, 5m, 15m: 20.1, 20.1, 20.1
-    [04:28:24 INFO]: [ChickenSMPEvents] Spare world chickensmp_event_smyb07dr8 ready (380 chunks in 11 s, arena at -64 406).
-[03:28:27] > list
-    list
-    [04:28:25 INFO]: There are 2 of a max of 500 players online: Leogaus123, Medium10
-[03:28:29] > rg flags -w afk __global__
-    rg flags -w afk __global__
-    [04:28:27 INFO]: ------------ Flags for __global__ ------------
-    passthrough* ............................................Allow Deny 
-    nonplayer-protection-domains ............................String 
-    build* ..................................................Allow Deny 
-    block-break .............................................Allow Deny 
-    block-place .............................................Allow Deny 
-    use .....................................................Allow Deny 
-    interact ................................................Allow Deny 
-    damage-animals ..........................................Allow Deny 
-    pvp .....................................................Allow Deny 
-    sleep ...................................................Allow Deny 
-    respawn-anchors .........................................Allow Deny 
-    tnt .....................................................Allow Deny 
-    chest-access ............................................Allow Deny 
-    vehicle-place ...........................................Allow Deny 
-    vehicle-destroy .........................................Allow Deny 
-    lighter .................................................Allow Deny 
-    ride ....................................................Allow Deny 
-    potion-splash ...........................................Allow Deny 
-    --------------- Page 1 of 6 >>> ---------------
-    [04:28:28 INFO]: Medium10 lost connection: Disconnected
-    [04:28:28 INFO]: [voicechat] Disconnecting client Medium10
-    [04:28:28 INFO]: [-] VaronHD
-[03:28:30] > execute in minecraft:afk run time query daytime
+[03:29:25] server state: running, ram 3.2 GB, disk 65.3 GB
+[03:29:27] > execute in minecraft:afk run forceload add -20 7
+    execute in minecraft:afk run forceload add -20 7
+    [04:29:26 INFO]: Marked chunk [-2, 0] in minecraft:afk to be force loaded
+[03:29:31] waited 4s
+    [04:29:29 INFO]: HELPER ✚ vyxorv: holy
+[03:29:33] > execute in minecraft:afk positioned -19.5 65 7.5 run data get entity @e[distance=..4,limit=1,sort=nearest] Pos
+    execute in minecraft:afk positioned -19.5 65 7.5 run data get entity @e[distance=..4,limit=1,sort=nearest] Pos
+    [04:29:32 INFO]: Interaction has the following entity data: [-19.5d, 65.0d, 7.5d]
+[03:29:35] > execute in minecraft:afk positioned -19.5 65 7.5 if entity @e[distance=..5]
+    execute in minecraft:afk positioned -19.5 65 7.5 if entity @e[distance=..5]
+    [04:29:33 INFO]: Test passed. Count: 10
+[03:29:36] > execute in minecraft:afk run time query daytime
     execute in minecraft:afk run time query daytime
-    [04:28:29 INFO]: The time is 14700
-    [04:28:29 INFO]: [ChickenSMPAuth] Premium account verified: Medium10 (30a15720-6a97-466d-b7ed-d9a64dbbc5b1)
-    [04:28:29 INFO]: UUID of player Medium10 is 30a15720-6a97-466d-b7ed-d9a64dbbc5b1
-[03:28:32] > shield status
+    [04:29:35 INFO]: The time is 14700
+    [04:29:35 INFO]: HELPER ✚ vyxorv: mogged the last 1
+[03:29:38] > rg flag -w afk __global__ -h 3
+    rg flag -w afk __global__ -h 3
+    [04:29:37 INFO]: Too few arguments.
+    [04:29:37 INFO]: /region flag [-e] <id> <flag> [-w world] [-g group] [value]
+[03:29:40] > mv info afk
+    mv info afk
+    [04:29:38 INFO]: ---- World Info: afk ----
+    [04:29:38 INFO]: World Key: minecraft:afk
+    [04:29:38 INFO]: World Name: afk
+    [04:29:38 INFO]: World Alias: empty
+    [04:29:38 INFO]: World UID: e9619ef2-0fc0-442d-815e-d520ce38c6f8
+    [04:29:38 INFO]: Game Mode: SURVIVAL
+    [04:29:38 INFO]: Difficulty: HARD
+    [04:29:38 INFO]: Spawn Location: X: 0 Y: -60 Z: 0 P: 0 Y: 0
+    [04:29:38 INFO]: Respawn World: empty
+    [04:29:38 INFO]: Bed Respawn: true
+    [04:29:38 INFO]: Anchor Respawn: true
+    [04:29:38 INFO]: Seed: -8378600005659620014
+    [04:29:38 INFO]: Environment: NORMAL
+    [04:29:38 INFO]: World Type: FLAT
+    [04:29:38 INFO]: Biome: empty
+    [04:29:38 INFO]: Generator: empty
+    [04:29:38 INFO]: Generator Settings: empty
+    [04:29:38 INFO]: Generate Structures: false
+    [04:29:38 INFO]: Auto Load: true
+    [04:29:38 INFO]: Keep Spawn In Memory: false
+    [04:29:38 INFO]: Entry Fee: FREE!
+    [04:29:38 INFO]: World Scale: 1.0
+    [04:29:38 INFO]: Weather Enabled: true
+    [04:29:38 INFO]: Allow Flight: false
+    [04:29:38 INFO]: Grant Advancements: true
+    [04:29:38 INFO]: Auto Heal: true
+    [04:29:38 INFO]: Hunger Depletes: true
+    [04:29:38 INFO]: PVP Enabled: true
+    [04:29:38 INFO]: Portal Form: ALL
+    [04:29:38 INFO]: Player Limit: -1
+    [04:29:38 INFO]: World Blacklist: empty
+[03:29:41] waited 1s
+[03:29:42] > execute in minecraft:afk run forceload remove -20 7
+    execute in minecraft:afk run forceload remove -20 7
+    [04:29:41 INFO]: Unmarked chunk [-2, 0] in minecraft:afk for force loading
+[03:29:44] > sr
+    sr
+    [04:29:43 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 12:00 (in 7 hours 30 minutes)
+[03:29:46] > shield status
     shield status
-    [04:28:31 INFO]: SHIELD » Protection is active.
-    [04:28:31 INFO]: Connections per second: 0 (peak 7)
-    [04:28:31 INFO]: Accepted: 12, refused: 0
-    [04:28:31 INFO]: Blocked: 0, trusted: 236, logging in: 0
-[03:28:33] waited 1s
-    [04:28:33 INFO]: [Geyser-Spigot] Player connected with username Qweaxxy (2259)
-    [04:28:33 INFO]: [Geyser-Spigot] Qweaxxy (logged in as: Qweaxxy) has connected to the Java server
+    [04:29:44 INFO]: SHIELD » Protection is active.
+    [04:29:44 INFO]: Connections per second: 0 (peak 7)
+    [04:29:44 INFO]: Accepted: 22, refused: 0
+    [04:29:44 INFO]: Blocked: 0, trusted: 236, logging in: 0
+[03:29:47] waited 1s
+[03:29:47] api GET /backups
+{"object":"list","data":[{"object":"backup","attributes":{"uuid":"d0b92902-9ac0-4920-9d2b-5f62fad2095b","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-27 04:07:34","ignored_files":[],"checksum":"sha1:2e4faf996f5150ffafefa4d967a68ac4c74cf313","bytes":50734033632,"created_at":"2026-12-27T04:07:34+01:00","completed_at":"2026-12-27T04:17:07+01:00"}},{"object":"backup","attributes":{"uuid":"535d363f-1708-4286-b1dc-d797e8dca098","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-28 04:07:35","ignored_files":[],"checksum":"sha1:b5702ed6a24a4eef0de6f79a2901c3ebc250af7a","bytes":50901142825,"created_at":"2026-12-28T04:07:35+01:00","completed_at":"2026-12-28T04:16:48+01:00"}},{"object":"backup","attributes":{"uuid":"ecd4a739-e7c5-4d92-a99c-a25c70ec6341","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-29 04:07:33","ignored_files":[],"checksum":"sha1:9da923c747c2da9637026e349cb1d9059e3c6e23","bytes":50978219298,"created_at":"2026-12-29T04:07:33+01:00","completed_at":"2026-12-29T04:21:20+01:00"}},{"object":"backup","attributes":{"uuid":"8433f474-b5ac-4c90-9264-2136c9847e8a","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-30 04:07:34","ignored_files":[],"checksum":"sha1:ce011c54d5a751723ea2c83f7446e2ea7e7a3fd9","bytes":51037276171,"created_at":"2026-12-30T04:07:34+01:00","completed_at":"2026-12-30T04:18:44+01:00"}},{"object":"backup","attributes":{"uuid":"0467091e-5eb5-4bd3-87cf-52b9bae5ba87","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-31 04:07:32","ignored_files":[],"checksum":"sha1:141640d1534856d751a21cd7bb558ec7b28438cc","bytes":51082606769,"created_at":"2026-12-31T04:07:32+01:00","completed_at":"2026-12-31T04:25:36+01:00"}}],"meta":{"backup_count":5,"pagination":{"total":5,"count":5,"per_page":20,"current_page":1,"total_pages":1,"links":{}}}}
