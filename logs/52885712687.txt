@@ -1,0 +1,30 @@
+run 52885712687 – afk zone settings
+
+[02:22:20] server state: running, ram 4.2 GB, disk 65.3 GB
+[02:22:20] read /plugins/ChickenSMPAC-plus/commands-default.txt (258 chars, grep EconomyCore.*(afk|zone|setspawn|region))
+-----8<-----
+no     EconomyCore            afkmanager                               [afkmanager] | perm=economycore.admin | hidden-by-filter=false
+yes    EconomyCore            afk                                      [afk] | perm=economycore.afk | hidden-by-filter=false
+-----8<-----
+[02:22:21] ls /plugins/ChickenSMPAC-plus
+          732736  2026-12-31T03:21  data.yml
+            8726  2026-12-30T14:58  config.yml.bak-vor-spawn2
+            8725  2026-12-23T13:49  config.yml.bak-2026-12-23
+            8613  2026-12-20T20:22  config.yml.bak-2026-12-20-autofish
+            7820  2026-11-25T15:04  config.yml.bak-2026-11-25
+            7824  2026-11-22T14:23  config.yml.bak-2026-11-22
+            7722  2026-11-20T17:34  config.yml.bak-2026-11-20
+            6846  2026-11-13T18:13  config.yml.bak-2026-11-13c
+            5841  2026-11-13T17:47  config.yml.bak-2026-11-13b
+            5494  2026-11-13T17:38  config.yml.bak-2026-11-13
+            9451  2026-12-30T14:58  config.yml
+           80036  2026-12-29T00:13  commands-default.txt
+[02:22:21] ls /plugins/EconomyCore
+           39470  2026-12-10T20:41  ec-db.tar.gz
+          352256  2026-12-10T20:37  database.db.stale-2026-12-10
+         1771632  2026-12-31T03:21  database.db-wal
+           32768  2026-12-31T03:21  database.db-shm
+         1376256  2026-12-31T00:10  database.db
+    d       4096  2026-12-10T20:36  config
+    d       4096  2026-12-10T20:36  economy
+[02:22:21] ERROR GET /files/list?directory=%2Fplugins%2FEconomyCore%2Fdata -> 500 {"errors":[{"code":"DaemonConnectionException","status":"500","detail":"There was an error while communicating with the machine running this server. This error has been logged, please try again. (code: 500) (request_id: 852efafa-dcbb-47cb-98d8-5c6126bc504e)"}]}
