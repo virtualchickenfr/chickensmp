@@ -1,0 +1,8 @@
+run 52886023420 – sealed file
+
+[02:24:45] server state: running, ram 3.3 GB, disk 65.3 GB
+[02:24:46] sealed 1 files -> files/l.bin
+[02:24:46] ls /plugins/Multiverse-Core
+           18521  2026-12-31T03:23  worlds.yml
+           16755  2026-12-31T03:23  config.yml
+              12  2026-12-31T03:23  anchors.yml
