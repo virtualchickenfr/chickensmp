@@ -1,0 +1,201 @@
+run 52906259623 – configs for sr.helper and jr.mod
+
+[05:08:24] server state: running, ram 3.2 GB, disk 65.3 GB
+[05:08:24] backup /plugins/ChickenSMPAdmin/config.yml -> /plugins/ChickenSMPAdmin/config.yml.bak-2026-12-31-ranks
+[05:08:24] backup /plugins/ChickenSMPSign/config.yml -> /plugins/ChickenSMPSign/config.yml.bak-2026-12-31-ranks
+[05:08:25] backup /plugins/ChickenSMPTabGroups/config.yml -> /plugins/ChickenSMPTabGroups/config.yml.bak-2026-12-31-ranks
+[05:08:25] backup /plugins/EconomyCore/economy/chat/chat.yml -> /plugins/EconomyCore/economy/chat/chat.yml.bak-2026-12-31-ranks
+[05:08:25] backup /plugins/ChickenSMPAC/config.yml -> /plugins/ChickenSMPAC/config.yml.bak-2026-12-31-ranks
+[05:08:26] replace /plugins/ChickenSMPAdmin/config.yml: ^(    )mod:( +\{ name: "Mod") ->     sr.helper: { name: "Sr. Helper", colors: "00FC00", symbol: "✚", item: GOLDEN_SWORD }
+    jr.mod:    { name: "Jr. Mod",    colors: "00A4FC", symbol: "⚔", item: COPPER_SWORD }
+$1mod:$2
+[05:08:26] replace /plugins/ChickenSMPSign/config.yml: ^  - \{group: helper,  ->   - {group: jr.mod, colors: "#00A4FC"}
+  - {group: sr.helper, colors: "#00FC00"}
+  - {group: helper, 
+[05:08:26] replace /plugins/ChickenSMPTabGroups/config.yml: ^  helper: '' ->   jr.mod: ''
+  sr.helper: ''
+  helper: ''
+[05:08:28] replace /plugins/EconomyCore/economy/chat/chat.yml: ^    "helper": ->     "jr.mod":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "sr.helper":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "helper":
+[05:08:28] replace /plugins/ChickenSMPAC/config.yml: ^  helper: 1d ->   helper: 1d
+  sr-helper: 3d
+  jr-moderator: 7d
+[05:08:28] read /plugins/ChickenSMPAdmin/config.yml (531 chars, grep colors: "00(FC00|A4FC)")
+-----8<-----
+    jr.helper: { name: "Jr. Helper", colors: "00FC00", symbol: "✚", item: WOODEN_SWORD }
+    helper:    { name: "Helper",     colors: "00FC00", symbol: "✚", item: STONE_SWORD }
+    sr.helper: { name: "Sr. Helper", colors: "00FC00", symbol: "✚", item: GOLDEN_SWORD }
+    jr.mod:    { name: "Jr. Mod",    colors: "00A4FC", symbol: "⚔", item: COPPER_SWORD }
+    mod:       { name: "Mod",        colors: "00A4FC", symbol: "⚔", item: IRON_SWORD }
+    sr.mod:    { name: "Sr. Mod",    colors: "00A4FC", symbol: "⚔", item: DIAMOND_SWORD }
+-----8<-----
+[05:08:28] read /plugins/ChickenSMPSign/config.yml (236 chars, grep mod|helper)
+-----8<-----
+  - {group: sr.mod, colors: "#00A4FC"}
+  - {group: mod, colors: "#00A4FC"}
+  - {group: jr.mod, colors: "#00A4FC"}
+  - {group: sr.helper, colors: "#00FC00"}
+  - {group: helper, colors: "#00FC00"}
+  - {group: jr.helper, colors: "#00FC00"}
+-----8<-----
+[05:08:29] read /plugins/ChickenSMPTabGroups/config.yml (80 chars, grep mod|helper)
+-----8<-----
+  sr.mod: ''
+  mod: ''
+  jr.mod: ''
+  sr.helper: ''
+  helper: ''
+  jr.helper: ''
+-----8<-----
+[05:08:29] read /plugins/EconomyCore/economy/chat/chat.yml (1503 chars, grep mod"|helper"|^    "|FORMAT: "%p)
+-----8<-----
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "manager":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "dev":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "socialmedia":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "sr.mod":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "mod":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "jr.mod":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "sr.helper":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "helper":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "jr.helper":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "famous":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "builder":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "designer":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "servermedia":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "media":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "token":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "booster":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "prestige":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "titan":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "elite":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "hero":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "supreme":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "core":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "+":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%&7%name% &8» &7%message%"
+-----8<-----
+[05:08:29] read /plugins/ChickenSMPAC/config.yml (72 chars, grep ^limits|^  (helper|sr-|jr-|moderator))
+-----8<-----
+limits:
+  helper: 1d
+  sr-helper: 3d
+  jr-moderator: 7d
+  moderator: 30d
+-----8<-----
+[05:08:31] > sign reload
+    sign reload
+    [06:08:29 INFO]: SIGN » Config reloaded.
+[05:08:34] waited 3s
+[05:08:35] > tabgroups reload
+    tabgroups reload
+    [06:08:34 INFO]: Unknown or incomplete command. See below for error
+    tabgroups reload<--[HERE]
+[05:08:38] waited 3s
+[05:08:40] > economy reload
+    economy reload
+    [06:08:39 INFO]: ECONOMY » Config reloaded.
+[05:08:43] waited 3s
+[05:08:45] > chickensmpac reload
+    chickensmpac reload
+    [06:08:44 INFO]: CHICKENSMP AC » Reloaded config & messages in 6ms (8 templates)
+[05:08:48] waited 3s
+[05:08:50] > lp group mod permission check chickensmpac.tempban
+    lp group mod permission check chickensmpac.tempban
+    [06:08:49 INFO]: [LP] Permission information for chickensmpac.tempban:
+    [06:08:49 INFO]: [LP] - mod does not have chickensmpac.tempban set.
+    [06:08:49 INFO]: [LP] - mod inherits chickensmpac.tempban set to true from helper in context global.
+    [06:08:49 INFO]: [LP] - mod inherits chickensmpac.* set to false from default in context global.
+    [06:08:49 INFO]: [LP] 
+    [06:08:49 INFO]: [LP] Permission check for chickensmpac.tempban:
+    [06:08:49 INFO]: [LP]     Result: true
+    [06:08:49 INFO]: [LP]     Processor: common.DirectProcessor
+    [06:08:49 INFO]: [LP]     Cause: helper has chickensmpac.tempban set to true in context global
+    [06:08:49 INFO]: [LP]     Context: None
+[05:08:52] waited 2s
+[05:08:54] > lp group jr.mod permission check chickensmpac.unban
+    lp group jr.mod permission check chickensmpac.unban
+    [06:08:52 INFO]: [LP] Permission information for chickensmpac.unban:
+    [06:08:52 INFO]: [LP] - jr.mod does not have chickensmpac.unban set.
+    [06:08:52 INFO]: [LP] - jr.mod does not inherit chickensmpac.unban.
+    [06:08:52 INFO]: [LP] - jr.mod inherits chickensmpac.* set to false from default in context global.
+    [06:08:52 INFO]: [LP] 
+    [06:08:52 INFO]: [LP] Permission check for chickensmpac.unban:
+    [06:08:52 INFO]: [LP]     Result: false
+    [06:08:52 INFO]: [LP]     Processor: bukkit.ChildProcessor
+    [06:08:52 INFO]: [LP]     Cause: default has chickensmpac.* set to false in context global
+    [06:08:52 INFO]: [LP]     Context: None
+[05:08:56] waited 2s
+    [06:08:55 INFO]: Chicken_PVP issued server command: /gamemode survival
+[05:08:57] > lp group jr.mod permission check chickensmpac.limit.moderator
+    lp group jr.mod permission check chickensmpac.limit.moderator
+    [06:08:56 INFO]: [LP] Permission information for chickensmpac.limit.moderator:
+    [06:08:56 INFO]: [LP] - jr.mod does not have chickensmpac.limit.moderator set.
+    [06:08:56 INFO]: [LP] - jr.mod does not inherit chickensmpac.limit.moderator.
+    [06:08:56 INFO]: [LP] - jr.mod inherits chickensmpac.* set to false from default in context global.
+    [06:08:56 INFO]: [LP] 
+    [06:08:56 INFO]: [LP] Permission check for chickensmpac.limit.moderator:
+    [06:08:56 INFO]: [LP]     Result: false
+    [06:08:56 INFO]: [LP]     Processor: common.WildcardProcessor
+    [06:08:56 INFO]: [LP]     Cause: default has chickensmpac.* set to false in context global
+    [06:08:56 INFO]: [LP]     Context: None
+    [06:08:57 INFO]: Chicken_PVP issued server command: /shop
+[05:08:59] waited 2s
+[05:09:01] > lp group jr.mod meta info
+    lp group jr.mod meta info
+    [06:09:00 INFO]: [LP] jr.mod's Prefixes
+    [06:09:00 INFO]: [LP] -> 19 - 'JR.MOD ⚔ ' (inherited from self) 
+    [06:09:00 INFO]: [LP] -> 18 - 'SR.HELPER ✚ ' (inherited from sr.helper) 
+    [06:09:00 INFO]: [LP] -> 17 - 'HELPER ✚ ' (inherited from helper) 
+    [06:09:00 INFO]: [LP] -> 16 - 'JR.HELPER ✚ ' (inherited from jr.helper) 
+    [06:09:00 INFO]: [LP] -> 4 - 'MYTHIC ✺ ' (inherited from titan) 
+    [06:09:00 INFO]: [LP] -> 3 - 'TITAN ❖ ' (inherited from elite) 
+    [06:09:00 INFO]: [LP] -> 2 - 'PLUS ✦ ' (inherited from hero) 
+    [06:09:00 INFO]: [LP] -> 1 - '' (inherited from default) 
+    [06:09:00 INFO]: [LP] jr.mod's Suffixes
+    [06:09:00 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from default) 
+    [06:09:00 INFO]: [LP] jr.mod's Meta
+    [06:09:00 INFO]: [LP] -> npcrank = 'JR.MOD ⚔ ' (inherited from self) 
+    [06:09:00 INFO]: [LP] -> scorerank = 'JR.MOD ⚔' (inherited from self) 
+    [06:09:00 INFO]: [LP] -> npcrank = 'SR.HELPER ✚ ' (inherited from sr.helper) 
+    [06:09:00 INFO]: [LP] -> scorerank = 'SR.HELPER ✚' (inherited from sr.helper) 
+    [06:09:00 INFO]: [LP] -> npcrank = 'HELPER ✚ ' (inherited from helper) 
+    [06:09:00 INFO]: [LP] -> scorerank = 'HELPER ✚' (inherited from helper) 
+    [06:09:00 INFO]: [LP] -> npcrank = 'JR.HELPER ✚ ' (inherited from jr.helper) 
+    [06:09:00 INFO]: [LP] -> scorerank = 'JR.HELPER ✚' (inherited from jr.helper) 
+    [06:09:00 INFO]: [LP] -> npcrank = 'TITAN ❖ ' (inherited from elite) 
+    [06:09:00 INFO]: [LP] -> scorerank = 'TITAN ❖' (inherited from elite) 
+    [06:09:00 INFO]: [LP] -> npcrank = 'PLUS ✦ ' (inherited from hero) 
+    [06:09:00 INFO]: [LP] -> scorerank = 'PLUS ✦' (inherited from hero) 
+    [06:09:00 INFO]: [LP] -> default = 'true' (inherited from default) 
+    [06:09:00 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from default) 
+    [06:09:00 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from default) 
+    [06:09:00 INFO]: [LP] -> npcrank = 'MYTHIC ✺ ' (inherited from titan) 
+    [06:09:00 INFO]: [LP] -> scorerank = 'MYTHIC ✺' (inherited from titan) 
+[05:09:03] waited 2s
