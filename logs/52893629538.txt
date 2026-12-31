@@ -1,0 +1,4 @@
+run 52893629538 – shield + restart
+
+[03:25:11] server state: running, ram 5.0 GB, disk 65.3 GB
+[03:25:12] ERROR Command failed: git fetch -q --depth=1 origin d9ba728
