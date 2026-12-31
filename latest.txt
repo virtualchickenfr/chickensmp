@@ -1,4 +1,37 @@
-run 52906071830 – configs for sr.helper and jr.mod
+run 52906160242 – admin ranks
 
-[05:06:54] server state: running, ram 3.2 GB, disk 65.3 GB
-[05:06:54] ERROR GET /files/contents?file=undefined -> 500 {"errors":[{"code":"DaemonConnectionException","status":"500","detail":"There was an error while communicating with the machine running this server. This error has been logged, please try again. (code: 500) (request_id: 86f83403-e6e8-4e8a-bd87-1a99ac0d3c6b)"}]}
+[05:07:37] server state: running, ram 3.2 GB, disk 65.3 GB
+[05:07:38] read /plugins/ChickenSMPAdmin/config.yml (1532 chars, grep name: .*colors)
+-----8<-----
+    hero:     { name: "Plus",     colors: "1EB8E9:00A4FC", symbol: "✦", item: DIAMOND }
+    elite:    { name: "Titan",    colors: "00FC99:00FC00", symbol: "❖", item: EMERALD }
+    titan:    { name: "Mythic",   colors: "FC00E3:A303F9", symbol: "✺", item: NETHERITE_INGOT }
+    prestige: { name: "Immortal", colors: "FCE300:FC0000", symbol: "♛", item: NETHER_STAR }
+    jr.helper: { name: "Jr. Helper", colors: "00FC00", symbol: "✚", item: WOODEN_SWORD }
+    helper:    { name: "Helper",     colors: "00FC00", symbol: "✚", item: STONE_SWORD }
+    mod:       { name: "Mod",        colors: "00A4FC", symbol: "⚔", item: IRON_SWORD }
+    sr.mod:    { name: "Sr. Mod",    colors: "00A4FC", symbol: "⚔", item: DIAMOND_SWORD }
+    admin:     { name: "Admin",      colors: "FC0000", symbol: "⚡", item: NETHERITE_SWORD }
+    manager:   { name: "Manager",    colors: "A303F9", symbol: "✪", item: MACE }
+    booster:      { name: "Booster",      colors: "FC00E3", symbol: "❤", item: PINK_DYE }
+    media:        { name: "Media",        colors: "FC00E3", symbol: "▶", item: PAINTING }
+    famous:       { name: "Famous",       colors: "FC00E3", symbol: "★", item: NETHER_STAR }
+    builder:      { name: "Builder",      colors: "00FC99", symbol: "⚒", item: BRICKS }
+    designer:     { name: "Designer",     colors: "FCE300", symbol: "✿", item: BRUSH }
+    servermedia:  { name: "Server Media", colors: "FF6ED8:8A5CFF", symbol: "✦", item: ITEM_FRAME }
+    socialmedia:  { name: "Social Media", colors: "FC00E3", symbol: "✎", item: WRITABLE_BOOK }
+-----8<-----
+[05:07:38] ls /plugins/ChickenSMPAdmin
+            4435  2026-12-31T05:41  spawners.yml
+            6741  2026-11-24T19:20  mobs.yml
+          247433  2026-12-31T05:34  log.txt
+            5334  2026-12-28T22:41  config.yml.bak-2026-12-28-sellaxe
+            5239  2026-12-26T22:48  config.yml.bak-2026-12-26-famous
+            5149  2026-12-25T22:59  config.yml.bak-2026-12-25-builder
+            5149  2026-12-22T22:38  config.yml.bak-2026-12-22-style
+            5060  2026-12-20T13:53  config.yml.bak-2026-12-20-designer
+            5060  2026-12-18T22:27  config.yml.bak-2026-12-18-plus
+            5060  2026-12-11T16:15  config.yml.bak-2026-12-11
+            4736  2026-11-24T19:20  config.yml.bak-2026-11-24
+            5639  2026-12-28T22:41  config.yml
+[05:07:39] sha1 /plugins/ChickenSMPAdmin.jar 010b7c8085bc16842625884319753965058bb228 88444
