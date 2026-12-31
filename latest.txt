@@ -1,27 +1,16 @@
-run 53027014277 – sealed gui
+run 53029377575 – before order sell
 
-[19:40:25] server state: running, ram 7.6 GB, disk 65.4 GB
-[19:40:25] ls /plugins/Order/gui
-            2062  2026-10-30T21:46  new_order.yml.bak-2026-12-22
-            2059  2026-12-22T20:04  new_order.yml
-            2457  2026-10-30T21:46  my_orders.yml.bak-2026-12-22
-            2507  2026-12-22T20:04  my_orders.yml
-            4494  2026-10-30T21:46  main.yml.bak-2026-12-22
-            4568  2026-12-22T20:04  main.yml
-            3348  2026-10-30T21:46  item_selector.yml.bak-2026-12-22
-            3388  2026-12-22T20:04  item_selector.yml
-            2028  2026-09-29T23:55  enchant_selector.yml.bak-2026-12-22
-            2010  2026-12-22T20:04  enchant_selector.yml
-            2117  2026-10-30T21:46  edit_order.yml.bak-2026-12-22
-            2101  2026-12-22T20:04  edit_order.yml
-             238  2026-09-29T23:55  deliver.yml.bak-2026-12-22
-             217  2026-12-22T20:04  deliver.yml
-             960  2026-10-30T21:46  confirm_deliver.yml.bak-2026-12-22
-             949  2026-12-22T20:04  confirm_deliver.yml
-             916  2026-10-30T21:46  confirm_cancel.yml.bak-2026-12-22
-             909  2026-12-22T20:04  confirm_cancel.yml
-            1367  2026-10-30T21:46  collect_items.yml.bak-2026-12-22
-            1416  2026-12-22T20:04  collect_items.yml
-            1456  2026-10-30T21:46  admin_remove.yml.bak-2026-12-22
-            1460  2026-12-22T20:04  admin_remove.yml
-[19:40:28] sealed 8 files -> files/o.bin
+[19:58:33] server state: running, ram 7.6 GB, disk 65.4 GB
+[19:58:33] read /claude-board/carbon.md (24 chars, grep Stand)
+-----8<-----
+Stand: 29.12.2026, 14:17
+-----8<-----
+[19:58:33] unknown op: {"log":{"log":"/logs/latest.log","grep":"This server is running Paper|OrderSell|Order\\] "}}
+[19:58:35] > list
+    list
+    [20:58:34 INFO]: There are 15 of a max of 500 players online: Z4QO, .VentedOx8995, Linus3103, ItzPinguTime, Philextreme, .SixBeatle8346, Medium10, Dxmyzy, 2acceike, LJ_7, ItzNezy, ItzRealFinley, DuckWhitAKnife, Klopps_der_Mops, CoGo3105
+    [20:58:35 INFO]: LJ_7 issued server command: /spawn
+[19:58:37] > tps
+    tps
+    [20:58:35 INFO]: TPS from last 1m, 5m, 15m: 19.8, 20.0, 19.9
+[19:58:39] waited 2s

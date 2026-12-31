@@ -1,0 +1,16 @@
+run 53029377575 – before order sell
+
+[19:58:33] server state: running, ram 7.6 GB, disk 65.4 GB
+[19:58:33] read /claude-board/carbon.md (24 chars, grep Stand)
+-----8<-----
+Stand: 29.12.2026, 14:17
+-----8<-----
+[19:58:33] unknown op: {"log":{"log":"/logs/latest.log","grep":"This server is running Paper|OrderSell|Order\\] "}}
+[19:58:35] > list
+    list
+    [20:58:34 INFO]: There are 15 of a max of 500 players online: Z4QO, .VentedOx8995, Linus3103, ItzPinguTime, Philextreme, .SixBeatle8346, Medium10, Dxmyzy, 2acceike, LJ_7, ItzNezy, ItzRealFinley, DuckWhitAKnife, Klopps_der_Mops, CoGo3105
+    [20:58:35 INFO]: LJ_7 issued server command: /spawn
+[19:58:37] > tps
+    tps
+    [20:58:35 INFO]: TPS from last 1m, 5m, 15m: 19.8, 20.0, 19.9
+[19:58:39] waited 2s
