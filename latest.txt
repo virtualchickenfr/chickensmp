@@ -1,42 +1,424 @@
-run 53029465901 – order sell live
+run 53029610457 – updates + first sales
 
-[19:59:15] server state: running, ram 7.6 GB, disk 65.4 GB
-[19:59:17] log /logs/latest.log (173 chars, grep running Paper)
+[20:00:25] server state: running, ram 7.6 GB, disk 65.4 GB
+[20:00:25] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2026-12-31e
+[20:00:26] sha1 /plugins/ChickenSMPExtras/updates.yml a2b523962a54843d2c0fa243eb2dc0c374b2372f 12194
+[20:00:27] /plugins/ChickenSMPExtras/updates.yml: 12544 bytes, arrived unchanged
+[20:00:27] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/37702dd1a8d6368221c05a54914f547f4cef5dbc/extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml
+[20:00:29] > updates reload
+    updates reload
+    [21:00:28 INFO]: UPDATES » Loaded 20 updates.
+[20:01:39] waited 70s
+    [21:00:36 INFO]: LJ_7 lost connection: Disconnected
+    [21:00:36 INFO]: [voicechat] Disconnecting client LJ_7
+    [21:00:48 INFO]: Klopps_der_Mops issued server command: /shop
+    [21:01:00 INFO]: Dxmyzy issued server command: /shop
+    [21:01:07 INFO]: KEYALL » The claim is over. 9 players claimed Supreme Key.
+    [21:01:07 INFO]: [ChickenSMPExtras] Key claim closed: 9 claimed supreme
+    [21:01:32 INFO]: 2acceike issued server command: /rtpqueue
+[20:01:41] log /logs/latest.log (29272 chars, grep OrderSell\]|issued server command: /sell|ORDER »)
 -----8<-----
-[12:10:25] [Server thread/INFO]: This server is running Paper version 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) (Implementing API version 1.21.11-R0.1-SNAPSHOT)
------8<-----
-[19:59:20] /plugins/PlaceholderAPI/expansions/ChickenOrderSellExpansion.jar: 34304 bytes, arrived unchanged
-[19:59:20] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/ccab671d460ad821089d1fb639a24d631d2f1696/ChickenOrderSellExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenOrderSellExpansion.jar
-[19:59:20] sha1 /plugins/PlaceholderAPI/expansions/ChickenOrderSellExpansion.jar f47bd76be021617de9fb46d7c909d111dc163f05 34304
-[19:59:22] > papi reload
-    papi reload
-    [20:59:20 INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
-    [20:59:20 INFO]: [PlaceholderAPI] Fetching available expansion information...
-    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenfishsell [1.0.0]
-    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenordersell [1.0.0]
-    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
-    [20:59:20 WARN]: [PlaceholderAPI] Failed to load external expansion chickenpeak. Identifier is already in use.
-    [20:59:20 WARN]: [PlaceholderAPI] Cannot load expansion chickenpeak due to an unknown issue.
-    [20:59:20 WARN]: [PlaceholderAPI] Failed to load external expansion chickenstats. Identifier is already in use.
-    [20:59:20 WARN]: [PlaceholderAPI] Cannot load expansion chickenstats due to an unknown issue.
-    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
-    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
-    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
-    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenbuywave [1.0.0]
-    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickennoadv [1.0.0]
-    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenoldspawn [1.1.0]
-    [20:59:20 INFO]: 9 placeholder hook(s) registered!
-[19:59:31] waited 9s
-    [20:59:26 INFO]: Philextreme issued server command: /fish sell all
-[19:59:33] > papi parse --null %chickenordersell_items%_%chickenordersell_money%_%chickenordersell_busy%
-    papi parse --null %chickenordersell_items%_%chickenordersell_money%_%chickenordersell_busy%
-    [20:59:31 INFO]: 0_0_0
-[19:59:45] waited 12s
-[19:59:47] > tps
-    tps
-    [20:59:45 INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 19.9
-[19:59:49] waited 2s
-[19:59:50] log /logs/latest.log (118 chars, grep OrderSell|ordersell)
------8<-----
-[20:59:20] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenordersell [1.0.0]
+[12:14:34] [Server thread/INFO]: ItzRealFinley issued server command: /sell
+[12:15:47] [Server thread/INFO]: Klopps_der_Mops issued server command: /sell
+[12:17:34] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[12:17:57] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[12:18:38] [Server thread/INFO]: ORDER » Klopps_der_Mops ordered 500x Dirt for $15K/item.
+[12:18:53] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[12:27:12] [Server thread/INFO]: Klopps_der_Mops issued server command: /sell
+[12:27:40] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[12:27:57] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[12:34:14] [Server thread/INFO]: ItzPinguTime issued server command: /sell
+[12:34:24] [Server thread/INFO]: ItzPinguTime issued server command: /sell
+[12:34:34] [Server thread/INFO]: ItzPinguTime issued server command: /sell
+[12:35:23] [Server thread/INFO]: ItzPinguTime issued server command: /sell
+[12:35:45] [Server thread/INFO]: ItzPinguTime issued server command: /sell
+[12:39:33] [Server thread/INFO]: ItzPinguTime issued server command: /sell
+[12:51:52] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[12:52:32] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[12:52:42] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[12:52:55] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[12:53:17] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[12:54:31] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[12:59:51] [Server thread/INFO]: ItzNezy issued server command: /sell
+[13:00:43] [Server thread/INFO]: CarbonCPVP issued server command: /sell
+[13:02:43] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[13:02:49] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[13:03:43] [Server thread/INFO]: Linus3103 issued server command: /sell
+[13:05:08] [Server thread/INFO]: 2acceike issued server command: /sell
+[13:05:10] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[13:10:50] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[13:11:26] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[13:11:43] [Server thread/INFO]: Linus3103 issued server command: /sell
+[13:14:43] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[13:14:46] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[13:15:51] [Server thread/INFO]: ItzNezy issued server command: /sell
+[13:16:37] [Server thread/INFO]: _EMK4_ issued server command: /sell
+[13:16:47] [Server thread/INFO]: _EMK4_ issued server command: /sell
+[13:21:49] [Server thread/INFO]: Z4QO issued server command: /sell
+[13:22:04] [Server thread/INFO]: Z4QO issued server command: /sell
+[13:22:05] [Server thread/INFO]: Linus3103 issued server command: /SELL
+[13:22:07] [Server thread/INFO]: Linus3103 issued server command: /sell
+[13:22:13] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[13:22:42] [Server thread/INFO]: Z4QO issued server command: /sell
+[13:22:46] [Server thread/INFO]: Z4QO issued server command: /sell
+[13:22:50] [Server thread/INFO]: Z4QO issued server command: /sell
+[13:23:03] [Server thread/INFO]: Z4QO issued server command: /sell
+[13:23:09] [Server thread/INFO]: Z4QO issued server command: /sell
+[13:23:18] [Server thread/INFO]: Z4QO issued server command: /sell
+[13:26:00] [Server thread/INFO]: Z4QO issued server command: /sell
+[13:29:54] [Server thread/INFO]: Z4QO issued server command: /sell
+[13:30:32] [Server thread/INFO]: ItzRealFinley issued server command: /sell
+[13:36:42] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[13:37:04] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[13:38:15] [Server thread/INFO]: CarbonCPVP issued server command: /sell
+[13:38:31] [Server thread/INFO]: CarbonCPVP issued server command: /sell
+[13:38:45] [Server thread/INFO]: ORDER » ItzRealFinley ordered 3.46Kx Gold Ingot for $800/item.
+[13:52:28] [Server thread/INFO]: Z4QO issued server command: /sell
+[13:54:44] [Server thread/INFO]: ORDER » ItzRealFinley ordered 552x Gold Ingot for $1K/item.
+[13:59:37] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[14:03:53] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[14:04:13] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[14:04:38] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[14:05:01] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[14:05:25] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[14:09:41] [Server thread/INFO]: ORDER » .Qweaxxy ordered 2Kx Dirt for $1K/item.
+[14:10:09] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[14:10:49] [Server thread/INFO]: ySnqwy issued server command: /sell
+[14:18:05] [Server thread/INFO]: ySnqwy issued server command: /sell
+[14:27:42] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[14:28:29] [Server thread/INFO]: ORDER » .Qweaxxy ordered 128x Gold Ingot for $50K/item.
+[14:28:49] [Server thread/INFO]: ItzRealFinley issued server command: /sell
+[14:38:32] [Server thread/INFO]: ziadrown issued server command: /sell
+[14:40:49] [Server thread/INFO]: ziadrown issued server command: /sell
+[14:40:55] [Server thread/INFO]: ziadrown issued server command: /sell
+[14:41:32] [Server thread/INFO]: ziadrown issued server command: /sell
+[14:41:59] [Server thread/INFO]: ziadrown issued server command: /sell
+[14:42:09] [Server thread/INFO]: ziadrown issued server command: /sell
+[14:42:15] [Server thread/INFO]: ziadrown issued server command: /sell
+[14:42:46] [Server thread/INFO]: ziadrown issued server command: /sell
+[14:43:29] [Server thread/INFO]: ziadrown issued server command: /sell
+[14:43:49] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[14:45:07] [Server thread/INFO]: Klopps_der_Mops issued server command: /sell
+[14:45:08] [Server thread/INFO]: ziadrown issued server command: /sell
+[14:45:12] [Server thread/INFO]: ziadrown issued server command: /sell
+[14:45:14] [Server thread/INFO]: ziadrown issued server command: /sell
+[14:45:39] [Server thread/INFO]: ziadrown issued server command: /sell
+[14:45:41] [Server thread/INFO]: YTJulianYT issued server command: /sell
+[14:46:00] [Server thread/INFO]: YTJulianYT issued server command: /sell
+[14:46:45] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[14:47:45] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[14:48:01] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[14:51:13] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[14:51:55] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[14:52:07] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[14:52:10] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[14:52:58] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[14:53:00] [Server thread/INFO]: CoGo3105 issued server command: /sell
+[14:53:13] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[14:53:46] [Server thread/INFO]: Bennybua issued server command: /sell
+[14:54:59] [Server thread/INFO]: Globetroper42 issued server command: /sell
+[14:55:28] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[14:56:42] [Server thread/INFO]: ziadrown issued server command: /sell
+[14:58:22] [Server thread/INFO]: Bennybua issued server command: /sell
+[14:58:24] [Server thread/INFO]: CoGo3105 issued server command: /sell
+[14:58:28] [Server thread/INFO]: CoGo3105 issued server command: /sell
+[15:05:06] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[15:06:15] [Server thread/INFO]: Klopps_der_Mops issued server command: /sell
+[15:06:48] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[15:07:15] [Server thread/INFO]: dreaaaaammmaaa issued server command: /sell
+[15:07:17] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[15:07:58] [Server thread/INFO]: dreaaaaammmaaa issued server command: /sell
+[15:08:34] [Server thread/INFO]: dreaaaaammmaaa issued server command: /sell
+[15:09:16] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[15:09:43] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[15:10:51] [Server thread/INFO]: ziadrown issued server command: /sell
+[15:11:58] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[15:14:07] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[15:14:19] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[15:14:32] [Server thread/INFO]: ItzPinguTime issued server command: /sell
+[15:14:58] [Server thread/INFO]: ItzPinguTime issued server command: /sell
+[15:15:51] [Server thread/INFO]: dreaaaaammmaaa issued server command: /sell
+[15:19:13] [Server thread/INFO]: Philextreme issued server command: /sell
+[15:28:14] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[15:28:23] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[15:29:50] [Server thread/INFO]: Philextreme issued server command: /sell
+[15:30:11] [Server thread/INFO]: Philextreme issued server command: /sell
+[15:33:26] [Server thread/INFO]: ziadrown issued server command: /sell
+[15:34:05] [Server thread/INFO]: Philextreme issued server command: /sell
+[15:34:39] [Server thread/INFO]: Philextreme issued server command: /sell
+[15:34:52] [Server thread/INFO]: Philextreme issued server command: /sell
+[15:34:55] [Server thread/INFO]: Philextreme issued server command: /sell
+[15:36:01] [Server thread/INFO]: Bennybua issued server command: /sell
+[15:36:23] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[15:36:34] [Server thread/INFO]: Philextreme issued server command: /sell
+[15:37:35] [Server thread/INFO]: Philextreme issued server command: /sell
+[15:40:14] [Server thread/INFO]: Bennybua issued server command: /sell
+[15:41:22] [Server thread/INFO]: Philextreme issued server command: /sell
+[15:42:46] [Server thread/INFO]: Philextreme issued server command: /sell
+[15:46:13] [Server thread/INFO]: Philextreme issued server command: /sell
+[15:50:05] [Server thread/INFO]: Philextreme issued server command: /sell
+[15:50:41] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[15:50:46] [Server thread/INFO]: Philextreme issued server command: /sell
+[15:55:47] [Server thread/INFO]: ySnqwy issued server command: /sell
+[15:56:11] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[15:56:54] [Server thread/INFO]: ziadrown issued server command: /sell
+[15:57:05] [Server thread/INFO]: ziadrown issued server command: /sell
+[15:57:10] [Server thread/INFO]: ziadrown issued server command: /sell
+[15:57:25] [Server thread/INFO]: ySnqwy issued server command: /sell
+[16:03:06] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:03:23] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:03:48] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:04:11] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:07:44] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:14:24] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:15:17] [Server thread/INFO]: ziadrown issued server command: /sell
+[16:15:48] [Server thread/INFO]: .Qweaxxy issued server command: /sell
+[16:17:48] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:20:29] [Server thread/INFO]: dreaaaaammmaaa issued server command: /sell
+[16:22:01] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:23:20] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[16:23:46] [Server thread/INFO]: dreaaaaammmaaa issued server command: /sell
+[16:23:47] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[16:24:37] [Server thread/INFO]: CarbonCPVP issued server command: /sell
+[16:24:47] [Server thread/INFO]: dreaaaaammmaaa issued server command: /sell
+[16:27:27] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:27:55] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:28:12] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:28:32] [Server thread/INFO]: Luca279927 issued server command: /sell
+[16:28:53] [Server thread/INFO]: Luca279927 issued server command: /sell
+[16:29:29] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:31:08] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[16:31:09] [Server thread/INFO]: ItzPinguTime issued server command: /sell
+[16:31:24] [Server thread/INFO]: ItzPinguTime issued server command: /sell
+[16:31:40] [Server thread/INFO]: CarbonCPVP issued server command: /sell
+[16:31:42] [Server thread/INFO]: ItzPinguTime issued server command: /sell
+[16:31:57] [Server thread/INFO]: ItzPinguTime issued server command: /sell
+[16:34:58] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:39:02] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:39:12] [Server thread/INFO]: Bre4z87 issued server command: /sell
+[16:39:25] [Server thread/INFO]: Bre4z87 issued server command: /sell
+[16:40:06] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[16:40:41] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[16:41:16] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[16:42:04] [Server thread/INFO]: Qwer1234545 issued server command: /sell
+[16:43:18] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:43:27] [Server thread/INFO]: Qwer1234545 issued server command: /sell
+[16:43:36] [Server thread/INFO]: ItzNezy issued server command: /sell
+[16:43:57] [Server thread/INFO]: ItzNezy issued server command: /sell
+[16:46:07] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:46:25] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:46:38] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:47:30] [Server thread/INFO]: Philextreme issued server command: /sell
+[16:47:33] [Server thread/INFO]: Philextreme issued server command: /sell
+[16:47:35] [Server thread/INFO]: Philextreme issued server command: /sell
+[16:47:38] [Server thread/INFO]: Philextreme issued server command: /sell
+[16:47:41] [Server thread/INFO]: Philextreme issued server command: /sell
+[16:48:41] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:49:07] [Server thread/INFO]: Bennybua issued server command: /sell
+[16:49:33] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[16:50:07] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[16:51:32] [Server thread/INFO]: Bre4z87 issued server command: /sell
+[16:52:07] [Server thread/INFO]: Bre4z87 issued server command: /sell
+[16:52:20] [Server thread/INFO]: Bre4z87 issued server command: /sell
+[16:53:36] [Server thread/INFO]: Bre4z87 issued server command: /sell
+[16:54:49] [Server thread/INFO]: CarbonCPVP issued server command: /sell
+[16:54:54] [Server thread/INFO]: CarbonCPVP issued server command: /sell
+[16:55:05] [Server thread/INFO]: ninja6752 issued server command: /sell
+[16:55:12] [Server thread/INFO]: ninja6752 issued server command: /sell
+[16:55:14] [Server thread/INFO]: Linus3103 issued server command: /sell
+[16:55:21] [Server thread/INFO]: ninja6752 issued server command: /sell
+[16:55:23] [Server thread/INFO]: ninja6752 issued server command: /sell
+[16:55:29] [Server thread/INFO]: ninja6752 issued server command: /sell
+[16:55:32] [Server thread/INFO]: Linus3103 issued server command: /sell
+[16:55:44] [Server thread/INFO]: Linus3103 issued server command: /sell
+[16:55:44] [Server thread/INFO]: ninja6752 issued server command: /sell
+[16:55:53] [Server thread/INFO]: ninja6752 issued server command: /sell
+[16:55:58] [Server thread/INFO]: Linus3103 issued server command: /sell
+[16:56:04] [Server thread/INFO]: Linus3103 issued server command: /sell
+[16:56:10] [Server thread/INFO]: ninja6752 issued server command: /sell
+[16:56:21] [Server thread/INFO]: ItzNezy issued server command: /sell
+[16:56:21] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[16:59:44] [Server thread/INFO]: ItzNezy issued server command: /sell
+[17:00:28] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[17:00:39] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[17:02:24] [Server thread/INFO]: 2acceike issued server command: /sell
+[17:02:44] [Server thread/INFO]: 2acceike issued server command: /sell
+[17:02:50] [Server thread/INFO]: Chicken_PVP issued server command: /sell
+[17:03:10] [Server thread/INFO]: Chicken_PVP issued server command: /sell
+[17:03:16] [Server thread/INFO]: 2acceike issued server command: /sell
+[17:04:02] [Server thread/INFO]: 2acceike issued server command: /sell
+[17:04:19] [Server thread/INFO]: 2acceike issued server command: /sell
+[17:05:54] [Server thread/INFO]: 2acceike issued server command: /sell
+[17:06:19] [Server thread/INFO]: Bre4z87 issued server command: /sell
+[17:07:57] [Server thread/INFO]: Linus3103 issued server command: /sell
+[17:10:05] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[17:11:18] [Server thread/INFO]: Porschegt3rs_13 issued server command: /sell
+[17:11:30] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[17:12:58] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[17:14:15] [Server thread/INFO]: Linus3103 issued server command: /sell
+[17:14:48] [Server thread/INFO]: ninja6752 issued server command: /sell
+[17:14:48] [Server thread/INFO]: Linus3103 issued server command: /sell
+[17:14:51] [Server thread/INFO]: ninja6752 issued server command: /sell
+[17:14:55] [Server thread/INFO]: ninja6752 issued server command: /sell
+[17:15:00] [Server thread/INFO]: ninja6752 issued server command: /sell
+[17:15:10] [Server thread/INFO]: Fischpower11 issued server command: /sell
+[17:18:05] [Server thread/INFO]: ItzNezy issued server command: /sell
+[17:18:05] [Server thread/INFO]: .Wtapper2804 issued server command: /sell
+[17:18:51] [Server thread/INFO]: Chicken_PVP issued server command: /sell
+[17:19:20] [Server thread/INFO]: Qwer1234545 issued server command: /sell
+[17:19:41] [Server thread/INFO]: .Wtapper2804 issued server command: /sell
+[17:21:11] [Server thread/INFO]: Porschegt3rs_13 issued server command: /sell
+[17:21:48] [Server thread/INFO]: Bennybua issued server command: /sell
+[17:22:00] [Server thread/INFO]: ninja6752 issued server command: /sell
+[17:22:13] [Server thread/INFO]: Linus3103 issued server command: /sell
+[17:22:19] [Server thread/INFO]: Linus3103 issued server command: /sell
+[17:23:12] [Server thread/INFO]: Chicken_PVP issued server command: /sell
+[17:24:11] [Server thread/INFO]: Bennybua issued server command: /sell
+[17:24:31] [Server thread/INFO]: Bennybua issued server command: /sell
+[17:25:26] [Server thread/INFO]: ninja6752 issued server command: /sell
+[17:25:40] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[17:26:01] [Server thread/INFO]: Linus3103 issued server command: /sell
+[17:27:03] [Server thread/INFO]: Linus3103 issued server command: /sell
+[17:27:41] [Server thread/INFO]: Linus3103 issued server command: /sell
+[17:27:58] [Server thread/INFO]: Chicken_PVP issued server command: /sell
+[17:28:12] [Server thread/INFO]: Linus3103 issued server command: /sell
+[17:28:14] [Server thread/INFO]: ninja6752 issued server command: /sell
+[17:28:42] [Server thread/INFO]: Linus3103 issued server command: /sell
+[17:28:47] [Server thread/INFO]: ninja6752 issued server command: /sell
+[17:29:38] [Server thread/INFO]: Qwer1234545 issued server command: /sell
+[17:31:31] [Server thread/INFO]: ninja6752 issued server command: /sell
+[17:31:39] [Server thread/INFO]: Linus3103 issued server command: /sell
+[17:32:08] [Server thread/INFO]: CarbonCPVP issued server command: /sell
+[17:32:46] [Server thread/INFO]: ItzNezy issued server command: /sell
+[17:32:50] [Server thread/INFO]: ninja6752 issued server command: /sell
+[17:33:19] [Server thread/INFO]: Linus3103 issued server command: /sell
+[17:34:48] [Server thread/INFO]: Linus3103 issued server command: /sell
+[17:34:52] [Server thread/INFO]: ninja6752 issued server command: /sell
+[17:35:18] [Server thread/INFO]: ninja6752 issued server command: /sell
+[17:35:21] [Server thread/INFO]: ninja6752 issued server command: /sell
+[17:41:01] [Server thread/INFO]: .Wtapper2804 issued server command: /sell
+[17:42:37] [Server thread/INFO]: .Wtapper2804 issued server command: /sell
+[17:42:56] [Server thread/INFO]: Bre4z87 issued server command: /sell
+[17:43:12] [Server thread/INFO]: Linus3103 issued server command: /sell
+[17:43:15] [Server thread/INFO]: .Wtapper2804 issued server command: /sell
+[17:43:17] [Server thread/INFO]: Linus3103 issued server command: /sell
+[17:43:21] [Server thread/INFO]: .Wtapper2804 issued server command: /sell
+[17:45:21] [Server thread/INFO]: .Wtapper2804 issued server command: /sell
+[17:51:56] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[17:52:35] [Server thread/INFO]: .Wtapper2804 issued server command: /sell
+[17:53:10] [Server thread/INFO]: ninja6752 issued server command: /sell
+[17:53:17] [Server thread/INFO]: .Wtapper2804 issued server command: /sell
+[17:54:42] [Server thread/INFO]: .Wtapper2804 issued server command: /sell
+[17:54:56] [Server thread/INFO]: .Wtapper2804 issued server command: /sell
+[17:57:06] [Server thread/INFO]: Z4QO issued server command: /sell
+[18:01:07] [Server thread/INFO]: Linus3103 issued server command: /sell
+[18:03:25] [Server thread/INFO]: 2acceike issued server command: /sell
+[18:03:31] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[18:05:19] [Server thread/INFO]: 2acceike issued server command: /sell
+[18:05:40] [Server thread/INFO]: Medium10 issued server command: /sell
+[18:06:06] [Server thread/INFO]: Z4QO issued server command: /sell
+[18:06:56] [Server thread/INFO]: Linus3103 issued server command: /sell
+[18:07:37] [Server thread/INFO]: Linus3103 issued server command: /sell
+[18:07:41] [Server thread/INFO]: ORDER » Medium10 ordered 1.23Kx Dirt for $1/item.
+[18:12:06] [Server thread/INFO]: Medium10 issued server command: /sell
+[18:16:06] [Server thread/INFO]: Z4QO issued server command: /sell
+[18:17:53] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[18:21:59] [Server thread/INFO]: dreaaaaammmaaa issued server command: /sell
+[18:27:05] [Server thread/INFO]: Medium10 issued server command: /sell
+[18:27:09] [Server thread/INFO]: Medium10 issued server command: /sell
+[18:27:12] [Server thread/INFO]: Linus3103 issued server command: /sell
+[18:27:12] [Server thread/INFO]: Medium10 issued server command: /sell-
+[18:27:14] [Server thread/INFO]: Medium10 issued server command: /sell
+[18:27:17] [Server thread/INFO]: Medium10 issued server command: /sell
+[18:29:16] [Server thread/INFO]: Z4QO issued server command: /sell
+[18:29:34] [Server thread/INFO]: ORDER » Linus3103 ordered 50Kx Bone for $65/item.
+[18:31:20] [Server thread/INFO]: ORDER » Linus3103 ordered 50Kx Bone Block for $70/item.
+[18:31:25] [Server thread/INFO]: Z4QO issued server command: /sell
+[18:36:54] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[18:39:18] [Server thread/INFO]: ziadrown issued server command: /sell
+[18:39:27] [Server thread/INFO]: ziadrown issued server command: /sell
+[18:43:40] [Server thread/INFO]: ziadrown issued server command: /sell
+[18:43:52] [Server thread/INFO]: ziadrown issued server command: /sell
+[18:44:00] [Server thread/INFO]: ziadrown issued server command: /sell
+[18:46:05] [Server thread/INFO]: ORDER » Z4QO ordered 2Kx Blaze Rod for $150/item.
+[18:46:07] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[18:48:01] [Server thread/INFO]: ItzNezy issued server command: /sell
+[18:54:20] [Server thread/INFO]: ItzNezy issued server command: /sell
+[18:54:28] [Server thread/INFO]: ItzNezy issued server command: /sell
+[18:56:20] [Server thread/INFO]: ziadrown issued server command: /sell
+[18:56:24] [Server thread/INFO]: ziadrown issued server command: /sell
+[18:56:43] [Server thread/INFO]: ziadrown issued server command: /sell
+[18:57:47] [Server thread/INFO]: ziadrown issued server command: /sell
+[18:57:51] [Server thread/INFO]: ziadrown issued server command: /sell
+[19:02:43] [Server thread/INFO]: Philextreme issued server command: /sell
+[19:03:49] [Server thread/INFO]: Z4QO issued server command: /sell
+[19:05:41] [Server thread/INFO]: LJ_7 issued server command: /sell
+[19:05:51] [Server thread/INFO]: ziadrown issued server command: /sell
+[19:06:49] [Server thread/INFO]: ziadrown issued server command: /sell
+[19:07:22] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[19:21:10] [Server thread/INFO]: LJ_7 issued server command: /sell
+[19:21:40] [Server thread/INFO]: LJ_7 issued server command: /sell
+[19:24:42] [Server thread/INFO]: Linus3103 issued server command: /sell
+[19:26:06] [Server thread/INFO]: qtqrs issued server command: /sell
+[19:26:51] [Server thread/INFO]: ORDER » qtqrs ordered 100Kx Totem Of Undying for $500/item.
+[19:28:21] [Server thread/INFO]: Linus3103 issued server command: /sell
+[19:31:08] [Server thread/INFO]: LJ_7 issued server command: /sell
+[19:32:49] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[19:32:49] [Server thread/INFO]: 2acceike issued server command: /sell
+[19:32:52] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[19:32:56] [Server thread/INFO]: 2acceike issued server command: /sell
+[19:33:18] [Server thread/INFO]: 2acceike issued server command: /sell
+[19:33:24] [Server thread/INFO]: 2acceike issued server command: /sell
+[19:33:31] [Server thread/INFO]: 2acceike issued server command: /sell
+[19:33:38] [Server thread/INFO]: 2acceike issued server command: /sell
+[19:33:45] [Server thread/INFO]: 2acceike issued server command: /sell
+[19:35:02] [Server thread/INFO]: LJ_7 issued server command: /sell
+[19:35:07] [Server thread/INFO]: LJ_7 issued server command: /sell
+[19:35:46] [Server thread/INFO]: Dxmyzy issued server command: /Sell
+[19:35:50] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[19:37:08] [Server thread/INFO]: ORDER » Dxmyzy ordered 640x Cactus for $1K/item.
+[19:37:35] [Server thread/INFO]: LJ_7 issued server command: /sell
+[19:37:54] [Server thread/INFO]: LJ_7 issued server command: /sell
+[19:38:09] [Server thread/INFO]: LJ_7 issued server command: /sell
+[19:39:08] [Server thread/INFO]: 2acceike issued server command: /sell
+[19:44:14] [Server thread/INFO]: Klopps_der_Mops issued server command: /sell
+[19:44:24] [Server thread/INFO]: Klopps_der_Mops issued server command: /sell
+[19:46:54] [Server thread/INFO]: CoGo3105 issued server command: /sell
+[19:49:08] [Server thread/INFO]: ORDER » Dxmyzy ordered 2.5Kx Powered Rail for $10K/item.
+[19:49:25] [Server thread/INFO]: CoGo3105 issued server command: /sell
+[19:51:23] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[19:54:39] [Server thread/INFO]: LJ_7 issued server command: /sell
+[20:00:15] [Server thread/INFO]: Z4QO issued server command: /sell
+[20:01:00] [Server thread/INFO]: Klopps_der_Mops issued server command: /sell
+[20:01:04] [Server thread/INFO]: Klopps_der_Mops issued server command: /sell
+[20:01:40] [Server thread/INFO]: Dxmyzy issued server command: /Sell
+[20:01:42] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[20:02:32] [Server thread/INFO]: Dxmyzy issued server command: /Sell
+[20:02:34] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[20:02:57] [Server thread/INFO]: ORDER » Klopps_der_Mops ordered 640x Cactus for $2K/item.
+[20:07:43] [Server thread/INFO]: LJ_7 issued server command: /sell
+[20:11:04] [Server thread/INFO]: LJ_7 issued server command: /selll
+[20:11:06] [Server thread/INFO]: LJ_7 issued server command: /sell
+[20:11:22] [Server thread/INFO]: Klopps_der_Mops issued server command: /sell
+[20:12:24] [Server thread/INFO]: Philextreme issued server command: /sell
+[20:12:28] [Server thread/INFO]: CoGo3105 issued server command: /sell
+[20:14:28] [Server thread/INFO]: Klopps_der_Mops issued server command: /sell
+[20:15:02] [Server thread/INFO]: Klopps_der_Mops issued server command: /sell
+[20:16:02] [Server thread/INFO]: ItzNezy issued server command: /sell
+[20:17:48] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[20:32:46] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[20:33:34] [Server thread/INFO]: CoGo3105 issued server command: /sell
+[20:39:28] [Server thread/INFO]: Z4QO issued server command: /sell
+[20:40:26] [Server thread/INFO]: LJ_7 issued server command: /sell
+[20:41:20] [Server thread/INFO]: ItzNezy issued server command: /sell
+[20:41:33] [Server thread/INFO]: DB_ShadowGHG issued server command: /sell
+[20:46:16] [Server thread/INFO]: Philextreme issued server command: /sell
+[20:46:53] [Server thread/INFO]: DuckWhitAKnife issued server command: /sell
+[20:50:45] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[20:51:23] [Server thread/INFO]: Klopps_der_Mops issued server command: /Sell
+[20:51:24] [Server thread/INFO]: Klopps_der_Mops issued server command: /sell
+[20:52:09] [Server thread/INFO]: LJ_7 issued server command: /sell
+[20:56:24] [Server thread/INFO]: ItzNezy issued server command: /sell
+[20:56:38] [Server thread/INFO]: Dxmyzy issued server command: /sell
+[20:59:02] [Server thread/INFO]: Klopps_der_Mops issued server command: /sell
 -----8<-----
