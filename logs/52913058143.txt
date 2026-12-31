@@ -1,0 +1,101 @@
+run 52913058143 – combat config
+
+[06:05:00] server state: running, ram 4.7 GB, disk 65.3 GB
+[06:05:00] read /plugins/EconomyCore/economy/combat/config.yml (2947 chars)
+-----8<-----
+combat:
+  # How long (in seconds) a player stays tagged after dealing or receiving PvP damage.
+  duration: 16
+
+  # Kill players who disconnect while in combat.
+  logout-kill: true
+
+  # Prevent players in combat from activating elytra.
+  disable-elytra: false
+
+  # Prevent players in combat from using firework rockets.
+  disable-fireworks: true
+
+  # Tag players hit by end crystal or TNT explosions caused by another player.
+  crystal-pvp: true
+
+  # Ender pearl cooldown that only exists inside combat. Throwing a pearl while
+  # tagged blocks the next one for 'seconds'; the pearl is not consumed when the
+  # throw is blocked. Outside of combat pearls are never restricted. Landing a
+  # pearl while tagged always refreshes the combat tag (that is not optional).
+  pearl-cooldown:
+    enabled: true
+    seconds: 5
+
+  # Trident cooldown that only exists inside combat. Covers both trident throws and
+  # Riptide activation via the same cooldown pool: the first use while tagged starts
+  # the cooldown, further trident/Riptide uses are blocked until it expires. Outside
+  # of combat tridents are never restricted. A blocked throw is cancelled at the
+  # launch event so the trident is not consumed; a blocked Riptide is cancelled on
+  # PlayerRiptideEvent so the dash never applies (with a next-tick velocity wipe as
+  # a safety net). Works on Paper, Folia and Canvas.
+  trident-cooldown:
+    enabled: true
+    seconds: 10
+
+  # Spear cooldown that only exists inside combat. "Lunge" is the 1.21.11 spear
+  # enchantment that dashes the wielder forward on a jab (left-click) attack. Same
+  # first-use-starts-cooldown model as pearl/trident: the first Lunge jab while
+  # tagged starts the cooldown, further jabs are blocked until it expires. Detected
+  # via PlayerAnimationEvent(ARM_SWING) and the dash is neutralised by a short
+  # velocity suppressor (5 ticks) so a blocked jab does not carry the player away.
+  # Legitimate PvP knockback within 500ms is preserved. Outside of combat spears
+  # are never restricted.
+  lunge-cooldown:
+    enabled: true
+    seconds: 10
+
+  # Stop combat-tagged players from reaching WorldGuard safe zones (regions whose
+  # PVP flag is DENY). Requires WorldGuard. Walking into a zone is blocked with a
+  # knockback, ender-pearls / chorus fruit into a zone are cancelled, and a player
+  # who ends up inside one anyway is teleported back out until combat ends.
+  safezone-block:
+    enabled: true
+    # Horizontal knockback strength applied at a safe-zone border.
+    knockback: 1.0
+
+  # Restrict which commands a combat-tagged player may run.
+  command-block:
+    enabled: true
+    # whitelist = only the commands below are allowed, everything else is blocked.
+    # blacklist = only the commands below are blocked, everything else is allowed.
+    mode: whitelist
+    # Command names without the leading slash (aliases must be listed separately).
+    commands:
+      - msg
+      - pm
+      - r
+      - reply
+
+-----8<-----
+[06:05:00] read /plugins/EconomyCore/economy/combat/messages.yml (1066 chars)
+-----8<-----
+messages:
+  # Action bar shown every second while a player is in combat. Compound: the base "Combat"
+  # segment is always shown, and each cooldown segment below is appended (in order) only
+  # while its own cooldown is active. Segments are joined by action-bar-separator.
+  # %time% is formatted as "Xs" or "Ym Zs" (e.g. "45s", "1m 30s").
+  action-bar: "&fCombat: &#FC0000%time%"
+  action-bar-pearl: "&fPearl: &#FC0000%time%"
+  action-bar-trident: "&fTrident: &#FC0000%time%"
+  action-bar-lunge: "&fLunge: &#FC0000%time%"
+  action-bar-separator: "  "
+
+  # Action bar shown when elytra use is blocked in combat.
+  elytra-blocked: "&cYou cannot use elytra while in combat."
+
+  # Action bar shown when fireworks are blocked in combat.
+  firework-blocked: "&cYou cannot use fireworks while in combat."
+
+  # Action bar shown when a command is blocked in combat.
+  command-blocked: "&cYou cannot use this command while in combat."
+
+  # Action bar shown when entering a safe zone is blocked in combat.
+  safezone-blocked: "&cYou cannot enter a safe zone while in combat."
+
+-----8<-----
