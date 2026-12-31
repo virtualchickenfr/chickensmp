@@ -1,0 +1,195 @@
+run 52881967806 – buywave live + afk info
+
+[01:53:01] server state: running, ram 4.1 GB, disk 65.3 GB
+[01:53:05] /plugins/PlaceholderAPI/expansions/ChickenBuyWaveExpansion.jar: 9480 bytes, arrived unchanged
+[01:53:05] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/a4c0f0e7819abf010a1da74d3006635b4ef578cf/ChickenBuyWaveExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenBuyWaveExpansion.jar
+[01:53:07] waited 2s
+[01:53:07] sha1 /plugins/PlaceholderAPI/expansions/ChickenBuyWaveExpansion.jar d1ce5245a3ebe0d4170c478886321dfc661cdec1 9480
+[01:53:07] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras//plugins/ChickenSMPExtras/updates.yml.bak-2026-12-31
+[01:53:08] replace /plugins/ChickenSMPExtras/updates.yml: ^updates:\r?\n -> updates:
+  - id: "2026-12-31a"
+    title: "BUY WAVE"
+    date: "31 December 2026"
+    entries:
+      - icon: gold_ingot
+        name: "WRITE W OR GG"
+        text:
+          - "When a buy wave starts, write W or GG in"
+          - "chat within 60 seconds and get $$1,000,000."
+
+[01:53:09] > lp group admin permission set chickensmp.buywave true
+    lp group admin permission set chickensmp.buywave true
+    [02:53:08 INFO]: [LP] Set chickensmp.buywave to true for admin in context global.
+[01:53:11] waited 2s
+[01:53:13] > papi reload
+    papi reload
+    [02:53:11 INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+    [02:53:11 INFO]: [PlaceholderAPI] Fetching available expansion information...
+    [02:53:11 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenfishsell [1.0.0]
+    [02:53:11 INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+    [02:53:11 WARN]: [PlaceholderAPI] Failed to load external expansion chickenpeak. Identifier is already in use.
+    [02:53:11 WARN]: [PlaceholderAPI] Cannot load expansion chickenpeak due to an unknown issue.
+    [02:53:11 WARN]: [PlaceholderAPI] Failed to load external expansion chickenstats. Identifier is already in use.
+    [02:53:11 WARN]: [PlaceholderAPI] Cannot load expansion chickenstats due to an unknown issue.
+    [02:53:11 INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
+    [02:53:11 INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+    [02:53:11 INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
+    [02:53:11 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenbuywave [1.0.0]
+    [02:53:11 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenoldspawn [1.0.0]
+    [02:53:11 INFO]: 7 placeholder hook(s) registered!
+[01:53:18] waited 5s
+[01:53:20] > papi parse --null %chickenbuywave_open%
+    papi parse --null %chickenbuywave_open%
+    [02:53:18 INFO]: false
+    [02:53:19 INFO]: Medium10 issued server command: /shop
+[01:53:21] > help buywave
+    help buywave
+    [02:53:20 INFO]: Only players can open menus.
+[01:53:23] > updates reload
+    updates reload
+    [02:53:22 INFO]: UPDATES » Loaded 16 updates.
+[01:53:23] read /plugins/ChickenSMPExtras/updates.yml (407 chars, grep id:|1,000,000)
+-----8<-----
+  - id: "2026-12-31a"
+          - "chat within 60 seconds and get $1,000,000."
+  - id: "2026-12-30b"
+  - id: "2026-12-30a"
+  - id: "2026-12-29a"
+  - id: "2026-12-28c"
+  - id: "2026-12-28b"
+  - id: "2026-12-28a"
+  - id: "2026-12-27b"
+  - id: "2026-12-27a"
+  - id: "2026-12-26b"
+  - id: "2026-12-26a"
+  - id: "2026-12-25b"
+  - id: "2026-12-25"
+  - id: "2026-12-24c"
+  - id: "2026-12-24b"
+  - id: "2026-12-23g"
+-----8<-----
+[01:53:24] read /plugins/PlaceholderAPI/config.yml (101 chars, grep buywave|amount|seconds|moneymanager)
+-----8<-----
+  chickenbuywave:
+    amount: 1000000
+    seconds: 60
+    command: moneymanager add {player} {amount}
+-----8<-----
+[01:53:25] > lp group admin permission check chickensmp.buywave
+    lp group admin permission check chickensmp.buywave
+    [02:53:24 INFO]: [LP] Permission information for chickensmp.buywave:
+    [02:53:24 INFO]: [LP] - admin has chickensmp.buywave set to true in context global.
+    [02:53:24 INFO]: [LP] - admin does not inherit chickensmp.buywave.
+    [02:53:24 INFO]: [LP] 
+    [02:53:24 INFO]: [LP] Permission check for chickensmp.buywave:
+    [02:53:24 INFO]: [LP]     Result: true
+    [02:53:24 INFO]: [LP]     Processor: common.DirectProcessor
+    [02:53:24 INFO]: [LP]     Cause: admin has chickensmp.buywave set to true in context global
+    [02:53:24 INFO]: [LP]     Context: None
+[01:53:27] > lp group mod permission check chickensmp.buywave
+    lp group mod permission check chickensmp.buywave
+    [02:53:25 INFO]: [LP] Permission information for chickensmp.buywave:
+    [02:53:25 INFO]: [LP] - mod does not have chickensmp.buywave set.
+    [02:53:25 INFO]: [LP] - mod does not inherit chickensmp.buywave.
+    [02:53:25 INFO]: [LP] 
+    [02:53:25 INFO]: [LP] Permission check for chickensmp.buywave:
+    [02:53:25 INFO]: [LP]     Result: undefined
+    [02:53:25 INFO]: [LP]     Processor: None
+    [02:53:25 INFO]: [LP]     Cause: None
+    [02:53:25 INFO]: [LP]     Context: None
+[01:53:29] > tps
+    tps
+    [02:53:27 INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 20.0
+[01:53:29] read /plugins/Multiverse-Core/worlds.yml (41 chars, grep afk|Afk|AFK)
+-----8<-----
+minecraft:afk:
+    legacy-world-name: afk
+-----8<-----
+[01:53:29] ls /afk
+              16  2026-12-01T19:43  uid.dat
+               3  2026-12-31T00:10  session.lock
+             320  2026-12-31T00:10  paper-world.yml
+            1657  2026-12-31T02:46  level.dat_old
+            1655  2026-12-31T02:51  level.dat
+    d       4096  2026-12-10T20:36  data
+    d       4096  2026-12-10T20:36  entities
+    d       4096  2026-12-10T20:36  poi
+    d       4096  2026-12-10T20:36  region
+[01:53:29] ls /afk/region
+         3448832  2026-12-31T02:51  r.0.0.mca
+          761856  2026-12-03T22:17  r.0.-2.mca
+         3477504  2026-12-31T02:51  r.0.-1.mca
+         3522560  2026-12-31T02:51  r.-1.0.mca
+          954368  2026-12-03T22:17  r.-1.-2.mca
+         3956736  2026-12-31T02:51  r.-1.-1.mca
+[01:53:29] ls /plugins/WorldGuard/worlds/afk
+            1305  2026-12-20T18:11  regions.yml
+             433  2026-12-31T00:10  config.yml
+            2260  2026-12-01T19:43  blacklist.txt
+[01:53:30] read /plugins/WorldGuard/worlds/afk/regions.yml (1305 chars)
+-----8<-----
+#
+# WorldGuard regions file
+#
+# WARNING: THIS FILE IS AUTOMATICALLY GENERATED. If you modify this file by
+# hand, be aware that A SINGLE MISTYPED CHARACTER CAN CORRUPT THE FILE. If
+# WorldGuard is unable to parse the file, your regions will FAIL TO LOAD and
+# the contents of this file will reset. Please use a YAML validator such as
+# http://yaml-online-parser.appspot.com (for smaller files).
+#
+# REMEMBER TO KEEP PERIODICAL BACKUPS.
+#
+regions:
+    __global__:
+        members: {}
+        flags: {other-explosion: deny, lava-fire: deny, water-flow: deny, use: deny,
+            invincible: allow, snow-fall: deny, ice-melt: deny, leaf-decay: deny,
+            vehicle-destroy: deny, interact: deny, chest-access: deny, ride: deny,
+            fire-spread: deny, sleep: deny, vehicle-place: deny, wind-charge-burst: deny,
+            mob-damage: deny, block-break: deny, respawn-anchors: deny, ice-form: deny,
+            chorus-fruit-teleport: deny, lighter: deny, pvp: deny, block-place: deny,
+            mob-spawning: deny, crop-growth: deny, enderpearl: deny, item-drop: deny,
+            creeper-explosion: deny, build: deny, fall-damage: deny, potion-splash: deny,
+            damage-animals: deny, tnt: deny, lava-flow: deny}
+        owners: {}
+        type: global
+        priority: 0
+
+-----8<-----
+[01:53:31] > mv info afk
+    mv info afk
+    [02:53:30 INFO]: ---- World Info: afk ----
+    [02:53:30 INFO]: World Key: minecraft:afk
+    [02:53:30 INFO]: World Name: afk
+    [02:53:30 INFO]: World Alias: empty
+    [02:53:30 INFO]: World UID: e9619ef2-0fc0-442d-815e-d520ce38c6f8
+    [02:53:30 INFO]: Game Mode: SURVIVAL
+    [02:53:30 INFO]: Difficulty: HARD
+    [02:53:30 INFO]: Spawn Location: X: 0 Y: -60 Z: 0 P: 0 Y: 0
+    [02:53:30 INFO]: Respawn World: empty
+    [02:53:30 INFO]: Bed Respawn: true
+    [02:53:30 INFO]: Anchor Respawn: true
+    [02:53:30 INFO]: Seed: 4013168212904651434
+    [02:53:30 INFO]: Environment: NORMAL
+    [02:53:30 INFO]: World Type: FLAT
+    [02:53:30 INFO]: Biome: empty
+    [02:53:30 INFO]: Generator: empty
+    [02:53:30 INFO]: Generator Settings: empty
+    [02:53:30 INFO]: Generate Structures: true
+    [02:53:30 INFO]: Auto Load: true
+    [02:53:30 INFO]: Keep Spawn In Memory: false
+    [02:53:30 INFO]: Entry Fee: FREE!
+    [02:53:30 INFO]: World Scale: 1.0
+    [02:53:30 INFO]: Weather Enabled: true
+    [02:53:30 INFO]: Allow Flight: false
+    [02:53:30 INFO]: Grant Advancements: true
+    [02:53:30 INFO]: Auto Heal: true
+    [02:53:30 INFO]: Hunger Depletes: true
+    [02:53:30 INFO]: PVP Enabled: true
+    [02:53:30 INFO]: Portal Form: ALL
+    [02:53:30 INFO]: Player Limit: -1
+    [02:53:30 INFO]: World Blacklist: empty
+[01:53:31] ls /plugins/EconomyCore/economy/afk
+             124  2026-09-29T20:26  sounds.yml
+             944  2026-09-29T20:26  messages.yml
+            1722  2026-09-29T20:26  config.yml
