@@ -1,0 +1,26 @@
+run 52897999185 – notes
+
+[04:01:00] server state: running, ram 3.5 GB, disk 65.3 GB
+[04:01:00] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2026-12-31b
+[04:01:01] replace /plugins/ChickenSMPExtras/updates.yml: updates:\r?\n  - id: "2026-12-31a" -> updates:
+  - id: "2026-12-31b"
+    title: "FISHING RODS"
+    date: "31 December 2026"
+    entries:
+      - icon: fishing_rod
+        name: "FISH ANYWHERE"
+        text:
+          - "Normal fishing rods work everywhere again."
+          - "Tidal fish only bite in the fishing areas."
+  - id: "2026-12-31a"
+[04:01:02] > updates reload
+    updates reload
+    [05:01:01 INFO]: UPDATES » Loaded 17 updates.
+[04:01:03] waited 1s
+[04:01:04] replace /claude-board/fuzed.md: ## Fertig\n -> ## Fertig
+- 31.12. 05:00 Tidal: `areas.outside: vanilla`, normale Angeln gehen jetzt überall. Alte Datei: `config.yml.bak-2026-12-31b`.
+
+[04:01:05] > tps
+    tps
+    [05:01:04 INFO]: TPS from last 1m, 5m, 15m: 20.0, 19.9, 19.9
+[04:01:06] waited 1s
