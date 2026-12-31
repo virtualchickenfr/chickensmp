@@ -1,0 +1,42 @@
+run 52886498816 – old spawn move 1.1.0
+
+[02:28:29] server state: running, ram 3.7 GB, disk 65.3 GB
+[02:28:30] renamed /plugins/PlaceholderAPI/expansions/ChickenOldSpawnExpansion.jar -> ChickenOldSpawnExpansion.jar.bak-1.0.0
+[02:28:33] /plugins/PlaceholderAPI/expansions/ChickenOldSpawnExpansion.jar: 6183 bytes, arrived unchanged
+[02:28:33] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/a110f170cf807a8da8d40e0b1a3f5e5809138c76/ChickenOldSpawnExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenOldSpawnExpansion.jar
+[02:28:37] waited 4s
+    [03:28:34 INFO]: Philextreme issued server command: /spawn
+    [03:28:35 INFO]: Medium10 issued server command: /shop
+[02:28:38] sha1 /plugins/PlaceholderAPI/expansions/ChickenOldSpawnExpansion.jar 0498444decc3ada680997827b3734ce544ab9102 6183
+[02:28:40] > papi reload
+    papi reload
+    [03:28:38 INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+    [03:28:38 INFO]: [PlaceholderAPI] Fetching available expansion information...
+    [03:28:38 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenfishsell [1.0.0]
+    [03:28:38 INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+    [03:28:38 WARN]: [PlaceholderAPI] Failed to load external expansion chickenpeak. Identifier is already in use.
+    [03:28:38 WARN]: [PlaceholderAPI] Cannot load expansion chickenpeak due to an unknown issue.
+    [03:28:38 WARN]: [PlaceholderAPI] Failed to load external expansion chickenstats. Identifier is already in use.
+    [03:28:38 WARN]: [PlaceholderAPI] Cannot load expansion chickenstats due to an unknown issue.
+    [03:28:38 INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
+    [03:28:39 INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+    [03:28:39 INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
+    [03:28:39 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenbuywave [1.0.0]
+    [03:28:39 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenoldspawn [1.1.0]
+    [03:28:39 INFO]: 7 placeholder hook(s) registered!
+[02:28:46] waited 6s
+[02:28:48] > papi info chickenoldspawn
+    [03:28:46 INFO]: Leogaus123 issued server command: /teamhome
+    papi info chickenoldspawn
+    [03:28:46 INFO]: Placeholder expansion info for: chickenoldspawn
+    Status: Registered
+    Author: ChickenSMP
+    Version: 1.1.0
+[02:28:49] waited 1s
+[02:28:51] > papi parse --null %chickenoldspawn_moved%
+    papi parse --null %chickenoldspawn_moved%
+    [03:28:49 INFO]: 0
+    [03:28:49 INFO]: Leogaus123 issued server command: /home
+[02:28:52] > buywave stop
+    buywave stop
+    [03:28:51 INFO]: No buy wave is running.
