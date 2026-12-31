@@ -1,0 +1,42 @@
+run 53029465901 – order sell live
+
+[19:59:15] server state: running, ram 7.6 GB, disk 65.4 GB
+[19:59:17] log /logs/latest.log (173 chars, grep running Paper)
+-----8<-----
+[12:10:25] [Server thread/INFO]: This server is running Paper version 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) (Implementing API version 1.21.11-R0.1-SNAPSHOT)
+-----8<-----
+[19:59:20] /plugins/PlaceholderAPI/expansions/ChickenOrderSellExpansion.jar: 34304 bytes, arrived unchanged
+[19:59:20] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/ccab671d460ad821089d1fb639a24d631d2f1696/ChickenOrderSellExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenOrderSellExpansion.jar
+[19:59:20] sha1 /plugins/PlaceholderAPI/expansions/ChickenOrderSellExpansion.jar f47bd76be021617de9fb46d7c909d111dc163f05 34304
+[19:59:22] > papi reload
+    papi reload
+    [20:59:20 INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+    [20:59:20 INFO]: [PlaceholderAPI] Fetching available expansion information...
+    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenfishsell [1.0.0]
+    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenordersell [1.0.0]
+    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+    [20:59:20 WARN]: [PlaceholderAPI] Failed to load external expansion chickenpeak. Identifier is already in use.
+    [20:59:20 WARN]: [PlaceholderAPI] Cannot load expansion chickenpeak due to an unknown issue.
+    [20:59:20 WARN]: [PlaceholderAPI] Failed to load external expansion chickenstats. Identifier is already in use.
+    [20:59:20 WARN]: [PlaceholderAPI] Cannot load expansion chickenstats due to an unknown issue.
+    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
+    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
+    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenbuywave [1.0.0]
+    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickennoadv [1.0.0]
+    [20:59:20 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenoldspawn [1.1.0]
+    [20:59:20 INFO]: 9 placeholder hook(s) registered!
+[19:59:31] waited 9s
+    [20:59:26 INFO]: Philextreme issued server command: /fish sell all
+[19:59:33] > papi parse --null %chickenordersell_items%_%chickenordersell_money%_%chickenordersell_busy%
+    papi parse --null %chickenordersell_items%_%chickenordersell_money%_%chickenordersell_busy%
+    [20:59:31 INFO]: 0_0_0
+[19:59:45] waited 12s
+[19:59:47] > tps
+    tps
+    [20:59:45 INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 19.9
+[19:59:49] waited 2s
+[19:59:50] log /logs/latest.log (118 chars, grep OrderSell|ordersell)
+-----8<-----
+[20:59:20] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenordersell [1.0.0]
+-----8<-----
