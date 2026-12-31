@@ -1,0 +1,34 @@
+run 53051589584 – farms jar + board
+
+[22:54:41] server state: running, ram 8.5 GB, disk 65.4 GB
+[22:54:42] ls /plugins/ChickenSMPFarms
+            1157  2026-12-20T19:47  config.yml
+    d       4096  2026-12-31T23:51  plants
+[22:54:42] read /plugins/ChickenSMPFarms/config.yml (0 chars, grep hopper|enabled|max-per)
+-----8<-----
+
+-----8<-----
+[22:54:45] /plugins/ChickenSMPFarms.jar: 26703 bytes, arrived unchanged
+[22:54:45] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/dcf68a190f03e015c01102efc34ecabec08f1a54/ChickenSMPFarms.jar -> /plugins/ChickenSMPFarms.jar
+[22:54:46] sha1 /plugins/ChickenSMPFarms.jar 20239042c3211316e35c184b52e8da8d09f558c6 26703
+[22:54:47] /plugins/ChickenSMPExtras/updates.yml: 13176 bytes, arrived unchanged
+[22:54:47] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/d7c9665c9e4faaff05e3b19bb06fcd18edce0a6b/extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml
+[22:54:47] replace /claude-board/fuzed.md: ## Fertig
+ -> ## Fertig
+- 31.12. 23:55 Hopper bewegen ab dem Neustart am 1.1. um 12:10 einen Stack pro 20 Ticks (vorher pro Tick): `plugins/ChickenSMPFarms.jar` 1.2.0, der Teil im Core bleibt dann aus.
+- 31.12. 23:46 Kills farmen geht nicht mehr: PlaceholderAPI-Erweiterung `ChickenKillGuardExpansion.jar`. Derselbe Gegner zählt nur alle 10 Minuten und 5-mal am Tag. Deine CPvP-Arena bleibt, wie sie ist.
+
+[22:54:49] > serverrestart status
+    serverrestart status
+    [23:54:47 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 00:00 (in 5 minutes) (skipped)
+[22:54:51] waited 2s
+[22:54:53] log /logs/latest.log (443 chars, grep KillGuard\] .*->)
+-----8<-----
+[23:52:14] [Server thread/INFO]: [KillGuard] Linus3103 -> Philextreme does not count (you already killed Philextreme a moment ago), 1 in 10 minutes
+[23:52:28] [Server thread/INFO]: [KillGuard] Linus3103 -> Philextreme does not count (you already killed Philextreme a moment ago), 2 in 10 minutes
+[23:53:10] [Server thread/INFO]: [KillGuard] Linus3103 -> Philextreme does not count (you already killed Philextreme a moment ago), 3 in 10 minutes
+-----8<-----
+[22:54:54] > tps
+    tps
+    [23:54:53 INFO]: TPS from last 1m, 5m, 15m: 20.0, 19.9, 19.9
+[22:54:55] waited 1s
