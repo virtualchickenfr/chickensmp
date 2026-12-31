@@ -1,0 +1,55 @@
+run 52889722353 – files
+
+[02:54:07] server state: running, ram 4.6 GB, disk 65.3 GB
+[02:54:08] api POST /files/chmod
+
+[02:54:08] api POST /files/chmod
+
+[02:54:08] api POST /files/chmod
+
+[02:54:08] api POST /files/chmod
+
+[02:54:08] api POST /files/chmod
+
+[02:54:09] api POST /files/chmod
+
+[02:54:09] api POST /files/chmod
+
+[02:54:09] api POST /files/chmod
+
+[02:54:09] api POST /files/chmod
+
+[02:54:09] api POST /files/chmod
+
+[02:54:09] api POST /files/chmod
+
+[02:54:10] api POST /files/chmod
+
+[02:54:10] api GET /files/list?directory=%2Fafk-neu
+{"object":"list","data":[{"object":"file_object","attributes":{"name":"paper-world.yml","mode":"-rw-rw-rw-","mode_bits":"666","size":322,"is_file":true,"is_symlink":false,"mimetype":"text\/plain; charset=utf-8","created_at":"2026-12-31T03:53:32+01:00","modified_at":"2026-12-31T03:52:38+01:00"}},{"object":"file_object","attributes":{"name":"level.dat","mode":"-rw-rw-rw-","mode_bits":"666","size":1579,"is_file":true,"is_symlink":false,"mimetype":"application\/gzip","created_at":"2026-12-31T03:54:08+01:00","modified_at":"2026-12-31T03:52:38+01:00"}},{"object":"file_object","attributes":{"name":"data","mode":"drwxrwxrwx","mode_bits":"777","size":4096,"is_file":false,"is_symlink":false,"mimetype":"inode\/directory","created_at":"2026-12-31T03:54:08+01:00","modified_at":"2026-12-31T03:53:27+01:00"}},{"object":"file_object","attributes":{"name":"poi","mode":"drwxrwxrwx","mode_bits":"777","size":4096,"is_file":false,"is_symlink":false,"mimetype":"inode\/directory","created_at":"2026-12-31T03:54:08+01:00","modified_at":"2026-12-31T03:53:27+01:00"}},{"object":"file_object","attributes":{"name":"region","mode":"drwxrwxrwx","mode_bits":"777","size":4096,"is_file":false,"is_symlink":false,"mimetype":"inode\/directory","created_at":"2026-12-31T03:54:08+01:00","modified_at":"2026-12-31T03:53:27+01:00"}}]}
+[02:54:10] api GET /files/list?directory=%2Fafk-neu%2Fregion
+{"object":"list","data":[{"object":"file_object","attributes":{"name":"r.0.0.mca","mode":"-rw-rw-rw-","mode_bits":"666","size":2408448,"is_file":true,"is_symlink":false,"mimetype":"application\/octet-stream","created_at":"2026-12-31T03:54:09+01:00","modified_at":"2026-12-31T03:52:38+01:00"}},{"object":"file_object","attributes":{"name":"r.0.-1.mca","mode":"-rw-rw-rw-","mode_bits":"666","size":2387968,"is_file":true,"is_symlink":false,"mimetype":"application\/octet-stream","created_at":"2026-12-31T03:54:09+01:00","modified_at":"2026-12-31T03:52:38+01:00"}},{"object":"file_object","attributes":{"name":"r.-1.0.mca","mode":"-rw-rw-rw-","mode_bits":"666","size":2396160,"is_file":true,"is_symlink":false,"mimetype":"application\/octet-stream","created_at":"2026-12-31T03:54:08+01:00","modified_at":"2026-12-31T03:52:38+01:00"}},{"object":"file_object","attributes":{"name":"r.-1.-1.mca","mode":"-rw-rw-rw-","mode_bits":"666","size":2404352,"is_file":true,"is_symlink":false,"mimetype":"application\/octet-stream","created_at":"2026-12-31T03:54:08+01:00","modified_at":"2026-12-31T03:52:38+01:00"}}]}
+[02:54:11] api GET /files/list?directory=%2Fafk-neu%2Fpoi
+{"object":"list","data":[{"object":"file_object","attributes":{"name":"r.-1.0.mca","mode":"-rw-rw-rw-","mode_bits":"666","size":16384,"is_file":true,"is_symlink":false,"mimetype":"application\/octet-stream","created_at":"2026-12-31T03:54:09+01:00","modified_at":"2026-12-31T03:52:38+01:00"}}]}
+[02:54:11] api GET /files/list?directory=%2Fafk-neu%2Fdata
+{"object":"list","data":[{"object":"file_object","attributes":{"name":"world_border.dat","mode":"-rw-rw-rw-","mode_bits":"666","size":166,"is_file":true,"is_symlink":false,"mimetype":"application\/gzip","created_at":"2026-12-31T03:54:09+01:00","modified_at":"2026-12-31T03:52:38+01:00"}},{"object":"file_object","attributes":{"name":"raids.dat","mode":"-rw-rw-rw-","mode_bits":"666","size":75,"is_file":true,"is_symlink":false,"mimetype":"application\/gzip","created_at":"2026-12-31T03:54:09+01:00","modified_at":"2026-12-31T03:52:38+01:00"}},{"object":"file_object","attributes":{"name":"chunks.dat","mode":"-rw-rw-rw-","mode_bits":"666","size":50,"is_file":true,"is_symlink":false,"mimetype":"application\/gzip","created_at":"2026-12-31T03:54:09+01:00","modified_at":"2026-12-31T03:52:38+01:00"}}]}
+[02:54:11] renamed //afk-neu.zip -> plugins/ChickenSMPWorldLoader/afk-neu.zip
+[02:54:11] read /plugins/ChickenSMPWorldLoader/swap.yml.ready (851 chars)
+-----8<-----
+# read once by ChickenSMPWorldLoader at the next start (as plugins/ChickenSMPWorldLoader/swap.yml): the new AFK world takes the place of the old one
+world: afk
+with: afk-neu
+replace:
+  - file: plugins/ChickenSMPBoards/config.yml
+    from: 'location: afk,-30.50,-59.00,12.50,-30.5'
+    to: 'location: afk,-19.50,65.00,7.50,116.6'
+  - file: plugins/ChickenSMPWorldLoader/config.yml
+    from: "worlds:\n  - afk\n"
+    to: "arrival:\n  afk: {below-y: 49, x: -33.5, y: 65, z: 0.5, yaw: -90, pitch: -14}\nworlds:\n  - afk\n"
+sqlite:
+  file: plugins/EconomyCore/database.db
+  updates:
+    - "UPDATE server_data SET data = '{\"world\":\"afk\",\"x\":-33.5,\"y\":65.0,\"z\":0.5,\"yaw\":-90.0,\"pitch\":-14.0}' WHERE key_ = 'afk_location'"
+    - "UPDATE afk_zones SET min_x = -50, min_y = 48, min_z = -50, max_x = 50, max_y = 125, max_z = 50 WHERE name = 'afk'"
+
+-----8<-----
