@@ -1,0 +1,24 @@
+run 52893174147 – lag
+
+[03:21:48] server state: running, ram 5.0 GB, disk 65.3 GB
+[03:21:49] > tps
+    tps
+    [04:21:48 INFO]: TPS from last 1m, 5m, 15m: 18.9, 16.4, 17.7
+[03:21:51] > mspt
+    mspt
+    [04:21:50 INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
+    [04:21:50 INFO]: ◴ 10.0/7.0/26.7, 10.7/7.0/29.5, 14.4/4.8/3655.0
+    [04:21:50 INFO]: RESTART » Server restart in 30 seconds.
+[03:21:52] waited 1s
+[03:21:54] > list
+    list
+    [04:21:52 INFO]: There are 7 of a max of 500 players online: Philextreme, Medium10, Leogaus123, .MediumYT7079, .Qweaxxy, LJ_7, Chicken_PVP
+[03:21:55] > sr
+    sr
+    [04:21:54 INFO]: RESTART » Restarts every day at 00:00, 12:00 (Europe/Berlin), 10 minutes after the announcement. Next: 12:00 (in 7 hours 38 minutes)
+    [04:21:54 INFO]: RESTART » A restart is running: 26 seconds left.
+[03:21:56] waited 1s
+[03:21:57] api GET /resources
+{"object":"stats","attributes":{"current_state":"running","is_suspended":false,"resources":{"memory_bytes":4994088960,"cpu_absolute":58.171,"disk_bytes":65344804421,"network_rx_bytes":184604583,"network_tx_bytes":887257101,"uptime":3548541}}}
+[03:21:57] api GET /backups
+{"object":"list","data":[{"object":"backup","attributes":{"uuid":"d0b92902-9ac0-4920-9d2b-5f62fad2095b","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-27 04:07:34","ignored_files":[],"checksum":"sha1:2e4faf996f5150ffafefa4d967a68ac4c74cf313","bytes":50734033632,"created_at":"2026-12-27T04:07:34+01:00","completed_at":"2026-12-27T04:17:07+01:00"}},{"object":"backup","attributes":{"uuid":"535d363f-1708-4286-b1dc-d797e8dca098","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-28 04:07:35","ignored_files":[],"checksum":"sha1:b5702ed6a24a4eef0de6f79a2901c3ebc250af7a","bytes":50901142825,"created_at":"2026-12-28T04:07:35+01:00","completed_at":"2026-12-28T04:16:48+01:00"}},{"object":"backup","attributes":{"uuid":"ecd4a739-e7c5-4d92-a99c-a25c70ec6341","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-29 04:07:33","ignored_files":[],"checksum":"sha1:9da923c747c2da9637026e349cb1d9059e3c6e23","bytes":50978219298,"created_at":"2026-12-29T04:07:33+01:00","completed_at":"2026-12-29T04:21:20+01:00"}},{"object":"backup","attributes":{"uuid":"8433f474-b5ac-4c90-9264-2136c9847e8a","is_successful":true,"is_locked":false,"name":"Backup at 2026-12-30 04:07:34","ignored_files":[],"checksum":"sha1:ce011c54d5a751723ea2c83f7446e2ea7e7a3fd9","bytes":51037276171,"created_at":"2026-12-30T04:07:34+01:00","completed_at":"2026-12-30T04:18:44+01:00"}},{"object":"backup","attributes":{"uuid":"0467091e-5eb5-4bd3-87cf-52b9bae5ba87","is_successful":false,"is_locked":false,"name":"Backup at 2026-12-31 04:07:32","ignored_files":[],"checksum":null,"bytes":0,"created_at":"2026-12-31T04:07:32+01:00","completed_at":null}}],"meta":{"backup_count":5,"pagination":{"total":5,"count":5,"per_page":20,"current_page":1,"total_pages":1,"links":{}}}}
