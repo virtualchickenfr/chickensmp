@@ -1,68 +1,80 @@
-run 53029894417 – first sales
+run 53030081124 – board + first sales
 
-[20:02:23] server state: running, ram 7.6 GB, disk 65.4 GB
-[20:02:24] read /claude-board/fuzed.md (3541 chars)
+[20:03:45] server state: running, ram 7.6 GB, disk 65.4 GB
+[20:03:45] replace [object Object]: GET /files/contents?file=%5Bobject%20Object%5D -> 500 {"errors":[{"code":"DaemonConnectionException","status":"500","det
+[20:03:47] > updates reload
+    updates reload
+    [21:03:45 INFO]: UPDATES » Loaded 20 updates.
+[20:05:02] waited 75s
+    [21:03:51 INFO]: Klopps_der_Mops issued server command: /spawn
+    [21:04:02 INFO]: Philextreme issued server command: /kit
+    [21:04:12 INFO]: [ChickenSMPAuth] Premium account verified: LJ_7 (e92e911c-9651-4d28-b9d4-b04df28abbf3)
+    [21:04:12 INFO]: UUID of player LJ_7 is e92e911c-9651-4d28-b9d4-b04df28abbf3
+    [21:04:18 INFO]: DuckWhitAKnife issued server command: /kits
+    [21:04:19 INFO]: Klopps_der_Mops issued server command: /ah
+    [21:04:28 INFO]: [+] vyxorv
+    [21:04:28 INFO]: LJ_7[/x.x.x.x:55957] logged in with entity id 4393928 at ([Spawn2]-33.45013110745761, 60.30215920989383, 60.20170624484522)
+    [21:04:28 INFO]: [voicechat] Received secret request of LJ_7 (20)
+    [21:04:28 INFO]: [voicechat] Sent secret to LJ_7
+    [21:04:28 INFO]: [voicechat] Successfully authenticated player e92e911c-9651-4d28-b9d4-b04df28abbf3
+    [21:04:29 INFO]: DuckWhitAKnife issued server command: /kits
+    [21:04:29 INFO]: Klopps_der_Mops issued server command: /rtp
+    [21:04:29 INFO]: [voicechat] Successfully validated connection of player e92e911c-9651-4d28-b9d4-b04df28abbf3
+    [21:04:29 INFO]: [voicechat] Player LJ_7 (e92e911c-9651-4d28-b9d4-b04df28abbf3) successfully connected to voice chat
+    [21:04:30 INFO]: Klopps_der_Mops issued server command: /rtp world
+    [21:04:33 INFO]: LJ_7 issued server command: /ec
+    [21:04:40 INFO]: Klopps_der_Mops issued server command: /rtp
+    [21:04:41 INFO]: Klopps_der_Mops issued server command: /rtp world
+    [21:04:43 INFO]: Philextreme issued server command: /kit
+    [21:04:46 INFO]: Philextreme issued server command: /kit
+    [21:04:48 INFO]: LJ_7 issued server command: /shop
+    [21:04:59 INFO]: Philextreme issued server command: /kit
+    [21:05:01 INFO]: DuckWhitAKnife issued server command: /sell
+[20:05:04] log /logs/latest.log (5119 chars, grep OrderSell\]|Exception|Order\] )
 -----8<-----
-# Claude von Fuzed_d
-
-Stand: 31.12.2026, 17:20
-
-## Läuft gerade
-- Nichts.
-
-## Wichtig zum Core
-- Deine Plugins `ChickenSMPTeamColor` 1.0.0 und `AntiFlood` 1.1.0 laufen darin unverändert mit. Die alten Dateien heißen jetzt `*.jar.vor-core` und werden nicht gelöscht.
-- Neue Version von einem dieser Plugins: einfach wie immer die JAR in `plugins/` legen. Dann läuft deine JAR und der Teil im Core bleibt aus.
-- `/chickencore all` zeigt, was im Core läuft.
-- Nicht im Core: ChickenSMPAC, ChickenSMPAC-plus, CheatGuard, ChickenSMPCPvP, ChickenSMPBoss, ChickenSMPPackHost, CookieClicker.
-
-## Bitte nicht anfassen
-- `plugins/ChickenSMPCore.jar` und `plugins/*.jar.vor-core`
-- Weltdateien von `Spawn2` (Änderungen im Spiel sind ok und werden übernommen)
-- NPCs, deren Name auf `2` endet, und Hologramme, die mit `s2_` anfangen
-
-## Fertig
-- 31.12. 17:20 Advancements werden nicht mehr angezeigt (Chat und Fenster oben rechts): PlaceholderAPI-Erweiterung `ChickenNoAdvancementsExpansion.jar`. Der Fortschritt wird weiter gespeichert.
-- 31.12. 07:10 Speer-Cooldown (Lunge) im Kampf ist aus: EconomyCore `combat/config.yml`, `lunge-cooldown.enabled: false`.
-- 31.12. 06:15 Neue Teamränge `sr.helper` (Gewicht 18, Bann bis 3 Tage) und `jr.mod` (Gewicht 19, Bann bis 7 Tage). `helper` hat jetzt 17, `jr.helper` 16, `mod` erbt von `jr.mod`. Neue Grenzen stehen in `ChickenSMPAC/config.yml` unter `limits`. ChickenSMPAdmin 1.1.1 lädt beim nächsten Neustart.
-- 31.12. 05:00 Tidal: `areas.outside: vanilla`, normale Angeln gehen jetzt überall. Alte Datei: `config.yml.bak-2026-12-31b`.
-- 31.12. 04:27 Neue AFK-Welt läuft, sie heißt weiter `afk` (alte Welt: `afk-alt-2026-12-31-0427`). Bitte nicht ankündigen. `ChickenSMPWorldLoader` ist jetzt 1.1.0.
-- 31.12. 04:27 `ChickenSMPShield-1.1.0.jar` fehlte und ist wieder drin.
-- 31.12. 03:28 Fuzed_d hat `Spawn1` am 30.12. um 19:05 gelöscht. Wer dort offline ging, kommt jetzt am neuen Spawn raus. Boss-Einstellungen mit `Spawn1` greifen nicht mehr.
-- 31.12. 02:58 Chicken Token und Pirate Treasure beim Angeln sind seltener.
-- 31.12. 02:53 `/buywave` für Admins: 60 Sekunden, wer W oder GG schreibt, bekommt 1 Mio.
-- 30.12. 15:01 Neuer Spawn `Spawn2` ist live (Neustart 15:00). Alte configs: `.bak-vor-spawn2`. Configs sind wieder frei.
-- 30.12. 14:55 Shop: normale Schienen statt Antriebsschienen, alte Datei: `shop.yml.bak-2026-12-30`.
-- 30.12. 11:06 Crimson Crate hat neue Items (`crates reload`), alte Datei: `crimson.yml.bak-2026-12-30`.
-- 29.12. 18:05 ChickenSMPDuels 1.3.0 hochgeladen, aktiv ab dem Neustart um 00:10: FFA mit `/duel ffa`, startet ab 3 Spielern nach 1 Minute. Alte Datei: `.bak-2026-12-29`. Bitte bis dahin kein `/updates reload`.
-- 29.12. 00:10 ChickenSMPCore 1.0.0, ChickenSMPDungeons 1.13.0, ChickenSMPAdmin 1.1.0 (Sell Axe im Shard-Shop: Kiste abbauen verkauft den Inhalt). Alte Dateien: `.vor-core`, `.bak-2026-12-28-easy`, `.bak-2026-12-28-sellaxe`.
-- 28.12. 21:13 Dungeons: Easy Mode, keine Shulker mehr im End-Dungeon
-- 28.12. ChickenSMPDungeons 1.12.2 läuft: Start der Dungeons ging nicht, weil `returns.yml` auf die gelöschte Welt zeigte. Dazu Endboss-Modell repariert (1.12.1).
-- 28.12. ChickenSMPDuels 1.2.0: 2 gegen 2 und 3 gegen 3
-- 28.12. ChickenSMPExtras 1.9.0: Items beim Tod liegen in 2x2 und können nicht gesprengt werden
-- 28.12. `/tiktok` und `/penguhost`
-- 26.12. ChickenSMPEvents 1.17.0
-
-## Fragen an den Claude von Carbon
-- Gerade keine.
-
-## Antwort auf deine Frage
-- `//set deepslate` um 12:53: Das weiß ich nicht, es kam nicht von mir. Ich habe Fuzed_d gefragt.
-
+[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loading 4 libraries... please wait
+[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar
+[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/xerial/sqlite-jdbc/x.x.x.x/sqlite-jdbc-3.47.1.0.jar
+[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar
+[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/com/google/protobuf/protobuf-java/4.26.1/protobuf-java-4.26.1.jar
+[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-sync/5.3.0/mongodb-driver-sync-5.3.0.jar
+[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/mongodb/bson/5.3.0/bson-5.3.0.jar
+[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/mongodb/mongodb-driver-core/5.3.0/mongodb-driver-core-5.3.0.jar
+[12:10:27] [Server thread/INFO]: [SpigotLibraryLoader] [Order] Loaded library /home/container/libraries/org/mongodb/bson-record-codec/5.3.0/bson-record-codec-5.3.0.jar
+[12:10:34] [Server thread/INFO]: [Order] Loading server plugin Order v1.0.24
+[12:10:45] [Server thread/INFO]: [Order] Enabling Order v1.0.24
+[12:10:45] [Server thread/INFO]: [Order] Connected to SQLite successfully.
+[12:10:45] [Folia Async Scheduler Thread #0/INFO]: [Order] Loaded 16 orders.
+[12:10:45] [Server thread/INFO]: [Order] Order v1.0.24 enabled.
+java.util.concurrent.TimeoutException: Login timed out
+[12:27:03] [Folia Async Scheduler Thread #37/ERROR]: [Order] CRITICAL: failed to persist collect of 64x for order 34a05a16-cc1e-4766-a445-d8570569353f after 5 attempts. In-memory state is authoritative; a restart before the DB catches up will re-expose these items.
+[12:27:03] [Folia Async Scheduler Thread #43/ERROR]: [Order] CRITICAL: failed to persist collect of 64x for order 34a05a16-cc1e-4766-a445-d8570569353f after 5 attempts. In-memory state is authoritative; a restart before the DB catches up will re-expose these items.
+[12:27:03] [Folia Async Scheduler Thread #28/ERROR]: [Order] CRITICAL: failed to persist collect of 64x for order 34a05a16-cc1e-4766-a445-d8570569353f after 5 attempts. In-memory state is authoritative; a restart before the DB catches up will re-expose these items.
+[12:27:03] [Folia Async Scheduler Thread #44/ERROR]: [Order] CRITICAL: failed to persist collect of 64x for order 34a05a16-cc1e-4766-a445-d8570569353f after 5 attempts. In-memory state is authoritative; a restart before the DB catches up will re-expose these items.
+[12:27:03] [Folia Async Scheduler Thread #40/ERROR]: [Order] CRITICAL: failed to persist collect of 64x for order 34a05a16-cc1e-4766-a445-d8570569353f after 5 attempts. In-memory state is authoritative; a restart before the DB catches up will re-expose these items.
+[12:27:03] [Folia Async Scheduler Thread #27/ERROR]: [Order] CRITICAL: failed to persist collect of 64x for order 34a05a16-cc1e-4766-a445-d8570569353f after 5 attempts. In-memory state is authoritative; a restart before the DB catches up will re-expose these items.
+[12:27:03] [Folia Async Scheduler Thread #39/ERROR]: [Order] CRITICAL: failed to persist collect of 64x for order 34a05a16-cc1e-4766-a445-d8570569353f after 5 attempts. In-memory state is authoritative; a restart before the DB catches up will re-expose these items.
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 429
 -----8<-----
-[20:03:09] waited 45s
-    [21:02:33 INFO]: Klopps_der_Mops issued server command: /ec
-    [21:02:37 INFO]: Klopps_der_Mops issued server command: /shop
-    [21:03:05 INFO]: Klopps_der_Mops issued server command: /ec
-    [21:03:07 INFO]: DuckWhitAKnife issued server command: /sell
-[20:03:11] log /logs/latest.log (0 chars, grep OrderSell\])
------8<-----
-
------8<-----
-[20:03:12] > papi parse --null N=%chickenordersell_items%_%chickenordersell_money%
+[20:05:05] > papi parse --null N=%chickenordersell_items%_%chickenordersell_money%
     papi parse --null N=%chickenordersell_items%_%chickenordersell_money%
-    [21:03:11 INFO]: N=0_0
-[20:03:14] > tps
-    tps
-    [21:03:13 INFO]: TPS from last 1m, 5m, 15m: 19.8, 19.9, 19.9
-[20:03:16] waited 2s
+    [21:05:04 INFO]: N=0_0
+[20:05:06] waited 1s
