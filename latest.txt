@@ -1,166 +1,160 @@
-run 52989934251 – staff track back
+run 52997206049 – advancements
 
-[15:23:22] server state: running, ram 7.6 GB, disk 65.4 GB
-[15:23:24] > lp track staff insert sr.helper 3
-    lp track staff insert sr.helper 3
-    [16:23:22 INFO]: [LP] Group sr.helper was inserted into track staff at position 3.
-    [16:23:22 INFO]: [LP] jr.helper ---> helper ---> sr.helper ---> mod ---> sr.mod ---> admin ---> manager ---> owner
-[15:23:26] waited 2s
-    [16:23:24 INFO]: ItzPinguTime issued server command: /home
-[15:23:28] > lp track staff insert jr.mod 4
-    [16:23:26 INFO]: ItzNezy issued server command: /ec
-    lp track staff insert jr.mod 4
-    [16:23:26 INFO]: [LP] Group jr.mod was inserted into track staff at position 4.
-    [16:23:26 INFO]: [LP] jr.helper ---> helper ---> sr.helper ---> jr.mod ---> mod ---> sr.mod ---> admin ---> manager ---> owner
-[15:23:30] waited 2s
-[15:23:32] > lp track staff info
-    lp track staff info
-    [16:23:30 INFO]: [LP] > Showing Track: staff
-    [16:23:30 INFO]: [LP] - Path: jr.helper ---> helper ---> sr.helper ---> jr.mod ---> mod ---> sr.mod ---> admin ---> manager ---> owner
-    [16:23:31 INFO]: Dxmyzy issued server command: /shop
-[15:23:34] waited 2s
-    [16:23:32 INFO]: Klopps_der_Mops issued server command: /spawn
-[15:23:35] > lp listgroups 2
-    [16:23:33 INFO]: ItzNezy issued server command: /ec
-    lp listgroups 2
-    [16:23:34 INFO]: [LP] Showing group entries:    (page 2 of 3 - 24 entries)
-    [16:23:34 INFO]: [LP] Groups: (name, weight, tracks)
-    [16:23:34 INFO]: [LP] -  jr.mod - 19 - staff
-    [16:23:34 INFO]: [LP] -  sr.helper - 18 - staff
-    [16:23:34 INFO]: [LP] -  helper - 17 - staff
-    [16:23:34 INFO]: [LP] -  jr.helper - 16 - staff
-    [16:23:34 INFO]: [LP] -  famous (Famous) - 12
-    [16:23:34 INFO]: [LP] -  builder (Builder) - 11
-    [16:23:34 INFO]: [LP] -  designer (Designer) - 10
-    [16:23:34 INFO]: [LP] -  servermedia (MediaPlus) - 9
-    [16:23:35 INFO]: [ChickenSMPAdmin] [Log] ItzNezy placed a skeleton spawner at world;2549;96;2363
-[15:23:37] waited 2s
-    [16:23:36 INFO]: [ChickenSMPAdmin] [Log] ItzNezy stacked 5 onto skeleton spawner world;2549;96;2363 (now 6)
-    [16:23:36 INFO]: Chicken_PVP issued server command: /tp Carbon Chicken_PVP
-    [16:23:36 INFO]: [ChickenSMPAdmin] [Log] ItzNezy broke 6x skeleton spawner at world;2549;96;2363 (removed)
-[15:23:39] > lp listgroups 3
-    lp listgroups 3
-    [16:23:37 INFO]: [LP] Showing group entries:    (page 3 of 3 - 24 entries)
-    [16:23:37 INFO]: [LP] Groups: (name, weight, tracks)
-    [16:23:37 INFO]: [LP] -  media - 8
-    [16:23:37 INFO]: [LP] -  token (Token) - 7 - ranks
-    [16:23:37 INFO]: [LP] -  booster - 6
-    [16:23:37 INFO]: [LP] -  prestige (Immortal) - 5 - ranks
-    [16:23:37 INFO]: [LP] -  titan (Mythic) - 4 - ranks
-    [16:23:37 INFO]: [LP] -  elite - 3 - ranks
-    [16:23:37 INFO]: [LP] -  hero (Plus) - 2 - ranks
-    [16:23:37 INFO]: [LP] -  default - 0 - ranks
-    [16:23:38 INFO]: ItzNezy issued server command: /ec
-[15:23:41] waited 2s
-[15:23:43] > lp group sr.helper permission info
-    lp group sr.helper permission info
-    [16:23:41 INFO]: [LP] sr.helper's Permissions:  (page 1 of 1 - 6 entries)
-    [16:23:41 INFO]: > chickensmpac.invsee.use 
-    [16:23:41 INFO]: > chickensmpac.limit.sr-helper 
-    [16:23:41 INFO]: > chickensmpac.tphere 
-    [16:23:41 INFO]: > chickensmpac.tppos 
-    [16:23:41 INFO]: > grim.history 
-    [16:23:41 INFO]: > weight.18 
-    [16:23:42 INFO]: CarbonCPVP issued server command: /tp ItzPinguTime
-[15:23:45] waited 2s
-    [16:23:43 INFO]: ItzNezy issued server command: /home 4
-[15:23:46] > lp group jr.mod permission info
-    lp group jr.mod permission info
-    [16:23:45 INFO]: [LP] jr.mod's Permissions:  (page 1 of 1 - 8 entries)
-    [16:23:45 INFO]: > chickensmp.enderchest.see 
-    [16:23:45 INFO]: > chickensmpac.ban 
-    [16:23:45 INFO]: > chickensmpac.limit.jr-moderator 
-    [16:23:45 INFO]: > chickensmpac.randomtp 
-    [16:23:45 INFO]: > chickensmpac.silent 
-    [16:23:45 INFO]: > chickensmpac.top 
-    [16:23:45 INFO]: > grim.log 
-    [16:23:45 INFO]: > weight.19 
-    [16:23:46 INFO]: dreaaaaammmaaa issued server command: /sell
-[15:23:48] waited 2s
-    [16:23:47 INFO]: DuckWhitAKnife issued server command: /sell
-[15:23:50] > lp group sr.helper parent info
-    lp group sr.helper parent info
-    [16:23:49 INFO]: [LP] sr.helper's Parents:  (page 1 of 1 - 1 entries)
-    [16:23:49 INFO]: > helper 
-[15:23:52] waited 2s
-[15:23:54] > lp group jr.mod parent info
-    lp group jr.mod parent info
-    [16:23:52 INFO]: [LP] jr.mod's Parents:  (page 1 of 1 - 2 entries)
-    [16:23:52 INFO]: > sr.helper 
-    [16:23:52 INFO]: > titan 
-[15:23:56] waited 2s
-[15:23:58] > lp group mod parent info
-    lp group mod parent info
-    [16:23:56 INFO]: [LP] mod's Parents:  (page 1 of 1 - 2 entries)
-    [16:23:56 INFO]: > jr.mod 
-    [16:23:56 INFO]: > prestige 
-[15:24:00] waited 2s
-[15:24:01] > lp group sr.helper meta info
-    lp group sr.helper meta info
-    [16:24:00 INFO]: [LP] sr.helper's Prefixes
-    [16:24:00 INFO]: [LP] -> 18 - 'SR.HELPER ✚ ' (inherited from self) 
-    [16:24:00 INFO]: [LP] -> 17 - 'HELPER ✚ ' (inherited from helper) 
-    [16:24:00 INFO]: [LP] -> 16 - 'JR.HELPER ✚ ' (inherited from jr.helper) 
-    [16:24:00 INFO]: [LP] -> 3 - 'TITAN ❖ ' (inherited from elite) 
-    [16:24:00 INFO]: [LP] -> 2 - 'PLUS ✦ ' (inherited from hero) 
-    [16:24:00 INFO]: [LP] -> 1 - '' (inherited from default) 
-    [16:24:00 INFO]: [LP] sr.helper's Suffixes
-    [16:24:00 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from default) 
-    [16:24:00 INFO]: [LP] sr.helper's Meta
-    [16:24:00 INFO]: [LP] -> npcrank = 'SR.HELPER ✚ ' (inherited from self) 
-    [16:24:00 INFO]: [LP] -> scorerank = 'SR.HELPER ✚' (inherited from self) 
-    [16:24:00 INFO]: [LP] -> npcrank = 'HELPER ✚ ' (inherited from helper) 
-    [16:24:00 INFO]: [LP] -> scorerank = 'HELPER ✚' (inherited from helper) 
-    [16:24:00 INFO]: [LP] -> npcrank = 'JR.HELPER ✚ ' (inherited from jr.helper) 
-    [16:24:00 INFO]: [LP] -> scorerank = 'JR.HELPER ✚' (inherited from jr.helper) 
-    [16:24:00 INFO]: [LP] -> npcrank = 'TITAN ❖ ' (inherited from elite) 
-    [16:24:00 INFO]: [LP] -> scorerank = 'TITAN ❖' (inherited from elite) 
-    [16:24:00 INFO]: [LP] -> npcrank = 'PLUS ✦ ' (inherited from hero) 
-    [16:24:00 INFO]: [LP] -> scorerank = 'PLUS ✦' (inherited from hero) 
-    [16:24:00 INFO]: [LP] -> default = 'true' (inherited from default) 
-    [16:24:00 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from default) 
-    [16:24:00 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from default) 
-[15:24:03] waited 2s
-[15:24:05] > lp group jr.mod meta info
-    lp group jr.mod meta info
-    [16:24:03 INFO]: [LP] jr.mod's Prefixes
-    [16:24:03 INFO]: [LP] -> 19 - 'JR.MOD ⚔ ' (inherited from self) 
-    [16:24:03 INFO]: [LP] -> 18 - 'SR.HELPER ✚ ' (inherited from sr.helper) 
-    [16:24:03 INFO]: [LP] -> 17 - 'HELPER ✚ ' (inherited from helper) 
-    [16:24:03 INFO]: [LP] -> 16 - 'JR.HELPER ✚ ' (inherited from jr.helper) 
-    [16:24:03 INFO]: [LP] -> 4 - 'MYTHIC ✺ ' (inherited from titan) 
-    [16:24:03 INFO]: [LP] -> 3 - 'TITAN ❖ ' (inherited from elite) 
-    [16:24:03 INFO]: [LP] -> 2 - 'PLUS ✦ ' (inherited from hero) 
-    [16:24:03 INFO]: [LP] -> 1 - '' (inherited from default) 
-    [16:24:03 INFO]: [LP] jr.mod's Suffixes
-    [16:24:03 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from default) 
-    [16:24:03 INFO]: [LP] jr.mod's Meta
-    [16:24:03 INFO]: [LP] -> npcrank = 'JR.MOD ⚔ ' (inherited from self) 
-    [16:24:03 INFO]: [LP] -> scorerank = 'JR.MOD ⚔' (inherited from self) 
-    [16:24:03 INFO]: [LP] -> npcrank = 'SR.HELPER ✚ ' (inherited from sr.helper) 
-    [16:24:03 INFO]: [LP] -> scorerank = 'SR.HELPER ✚' (inherited from sr.helper) 
-    [16:24:03 INFO]: [LP] -> npcrank = 'HELPER ✚ ' (inherited from helper) 
-    [16:24:03 INFO]: [LP] -> scorerank = 'HELPER ✚' (inherited from helper) 
-    [16:24:03 INFO]: [LP] -> npcrank = 'JR.HELPER ✚ ' (inherited from jr.helper) 
-    [16:24:03 INFO]: [LP] -> scorerank = 'JR.HELPER ✚' (inherited from jr.helper) 
-    [16:24:03 INFO]: [LP] -> npcrank = 'TITAN ❖ ' (inherited from elite) 
-    [16:24:03 INFO]: [LP] -> scorerank = 'TITAN ❖' (inherited from elite) 
-    [16:24:03 INFO]: [LP] -> npcrank = 'PLUS ✦ ' (inherited from hero) 
-    [16:24:03 INFO]: [LP] -> scorerank = 'PLUS ✦' (inherited from hero) 
-    [16:24:03 INFO]: [LP] -> default = 'true' (inherited from default) 
-    [16:24:03 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from default) 
-    [16:24:03 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from default) 
-    [16:24:03 INFO]: [LP] -> npcrank = 'MYTHIC ✺ ' (inherited from titan) 
-    [16:24:03 INFO]: [LP] -> scorerank = 'MYTHIC ✺' (inherited from titan) 
-[15:24:07] waited 2s
-[15:24:09] > lp user lj_7 parent info
-    lp user lj_7 parent info
-    [16:24:07 INFO]: [LP] lj_7's Parents:  (page 1 of 1 - 5 entries)
-    [16:24:07 INFO]: > token 
-    [16:24:07 INFO]: -    expires in 6 days 3 hours 41 minutes 17 seconds
-    [16:24:07 INFO]: > helper 
-    [16:24:07 INFO]: -    expires in 3 days 15 hours 36 minutes 34 seconds
-    [16:24:07 INFO]: > default 
-    [16:24:07 INFO]: > jr.mod 
-    [16:24:07 INFO]: > sr.helper 
-[15:24:11] waited 2s
+[16:12:23] server state: running, ram 8.4 GB, disk 65.4 GB
+[16:12:24] read /claude-board/carbon.md (24 chars, grep Stand|31\.12|dvancement)
+-----8<-----
+Stand: 29.12.2026, 14:17
+-----8<-----
+[16:12:26] > mv list
+    mv list
+    [17:12:25 INFO]: ====[ Multiverse World List ]====
+    [17:12:25 INFO]: Spawn2 - NORMAL
+    [17:12:25 INFO]: afk - NORMAL
+    [17:12:25 INFO]: chickenauth_limbo - NORMAL
+    [17:12:25 INFO]: chickensmp_cpvp - NORMAL
+    [17:12:25 INFO]: chickensmp_duels - NORMAL
+    [17:12:25 INFO]: chickensmp_dungeons - NORMAL
+    [17:12:25 INFO]: event_lobby - NORMAL
+    [17:12:25 INFO]: world - NORMAL
+    [17:12:25 INFO]: world_nether - NETHER
+    [17:12:25 INFO]: world_the_end - THE_END
+    [17:12:25 INFO]: chickensmp_event_smy399e47 - UNLOADED
+    [17:12:25 INFO]: 2acceike issued server command: /ah
+[16:12:29] waited 3s
+[16:12:31] > execute in minecraft:overworld run gamerule show_advancement_messages
+    execute in minecraft:overworld run gamerule show_advancement_messages
+    [17:12:29 INFO]: Gamerule show_advancement_messages is currently set to: false
+    [17:12:30 INFO]: ItzNezy issued server command: /home 4
+[16:12:32] waited 1s
+    [17:12:31 INFO]: [ChickenSMPAuth] Premium account verified: Stodo14 (aa26fb13-b7a8-4c13-a96b-433c4c4f3251)
+    [17:12:31 INFO]: UUID of player Stodo14 is aa26fb13-b7a8-4c13-a96b-433c4c4f3251
+[16:12:34] > execute in minecraft:the_nether run gamerule show_advancement_messages
+    execute in minecraft:the_nether run gamerule show_advancement_messages
+    [17:12:32 INFO]: Gamerule show_advancement_messages is currently set to: false
+    [17:12:33 INFO]: Bennybua issued server command: /shop
+[16:12:35] waited 1s
+    [17:12:34 INFO]: .Wtapper2804 issued server command: /ah
+[16:12:36] > execute in minecraft:the_end run gamerule show_advancement_messages
+    execute in minecraft:the_end run gamerule show_advancement_messages
+    [17:12:35 INFO]: Gamerule show_advancement_messages is currently set to: false
+[16:12:37] waited 1s
+[16:12:39] > execute in minecraft:spawn2 run gamerule show_advancement_messages
+    execute in minecraft:spawn2 run gamerule show_advancement_messages
+    [17:12:37 INFO]: Gamerule show_advancement_messages is currently set to: true
+    [17:12:39 INFO]: [+] Stodo14
+    [17:12:39 INFO]: Stodo14[/x.x.x.x:60265] logged in with entity id 2609189 at ([world]8.5, 69.0, 2.5)
+    [17:12:39 INFO]: Stodo14 has made the advancement [Cover Me with Diamonds]
+    [17:12:39 INFO]: Stodo14 has made the advancement [Hot Stuff]
+    [17:12:39 INFO]: [voicechat] Received secret request of Stodo14 (20)
+    [17:12:39 INFO]: [voicechat] Sent secret to Stodo14
+    [17:12:39 INFO]: [voicechat] Successfully authenticated player aa26fb13-b7a8-4c13-a96b-433c4c4f3251
+[16:12:40] waited 1s
+    [17:12:40 INFO]: [voicechat] Successfully validated connection of player aa26fb13-b7a8-4c13-a96b-433c4c4f3251
+    [17:12:40 INFO]: [voicechat] Player Stodo14 (aa26fb13-b7a8-4c13-a96b-433c4c4f3251) successfully connected to voice chat
+[16:12:42] > execute in minecraft:afk run gamerule show_advancement_messages
+    execute in minecraft:afk run gamerule show_advancement_messages
+    [17:12:40 INFO]: Gamerule show_advancement_messages is currently set to: true
+    [17:12:41 INFO]: TOKEN ✹ VaronHD: Welcome
+    [17:12:41 INFO]: ADMIN » Added 100 shards to Medium10. New total: 3.4K.
+[16:12:43] waited 1s
+    [17:12:42 INFO]: Bre4z87 issued server command: /shop
+[16:12:44] > execute in minecraft:event_lobby run gamerule show_advancement_messages
+    execute in minecraft:event_lobby run gamerule show_advancement_messages
+    [17:12:43 INFO]: Gamerule show_advancement_messages is currently set to: true
+    [17:12:43 INFO]: .Wtapper2804 issued server command: /ah sell 60m
+    [17:12:44 INFO]: TOKEN ✹ ItzNezy: welcome 4
+    [17:12:44 INFO]: ADMIN » Added 100 shards to ItzNezy. New total: 4.09K.
+[16:12:45] waited 1s
+    [17:12:44 INFO]: AUCTION » .Wtapper2804 listed SKELETON SPAWNER for $60M.
+    [17:12:45 INFO]: 
+    ᴏᴡɴᴇʀ ☬ Chicken_PVP: welcome bro
+    [17:12:45 INFO]: ADMIN » Added 100 shards to Chicken_PVP. New total: 3.68K.
+[16:12:47] > execute in minecraft:chickensmp_duels run gamerule show_advancement_messages
+    execute in minecraft:chickensmp_duels run gamerule show_advancement_messages
+    [17:12:45 INFO]: Gamerule show_advancement_messages is currently set to: true
+    [17:12:46 INFO]: ItzNezy issued server command: /rtp
+[16:12:48] waited 1s
+    [17:12:47 INFO]: ItzNezy issued server command: /rtp world
+[16:12:50] > execute in minecraft:chickensmp_dungeons run gamerule show_advancement_messages
+    execute in minecraft:chickensmp_dungeons run gamerule show_advancement_messages
+    [17:12:48 INFO]: Gamerule show_advancement_messages is currently set to: false
+[16:12:51] waited 1s
+[16:12:52] > execute in minecraft:chickensmp_cpvp run gamerule show_advancement_messages
+    execute in minecraft:chickensmp_cpvp run gamerule show_advancement_messages
+    [17:12:51 INFO]: Gamerule show_advancement_messages is currently set to: false
+[16:12:53] waited 1s
+    [17:12:53 INFO]: ninja6752 issued server command: /ec
+[16:12:55] > execute in minecraft:chickenauth_limbo run gamerule show_advancement_messages
+    execute in minecraft:chickenauth_limbo run gamerule show_advancement_messages
+    [17:12:54 INFO]: Gamerule show_advancement_messages is currently set to: false
+    [17:12:55 INFO]: [Not Secure] .Wtapper2804: Welcome
+    [17:12:55 INFO]: ADMIN » Added 100 shards to .Wtapper2804. New total: 200.
+[16:12:56] waited 1s
+    [17:12:56 INFO]: ItzNezy issued server command: /tpahere Stodo14
+    [17:12:56 INFO]: Stodo14 lost connection: Disconnected
+    [17:12:56 INFO]: [voicechat] Disconnecting client Stodo14
+    [17:12:56 INFO]: [-] Stodo14
+[16:12:58] log /logs/latest.log (5405 chars, grep has (made the advancement|completed the challenge|reached the goal))
+-----8<-----
+[14:37:02] [Server thread/INFO]: ziadrown has made the advancement [Who Needs Rockets?]
+[14:43:57] [Server thread/INFO]: YTJulianYT has made the advancement [Cover Me with Diamonds]
+[14:43:57] [Server thread/INFO]: YTJulianYT has made the advancement [Hot Stuff]
+[14:48:42] [Server thread/INFO]: VoidWalkerLaw has made the advancement [Cover Me with Diamonds]
+[14:48:42] [Server thread/INFO]: VoidWalkerLaw has made the advancement [Hot Stuff]
+[14:49:45] [Server thread/INFO]: CoGo3105 has made the advancement [Cover Me with Diamonds]
+[14:49:45] [Server thread/INFO]: CoGo3105 has made the advancement [Hot Stuff]
+[14:50:15] [Server thread/INFO]: CoGo3105 has made the advancement [Stone Age]
+[14:52:53] [Server thread/INFO]: CoGo3105 has made the advancement [Fishy Business]
+[14:53:44] [Server thread/INFO]: VoidWalkerLaw has made the advancement [Stone Age]
+[14:56:25] [Server thread/INFO]: CoGo3105 has made the advancement [Who Needs Rockets?]
+[14:59:15] [Server thread/INFO]: xXHainoXx has made the advancement [Cover Me with Diamonds]
+[14:59:15] [Server thread/INFO]: xXHainoXx has made the advancement [Hot Stuff]
+[15:21:02] [Server thread/INFO]: Magenta_Ice has made the advancement [Cover Me with Diamonds]
+[15:21:02] [Server thread/INFO]: Magenta_Ice has made the advancement [Hot Stuff]
+[15:21:15] [Server thread/INFO]: CoGo3105 has completed the challenge [Cover Me in Debris]
+[15:21:29] [Server thread/INFO]: xXHainoXx has completed the challenge [Cover Me in Debris]
+[15:21:55] [Server thread/INFO]: ConsoleClientDoG has made the advancement [Cover Me with Diamonds]
+[15:21:55] [Server thread/INFO]: ConsoleClientDoG has made the advancement [Hot Stuff]
+[15:22:16] [Server thread/INFO]: ravanaGrimuw1 has made the advancement [Cover Me with Diamonds]
+[15:22:16] [Server thread/INFO]: ravanaGrimuw1 has made the advancement [Hot Stuff]
+[15:23:33] [Server thread/INFO]: Dusk_Dolphin has made the advancement [Cover Me with Diamonds]
+[15:23:33] [Server thread/INFO]: Dusk_Dolphin has made the advancement [Hot Stuff]
+[15:23:34] [Server thread/INFO]: Wolf2979 has made the advancement [Cover Me with Diamonds]
+[15:23:34] [Server thread/INFO]: Wolf2979 has made the advancement [Hot Stuff]
+[15:23:51] [Server thread/INFO]: ravanaWingdot has made the advancement [Cover Me with Diamonds]
+[15:23:51] [Server thread/INFO]: ravanaWingdot has made the advancement [Hot Stuff]
+[15:24:11] [Server thread/INFO]: EFAVoid2z5 has made the advancement [Cover Me with Diamonds]
+[15:24:11] [Server thread/INFO]: EFAVoid2z5 has made the advancement [Hot Stuff]
+[15:26:56] [Server thread/INFO]: PublicLogs0145 has made the advancement [Cover Me with Diamonds]
+[15:26:56] [Server thread/INFO]: PublicLogs0145 has made the advancement [Hot Stuff]
+[15:27:41] [Server thread/INFO]: lomlSwiftv6h has made the advancement [Cover Me with Diamonds]
+[15:27:41] [Server thread/INFO]: lomlSwiftv6h has made the advancement [Hot Stuff]
+[15:28:14] [Server thread/INFO]: cdPulsetwg has made the advancement [Cover Me with Diamonds]
+[15:28:14] [Server thread/INFO]: cdPulsetwg has made the advancement [Hot Stuff]
+[15:28:59] [Server thread/INFO]: DarkClouds58 has made the advancement [Cover Me with Diamonds]
+[15:28:59] [Server thread/INFO]: DarkClouds58 has made the advancement [Hot Stuff]
+[15:29:05] [Server thread/INFO]: btc_percrujfats7 has made the advancement [Cover Me with Diamonds]
+[15:29:05] [Server thread/INFO]: btc_percrujfats7 has made the advancement [Hot Stuff]
+[15:29:24] [Server thread/INFO]: cdGoldb5i has made the advancement [Cover Me with Diamonds]
+[15:29:24] [Server thread/INFO]: cdGoldb5i has made the advancement [Hot Stuff]
+[15:32:26] [Server thread/INFO]: cdIron0n4 has made the advancement [Cover Me with Diamonds]
+[15:32:26] [Server thread/INFO]: cdIron0n4 has made the advancement [Hot Stuff]
+[15:32:31] [Server thread/INFO]: EFABlademq9 has made the advancement [Cover Me with Diamonds]
+[15:32:31] [Server thread/INFO]: EFABlademq9 has made the advancement [Hot Stuff]
+[15:42:08] [Server thread/INFO]: VoidWalkerLaw has completed the challenge [Cover Me in Debris]
+[15:44:24] [Server thread/INFO]: VoidWalkerLaw has made the advancement [Ice Bucket Challenge]
+[16:11:35] [Server thread/INFO]: FREAKY_JAMPER has made the advancement [Cover Me with Diamonds]
+[16:11:35] [Server thread/INFO]: FREAKY_JAMPER has made the advancement [Hot Stuff]
+[16:38:56] [Server thread/INFO]: Bre4z87 has made the advancement [Fishy Business]
+[16:47:30] [Server thread/INFO]: .Darius14gamer has made the advancement [Cover Me with Diamonds]
+[16:47:30] [Server thread/INFO]: .Darius14gamer has made the advancement [Hot Stuff]
+[16:53:53] [Server thread/INFO]: Jandorxx has made the advancement [Cover Me with Diamonds]
+[16:53:53] [Server thread/INFO]: Jandorxx has made the advancement [Hot Stuff]
+[16:59:11] [Server thread/INFO]: Porschegt3rs_13 has made the advancement [Cover Me with Diamonds]
+[16:59:11] [Server thread/INFO]: Porschegt3rs_13 has made the advancement [Hot Stuff]
+[17:09:58] [Server thread/INFO]: Porschegt3rs_13 has made the advancement [Fishy Business]
+[17:11:30] [Server thread/INFO]: ilyashh has made the advancement [Cover Me with Diamonds]
+[17:11:30] [Server thread/INFO]: ilyashh has made the advancement [Hot Stuff]
+[17:12:39] [Server thread/INFO]: Stodo14 has made the advancement [Cover Me with Diamonds]
+[17:12:39] [Server thread/INFO]: Stodo14 has made the advancement [Hot Stuff]
+-----8<-----
