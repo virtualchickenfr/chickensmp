@@ -1,0 +1,26 @@
+run 52904823942 – where are staff ranks named
+
+[04:56:25] server state: running, ram 3.2 GB, disk 65.3 GB
+[04:56:48] found /plugins/ChickenSMPAdmin/config.yml:23  jr.helper: { name: "Jr. Helper", colors: "00FC00", symbol: "✚", item: WOODEN_SWORD }
+[04:57:31] found /plugins/ChickenSMPSign/config.yml:39  - {group: jr.helper, colors: "#00FC00"}
+[04:57:36] found /plugins/ChickenSMPTabGroups/config.yml:17  jr.helper: ''
+[04:57:58] found /plugins/EconomyCore/economy/chat/chat.yml:57  "jr.helper":
+[04:59:08] found /plugins/LuckPerms/caps-before-2026-12-12.json:1  {"metadata":{"generatedBy":"Console","generatedAt":"2026-12-12 22:00:20 CET"},"groups":{"chickensmp":{"nodes":[{"type":"inheritance","key":"group.owner","value"
+[05:01:53] found /plugins/Multiverse-Inventories/groups/default/.HyperXD49.json:1  {"SURVIVAL":{"armorContents":{},"bedSpawnLocation":{"==":"RespawnLocation","world":"world","respawnType":"BED","x":6623.0,"y":65.0,"z":-4248.0,"pitch":0.0,"yaw"
+[05:02:37] find done: 929 files read, 6 lines
+[05:02:37] read plugins/TAB/config.yml (722 chars, grep GROUPS|sorting|jr\.helper)
+-----8<-----
+  # https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist
+  sorting-types:
+  case-sensitive-sorting: true
+      groups:
+  server-groups:
+# assigning groups by permission nodes instead of taking them from permission plugin
+assign-groups-by-permissions: false
+# if the option above is true, all groups are taken based on permissions and the one higher in this list is used as primary
+# Warning! This is not sorting list and has nothing to do with sorting players in tablist!
+# - Permission checks in conditions / sorting
+# - Group retrieving from permission plugin for sorting / per-group properties
+  shared-playerlist-world-groups:
+# Take permissions and groups from backend server instead of proxy
+-----8<-----
