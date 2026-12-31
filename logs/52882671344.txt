@@ -1,0 +1,184 @@
+run 52882671344 – rarer finds + afk details
+
+[01:58:46] server state: running, ram 4.1 GB, disk 65.3 GB
+[01:58:47] backup /plugins/ChickenSMPExtras/config.yml -> /plugins/ChickenSMPExtras/config.yml.bak-2026-12-31
+[01:58:48] backup /plugins/Tidal/config.yml -> /plugins/Tidal/config.yml.bak-2026-12-31
+[01:58:48] replace /plugins/ChickenSMPExtras/config.yml: ^  # Chance per caught fish.*(\r?\n)  chance: 0\.003 ->   # Chance per caught fish (0.001 = 0.1 %)$1  chance: 0.001
+[01:58:49] replace /plugins/Tidal/config.yml: (    pirate_treasure:[\s\S]{0,140}?weight: )3\b -> $11
+[01:58:49] read /plugins/Tidal/config.yml (250 chars, grep pirate_treasure|weight:|sunken)
+-----8<-----
+    weight: 62
+    weight: 30
+    weight: 6
+    weight: 1.5
+    weight: 0.4
+    weight: 0.08
+    weight: 0.015
+      weight: 60
+      weight: 28
+    sunken_chest:
+      name: "&#00A4FCSunken Chest"
+      weight: 9
+    pirate_treasure:
+      weight: 1
+-----8<-----
+[01:58:51] > chickentoken reload
+    [02:58:49 INFO]: 
+    ᴏᴡɴᴇʀ ☬ Fuzed: alles gut behalt
+    chickentoken reload
+    [02:58:49 INFO]: TOKEN » Reloaded.
+    [02:58:50 INFO]: Medium10 issued server command: /cf
+[01:58:52] > chickentoken
+    chickentoken
+    [02:58:51 INFO]: TOKEN » Chance per fish: 0.1%
+    [02:58:51 INFO]: Usage: /chickentoken give <player> [amount] | reload
+[01:58:54] > fish reload
+    [02:58:53 INFO]: Chicken_PVP issued server command: /cf
+    fish reload
+    [02:58:53 INFO]: [Tidal] Loaded 7 rarities, 100 fish, 4 money finds, 13 rods
+    [02:58:53 INFO]: TIDAL » Config reloaded. (100 fish, 13 rods, 2 areas)
+[01:58:56] waited 2s
+[01:58:58] > list
+    list
+    [02:58:56 INFO]: There are 7 of a max of 500 players online: Medium10, .VentedOx8995, .MediumYT7079, Philextreme, LJ_7, Chicken_PVP, .Qweaxxy
+    [02:58:57 INFO]: COINFLIP » LJ_7 won 19,000,000$ against Medium10.
+    [02:58:58 INFO]: [Not Secure] .Qweaxxy: danke jungs
+[01:59:00] > npc list
+    npc list
+    [02:58:58 INFO]: ------------------  List Query Result  ------------------
+    
+    [02:58:58 INFO]:  1. ah2 (33.50, 65.00, 24.50 in Spawn2)
+    [02:58:58 INFO]:  2. daily2 (48.50, 65.00, 24.50 in Spawn2)
+    [02:58:58 INFO]:  3. discord2 (13.50, 65.00, 31.50 in Spawn2)
+    [02:58:58 INFO]:  4. duel2 (11.50, 65.00, 71.50 in Spawn2)
+    [02:58:58 INFO]:  5. eventhost (-14.50, -43.00, 92.50 in event_lobby)
+    [02:58:58 INFO]:  6. fish2 (-20.50, 65.00, 55.50 in Spawn2)
+    [02:58:58 INFO]:  7. help2 (21.50, 65.00, 31.50 in Spawn2)
+    [02:58:58 INFO]:  8. killeffects2 (78.50, 65.00, 4.50 in Spawn2)
+    [02:58:58 INFO]:  9. media2 (9.50, 65.00, 31.50 in Spawn2)
+    [02:58:58 INFO]:  10. orders2 (48.50, 65.00, 4.50 in Spawn2)
+    [02:58:58 INFO]:  11. quests2 (63.50, 65.00, 4.50 in Spawn2)
+    [02:58:58 INFO]:  12. rankcore2 (-12.50, 65.00, 31.50 in Spawn2)
+    [02:58:58 INFO]:  13. rankplus2 (-8.50, 65.00, 31.50 in Spawn2)
+    [02:58:58 INFO]:  14. rankprestige2 (-20.50, 65.00, 31.50 in Spawn2)
+    [02:58:58 INFO]:  15. ranksupreme2 (-16.50, 65.00, 31.50 in Spawn2)
+    [02:58:58 INFO]:  16. rtp2 (0.50, 68.30, 62.50 in Spawn2)
+    [02:58:58 INFO]:  17. settings2 (17.50, 65.00, 31.50 in Spawn2)
+    [02:58:58 INFO]:  18. shop2 (33.50, 65.00, 4.50 in Spawn2)
+    [02:58:58 INFO]:  19. stocks2 (78.50, 65.00, 24.50 in Spawn2)
+    [02:58:58 INFO]:  20. store2 (63.50, 65.00, 24.50 in Spawn2)
+    [02:58:58 INFO]: 
+    ----------  Showing · 20 out of total · 20 entries  ----------
+    [02:58:58 INFO]: 
+    ᴏᴡɴᴇʀ ☬ Fuzed: gg
+[01:59:00] read /plugins/FancyHolograms/holograms.yml (1385 chars, grep world: ?afk|location:|afk)
+-----8<-----
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+    location:
+-----8<-----
+[01:59:02] > execute in minecraft:afk run time query daytime
+    execute in minecraft:afk run time query daytime
+    [02:59:01 INFO]: The time is 10878
+    [02:59:01 INFO]: .Qweaxxy issued server command: /fish
+[01:59:04] > mv version
+    mv version
+    [02:59:02 INFO]: Multiverse Core Version v5.8.1
+    [02:59:02 INFO]: Multiverse Core Authors dumptruckman, Rigby, fernferret, lithium3141, main--, benwoo1110, Zax71
+    [02:59:02 INFO]: Special Code: FRN002
