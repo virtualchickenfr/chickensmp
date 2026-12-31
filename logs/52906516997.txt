@@ -1,0 +1,12 @@
+run 52906516997 – tab sort
+
+[05:10:33] server state: running, ram 3.2 GB, disk 65.3 GB
+[05:10:34] read /plugins/TAB/config.yml (210 chars, grep ^ +- .*(HIGH|LOW|GROUP|PERM|A_TO)|jr_?|primary_group|weight|layout)
+-----8<-----
+    - "PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight%"
+        - "* &bRank&7:||%group%"
+        - "* &bRank&7: &f%group%"
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout
+layout:
+  layouts:
+-----8<-----
