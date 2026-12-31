@@ -1,0 +1,63 @@
+run 53050576558 – kill guard live
+
+[22:45:48] server state: running, ram 7.9 GB, disk 65.4 GB
+[22:45:51] /plugins/PlaceholderAPI/expansions/ChickenKillGuardExpansion.jar: 11676 bytes, arrived unchanged
+[22:45:51] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/743abb3cc2bf7a4199494d7f4dc3fe46c4624e4f/ChickenKillGuardExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenKillGuardExpansion.jar
+[22:45:53] > papi parse --null %chickenordersell_busy%
+    papi parse --null %chickenordersell_busy%
+    [23:45:52 INFO]: 0
+    [23:45:52 INFO]: agh15 issued server command: /team accept Titans
+[22:45:55] > papi reload
+    papi reload
+    [23:45:53 INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+    [23:45:53 INFO]: [PlaceholderAPI] Fetching available expansion information...
+    [23:45:53 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenfishsell [1.0.0]
+    [23:45:53 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenordersell [1.0.0]
+    [23:45:53 INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+    [23:45:53 WARN]: [PlaceholderAPI] Failed to load external expansion chickenpeak. Identifier is already in use.
+    [23:45:53 WARN]: [PlaceholderAPI] Cannot load expansion chickenpeak due to an unknown issue.
+    [23:45:53 WARN]: [PlaceholderAPI] Failed to load external expansion chickenstats. Identifier is already in use.
+    [23:45:53 WARN]: [PlaceholderAPI] Cannot load expansion chickenstats due to an unknown issue.
+    [23:45:53 INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
+    [23:45:53 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenkillguard [1.0.0]
+    [23:45:53 INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+    [23:45:53 INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
+    [23:45:53 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenbuywave [1.0.0]
+    [23:45:53 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickennoadv [1.0.0]
+    [23:45:53 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenoldspawn [1.1.0]
+    [23:45:53 INFO]: 10 placeholder hook(s) registered!
+    [23:45:53 INFO]: [KillGuard] listeners: ChickenSMPAC:dev.chickensmpac.module.RefundModule@LOWEST ChickenSMPDuels:net.chickensmp.duels.Guard@LOWEST ChickenSMPCPvP:net.chickensmp.cpvp.Guard@LOWEST ChickenSMPDungeons:net.chickensmp.dungeons.Relics@LOWEST WorldGuard:com.sk89q.worldguard.bukkit.listener.EventAbstractionListener@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL ChickenSMPBoss:net.chickensmp.boss.Boss@NORMAL ChickenSMPDungeons:net.chickensmp.dungeons.Guard@NORMAL WorldGuard:com.sk89q.worldguard.bukkit.listener.WorldGuardEntityListener@HIGH EconomyCore:~@HIGH ChickenSMPBoss:net.chickensmp.boss.Boss@HIGH ChickenSMPDungeons:net.chickensmp.dungeons.Guard@HIGH ChickenSMPEvents:net.chickensmp.events.Guard@HIGHEST ChickenSMPDuels:net.chickensmp.duels.Guard@HIGHEST ChickenSMPNick:net.chickensmp.nick.NickPlugin@HIGHEST ChickenSMPAC:dev.chickensmpac.module.TeleportModule@MONITOR EconomyCore:~@MONITOR Multiverse-Inventories:org.mvplugins.multiverse.inventories.listeners.ShareHandleListener@MONITOR ChickenSMPDuels:net.chickensmp.duels.Guard@MONITOR ChickenSMPKillEffects:dev.killeffects.KillEffects@MONITOR ChickenSMPBoards:net.chickensmp.boards.BoardsPlugin@MONITOR ChickenQuests:net.chickensmp.quests.ChickenQuests@MONITOR ChickenSMPStatues:net.chickensmp.statues.Statues@MONITOR ChickenSMPExtras:net.chickensmp.extras.Rewards@MONITOR ChickenSMPExtras:net.chickensmp.extras.DeathDrops@MONITOR ChickenSMPBloodMoon:net.chickensmp.bloodmoon.BloodMoon@MONITOR
+    [23:45:54 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [23:45:54 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [23:45:54 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [23:45:54 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [23:45:54 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [23:45:54 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [23:45:54 INFO]: [KillGuard] counts kills: ChickenSMPExtras net.chickensmp.extras.Rewards
+[22:46:01] waited 6s
+    [23:45:56 INFO]: Philextreme issued server command: /tpa DuckWhitAKnife
+    [23:46:00 INFO]: DuckWhitAKnife issued server command: /tpaccept Philextreme
+[22:46:02] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2026-12-31f
+[22:46:03] /plugins/ChickenSMPExtras/updates.yml: 12903 bytes, arrived unchanged
+[22:46:03] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/c9d65144b23273e04b0772611acebbf7357dd167/extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml
+[22:46:04] > updates reload
+    updates reload
+    [23:46:03 INFO]: UPDATES » Loaded 21 updates.
+[22:46:06] waited 2s
+[22:46:08] log /logs/latest.log (2191 chars, grep KillGuard)
+-----8<-----
+[23:45:53] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenkillguard [1.0.0]
+[23:45:53] [Server thread/INFO]: [KillGuard] listeners: ChickenSMPAC:dev.chickensmpac.module.RefundModule@LOWEST ChickenSMPDuels:net.chickensmp.duels.Guard@LOWEST ChickenSMPCPvP:net.chickensmp.cpvp.Guard@LOWEST ChickenSMPDungeons:net.chickensmp.dungeons.Relics@LOWEST WorldGuard:com.sk89q.worldguard.bukkit.listener.EventAbstractionListener@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL ChickenSMPBoss:net.chickensmp.boss.Boss@NORMAL ChickenSMPDungeons:net.chickensmp.dungeons.Guard@NORMAL WorldGuard:com.sk89q.worldguard.bukkit.listener.WorldGuardEntityListener@HIGH EconomyCore:~@HIGH ChickenSMPBoss:net.chickensmp.boss.Boss@HIGH ChickenSMPDungeons:net.chickensmp.dungeons.Guard@HIGH ChickenSMPEvents:net.chickensmp.events.Guard@HIGHEST ChickenSMPDuels:net.chickensmp.duels.Guard@HIGHEST ChickenSMPNick:net.chickensmp.nick.NickPlugin@HIGHEST ChickenSMPAC:dev.chickensmpac.module.TeleportModule@MONITOR EconomyCore:~@MONITOR Multiverse-Inventories:org.mvplugins.multiverse.inventories.listeners.ShareHandleListener@MONITOR ChickenSMPDuels:net.chickensmp.duels.Guard@MONITOR ChickenSMPKillEffects:dev.killeffects.KillEffects@MONITOR ChickenSMPBoards:net.chickensmp.boards.BoardsPlugin@MONITOR ChickenQuests:net.chickensmp.quests.ChickenQuests@MONITOR ChickenSMPStatues:net.chickensmp.statues.Statues@MONITOR ChickenSMPExtras:net.chickensmp.extras.Rewards@MONITOR ChickenSMPExtras:net.chickensmp.extras.DeathDrops@MONITOR ChickenSMPBloodMoon:net.chickensmp.bloodmoon.BloodMoon@MONITOR
+[23:45:54] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:45:54] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:45:54] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:45:54] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:45:54] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:45:54] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:45:54] [Server thread/INFO]: [KillGuard] counts kills: ChickenSMPExtras net.chickensmp.extras.Rewards
+-----8<-----
+[22:46:09] > tps
+    tps
+    [23:46:08 INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 19.9
+[22:46:10] waited 1s
+    [23:46:09 INFO]: agh15 issued server command: /shop
