@@ -1,0 +1,14 @@
+run 52897893408 – fishing
+
+[04:00:17] server state: running, ram 3.5 GB, disk 65.3 GB
+[04:00:18] backup /plugins/Tidal/config.yml -> /plugins/Tidal/config.yml.bak-2026-12-31b
+[04:00:18] replace /plugins/Tidal/config.yml: (\n  outside: )block -> $1vanilla
+[04:00:19] read /plugins/Tidal/config.yml (18 chars, grep ^  outside:)
+-----8<-----
+  outside: vanilla
+-----8<-----
+[04:00:20] > fish reload
+    fish reload
+    [05:00:19 INFO]: [Tidal] Loaded 7 rarities, 100 fish, 4 money finds, 13 rods
+    [05:00:19 INFO]: TIDAL » Config reloaded. (100 fish, 13 rods, 2 areas)
+[04:00:22] waited 2s
