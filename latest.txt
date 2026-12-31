@@ -1,590 +1,152 @@
-run 52897720876 – tidal config
+run 52897827753 – rods
 
-[03:58:51] server state: running, ram 3.5 GB, disk 65.3 GB
-[03:58:52] read /claude-board/carbon.md (360 chars, grep Stand|Tidal|Angel|Fish)
------8<-----
-Stand: 29.12.2026, 14:17
-- 27.12. 01:51 Weniger falsche Cheat-Meldungen, läuft. ChickenSMPAC-plus 1.12.0: Punkte in `/sus` halbieren sich alle 10 Minuten, winzige Abweichungen zählen nicht, X-Ray und AutoFish bleiben stehen. CheatGuard 1.2.4: AutoCrystal meldet nur noch, wenn fast jeder Kristall im selben Tick getroffen wird. Alte Dateien: `.bak-2026-12-27`.
------8<-----
-[03:58:52] read /plugins/Tidal/config.yml (17776 chars)
+[03:59:43] server state: running, ram 3.5 GB, disk 65.3 GB
+[03:59:44] read /plugins/Tidal/rods.yml (2014 chars)
 -----8<-----
 # ============================================================
-#  ████████ ██ ██████   █████  ██
-#     ██    ██ ██   ██ ██   ██ ██
-#     ██    ██ ██   ██ ███████ ██
-#     ██    ██ ██   ██ ██   ██ ██
-#     ██    ██ ██████  ██   ██ ███████
-#
-#  Tidal - custom fishing. Needs Vault + an economy plugin.
-#  Fish list:  fish.yml   (100 fish, fixed values)
-#  Rods:       rods.yml
-#  Areas:      regions.yml (made in-game with /fish wand + /fish area create)
-#  Colours:    &b  &#33CCFF  <gradient:#1E90FF:#4EE0FF>text</gradient>
+#  Tidal - fishing rods
+#  luck     = % more chance for rarer fish
+#  speed    = % shorter waiting time until a bite
+#  treasure = extra % chance to fish up money
+#  double   = % chance to catch two fish at once
+#  price    = shop price (-1 = not in the shop, admin only)
 # ============================================================
-
-# Give new players the first rod from rods.yml when they join for the first time.
-starter-rod: true
-
-# Free rods (price 0 in rods.yml) can only be taken once per this many minutes (0 = no limit).
-# Players with tidal.freerod.bypass are not limited.
-free-rod-cooldown-minutes: 60
-date-format: "dd.MM.yyyy"
-
-# ------------------------------------------------------------ money display
-money:
-  # full    = 1,250,000$
-  # short   = 1.25M$
-  # economy = exactly like your economy plugin formats it
-  style: full
-  format: "{amount}$"
-
-# ------------------------------------------------------------ fishing areas
-areas:
-  # true = custom fishing only works inside areas made with the wand
-  enabled: true
-  # What happens when someone fishes outside every area:
-  #   block   = the rod can't be cast (message in the action bar)
-  #   vanilla = normal Minecraft fishing, no custom fish
-  outside: block
-  # true  = an area goes from bedrock to sky (only X/Z of the selection count)
-  # false = only the selected height (+-2 blocks)
-  full-height: true
-
-# ------------------------------------------------------------ bite time
-# Vanilla-like waiting time in ticks (20 ticks = 1 second). The rod's "speed" makes it shorter.
-bite:
-  min-ticks: 100
-  max-ticks: 600
-
-# ------------------------------------------------------------ rarities
-# weight      = base chance (all weights together are 100 here, so they read like %)
-# broadcast   = chat message to everyone on a catch
-# title-all   = big title on everyone's screen
-# sound       = "sound|volume|pitch" played for the catcher ("" = none)
-# Order matters: top = most common. Luck (rod + area) raises the rarer tiers more than the lower ones.
-rarities:
-  common:
-    display: "Common"
-    color: "&7"
-    weight: 62
-    broadcast: false
-    title-all: false
-    sound: ""
-  uncommon:
-    display: "Uncommon"
-    color: "&#00FC00"
-    weight: 30
-    broadcast: false
-    title-all: false
-    sound: "minecraft:entity.experience_orb.pickup|0.6|1.2"
-  rare:
-    display: "Rare"
-    color: "&#00A4FC"
-    weight: 6
-    broadcast: false
-    title-all: false
-    sound: "minecraft:block.note_block.chime|1|1.4"
-  epic:
-    display: "Epic"
-    color: "&#A303F9"
-    weight: 1.5
-    broadcast: false
-    title-all: false
-    sound: "minecraft:entity.player.levelup|0.8|1.2"
-  legendary:
-    display: "Legendary"
-    color: "&#FCE300"
-    weight: 0.4
-    broadcast: true
-    title-all: false
-    sound: "minecraft:ui.toast.challenge_complete|0.8|1.0"
-  mythic:
-    display: "Mythic"
-    color: "&#F97603"
-    weight: 0.08
-    broadcast: true
-    title-all: false
-    sound: "minecraft:item.totem.use|0.7|1.2"
-  divine:
-    display: "Divine"
-    color: "&#FC0000"
-    weight: 0.015
-    broadcast: true
-    title-all: true
-    sound: "minecraft:item.totem.use|1|0.7"
-
-# How strongly luck pushes rare fish. weight = base * (1 + luck/100) ^ (tier * luck-exponent)
-# tier: common 0, uncommon 1, rare 2 ... divine 6. Higher = luck matters more. Check with /fish chances.
-luck-exponent: 0.3
-
-# ------------------------------------------------------------ money catches
-# Sometimes you fish up money instead of a fish (100$ - 300,000$).
-money-catches:
-  # base chance in % (the rod's "treasure" stat is added on top)
-  chance: 7
-  # chat broadcast from this amount
-  broadcast-from: 100000
-  finds:
-    coin_pouch:
-      name: "&#FCE300Coin Pouch"
-      min: 100
-      max: 2500
-      weight: 60
-    gold_bag:
-      name: "&#FCE300Bag of Gold"
-      min: 2500
-      max: 20000
-      weight: 28
-    sunken_chest:
-      name: "&#00A4FCSunken Chest"
-      min: 20000
-      max: 90000
-      weight: 9
-    pirate_treasure:
-      name: "&#FCE300&lPirate Treasure"
-      min: 90000
-      max: 300000
-      weight: 1
-
-# ------------------------------------------------------------ fish conditions (fish.yml "condition")
-conditions:
-  day: "&#FCE300Only during the day"
-  night: "&#00A4FCOnly at night"
-  rain: "&#00A4FCOnly in the rain"
-  storm: "&#00A4FCOnly during thunderstorms"
-
-# ------------------------------------------------------------ items
-items:
-  # Fish from this rarity tier on get the enchant glint (4 = legendary, 7 = never).
-  # Off by default: with the resource pack, legendary+ fish already glow and sparkle on their own.
-  glint-from-tier: 7
-  fish-lore:
-    - "{rarity}"
-    - ""
-    - "&7{description}"
-    - "{condition}"
-    - ""
-    - "&fValue: &#00FC00{value}"
-    - "&fCaught by: &#00FC99{caught_by}"
-    - "&fDate: &#FCE300{date}"
-  rod-lore:
-    - "&7Fishing Rod"
-    - ""
-    - "&#00A4FCInformation"
-    - "&fLuck: {luck_bar} &#FCE300+{luck}%"
-    - "&fSpeed: {speed_bar} &#FCE300+{speed}%"
-    - "&fTreasure: {treasure_bar} &#FCE300+{treasure}%"
-    - "&fDouble: {double_bar} &#FCE300{double}%"
-  wand-name: "&#00A4FC&lFISHING AREA WAND"
-  wand-lore:
-    - "&7Staff Only"
-    - ""
-    - "&#00A4FCInformation"
-    - "&fLeft-click: &#FCE300position 1"
-    - "&fRight-click: &#FCE300position 2"
-    - "&fThen &#FCE300/fish area create"
-effects:
-  # Big title for the catcher from this tier on (2 = rare)
-  title-from-tier: 2
-  particles: true
-  particles-from-tier: 3
-
-# ------------------------------------------------------------ sounds ("sound|volume|pitch", "" = none)
-sounds:
-  click: "minecraft:ui.button.click|0.5|1.2"
-  error: "minecraft:entity.villager.no|0.7|1"
-  money: "minecraft:entity.player.levelup|0.7|1.6"
-  sell: "minecraft:entity.experience_orb.pickup|1|0.8"
-  buy: "minecraft:entity.villager.yes|0.8|1"
-  dex-new: "minecraft:block.amethyst_block.chime|1|1.2"
-
-# ------------------------------------------------------------ resource pack
-# Upload Tidal-ResourcePack.zip somewhere with a direct download link and put it here.
-# (Or leave this empty and use resource-pack= in server.properties.)
-resource-pack:
-  url: ""
-  # SHA-1 of the zip (40 characters) - players re-download only when it changes.
-  # This is the hash of the Tidal-ResourcePack.zip that came with 1.0.0. Changed the pack? Put the new hash here.
-  sha1: "279e36f7d1e00e2196589ab6cac84c3a2b10e416"
-  required: false
-  prompt: "&fThis server uses custom fish and rods."
-
-# ============================================================ texts
-messages:
-  prefix: "&#00A4FC&lTIDAL &r&7» &f"
-  # ---------------------------------------------------------- catching
-  caught-actionbar: "{rarity} &7| &f{fish} &7| &#00FC00{value}"
-  dex-new: "{prefix}&#FCE300{fish} &fwas added to your Fishdex. &7({count}/{total})"
-  double-catch: "{prefix}Double catch. You also caught {fish}&f."
-  catch-broadcast: "{prefix}&#00FC99{player} &fcaught a {rarity} &f{fish} &ffor &#00FC00{value}&f."
-  title-all-subtitle: "&#00FC99{player} &fcaught {fish}"
-  money-subtitle: "&#00FC00+{amount}"
-  money-caught: "{prefix}You fished up {find} &fworth &#00FC00{amount}&f."
-  money-broadcast: "{prefix}&#00FC99{player} &ffished up {find} &fworth &#00FC00{amount}&f."
-  not-in-area: "&cYou can only fish in fishing areas."
-
-  # ---------------------------------------------------------- selling & shop
-  sold: "{prefix}Sold &#FCE300{count} fish &ffor &#00FC00{amount}&f."
-  bought: "{prefix}You bought {rod} &ffor &#00FC00{amount}&f."
-  items-dropped: "{prefix}Your inventory was full. Some items were dropped."
-
-  # ---------------------------------------------------------- chances & stats
-  chances-header: "{prefix}Chances with {rod} &7| &fluck &#FCE300+{luck}% &7| &farea: &#FCE300{area}"
-  chances-line: "  &7» {rarity} &7- &#FCE300{chance}%"
-  chances-money: "  &7» &#00FC00Money catch &7- &#FCE300{chance}%"
-  no-area: "none"
-  stats:
-    - "&8&m                                        "
-    - "  &#00A4FC&lFISHING &r&7» &#00FC99{player}"
-    - ""
-    - "  &fCatches: &#FCE300{catches}"
-    - "  &fFishdex: &#FCE300{dex}&7/&#FCE300{total}"
-    - "  &fEarned: &#00FC00{earned}"
-    - "  &fMoney fished up: &#00FC00{money_fished}"
-    - "  &fBest catch: {best}"
-    - "&8&m                                        "
-  top-header: "{prefix}Top 10 &7- &#FCE300{category}"
-  top-entry: "  &#FCE300#{rank} &#00FC99{player} &7- &f{value}"
-  categories:
-    earned: "Money earned"
-    catches: "Catches"
-    dex: "Fishdex"
-    best: "Best catch"
-
-  # ---------------------------------------------------------- wand & areas
-  wand-given: "{prefix}Left-click = &#FCE300pos 1&f, right-click = &#FCE300pos 2&f. Then &#00A4FC/fish area create <name> [luck]"
-  wand-pos1: "{prefix}Position 1 set &7({x}, {y}, {z}){size}"
-  wand-pos2: "{prefix}Position 2 set &7({x}, {y}, {z}){size}"
-  wand-size: " &7- &f{x}x{z} &7blocks"
-  area-created: "{prefix}Fishing area &#FCE300{area} &fcreated. &7({size}, luck +{luck}%)"
-  area-deleted: "{prefix}Fishing area &#FCE300{area} &fdeleted."
-  area-luck: "{prefix}Luck of &#FCE300{area} &fset to &#FCE300+{luck}%"
-  area-shown: "{prefix}Showing the edges of &#FCE300{area}&f."
-  area-here: "{prefix}You are in fishing area &#FCE300{area} &7(luck +{luck}%)"
-  area-none-here: "{prefix}You are not in a fishing area."
-  area-list-empty: "{prefix}There are no fishing areas yet. Use &#00A4FC/fish wand&f."
-  area-list-header: "{prefix}Fishing areas &7({count})"
-  area-list-entry: "  &7» &#FCE300{area} &7| &f{world} &7({x1}, {z1}) - ({x2}, {z2}) | &fluck &#FCE300+{luck}%"
-
-  # ---------------------------------------------------------- admin
-  given: "{prefix}Gave {item} &fto &#00FC99{player}&f."
-  reloaded: "{prefix}Config &#00FC00reloaded&f. &7({fish} fish, {rods} rods, {areas} areas)"
-
-  # ---------------------------------------------------------- errors
-  error:
-    no-permission: "{prefix}&cYou don't have permission to do that."
-    players-only: "{prefix}&cOnly players can do that."
-    unknown-command: "{prefix}&cUnknown sub-command &#FCE300{input}&c. Use &f/fish help"
-    nothing-to-sell: "{prefix}&cYou have no fish to sell."
-    not-a-fish: "{prefix}&cHold a fish in your hand."
-    not-for-sale: "{prefix}&cThis rod can't be bought."
-    not-enough-money: "{prefix}&cYou need &#FCE300{amount} &cfor that."
-    economy: "{prefix}&cThe payment failed. Please try again."
-    cant-eat: "{prefix}&cYou cannot eat this fish. Sell it with /fish sell."
-    invalid-name: "{prefix}&cNames may only use letters, numbers, _ and - (max 32)."
-    area-exists: "{prefix}&cThe area &#FCE300{area} &calready exists."
-    no-selection: "{prefix}&cSelect two corners with the wand first (&f/fish wand&c)."
-    no-area: "{prefix}&cThere is no area called &#FCE300{area}&c."
-    player-not-found: "{prefix}&cPlayer &#00FC99{player} &cis not online."
-    unknown-rod: "{prefix}&cUnknown rod &#FCE300{input}&c."
-    unknown-fish: "{prefix}&cUnknown fish &#FCE300{input}&c."
-    no-stats: "{prefix}&#00FC99{player} &chasn't caught anything yet."
-
-  usage: "{prefix}Usage: &#FCE300{usage}"
-  usages:
-    menu: "/fish"
-    sell: "/fish sell [all|hand]"
-    shop: "/fish shop"
-    dex: "/fish dex"
-    top: "/fish top [earned|catches|dex|best]"
-    stats: "/fish stats [player]"
-    chances: "/fish chances"
-    wand: "/fish wand"
-    area: "/fish area <create|delete|setluck|show|tp|info|list> [name] [luck]"
-    give: "/fish give <player> <rod|fish> <id> [amount]"
-    reload: "/fish reload"
-
-  help:
-    header: "&8&m             &r &#00A4FC&lFISHING &8&m             "
-    line: "  &#FCE300{command} &7» &f{description}"
-    footer: "&8&m                                              "
-    commands:
-      menu: "Open the fishing menu"
-      sell: "Sell fish (menu, everything, or your hand)"
-      shop: "Buy better fishing rods"
-      dex: "Your Fishdex - all 100 fish"
-      top: "Leaderboards"
-      stats: "Fishing stats"
-      chances: "Your current catch chances"
-      wand: "Get the area wand (admin)"
-      area: "Manage fishing areas (admin)"
-      give: "Give rods or fish (admin)"
-      reload: "Reload all files (admin)"
-
-# ============================================================ menus
-gui:
-  back: "&#FC0000&lBACK"
-  close: "&#FC0000&lCLOSE"
-  previous-page: "&#FC0000&lPREVIOUS PAGE &7({page})"
-  next-page: "&#00FC00&lNEXT PAGE &7({page})"
-
-  main:
-    title: "&f"
-    profile: "&#00FC99&l{player}"
-    profile-lore:
-      - "&7Your Stats"
-      - ""
-      - "&#00FC99Information"
-      - "&fCatches: &#FCE300{catches}"
-      - "&fFishdex: &#FCE300{dex}&7/&#FCE300{total} &7({percent}%)"
-      - "&fEarned: &#00FC00{earned}"
-      - "&fMoney fished up: &#00FC00{money_fished}"
-      - "&fBest catch: {best}"
-    sell: "&#00FC00&lSELL FISH"
-    sell-lore:
-      - "&7Money"
-      - ""
-      - "&#00FC00Information"
-      - "&fPut fish into a menu"
-      - "&fand sell them at once."
-      - ""
-      - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Open"
-    quick-sell: "&#00FC00&lSELL ALL"
-    quick-sell-lore:
-      - "&7Money"
-      - ""
-      - "&#00FC00Information"
-      - "&fSells every fish"
-      - "&fin your inventory."
-      - "&fFish: &#FCE300{count}"
-      - "&fWorth: &#00FC00{amount}"
-      - ""
-      - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Sell"
-    shop: "&#00A4FC&lROD SHOP"
-    shop-lore:
-      - "&7Shop"
-      - ""
-      - "&#00A4FCInformation"
-      - "&f{rods} rods, each one better"
-      - "&fthan the one before."
-      - ""
-      - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto Open"
-    rod: "&fYour rod: {rod}"
-    rod-footer:
-      - ""
-      - "&#00A4FC▶ &#00A4FC&l&nCLICK&r &#00A4FCto View Rods"
-    no-rod: "&#AAAAAA&lNO ROD"
-    dex: "&#FCE300&lFISHDEX"
-    dex-lore:
-      - "&7Collection"
-      - ""
-      - "&#FCE300Information"
-      - "&fEvery fish you ever caught."
-      - "{bar} &#FCE300{percent}%"
-      - "&#FCE300{dex}&7/&#FCE300{total} &ffish found"
-      - ""
-      - "&#FCE300▶ &#FCE300&l&nCLICK&r &#FCE300to Open"
-    top: "&#FCE300&lLEADERBOARDS"
-    top-lore:
-      - "&7Best Fishers"
-      - ""
-      - "&#FCE300Information"
-      - "&fThe best fishers"
-      - "&fof the server."
-      - ""
-      - "&#FCE300▶ &#FCE300&l&nCLICK&r &#FCE300to View"
-    chances: "&#00A4FC&lYOUR CHANCES"
-    chances-lore-header:
-      - "&7Fishing"
-      - ""
-      - "&#00A4FCInformation"
-      - "&fLuck: &#FCE300+{luck}%"
-      - "&fArea: &#FCE300{area}"
-      - ""
-    chances-line: "{rarity}&f: &#FCE300{chance}%"
-    chances-money: "&#00FC00Money catch&f: &#FCE300{chance}%"
-    no-area: "none"
-
-  sell:
-    title: "&f"
-    deposit: "&#FCE300&lADD ALL FISH"
-    deposit-lore:
-      - "&7Your Items"
-      - ""
-      - "&#FCE300Information"
-      - "&fMoves every fish from your"
-      - "&finventory into this menu."
-      - ""
-      - "&#FCE300▶ &#FCE300&l&nCLICK&r &#FCE300to Add"
-    button: "&#00FC00&lSELL"
-    button-lore:
-      - "&7Money"
-      - ""
-      - "&#00FC00Information"
-      - "&fFish: &#FCE300{count}"
-      - "&fWorth: &#00FC00{amount}"
-      - ""
-      - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Sell"
-    button-empty-lore:
-      - "&7Money"
-      - ""
-      - "&#00FC00Information"
-      - "&fPut fish into the"
-      - "&fslots above."
-    info: "&#00A4FC&lHOW IT WORKS"
-    info-lore:
-      - "&7Help"
-      - ""
-      - "&#00A4FCInformation"
-      - "&fPut fish into the empty slots."
-      - "&fEverything else comes back"
-      - "&fwhen you close the menu."
-  shop:
-    title: "&f"
-    footer:
-      - ""
-      - "&fTier: &#FCE300{tier}&7/&#FCE300{tiers}"
-      - "&fPrice: &#00FC00{price}"
-    free: "Free"
-    status-holding:
-      - ""
-      - "&#00FC00✔ &fYou are holding this rod"
-    status-buy:
-      - ""
-      - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Buy"
-    status-free:
-      - ""
-      - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00to Get"
-    status-confirm:
-      - ""
-      - "&#00FC00▶ &#00FC00&l&nCLICK&r &#00FC00again to Confirm"
-    status-poor:
-      - ""
-      - "&cYou need &#00FC00{missing} &cmore."
-    balance: "&#00FC00&lBALANCE &7- &#00FC00{amount}"
-    balance-lore: []
-
-  dex:
-    title: "&f"
-    caught-name: "&7#{number} {fish}"
-    caught-lore:
-      - "{rarity}"
-      - "&7{description}"
-      - "{condition}"
-      - ""
-      - "&fValue: &#00FC00{value}"
-      - "&fCaught: &#FCE300{count}x"
-      - "&fFirst catch: &#FCE300{first}"
-    missing-name: "&7#{number} &#AAAAAAUnknown"
-    missing-lore:
-      - "{rarity}"
-      - "{condition}"
-      - ""
-      - "&fValue: &#00FC00{value}"
-      - "&#AAAAAANot caught yet"
-    show-missing-value: true
-    progress: "&#FCE300&lFISHDEX &7{dex}/{total}"
-    progress-lore:
-      - "{bar} &#FCE300{percent}%"
-      - ""
-    progress-line: "{rarity} &7- &#FCE300{have}&7/&#FCE300{total} {done}"
-    complete-mark: "&#00FC00✔"
-    filter: "&#00A4FC&lFILTER"
-    filter-all: "All"
-    filter-selected: "&#00A4FC▶ &f"
-    filter-unselected: "&7▶ "
-    filter-lore:
-      - ""
-      - "&#00A4FC▶ &#00A4FC&l&nLEFT-CLICK&r &#00A4FCto Change"
-      - "&#00A4FC▶ &#00A4FC&l&nRIGHT-CLICK&r &#00A4FCto Go Back"
-  top:
-    title: "&f"
-    entry: "{rank} &#00FC99{player}"
-    entry-lore:
-      - "&7Leaderboard"
-      - ""
-      - "&#FCE300Information"
-      - "{value}"
-      - "&fCatches: &#FCE300{catches}"
-      - "&fFishdex: &#FCE300{dex}&7/&#FCE300{total}"
-      - "&fEarned: &#00FC00{earned}"
-      - "&fBest: {best}"
-    empty-rank: "&7#{rank} &#AAAAAAEmpty"
-    tab: "&7"
-    tab-active: "&#FCE300▶ &f"
-    tab-lore:
-      - ""
-      - "&#FCE300▶ &#FCE300&l&nCLICK&r &#FCE300to View"
+rods:
+  driftwood:
+    name: "&7Driftwood Rod"
+    luck: 0
+    speed: 0
+    treasure: 0
+    double: 0
+    price: 0
+  oak_angler:
+    name: "&#FCE300Oak Angler"
+    luck: 5
+    speed: 5
+    treasure: 1
+    double: 0
+    price: 50000
+  iron_reel:
+    name: "&fIron Reel"
+    luck: 10
+    speed: 10
+    treasure: 2
+    double: 2
+    price: 250000
+  copper_coil:
+    name: "&#FCE300Copper Coil"
+    luck: 15
+    speed: 15
+    treasure: 3
+    double: 3
+    price: 750000
+  golden_tide:
+    name: "&#FCE300Golden Tide"
+    luck: 25
+    speed: 15
+    treasure: 6
+    double: 4
+    price: 2000000
+  prismarine_lure:
+    name: "&#00A4FCPrismarine Lure"
+    luck: 30
+    speed: 25
+    treasure: 6
+    double: 5
+    price: 5000000
+  coral_whisper:
+    name: "&#A303F9Coral Whisper"
+    luck: 40
+    speed: 25
+    treasure: 7
+    double: 7
+    price: 10000000
+  frostbite:
+    name: "&#00A4FCFrostbite"
+    luck: 50
+    speed: 30
+    treasure: 8
+    double: 8
+    price: 20000000
+  magma_caster:
+    name: "&cMagma Caster"
+    luck: 60
+    speed: 35
+    treasure: 10
+    double: 10
+    price: 40000000
+  void_angler:
+    name: "&#A303F9Void Angler"
+    luck: 75
+    speed: 40
+    treasure: 12
+    double: 12
+    price: 75000000
+  celestial:
+    name: "&#00A4FCCelestial Rod"
+    luck: 90
+    speed: 50
+    treasure: 15
+    double: 15
+    price: 150000000
+  leviathans_grasp:
+    name: "&#00FC00Leviathan's Grasp"
+    luck: 110
+    speed: 55
+    treasure: 18
+    double: 20
+    price: 300000000
+  tide_sovereign:
+    name: "&#FCE300&lSovereign's Trident"
+    luck: 150
+    speed: 65
+    treasure: 25
+    double: 30
+    price: -1
 
 -----8<-----
-[03:58:52] ls /plugins/Tidal
-               0  2026-12-10T20:36  tidal.db-wal.stale-2026-12-10
-         4120032  2026-12-31T04:56  tidal.db-wal
-           32768  2026-12-10T20:36  tidal.db-shm.stale-2026-12-10
-           32768  2026-12-31T04:56  tidal.db-shm
-          835584  2026-12-31T04:49  tidal.db
-            1954  2026-12-22T22:38  rods.yml.bak-2026-12-22-style
-            2014  2026-12-25T21:41  rods.yml
-             123  2026-12-25T19:56  regions.yml.bak-2026-12-25
-             232  2026-12-25T21:41  regions.yml
-             676  2026-12-26T16:22  free-rods.yml
-           12279  2026-10-10T18:24  fish.yml
-           18018  2026-12-31T02:58  config.yml.bak-2026-12-31
-           18018  2026-12-29T20:47  config.yml.bak-2026-12-29
-           17052  2026-12-22T22:38  config.yml.bak-2026-12-22-style
-           17054  2026-12-21T15:53  config.yml.bak-2026-12-21b
-           17052  2026-12-21T14:58  config.yml.bak-2026-12-21
-           16873  2026-11-24T17:48  config.yml.bak-2026-11-24
-           16735  2026-11-22T14:23  config.yml.bak-2026-11-22
-           16361  2026-11-20T17:34  config.yml.bak-2026-11-20
-           16357  2026-10-30T21:57  config.yml.bak
-           18018  2026-12-31T02:58  config.yml
-[03:58:52] ls /plugins/ChickenSMPAutoFish
-            5178  2026-12-29T21:37  detections.log
-             369  2026-12-20T20:57  config.yml
-[03:58:53] read /logs/latest.log (4737 chars, grep /fish|fishing|[Rr]od|TIDAL|FISH)
+[03:59:44] read /plugins/Tidal/regions.yml (232 chars)
 -----8<-----
- - AttributeSwapFixer (1.0), Auction (1.0.22), AxiomPaper (6.0.1+1.21.11), CheatGuard (1.2.4), ChickenSMPAC (2.2.0), ChickenSMPAC-plus (1.12.0), ChickenSMPAdmin (1.1.0), ChickenSMPAirdrop (1.1.0), ChickenSMPAntiXray (1.0.0), ChickenSMPApp (1.3.0), ChickenSMPAuth (1.1.1), ChickenSMPBoards (1.25.2), ChickenSMPBoss (1.0.5), ChickenSMPCPvP (1.2.1), ChickenSMPCore (1.0.0), ChickenSMPDuels (1.3.0), ChickenSMPDungeons (1.13.0), ChickenSMPEvents (1.17.0), ChickenSMPGifts (1.1.1), ChickenSMPKillEffects (5.0.1), ChickenSMPLagerBot (1.2.0), ChickenSMPNewYear (1.0.0), ChickenSMPPackHost (1.3.0), ChickenSMPShield (1.1.0), ChickenSMPWebAdmin (1.1.0), ChickenSMPWinter (1.0.0), ChickenSMPWorldLoader (1.1.0), Chunky (1.4.40), CoinFlip (2.1.0-chickensmp), CookieClicker (1.2.2), Crates (1.0.1), EconomyCore (1.0.9), FakeMaxPlayers (1.0), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), LuckPerms (5.5.53), Maintenance (5.1.0), Multiverse-Core (5.8.1), Multiverse-Inventories (5.3.6), Multiverse-Portals (5.3.0), OrbitalStrikeCannon (7.0), Order (1.0.24), PlaceholderAPI (2.12.3), RayGuard (1.4.6), SimpleScore (4.2.0), TAB (6.0.3), Tidal (1.0.1), Vault (1.7.3-b131), ViaBackwards (5.13.0), ViaRewind (4.2.0), ViaVersion (5.13.0), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.17+2370-e42d8bc), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), mongodb-driver (5.8.0+2026-05-29), packetevents (2.15.1), voicechat (2.6.18)
-[04:27:32] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[04:27:42] [Server thread/INFO]: [Tidal] Loading server plugin Tidal v1.0.1
-[04:27:53] [Server thread/INFO]: [ChickenSMPAutoFish] Trap ready.
-[04:27:55] [Server thread/INFO]: [Tidal] Enabling Tidal v1.0.1
-[04:27:55] [Server thread/INFO]: [Tidal] Loaded 7 rarities, 100 fish, 4 money finds, 13 rods
-[04:27:55] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: tidal [1.0.0]
-[04:27:55] [Server thread/INFO]: [Tidal] Tidal 1.0.0 | 100 fish | 13 rods | 2 fishing area(s) | economy: EconomyCore
-[04:28:03] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenfishsell [1.0.0]
-[04:28:06] [Server thread/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[04:32:42] [Server thread/INFO]: Medium10 issued server command: /fish
-[04:32:55] [Server thread/INFO]: Medium10 issued server command: /fish
-[04:33:47] [Server thread/INFO]: TIDAL » Medium10 caught a Legendary Crystal Carp for 575,000$.
-[04:35:17] [Server thread/INFO]: Medium10 issued server command: /fish
-[04:35:55] [Server thread/INFO]: TIDAL » Medium10 caught a Legendary Sunscale Salmon for 1,250,000$.
-[04:36:58] [Server thread/INFO]: Medium10 issued server command: /fish
-[04:38:54] [Server thread/INFO]: Medium10 issued server command: /fish
-[04:40:22] [Server thread/INFO]: TIDAL » Leogaus123 caught a Legendary Emberscale for 675,000$.
-[04:40:30] [Server thread/INFO]: Leogaus123 issued server command: /fish
-[04:42:04] [Server thread/INFO]: Leogaus123 issued server command: /fish
-[04:42:09] [Server thread/INFO]: Leogaus123 issued server command: /fish
-[04:42:57] [Server thread/INFO]: Leogaus123 issued server command: /fish
-[04:44:17] [Server thread/INFO]: Medium10 issued server command: /fish
-[04:46:30] [Server thread/INFO]: Leogaus123 issued server command: /fish
-[04:46:34] [Server thread/INFO]: Medium10 issued server command: /fish
-[04:46:45] [Server thread/INFO]: Leogaus123 issued server command: /fish
-[04:48:20] [Server thread/INFO]: Medium10 issued server command: /fish
-[04:48:30] [Server thread/INFO]: Leogaus123 issued server command: /fish
-[04:48:35] [Server thread/INFO]: Leogaus123 issued server command: /fish
-[04:48:39] [Server thread/INFO]: Medium10 issued server command: /fish
-[04:50:49] [Server thread/INFO]: TIDAL » Medium10 fished up Pirate Treasure worth 164,090$.
-[04:52:33] [Server thread/INFO]: Chicken_PVP issued server command: /ban Medium10 3h Auto Fishing
-[04:52:33] [Server thread/INFO]: [ChickenSMPAC-plus] Ban animation: Chicken_PVP -> /ban Medium10 3h Auto Fishing
-Reason: Auto Fishing
-[04:52:37] [Server thread/INFO]: CHICKENSMP AC » Medium10 was banned for 3h by Chicken_PVP. (Auto Fishing) #P3CJRW
-Reason: Auto Fishing
-Reason: Auto Fishing
-Reason: Auto Fishing
-Reason: Auto Fishing
-Reason: Auto Fishing
-Reason: Auto Fishing
-[04:53:06] [Async Chat Thread - #13/INFO]: TOKEN ✹ Philextreme: aber ich bin ja der mit autofish XD
-[04:58:49] [Server thread/INFO]: [ChickenSMPSign] Chicken_PVP signed TROPICAL_FISH [owner] #1 ("67")
+regions:
+  Fish:
+    world: Spawn1
+    x1: -173
+    y1: -54
+    z1: 382
+    x2: -135
+    y2: -30
+    z2: 418
+    luck: 1.0
+  Fish2:
+    world: Spawn2
+    x1: -90
+    y1: 50
+    z1: 28
+    x2: -20
+    y2: 95
+    z2: 88
+    luck: 1.0
+
 -----8<-----
+[03:59:46] > rg flags -w Spawn2 spawn
+    rg flags -w Spawn2 spawn
+    [04:59:44 INFO]: --------------- Flags for spawn ---------------
+    passthrough* ............................................Allow Deny 
+    nonplayer-protection-domains ............................String 
+    build* ..................................................Allow Deny 
+    block-break .............................................Allow Deny 
+    block-place .............................................Allow Deny 
+    use .....................................................Allow Deny 
+    interact ................................................Allow Deny 
+    damage-animals ..........................................Allow Deny 
+    pvp .....................................................Allow Deny 
+    sleep ...................................................Allow Deny 
+    respawn-anchors .........................................Allow Deny 
+    tnt .....................................................Allow Deny 
+    chest-access ............................................Allow Deny 
+    vehicle-place ...........................................Allow Deny 
+    vehicle-destroy .........................................Allow Deny 
+    lighter .................................................Allow Deny 
+    ride ....................................................Allow Deny 
+    potion-splash ...........................................Allow Deny 
+    --------------- Page 1 of 6 >>> ---------------

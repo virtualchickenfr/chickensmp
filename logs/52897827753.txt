@@ -1,0 +1,152 @@
+run 52897827753 – rods
+
+[03:59:43] server state: running, ram 3.5 GB, disk 65.3 GB
+[03:59:44] read /plugins/Tidal/rods.yml (2014 chars)
+-----8<-----
+# ============================================================
+#  Tidal - fishing rods
+#  luck     = % more chance for rarer fish
+#  speed    = % shorter waiting time until a bite
+#  treasure = extra % chance to fish up money
+#  double   = % chance to catch two fish at once
+#  price    = shop price (-1 = not in the shop, admin only)
+# ============================================================
+rods:
+  driftwood:
+    name: "&7Driftwood Rod"
+    luck: 0
+    speed: 0
+    treasure: 0
+    double: 0
+    price: 0
+  oak_angler:
+    name: "&#FCE300Oak Angler"
+    luck: 5
+    speed: 5
+    treasure: 1
+    double: 0
+    price: 50000
+  iron_reel:
+    name: "&fIron Reel"
+    luck: 10
+    speed: 10
+    treasure: 2
+    double: 2
+    price: 250000
+  copper_coil:
+    name: "&#FCE300Copper Coil"
+    luck: 15
+    speed: 15
+    treasure: 3
+    double: 3
+    price: 750000
+  golden_tide:
+    name: "&#FCE300Golden Tide"
+    luck: 25
+    speed: 15
+    treasure: 6
+    double: 4
+    price: 2000000
+  prismarine_lure:
+    name: "&#00A4FCPrismarine Lure"
+    luck: 30
+    speed: 25
+    treasure: 6
+    double: 5
+    price: 5000000
+  coral_whisper:
+    name: "&#A303F9Coral Whisper"
+    luck: 40
+    speed: 25
+    treasure: 7
+    double: 7
+    price: 10000000
+  frostbite:
+    name: "&#00A4FCFrostbite"
+    luck: 50
+    speed: 30
+    treasure: 8
+    double: 8
+    price: 20000000
+  magma_caster:
+    name: "&cMagma Caster"
+    luck: 60
+    speed: 35
+    treasure: 10
+    double: 10
+    price: 40000000
+  void_angler:
+    name: "&#A303F9Void Angler"
+    luck: 75
+    speed: 40
+    treasure: 12
+    double: 12
+    price: 75000000
+  celestial:
+    name: "&#00A4FCCelestial Rod"
+    luck: 90
+    speed: 50
+    treasure: 15
+    double: 15
+    price: 150000000
+  leviathans_grasp:
+    name: "&#00FC00Leviathan's Grasp"
+    luck: 110
+    speed: 55
+    treasure: 18
+    double: 20
+    price: 300000000
+  tide_sovereign:
+    name: "&#FCE300&lSovereign's Trident"
+    luck: 150
+    speed: 65
+    treasure: 25
+    double: 30
+    price: -1
+
+-----8<-----
+[03:59:44] read /plugins/Tidal/regions.yml (232 chars)
+-----8<-----
+regions:
+  Fish:
+    world: Spawn1
+    x1: -173
+    y1: -54
+    z1: 382
+    x2: -135
+    y2: -30
+    z2: 418
+    luck: 1.0
+  Fish2:
+    world: Spawn2
+    x1: -90
+    y1: 50
+    z1: 28
+    x2: -20
+    y2: 95
+    z2: 88
+    luck: 1.0
+
+-----8<-----
+[03:59:46] > rg flags -w Spawn2 spawn
+    rg flags -w Spawn2 spawn
+    [04:59:44 INFO]: --------------- Flags for spawn ---------------
+    passthrough* ............................................Allow Deny 
+    nonplayer-protection-domains ............................String 
+    build* ..................................................Allow Deny 
+    block-break .............................................Allow Deny 
+    block-place .............................................Allow Deny 
+    use .....................................................Allow Deny 
+    interact ................................................Allow Deny 
+    damage-animals ..........................................Allow Deny 
+    pvp .....................................................Allow Deny 
+    sleep ...................................................Allow Deny 
+    respawn-anchors .........................................Allow Deny 
+    tnt .....................................................Allow Deny 
+    chest-access ............................................Allow Deny 
+    vehicle-place ...........................................Allow Deny 
+    vehicle-destroy .........................................Allow Deny 
+    lighter .................................................Allow Deny 
+    ride ....................................................Allow Deny 
+    potion-splash ...........................................Allow Deny 
+    --------------- Page 1 of 6 >>> ---------------
