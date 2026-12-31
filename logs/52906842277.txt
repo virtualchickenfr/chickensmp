@@ -1,0 +1,21 @@
+run 52906842277 – admin 1.1.1
+
+[05:13:03] server state: running, ram 3.3 GB, disk 65.3 GB
+[05:13:04] replace /plugins/ChickenSMPAdmin/config.yml: ^    (jr|sr)\.(helper|mod):( *)\{ name ->     $1-$2:$3{ group: $1.$2, name
+[05:13:04] read /plugins/ChickenSMPAdmin/config.yml (788 chars, grep _SWORD|MACE|staff:|other:)
+-----8<-----
+  staff:
+    jr-helper: { group: jr.helper, name: "Jr. Helper", colors: "00FC00", symbol: "✚", item: WOODEN_SWORD }
+    helper:    { name: "Helper",     colors: "00FC00", symbol: "✚", item: STONE_SWORD }
+    sr-helper: { group: sr.helper, name: "Sr. Helper", colors: "00FC00", symbol: "✚", item: GOLDEN_SWORD }
+    jr-mod:    { group: jr.mod, name: "Jr. Mod",    colors: "00A4FC", symbol: "⚔", item: COPPER_SWORD }
+    mod:       { name: "Mod",        colors: "00A4FC", symbol: "⚔", item: IRON_SWORD }
+    sr-mod:    { group: sr.mod, name: "Sr. Mod",    colors: "00A4FC", symbol: "⚔", item: DIAMOND_SWORD }
+    admin:     { name: "Admin",      colors: "FC0000", symbol: "⚡", item: NETHERITE_SWORD }
+    manager:   { name: "Manager",    colors: "A303F9", symbol: "✪", item: MACE }
+  other:
+-----8<-----
+[05:13:04] renamed /plugins/ChickenSMPAdmin.jar -> ChickenSMPAdmin.jar.bak-2026-12-31
+[05:13:08] /plugins/ChickenSMPAdmin.jar: 88523 bytes, arrived unchanged
+[05:13:08] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/86266de48188f74d907455a96da312572700386d/ChickenSMPAdmin.jar -> /plugins/ChickenSMPAdmin.jar
+[05:13:08] sha1 /plugins/ChickenSMPAdmin.jar d148341fe710c65e30fe250a931ee5c3c1e925d0 88523
