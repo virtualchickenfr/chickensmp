@@ -3,5 +3,9 @@
 # Each world must already exist as a folder - nothing new is created.
 worlds:
   - afk
-  - Spawn1
+  - Spawn2
   - event_lobby
+
+# Whoever is in one of these worlds below this height (or comes back there) is put at the arrival point.
+#arrival:
+#  afk: {below-y: 49, x: -33.5, y: 65, z: 0.5, yaw: -90, pitch: -14}
