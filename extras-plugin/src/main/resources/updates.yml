@@ -2,6 +2,15 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2026-12-31b"
+    title: "FISHING RODS"
+    date: "31 December 2026"
+    entries:
+      - icon: fishing_rod
+        name: "FISH ANYWHERE"
+        text:
+          - "Normal fishing rods work everywhere again."
+          - "Tidal fish only bite in the fishing areas."
   - id: "2026-12-31a"
     title: "BUY WAVE"
     date: "31 December 2026"
