@@ -2,6 +2,16 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2026-12-31e"
+    title: "SMART SELLING"
+    date: "31 December 2026"
+    entries:
+      - icon: gold_ingot
+        name: "ALWAYS THE BEST PRICE"
+        text:
+          - "/sell, spawners and the Sell Axe check /orders first."
+          - "If an order pays more than the sell price,"
+          - "your items go straight to the highest one."
   - id: "2026-12-31d"
     title: "CLEANER SCREEN"
     date: "31 December 2026"

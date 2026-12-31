@@ -1,0 +1,11 @@
+import sys;sys.path.insert(0,'/tmp/ord')
+import db
+db.c.execute('delete from orders');db.c.commit()
+A=db.add;db.data['ARROW']=open('/tmp/ord/arrow.b64').read()
+A('OrdA','cactus',640,2000);A('OrdC','cactus',300,1700);A('OrdA','cactus',5000,599);A('OrdB','cactus',9999,9000)
+A('OrdC','bone_block',50000,70);A('OrdA','gunpowder',1000,1000);A('OrdA','gunpowder',10000,900)
+A('OrdC','bone',5000,250);A('OrdA','bone',3000,300);A('OrdA','pumpkin',2049,2049);A('OrdA','pumpkin',2049,2010)
+A('OrdA','sugar_cane',2500,11990)
+for i in range(40): A('Fill%02d'%i,'dirt',100000,100000+i)
+A('Zo','gold_ingot',64,5000)
+A('OrdC','ARROW',64000,50)
