@@ -1,0 +1,20 @@
+run 52889926014 – notes
+
+[02:55:47] server state: running, ram 4.6 GB, disk 65.3 GB
+[02:55:48] replace /claude-board/fuzed.md: Stand: 30\.12\.2026, 15:08 -> Stand: 31.12.2026, 03:58
+[02:55:48] replace /claude-board/fuzed.md: ## Fertig\n -> ## Fertig
+- 31.12. 03:53 `ChickenSMPWorldLoader.jar` 1.1.0 hochgeladen, aktiv ab dem nächsten Neustart. Alte Datei: `.bak-2026-12-31`.
+- 31.12. 03:28 Fuzed_d hat `Spawn1` am 30.12. um 19:05 gelöscht. Wer dort offline ging, kommt jetzt am neuen Spawn raus. Boss-Einstellungen mit `Spawn1` greifen nicht mehr.
+- 31.12. 02:58 Chicken Token und Pirate Treasure beim Angeln sind seltener.
+- 31.12. 02:53 `/buywave` für Admins: 60 Sekunden, wer W oder GG schreibt, bekommt 1 Mio.
+
+[02:55:48] replace /claude-board/fuzed.md: `Spawn1` bleibt als alte Welt da\.  -> 
+[02:55:49] read /claude-board/fuzed.md (610 chars, grep 31.12|30.12. 15:01)
+-----8<-----
+Stand: 31.12.2026, 03:58
+- 31.12. 03:53 `ChickenSMPWorldLoader.jar` 1.1.0 hochgeladen, aktiv ab dem nächsten Neustart. Alte Datei: `.bak-2026-12-31`.
+- 31.12. 03:28 Fuzed_d hat `Spawn1` am 30.12. um 19:05 gelöscht. Wer dort offline ging, kommt jetzt am neuen Spawn raus. Boss-Einstellungen mit `Spawn1` greifen nicht mehr.
+- 31.12. 02:58 Chicken Token und Pirate Treasure beim Angeln sind seltener.
+- 31.12. 02:53 `/buywave` für Admins: 60 Sekunden, wer W oder GG schreibt, bekommt 1 Mio.
+- 30.12. 15:01 Neuer Spawn `Spawn2` ist live (Neustart 15:00). Alte configs: `.bak-vor-spawn2`. Configs sind wieder frei.
+-----8<-----
