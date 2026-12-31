@@ -1,0 +1,70 @@
+run 53051209661 – quests too
+
+[22:51:24] server state: running, ram 8.0 GB, disk 65.4 GB
+[22:51:25] replace /plugins/PlaceholderAPI/config.yml: listeners: EconomyCore,net\.chickensmp\.extras\.Rewards(?=\r?\n) -> listeners: EconomyCore,net.chickensmp.extras.Rewards,net.chickensmp.quests.
+[22:51:27] > papi reload
+    papi reload
+    [23:51:25 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Philextreme, which is not a valid number.
+    [23:51:25 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player ItzNezy, which is not a valid number.
+    [23:51:25 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player agh15, which is not a valid number.
+    [23:51:25 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player .VentedOx8995, which is not a valid number.
+    [23:51:25 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player LJ_7, which is not a valid number.
+    [23:51:25 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Z4QO, which is not a valid number.
+    [23:51:25 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Qwer1234545, which is not a valid number.
+    [23:51:25 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Linus3103, which is not a valid number.
+    [23:51:25 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player Medium10, which is not a valid number.
+    [23:51:25 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player DuckWhitAKnife, which is not a valid number.
+    [23:51:25 INFO]: [TAB] [WARN] Placeholder %luckperms_highest_group_weight% used in sorting type PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight% returned "%luckperms_highest_group_weight%" for player ItzPinguTime, which is not a valid number.
+    [23:51:25 INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+    [23:51:25 INFO]: [PlaceholderAPI] Fetching available expansion information...
+    [23:51:26 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenfishsell [1.0.0]
+    [23:51:26 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenordersell [1.0.0]
+    [23:51:26 INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+    [23:51:26 WARN]: [PlaceholderAPI] Failed to load external expansion chickenpeak. Identifier is already in use.
+    [23:51:26 WARN]: [PlaceholderAPI] Cannot load expansion chickenpeak due to an unknown issue.
+    [23:51:26 WARN]: [PlaceholderAPI] Failed to load external expansion chickenstats. Identifier is already in use.
+    [23:51:26 WARN]: [PlaceholderAPI] Cannot load expansion chickenstats due to an unknown issue.
+    [23:51:26 INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
+    [23:51:26 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenkillguard [1.0.0]
+    [23:51:26 INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+    [23:51:26 INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
+    [23:51:26 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenbuywave [1.0.0]
+    [23:51:26 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickennoadv [1.0.0]
+    [23:51:26 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenoldspawn [1.1.0]
+    [23:51:26 INFO]: 10 placeholder hook(s) registered!
+    [23:51:26 INFO]: [KillGuard] listeners: ChickenSMPAC:dev.chickensmpac.module.RefundModule@LOWEST ChickenSMPDuels:net.chickensmp.duels.Guard@LOWEST ChickenSMPCPvP:net.chickensmp.cpvp.Guard@LOWEST ChickenSMPDungeons:net.chickensmp.dungeons.Relics@LOWEST WorldGuard:com.sk89q.worldguard.bukkit.listener.EventAbstractionListener@NORMAL ChickenSMPBoss:net.chickensmp.boss.Boss@NORMAL ChickenSMPDungeons:net.chickensmp.dungeons.Guard@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL WorldGuard:com.sk89q.worldguard.bukkit.listener.WorldGuardEntityListener@HIGH ChickenSMPBoss:net.chickensmp.boss.Boss@HIGH ChickenSMPDungeons:net.chickensmp.dungeons.Guard@HIGH EconomyCore:~@HIGH ChickenSMPEvents:net.chickensmp.events.Guard@HIGHEST ChickenSMPDuels:net.chickensmp.duels.Guard@HIGHEST ChickenSMPNick:net.chickensmp.nick.NickPlugin@HIGHEST ChickenSMPAC:dev.chickensmpac.module.TeleportModule@MONITOR Multiverse-Inventories:org.mvplugins.multiverse.inventories.listeners.ShareHandleListener@MONITOR ChickenSMPDuels:net.chickensmp.duels.Guard@MONITOR ChickenSMPKillEffects:dev.killeffects.KillEffects@MONITOR ChickenSMPBoards:net.chickensmp.boards.BoardsPlugin@MONITOR ChickenQuests:net.chickensmp.quests.ChickenQuests@MONITOR ChickenSMPStatues:net.chickensmp.statues.Statues@MONITOR ChickenSMPExtras:net.chickensmp.extras.DeathDrops@MONITOR ChickenSMPBloodMoon:net.chickensmp.bloodmoon.BloodMoon@MONITOR EconomyCore:~@MONITOR ChickenSMPExtras:net.chickensmp.extras.Rewards@MONITOR
+    [23:51:26 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [23:51:26 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [23:51:26 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [23:51:26 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [23:51:26 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [23:51:26 INFO]: [KillGuard] counts kills: ChickenQuests net.chickensmp.quests.ChickenQuests
+    [23:51:26 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [23:51:26 INFO]: [KillGuard] counts kills: ChickenSMPExtras net.chickensmp.extras.Rewards
+[22:51:32] waited 5s
+    [23:51:29 INFO]: Linus3103 issued server command: /shop
+[22:51:33] log /logs/latest.log (1740 chars, grep KillGuard\] (counts|.*->))
+-----8<-----
+[23:45:54] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:45:54] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:45:54] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:45:54] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:45:54] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:45:54] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:45:54] [Server thread/INFO]: [KillGuard] counts kills: ChickenSMPExtras net.chickensmp.extras.Rewards
+[23:47:27] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:47:27] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:47:27] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:47:27] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:47:27] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:47:27] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:47:27] [Server thread/INFO]: [KillGuard] counts kills: ChickenSMPExtras net.chickensmp.extras.Rewards
+[23:51:26] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:51:26] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:51:26] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:51:26] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:51:26] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:51:26] [Server thread/INFO]: [KillGuard] counts kills: ChickenQuests net.chickensmp.quests.ChickenQuests
+[23:51:26] [Server thread/INFO]: [KillGuard] counts kills: EconomyCore ~
+[23:51:26] [Server thread/INFO]: [KillGuard] counts kills: ChickenSMPExtras net.chickensmp.extras.Rewards
+-----8<-----
