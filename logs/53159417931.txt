@@ -1,0 +1,4 @@
+run 53159417931 – check
+
+[15:33:37] server state: running, ram 5.9 GB, disk 65.9 GB
+[15:33:39] ERROR terminated
