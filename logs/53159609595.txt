@@ -1,0 +1,11 @@
+run 53159609595 – log
+
+[15:35:16] server state: running, ram 5.9 GB, disk 65.9 GB
+[15:35:17] waited 1s
+[15:35:19] log /logs/latest.log (395 chars, grep too many packets)
+-----8<-----
+[16:21:23] [Server thread/INFO]: Chicken_PVP lost connection: You are sending too many packets, :(
+[16:23:11] [Server thread/INFO]: Chicken_PVP lost connection: You are sending too many packets, :(
+[16:27:04] [Server thread/INFO]: Chicken_PVP lost connection: You are sending too many packets, :(
+[16:30:50] [Server thread/INFO]: Chicken_PVP lost connection: You are sending too many packets, :(
+-----8<-----
