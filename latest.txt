@@ -1,53 +1,12 @@
-run 53175237323 – froglights 700
+run 53175316651 – board
 
-[17:44:21] server state: running, ram 5.3 GB, disk 65.9 GB
-[17:44:22] backup /plugins/EconomyCore/economy/worth/worth.yml -> /plugins/EconomyCore/economy/worth/worth.yml.bak-2027-01-01
-[17:44:23] > worthmanager set OCHRE_FROGLIGHT 700
-    worthmanager set OCHRE_FROGLIGHT 700
-    [18:44:22 INFO]: ADMIN » Set Ochre Froglight worth to $700.
-[17:44:24] waited 1s
-[17:44:26] > worthmanager set PEARLESCENT_FROGLIGHT 700
-    worthmanager set PEARLESCENT_FROGLIGHT 700
-    [18:44:25 INFO]: ADMIN » Set Pearlescent Froglight worth to $700.
-[17:44:27] waited 1s
-[17:44:29] > worthmanager set VERDANT_FROGLIGHT 700
-    worthmanager set VERDANT_FROGLIGHT 700
-    [18:44:27 INFO]: ADMIN » Set Verdant Froglight worth to $700.
-[17:44:30] waited 1s
-[17:44:30] read /plugins/EconomyCore/economy/worth/worth.yml (88 chars, grep FROGLIGHT)
------8<-----
-    OCHRE_FROGLIGHT: 700.0
-    PEARLESCENT_FROGLIGHT: 700.0
-    VERDANT_FROGLIGHT: 700.0
------8<-----
-[17:44:30] wrote server-config/EconomyCore/worth.yml -> /plugins/EconomyCore/economy/worth/worth.yml (40647 chars)
-[17:44:31] sha1 /plugins/EconomyCore/economy/worth/worth.yml 8212f0a9702dbe0e237a55735dd4d0e5aa2a404b 40647
-[17:44:31] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2027-01-01b
-[17:44:32] replace /plugins/ChickenSMPExtras/updates.yml: updates:\r?\n  - id: "2027-01-01a" -> updates:
-  - id: "2027-01-01b"
-    title: "FROGLIGHTS"
-    date: "1 January 2027"
-    entries:
-      - icon: ochre_froglight
-        name: "WORTH $$700 EACH"
-        text:
-          - "All three froglights now sell for $$700 each,"
-          - "with /sell and the Sell Axe."
-  - id: "2027-01-01a"
-[17:44:32] read /plugins/ChickenSMPExtras/updates.yml (188 chars, grep 2027-01-01|froglight|700)
------8<-----
-  - id: "2027-01-01b"
-    title: "FROGLIGHTS"
-      - icon: ochre_froglight
-        name: "WORTH $700 EACH"
-          - "All three froglights now sell for $700 each,"
-  - id: "2027-01-01a"
------8<-----
-[17:44:34] > updates reload
-    updates reload
-    [18:44:32 INFO]: UPDATES » Loaded 23 updates.
-[17:44:35] waited 1s
-[17:44:38] log /logs/latest.log (0 chars, grep ChickenFishSell.*worthmanager|Worth.*(rror|xception))
------8<-----
+[17:45:03] server state: running, ram 5.3 GB, disk 65.9 GB
+[17:45:03] replace /claude-board/fuzed.md: Stand: 01.01.2027, 16:36 -> Stand: 01.01.2027, 18:47
+[17:45:04] replace /claude-board/fuzed.md: ## Fertig\n -> ## Fertig
+- 01.01. 18:44 Alle drei Froglights bringen beim Verkaufen 700 $ (vorher 3): EconomyCore `worth/worth.yml`.
 
+[17:45:04] read /claude-board/fuzed.md (132 chars, grep Stand:|Froglight)
+-----8<-----
+Stand: 01.01.2027, 18:47
+- 01.01. 18:44 Alle drei Froglights bringen beim Verkaufen 700 $ (vorher 3): EconomyCore `worth/worth.yml`.
 -----8<-----
