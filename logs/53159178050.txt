@@ -1,0 +1,25 @@
+run 53159178050 – via keys
+
+[15:31:33] server state: running, ram 6.0 GB, disk 65.9 GB
+[15:31:34] read /plugins/ViaVersion/config.yml (772 chars, grep ^packet-|^  (enabled|max-per-second|sustained|interval|.*seconds|.*interval))
+-----8<-----
+packet-limiter:
+  enabled: true
+  max-per-second: 800
+  max-per-second-kick-message: You are sending too many packets!
+  # E.g. if a player sends over 200 packets per second for 4 out of 7 seconds, we kick them.
+  sustained-max-per-second: 200
+  # Period to track in seconds.
+  sustained-period-seconds: 7
+  # The number of seconds within the interval that the client can exceed the limit before being kicked.
+  sustained-threshold: 4
+  sustained-kick-message: You are sending too many packets, :(
+packet-size-limiter:
+  enabled: false
+  max-per-second: -1
+  max-per-second-kick-message: You are sending too large packets!
+  sustained-max-per-second: -1
+  sustained-period-seconds: 5
+  sustained-threshold: 3
+  sustained-kick-message: You are sending too large packets, :(
+-----8<-----
