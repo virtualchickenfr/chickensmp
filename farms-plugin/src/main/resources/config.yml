@@ -1,8 +1,8 @@
 # ChickenSMPFarms - plants grow faster.
-# multiplier: 20 = plants get 20x as many growth ticks as in vanilla (1 = vanilla).
+# multiplier: 10 = plants get 10x as many growth ticks as in vanilla (1 = vanilla).
 # A plant is tracked once it was planted by a player or grew once by itself,
 # so old farms join automatically after their next normal growth.
-multiplier: 20
+multiplier: 10
 
 # Worlds where plants do NOT grow faster (regex on the world name).
 disabled-worlds: '^(chickensmp_event_.*|chickensmp_dungeons.*|chickenauth_limbo|event_lobby)$'

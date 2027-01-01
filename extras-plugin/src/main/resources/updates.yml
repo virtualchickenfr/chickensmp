@@ -2,6 +2,15 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2027-01-01c"
+    title: "PLANT GROWTH"
+    date: "1 January 2027"
+    entries:
+      - icon: wheat
+        name: "10X GROWTH"
+        text:
+          - "Plants now grow 10x faster than in vanilla."
+          - "Before it was 20x."
   - id: "2027-01-01b"
     title: "FROGLIGHTS"
     date: "1 January 2027"
