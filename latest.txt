@@ -1,12 +1,69 @@
-run 53175316651 – board
+run 53178076088 – farms
 
-[17:45:03] server state: running, ram 5.3 GB, disk 65.9 GB
-[17:45:03] replace /claude-board/fuzed.md: Stand: 01.01.2027, 16:36 -> Stand: 01.01.2027, 18:47
-[17:45:04] replace /claude-board/fuzed.md: ## Fertig\n -> ## Fertig
-- 01.01. 18:44 Alle drei Froglights bringen beim Verkaufen 700 $ (vorher 3): EconomyCore `worth/worth.yml`.
-
-[17:45:04] read /claude-board/fuzed.md (132 chars, grep Stand:|Froglight)
+[18:08:22] server state: running, ram 5.9 GB, disk 66.0 GB
+[18:08:22] read /plugins/ChickenSMPFarms/config.yml (1157 chars)
 -----8<-----
-Stand: 01.01.2027, 18:47
-- 01.01. 18:44 Alle drei Froglights bringen beim Verkaufen 700 $ (vorher 3): EconomyCore `worth/worth.yml`.
+# ChickenSMPFarms - plants grow faster.
+# multiplier: 20 = plants get 20x as many growth ticks as in vanilla (1 = vanilla).
+# A plant is tracked once it was planted by a player or grew once by itself,
+# so old farms join automatically after their next normal growth.
+multiplier: 20
+
+# Worlds where plants do NOT grow faster (regex on the world name).
+disabled-worlds: '^(chickensmp_event_.*|chickensmp_dungeons.*|chickenauth_limbo|event_lobby)$'
+
+# Most plants that are tracked at the same time (protection against abuse).
+max-plants: 300000
+
+# Only grow faster in chunks with a player within this many chunks (vanilla ticks plants near players).
+player-chunk-radius: 8
+
+plants:
+  - KELP
+  - BAMBOO
+  - SUGAR_CANE
+  - CACTUS
+  - WHEAT
+  - CARROTS
+  - POTATOES
+  - BEETROOTS
+  - NETHER_WART
+  - MELON_STEM
+  - PUMPKIN_STEM
+  - COCOA
+  - SWEET_BERRY_BUSH
+  - TWISTING_VINES
+  - WEEPING_VINES
+  - CAVE_VINES
+  - TORCHFLOWER_CROP
+  - PITCHER_CROP
+  - CHORUS_FLOWER
+  - BUDDING_AMETHYST
+  - OAK_SAPLING
+  - SPRUCE_SAPLING
+  - BIRCH_SAPLING
+  - JUNGLE_SAPLING
+  - ACACIA_SAPLING
+  - DARK_OAK_SAPLING
+  - CHERRY_SAPLING
+  - PALE_OAK_SAPLING
+  - MANGROVE_PROPAGULE
+
+-----8<-----
+[18:08:23] read /plugins/ChickenSMPLagerBot/config.yml (255 chars, grep (?:multipl|speed|wachs|tick|grow|faktor))
+-----8<-----
+# The farm grows only while an entity with this tag stands in the loaded world.
+# Growth with no real player near (the bot does all the work).
+multiplier: 26
+# Extra growth with a real player near (added to the 20x of ChickenSMPFarms).
+multiplier-near: 10
+-----8<-----
+[18:08:23] read /plugins/EconomyCore/economy/announcement/reminder.yml (0 chars, grep (?:20x|grow))
+-----8<-----
+
+-----8<-----
+[18:08:23] read /claude-board/carbon.md (231 chars, grep Stand|wachsen)
+-----8<-----
+Stand: 29.12.2026, 14:17
+- 28.12. 21:57 Neues Plugin `ChickenSMPLagerBot-1.2.0.jar` hochgeladen, aktiv ab dem Neustart um 12:10 (1.1.0 läuft schon). Lässt die beiden Farmen von CarbonCPVP wachsen und zeigt den Bot in der Tab-Liste.
 -----8<-----
