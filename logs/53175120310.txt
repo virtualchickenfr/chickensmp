@@ -1,0 +1,27 @@
+run 53175120310 – froglight worth 2
+
+[17:43:38] server state: running, ram 5.3 GB, disk 65.9 GB
+[17:43:39] ls /plugins/EconomyCore/economy/worth
+           40605  2026-12-23T15:00  worth.yml.bak-2026-12-23
+           40660  2026-12-22T22:38  worth.yml.bak-2026-12-22-style
+           40641  2026-12-23T15:04  worth.yml
+             230  2026-09-29T20:27  messages.yml
+             350  2026-09-29T20:27  config.yml
+    d       4096  2026-12-22T22:38  gui
+[17:43:40] sha1 /plugins/EconomyCore/economy/worth/worth.yml 50470fa41b5396aa13cf54f9ccdee18f152f9469 40641
+[17:43:40] read /plugins/EconomyCore/economy/worth/worth.yml (237 chars, grep FROGLIGHT|MULTIPLIER|DEN_PICK)
+-----8<-----
+# Global worth multiplier. Every worth value below is multiplied by this number at load,
+MULTIPLIER: 1.0
+    OCHRE_FROGLIGHT: 3.0
+    PEARLESCENT_FROGLIGHT: 3.0
+    VERDANT_FROGLIGHT: 3.0
+    GOLDEN_PICKAXE: 16.0
+    WOODEN_PICKAXE: 10.0
+-----8<-----
+[17:43:40] read /plugins/ChickenSMPAdmin/mobs.yml (94 chars, grep (?:FROGLIGHT|[Ff]roglight|magma|MAGMA))
+-----8<-----
+  magma_cube:
+    name: "Magma Cube"
+      - { item: MAGMA_CREAM, min: 1, max: 1, chance: 40 }
+-----8<-----
