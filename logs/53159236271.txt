@@ -1,0 +1,32 @@
+run 53159236271 – via limit 500
+
+[15:32:06] server state: running, ram 5.9 GB, disk 65.9 GB
+[15:32:07] backup /plugins/ViaVersion/config.yml -> /plugins/ViaVersion/config.yml.bak-2027-01-01
+[15:32:08] replace /plugins/ViaVersion/config.yml: ^  sustained-max-per-second: 200(\r?)$ ->   sustained-max-per-second: 500$1
+[15:32:09] > viaversion reload
+    viaversion reload
+    [16:32:08 INFO]: Configuration successfully reloaded! Some config options may require a restart to take effect.
+[15:32:12] waited 3s
+[15:32:13] read /plugins/ViaVersion/config.yml (138 chars, grep ^  (enabled|max-per-second:|sustained-max))
+-----8<-----
+  enabled: true
+  max-per-second: 800
+  sustained-max-per-second: 500
+  enabled: false
+  max-per-second: -1
+  sustained-max-per-second: -1
+-----8<-----
+[15:32:15] log /logs/latest.log (1311 chars, grep too many packets|\[ViaVersion\])
+-----8<-----
+[12:10:20] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.13.0
+[12:10:20] [Server thread/INFO]: [ViaVersion] ViaVersion 5.13.0 is now loaded. Registering protocol transformers and injecting...
+[12:10:29] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.13.0
+[12:10:29] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.21.11 (774)
+[12:10:29] [Server thread/INFO]: [ViaVersion] The Vanilla protocol of Minecraft 1.20.5-1.21.4 is easily exploitable. If you don't need to support these versions, consider adding them to block-versions in the ViaVersion config: "1.20.5-1.20.6", "1.21-1.21.1", "1.21.2-1.21.3", "1.21.4"
+[12:10:41] [Craft Scheduler Thread - 2 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
+[12:10:42] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.13.2, you're on: 5.13.0
+[16:21:23] [Server thread/INFO]: Chicken_PVP lost connection: You are sending too many packets, :(
+[16:23:11] [Server thread/INFO]: Chicken_PVP lost connection: You are sending too many packets, :(
+[16:27:04] [Server thread/INFO]: Chicken_PVP lost connection: You are sending too many packets, :(
+[16:30:50] [Server thread/INFO]: Chicken_PVP lost connection: You are sending too many packets, :(
+-----8<-----
