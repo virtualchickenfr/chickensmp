@@ -1,0 +1,47 @@
+run 53178205822 – growth 10x
+
+[18:09:11] server state: running, ram 5.9 GB, disk 66.0 GB
+[18:09:12] backup /plugins/ChickenSMPFarms/config.yml -> /plugins/ChickenSMPFarms/config.yml.bak-2027-01-01
+[18:09:13] replace /plugins/ChickenSMPFarms/config.yml: # multiplier: 20 = plants get 20x -> # multiplier: 10 = plants get 10x
+[18:09:13] replace /plugins/ChickenSMPFarms/config.yml: ^multiplier: 20 -> multiplier: 10
+[18:09:13] read /plugins/ChickenSMPFarms/config.yml (98 chars, grep multiplier)
+-----8<-----
+# multiplier: 10 = plants get 10x as many growth ticks as in vanilla (1 = vanilla).
+multiplier: 10
+-----8<-----
+[18:09:15] > chickenfarms reload
+    chickenfarms reload
+    [19:09:13 INFO]: FARMS » Reloaded. Plants grow 10x faster.
+    [19:09:14 INFO]: KinqV1 issued server command: /rtp
+[18:09:17] waited 2s
+    [19:09:15 INFO]: KinqV1 issued server command: /rtp world
+    [19:09:16 INFO]: DuckWhitAKnife issued server command: /shards
+[18:09:19] > chickenfarms
+    chickenfarms
+    [19:09:17 INFO]: FARMS » Plants grow 10x faster.
+    [19:09:17 INFO]:   world: 174091 plants
+    [19:09:17 INFO]:   world_nether: 4607 plants
+    [19:09:17 INFO]:   Extra growth ticks: 164/s, 6309973 since start
+    [19:09:17 INFO]:   Hoppers: 145 fast hoppers (20 ticks per stack), 0 in item sorters, 199 stack moves in the last second
+[18:09:20] waited 1s
+[18:09:21] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2027-01-01c
+[18:09:21] replace /plugins/ChickenSMPExtras/updates.yml: updates:\r?\n  - id: "2027-01-01b" -> updates:
+  - id: "2027-01-01c"
+    title: "PLANT GROWTH"
+    date: "1 January 2027"
+    entries:
+      - icon: wheat
+        name: "10X GROWTH"
+        text:
+          - "Plants now grow 10x faster than in vanilla."
+          - "Before it was 20x."
+  - id: "2027-01-01b"
+[18:09:23] > updates reload
+    [19:09:21 INFO]: DuckWhitAKnife issued server command: /shop
+    updates reload
+    [19:09:21 INFO]: UPDATES » Loaded 24 updates.
+[18:09:24] waited 1s
+[18:09:24] replace /claude-board/fuzed.md: Stand: 01.01.2027, 18:47 -> Stand: 01.01.2027, 19:11
+[18:09:25] replace /claude-board/fuzed.md: ## Fertig\n -> ## Fertig
+- 01.01. 19:10 Pflanzen wachsen nur noch 10x statt 20x schneller (ChickenSMPFarms `multiplier: 10`). Dein LagerBot hat eigene Werte, die sind unverändert.
+
