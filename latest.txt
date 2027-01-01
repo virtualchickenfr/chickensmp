@@ -1,11 +1,12 @@
-run 53159609595 – log
+run 53159666162 – board
 
-[15:35:16] server state: running, ram 5.9 GB, disk 65.9 GB
-[15:35:17] waited 1s
-[15:35:19] log /logs/latest.log (395 chars, grep too many packets)
+[15:35:42] server state: running, ram 5.9 GB, disk 65.9 GB
+[15:35:43] replace /claude-board/fuzed.md: Stand: 31.12.2026, 17:20 -> Stand: 01.01.2027, 16:36
+[15:35:44] replace /claude-board/fuzed.md: ## Fertig\n -> ## Fertig
+- 01.01. 16:32 Mehr Pakete pro Spieler erlaubt (Litematica wurde gekickt): ViaVersion `config.yml`, `sustained-max-per-second` 200 -> 500.
+
+[15:35:44] read /claude-board/fuzed.md (163 chars, grep Stand:|01.01)
 -----8<-----
-[16:21:23] [Server thread/INFO]: Chicken_PVP lost connection: You are sending too many packets, :(
-[16:23:11] [Server thread/INFO]: Chicken_PVP lost connection: You are sending too many packets, :(
-[16:27:04] [Server thread/INFO]: Chicken_PVP lost connection: You are sending too many packets, :(
-[16:30:50] [Server thread/INFO]: Chicken_PVP lost connection: You are sending too many packets, :(
+Stand: 01.01.2027, 16:36
+- 01.01. 16:32 Mehr Pakete pro Spieler erlaubt (Litematica wurde gekickt): ViaVersion `config.yml`, `sustained-max-per-second` 200 -> 500.
 -----8<-----

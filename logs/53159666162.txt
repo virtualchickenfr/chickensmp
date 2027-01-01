@@ -1,0 +1,12 @@
+run 53159666162 – board
+
+[15:35:42] server state: running, ram 5.9 GB, disk 65.9 GB
+[15:35:43] replace /claude-board/fuzed.md: Stand: 31.12.2026, 17:20 -> Stand: 01.01.2027, 16:36
+[15:35:44] replace /claude-board/fuzed.md: ## Fertig\n -> ## Fertig
+- 01.01. 16:32 Mehr Pakete pro Spieler erlaubt (Litematica wurde gekickt): ViaVersion `config.yml`, `sustained-max-per-second` 200 -> 500.
+
+[15:35:44] read /claude-board/fuzed.md (163 chars, grep Stand:|01.01)
+-----8<-----
+Stand: 01.01.2027, 16:36
+- 01.01. 16:32 Mehr Pakete pro Spieler erlaubt (Litematica wurde gekickt): ViaVersion `config.yml`, `sustained-max-per-second` 200 -> 500.
+-----8<-----
