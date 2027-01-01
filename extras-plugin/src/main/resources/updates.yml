@@ -2,6 +2,15 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2027-01-01b"
+    title: "FROGLIGHTS"
+    date: "1 January 2027"
+    entries:
+      - icon: ochre_froglight
+        name: "WORTH $700 EACH"
+        text:
+          - "All three froglights now sell for $700 each,"
+          - "with /sell and the Sell Axe."
   - id: "2027-01-01a"
     title: "HOPPERS"
     date: "1 January 2027"
