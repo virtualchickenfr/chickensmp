@@ -1,0 +1,111 @@
+run 53158944330 – litematica kick
+
+[15:29:41] server state: running, ram 6.0 GB, disk 65.9 GB
+[15:29:43] log /logs/latest.log (296 chars, grep (Chicken_PVP|Fuzed_d|CarbonCPVP|ChickenSMP_).*(lost connection|kick|Kick|packet|Disconnect)|[Tt]oo many packets|packet rate|exceeded|spam)
+-----8<-----
+[16:21:23] [Server thread/INFO]: Chicken_PVP lost connection: You are sending too many packets, :(
+[16:23:11] [Server thread/INFO]: Chicken_PVP lost connection: You are sending too many packets, :(
+[16:27:04] [Server thread/INFO]: Chicken_PVP lost connection: You are sending too many packets, :(
+-----8<-----
+[15:29:43] read /config/paper-global.yml (545 chars, grep packet|limiter|interval|action|kick|spam|incoming|tab-|recipe)
+-----8<-----
+  suggest-player-names-when-null-tab-completions: true
+  kick:
+  client-interaction-leniency-distance: default
+packet-limiter:
+  all-packets:
+    action: KICK
+    interval: 7.0
+    max-packet-rate: 500.0
+  kick-message: <red><lang:disconnect.exceeded_packet_rate>
+    minecraft:place_recipe:
+      action: DROP
+      interval: 4.0
+      max-packet-rate: 5.0
+spam-limiter:
+  incoming-packet-threshold: 300
+  recipe-spam-increment: 1
+  recipe-spam-limit: 20
+  tab-spam-increment: 1
+  tab-spam-limit: 500
+  update-equipment-on-player-actions: false
+-----8<-----
+[15:29:43] ls /plugins/ChickenSMPShield
+            7376  2027-01-01T16:25  trusted.txt
+            2318  2027-01-01T04:31  shield.log
+            1503  2026-12-22T14:31  messages.yml
+            2146  2026-12-22T14:31  config.yml
+[15:29:43] read /plugins/ChickenSMPShield/config.yml (2146 chars)
+-----8<-----
+# ChickenSMPShield: protection against connection floods and bots.
+# It works before the game does anything for a connection, so blocked ones cost almost nothing.
+# It cannot stop an attack that fills the whole internet line of the host. Only the host can.
+# Bedrock players come in through Geyser and are not checked here.
+# Private addresses (a gateway of the host) are never limited or blocked.
+# Reload with /shield reload
+
+# Emergency switch: true turns the protection off without removing the plugin.
+lockdown: false
+
+# Limits for one IP address (IPv6: one /64 network, that is one household).
+address:
+  # Connections open at the same time. Every online player uses one.
+  max-open: 8
+  # Logins of one address that are not finished yet.
+  max-logins: 6
+  # So many connections at once are fine, for example refreshing the server list...
+  burst: 20
+  # ...and so many come back every second.
+  per-second: 1.0
+
+# Logins that are not finished yet, for all addresses together.
+max-pending-logins: 500
+
+# How long a connection may take.
+timeouts:
+  first-packet-seconds: 6
+  server-list-seconds: 15
+  # Waiting for Mojang counts too. Downloading the resource pack does not.
+  login-seconds: 35
+
+# An address gets strikes for bad behaviour. At this number it is blocked for a while.
+block:
+  strikes: 10
+  # One strike is forgotten after this time.
+  strike-decay-seconds: 10
+  # First block, second block, ... The last value repeats. Starts again after a day.
+  seconds: [60, 600, 3600, 21600]
+
+# Addresses of players who stayed online for more than 5 minutes.
+trusted:
+  days: 30
+  # Their limits are higher by this factor, and they can always join during an attack.
+  factor: 3
+
+# Attack mode: only trusted addresses and a few new ones per second get in.
+attack:
+  # Connections per second, for all addresses together...
+  connections-per-second: 30
+  # ...for this long. Four times as many start it at once.
+  after-seconds: 3
+  # Ends after so much time without an attack.
+  quiet-seconds: 60
+  new-players-per-second: 5
+
+alerts:
+  # Tell the team about new blocks (at most every 15 seconds). Attacks are always reported.
+  blocks: true
+
+-----8<-----
+[15:29:43] read /claude-board/carbon.md (0 chars, grep acket|hield|itematica)
+-----8<-----
+
+-----8<-----
+[15:29:45] > chickenfarms
+    chickenfarms
+    [16:29:44 INFO]: FARMS » Plants grow 20x faster.
+    [16:29:44 INFO]:   world: 172902 plants
+    [16:29:44 INFO]:   world_nether: 4472 plants
+    [16:29:44 INFO]:   Extra growth ticks: 73/s, 3437570 since start
+    [16:29:44 INFO]:   Hoppers: 6 fast hoppers (20 ticks per stack), 0 in item sorters, 1 stack moves in the last second
+[15:29:48] waited 3s
