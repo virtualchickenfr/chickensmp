@@ -1,0 +1,14 @@
+run 53319768673 – deep lb
+
+[15:47:06] server state: running, ram 6.8 GB, disk 66.1 GB
+[15:47:08] > list
+    list
+    [16:47:07 INFO]: There are 13 of a max of 500 players online: ninja6752, Z4QO, .VentedOx8995, .BenskiWave, Linus3103, DuckWhitAKnife, SaviPavi, xXHainoXx, THE_DARK_LORD_, CarbonCPVP, CoGo3105, ItzNezy, 7rtpqueueEU
+    [16:47:07 INFO]: Named entity Blaze['Ember'/1167504, uuid='f16d4164-ece7-49f6-a5ae-8e27cdf8c888', l='ServerLevel[chickensmp_dungeons]', x=153.20, y=39.18, z=531.97, cpos=[9, 33], tl=2981, v=true] died: Ember was slain by THE_DARK_LORD_
+    [16:47:07 INFO]: TOKEN ✹ 7rtpqueueEU: CarbonCPVP
+[15:47:10] not seen within 2s: ~never~
+[15:47:12] > papi parse DuckWhitAKnife lbdeep: %economy_lb_kills_3_name% ; %economy_lb_kills_200_name% ; %economy_lb_kills_500_name% ; %economy_lb_kills_4000_name% ; %economy_lb_playtime_100_name% ; %economy_lb_playtime_101_name% ; %economy_lb_playtime_400_name% ; %economy_lb_deaths_100_value% ; %economy_lb_playtime_4000_value%
+    papi parse DuckWhitAKnife lbdeep: %economy_lb_kills_3_name% ; %economy_lb_kills_200_name% ; %economy_lb_kills_500_name% ; %economy_lb_kills_4000_name% ; %economy_lb_playtime_100_name% ; %economy_lb_playtime_101_name% ; %economy_lb_playtime_400_name% ; %economy_lb_deaths_100_value% ; %economy_lb_playtime_4000_value%
+    [16:47:10 INFO]: lbdeep: Chicken_PVP ; N/A ; N/A ; N/A ; bigbearHD ; AnamOyunda ; Ganksterjnic ; 2 ; N/A
+    [16:47:11 INFO]: [CheatGuard] CoGo3105 failed Fly x7.9 (1.606 blocks too high, 99 ticks in the air)
+[15:47:15] not seen within 3s: ~never~
