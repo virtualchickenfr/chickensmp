@@ -1,148 +1,28 @@
-run 53319004674 – leaderboard look
+run 53319197190 – spawn files
 
-[15:40:35] server state: running, ram 6.3 GB, disk 66.1 GB
-[15:40:36] read /claude-board/carbon.md (531 chars, grep Stand|02\.01)
------8<-----
-Stand: 02.01.2027, 15:55
-- 02.01. 15:55 ChickenSMPBoss 1.1.0 hochgeladen, läuft ab dem nächsten Neustart: Gallus kommt jeden Tag um 20:00 von allein an den neuen Spawn (`Spawn2` 0.5 / 65 / 45.5), darüber ein Timer (eigene Anzeige, kein FancyHologram). Einstellungen: `plugins/ChickenSMPBoss/config.yml` unter `schedule`. Alte Dateien: `.bak-2027-01-02`.
-- 02.01. 12:06 Lagerhalle unter Carbons Kaktusfarm gebaut (Welt `world`, 1264..1294 / -60..-48 / 6543..6591): 400 Kisten, nur Trichter. Bitte dort nichts mit WorldEdit ersetzen.
------8<-----
-[15:40:36] read /plugins/FancyHolograms/holograms.yml (5186 chars, grep ^  s2_|economy_lb)
------8<-----
-  s2_sky_logo:
-  s2_sky_text:
-  s2_sky_logo_back:
-  s2_sky_text_back:
-  s2_dungeons_sub:
-  s2_dungeons:
-  s2_events_sub:
-  s2_events:
-  s2_main_sub:
-  s2_main:
-  s2_top_balance:
-  s2_top_balance_list:
-    - '&f &#00FC00%economy_lb_balance_1_name% &8» &f%economy_lb_balance_1_value%'
-    - '&f &#00FC00%economy_lb_balance_2_name% &8» &f%economy_lb_balance_2_value%'
-    - '&f &#00FC00%economy_lb_balance_3_name% &8» &f%economy_lb_balance_3_value%'
-    - '&8#&74 &#00FC00%economy_lb_balance_4_name% &8» &f%economy_lb_balance_4_value%'
-    - '&8#&75 &#00FC00%economy_lb_balance_5_name% &8» &f%economy_lb_balance_5_value%'
-    - '&8#&76 &#00FC00%economy_lb_balance_6_name% &8» &f%economy_lb_balance_6_value%'
-    - '&8#&77 &#00FC00%economy_lb_balance_7_name% &8» &f%economy_lb_balance_7_value%'
-    - '&8#&78 &#00FC00%economy_lb_balance_8_name% &8» &f%economy_lb_balance_8_value%'
-    - '&8#&79 &#00FC00%economy_lb_balance_9_name% &8» &f%economy_lb_balance_9_value%'
-    - '&8#&710 &#00FC00%economy_lb_balance_10_name% &8» &f%economy_lb_balance_10_value%'
-    - '&7You &8» &#00FC00#%economy_lb_balance_position% &8┃ &f%economy_money%'
-  s2_top_playtime:
-  s2_top_playtime_list:
-    - '&f &#FCE300%economy_lb_playtime_1_name% &8» &f%economy_lb_playtime_1_value%'
-    - '&f &#FCE300%economy_lb_playtime_2_name% &8» &f%economy_lb_playtime_2_value%'
-    - '&f &#FCE300%economy_lb_playtime_3_name% &8» &f%economy_lb_playtime_3_value%'
-    - '&8#&74 &#FCE300%economy_lb_playtime_4_name% &8» &f%economy_lb_playtime_4_value%'
-    - '&8#&75 &#FCE300%economy_lb_playtime_5_name% &8» &f%economy_lb_playtime_5_value%'
-    - '&8#&76 &#FCE300%economy_lb_playtime_6_name% &8» &f%economy_lb_playtime_6_value%'
-    - '&8#&77 &#FCE300%economy_lb_playtime_7_name% &8» &f%economy_lb_playtime_7_value%'
-    - '&8#&78 &#FCE300%economy_lb_playtime_8_name% &8» &f%economy_lb_playtime_8_value%'
-    - '&8#&79 &#FCE300%economy_lb_playtime_9_name% &8» &f%economy_lb_playtime_9_value%'
-    - '&8#&710 &#FCE300%economy_lb_playtime_10_name% &8» &f%economy_lb_playtime_10_value%'
-    - '&7You &8» &#FCE300#%economy_lb_playtime_position% &8┃ &f%economy_playtime%'
-  s2_top_shards:
-  s2_top_shards_list:
-    - '&f &#A303F9%economy_lb_shards_1_name% &8» &f%economy_lb_shards_1_value%'
-    - '&f &#A303F9%economy_lb_shards_2_name% &8» &f%economy_lb_shards_2_value%'
-    - '&f &#A303F9%economy_lb_shards_3_name% &8» &f%economy_lb_shards_3_value%'
-    - '&8#&74 &#A303F9%economy_lb_shards_4_name% &8» &f%economy_lb_shards_4_value%'
-    - '&8#&75 &#A303F9%economy_lb_shards_5_name% &8» &f%economy_lb_shards_5_value%'
-    - '&8#&76 &#A303F9%economy_lb_shards_6_name% &8» &f%economy_lb_shards_6_value%'
-    - '&8#&77 &#A303F9%economy_lb_shards_7_name% &8» &f%economy_lb_shards_7_value%'
-    - '&8#&78 &#A303F9%economy_lb_shards_8_name% &8» &f%economy_lb_shards_8_value%'
-    - '&8#&79 &#A303F9%economy_lb_shards_9_name% &8» &f%economy_lb_shards_9_value%'
-    - '&8#&710 &#A303F9%economy_lb_shards_10_name% &8» &f%economy_lb_shards_10_value%'
-    - '&7You &8» &#A303F9#%economy_lb_shards_position% &8┃ &f%economy_shards%'
-  s2_top_kills:
-  s2_top_kills_list:
-    - '&f &#FC0000%economy_lb_kills_1_name% &8» &f%economy_lb_kills_1_value%'
-    - '&f &#FC0000%economy_lb_kills_2_name% &8» &f%economy_lb_kills_2_value%'
-    - '&f &#FC0000%economy_lb_kills_3_name% &8» &f%economy_lb_kills_3_value%'
-    - '&8#&74 &#FC0000%economy_lb_kills_4_name% &8» &f%economy_lb_kills_4_value%'
-    - '&8#&75 &#FC0000%economy_lb_kills_5_name% &8» &f%economy_lb_kills_5_value%'
-    - '&8#&76 &#FC0000%economy_lb_kills_6_name% &8» &f%economy_lb_kills_6_value%'
-    - '&8#&77 &#FC0000%economy_lb_kills_7_name% &8» &f%economy_lb_kills_7_value%'
-    - '&8#&78 &#FC0000%economy_lb_kills_8_name% &8» &f%economy_lb_kills_8_value%'
-    - '&8#&79 &#FC0000%economy_lb_kills_9_name% &8» &f%economy_lb_kills_9_value%'
-    - '&8#&710 &#FC0000%economy_lb_kills_10_name% &8» &f%economy_lb_kills_10_value%'
-    - '&7You &8» &#FC0000#%economy_lb_kills_position% &8┃ &f%economy_kills%'
-  s2_ranks:
-  s2_rank_plus_sub:
-  s2_rank_plus:
-  s2_rank_core_sub:
-  s2_rank_core:
-  s2_rank_supreme_sub:
-  s2_rank_supreme:
-  s2_rank_prestige_sub:
-  s2_rank_prestige:
-  s2_info:
-  s2_help_sub:
-  s2_help:
-  s2_settings_sub:
-  s2_settings:
-  s2_discord_sub:
-  s2_discord:
-  s2_media_sub:
-  s2_media:
-  s2_shop_sub:
-  s2_shop:
-  s2_orders_sub:
-  s2_orders:
-  s2_quests_sub:
-  s2_quests:
-  s2_killeffects_sub:
-  s2_killeffects:
-  s2_ah_sub:
-  s2_ah:
-  s2_daily_sub:
-  s2_daily:
-  s2_store_sub:
-  s2_store:
-  s2_stocks_sub:
-  s2_stocks:
-  s2_market_sub:
-  s2_market:
-  s2_rtp_sub:
-  s2_rtp:
-  s2_duel_sub:
-  s2_duel:
-  s2_crate_basic_sub:
-  s2_crate_basic:
-  s2_crate_plus_sub:
-  s2_crate_plus:
-  s2_crate_core_sub:
-  s2_crate_core:
-  s2_crate_supreme_sub:
-  s2_crate_supreme:
-  s2_crate_crimson_sub:
-  s2_crate_crimson:
-  s2_crate_cherry_sub:
-  s2_crate_cherry:
-  s2_crates_sub:
-  s2_crates:
-  s2_fishing:
-  s2_fishing_sub:
-  s2_onsen_sub:
-  s2_onsen:
-  s2_gate_s_in_sub:
-  s2_gate_s_in:
-  s2_gate_s_out_sub:
-  s2_gate_s_out:
-  s2_gate_w_in_sub:
-  s2_gate_w_in:
-  s2_gate_w_out_sub:
-  s2_gate_w_out:
-  s2_gate_e_in_sub:
-  s2_gate_e_in:
-  s2_gate_e_out_sub:
-  s2_gate_e_out:
------8<-----
-[15:40:38] > papi parse DuckWhitAKnife lbtest: %economy_lb_kills_1_name% ; %economy_lb_kills_30_name% ; %economy_lb_kills_60_name% ; %economy_lb_deaths_1_name% ; %economy_lb_balance_60_name% ; %economy_lb_playtime_60_name% ; %economy_lb_shards_60_name% ; %economy_lb_playtime_60_value%
-    papi parse DuckWhitAKnife lbtest: %economy_lb_kills_1_name% ; %economy_lb_kills_30_name% ; %economy_lb_kills_60_name% ; %economy_lb_deaths_1_name% ; %economy_lb_balance_60_name% ; %economy_lb_playtime_60_name% ; %economy_lb_shards_60_name% ; %economy_lb_playtime_60_value%
-    [16:40:36 INFO]: lbtest: CarbonCPVP ; Mina_3005YT ; ySnqwy ; Chicken_PVP ; VerySteve ; .BenskiWave ; MastaO ; 5h 55m
-[15:40:43] not seen within 5s: lbtest: [^%]
+[15:42:33] server state: running, ram 6.3 GB, disk 66.1 GB
+[15:42:35] > save-all
+    save-all
+    [16:42:34 INFO]: Saving the game (this may take a moment!)
+    [16:42:35 INFO]: Saved the game
+    [16:42:35 WARN]: CoGo3105 moved too quickly! 2.760375081713761,-2.252203340253729,11.003136449774956
+[15:43:00] not seen within 25s: Saved the game
+[15:43:01] ls /Spawn2/region
+         2179072  2026-12-31T12:10  r.48.-81.mca
+          434176  2027-01-02T00:10  r.2.1.mca
+          286720  2027-01-02T00:10  r.2.0.mca
+         3420160  2027-01-02T12:10  r.1.1.mca
+         2854912  2027-01-02T12:10  r.1.0.mca
+           16384  2026-12-31T00:10  r.1.-2.mca
+         1015808  2027-01-02T12:10  r.1.-1.mca
+         1519616  2027-01-02T12:10  r.0.1.mca
+         4345856  2027-01-02T16:42  r.0.0.mca
+          401408  2026-12-31T00:10  r.0.-2.mca
+         4452352  2027-01-02T16:42  r.0.-1.mca
+          520192  2027-01-02T16:39  r.-2.0.mca
+           49152  2026-12-31T00:10  r.-2.-2.mca
+          405504  2027-01-02T16:39  r.-2.-1.mca
+          704512  2027-01-02T12:10  r.-1.1.mca
+         4255744  2027-01-02T16:42  r.-1.0.mca
+         1630208  2026-12-31T00:10  r.-1.-2.mca
+         4444160  2027-01-02T16:42  r.-1.-1.mca
