@@ -1,0 +1,12 @@
+run 53320830434 – tier colours check
+
+[15:56:06] server state: running, ram 6.8 GB, disk 66.1 GB
+[15:56:08] > papi parse DuckWhitAKnife coltest: %chickenrank_top_1_tier% %chickenrank_top_10_tier% %chickenrank_top_15_tier% %tab_placeholder_animation:below_wechsel%
+    papi parse DuckWhitAKnife coltest: %chickenrank_top_1_tier% %chickenrank_top_10_tier% %chickenrank_top_15_tier% %tab_placeholder_animation:below_wechsel%
+    [16:56:06 INFO]: coltest: &#F89F5A&lHT3 &#C67B42&lLT3 &#81749A&lHT4 ❤ 20 ┃ &#81749A&lHT4
+    [16:56:07 INFO]: Chicken_PVP issued server command: /profilemanager edit Chicken_PVP deaths set 0
+[15:56:11] not seen within 3s: ~never~
+[15:56:13] replace /claude-board/fuzed.md: Stand: 02\.01\.2027, 16:42 -> Stand: 02.01.2027, 16:58
+[15:56:13] replace /claude-board/fuzed.md: ^(- 02\.01\. 16:42 Neue Tiers) -> - 02.01. 16:55 Neue Tafel TOP TIERS in `Spawn2` neben dem Markt-Tor (x 20..25, y 65..74, z 19..29; Hologramme `s2_top_tier*`). LagGuard: Hopper pro Chunk 384 -> 1000, pro 3x3 Chunks 1600 -> 4000.
+$1
+[15:56:17] ERROR terminated
