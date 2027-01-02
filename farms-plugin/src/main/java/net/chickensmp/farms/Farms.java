@@ -48,7 +48,21 @@ public final class Farms extends JavaPlugin implements Listener {
     private static final List<Set<Material>> UP = List.of(UP_KELP, UP_BAMBOO, UP_CANE, UP_CACTUS, UP_TWIST);
     private static final List<Set<Material>> DOWN = List.of(DOWN_WEEP, DOWN_CAVE);
 
-    private final Map<UUID, Set<Long>> plants = new HashMap<>();
+    /** The plants of a world by chunk, so a run only goes through the chunks near players. */
+    private static final class Plants {
+        final Map<Long, Set<Long>> chunks = new HashMap<>();
+        int size;
+        static long chunk(long key) { return Chunk.getChunkKey(Block.getBlockKeyX(key) >> 4, Block.getBlockKeyZ(key) >> 4); }
+        boolean contains(long key) { Set<Long> c = chunks.get(chunk(key)); return c != null && c.contains(key); }
+        void add(long key) { if (chunks.computeIfAbsent(chunk(key), k -> new HashSet<>()).add(key)) size++; }
+        long[] all() {
+            long[] a = new long[size];
+            int i = 0;
+            for (Set<Long> c : chunks.values()) for (long k : c) a[i++] = k;
+            return a;
+        }
+    }
+    private final Map<UUID, Plants> plants = new HashMap<>();
     private final Set<Material> tracked = EnumSet.noneOf(Material.class);
     private Pattern disabled;
     private int multiplier, maxPlants, chunkRadius;
@@ -84,7 +98,7 @@ public final class Farms extends JavaPlugin implements Listener {
         hoppers.load();
     }
 
-    private int total() { int n = 0; for (Set<Long> s : plants.values()) n += s.size(); return n; }
+    private int total() { int n = 0; for (Plants s : plants.values()) n += s.size; return n; }
 
     private boolean enabled(World w) { return !disabled.matcher(w.getName()).matches(); }
 
@@ -113,8 +127,8 @@ public final class Farms extends JavaPlugin implements Listener {
         Set<Material> f = family(b.getType(), UP);
         if (f != null) { for (int i = 0; i < 64 && f.contains(base.getRelative(0, -1, 0).getType()); i++) base = base.getRelative(0, -1, 0); }
         else if ((f = family(b.getType(), DOWN)) != null) { for (int i = 0; i < 64 && f.contains(base.getRelative(0, 1, 0).getType()); i++) base = base.getRelative(0, 1, 0); }
-        Set<Long> set = plants.computeIfAbsent(b.getWorld().getUID(), k -> new HashSet<>());
-        if (set.size() >= maxPlants && !set.contains(base.getBlockKey())) {
+        Plants set = plants.computeIfAbsent(b.getWorld().getUID(), k -> new Plants());
+        if (set.size >= maxPlants && !set.contains(base.getBlockKey())) {
             if (!fullWarned) { fullWarned = true; getLogger().warning("max-plants reached (" + maxPlants + "), new plants are not tracked."); }
             return;
         }
@@ -152,8 +166,8 @@ public final class Farms extends JavaPlugin implements Listener {
         if (multiplier <= 1) return;
         long done = 0;
         for (World w : Bukkit.getWorlds()) {
-            Set<Long> set = plants.get(w.getUID());
-            if (set == null || set.isEmpty() || !enabled(w)) continue;
+            Plants set = plants.get(w.getUID());
+            if (set == null || set.size == 0 || !enabled(w)) continue;
             Integer rts = w.getGameRuleValue(GameRules.RANDOM_TICK_SPEED);
             int speed = rts == null ? 3 : rts;
             if (speed <= 0) continue;
@@ -165,29 +179,23 @@ public final class Farms extends JavaPlugin implements Listener {
                 for (int dx = -chunkRadius; dx <= chunkRadius; dx++) for (int dz = -chunkRadius; dz <= chunkRadius; dz++) near.add(Chunk.getChunkKey(cx + dx, cz + dz));
             }
             if (near.isEmpty()) continue;
-            Map<Long, Boolean> ticking = new HashMap<>();
-            Iterator<Long> it = set.iterator();
             List<Block> toTick = new ArrayList<>();
-            while (it.hasNext()) {
-                long key = it.next();
-                int x = Block.getBlockKeyX(key), z = Block.getBlockKeyZ(key);
-                long ck = Chunk.getChunkKey(x >> 4, z >> 4);
-                if (!near.contains(ck)) continue;
-                int n = poisson(lambda);
-                if (n == 0) continue;
-                Boolean ok = ticking.get(ck);
-                if (ok == null) {
-                    if (w.isChunkLoaded(x >> 4, z >> 4)) {
-                        Chunk.LoadLevel lv = w.getChunkAt(x >> 4, z >> 4).getLoadLevel();
-                        ok = lv == Chunk.LoadLevel.TICKING || lv == Chunk.LoadLevel.ENTITY_TICKING;
-                    } else ok = false;
-                    ticking.put(ck, ok);
+            for (long ck : near) {
+                Set<Long> here = set.chunks.get(ck);
+                if (here == null) continue;
+                int cx = (int) ck, cz = (int) (ck >> 32);
+                if (!w.isChunkLoaded(cx, cz)) continue;
+                Chunk.LoadLevel lv = w.getChunkAt(cx, cz).getLoadLevel();
+                if (lv != Chunk.LoadLevel.TICKING && lv != Chunk.LoadLevel.ENTITY_TICKING) continue;
+                for (Iterator<Long> it = here.iterator(); it.hasNext(); ) {
+                    long key = it.next();
+                    int n = poisson(lambda);
+                    if (n == 0) continue;
+                    Block tip = tip(w.getBlockAt(Block.getBlockKeyX(key), Block.getBlockKeyY(key), Block.getBlockKeyZ(key)));
+                    if (tip == null) { it.remove(); set.size--; continue; }
+                    for (int i = 0; i < n; i++) toTick.add(tip);
                 }
-                if (!ok) continue;
-                Block base = w.getBlockAt(x, Block.getBlockKeyY(key), z);
-                Block tip = tip(base);
-                if (tip == null) { it.remove(); continue; }
-                for (int i = 0; i < n; i++) toTick.add(tip);
+                if (here.isEmpty()) set.chunks.remove(ck);
             }
             for (Block b : toTick) {
                 if (!b.getType().isAir() && b.getBlockData().isRandomlyTicked()) { b.randomTick(); done++; }
@@ -231,7 +239,7 @@ public final class Farms extends JavaPlugin implements Listener {
     private void load(World w) {
         File f = file(w);
         if (!f.exists()) return;
-        Set<Long> set = new HashSet<>();
+        Plants set = new Plants();
         try (DataInputStream in = new DataInputStream(new BufferedInputStream(new FileInputStream(f)))) {
             int n = in.readInt();
             for (int i = 0; i < n; i++) set.add(in.readLong());
@@ -240,9 +248,9 @@ public final class Farms extends JavaPlugin implements Listener {
     }
 
     private void save(World w, boolean async) {
-        Set<Long> set = plants.get(w.getUID());
+        Plants set = plants.get(w.getUID());
         if (set == null) return;
-        long[] copy = set.stream().mapToLong(Long::longValue).toArray();
+        long[] copy = set.all();
         File f = file(w);
         Runnable r = () -> {
             try {
@@ -283,8 +291,8 @@ public final class Farms extends JavaPlugin implements Listener {
             default -> {
                 s.sendMessage(c(PRE + "Plants grow &#FCE300" + multiplier + "x &ffaster."));
                 for (World w : Bukkit.getWorlds()) {
-                    Set<Long> set = plants.get(w.getUID());
-                    if (set != null && !set.isEmpty()) s.sendMessage(c("  &7" + w.getName() + ": &#FCE300" + set.size() + " &fplants" + (enabled(w) ? "" : " &c(off here)")));
+                    Plants set = plants.get(w.getUID());
+                    if (set != null && set.size > 0) s.sendMessage(c("  &7" + w.getName() + ": &#FCE300" + set.size + " &fplants" + (enabled(w) ? "" : " &c(off here)")));
                 }
                 s.sendMessage(c("  &7Extra growth ticks: &#FCE300" + extraTicksLast + "&7/s, &#FCE300" + extraTicks + " &7since start"));
                 s.sendMessage(c("  &7Hoppers: &#FCE300" + hoppers.stats()));

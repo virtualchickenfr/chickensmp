@@ -16,6 +16,7 @@ import me.clip.placeholderapi.expansion.Taskable;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.block.HopperBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.HopperBlockEntity;
@@ -29,6 +30,8 @@ import org.bukkit.craftbukkit.inventory.CraftInventory;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
 import org.bukkit.event.Listener;
+import org.bukkit.event.inventory.InventoryClickEvent;
+import org.bukkit.event.inventory.InventoryDragEvent;
 import org.bukkit.event.inventory.InventoryMoveItemEvent;
 import org.bukkit.event.world.WorldUnloadEvent;
 import org.bukkit.inventory.Inventory;
@@ -36,13 +39,14 @@ import org.bukkit.scheduler.BukkitTask;
 
 /**
  * Empty hoppers that have had nothing to do for a few seconds sleep: the game looks for items in every one of them on every tick, here they
- * only look every 8th tick (every 2nd one when something can move past above them: rails, water, air). The look itself is the game's own
+ * only look every 8th tick (every 2nd one when something can move past above them: rails, water, air; every 40th one below a
+ * solid block, where nothing can be pulled from above). The look itself is the game's own
  * hopper tick. An item on its way into a sleeping hopper, or into the container above it, wakes it at once. Nothing is saved anywhere:
  * without this class every hopper is a normal one again.
  * Loaded with /papi reload, settings in plugins/PlaceholderAPI/config.yml, expansions.chickenhoppersleep. %chickenhoppersleep_state%
  */
 public final class ChickenHopperSleep extends PlaceholderExpansion implements Listener, Taskable, Configurable {
-    private static final int SLOW = 8, FAST = 2, SWEEP = 100;
+    private static final int COVERED = 40, SLOW = 8, FAST = 2, SWEEP = 100;
 
     private static final class Sleeper {
         final TickingBlockEntity ticker;
@@ -54,11 +58,11 @@ public final class ChickenHopperSleep extends PlaceholderExpansion implements Li
 
     private static final class Ward {
         final Long2ObjectOpenHashMap<Sleeper> asleep = new Long2ObjectOpenHashMap<>();
-        @SuppressWarnings("unchecked") final List<Sleeper>[] due = new List[SLOW]; // who looks at tick % 8
+        @SuppressWarnings("unchecked") final List<Sleeper>[] due = new List[COVERED]; // who looks at tick % 40
         ReferenceOpenHashSet<HopperBlockEntity> idle = new ReferenceOpenHashSet<>(), idleNow = new ReferenceOpenHashSet<>();
         int at;
         long woken;
-        Ward() { for (int i = 0; i < SLOW; i++) due[i] = new ArrayList<>(); }
+        Ward() { for (int i = 0; i < COVERED; i++) due[i] = new ArrayList<>(); }
     }
 
     private final Map<ServerLevel, Ward> wards = new IdentityHashMap<>();
@@ -70,7 +74,7 @@ public final class ChickenHopperSleep extends PlaceholderExpansion implements Li
 
     @Override public String getIdentifier() { return "chickenhoppersleep"; }
     @Override public String getAuthor() { return "ChickenSMP"; }
-    @Override public String getVersion() { return "1.0.0"; }
+    @Override public String getVersion() { return "1.1.0"; }
     @Override public Map<String, Object> getDefaults() {
         Map<String, Object> m = new LinkedHashMap<>();
         m.put("enabled", true);
@@ -131,10 +135,10 @@ public final class ChickenHopperSleep extends PlaceholderExpansion implements Li
 
     /** The sleepers whose turn it is: one normal hopper tick. */
     private void look(ServerLevel level, Ward w) {
-        List<Sleeper> now = w.due[tick % SLOW];
+        List<Sleeper> now = w.due[tick % COVERED];
         if (now.isEmpty()) return;
         List<Sleeper> again = new ArrayList<>(now.size());
-        w.due[tick % SLOW] = new ArrayList<>();
+        w.due[tick % COVERED] = new ArrayList<>();
         int n = 0;
         try {
             for (; n < now.size(); n++) {
@@ -152,7 +156,7 @@ public final class ChickenHopperSleep extends PlaceholderExpansion implements Li
             }
         } finally {
             for (; n < now.size(); n++) again.add(now.get(n)); // after an error nobody gets lost
-            for (Sleeper s : again) w.due[(tick + s.every) % SLOW].add(s);
+            for (Sleeper s : again) w.due[(tick + s.every) % COVERED].add(s);
         }
     }
 
@@ -172,7 +176,7 @@ public final class ChickenHopperSleep extends PlaceholderExpansion implements Li
             if (old != null && !old.ticker.isRemoved() && old.ticker != t) level.addBlockEntityTicker(old.ticker);
             s.looked = tick;
             s.every = every(level, s.pos);
-            w.due[(tick + 1 + (int) ((s.pos.getX() * 3L + s.pos.getZ() * 5L + s.pos.getY()) & (s.every - 1))) % SLOW].add(s);
+            w.due[(tick + 1 + (int) ((s.pos.getX() * 3L + s.pos.getZ() * 5L + s.pos.getY()) & 1023) % s.every) % COVERED].add(s);
             (gone == null ? gone = new ReferenceOpenHashSet<>() : gone).add(t);
         }
         if (gone != null) {
@@ -190,7 +194,8 @@ public final class ChickenHopperSleep extends PlaceholderExpansion implements Li
     private static int every(ServerLevel level, BlockPos pos) {
         BlockPos up = pos.above();
         BlockState s = level.getBlockState(up);
-        return s.getCollisionShape(level, up).isEmpty() ? FAST : SLOW; // rails, water, air: things move past quickly
+        if (s.getCollisionShape(level, up).isEmpty()) return FAST; // rails, water, air: things move past quickly
+        return s.isCollisionShapeFullBlock(level, up) && !s.hasBlockEntity() && !s.is(BlockTags.DOES_NOT_BLOCK_HOPPERS) ? COVERED : SLOW;
     }
 
     private static void wake(ServerLevel level, Ward w, long key) {
@@ -211,6 +216,12 @@ public final class ChickenHopperSleep extends PlaceholderExpansion implements Li
         awake(e.getDestination(), true);
         awake(e.getInitiator(), false);
     }
+
+    @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
+    public void onClick(InventoryClickEvent e) { awake(e.getView().getTopInventory(), true); }
+
+    @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
+    public void onDrag(InventoryDragEvent e) { awake(e.getView().getTopInventory(), true); }
 
     private void awake(Inventory inv, boolean into) {
         if (!(inv instanceof CraftInventory c) || !(c.getInventory() instanceof BlockEntity b) || !(b.getLevel() instanceof ServerLevel level)) return;

@@ -30,6 +30,9 @@ const mspt=async()=>{await s(11000);return +((await ask('mspt',400)).match(/[\d.
  con('setblock 610 -59 620 furnace');con('setblock 610 -60 620 hopper[facing=east]');con('setblock 611 -60 620 chest');
  await s(OFF?1000:16000);if(!OFF)console.log('state',await state());
  con('item replace block 598 -58 600 container.0 with diamond 1');let t0=Date.now();while(Date.now()-t0<15000&&await count('604 -59 600')<1)await s(50);console.log('1 item through 6 hoppers:',((Date.now()-t0)/1000).toFixed(1),'s');ok('chain',await count('604 -59 600')==1);
+ // covered chain: stone above every hopper, and a block that is taken away again
+ con('fill 599 -58 600 603 -58 600 stone');await s(OFF?500:16000);con('item replace block 598 -58 600 container.0 with diamond 1');t0=Date.now();while(Date.now()-t0<15000&&await count('604 -59 600')<2)await s(50);console.log('the same below stone:',((Date.now()-t0)/1000).toFixed(1),'s');ok('covered chain',await count('604 -59 600')==2);
+ con('setblock 601 -58 600 air');await s(300);con('summon item 601.5 -57.8 600.5 {Item:{id:"minecraft:diamond",count:1}}');await s(5000);ok('item into an uncovered one: '+await count('604 -59 600'),await count('604 -59 600')==3);
  con('setblock 598 -58 608 water');await s(4000);for(let i=0;i<5;i++){con(`summon item 599 -57.5 608.5 {Item:{id:"minecraft:emerald",count:1},PickupDelay:32767}`);await s(i==0?9000:2500)}await s(2500);console.log('water:',await count('604 -60 608'),'of 5');ok('items in a stream are caught',await count('604 -60 608')==5);
  for(let i=0;i<3;i++){con('summon chest_minecart 599.5 -58.9 614.5 {Motion:[1.0,0.0,0.0],Items:[{Slot:0b,id:"minecraft:gold_ingot",count:64}]}');await s(2500);console.log('minecart pass',i+1,'->',await count('605 -61 614'));con('kill @e[type=chest_minecart]');con('kill @e[type=item]');await s(7000)}
  const g=await count('605 -61 614');ok('a passing minecart gives items: '+g,g>=3);
@@ -38,8 +41,8 @@ const mspt=async()=>{await s(11000);return +((await ask('mspt',400)).match(/[\d.
  let sw=0,p='';for(let i=0;i<30;i++){const n=(await count('604 -60 620'))>0?'a':'b';if(p&&n!==p)sw++;p=n}ok('clock still runs, changes seen: '+sw,sw>=4);
  // leaving and coming back
  con('minecraft:tp Hop 3000 100 3000');await s(20000);con('minecraft:tp Hop 600 -40 600');await s(9000);
- con('item replace block 598 -58 600 container.0 with diamond 5');await s(9000);ok('after unloading and loading: '+await count('604 -59 600'),await count('604 -59 600')==6);
+ con('item replace block 598 -58 600 container.0 with diamond 5');await s(9000);ok('after unloading and loading: '+await count('604 -59 600'),await count('604 -59 600')==8);
  if(!OFF){await s(9000);console.log('state',await state());con('papi reload');await s(1500);const t=await state();ok('reload wakes everybody: '+t,!t.length||t[0]==0);
-  fs.rmSync(E);con('papi reload');await s(2000);con('item replace block 598 -58 600 container.0 with diamond 2');await s(8000);ok('without the add-on: '+await count('604 -59 600'),await count('604 -59 600')==8)}
+  fs.rmSync(E);con('papi reload');await s(2000);con('item replace block 598 -58 600 container.0 with diamond 2');await s(8000);ok('without the add-on: '+await count('604 -59 600'),await count('604 -59 600')==10)}
  con('fill 580 -60 580 640 -50 640 air');con('kill @e[type=item]');
  console.log(log().split('\n').filter(x=>/HopperSleep|ConcurrentMod|NullPointer/.test(x)).slice(0,5).join('\n'));console.log(fail?fail+' FAILED':'ALL PASSED');process.exit(fail)})();
