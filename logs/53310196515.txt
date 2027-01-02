@@ -1,0 +1,12 @@
+run 53310196515 – region settings
+
+[14:24:52] server state: running, ram 6.7 GB, disk 66.1 GB
+[14:24:56] sealed 11 files -> files/wg.bin
+[14:24:56] ls /plugins/WorldGuard/worlds/Spawn2
+             602  2026-12-25T19:55  regions.yml.bak-2026-12-25
+            1069  2026-12-25T23:36  regions.yml
+             433  2027-01-02T12:10  config.yml
+            2260  2026-12-25T19:11  blacklist.txt
+[14:24:57] ls /plugins/WorldGuard/worlds/world
+             433  2027-01-02T12:10  config.yml
+            2260  2026-09-29T20:30  blacklist.txt
