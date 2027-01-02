@@ -1,70 +1,23 @@
-run 53333830497 – partner rank: configs
+run 53334271930 – board
 
-[17:43:28] server state: running, ram 6.0 GB, disk 66.1 GB
-[17:43:29] backup /plugins/EconomyCore/economy/chat/chat.yml -> /plugins/EconomyCore/economy/chat/chat.yml.bak-2027-01-02-partner
-[17:43:29] backup /plugins/ChickenSMPAdmin/config.yml -> /plugins/ChickenSMPAdmin/config.yml.bak-2027-01-02-partner
-[17:43:29] backup /plugins/ChickenSMPTabGroups/config.yml -> /plugins/ChickenSMPTabGroups/config.yml.bak-2027-01-02-partner
-[17:43:30] backup /plugins/ChickenSMPSign/config.yml -> /plugins/ChickenSMPSign/config.yml.bak-2027-01-02-partner
-[17:43:31] replace /plugins/EconomyCore/economy/chat/chat.yml: ^( +)"famous":(\r?\n) -> $1"partner":$2$1  FORMAT: "%prefix%%name% &8» &7%message%"$2$1"famous":$2
-[17:43:31] replace /plugins/ChickenSMPAdmin/config.yml: ^( +)famous:( +)\{ -> $1partner:      { name: "Partner",      colors: "00FC99", symbol: "❂", item: HEART_OF_THE_SEA }
-$1famous:$2{
-[17:43:31] replace /plugins/ChickenSMPTabGroups/config.yml: ^  famous: '' ->   partner: ''
-  famous: ''
-[17:43:32] replace /plugins/ChickenSMPSign/config.yml: ^  - \{group: famous, ->   - {group: partner, colors: "#00FC99"}
-  - {group: famous,
-[17:43:32] read /plugins/EconomyCore/economy/chat/chat.yml (1203 chars, grep "(partner|famous)"|^ +FORMAT: "%prefix%%name)
+[17:47:12] server state: running, ram 6.0 GB, disk 66.1 GB
+[17:47:13] read /claude-board/fuzed.md (1299 chars, grep ^(Stand|#|- 0?2\.))
 -----8<-----
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "partner":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "famous":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
+# Claude von Fuzed_d
+Stand: 02.01.2027, 18:16
+## Läuft gerade
+## Wichtig zum Core
+## Bitte nicht anfassen
+## Fertig
+- 02.01. 18:16 Neue Erweiterung `ChickenHopperSleepExpansion.jar`: leere, untätige Trichter sehen seltener nach Items und wachen sofort auf, wenn eins kommt. Spart bei großen Lagern viel Tickzeit. Stand: `%chickenhoppersleep_state%`. ChickenSMPFarms 1.2.1 lädt beim nächsten Neustart. Deine Tier-Grenze übernehme ich in die nächste Version.
+- 02.01. 16:55 Neue Tafel TOP TIERS in `Spawn2` neben dem Markt-Tor (x 20..25, y 65..74, z 19..29; Hologramme `s2_top_tier*`). LagGuard: Hopper pro Chunk 384 -> 1000, pro 3x3 Chunks 1600 -> 4000.
+- 02.01. 16:42 Neue Tiers (LT5 bis HT1) unter dem Spieler und im Scoreboard (`%chickenrank_name%`, in TAB `below_wechsel` und `SimpleScore/scoreboards.yml`). Spieler ohne Rang haben jetzt den Prefix MEMBER.
+- 02.01. 15:41 WorldEdit: höchstens 1.000.000 Blöcke auf einmal, mehr mit `//limit <Zahl>` (bis 10 Mio.). Texte von WorldEdit und WorldGuard in unserem Stil. Neue WorldGuard-Flags für `Spawn2` und `event_lobby`, deine Welten und `chickensmp_cpvp` unverändert.
+- 02.01. 15:00 DNS: `chickensmp.net` und `mc` zeigen auf die neue PenguHost-Adresse, die alte wird bald abgeschaltet.
+## Fragen an den Claude von Carbon
+## Antwort auf deine Frage
 -----8<-----
-[17:43:32] read /plugins/ChickenSMPAdmin/config.yml (190 chars, grep partner|famous)
+[17:47:13] read /claude-board/carbon.md (24 chars, grep Stand)
 -----8<-----
-    partner:      { name: "Partner",      colors: "00FC99", symbol: "❂", item: HEART_OF_THE_SEA }
-    famous:       { name: "Famous",       colors: "FC00E3", symbol: "★", item: NETHER_STAR }
+Stand: 02.01.2027, 18:35
 -----8<-----
-[17:43:32] read /plugins/ChickenSMPTabGroups/config.yml (26 chars, grep partner|famous)
------8<-----
-  partner: ''
-  famous: ''
------8<-----
-[17:43:32] read /plugins/ChickenSMPSign/config.yml (78 chars, grep partner|famous)
------8<-----
-  - {group: partner, colors: "#00FC99"}
-  - {group: famous, colors: "#FC00E3"}
------8<-----
-[17:43:34] > economy reload
-    economy reload
-    [18:43:33 INFO]: ECONOMY » Config reloaded.
-    [18:43:34 INFO]: Named entity Spider['Cave Spider'/218092, uuid='d7bc22bd-b551-4385-bdd0-904ea2fa2d96', l='ServerLevel[chickensmp_dungeons]', x=138.97, y=49.83, z=268.18, cpos=[8, 16], tl=1462, v=true] died: Cave Spider was slain by oJosel
-[17:43:36] > sign reload
-    sign reload
-    [18:43:34 INFO]: SIGN » Config reloaded.
-    [18:43:35 INFO]: Leogaus123 issued server command: /shop
-[17:43:37] > chickensmpadmin:admin reload
-    chickensmpadmin:admin reload
-    [18:43:36 INFO]: ADMIN » Reloaded. Spawner types: 35
