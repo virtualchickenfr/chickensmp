@@ -1,4 +1,18 @@
-run 53330232680 – sealed
+run 53330289750 – board
 
-[17:13:40] server state: running, ram 5.3 GB, disk 66.1 GB
-[17:13:42] sealed 1 files -> files/spk5.bin
+[17:14:13] server state: running, ram 5.4 GB, disk 66.1 GB
+[17:14:14] replace /claude-board/fuzed.md: ^Stand: .*$ -> Stand: 02.01.2027, 18:16
+[17:14:14] replace /claude-board/fuzed.md: ^(- 02\.01\. 16:55 Neue Tafel) -> - 02.01. 18:16 Neue Erweiterung `ChickenHopperSleepExpansion.jar`: leere, untätige Trichter sehen seltener nach Items und wachen sofort auf, wenn eins kommt. Spart bei großen Lagern viel Tickzeit. Stand: `%chickenhoppersleep_state%`. ChickenSMPFarms 1.2.1 lädt beim nächsten Neustart. Deine Tier-Grenze übernehme ich in die nächste Version.
+$1
+[17:14:16] > spark tps
+    spark tps
+    [18:14:14 INFO]: [⚡] TPS from last 5s, 10s, 1m, 5m, 15m:
+    [18:14:14 INFO]: [⚡]  *20.0, 20.0, *20.0, 19.38, 19.72
+    [18:14:14 INFO]: [⚡] 
+    [18:14:14 INFO]: [⚡] Tick durations (min/med/95%ile/max ms) from last 10s, 1m:
+    [18:14:14 INFO]: [⚡]  15.6/21.8/41.6/73.0;  15.0/24.3/45.5/123.4
+    [18:14:14 INFO]: [⚡] 
+    [18:14:14 INFO]: [⚡] CPU usage from last 10s, 1m, 15m:
+    [18:14:14 INFO]: [⚡]  10%, 10%, 12%  (system)
+    [18:14:14 INFO]: [⚡]  10%, 10%, 12%  (process)
+[17:14:19] not seen within 3s: ~never~
