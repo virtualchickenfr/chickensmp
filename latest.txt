@@ -1,8 +1,9 @@
-run 53321028066 – why lb empty
+run 53321079691 – lb again
 
-[15:57:53] server state: running, ram 6.7 GB, disk 66.1 GB
-[15:57:58] log /logs/latest.log (227 chars, grep profilemanager|shardmanager (set|add|remove|take)|playtime (add|set)|papi reload|economy reload)
------8<-----
-[16:56:07] [Server thread/INFO]: Chicken_PVP issued server command: /profilemanager edit Chicken_PVP deaths set 0
-[16:56:13] [Server thread/INFO]: Chicken_PVP issued server command: /profilemanager edit Chicken_PVP deaths set 1
------8<-----
+[15:58:20] server state: running, ram 6.7 GB, disk 66.1 GB
+[15:58:22] > papi parse DuckWhitAKnife lbnow: %economy_lb_kills_1_name% %economy_lb_kills_1_value% ; %economy_lb_playtime_1_name% ; %economy_lb_shards_1_name% ; %economy_lb_deaths_1_name% ; %chickenrank_top_1_name% ; %chickenrank_top_2_name%
+    papi parse DuckWhitAKnife lbnow: %economy_lb_kills_1_name% %economy_lb_kills_1_value% ; %economy_lb_playtime_1_name% ; %economy_lb_shards_1_name% ; %economy_lb_deaths_1_name% ; %chickenrank_top_1_name% ; %chickenrank_top_2_name%
+    [16:58:20 INFO]: lbnow: N/A N/A ; N/A ; N/A ; N/A ; Chicken_PVP ; Linus3103
+    execute in minecraft:overworld run data get block 2843 -42 -1560 OutputSignal
+    [16:58:22 INFO]: 2843, -42, -1560 has the following block data: 15
+[15:58:25] not seen within 3s: ~never~
