@@ -1,67 +1,70 @@
-run 53333626590 – partner rank: LuckPerms
+run 53333830497 – partner rank: configs
 
-[17:41:52] server state: running, ram 5.8 GB, disk 66.1 GB
-[17:41:52] read /plugins/EconomyCore/economy/chat/chat.yml (0 chars, grep partner)
+[17:43:28] server state: running, ram 6.0 GB, disk 66.1 GB
+[17:43:29] backup /plugins/EconomyCore/economy/chat/chat.yml -> /plugins/EconomyCore/economy/chat/chat.yml.bak-2027-01-02-partner
+[17:43:29] backup /plugins/ChickenSMPAdmin/config.yml -> /plugins/ChickenSMPAdmin/config.yml.bak-2027-01-02-partner
+[17:43:29] backup /plugins/ChickenSMPTabGroups/config.yml -> /plugins/ChickenSMPTabGroups/config.yml.bak-2027-01-02-partner
+[17:43:30] backup /plugins/ChickenSMPSign/config.yml -> /plugins/ChickenSMPSign/config.yml.bak-2027-01-02-partner
+[17:43:31] replace /plugins/EconomyCore/economy/chat/chat.yml: ^( +)"famous":(\r?\n) -> $1"partner":$2$1  FORMAT: "%prefix%%name% &8» &7%message%"$2$1"famous":$2
+[17:43:31] replace /plugins/ChickenSMPAdmin/config.yml: ^( +)famous:( +)\{ -> $1partner:      { name: "Partner",      colors: "00FC99", symbol: "❂", item: HEART_OF_THE_SEA }
+$1famous:$2{
+[17:43:31] replace /plugins/ChickenSMPTabGroups/config.yml: ^  famous: '' ->   partner: ''
+  famous: ''
+[17:43:32] replace /plugins/ChickenSMPSign/config.yml: ^  - \{group: famous, ->   - {group: partner, colors: "#00FC99"}
+  - {group: famous,
+[17:43:32] read /plugins/EconomyCore/economy/chat/chat.yml (1203 chars, grep "(partner|famous)"|^ +FORMAT: "%prefix%%name)
 -----8<-----
-
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "partner":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "famous":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
 -----8<-----
-[17:41:52] read /plugins/ChickenSMPAdmin/config.yml (0 chars, grep partner)
+[17:43:32] read /plugins/ChickenSMPAdmin/config.yml (190 chars, grep partner|famous)
 -----8<-----
-
+    partner:      { name: "Partner",      colors: "00FC99", symbol: "❂", item: HEART_OF_THE_SEA }
+    famous:       { name: "Famous",       colors: "FC00E3", symbol: "★", item: NETHER_STAR }
 -----8<-----
-[17:41:53] read /plugins/ChickenSMPTabGroups/config.yml (0 chars, grep partner)
+[17:43:32] read /plugins/ChickenSMPTabGroups/config.yml (26 chars, grep partner|famous)
 -----8<-----
-
+  partner: ''
+  famous: ''
 -----8<-----
-[17:41:53] read /plugins/ChickenSMPSign/config.yml (0 chars, grep partner)
+[17:43:32] read /plugins/ChickenSMPSign/config.yml (78 chars, grep partner|famous)
 -----8<-----
-
+  - {group: partner, colors: "#00FC99"}
+  - {group: famous, colors: "#FC00E3"}
 -----8<-----
-[17:41:55] > lp export partner-before-2027-01-02 --without-users
-    lp export partner-before-2027-01-02 --without-users
-    [18:41:53 INFO]: [LP] EXPORT > Gathering group data...
-    [18:41:53 INFO]: [LP] EXPORT > Gathering track data...
-    [18:41:53 INFO]: [LP] EXPORT > Finished gathering data, writing file...
-    [18:41:53 INFO]: [LP] Successfully exported to /home/container/plugins/LuckPerms/partner-before-2027-01-02.json.gz.
-    [18:41:54 INFO]: Named entity Spider['Shroom Crawler'/211022, uuid='5c9ef39e-a00f-4a2c-a15d-ecacd1413d16', l='ServerLevel[chickensmp_dungeons]', x=108.78, y=50.00, z=116.36, cpos=[6, 7], tl=1218, v=true] died: Shroom Crawler was slain by DuckWhitAKnife
-    [18:41:54 INFO]: Named entity Skeleton['Mycel Archer'/211011, uuid='682f125d-dfe3-479c-a85f-5b1becea2d35', l='ServerLevel[chickensmp_dungeons]', x=97.54, y=49.00, z=121.06, cpos=[6, 7], tl=1227, v=true] died: Mycel Archer was slain by LuxFyl
-[17:41:56] > lp creategroup partner 13 Partner
-    [18:41:55 INFO]: Named entity Skeleton['Cave Archer'/215256, uuid='1564645b-169b-41fe-a9de-309e9ddb8a05', l='ServerLevel[chickensmp_dungeons]', x=142.54, y=48.00, z=150.87, cpos=[8, 9], tl=220, v=true] died: Cave Archer was slain by oJosel
-    lp creategroup partner 13 Partner
-    [18:41:55 INFO]: [LP] partner was successfully created.
-[17:41:58] > lp group partner setweight 13
-    lp group partner setweight 13
-    [18:41:56 INFO]: [LP] Set weight to 13 for group partner (Partner).
-[17:42:00] > lp group partner setdisplayname Partner
-    lp group partner setdisplayname Partner
-    [18:41:58 INFO]: [LP] partner already has a display name of Partner.
-    [18:41:58 INFO]: Named entity Spider['Shroom Crawler'/211018, uuid='fdb1079e-efc0-4ff0-a239-adaa6578158a', l='ServerLevel[chickensmp_dungeons]', x=96.97, y=49.40, z=125.28, cpos=[6, 7], tl=1304, v=true] died: Shroom Crawler was slain by DuckWhitAKnife
-[17:42:01] > lp group partner parent set elite
-    lp group partner parent set elite
-    [18:42:00 INFO]: [LP] partner (Partner) had their existing parent groups cleared, and now only inherits elite in context global.
-[17:42:03] > lp group partner meta setprefix 13 "&#00FC99&lPARTNER ❂ &r"
-    lp group partner meta setprefix 13 "&#00FC99&lPARTNER ❂ &r"
-    [18:42:01 INFO]: [LP] partner (Partner) had prefix 'PARTNER ❂ ' set at a priority of 13 in context global.
-[17:42:05] > lp group partner meta set npcrank "<#00FC99><b>PARTNER ❂</b> "
-    lp group partner meta set npcrank "<#00FC99><b>PARTNER ❂</b> "
-    [18:42:03 INFO]: [LP] Set meta key 'npcrank' to 'PARTNER ❂ ' for partner (Partner) in context global.
-[17:42:06] > lp group partner meta set scorerank "&#00FC99&lPARTNER ❂"
-    lp group partner meta set scorerank "&#00FC99&lPARTNER ❂"
-    [18:42:05 INFO]: [LP] Set meta key 'scorerank' to 'PARTNER ❂' for partner (Partner) in context global.
-    execute in minecraft:overworld run forceload add x
-    [18:42:06 INFO]: Marked 25 chunks in minecraft:overworld from [x] to [x] to be force loaded
-[17:42:08] > lp group partner info
-    execute in minecraft:overworld run execute if block x cactus run setblock x cactus
-    lp group partner info
-    [18:42:06 INFO]: [LP] > Group Info: partner
-    [18:42:06 INFO]: [LP] - Display Name: Partner
-    [18:42:06 INFO]: [LP] - Weight: 13
-    [18:42:06 INFO]: [LP] - Parent Groups:
-    [18:42:06 INFO]: [LP]     > elite 
-    [18:42:06 INFO]: [LP] - Contextual Data: (mode: server)
-    [18:42:06 INFO]: [LP]     Prefix: "PARTNER ❂ "
-    [18:42:06 INFO]: [LP]     Suffix: "%economy_tag%"
-    [18:42:06 INFO]: [LP]     Meta: (default=true) (npcrank=PARTNER ❂ ) (npcrank=TITAN ❖ ) (npcrank=PLUS ✦ ) (npcrank=MEMBER ) (weight=13) (scorerank=PARTNER ❂) (scorerank=TITAN ❖) (scorerank=PLUS ✦) (scorerank=MEMBER)
-    execute in minecraft:overworld run execute if block x cactus run setblock x cactus
-    execute in minecraft:overworld run execute if block x cactus run setblock x cactus
-[17:42:12] not seen within 4s: ~never~
+[17:43:34] > economy reload
+    economy reload
+    [18:43:33 INFO]: ECONOMY » Config reloaded.
+    [18:43:34 INFO]: Named entity Spider['Cave Spider'/218092, uuid='d7bc22bd-b551-4385-bdd0-904ea2fa2d96', l='ServerLevel[chickensmp_dungeons]', x=138.97, y=49.83, z=268.18, cpos=[8, 16], tl=1462, v=true] died: Cave Spider was slain by oJosel
+[17:43:36] > sign reload
+    sign reload
+    [18:43:34 INFO]: SIGN » Config reloaded.
+    [18:43:35 INFO]: Leogaus123 issued server command: /shop
+[17:43:37] > chickensmpadmin:admin reload
+    chickensmpadmin:admin reload
+    [18:43:36 INFO]: ADMIN » Reloaded. Spawner types: 35
