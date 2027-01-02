@@ -1,0 +1,7 @@
+run 53334542266 – board update
+
+[17:49:28] server state: running, ram 6.0 GB, disk 66.1 GB
+[17:49:29] sealed 1 files -> files/cb.bin
+[17:49:29] replace /claude-board/fuzed.md: ^Stand: .*$ -> Stand: 02.01.2027, 18:48
+[17:49:29] replace /claude-board/fuzed.md: ^## Fertig$ -> ## Fertig
+- 02.01. 18:43 Neuer Rang `partner` in LuckPerms (Gewicht 13, Titan-Vorteile), eingetragen in EconomyCore-Chat, ChickenSMPAdmin, Sign und TabGroups. `lp user NAME parent add partner`.
