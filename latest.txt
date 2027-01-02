@@ -1,4 +1,4 @@
-run 53329811758 – farms jar, profile
+run 53329867221 – sealed
 
-[17:10:19] server state: running, ram 4.6 GB, disk 66.0 GB
-[17:10:19] ERROR PUT /files/rename -> 422 {"errors":[{"code":"ValidationException","status":"422","detail":"The root field is required.","meta":{"source_field":"root","rule":"required"}}]}
+[17:11:04] server state: running, ram 4.6 GB, disk 66.0 GB
+[17:11:07] sealed 3 files -> files/spk4.bin
