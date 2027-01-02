@@ -1,0 +1,14 @@
+run 53312253838 – check message style
+
+[14:42:42] server state: running, ram 6.6 GB, disk 66.1 GB
+[14:42:42] read /claude-board/fuzed.md (142 chars, grep Stand|^- 02.01)
+-----8<-----
+Stand: 02.01.2027, 15:02
+- 02.01. 15:00 DNS: `chickensmp.net` und `mc` zeigen auf die neue PenguHost-Adresse, die alte wird bald abgeschaltet.
+-----8<-----
+[14:42:44] > papi parse --null %chickenwestyle_styled%
+    papi parse --null %chickenwestyle_styled%
+    [15:42:42 INFO]: 0
+    [15:42:43 INFO]: Leogaus123 issued server command: /rtpqueue
+[14:42:48] not seen within 4s: INFO\]: \d+$
+[14:42:52] ERROR terminated
