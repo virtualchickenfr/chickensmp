@@ -1,0 +1,42 @@
+[
+ {
+  "replace": "/plugins/ChickenSMPCore/config.yml",
+  "from": "^disabled-modules: \\[\\]",
+  "to": "disabled-modules: [ChickenSMPStocks, ChickenQuests]"
+ },
+ {
+  "replace": "/plugins/EconomyCore/economy/menus/guide.yml",
+  "from": "^  stocks:\\r?\\n(    SLOT: 14)\\r?\\n(?:    .*\\r?\\n|\\r?\\n)+?(?=  daily:)",
+  "to": "  duel:\n    SLOT: 14\n    MATERIAL: IRON_SWORD\n    TITLE: \"&#FC0000&lDUELS\"\n    LORE:\n      - \"&7Combat\"\n      - \"\"\n      - \"&#FC0000Information\"\n      - \"&fFight with your own items,\"\n      - \"&falone, in teams or in an FFA.\"\n      - \"\"\n      - \"&#FC0000▶ &#FC0000&l&nCLICK&r &#FC0000to Open\"\n    ACTIONS:\n      - \"[sound] minecraft:ui.button.click volume=1 pitch=1\"\n      - \"[close]\"\n      - \"[command] duel\"\n\n"
+ },
+ {
+  "replace": "/plugins/EconomyCore/economy/menus/guide.yml",
+  "from": "^  quests:\\r?\\n(    SLOT: 21)\\r?\\n(?:    .*\\r?\\n|\\r?\\n)+?(?=  killeffects:)",
+  "to": "  dungeon:\n    SLOT: 21\n    MATERIAL: LODESTONE\n    TITLE: \"&#FCE300&lDUNGEONS\"\n    LORE:\n      - \"&7Adventure\"\n      - \"\"\n      - \"&#FCE300Information\"\n      - \"&fBeat three dungeons\"\n      - \"&fand win relics.\"\n      - \"\"\n      - \"&#FCE300▶ &#FCE300&l&nCLICK&r &#FCE300to Open\"\n    ACTIONS:\n      - \"[sound] minecraft:ui.button.click volume=1 pitch=1\"\n      - \"[close]\"\n      - \"[command] dungeon\"\n\n"
+ },
+ {
+  "replace": "/plugins/EconomyCore/economy/announcement/reminder.yml",
+  "from": "^  quests:\\r?\\n(?:    .*\\r?\\n|\\r?\\n)+?(?=  sign:)",
+  "to": ""
+ },
+ {
+  "replace": "/plugins/FancyHolograms/holograms.yml",
+  "from": "&fClick or type &#FCE300/quests'",
+  "to": "&fClick or type &#FCE300/kit'"
+ },
+ {
+  "replace": "/plugins/FancyHolograms/holograms.yml",
+  "from": "- '&#00A4FC&lQUESTS'",
+  "to": "- '&#00FC00&lKITS'"
+ },
+ {
+  "replace": "/plugins/FancyHolograms/holograms.yml",
+  "from": "&fClick or type &#FCE300/stocks'",
+  "to": "&fClick or type &#FCE300/tags'"
+ },
+ {
+  "replace": "/plugins/FancyHolograms/holograms.yml",
+  "from": "- '&#00FC00&lSTOCKS'",
+  "to": "- '&#FCE300&lTAGS'"
+ }
+]
