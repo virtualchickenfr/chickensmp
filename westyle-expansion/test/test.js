@@ -1,0 +1,33 @@
+// needs a flat Paper server with WorldEdit + WorldGuard + PlaceholderAPI + packetevents; IN = console pipe, EXP = expansions folder, JAR = built jar
+const m=require('mineflayer'),fs=require('fs'),{Vec3}=require('vec3');const s=t=>new Promise(r=>setTimeout(r,t));
+const {IN,EXP,JAR,PORT=25597,SHOW}=process.env;const con=c=>fs.appendFileSync(IN,c+'\n');
+const bot=n=>new Promise(r=>{const b=m.createBot({host:'127.0.0.1',port:+PORT,username:n,auth:'offline',version:'1.21.11'});b.log=[];
+ b.on('message',(x,pos)=>{b.log.push({t:x.toString(),j:JSON.stringify(x.json),pos});if(SHOW)console.log('   ',n,pos,x.toMotd?x.toMotd():x.toString())});b.on('kicked',e=>console.log('kicked',n,e));b.once('spawn',()=>r(b))});
+(async()=>{let fail=0;const ok=(n,v)=>{console.log(v?'ok  ':'FAIL',n);if(!v)fail++};
+ const a=await bot('AdmBot');await s(6000);const p=await bot('Plain');await s(3000);
+ const last=b=>b.log.map(x=>x.t).join(' | ');const run=async(b,c,t=1500)=>{b.log=[];b.chat(c);await s(t);return b.log};
+ con('gamemode creative AdmBot');con('gamemode creative Plain');con('minecraft:tp AdmBot 0 -60 0');con('minecraft:tp Plain 3 -60 3');con('rg flag -w world __global__ build deny');await s(2500);
+ const dig=async()=>{p.log=[];const b=p.blockAt(p.entity.position.offset(0,-1,0).floored());p._client.write('block_dig',{status:0,location:b.position,face:1,sequence:1});await s(1200);return p.log};
+ fs.rmSync(EXP+'/ChickenWeStyleExpansion.jar',{force:true});con('papi reload');await s(4000);
+ let l=await dig();ok('before: '+last(p),l.some(x=>/Hey!/.test(x.t)));
+ fs.copyFileSync(JAR,EXP+'/ChickenWeStyleExpansion.jar');
+ for(const round of [1,2]){con('papi reload');await s(5000);
+  l=await dig();ok(round+' deny: '+last(p)+' '+(l[0]&&l[0].pos),l.length===1&&l[0].t==="You can't break that block here."&&l[0].pos==='game_info');
+  l=await run(a,'//pos1 0,-60,'+(round-1));ok(round+' pos1: '+last(a),/^WORLDEDIT » .*First position/.test(last(a))&&/FCE300/i.test(l[0].j)&&!/light_purple/.test(l[0].j));
+  await run(a,'//pos2 4,-58,'+(round+3));
+  l=await run(a,'//set stone');ok(round+' set: '+last(a),/^WORLDEDIT » /.test(last(a))&&/blocks|completed/i.test(last(a)));
+  await run(a,'//undo');ok(round+' undo: '+last(a),/^WORLDEDIT » /.test(last(a)));
+  await run(a,'//set nonsense_block');ok(round+' error: '+last(a),!/WORLD/.test(last(a))&&/"red"|FF5555/i.test(a.log[0].j));
+  await run(a,'//size');ok(round+' size: '+last(a),/^WORLDEDIT » /.test(last(a))&&last(a).split('»').length===2);
+  await run(a,'/rg define test'+round);ok(round+' rg define: '+last(a),/WORLDGUARD » /.test(last(a))&&!/light_purple/.test(a.log.map(x=>x.j).join()));
+  await run(a,'/rg flag test'+round+' pvp deny');ok(round+' rg flag: '+last(a),/^WORLDGUARD » /.test(last(a)));
+  await run(a,'/rg info test'+round);ok(round+' rg info: '+last(a),a.log.length>0&&!/light_purple|dark_purple/.test(a.log.map(x=>x.j).join()));
+  await run(a,'/rg remove test'+round);ok(round+' rg remove: '+last(a),/^WORLDGUARD » /.test(last(a)));
+  await run(a,'/rg bypass');await run(a,'/rg bypass');ok(round+' rg bypass: '+last(a),/^WORLDGUARD » /.test(last(a)));
+  await run(a,'//help');ok(round+' help '+a.log.length,a.log.length>0);
+  await run(a,'//schem list');console.log('     schem list: '+last(a));}
+ con('rg define -w world closed');con('rg flag -w world __global__ -e build');
+ console.log('log: '+fs.readFileSync(process.env.LOG,'utf8').split('\n').filter(x=>/ChickenWeStyle|Exception/.test(x)).slice(0,5).join('\n'));
+ ok('both still connected',!!a.entity&&!!p.entity);
+ con('papi unregister chickenwestyle');fs.rmSync(EXP+'/ChickenWeStyleExpansion.jar');con('papi reload');await s(4000);con('rg flag -w world __global__ build deny');await s(600);l=await dig();ok('put back: '+last(p),l.some(x=>/Hey!/.test(x.t)));con('rg flag -w world __global__ build');
+ console.log(fail?fail+' FAILED':'ALL PASSED');process.exit(fail)})();

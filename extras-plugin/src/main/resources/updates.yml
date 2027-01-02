@@ -2,6 +2,15 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2027-01-02a"
+    title: "CLEANER MESSAGES"
+    date: "2 January 2027"
+    entries:
+      - icon: shield
+        name: "PROTECTED AREAS"
+        text:
+          - "If you can't do something at spawn, the note now"
+          - "shows above your hotbar instead of filling the chat."
   - id: "2027-01-01c"
     title: "PLANT GROWTH"
     date: "1 January 2027"
