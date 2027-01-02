@@ -1,182 +1,67 @@
-run 53333542129 – partner rank: formats
+run 53333626590 – partner rank: LuckPerms
 
-[17:41:03] server state: running, ram 5.7 GB, disk 66.1 GB
-[17:41:03] read /plugins/EconomyCore/economy/chat/chat.yml (3035 chars, grep (^ {2,8}["A-Za-z._-]+:|FORMAT))
+[17:41:52] server state: running, ram 5.8 GB, disk 66.1 GB
+[17:41:52] read /plugins/EconomyCore/economy/chat/chat.yml (0 chars, grep partner)
 -----8<-----
-  JOIN-LEAVE:
-    ENABLE-JOIN-MESSAGES: true
-    JOIN-MESSAGE: "&8[&a+&8] &7%player%"
-    LEAVE-MESSAGE: "&8[&4-&8] &7%player%"
-  FIRST-JOIN-MESSAGE:
-    ENABLED: true
-    LINES:
-  # Format of a chat message, per LuckPerms primary group. The section named like the
-  #   %tag%      the tag the player has equipped in /tags, wrapped in placeholder.format
-  GROUPS:
-    chickensmp:
-      FORMAT: "&#00A4FC&lC&#16ABFC&lH&#2CB2FC&lI&#42B9FD&lC&#58C0FD&lK&#6EC7FD&lE&#84CEFD&lN&#8FD3FE&lS&#98D8FE&lM&#A0DCFE&lP &r%name% &8» &f%message%"
-    owner:
-      FORMAT: "&#1EB8E9&lᴏᴡɴᴇʀ &#1EB8E9&l☬ &r%name% &8» &d%message%"
-    admin:
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "manager":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "dev":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "socialmedia":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "sr.mod":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "mod":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "jr.mod":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "sr.helper":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "helper":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "jr.helper":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "famous":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "builder":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "designer":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "servermedia":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "media":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "token":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "booster":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "prestige":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "titan":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "elite":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "hero":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "supreme":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    "core":
-      FORMAT: "%prefix%%name% &8» &7%message%"
-      FORMAT: "%prefix%%name% &8» &7%message%"
-    default:
-      FORMAT: "%prefix%&7%name% &8» &7%message%"
-  LANGUAGE-FILTER:
-    ENABLED: true
-    ALLOWED-ALPHABETS:
-    BLOCK-MESSAGE: "&cYour message contains characters that are not allowed on this server."
-  ANTI-REPEAT:
-    ENABLED: true
-    BLOCK-MESSAGE: "&cDon't send the same message twice in a row."
-  PING:
-    ENABLED: true
-    HIGHLIGHT: "&#FCE300@%player%"
-    SOUND: "minecraft:entity.experience_orb.pickup|1.0|1.0"
-  IGNORE:
-    ENABLED: true
-    MESSAGES:
-      USAGE-IGNORE:   "&#FC0000Usage: /ignore <player>"
-      USAGE-UNIGNORE: "&#FC0000Usage: /unignore <player>"
-      SELF:           "&#FC0000You cannot ignore yourself."
-      NOT-FOUND:      "&#FC0000Player not found."
-      NOW-IGNORING:   "&#00A4FC&lIGNORE &r&7» &fYou are now ignoring &#FCE300%player%&f."
-      NO-LONGER:      "&#00A4FC&lIGNORE &r&7» &fYou are no longer ignoring &#FCE300%player%&f."
-      NOT-IGNORING:   "&#FC0000You are not ignoring &#FCE300%player%&#FC0000."
+
 -----8<-----
-[17:41:03] read /plugins/ChickenSMPAdmin/config.yml (1776 chars, grep symbol:)
+[17:41:52] read /plugins/ChickenSMPAdmin/config.yml (0 chars, grep partner)
 -----8<-----
-    hero:     { name: "Plus",     colors: "1EB8E9:00A4FC", symbol: "✦", item: DIAMOND }
-    elite:    { name: "Titan",    colors: "00FC99:00FC00", symbol: "❖", item: EMERALD }
-    titan:    { name: "Mythic",   colors: "FC00E3:A303F9", symbol: "✺", item: NETHERITE_INGOT }
-    prestige: { name: "Immortal", colors: "FCE300:FC0000", symbol: "♛", item: NETHER_STAR }
-    jr-helper: { group: jr.helper, name: "Jr. Helper", colors: "00FC00", symbol: "✚", item: WOODEN_SWORD }
-    helper:    { name: "Helper",     colors: "00FC00", symbol: "✚", item: STONE_SWORD }
-    sr-helper: { group: sr.helper, name: "Sr. Helper", colors: "00FC00", symbol: "✚", item: GOLDEN_SWORD }
-    jr-mod:    { group: jr.mod, name: "Jr. Mod",    colors: "00A4FC", symbol: "⚔", item: COPPER_SWORD }
-    mod:       { name: "Mod",        colors: "00A4FC", symbol: "⚔", item: IRON_SWORD }
-    sr-mod:    { group: sr.mod, name: "Sr. Mod",    colors: "00A4FC", symbol: "⚔", item: DIAMOND_SWORD }
-    admin:     { name: "Admin",      colors: "FC0000", symbol: "⚡", item: NETHERITE_SWORD }
-    manager:   { name: "Manager",    colors: "A303F9", symbol: "✪", item: MACE }
-    booster:      { name: "Booster",      colors: "FC00E3", symbol: "❤", item: PINK_DYE }
-    media:        { name: "Media",        colors: "FC00E3", symbol: "▶", item: PAINTING }
-    famous:       { name: "Famous",       colors: "FC00E3", symbol: "★", item: NETHER_STAR }
-    builder:      { name: "Builder",      colors: "00FC99", symbol: "⚒", item: BRICKS }
-    designer:     { name: "Designer",     colors: "FCE300", symbol: "✿", item: BRUSH }
-    servermedia:  { name: "Server Media", colors: "FF6ED8:8A5CFF", symbol: "✦", item: ITEM_FRAME }
-    socialmedia:  { name: "Social Media", colors: "FC00E3", symbol: "✎", item: WRITABLE_BOOK }
+
 -----8<-----
-[17:41:04] read /plugins/ChickenSMPTabGroups/config.yml (895 chars, grep .)
+[17:41:53] read /plugins/ChickenSMPTabGroups/config.yml (0 chars, grep partner)
 -----8<-----
-# Tab list categories. One header per rank, shown only while at least one
-# player of that rank is online (and visible to the viewer).
-refresh-ticks: 20
-# Text of a header. %prefix% = the LuckPerms prefix of the group (or the text below), %count% = players.
-header-format: '%prefix%&7(%count%)'
-# Ranks from top to bottom. Value = header text, '' = use the group's LuckPerms prefix.
-ranks:
-  chickensmp: ''
-  owner: ''
-  manager: ''
-  dev: ''
-  admin: ''
-  sr.mod: ''
-  socialmedia: ''
-  mod: ''
-  jr.mod: ''
-  sr.helper: ''
-  helper: ''
-  jr.helper: ''
-  famous: ''
-  builder: ''
-  designer: ''
-  servermedia: ''
-  media: ''
-  token: ''
-  booster: ''
-  prestige: ''
-  titan: ''
-  elite: ''
-  hero: ''
-  default: '&#AAAAAA&lMEMBER '
-# Old groups that count as another rank
-aliases:
-  supreme: titan
-  core: elite
-  '+': hero
-# Ping bars shown next to a header
-header-latency: 0
-empty-latency: -1
+
 -----8<-----
-[17:41:04] read /plugins/ChickenSMPSign/config.yml (1013 chars, grep group:)
+[17:41:53] read /plugins/ChickenSMPSign/config.yml (0 chars, grep partner)
 -----8<-----
-  - {group: owner, colors: "#1EB8E9"}
-  - {group: manager, colors: "#A303F9"}
-  - {group: dev, colors: "#00A4FC"}
-  - {group: admin, colors: "#FC0000"}
-  - {group: socialmedia, colors: "#FC00E3"}
-  - {group: sr.mod, colors: "#00A4FC"}
-  - {group: mod, colors: "#00A4FC"}
-  - {group: jr.mod, colors: "#00A4FC"}
-  - {group: sr.helper, colors: "#00FC00"}
-  - {group: helper, colors: "#00FC00"}
-  - {group: jr.helper, colors: "#00FC00"}
-  - {group: famous, colors: "#FC00E3"}
-  - {group: builder, colors: "#00FC99"}
-  - {group: designer, colors: "#FCE300"}
-  - {group: servermedia, colors: "#FC0000"}
-  - {group: media, colors: "#FC0000"}
-  - {group: booster, colors: "#FC00E3"}
-  - {group: prestige, colors: "#F97603"}
-  - {group: titan, colors: "#A303F9"}
-  - {group: elite, colors: "#00FC00"}
-  - {group: hero, colors: "#00A4FC"}
-  - {group: supreme, colors: "#ffffff:#ffc31c:#ff9900"}
-  - {group: core, colors: "#ffffff:#8c8c8c"}
-  - {group: "+", colors: "#ffffff:#99daed"}
-  - {group: default, colors: "#aaaaaa"}
+
 -----8<-----
+[17:41:55] > lp export partner-before-2027-01-02 --without-users
+    lp export partner-before-2027-01-02 --without-users
+    [18:41:53 INFO]: [LP] EXPORT > Gathering group data...
+    [18:41:53 INFO]: [LP] EXPORT > Gathering track data...
+    [18:41:53 INFO]: [LP] EXPORT > Finished gathering data, writing file...
+    [18:41:53 INFO]: [LP] Successfully exported to /home/container/plugins/LuckPerms/partner-before-2027-01-02.json.gz.
+    [18:41:54 INFO]: Named entity Spider['Shroom Crawler'/211022, uuid='5c9ef39e-a00f-4a2c-a15d-ecacd1413d16', l='ServerLevel[chickensmp_dungeons]', x=108.78, y=50.00, z=116.36, cpos=[6, 7], tl=1218, v=true] died: Shroom Crawler was slain by DuckWhitAKnife
+    [18:41:54 INFO]: Named entity Skeleton['Mycel Archer'/211011, uuid='682f125d-dfe3-479c-a85f-5b1becea2d35', l='ServerLevel[chickensmp_dungeons]', x=97.54, y=49.00, z=121.06, cpos=[6, 7], tl=1227, v=true] died: Mycel Archer was slain by LuxFyl
+[17:41:56] > lp creategroup partner 13 Partner
+    [18:41:55 INFO]: Named entity Skeleton['Cave Archer'/215256, uuid='1564645b-169b-41fe-a9de-309e9ddb8a05', l='ServerLevel[chickensmp_dungeons]', x=142.54, y=48.00, z=150.87, cpos=[8, 9], tl=220, v=true] died: Cave Archer was slain by oJosel
+    lp creategroup partner 13 Partner
+    [18:41:55 INFO]: [LP] partner was successfully created.
+[17:41:58] > lp group partner setweight 13
+    lp group partner setweight 13
+    [18:41:56 INFO]: [LP] Set weight to 13 for group partner (Partner).
+[17:42:00] > lp group partner setdisplayname Partner
+    lp group partner setdisplayname Partner
+    [18:41:58 INFO]: [LP] partner already has a display name of Partner.
+    [18:41:58 INFO]: Named entity Spider['Shroom Crawler'/211018, uuid='fdb1079e-efc0-4ff0-a239-adaa6578158a', l='ServerLevel[chickensmp_dungeons]', x=96.97, y=49.40, z=125.28, cpos=[6, 7], tl=1304, v=true] died: Shroom Crawler was slain by DuckWhitAKnife
+[17:42:01] > lp group partner parent set elite
+    lp group partner parent set elite
+    [18:42:00 INFO]: [LP] partner (Partner) had their existing parent groups cleared, and now only inherits elite in context global.
+[17:42:03] > lp group partner meta setprefix 13 "&#00FC99&lPARTNER ❂ &r"
+    lp group partner meta setprefix 13 "&#00FC99&lPARTNER ❂ &r"
+    [18:42:01 INFO]: [LP] partner (Partner) had prefix 'PARTNER ❂ ' set at a priority of 13 in context global.
+[17:42:05] > lp group partner meta set npcrank "<#00FC99><b>PARTNER ❂</b> "
+    lp group partner meta set npcrank "<#00FC99><b>PARTNER ❂</b> "
+    [18:42:03 INFO]: [LP] Set meta key 'npcrank' to 'PARTNER ❂ ' for partner (Partner) in context global.
+[17:42:06] > lp group partner meta set scorerank "&#00FC99&lPARTNER ❂"
+    lp group partner meta set scorerank "&#00FC99&lPARTNER ❂"
+    [18:42:05 INFO]: [LP] Set meta key 'scorerank' to 'PARTNER ❂' for partner (Partner) in context global.
+    execute in minecraft:overworld run forceload add 4368 528 4447 607
+    [18:42:06 INFO]: Marked 25 chunks in minecraft:overworld from [273, 33] to [277, 37] to be force loaded
+[17:42:08] > lp group partner info
+    execute in minecraft:overworld run execute if block 4379 44 535 cactus run setblock 4379 45 535 cactus
+    lp group partner info
+    [18:42:06 INFO]: [LP] > Group Info: partner
+    [18:42:06 INFO]: [LP] - Display Name: Partner
+    [18:42:06 INFO]: [LP] - Weight: 13
+    [18:42:06 INFO]: [LP] - Parent Groups:
+    [18:42:06 INFO]: [LP]     > elite 
+    [18:42:06 INFO]: [LP] - Contextual Data: (mode: server)
+    [18:42:06 INFO]: [LP]     Prefix: "PARTNER ❂ "
+    [18:42:06 INFO]: [LP]     Suffix: "%economy_tag%"
+    [18:42:06 INFO]: [LP]     Meta: (default=true) (npcrank=PARTNER ❂ ) (npcrank=TITAN ❖ ) (npcrank=PLUS ✦ ) (npcrank=MEMBER ) (weight=13) (scorerank=PARTNER ❂) (scorerank=TITAN ❖) (scorerank=PLUS ✦) (scorerank=MEMBER)
+    execute in minecraft:overworld run execute if block 4383 44 539 cactus run setblock 4383 45 539 cactus
+    execute in minecraft:overworld run execute if block 4395 44 545 cactus run setblock 4395 45 545 cactus
+[17:42:12] not seen within 4s: ~never~
