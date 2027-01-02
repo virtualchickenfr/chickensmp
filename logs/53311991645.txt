@@ -1,0 +1,292 @@
+run 53311991645 – protection flags, message style
+
+[14:40:24] server state: running, ram 6.6 GB, disk 66.1 GB
+[14:40:26] > rg flag -w Spawn2 spawn water-flow deny
+    rg flag -w Spawn2 spawn water-flow deny
+    [15:40:25 INFO]: Region flag water-flow set on 'spawn' to 'DENY'.
+    [15:40:25 INFO]: (Current flags: water-flow: DENY, invincible: ALLOW, wind-charge-burst: DENY, enderman-grief: DENY, pvp: DENY, tnt: DENY, chest-access: ALLOW, sleep: DENY, lighter: DENY, fall-damage: DENY, potion-splash: ALLOW, use: ALLOW, use-anvil: DENY, respawn-anchors: DENY, ride: DENY, vehicle-place: DENY)
+[14:40:28] > rg flag -w Spawn2 spawn lava-flow deny
+    rg flag -w Spawn2 spawn lava-flow deny
+    [15:40:27 INFO]: Region flag lava-flow set on 'spawn' to 'DENY'.
+    [15:40:27 INFO]: (Current flags: water-flow: DENY, invincible: ALLOW, wind-charge-burst: DENY, enderman-grief: DENY, pvp: DENY, tnt: DENY, chest-access: ALLOW, sleep: DENY, lighter: DENY, fall-damage: DENY, potion-splash: ALLOW, lava-flow: DENY, use: ALLOW, use-anvil: DENY, respawn-anchors: DENY, ride: DENY, vehicle-place: DENY)
+[14:40:30] > rg flag -w Spawn2 spawn lava-fire deny
+    [15:40:28 INFO]: Named entity MagmaCube['Magma Blob'/887427, uuid='b95c7feb-4b49-4a3e-8ca6-9daa823bbbb2', l='ServerLevel[chickensmp_dungeons]', x=161.46, y=39.16, z=541.53, cpos=[10, 33], tl=507, v=true] died: Magma Blob was slain by SaviPavi
+    rg flag -w Spawn2 spawn lava-fire deny
+    [15:40:28 INFO]: Region flag lava-fire set on 'spawn' to 'DENY'.
+    [15:40:28 INFO]: (Current flags: water-flow: DENY, invincible: ALLOW, wind-charge-burst: DENY, enderman-grief: DENY, pvp: DENY, tnt: DENY, chest-access: ALLOW, sleep: DENY, lighter: DENY, fall-damage: DENY, potion-splash: ALLOW, lava-flow: DENY, lava-fire: DENY, use: ALLOW, use-anvil: DENY, respawn-anchors: DENY, ride: DENY, vehicle-place: DENY)
+    [15:40:29 INFO]: Named entity MagmaCube['Magma Blob'/887431, uuid='4c4aa4c5-06c1-406a-ba04-40ed80008188', l='ServerLevel[chickensmp_dungeons]', x=127.56, y=38.00, z=552.99, cpos=[7, 34], tl=523, v=true] died: Magma Blob was slain by DuckWhitAKnife
+[14:40:32] > rg flag -w Spawn2 spawn fire-spread deny
+    rg flag -w Spawn2 spawn fire-spread deny
+    [15:40:30 INFO]: Region flag fire-spread set on 'spawn' to 'DENY'.
+    [15:40:30 INFO]: (Current flags: water-flow: DENY, invincible: ALLOW, wind-charge-burst: DENY, enderman-grief: DENY, pvp: DENY, tnt: DENY, chest-access: ALLOW, fire-spread: DENY, sleep: DENY, lighter: DENY, fall-damage: DENY, potion-splash: ALLOW, lava-flow: DENY, lava-fire: DENY, use: ALLOW, use-anvil: DENY, respawn-anchors: DENY, ride: DENY, vehicle-place: DENY)
+[14:40:33] > rg flag -w Spawn2 spawn creeper-explosion deny
+    rg flag -w Spawn2 spawn creeper-explosion deny
+    [15:40:32 INFO]: Region flag creeper-explosion set on 'spawn' to 'DENY'.
+    [15:40:32 INFO]: (Current flags: water-flow: DENY, invincible: ALLOW, wind-charge-burst: DENY, enderman-grief: DENY, pvp: DENY, tnt: DENY, chest-access: ALLOW, fire-spread: DENY, sleep: DENY, lighter: DENY, fall-damage: DENY, potion-splash: ALLOW, lava-flow: DENY, lava-fire: DENY, use: ALLOW, use-anvil: DENY, respawn-anchors: DENY, creeper-explosion: DENY, ride: DENY, vehicle-place: DENY)
+[14:40:35] > rg flag -w Spawn2 spawn ghast-fireball deny
+    rg flag -w Spawn2 spawn ghast-fireball deny
+    [15:40:33 INFO]: Region flag ghast-fireball set on 'spawn' to 'DENY'.
+    [15:40:33 INFO]: (Current flags: water-flow: DENY, invincible: ALLOW, wind-charge-burst: DENY, enderman-grief: DENY, pvp: DENY, tnt: DENY, chest-access: ALLOW, fire-spread: DENY, sleep: DENY, lighter: DENY, fall-damage: DENY, potion-splash: ALLOW, lava-flow: DENY, lava-fire: DENY, use: ALLOW, use-anvil: DENY, respawn-anchors: DENY, creeper-explosion: DENY, ghast-fireball: DENY, ride: DENY, vehicle-place: DENY)
+[14:40:37] > rg flag -w Spawn2 spawn wither-damage deny
+    rg flag -w Spawn2 spawn wither-damage deny
+    [15:40:35 INFO]: Region flag wither-damage set on 'spawn' to 'DENY'.
+    [15:40:35 INFO]: (Current flags: water-flow: DENY, invincible: ALLOW, wind-charge-burst: DENY, enderman-grief: DENY, pvp: DENY, tnt: DENY, chest-access: ALLOW, fire-spread: DENY, sleep: DENY, lighter: DENY, fall-damage: DENY, potion-splash: ALLOW, lava-flow: DENY, lava-fire: DENY, use: ALLOW, use-anvil: DENY, respawn-anchors: DENY, wither-damage: DENY, creeper-explosion: DENY, ghast-fireball: DENY, ride: DENY, vehicle-place: DENY)
+    [15:40:35 INFO]: Leogaus123 issued server command: /baltop
+[14:40:38] > rg flag -w Spawn2 spawn enderdragon-block-damage deny
+    rg flag -w Spawn2 spawn enderdragon-block-damage deny
+    [15:40:37 INFO]: Region flag enderdragon-block-damage set on 'spawn' to 'DENY'.
+    [15:40:37 INFO]: (Current flags: water-flow: DENY, invincible: ALLOW, wind-charge-burst: DENY, enderman-grief: DENY, pvp: DENY, tnt: DENY, chest-access: ALLOW, fire-spread: DENY, enderdragon-block-damage: DENY, sleep: DENY, lighter: DENY, fall-damage: DENY, potion-splash: ALLOW, lava-flow: DENY, lava-fire: DENY, use: ALLOW, use-anvil: DENY, respawn-anchors: DENY, wither-damage: DENY, creeper-explosion: DENY, ghast-fireball: DENY, ride: DENY, vehicle-place: DENY)
+[14:40:40] > rg flag -w Spawn2 spawn vehicle-destroy deny
+    rg flag -w Spawn2 spawn vehicle-destroy deny
+    [15:40:38 INFO]: Region flag vehicle-destroy set on 'spawn' to 'DENY'.
+    [15:40:38 INFO]: (Current flags: water-flow: DENY, invincible: ALLOW, wind-charge-burst: DENY, enderman-grief: DENY, pvp: DENY, tnt: DENY, chest-access: ALLOW, fire-spread: DENY, enderdragon-block-damage: DENY, sleep: DENY, lighter: DENY, fall-damage: DENY, potion-splash: ALLOW, lava-flow: DENY, lava-fire: DENY, use: ALLOW, use-anvil: DENY, respawn-anchors: DENY, wither-damage: DENY, creeper-explosion: DENY, ghast-fireball: DENY, vehicle-destroy: DENY, ride: DENY, vehicle-place: DENY)
+    [15:40:39 INFO]: Named entity MagmaCube['Magma Blob'/887429, uuid='b9a2e13e-3cfe-4547-a6b8-7598957dd9fc', l='ServerLevel[chickensmp_dungeons]', x=116.00, y=40.00, z=544.22, cpos=[7, 34], tl=723, v=true] died: Magma Blob was slain by DuckWhitAKnife
+[14:40:42] > rg flag -w Spawn2 spawn item-frame-rotation deny
+    rg flag -w Spawn2 spawn item-frame-rotation deny
+    [15:40:40 INFO]: Region flag item-frame-rotation set on 'spawn' to 'DENY'.
+    [15:40:40 INFO]: (Current flags: water-flow: DENY, invincible: ALLOW, wind-charge-burst: DENY, enderman-grief: DENY, pvp: DENY, tnt: DENY, chest-access: ALLOW, fire-spread: DENY, enderdragon-block-damage: DENY, sleep: DENY, lighter: DENY, fall-damage: DENY, item-frame-rotation: DENY, potion-splash: ALLOW, lava-flow: DENY, lava-fire: DENY, use: ALLOW, use-anvil: DENY, respawn-anchors: DENY, wither-damage: DENY, creeper-explosion: DENY, ghast-fireball: DENY, vehicle-destroy: DENY, ride: DENY, vehicle-place: DENY)
+    [15:40:42 INFO]: [WorldGuard] Region data changes made in 'Spawn2' have been background saved
+[14:40:43] > rg flag -w Spawn2 spawn entity-item-frame-destroy deny
+    rg flag -w Spawn2 spawn entity-item-frame-destroy deny
+    [15:40:42 INFO]: Region flag entity-item-frame-destroy set on 'spawn' to 'DENY'.
+    [15:40:42 INFO]: (Current flags: water-flow: DENY, invincible: ALLOW, wind-charge-burst: DENY, enderman-grief: DENY, pvp: DENY, tnt: DENY, chest-access: ALLOW, fire-spread: DENY, enderdragon-block-damage: DENY, sleep: DENY, lighter: DENY, fall-damage: DENY, item-frame-rotation: DENY, potion-splash: ALLOW, lava-flow: DENY, lava-fire: DENY, use: ALLOW, use-anvil: DENY, respawn-anchors: DENY, wither-damage: DENY, creeper-explosion: DENY, ghast-fireball: DENY, entity-item-frame-destroy: DENY, vehicle-destroy: DENY, ride: DENY, vehicle-place: DENY)
+[14:40:45] > rg flag -w Spawn2 spawn entity-painting-destroy deny
+    rg flag -w Spawn2 spawn entity-painting-destroy deny
+    [15:40:44 INFO]: Region flag entity-painting-destroy set on 'spawn' to 'DENY'.
+    [15:40:44 INFO]: (Current flags: water-flow: DENY, invincible: ALLOW, wind-charge-burst: DENY, enderman-grief: DENY, pvp: DENY, tnt: DENY, chest-access: ALLOW, fire-spread: DENY, enderdragon-block-damage: DENY, sleep: DENY, entity-painting-destroy: DENY, lighter: DENY, fall-damage: DENY, item-frame-rotation: DENY, potion-splash: ALLOW, lava-flow: DENY, lava-fire: DENY, use: ALLOW, use-anvil: DENY, respawn-anchors: DENY, wither-damage: DENY, creeper-explosion: DENY, ghast-fireball: DENY, entity-item-frame-destroy: DENY, vehicle-destroy: DENY, ride: DENY, vehicle-place: DENY)
+[14:40:47] > rg flag -w Spawn2 spawn frosted-ice-form deny
+    rg flag -w Spawn2 spawn frosted-ice-form deny
+    [15:40:45 INFO]: Region flag frosted-ice-form set on 'spawn' to 'DENY'.
+    [15:40:45 INFO]: (Current flags: water-flow: DENY, invincible: ALLOW, wind-charge-burst: DENY, enderman-grief: DENY, pvp: DENY, tnt: DENY, frosted-ice-form: DENY, chest-access: ALLOW, fire-spread: DENY, enderdragon-block-damage: DENY, sleep: DENY, entity-painting-destroy: DENY, lighter: DENY, fall-damage: DENY, item-frame-rotation: DENY, potion-splash: ALLOW, lava-flow: DENY, lava-fire: DENY, use: ALLOW, use-anvil: DENY, respawn-anchors: DENY, wither-damage: DENY, creeper-explosion: DENY, ghast-fireball: DENY, entity-item-frame-destroy: DENY, vehicle-destroy: DENY, ride: DENY, vehicle-place: DENY)
+    [15:40:46 INFO]: Named entity Blaze['Ember'/887423, uuid='1b01f400-ff8e-4ffc-8796-8ddeabef2774', l='ServerLevel[chickensmp_dungeons]', x=114.70, y=41.42, z=548.98, cpos=[7, 34], tl=857, v=true] died: Ember was slain by DuckWhitAKnife
+[14:40:48] > rg flag -w Spawn2 __global__ leaf-decay deny
+    rg flag -w Spawn2 __global__ leaf-decay deny
+    [15:40:47 INFO]: Region flag leaf-decay set on '__global__' to 'DENY'.
+    [15:40:47 INFO]: (Current flags: leaf-decay: DENY, mob-spawning: DENY)
+[14:40:50] > rg flag -w Spawn2 __global__ fire-spread deny
+    rg flag -w Spawn2 __global__ fire-spread deny
+    [15:40:49 INFO]: Region flag fire-spread set on '__global__' to 'DENY'.
+    [15:40:49 INFO]: (Current flags: leaf-decay: DENY, fire-spread: DENY, mob-spawning: DENY)
+[14:40:52] > rg flag -w Spawn2 __global__ lava-fire deny
+    rg flag -w Spawn2 __global__ lava-fire deny
+    [15:40:50 INFO]: Region flag lava-fire set on '__global__' to 'DENY'.
+    [15:40:50 INFO]: (Current flags: leaf-decay: DENY, fire-spread: DENY, lava-fire: DENY, mob-spawning: DENY)
+    [15:40:51 INFO]: Named entity Blaze['Ember'/887426, uuid='0e348f22-fc1c-466a-993b-76a04f579436', l='ServerLevel[chickensmp_dungeons]', x=114.92, y=39.00, z=528.30, cpos=[7, 33], tl=968, v=true] died: Ember was slain by DuckWhitAKnife
+[14:40:54] > rg flag -w Spawn2 __global__ ice-melt deny
+    rg flag -w Spawn2 __global__ ice-melt deny
+    [15:40:52 INFO]: Region flag ice-melt set on '__global__' to 'DENY'.
+    [15:40:52 INFO]: (Current flags: leaf-decay: DENY, ice-melt: DENY, fire-spread: DENY, lava-fire: DENY, mob-spawning: DENY)
+[14:40:55] > rg flag -w Spawn2 __global__ snow-melt deny
+    rg flag -w Spawn2 __global__ snow-melt deny
+    [15:40:54 INFO]: Region flag snow-melt set on '__global__' to 'DENY'.
+    [15:40:54 INFO]: (Current flags: leaf-decay: DENY, snow-melt: DENY, ice-melt: DENY, fire-spread: DENY, lava-fire: DENY, mob-spawning: DENY)
+[14:40:57] > rg flag -w Spawn2 __global__ snow-fall deny
+    rg flag -w Spawn2 __global__ snow-fall deny
+    [15:40:55 INFO]: Region flag snow-fall set on '__global__' to 'DENY'.
+    [15:40:55 INFO]: (Current flags: leaf-decay: DENY, snow-melt: DENY, ice-melt: DENY, fire-spread: DENY, lava-fire: DENY, snow-fall: DENY, mob-spawning: DENY)
+[14:40:59] > rg flag -w Spawn2 __global__ block-trampling deny
+    rg flag -w Spawn2 __global__ block-trampling deny
+    [15:40:57 INFO]: Region flag block-trampling set on '__global__' to 'DENY'.
+    [15:40:57 INFO]: (Current flags: leaf-decay: DENY, snow-melt: DENY, block-trampling: DENY, ice-melt: DENY, fire-spread: DENY, lava-fire: DENY, snow-fall: DENY, mob-spawning: DENY)
+[14:41:00] > rg flag -w Spawn2 __global__ soil-dry deny
+    rg flag -w Spawn2 __global__ soil-dry deny
+    [15:40:59 INFO]: Region flag soil-dry set on '__global__' to 'DENY'.
+    [15:40:59 INFO]: (Current flags: leaf-decay: DENY, snow-melt: DENY, block-trampling: DENY, ice-melt: DENY, fire-spread: DENY, soil-dry: DENY, lava-fire: DENY, snow-fall: DENY, mob-spawning: DENY)
+[14:41:02] > rg flag -w Spawn2 __global__ vine-growth deny
+    [15:41:00 INFO]: Leogaus123 issued server command: /home
+    rg flag -w Spawn2 __global__ vine-growth deny
+    [15:41:00 INFO]: Region flag vine-growth set on '__global__' to 'DENY'.
+    [15:41:00 INFO]: (Current flags: leaf-decay: DENY, vine-growth: DENY, snow-melt: DENY, block-trampling: DENY, ice-melt: DENY, fire-spread: DENY, soil-dry: DENY, lava-fire: DENY, snow-fall: DENY, mob-spawning: DENY)
+[14:41:04] > rg flag -w Spawn2 __global__ copper-fade deny
+    rg flag -w Spawn2 __global__ copper-fade deny
+    [15:41:02 INFO]: Region flag copper-fade set on '__global__' to 'DENY'.
+    [15:41:02 INFO]: (Current flags: leaf-decay: DENY, vine-growth: DENY, snow-melt: DENY, block-trampling: DENY, ice-melt: DENY, fire-spread: DENY, soil-dry: DENY, copper-fade: DENY, lava-fire: DENY, snow-fall: DENY, mob-spawning: DENY)
+[14:41:05] > rg flag -w Spawn2 __global__ coral-fade deny
+    rg flag -w Spawn2 __global__ coral-fade deny
+    [15:41:04 INFO]: Region flag coral-fade set on '__global__' to 'DENY'.
+    [15:41:04 INFO]: (Current flags: leaf-decay: DENY, coral-fade: DENY, vine-growth: DENY, snow-melt: DENY, block-trampling: DENY, ice-melt: DENY, fire-spread: DENY, soil-dry: DENY, copper-fade: DENY, lava-fire: DENY, snow-fall: DENY, mob-spawning: DENY)
+[14:41:07] > rg flag -w event_lobby __global__ use allow
+    rg flag -w event_lobby __global__ use allow
+    [15:41:06 INFO]: Region flag use set on '__global__' to 'ALLOW'.
+    [15:41:06 INFO]: (Current flags: use: ALLOW)
+[14:41:09] > rg flag -w event_lobby __global__ build deny
+    rg flag -w event_lobby __global__ build deny
+    [15:41:07 INFO]: WARNING: Setting this flag is not required for protection.
+    Setting this flag will completely override default protection, and apply to members, non-members, pistons, sand physics, and everything else that can modify blocks.
+    Only set this flag if you are sure you know what you are doing. See [this documentation page] for more info.
+    [15:41:07 INFO]: https://worldguard.enginehub.org/en/latest/regions/flags/#protection-related
+    [15:41:07 INFO]: Region flag build set on '__global__' to 'DENY'.
+    [15:41:07 INFO]: (Current flags: use: ALLOW, build: DENY)
+    [15:41:08 INFO]: Named entity Zombie['Cave Zombie'/891543, uuid='033a71ac-49d4-4be6-a775-d5cefd8d538c', l='ServerLevel[chickensmp_dungeons]', x=199.07, y=21.00, z=523.39, cpos=[12, 32], tl=40, v=true] died: Cave Zombie was slain by SaviPavi
+[14:41:10] > rg flag -w event_lobby __global__ pvp deny
+    rg flag -w event_lobby __global__ pvp deny
+    [15:41:09 INFO]: Region flag pvp set on '__global__' to 'DENY'.
+    [15:41:09 INFO]: (Current flags: pvp: DENY, use: ALLOW, build: DENY)
+[14:41:12] > rg flag -w event_lobby __global__ mob-spawning deny
+    [15:41:10 INFO]: Named entity Spider['Cave Spider'/891586, uuid='2f674e03-addd-4cc7-98db-4c278541c393', l='ServerLevel[chickensmp_dungeons]', x=168.49, y=38.00, z=503.14, cpos=[10, 31], tl=61, v=true] died: Cave Spider was burned to a crisp while fighting DuckWhitAKnife
+    rg flag -w event_lobby __global__ mob-spawning deny
+    [15:41:11 INFO]: Region flag mob-spawning set on '__global__' to 'DENY'.
+    [15:41:11 INFO]: (Current flags: pvp: DENY, use: ALLOW, mob-spawning: DENY, build: DENY)
+    [15:41:12 INFO]: [WorldGuard] Region data changes made in 'Spawn2' have been background saved
+    [15:41:12 INFO]: [WorldGuard] Region data changes made in 'event_lobby' have been background saved
+[14:41:14] > rg flag -w event_lobby __global__ water-flow deny
+    [15:41:12 INFO]: Leogaus123 issued server command: /home
+    rg flag -w event_lobby __global__ water-flow deny
+    [15:41:12 INFO]: Region flag water-flow set on '__global__' to 'DENY'.
+    [15:41:12 INFO]: (Current flags: water-flow: DENY, pvp: DENY, use: ALLOW, mob-spawning: DENY, build: DENY)
+    [15:41:13 INFO]: Named entity Spider['Cave Spider'/891542, uuid='7e9ad079-0f00-4ab4-87ea-16686a2b1a4c', l='ServerLevel[chickensmp_dungeons]', x=211.45, y=27.00, z=516.91, cpos=[13, 32], tl=133, v=true] died: Cave Spider was slain by SaviPavi
+[14:41:16] > rg flag -w event_lobby __global__ lava-flow deny
+    rg flag -w event_lobby __global__ lava-flow deny
+    [15:41:14 INFO]: Region flag lava-flow set on '__global__' to 'DENY'.
+    [15:41:14 INFO]: (Current flags: water-flow: DENY, pvp: DENY, lava-flow: DENY, use: ALLOW, mob-spawning: DENY, build: DENY)
+[14:41:17] > rg flag -w event_lobby __global__ leaf-decay deny
+    rg flag -w event_lobby __global__ leaf-decay deny
+    [15:41:16 INFO]: Region flag leaf-decay set on '__global__' to 'DENY'.
+    [15:41:16 INFO]: (Current flags: water-flow: DENY, leaf-decay: DENY, pvp: DENY, lava-flow: DENY, use: ALLOW, mob-spawning: DENY, build: DENY)
+    [15:41:17 INFO]: Named entity Skeleton['Cave Archer'/891541, uuid='89a70c60-3a59-4827-b975-29dc1a6dea27', l='ServerLevel[chickensmp_dungeons]', x=214.01, y=32.00, z=500.30, cpos=[13, 31], tl=209, v=true] died: Cave Archer was slain by SaviPavi
+[14:41:19] > rg flag -w event_lobby __global__ fire-spread deny
+    rg flag -w event_lobby __global__ fire-spread deny
+    [15:41:17 INFO]: Region flag fire-spread set on '__global__' to 'DENY'.
+    [15:41:17 INFO]: (Current flags: water-flow: DENY, leaf-decay: DENY, pvp: DENY, fire-spread: DENY, lava-flow: DENY, use: ALLOW, mob-spawning: DENY, build: DENY)
+[14:41:21] > rg flag -w event_lobby __global__ lava-fire deny
+    rg flag -w event_lobby __global__ lava-fire deny
+    [15:41:19 INFO]: Region flag lava-fire set on '__global__' to 'DENY'.
+    [15:41:19 INFO]: (Current flags: water-flow: DENY, leaf-decay: DENY, pvp: DENY, fire-spread: DENY, lava-flow: DENY, lava-fire: DENY, use: ALLOW, mob-spawning: DENY, build: DENY)
+[14:41:22] > rg flag -w event_lobby __global__ ice-melt deny
+    rg flag -w event_lobby __global__ ice-melt deny
+    [15:41:21 INFO]: Region flag ice-melt set on '__global__' to 'DENY'.
+    [15:41:21 INFO]: (Current flags: water-flow: DENY, leaf-decay: DENY, pvp: DENY, ice-melt: DENY, fire-spread: DENY, lava-flow: DENY, lava-fire: DENY, use: ALLOW, mob-spawning: DENY, build: DENY)
+[14:41:24] > rg flag -w event_lobby __global__ snow-melt deny
+    rg flag -w event_lobby __global__ snow-melt deny
+    [15:41:22 INFO]: Region flag snow-melt set on '__global__' to 'DENY'.
+    [15:41:22 INFO]: (Current flags: water-flow: DENY, leaf-decay: DENY, pvp: DENY, snow-melt: DENY, ice-melt: DENY, fire-spread: DENY, lava-flow: DENY, lava-fire: DENY, use: ALLOW, mob-spawning: DENY, build: DENY)
+[14:41:26] > rg flag -w event_lobby __global__ block-trampling deny
+    rg flag -w event_lobby __global__ block-trampling deny
+    [15:41:24 INFO]: Region flag block-trampling set on '__global__' to 'DENY'.
+    [15:41:24 INFO]: (Current flags: water-flow: DENY, leaf-decay: DENY, pvp: DENY, snow-melt: DENY, block-trampling: DENY, ice-melt: DENY, fire-spread: DENY, lava-flow: DENY, lava-fire: DENY, use: ALLOW, mob-spawning: DENY, build: DENY)
+[14:41:27] > rg flag -w event_lobby __global__ soil-dry deny
+    rg flag -w event_lobby __global__ soil-dry deny
+    [15:41:26 INFO]: Region flag soil-dry set on '__global__' to 'DENY'.
+    [15:41:26 INFO]: (Current flags: water-flow: DENY, leaf-decay: DENY, pvp: DENY, snow-melt: DENY, block-trampling: DENY, ice-melt: DENY, fire-spread: DENY, soil-dry: DENY, lava-flow: DENY, lava-fire: DENY, use: ALLOW, mob-spawning: DENY, build: DENY)
+[14:41:29] > rg flag -w event_lobby __global__ vine-growth deny
+    rg flag -w event_lobby __global__ vine-growth deny
+    [15:41:28 INFO]: Region flag vine-growth set on '__global__' to 'DENY'.
+    [15:41:28 INFO]: (Current flags: water-flow: DENY, leaf-decay: DENY, pvp: DENY, vine-growth: DENY, snow-melt: DENY, block-trampling: DENY, ice-melt: DENY, fire-spread: DENY, soil-dry: DENY, lava-flow: DENY, lava-fire: DENY, use: ALLOW, mob-spawning: DENY, build: DENY)
+[14:41:31] > rg flag -w event_lobby __global__ copper-fade deny
+    rg flag -w event_lobby __global__ copper-fade deny
+    [15:41:29 INFO]: Region flag copper-fade set on '__global__' to 'DENY'.
+    [15:41:29 INFO]: (Current flags: water-flow: DENY, leaf-decay: DENY, pvp: DENY, vine-growth: DENY, snow-melt: DENY, block-trampling: DENY, ice-melt: DENY, fire-spread: DENY, soil-dry: DENY, copper-fade: DENY, lava-flow: DENY, lava-fire: DENY, use: ALLOW, mob-spawning: DENY, build: DENY)
+    [15:41:30 INFO]: Leogaus123 issued server command: /home
+[14:41:32] > rg flag -w event_lobby __global__ coral-fade deny
+    rg flag -w event_lobby __global__ coral-fade deny
+    [15:41:31 INFO]: Region flag coral-fade set on '__global__' to 'DENY'.
+    [15:41:31 INFO]: (Current flags: water-flow: DENY, leaf-decay: DENY, coral-fade: DENY, pvp: DENY, vine-growth: DENY, snow-melt: DENY, block-trampling: DENY, ice-melt: DENY, fire-spread: DENY, soil-dry: DENY, copper-fade: DENY, lava-flow: DENY, lava-fire: DENY, use: ALLOW, mob-spawning: DENY, build: DENY)
+[14:41:34] > rg flag -w event_lobby __global__ chest-access deny
+    rg flag -w event_lobby __global__ chest-access deny
+    [15:41:33 INFO]: Region flag chest-access set on '__global__' to 'DENY'.
+    [15:41:33 INFO]: (Current flags: water-flow: DENY, leaf-decay: DENY, coral-fade: DENY, pvp: DENY, vine-growth: DENY, snow-melt: DENY, block-trampling: DENY, ice-melt: DENY, chest-access: DENY, fire-spread: DENY, soil-dry: DENY, copper-fade: DENY, lava-flow: DENY, lava-fire: DENY, use: ALLOW, mob-spawning: DENY, build: DENY)
+[14:41:36] > rg flag -w event_lobby __global__ vehicle-place deny
+    rg flag -w event_lobby __global__ vehicle-place deny
+    [15:41:34 INFO]: Region flag vehicle-place set on '__global__' to 'DENY'.
+    [15:41:34 INFO]: (Current flags: water-flow: DENY, leaf-decay: DENY, coral-fade: DENY, pvp: DENY, vine-growth: DENY, snow-melt: DENY, block-trampling: DENY, ice-melt: DENY, chest-access: DENY, fire-spread: DENY, soil-dry: DENY, copper-fade: DENY, lava-flow: DENY, lava-fire: DENY, use: ALLOW, mob-spawning: DENY, vehicle-place: DENY, build: DENY)
+[14:41:38] > rg flag -w event_lobby __global__ vehicle-destroy deny
+    rg flag -w event_lobby __global__ vehicle-destroy deny
+    [15:41:36 INFO]: Region flag vehicle-destroy set on '__global__' to 'DENY'.
+    [15:41:36 INFO]: (Current flags: water-flow: DENY, leaf-decay: DENY, coral-fade: DENY, pvp: DENY, vine-growth: DENY, snow-melt: DENY, block-trampling: DENY, ice-melt: DENY, chest-access: DENY, fire-spread: DENY, soil-dry: DENY, copper-fade: DENY, lava-flow: DENY, lava-fire: DENY, use: ALLOW, mob-spawning: DENY, vehicle-destroy: DENY, vehicle-place: DENY, build: DENY)
+[14:41:39] > rg flag -w event_lobby __global__ item-frame-rotation deny
+    rg flag -w event_lobby __global__ item-frame-rotation deny
+    [15:41:38 INFO]: Region flag item-frame-rotation set on '__global__' to 'DENY'.
+    [15:41:38 INFO]: (Current flags: water-flow: DENY, leaf-decay: DENY, coral-fade: DENY, pvp: DENY, vine-growth: DENY, snow-melt: DENY, block-trampling: DENY, ice-melt: DENY, chest-access: DENY, fire-spread: DENY, soil-dry: DENY, copper-fade: DENY, item-frame-rotation: DENY, lava-flow: DENY, lava-fire: DENY, use: ALLOW, mob-spawning: DENY, vehicle-destroy: DENY, vehicle-place: DENY, build: DENY)
+[14:41:41] > rg save -w Spawn2
+    rg save -w Spawn2
+    [15:41:39 INFO]: Saving region data for 'Spawn2'
+[14:41:43] > rg save -w event_lobby
+    rg save -w event_lobby
+    [15:41:41 INFO]: Saving region data for 'event_lobby'
+    [15:41:42 INFO]: [CheatGuard] MastaO failed Fly x1 (1.016 blocks too high, 60 ticks in the air)
+[14:41:44] > we reload
+    we reload
+    [15:41:43 INFO]: WEPIF: Vault detected! Using Vault for permissions
+    [15:41:43 INFO]: Configuration reloaded!
+    [15:41:44 INFO]: [CheatGuard] MastaO failed Fly x1.9 (fell 1.793 blocks too fast)
+[14:41:46] > papi reload
+    papi reload
+    [15:41:45 INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+    [15:41:45 INFO]: [PlaceholderAPI] Fetching available expansion information...
+    [15:41:45 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenfishsell [1.0.0]
+    [15:41:45 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenordersell [1.0.0]
+    [15:41:45 INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+    [15:41:45 WARN]: [PlaceholderAPI] Failed to load external expansion chickenpeak. Identifier is already in use.
+    [15:41:45 WARN]: [PlaceholderAPI] Cannot load expansion chickenpeak due to an unknown issue.
+    [15:41:45 WARN]: [PlaceholderAPI] Failed to load external expansion chickenstats. Identifier is already in use.
+    [15:41:45 WARN]: [PlaceholderAPI] Cannot load expansion chickenstats due to an unknown issue.
+    [15:41:45 INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
+    [15:41:45 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenkillguard [1.0.0]
+    [15:41:45 INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+    [15:41:45 INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
+    [15:41:45 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenbuywave [1.0.0]
+    [15:41:45 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickennoadv [1.0.0]
+    [15:41:45 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenwestyle [1.0.0]
+    [15:41:45 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenoldspawn [1.1.0]
+    [15:41:45 INFO]: 11 placeholder hook(s) registered!
+    [15:41:45 INFO]: [KillGuard] listeners: ChickenSMPAC:dev.chickensmpac.module.RefundModule@LOWEST ChickenSMPDuels:net.chickensmp.duels.Guard@LOWEST ChickenSMPCPvP:net.chickensmp.cpvp.Guard@LOWEST ChickenSMPDungeons:net.chickensmp.dungeons.Relics@LOWEST WorldGuard:com.sk89q.worldguard.bukkit.listener.EventAbstractionListener@NORMAL ChickenSMPBoss:net.chickensmp.boss.Boss@NORMAL ChickenSMPDungeons:net.chickensmp.dungeons.Guard@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL WorldGuard:com.sk89q.worldguard.bukkit.listener.WorldGuardEntityListener@HIGH ChickenSMPBoss:net.chickensmp.boss.Boss@HIGH ChickenSMPDungeons:net.chickensmp.dungeons.Guard@HIGH EconomyCore:~@HIGH ChickenSMPEvents:net.chickensmp.events.Guard@HIGHEST ChickenSMPDuels:net.chickensmp.duels.Guard@HIGHEST ChickenSMPNick:net.chickensmp.nick.NickPlugin@HIGHEST ChickenSMPAC:dev.chickensmpac.module.TeleportModule@MONITOR Multiverse-Inventories:org.mvplugins.multiverse.inventories.listeners.ShareHandleListener@MONITOR ChickenSMPDuels:net.chickensmp.duels.Guard@MONITOR ChickenSMPKillEffects:dev.killeffects.KillEffects@MONITOR ChickenSMPBoards:net.chickensmp.boards.BoardsPlugin@MONITOR ChickenSMPStatues:net.chickensmp.statues.Statues@MONITOR ChickenSMPExtras:net.chickensmp.extras.DeathDrops@MONITOR ChickenSMPBloodMoon:net.chickensmp.bloodmoon.BloodMoon@MONITOR CoreProtect:net.coreprotect.listener.entity.EntityDeathListener@MONITOR CoreProtect:net.coreprotect.listener.player.PlayerDeathListener@MONITOR EconomyCore:~@MONITOR ChickenQuests:net.chickensmp.quests.ChickenQuests@MONITOR ChickenSMPExtras:net.chickensmp.extras.Rewards@MONITOR
+    [15:41:45 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [15:41:45 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [15:41:45 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [15:41:45 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [15:41:45 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [15:41:45 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [15:41:45 INFO]: [KillGuard] counts kills: ChickenQuests net.chickensmp.quests.ChickenQuests
+    [15:41:45 INFO]: [KillGuard] counts kills: ChickenSMPExtras net.chickensmp.extras.Rewards
+[14:41:52] not seen within 6s: ~never~
+[14:41:54] > papi parse --null %chickenwestyle_state%
+    papi parse --null %chickenwestyle_state%
+    [15:41:52 INFO]: flags 3/3, adapter true, packets true
+[14:41:58] not seen within 4s: flags
+[14:41:59] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2027-01-02
+[14:41:59] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (13969 chars)
+[14:42:01] > updates reload
+    updates reload
+    [15:41:59 INFO]: UPDATES » Loaded 25 updates.
+    [15:42:00 INFO]: Named entity WitherSkeleton['Warden's Guard'/895005, uuid='8ebbd5a7-1368-4c21-b294-6a2d3fb38094', l='ServerLevel[chickensmp_dungeons]', x=179.72, y=18.00, z=553.96, cpos=[11, 34], tl=250, v=true] died: Warden's Guard was slain by DuckWhitAKnife
+[14:42:01] read /plugins/WorldGuard/worlds/Spawn2/regions.yml (1200 chars, grep ^[^#])
+-----8<-----
+regions:
+    spawn:
+        min: {x: -93, y: -64, z: -93}
+        max: {x: 93, y: 319, z: 93}
+        members: {}
+        flags: {frosted-ice-form: deny, lava-fire: deny, water-flow: deny, use: allow,
+            invincible: allow, vehicle-destroy: deny, chest-access: allow, ride: deny,
+            fire-spread: deny, enderdragon-block-damage: deny, sleep: deny, vehicle-place: deny,
+            wind-charge-burst: deny, entity-painting-destroy: deny, use-anvil: deny,
+            respawn-anchors: deny, wither-damage: deny, lighter: deny, enderman-grief: deny,
+            pvp: deny, creeper-explosion: deny, fall-damage: deny, item-frame-rotation: deny,
+            potion-splash: allow, lava-flow: deny, tnt: deny, ghast-fireball: deny,
+            entity-item-frame-destroy: deny}
+        owners: {}
+        type: cuboid
+        priority: 0
+    __global__:
+        members: {}
+        flags: {soil-dry: deny, coral-fade: deny, lava-fire: deny, vine-growth: deny,
+            copper-fade: deny, leaf-decay: deny, ice-melt: deny, block-trampling: deny,
+            snow-fall: deny, snow-melt: deny, mob-spawning: deny, fire-spread: deny}
+        owners: {}
+        type: global
+        priority: 0
+-----8<-----
+[14:42:01] read /plugins/WorldGuard/worlds/event_lobby/regions.yml (532 chars, grep ^[^#])
+-----8<-----
+regions:
+    __global__:
+        members: {}
+        flags: {lava-fire: deny, water-flow: deny, use: allow, leaf-decay: deny, ice-melt: deny,
+            block-trampling: deny, vehicle-destroy: deny, chest-access: deny, pvp: deny,
+            mob-spawning: deny, fire-spread: deny, soil-dry: deny, coral-fade: deny,
+            vehicle-place: deny, vine-growth: deny, build: deny, copper-fade: deny,
+            item-frame-rotation: deny, snow-melt: deny, lava-flow: deny}
+        owners: {}
+        type: global
+        priority: 0
+-----8<-----
