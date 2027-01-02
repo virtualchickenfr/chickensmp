@@ -48,10 +48,10 @@ run 53333626590 – partner rank: LuckPerms
 [17:42:06] > lp group partner meta set scorerank "&#00FC99&lPARTNER ❂"
     lp group partner meta set scorerank "&#00FC99&lPARTNER ❂"
     [18:42:05 INFO]: [LP] Set meta key 'scorerank' to 'PARTNER ❂' for partner (Partner) in context global.
-    execute in minecraft:overworld run forceload add 4368 528 4447 607
-    [18:42:06 INFO]: Marked 25 chunks in minecraft:overworld from [273, 33] to [277, 37] to be force loaded
+    execute in minecraft:overworld run forceload add x
+    [18:42:06 INFO]: Marked 25 chunks in minecraft:overworld from [x] to [x] to be force loaded
 [17:42:08] > lp group partner info
-    execute in minecraft:overworld run execute if block 4379 44 535 cactus run setblock 4379 45 535 cactus
+    execute in minecraft:overworld run execute if block x cactus run setblock x cactus
     lp group partner info
     [18:42:06 INFO]: [LP] > Group Info: partner
     [18:42:06 INFO]: [LP] - Display Name: Partner
@@ -62,6 +62,6 @@ run 53333626590 – partner rank: LuckPerms
     [18:42:06 INFO]: [LP]     Prefix: "PARTNER ❂ "
     [18:42:06 INFO]: [LP]     Suffix: "%economy_tag%"
     [18:42:06 INFO]: [LP]     Meta: (default=true) (npcrank=PARTNER ❂ ) (npcrank=TITAN ❖ ) (npcrank=PLUS ✦ ) (npcrank=MEMBER ) (weight=13) (scorerank=PARTNER ❂) (scorerank=TITAN ❖) (scorerank=PLUS ✦) (scorerank=MEMBER)
-    execute in minecraft:overworld run execute if block 4383 44 539 cactus run setblock 4383 45 539 cactus
-    execute in minecraft:overworld run execute if block 4395 44 545 cactus run setblock 4395 45 545 cactus
+    execute in minecraft:overworld run execute if block x cactus run setblock x cactus
+    execute in minecraft:overworld run execute if block x cactus run setblock x cactus
 [17:42:12] not seen within 4s: ~never~

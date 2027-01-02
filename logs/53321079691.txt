@@ -4,6 +4,6 @@ run 53321079691 – lb again
 [15:58:22] > papi parse DuckWhitAKnife lbnow: %economy_lb_kills_1_name% %economy_lb_kills_1_value% ; %economy_lb_playtime_1_name% ; %economy_lb_shards_1_name% ; %economy_lb_deaths_1_name% ; %chickenrank_top_1_name% ; %chickenrank_top_2_name%
     papi parse DuckWhitAKnife lbnow: %economy_lb_kills_1_name% %economy_lb_kills_1_value% ; %economy_lb_playtime_1_name% ; %economy_lb_shards_1_name% ; %economy_lb_deaths_1_name% ; %chickenrank_top_1_name% ; %chickenrank_top_2_name%
     [16:58:20 INFO]: lbnow: N/A N/A ; N/A ; N/A ; N/A ; Chicken_PVP ; Linus3103
-    execute in minecraft:overworld run data get block 2843 -42 -1560 OutputSignal
+    execute in minecraft:overworld run data get block x OutputSignal
     [16:58:22 INFO]: 2843, -42, -1560 has the following block data: 15
 [15:58:25] not seen within 3s: ~never~

@@ -71,13 +71,13 @@ run 53320332790 – tier board
     execute in minecraft:spawn2 run fill 23 66 24 23 70 24 minecraft:dark_oak_log[axis=y]
     [16:52:20 INFO]: Successfully filled 5 block(s)
 [15:52:23] > execute in minecraft:spawn2 run fill 23 66 25 23 66 27 minecraft:dark_oak_planks
-    execute in minecraft:overworld run data get block 2842 -42 -1560 Items[-1]
+    execute in minecraft:overworld run data get block x Items[-1]
     [16:52:21 INFO]: 2842, -42, -1560 has the following block data: {Slot: 26b, id: "minecraft:pumpkin", count: 64}
     execute in minecraft:spawn2 run fill 23 66 25 23 66 27 minecraft:dark_oak_planks
     [16:52:21 INFO]: Successfully filled 3 block(s)
-    execute in minecraft:overworld run data get block 2843 -42 -1560 OutputSignal
+    execute in minecraft:overworld run data get block x OutputSignal
     [16:52:22 INFO]: 2843, -42, -1560 has the following block data: 15
-    execute in minecraft:overworld run data get block 2842 -43 -1560 Items
+    execute in minecraft:overworld run data get block x Items
     [16:52:22 INFO]: 2842, -43, -1560 has the following block data: []
 [15:52:24] > execute in minecraft:spawn2 run fill 23 66 28 23 70 28 minecraft:dark_oak_log[axis=y]
     [16:52:23 INFO]: Named entity WitherSkeleton['THE MOLTEN WARDEN'/1188824, uuid='a470b8d9-e8fc-4780-af36-f3a80ddfd0ef', l='ServerLevel[chickensmp_dungeons]', x=219.22, y=15.08, z=559.85, cpos=[13, 34], tl=2946, v=true] died: THE MOLTEN WARDEN was slain by THE_DARK_LORD_
@@ -89,12 +89,12 @@ run 53320332790 – tier board
     [16:52:23 INFO]: [ChickenSMPDungeons] Boss chest: THE_DARK_LORD_ gets cinder_fang (hollow_depths nightmare)
     execute in minecraft:spawn2 run fill 23 66 28 23 70 28 minecraft:dark_oak_log[axis=y]
     [16:52:23 INFO]: Successfully filled 5 block(s)
-    execute in minecraft:overworld run data get block 2843 -44 -1560 Items
+    execute in minecraft:overworld run data get block x Items
     [16:52:23 INFO]: 2843, -44, -1560 has the following block data: []
     [16:52:23 INFO]: Named entity Zombie['Frozen Ghoul'/1197100, uuid='58ca6a8d-fa1f-4b90-a9fe-dfbd38eb93dc', l='ServerLevel[chickensmp_dungeons]', x=154.03, y=58.00, z=1548.96, cpos=[9, 96], tl=369, v=true] died: Frozen Ghoul was slain by CoGo3105
-    execute in minecraft:overworld if block 2843 -41 -1560 observer[facing=down]
+    execute in minecraft:overworld if block x observer[facing=down]
     [16:52:23 INFO]: Test passed
-    execute in minecraft:overworld if block 2843 -41 -1560 observer[facing=east]
+    execute in minecraft:overworld if block x observer[facing=east]
     [16:52:24 INFO]: Test failed
 [15:52:26] > execute in minecraft:spawn2 run fill 24 66 20 24 70 20 minecraft:dark_oak_log[axis=y]
     execute in minecraft:spawn2 run fill 24 66 20 24 70 20 minecraft:dark_oak_log[axis=y]
