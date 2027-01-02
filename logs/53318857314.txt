@@ -1,0 +1,65 @@
+run 53318857314 – tiers
+
+[15:39:23] server state: running, ram 6.3 GB, disk 66.1 GB
+[15:39:27] /plugins/PlaceholderAPI/expansions/ChickenRankExpansion.jar: 8078 bytes, arrived unchanged
+[15:39:27] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/e92d5db316803a9fac0f54ead30876a380a866fd/ChickenRankExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenRankExpansion.jar
+[15:39:28] sha1 /plugins/PlaceholderAPI/expansions/ChickenRankExpansion.jar 1413a3cb536219239c7b849e92e3c52214af1aca 8078
+[15:39:28] replace /plugins/SimpleScore/scoreboards.yml: AAAAAARank %chickenrank_name% -> AAAAAATier %chickenrank_name%
+[15:39:29] replace /plugins/SimpleScore/scoreboards.yml: FCE300Rank %chickenrank_name% -> FCE300Tier %chickenrank_name%
+[15:39:29] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2027-01-02-tiers
+[15:39:30] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (14424 chars)
+[15:39:32] > papi reload
+    papi reload
+    [16:39:30 INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+    [16:39:30 INFO]: [PlaceholderAPI] Fetching available expansion information...
+    [16:39:30 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenfishsell [1.0.0]
+    [16:39:30 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenordersell [1.0.0]
+    [16:39:30 INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+    [16:39:30 WARN]: [PlaceholderAPI] Failed to load external expansion chickenpeak. Identifier is already in use.
+    [16:39:30 WARN]: [PlaceholderAPI] Cannot load expansion chickenpeak due to an unknown issue.
+    [16:39:30 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickensharepayout [1.0.0]
+    [16:39:30 WARN]: [PlaceholderAPI] Failed to load external expansion chickenstats. Identifier is already in use.
+    [16:39:30 WARN]: [PlaceholderAPI] Cannot load expansion chickenstats due to an unknown issue.
+    [16:39:30 INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
+    [16:39:30 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenkillguard [1.0.0]
+    [16:39:30 INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+    [16:39:30 INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
+    [16:39:30 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenbuywave [1.0.0]
+    [16:39:30 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickennoadv [1.0.0]
+    [16:39:30 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenwestyle [1.0.0]
+    [16:39:30 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenrank [1.1.0]
+    [16:39:30 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenoldspawn [1.1.0]
+    [16:39:30 INFO]: 13 placeholder hook(s) registered!
+    [16:39:30 INFO]: [KillGuard] listeners: ChickenSMPAC:dev.chickensmpac.module.RefundModule@LOWEST ChickenSMPDuels:net.chickensmp.duels.Guard@LOWEST ChickenSMPCPvP:net.chickensmp.cpvp.Guard@LOWEST ChickenSMPDungeons:net.chickensmp.dungeons.Relics@LOWEST WorldGuard:com.sk89q.worldguard.bukkit.listener.EventAbstractionListener@NORMAL ChickenSMPBoss:net.chickensmp.boss.Boss@NORMAL ChickenSMPDungeons:net.chickensmp.dungeons.Guard@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL WorldGuard:com.sk89q.worldguard.bukkit.listener.WorldGuardEntityListener@HIGH ChickenSMPBoss:net.chickensmp.boss.Boss@HIGH ChickenSMPDungeons:net.chickensmp.dungeons.Guard@HIGH EconomyCore:~@HIGH ChickenSMPEvents:net.chickensmp.events.Guard@HIGHEST ChickenSMPDuels:net.chickensmp.duels.Guard@HIGHEST ChickenSMPNick:net.chickensmp.nick.NickPlugin@HIGHEST ChickenSMPAC:dev.chickensmpac.module.TeleportModule@MONITOR Multiverse-Inventories:org.mvplugins.multiverse.inventories.listeners.ShareHandleListener@MONITOR ChickenSMPDuels:net.chickensmp.duels.Guard@MONITOR ChickenSMPKillEffects:dev.killeffects.KillEffects@MONITOR ChickenSMPBoards:net.chickensmp.boards.BoardsPlugin@MONITOR ChickenSMPStatues:net.chickensmp.statues.Statues@MONITOR ChickenSMPExtras:net.chickensmp.extras.DeathDrops@MONITOR ChickenSMPBloodMoon:net.chickensmp.bloodmoon.BloodMoon@MONITOR CoreProtect:net.coreprotect.listener.entity.EntityDeathListener@MONITOR CoreProtect:net.coreprotect.listener.player.PlayerDeathListener@MONITOR EconomyCore:~@MONITOR ChickenQuests:net.chickensmp.quests.ChickenQuests@MONITOR ChickenSMPExtras:net.chickensmp.extras.Rewards@MONITOR
+    [16:39:30 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [16:39:30 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [16:39:30 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [16:39:30 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [16:39:30 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [16:39:30 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [16:39:30 INFO]: [KillGuard] counts kills: ChickenQuests net.chickensmp.quests.ChickenQuests
+    [16:39:30 INFO]: [KillGuard] counts kills: ChickenSMPExtras net.chickensmp.extras.Rewards
+    [16:39:31 INFO]: Named entity Skeleton['✦ ELITE Bone Warden'/1132167, uuid='0c971583-3e51-43ad-bf03-0c2939ba8661', l='ServerLevel[chickensmp_dungeons]', x=102.34, y=50.91, z=310.34, cpos=[6, 19], tl=1917, v=true] died: ✦ ELITE Bone Warden was slain by THE_DARK_LORD_
+    [16:39:31 INFO]: ItzNezy issued server command: /rank
+[15:39:36] not seen within 4s: ~never~
+[15:39:38] > simplescore reload
+    simplescore reload
+    [16:39:36 INFO]: [SimpleScore] Reloading plugin...
+    [16:39:36 INFO]: [SimpleScore] Plugin reloaded.
+[15:39:39] > updates reload
+    updates reload
+    [16:39:38 INFO]: UPDATES » Loaded 26 updates.
+    [16:39:39 INFO]: 
+    ᴏᴡɴᴇʀ ☬ Carbon: morgen
+[15:39:41] > papi parse DuckWhitAKnife tier: %chickenrank_name% ; %chickenrank_parts% ; %tab_placeholder_animation:below_wechsel%
+    papi parse DuckWhitAKnife tier: %chickenrank_name% ; %chickenrank_parts% ; %tab_placeholder_animation:below_wechsel%
+    [16:39:39 INFO]: tier: &#00A4FC&lHT4 ; kills 78, kd 12, playtime 85, money 82, shards 99 = 356 ; ❤ 20 ┃ &#00A4FC&lHT4
+[15:39:45] not seen within 4s: tier: [^%]
+[15:39:46] read /plugins/SimpleScore/scoreboards.yml (93 chars, grep chickenrank)
+-----8<-----
+    9: '&#FCE300Tier %chickenrank_name%'
+    12: '&#FCE300★ &#AAAAAATier %chickenrank_name%'
+-----8<-----
+[15:39:46] replace /claude-board/fuzed.md: Stand: 02\.01\.2027, 15:45 -> Stand: 02.01.2027, 16:42
+[15:39:47] replace /claude-board/fuzed.md: ^(- 02\.01\. 15:41 WorldEdit) -> - 02.01. 16:42 Neue Tiers (LT5 bis HT1) unter dem Spieler und im Scoreboard (`%chickenrank_name%`, in TAB `below_wechsel` und `SimpleScore/scoreboards.yml`). Spieler ohne Rang haben jetzt den Prefix MEMBER.
+$1
