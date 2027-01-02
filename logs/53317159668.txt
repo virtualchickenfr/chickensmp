@@ -1,0 +1,4 @@
+run 53317159668 – check rank display
+
+[15:24:46] server state: running, ram 6.3 GB, disk 66.1 GB
+[15:24:51] ERROR terminated
