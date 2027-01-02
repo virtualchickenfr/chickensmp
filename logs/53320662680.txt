@@ -1,0 +1,141 @@
+run 53320662680 – tier list live
+
+[15:55:05] server state: running, ram 6.7 GB, disk 66.1 GB
+[15:55:07] > papi reload
+    [16:55:05 INFO]: [CheatGuard] xXHainoXx failed Fly x11.8 (0.957 blocks too high, 55 ticks in the air)
+    papi reload
+    [16:55:06 INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+    [16:55:06 INFO]: [PlaceholderAPI] Fetching available expansion information...
+    [16:55:06 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenfishsell [1.0.0]
+    [16:55:06 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenordersell [1.0.0]
+    [16:55:06 INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+    [16:55:06 WARN]: [PlaceholderAPI] Failed to load external expansion chickenpeak. Identifier is already in use.
+    [16:55:06 WARN]: [PlaceholderAPI] Cannot load expansion chickenpeak due to an unknown issue.
+    [16:55:06 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickensharepayout [1.0.0]
+    [16:55:06 WARN]: [PlaceholderAPI] Failed to load external expansion chickenstats. Identifier is already in use.
+    [16:55:06 WARN]: [PlaceholderAPI] Cannot load expansion chickenstats due to an unknown issue.
+    [16:55:06 INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
+    [16:55:06 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenkillguard [1.0.0]
+    [16:55:06 INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+    [16:55:06 INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
+    [16:55:06 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenbuywave [1.0.0]
+    [16:55:06 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickennoadv [1.0.0]
+    [16:55:06 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenwestyle [1.0.0]
+    [16:55:06 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenrank [1.2.0]
+    [16:55:06 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenoldspawn [1.1.0]
+    [16:55:06 INFO]: 13 placeholder hook(s) registered!
+    [16:55:06 INFO]: [KillGuard] listeners: ChickenSMPAC:dev.chickensmpac.module.RefundModule@LOWEST ChickenSMPDuels:net.chickensmp.duels.Guard@LOWEST ChickenSMPCPvP:net.chickensmp.cpvp.Guard@LOWEST ChickenSMPDungeons:net.chickensmp.dungeons.Relics@LOWEST WorldGuard:com.sk89q.worldguard.bukkit.listener.EventAbstractionListener@NORMAL ChickenSMPBoss:net.chickensmp.boss.Boss@NORMAL ChickenSMPDungeons:net.chickensmp.dungeons.Guard@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL WorldGuard:com.sk89q.worldguard.bukkit.listener.WorldGuardEntityListener@HIGH ChickenSMPBoss:net.chickensmp.boss.Boss@HIGH ChickenSMPDungeons:net.chickensmp.dungeons.Guard@HIGH EconomyCore:~@HIGH ChickenSMPEvents:net.chickensmp.events.Guard@HIGHEST ChickenSMPDuels:net.chickensmp.duels.Guard@HIGHEST ChickenSMPNick:net.chickensmp.nick.NickPlugin@HIGHEST ChickenSMPAC:dev.chickensmpac.module.TeleportModule@MONITOR Multiverse-Inventories:org.mvplugins.multiverse.inventories.listeners.ShareHandleListener@MONITOR ChickenSMPDuels:net.chickensmp.duels.Guard@MONITOR ChickenSMPKillEffects:dev.killeffects.KillEffects@MONITOR ChickenSMPBoards:net.chickensmp.boards.BoardsPlugin@MONITOR ChickenSMPStatues:net.chickensmp.statues.Statues@MONITOR ChickenSMPExtras:net.chickensmp.extras.DeathDrops@MONITOR ChickenSMPBloodMoon:net.chickensmp.bloodmoon.BloodMoon@MONITOR CoreProtect:net.coreprotect.listener.entity.EntityDeathListener@MONITOR CoreProtect:net.coreprotect.listener.player.PlayerDeathListener@MONITOR EconomyCore:~@MONITOR ChickenQuests:net.chickensmp.quests.ChickenQuests@MONITOR ChickenSMPExtras:net.chickensmp.extras.Rewards@MONITOR
+    [16:55:06 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [16:55:06 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [16:55:06 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [16:55:06 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [16:55:06 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [16:55:06 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [16:55:06 INFO]: [KillGuard] counts kills: ChickenQuests net.chickensmp.quests.ChickenQuests
+    [16:55:06 INFO]: [KillGuard] counts kills: ChickenSMPExtras net.chickensmp.extras.Rewards
+    [16:55:07 INFO]: ItzNezy issued server command: /home 1
+[15:55:15] not seen within 8s: ~never~
+[15:55:17] > papi parse DuckWhitAKnife toptest: %chickenrank_top_1_name% %chickenrank_top_1_tier% %chickenrank_top_1_points% ; %chickenrank_top_2_name% %chickenrank_top_2_tier% ; %chickenrank_top_3_name% %chickenrank_top_3_tier% ; %chickenrank_top_10_name% %chickenrank_top_10_tier% %chickenrank_top_10_points% ; me %chickenrank_position% %chickenrank_name% ; %chickenrank_top_200_name% %chickenrank_top_200_tier%
+    papi parse DuckWhitAKnife toptest: %chickenrank_top_1_name% %chickenrank_top_1_tier% %chickenrank_top_1_points% ; %chickenrank_top_2_name% %chickenrank_top_2_tier% ; %chickenrank_top_3_name% %chickenrank_top_3_tier% ; %chickenrank_top_10_name% %chickenrank_top_10_tier% %chickenrank_top_10_points% ; me %chickenrank_position% %chickenrank_name% ; %chickenrank_top_200_name% %chickenrank_top_200_tier%
+    [16:55:16 INFO]: toptest: Medium10 &#F89F5A&lHT3 599 ; qtqrs &#F89F5A&lHT3 ; 2acceike &#F89F5A&lHT3 ; _EMK4_ &#C67B42&lLT3 450 ; me 15 &#81749A&lHT4 ; .m4xixxGhg &#655B79&lLT5
+[15:55:20] not seen within 3s: ~never~
+[15:55:22] backup /plugins/FancyHolograms/holograms.yml -> /plugins/FancyHolograms/holograms.yml.bak-2027-01-02-tiers
+[15:55:23] replace /plugins/FancyHolograms/holograms.yml: ^  s2_ranks: ->   s2_top_tier:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 21.96
+      y: 70.12
+      z: 24.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 2.1
+    scale_y: 2.1
+    scale_z: 2.1
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&#00A4FC&lTOP TIERS'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  s2_top_tier_list:
+    type: TEXT
+    location:
+      world: Spawn2
+      x: 21.96
+      y: 66.14
+      z: 24.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 96
+    visibility: ALL
+    persistent: true
+    scale_x: 1.24
+    scale_y: 1.24
+    scale_z: 1.24
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    block_brightness: 15
+    sky_brightness: 15
+    billboard: fixed
+    text:
+    - '&f &#00A4FC%chickenrank_top_1_name% &8» %chickenrank_top_1_tier% &8┃ &f%chickenrank_top_1_points%'
+    - '&f &#00A4FC%chickenrank_top_2_name% &8» %chickenrank_top_2_tier% &8┃ &f%chickenrank_top_2_points%'
+    - '&f &#00A4FC%chickenrank_top_3_name% &8» %chickenrank_top_3_tier% &8┃ &f%chickenrank_top_3_points%'
+    - '&8#&74 &#00A4FC%chickenrank_top_4_name% &8» %chickenrank_top_4_tier% &8┃ &f%chickenrank_top_4_points%'
+    - '&8#&75 &#00A4FC%chickenrank_top_5_name% &8» %chickenrank_top_5_tier% &8┃ &f%chickenrank_top_5_points%'
+    - '&8#&76 &#00A4FC%chickenrank_top_6_name% &8» %chickenrank_top_6_tier% &8┃ &f%chickenrank_top_6_points%'
+    - '&8#&77 &#00A4FC%chickenrank_top_7_name% &8» %chickenrank_top_7_tier% &8┃ &f%chickenrank_top_7_points%'
+    - '&8#&78 &#00A4FC%chickenrank_top_8_name% &8» %chickenrank_top_8_tier% &8┃ &f%chickenrank_top_8_points%'
+    - '&8#&79 &#00A4FC%chickenrank_top_9_name% &8» %chickenrank_top_9_tier% &8┃ &f%chickenrank_top_9_points%'
+    - '&8#&710 &#00A4FC%chickenrank_top_10_name% &8» %chickenrank_top_10_tier% &8┃ &f%chickenrank_top_10_points%'
+    - '&f'
+    - '&7You &8» &#00A4FC#%chickenrank_position% &8┃ %chickenrank_name% &8┃ &f%chickenrank_points%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 5000
+    background: transparent
+  s2_ranks:
+[15:55:25] > fancyholograms reload
+    fancyholograms reload
+    [16:55:23 INFO]: Reloaded config and holograms
+    [16:55:24 INFO]: [CheatGuard] CoGo3105 failed Fly x4.5 (1.742 blocks too high, 80 ticks in the air)
+[15:55:29] not seen within 4s: ~never~
+[15:55:30] backup /plugins/ChickenSMPExtras/updates.yml -> /plugins/ChickenSMPExtras/updates.yml.bak-2027-01-02-board
+[15:55:31] wrote extras-plugin/src/main/resources/updates.yml -> /plugins/ChickenSMPExtras/updates.yml (14842 chars)
+[15:55:33] > updates reload
+    updates reload
+    [16:55:31 INFO]: UPDATES » Loaded 27 updates.
+[15:55:36] not seen within 3s: ~never~
+[15:55:37] read /plugins/FancyHolograms/holograms.yml (1229 chars, grep chickenrank|s2_top_tier)
+-----8<-----
+  s2_top_tier:
+  s2_top_tier_list:
+    - '&f &#00A4FC%chickenrank_top_1_name% &8» %chickenrank_top_1_tier% &8┃ &f%chickenrank_top_1_points%'
+    - '&f &#00A4FC%chickenrank_top_2_name% &8» %chickenrank_top_2_tier% &8┃ &f%chickenrank_top_2_points%'
+    - '&f &#00A4FC%chickenrank_top_3_name% &8» %chickenrank_top_3_tier% &8┃ &f%chickenrank_top_3_points%'
+    - '&8#&74 &#00A4FC%chickenrank_top_4_name% &8» %chickenrank_top_4_tier% &8┃ &f%chickenrank_top_4_points%'
+    - '&8#&75 &#00A4FC%chickenrank_top_5_name% &8» %chickenrank_top_5_tier% &8┃ &f%chickenrank_top_5_points%'
+    - '&8#&76 &#00A4FC%chickenrank_top_6_name% &8» %chickenrank_top_6_tier% &8┃ &f%chickenrank_top_6_points%'
+    - '&8#&77 &#00A4FC%chickenrank_top_7_name% &8» %chickenrank_top_7_tier% &8┃ &f%chickenrank_top_7_points%'
+    - '&8#&78 &#00A4FC%chickenrank_top_8_name% &8» %chickenrank_top_8_tier% &8┃ &f%chickenrank_top_8_points%'
+    - '&8#&79 &#00A4FC%chickenrank_top_9_name% &8» %chickenrank_top_9_tier% &8┃ &f%chickenrank_top_9_points%'
+    - '&8#&710 &#00A4FC%chickenrank_top_10_name% &8» %chickenrank_top_10_tier% &8┃ &f%chickenrank_top_10_points%'
+    - '&7You &8» &#00A4FC#%chickenrank_position% &8┃ %chickenrank_name% &8┃ &f%chickenrank_points%'
+-----8<-----
