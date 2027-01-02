@@ -1,0 +1,305 @@
+run 53320332790 – tier board
+
+[15:51:53] server state: running, ram 6.8 GB, disk 66.1 GB
+[15:51:54] > execute in minecraft:spawn2 run forceload add 20 19 25 29
+    execute in minecraft:spawn2 run forceload add 20 19 25 29
+    [16:51:53 INFO]: Marked chunk [1, 1] in minecraft:spawn2 to be force loaded
+    [16:51:53 INFO]: [CheatGuard] xXHainoXx failed Fly x13.2 (1.132 blocks too high, 123 ticks in the air)
+[15:51:56] > execute in minecraft:spawn2 run gamerule send_command_feedback false
+    execute in minecraft:spawn2 run gamerule send_command_feedback false
+    [16:51:55 INFO]: Gamerule send_command_feedback is now set to: false
+[15:51:58] > execute in minecraft:spawn2 run fill 21 65 20 21 65 20 minecraft:polished_andesite
+    execute in minecraft:spawn2 run fill 21 65 20 21 65 20 minecraft:polished_andesite
+    [16:51:56 INFO]: Successfully filled 1 block(s)
+    [16:51:57 INFO]: [CheatGuard] THE_DARK_LORD_ failed Speed x1 (0.017 blocks too far per tick)
+[15:51:59] > execute in minecraft:spawn2 run fill 21 65 28 21 65 28 minecraft:polished_andesite
+    execute in minecraft:spawn2 run fill 21 65 28 21 65 28 minecraft:polished_andesite
+    [16:51:58 INFO]: Successfully filled 1 block(s)
+[15:52:01] > execute in minecraft:spawn2 run fill 22 65 20 22 65 28 minecraft:polished_andesite
+    execute in minecraft:spawn2 run fill 22 65 20 22 65 28 minecraft:polished_andesite
+    [16:52:00 INFO]: Successfully filled 9 block(s)
+    [16:52:00 INFO]: Named entity Zombie['Frozen Ghoul'/1194800, uuid='74419fa8-a522-4d81-b6c7-7673c60979ee', l='ServerLevel[chickensmp_dungeons]', x=132.38, y=57.66, z=1537.31, cpos=[8, 96], tl=679, v=true] died: Frozen Ghoul was smashed by xXHainoXx
+    [16:52:00 INFO]: [CheatGuard] xXHainoXx failed Fly x14 (1.132 blocks too high, 58 ticks in the air)
+[15:52:03] > execute in minecraft:spawn2 run fill 23 65 20 23 65 28 minecraft:polished_andesite
+    execute in minecraft:spawn2 run fill 23 65 20 23 65 28 minecraft:polished_andesite
+    [16:52:01 INFO]: Successfully filled 9 block(s)
+    [16:52:02 INFO]: [CheatGuard] CoGo3105 failed Fly x8.3 (1.558 blocks too high, 50 ticks in the air)
+[15:52:04] > execute in minecraft:spawn2 run fill 24 65 20 24 65 20 minecraft:polished_andesite
+    execute in minecraft:spawn2 run fill 24 65 20 24 65 20 minecraft:polished_andesite
+    [16:52:03 INFO]: Successfully filled 1 block(s)
+[15:52:06] > execute in minecraft:spawn2 run fill 24 65 24 24 65 24 minecraft:polished_andesite
+    execute in minecraft:spawn2 run fill 24 65 24 24 65 24 minecraft:polished_andesite
+    [16:52:05 INFO]: Successfully filled 1 block(s)
+    [16:52:06 INFO]: Named entity Stray['Abyss Archer'/1194792, uuid='936a5d08-f252-4dfd-b717-3d3200d0b6c4', l='ServerLevel[chickensmp_dungeons]', x=133.01, y=56.00, z=1542.03, cpos=[8, 96], tl=798, v=true] died: Abyss Archer was speared by xXHainoXx
+[15:52:08] > execute in minecraft:spawn2 run fill 24 65 28 24 65 28 minecraft:polished_andesite
+    execute in minecraft:spawn2 run fill 24 65 28 24 65 28 minecraft:polished_andesite
+    [16:52:06 INFO]: Successfully filled 1 block(s)
+[15:52:09] > execute in minecraft:spawn2 run fill 21 66 20 21 70 20 minecraft:dark_oak_log[axis=y]
+    execute in minecraft:spawn2 run fill 21 66 20 21 70 20 minecraft:dark_oak_log[axis=y]
+    [16:52:08 INFO]: Successfully filled 5 block(s)
+[15:52:11] > execute in minecraft:spawn2 run fill 21 66 28 21 70 28 minecraft:dark_oak_log[axis=y]
+    execute in minecraft:spawn2 run fill 21 66 28 21 70 28 minecraft:dark_oak_log[axis=y]
+    [16:52:10 INFO]: Successfully filled 5 block(s)
+[15:52:13] > execute in minecraft:spawn2 run fill 22 66 20 22 70 20 minecraft:dark_oak_log[axis=y]
+    execute in minecraft:spawn2 run fill 22 66 20 22 70 20 minecraft:dark_oak_log[axis=y]
+    [16:52:11 INFO]: Successfully filled 5 block(s)
+    [16:52:11 INFO]: Named entity Stray['Abyss Archer'/1194788, uuid='59bc8e13-1144-45d2-8128-fd2c73a9b6ef', l='ServerLevel[chickensmp_dungeons]', x=157.67, y=59.02, z=1542.64, cpos=[9, 96], tl=909, v=true] died: Abyss Archer was slain by CoGo3105
+    [16:52:12 INFO]: Named entity Spider['Frost Spider'/1194790, uuid='0b6f5493-314d-4bce-888c-d39d29de61aa', l='ServerLevel[chickensmp_dungeons]', x=159.07, y=59.89, z=1543.03, cpos=[9, 96], tl=918, v=true] died: Frost Spider was slain by CoGo3105
+    [16:52:12 INFO]: Named entity Blaze['Ember'/1193378, uuid='a6895620-c42e-4f1d-8714-89aa299cdcca', l='ServerLevel[chickensmp_dungeons]', x=215.56, y=17.67, z=559.33, cpos=[13, 34], tl=1355, v=true] died: Ember was slain by THE_DARK_LORD_
+    [16:52:12 INFO]: Named entity Blaze['Ember'/1193376, uuid='aa9e4400-29b6-4f5a-9275-c640d0287766', l='ServerLevel[chickensmp_dungeons]', x=214.09, y=18.00, z=563.70, cpos=[13, 35], tl=1355, v=true] died: Ember was slain by THE_DARK_LORD_
+[15:52:14] > execute in minecraft:spawn2 run fill 22 66 21 22 70 27 minecraft:black_concrete
+    execute in minecraft:spawn2 run fill 22 66 21 22 70 27 minecraft:black_concrete
+    [16:52:13 INFO]: Named entity Spider['Frost Spider'/1194778, uuid='3b0f6c16-1a41-4e80-8a99-107d92da2824', l='ServerLevel[chickensmp_dungeons]', x=157.99, y=59.79, z=1543.56, cpos=[9, 96], tl=931, v=true] died: Frost Spider was slain by CoGo3105
+    [16:52:13 INFO]: Named entity Spider['Frost Spider'/1194804, uuid='0906320d-4eb8-453c-818a-efd67a5ff26e', l='ServerLevel[chickensmp_dungeons]', x=158.23, y=59.62, z=1542.72, cpos=[9, 96], tl=931, v=true] died: Frost Spider was slain by CoGo3105
+    [16:52:13 INFO]: Named entity Spider['Frost Spider'/1194786, uuid='44bf9c03-360e-4081-968f-1545974b1f3f', l='ServerLevel[chickensmp_dungeons]', x=158.54, y=59.81, z=1542.26, cpos=[9, 96], tl=931, v=true] died: Frost Spider was slain by CoGo3105
+    [16:52:13 INFO]: Successfully filled 35 block(s)
+    [16:52:13 INFO]: Named entity WitherSkeleton['Warden's Guard'/1193375, uuid='9d4e14a7-2341-4541-a980-9c419aa471af', l='ServerLevel[chickensmp_dungeons]', x=216.56, y=18.66, z=561.04, cpos=[13, 35], tl=1378, v=true] died: Warden's Guard was slain by THE_DARK_LORD_
+    [16:52:13 INFO]: Named entity Spider['Frost Spider'/1194801, uuid='e35edab9-7c5b-44fa-b9e4-1a6a98688e80', l='ServerLevel[chickensmp_dungeons]', x=125.02, y=59.86, z=1543.10, cpos=[7, 96], tl=950, v=true] died: Frost Spider was burned to a crisp while fighting xXHainoXx
+    [16:52:14 INFO]: Named entity WitherSkeleton['Warden's Guard'/1193377, uuid='cacc0a6f-e278-41d3-a2bc-aa9245b1192f', l='ServerLevel[chickensmp_dungeons]', x=214.81, y=19.08, z=561.25, cpos=[13, 35], tl=1395, v=true] died: Warden's Guard was slain by THE_DARK_LORD_
+[15:52:16] > execute in minecraft:spawn2 run fill 22 66 28 22 70 28 minecraft:dark_oak_log[axis=y]
+    execute in minecraft:spawn2 run fill 22 66 28 22 70 28 minecraft:dark_oak_log[axis=y]
+    [16:52:15 INFO]: Successfully filled 5 block(s)
+[15:52:18] > execute in minecraft:spawn2 run fill 23 66 20 23 70 20 minecraft:dark_oak_log[axis=y]
+    execute in minecraft:spawn2 run fill 23 66 20 23 70 20 minecraft:dark_oak_log[axis=y]
+    [16:52:16 INFO]: Successfully filled 5 block(s)
+    [16:52:17 INFO]: Named entity Zombie['✦ ELITE Frozen Ghoul'/1194794, uuid='b1c8d58d-f404-4a6b-8a4c-f911be4a3227', l='ServerLevel[chickensmp_dungeons]', x=154.16, y=57.13, z=1547.19, cpos=[9, 96], tl=1016, v=true] died: ✦ ELITE Frozen Ghoul was slain by CoGo3105
+[15:52:19] > execute in minecraft:spawn2 run fill 23 66 21 23 66 23 minecraft:dark_oak_planks
+    execute in minecraft:spawn2 run fill 23 66 21 23 66 23 minecraft:dark_oak_planks
+    [16:52:18 INFO]: Successfully filled 3 block(s)
+    [16:52:19 INFO]: Named entity Zombie['Frozen Ghoul'/1197099, uuid='ab0b0686-85c2-4ed5-9313-73f0d3608203', l='ServerLevel[chickensmp_dungeons]', x=153.52, y=57.00, z=1547.05, cpos=[9, 96], tl=287, v=true] died: Frozen Ghoul was slain by CoGo3105
+[15:52:21] > execute in minecraft:spawn2 run fill 23 66 24 23 70 24 minecraft:dark_oak_log[axis=y]
+    execute in minecraft:spawn2 run fill 23 66 24 23 70 24 minecraft:dark_oak_log[axis=y]
+    [16:52:20 INFO]: Successfully filled 5 block(s)
+[15:52:23] > execute in minecraft:spawn2 run fill 23 66 25 23 66 27 minecraft:dark_oak_planks
+    execute in minecraft:overworld run data get block 2842 -42 -1560 Items[-1]
+    [16:52:21 INFO]: 2842, -42, -1560 has the following block data: {Slot: 26b, id: "minecraft:pumpkin", count: 64}
+    execute in minecraft:spawn2 run fill 23 66 25 23 66 27 minecraft:dark_oak_planks
+    [16:52:21 INFO]: Successfully filled 3 block(s)
+    execute in minecraft:overworld run data get block 2843 -42 -1560 OutputSignal
+    [16:52:22 INFO]: 2843, -42, -1560 has the following block data: 15
+    execute in minecraft:overworld run data get block 2842 -43 -1560 Items
+    [16:52:22 INFO]: 2842, -43, -1560 has the following block data: []
+[15:52:24] > execute in minecraft:spawn2 run fill 23 66 28 23 70 28 minecraft:dark_oak_log[axis=y]
+    [16:52:23 INFO]: Named entity WitherSkeleton['THE MOLTEN WARDEN'/1188824, uuid='a470b8d9-e8fc-4780-af36-f3a80ddfd0ef', l='ServerLevel[chickensmp_dungeons]', x=219.22, y=15.08, z=559.85, cpos=[13, 34], tl=2946, v=true] died: THE MOLTEN WARDEN was slain by THE_DARK_LORD_
+    [16:52:23 INFO]: [ChickenSMPDungeons] Reward: moneymanager add THE_DARK_LORD_ 200000
+    [16:52:23 INFO]: ADMIN » Added $200K to THE_DARK_LORD_. New balance: $15.74M.
+    [16:52:23 INFO]: [ChickenSMPDungeons] Reward: keymanager add THE_DARK_LORD_ supreme 1
+    [16:52:23 INFO]: KEYS » add 1 supreme key(s) for THE_DARK_LORD_. Balance: 5.
+    [16:52:23 INFO]: DUNGEONS » THE_DARK_LORD_ cleared THE HOLLOW DEPTHS (NIGHTMARE) in 20:38!
+    [16:52:23 INFO]: [ChickenSMPDungeons] Boss chest: THE_DARK_LORD_ gets cinder_fang (hollow_depths nightmare)
+    execute in minecraft:spawn2 run fill 23 66 28 23 70 28 minecraft:dark_oak_log[axis=y]
+    [16:52:23 INFO]: Successfully filled 5 block(s)
+    execute in minecraft:overworld run data get block 2843 -44 -1560 Items
+    [16:52:23 INFO]: 2843, -44, -1560 has the following block data: []
+    [16:52:23 INFO]: Named entity Zombie['Frozen Ghoul'/1197100, uuid='58ca6a8d-fa1f-4b90-a9fe-dfbd38eb93dc', l='ServerLevel[chickensmp_dungeons]', x=154.03, y=58.00, z=1548.96, cpos=[9, 96], tl=369, v=true] died: Frozen Ghoul was slain by CoGo3105
+    execute in minecraft:overworld if block 2843 -41 -1560 observer[facing=down]
+    [16:52:23 INFO]: Test passed
+    execute in minecraft:overworld if block 2843 -41 -1560 observer[facing=east]
+    [16:52:24 INFO]: Test failed
+[15:52:26] > execute in minecraft:spawn2 run fill 24 66 20 24 70 20 minecraft:dark_oak_log[axis=y]
+    execute in minecraft:spawn2 run fill 24 66 20 24 70 20 minecraft:dark_oak_log[axis=y]
+    [16:52:25 INFO]: Successfully filled 5 block(s)
+    data get entity CarbonCPVP Pos
+    [16:52:25 INFO]: CarbonCPVP has the following entity data: [131.60025742485365d, 92.30455306585651d, 1558.1879066528268d]
+    [16:52:25 INFO]: Named entity Zombie['Frozen Ghoul'/1197101, uuid='0717b38b-c136-4cfb-836c-8fe28b03d4f2', l='ServerLevel[chickensmp_dungeons]', x=153.55, y=57.00, z=1547.83, cpos=[9, 96], tl=394, v=true] died: Frozen Ghoul was slain by CoGo3105
+    [16:52:26 INFO]: [CheatGuard] xXHainoXx failed Fly x14.2 (0.641 blocks too high, 15 ticks in the air)
+[15:52:28] > execute in minecraft:spawn2 run fill 24 66 24 24 70 24 minecraft:dark_oak_log[axis=y]
+    execute in minecraft:spawn2 run fill 24 66 24 24 70 24 minecraft:dark_oak_log[axis=y]
+    [16:52:26 INFO]: Successfully filled 5 block(s)
+[15:52:29] > execute in minecraft:spawn2 run fill 24 66 28 24 70 28 minecraft:dark_oak_log[axis=y]
+    execute in minecraft:spawn2 run fill 24 66 28 24 70 28 minecraft:dark_oak_log[axis=y]
+    [16:52:28 INFO]: Successfully filled 5 block(s)
+[15:52:31] > execute in minecraft:spawn2 run fill 23 67 21 23 69 23 minecraft:white_concrete
+    execute in minecraft:spawn2 run fill 23 67 21 23 69 23 minecraft:white_concrete
+    [16:52:30 INFO]: Successfully filled 9 block(s)
+[15:52:33] > execute in minecraft:spawn2 run fill 23 67 25 23 69 27 minecraft:white_concrete
+    execute in minecraft:spawn2 run fill 23 67 25 23 69 27 minecraft:white_concrete
+    [16:52:31 INFO]: Successfully filled 9 block(s)
+    [16:52:32 INFO]: Named entity Zombie['Frozen Ghoul'/1194803, uuid='f1ec52e5-45ff-4287-99fd-c0f73d83bf91', l='ServerLevel[chickensmp_dungeons]', x=155.15, y=58.00, z=1541.69, cpos=[9, 96], tl=1313, v=true] died: Frozen Ghoul was slain by CoGo3105
+[15:52:34] > execute in minecraft:spawn2 run fill 23 70 21 23 71 23 minecraft:dark_oak_planks
+    execute in minecraft:spawn2 run fill 23 70 21 23 71 23 minecraft:dark_oak_planks
+    [16:52:33 INFO]: Successfully filled 6 block(s)
+    [16:52:33 INFO]: Named entity Stray['Abyss Archer'/1194776, uuid='be3b8fdc-4999-460a-80ca-ea9fde410e63', l='ServerLevel[chickensmp_dungeons]', x=159.48, y=58.13, z=1537.24, cpos=[9, 96], tl=1346, v=true] died: Abyss Archer was slain by CoGo3105
+[15:52:36] > execute in minecraft:spawn2 run fill 23 70 25 23 71 27 minecraft:dark_oak_planks
+    execute in minecraft:spawn2 run fill 23 70 25 23 71 27 minecraft:dark_oak_planks
+    [16:52:35 INFO]: Successfully filled 6 block(s)
+    [16:52:35 INFO]: Named entity Stray['Abyss Archer'/1194789, uuid='d5b69bd7-19ec-47ad-8270-1a1b9f56cbdd', l='ServerLevel[chickensmp_dungeons]', x=160.30, y=58.73, z=1533.16, cpos=[10, 95], tl=1386, v=true] died: Abyss Archer was slain by CoGo3105
+[15:52:38] > execute in minecraft:spawn2 run fill 24 70 21 24 70 23 minecraft:dark_oak_stairs[facing=west,half=top,shape=straight,waterlogged=false]
+    execute in minecraft:spawn2 run fill 24 70 21 24 70 23 minecraft:dark_oak_stairs[facing=west,half=top,shape=straight,waterlogged=false]
+    [16:52:36 INFO]: Successfully filled 3 block(s)
+    [16:52:37 INFO]: Named entity Zombie['Frozen Ghoul'/1197097, uuid='ad553768-2d19-478d-9663-829a477c0b0d', l='ServerLevel[chickensmp_dungeons]', x=160.30, y=58.00, z=1532.44, cpos=[10, 95], tl=639, v=true] died: Frozen Ghoul was slain by CoGo3105
+[15:52:39] > execute in minecraft:spawn2 run fill 24 70 25 24 70 27 minecraft:dark_oak_stairs[facing=west,half=top,shape=straight,waterlogged=false]
+    execute in minecraft:spawn2 run fill 24 70 25 24 70 27 minecraft:dark_oak_stairs[facing=west,half=top,shape=straight,waterlogged=false]
+    [16:52:38 INFO]: Successfully filled 3 block(s)
+[15:52:41] > execute in minecraft:spawn2 run fill 21 71 19 21 71 19 minecraft:dark_oak_planks
+    execute in minecraft:spawn2 run fill 21 71 19 21 71 19 minecraft:dark_oak_planks
+    [16:52:40 INFO]: Successfully filled 1 block(s)
+[15:52:43] > execute in minecraft:spawn2 run fill 21 71 21 21 71 27 minecraft:dark_oak_stairs[facing=east,half=top,shape=straight,waterlogged=false]
+    execute in minecraft:spawn2 run fill 21 71 21 21 71 27 minecraft:dark_oak_stairs[facing=east,half=top,shape=straight,waterlogged=false]
+    [16:52:41 INFO]: Successfully filled 7 block(s)
+    [16:52:42 INFO]: Named entity Stray['✦ ELITE Frost Archer'/1197098, uuid='0db11bf1-4656-4830-b8d5-06a7fb524c80', l='ServerLevel[chickensmp_dungeons]', x=164.45, y=57.00, z=1537.67, cpos=[10, 96], tl=742, v=true] died: ✦ ELITE Frost Archer was burned to a crisp while fighting CoGo3105
+[15:52:44] > execute in minecraft:spawn2 run fill 21 71 29 21 71 29 minecraft:dark_oak_planks
+    execute in minecraft:spawn2 run fill 21 71 29 21 71 29 minecraft:dark_oak_planks
+    [16:52:43 INFO]: Successfully filled 1 block(s)
+    [16:52:44 INFO]: Named entity Spider['Frost Spider'/1194798, uuid='44a4975f-b1b8-4920-8e67-059bede54658', l='ServerLevel[chickensmp_dungeons]', x=129.65, y=57.13, z=1541.20, cpos=[8, 96], tl=1563, v=true] died: Frost Spider was smashed by xXHainoXx
+[15:52:46] > execute in minecraft:spawn2 run fill 22 71 20 22 71 28 minecraft:dark_oak_planks
+    execute in minecraft:spawn2 run fill 22 71 20 22 71 28 minecraft:dark_oak_planks
+    [16:52:45 INFO]: Successfully filled 9 block(s)
+    [16:52:45 INFO]: THE_DARK_LORD_ issued server command: /shop
+[15:52:48] > execute in minecraft:spawn2 run fill 23 71 20 23 71 20 minecraft:dark_oak_planks
+    execute in minecraft:spawn2 run fill 23 71 20 23 71 20 minecraft:dark_oak_planks
+    [16:52:46 INFO]: Successfully filled 1 block(s)
+    [16:52:48 INFO]: THE_DARK_LORD_ issued server command: /ah
+[15:52:49] > execute in minecraft:spawn2 run fill 23 71 24 23 71 24 minecraft:dark_oak_planks
+    execute in minecraft:spawn2 run fill 23 71 24 23 71 24 minecraft:dark_oak_planks
+    [16:52:48 INFO]: Successfully filled 1 block(s)
+    [16:52:49 INFO]: Named entity Spider['Frost Spider'/1194779, uuid='de4e4bdf-e12a-42a6-9e33-7469e62efd86', l='ServerLevel[chickensmp_dungeons]', x=131.70, y=42.45, z=1544.17, cpos=[8, 96], tl=1660, v=true] died: Frost Spider was shot by Abyss Archer
+[15:52:51] > execute in minecraft:spawn2 run fill 23 71 28 23 71 28 minecraft:dark_oak_planks
+    execute in minecraft:spawn2 run fill 23 71 28 23 71 28 minecraft:dark_oak_planks
+    [16:52:50 INFO]: Successfully filled 1 block(s)
+    [16:52:50 INFO]: Named entity Stray['Frost Archer'/1197096, uuid='e0b2a56f-56b4-49dd-b75c-f3db772259fa', l='ServerLevel[chickensmp_dungeons]', x=163.30, y=57.00, z=1526.30, cpos=[10, 95], tl=911, v=true] died: Frost Archer was slain by CoGo3105
+[15:52:53] > execute in minecraft:spawn2 run fill 21 72 20 21 72 20 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+    execute in minecraft:spawn2 run fill 21 72 20 21 72 20 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+    [16:52:51 INFO]: Successfully filled 1 block(s)
+[15:52:55] > execute in minecraft:spawn2 run fill 21 72 21 21 72 27 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+    execute in minecraft:spawn2 run fill 21 72 21 21 72 27 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+    [16:52:53 INFO]: Successfully filled 7 block(s)
+[15:52:56] > execute in minecraft:spawn2 run fill 21 72 28 21 72 28 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+    execute in minecraft:spawn2 run fill 21 72 28 21 72 28 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+    [16:52:55 INFO]: Successfully filled 1 block(s)
+[15:52:58] > execute in minecraft:spawn2 run fill 22 72 20 22 72 20 minecraft:polished_deepslate
+    execute in minecraft:spawn2 run fill 22 72 20 22 72 20 minecraft:polished_deepslate
+    [16:52:56 INFO]: Successfully filled 1 block(s)
+    [16:52:58 INFO]: Named entity Spider['Frost Spider'/1194799, uuid='f9bf1cd4-0cff-4135-8325-35f4795cd140', l='ServerLevel[chickensmp_dungeons]', x=131.70, y=49.84, z=1544.30, cpos=[8, 96], tl=1837, v=true] died: Frost Spider was shot by xXHainoXx
+[15:53:00] > execute in minecraft:spawn2 run fill 22 72 21 22 72 27 minecraft:deepslate_tiles
+    execute in minecraft:spawn2 run fill 22 72 21 22 72 27 minecraft:deepslate_tiles
+    [16:52:58 INFO]: Successfully filled 7 block(s)
+[15:53:01] > execute in minecraft:spawn2 run fill 22 72 28 22 72 28 minecraft:polished_deepslate
+    execute in minecraft:spawn2 run fill 22 72 28 22 72 28 minecraft:polished_deepslate
+    [16:53:00 INFO]: Successfully filled 1 block(s)
+[15:53:03] > execute in minecraft:spawn2 run fill 23 72 20 23 72 20 minecraft:polished_deepslate
+    execute in minecraft:spawn2 run fill 23 72 20 23 72 20 minecraft:polished_deepslate
+    [16:53:01 INFO]: Successfully filled 1 block(s)
+    [16:53:02 INFO]: THE_DARK_LORD_ issued server command: /ah sell 7m
+[15:53:05] > execute in minecraft:spawn2 run fill 23 72 21 23 72 27 minecraft:deepslate_tiles
+    execute in minecraft:spawn2 run fill 23 72 21 23 72 27 minecraft:deepslate_tiles
+    [16:53:03 INFO]: Successfully filled 7 block(s)
+    [16:53:03 INFO]: AUCTION » THE_DARK_LORD_ listed Netherite Sword for $7M.
+[15:53:06] > execute in minecraft:spawn2 run fill 23 72 28 23 72 28 minecraft:polished_deepslate
+    execute in minecraft:spawn2 run fill 23 72 28 23 72 28 minecraft:polished_deepslate
+    [16:53:05 INFO]: Successfully filled 1 block(s)
+    [16:53:06 INFO]: ItzNezy issued server command: /ah
+[15:53:08] > execute in minecraft:spawn2 run fill 24 72 20 24 72 20 minecraft:polished_deepslate_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+    execute in minecraft:spawn2 run fill 24 72 20 24 72 20 minecraft:polished_deepslate_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+    [16:53:06 INFO]: Successfully filled 1 block(s)
+    [16:53:08 INFO]: Named entity Spider['Frost Spider'/1194781, uuid='7a0061ae-17d5-4f70-b26f-14343d6741a0', l='ServerLevel[chickensmp_dungeons]', x=131.62, y=57.05, z=1542.68, cpos=[8, 96], tl=2027, v=true] died: Frost Spider was smashed by xXHainoXx
+[15:53:10] > execute in minecraft:spawn2 run fill 24 72 21 24 72 27 minecraft:deepslate_tile_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+    execute in minecraft:spawn2 run fill 24 72 21 24 72 27 minecraft:deepslate_tile_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+    [16:53:09 INFO]: Successfully filled 7 block(s)
+[15:53:11] > execute in minecraft:spawn2 run fill 24 72 28 24 72 28 minecraft:polished_deepslate_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+    execute in minecraft:spawn2 run fill 24 72 28 24 72 28 minecraft:polished_deepslate_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+    [16:53:10 INFO]: Successfully filled 1 block(s)
+[15:53:13] > execute in minecraft:spawn2 run fill 21 73 19 21 73 19 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+    execute in minecraft:spawn2 run fill 21 73 19 21 73 19 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+    [16:53:11 INFO]: Successfully filled 1 block(s)
+[15:53:15] > execute in minecraft:spawn2 run fill 21 73 29 21 73 29 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+    execute in minecraft:spawn2 run fill 21 73 29 21 73 29 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+    [16:53:13 INFO]: Successfully filled 1 block(s)
+[15:53:16] > execute in minecraft:spawn2 run fill 22 73 19 22 73 19 minecraft:polished_deepslate
+    execute in minecraft:spawn2 run fill 22 73 19 22 73 19 minecraft:polished_deepslate
+    [16:53:15 INFO]: Successfully filled 1 block(s)
+    [16:53:15 INFO]: Named entity Spider['Frost Spider'/1194782, uuid='82373c5b-5d49-4dba-89e6-da10cea49e83', l='ServerLevel[chickensmp_dungeons]', x=131.70, y=37.14, z=1544.28, cpos=[8, 96], tl=2165, v=true] died: Frost Spider was speared by xXHainoXx
+[15:53:18] > execute in minecraft:spawn2 run fill 22 73 20 22 73 20 minecraft:polished_andesite
+    execute in minecraft:spawn2 run fill 22 73 20 22 73 20 minecraft:polished_andesite
+    [16:53:16 INFO]: Successfully filled 1 block(s)
+[15:53:20] > execute in minecraft:spawn2 run fill 22 73 28 22 73 28 minecraft:polished_andesite
+    execute in minecraft:spawn2 run fill 22 73 28 22 73 28 minecraft:polished_andesite
+    [16:53:18 INFO]: Successfully filled 1 block(s)
+    [16:53:18 INFO]: Named entity Zombie['Frozen Ghoul'/1194796, uuid='b0d0226a-dae7-47a8-931b-38eae662aaf6', l='ServerLevel[chickensmp_dungeons]', x=131.06, y=36.00, z=1544.51, cpos=[8, 96], tl=2221, v=true] died: Frozen Ghoul was shot by Abyss Archer
+[15:53:21] > execute in minecraft:spawn2 run fill 22 73 29 22 73 29 minecraft:polished_deepslate
+    execute in minecraft:spawn2 run fill 22 73 29 22 73 29 minecraft:polished_deepslate
+    [16:53:20 INFO]: Successfully filled 1 block(s)
+[15:53:23] > execute in minecraft:spawn2 run fill 23 73 19 23 73 19 minecraft:polished_deepslate
+    execute in minecraft:spawn2 run fill 23 73 19 23 73 19 minecraft:polished_deepslate
+    [16:53:21 INFO]: Successfully filled 1 block(s)
+    [16:53:23 INFO]: Named entity Zombie['Frozen Ghoul'/1194783, uuid='be33807b-b8e9-405b-b58c-e3c6a281c2b0', l='ServerLevel[chickensmp_dungeons]', x=132.44, y=36.00, z=1542.81, cpos=[8, 96], tl=2312, v=true] died: Frozen Ghoul was slain by xXHainoXx
+[15:53:25] > execute in minecraft:spawn2 run fill 23 73 20 23 73 20 minecraft:polished_andesite
+    execute in minecraft:spawn2 run fill 23 73 20 23 73 20 minecraft:polished_andesite
+    [16:53:23 INFO]: Successfully filled 1 block(s)
+[15:53:26] > execute in minecraft:spawn2 run fill 23 73 28 23 73 28 minecraft:polished_andesite
+    execute in minecraft:spawn2 run fill 23 73 28 23 73 28 minecraft:polished_andesite
+    [16:53:25 INFO]: Successfully filled 1 block(s)
+    [16:53:26 INFO]: CarbonCPVP issued server command: /tp 7rtpqueueEU
+[15:53:28] > execute in minecraft:spawn2 run fill 23 73 29 23 73 29 minecraft:polished_deepslate
+    execute in minecraft:spawn2 run fill 23 73 29 23 73 29 minecraft:polished_deepslate
+    [16:53:26 INFO]: Successfully filled 1 block(s)
+[15:53:30] > execute in minecraft:spawn2 run fill 24 73 29 24 73 29 minecraft:polished_deepslate_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+    execute in minecraft:spawn2 run fill 24 73 29 24 73 29 minecraft:polished_deepslate_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+    [16:53:28 INFO]: Successfully filled 1 block(s)
+[15:53:31] > execute in minecraft:spawn2 run fill 22 74 19 22 74 19 minecraft:polished_andesite
+    execute in minecraft:spawn2 run fill 22 74 19 22 74 19 minecraft:polished_andesite
+    [16:53:30 INFO]: Successfully filled 1 block(s)
+[15:53:33] > execute in minecraft:spawn2 run fill 22 74 29 22 74 29 minecraft:polished_andesite
+    execute in minecraft:spawn2 run fill 22 74 29 22 74 29 minecraft:polished_andesite
+    [16:53:31 INFO]: Successfully filled 1 block(s)
+[15:53:35] > execute in minecraft:spawn2 run fill 23 74 19 23 74 19 minecraft:polished_andesite
+    execute in minecraft:spawn2 run fill 23 74 19 23 74 19 minecraft:polished_andesite
+    [16:53:33 INFO]: Successfully filled 1 block(s)
+    [16:53:34 INFO]: [ChickenSMPBloodMoon] Blood moon started.
+[15:53:36] > execute in minecraft:spawn2 run fill 23 74 29 23 74 29 minecraft:polished_andesite
+    execute in minecraft:spawn2 run fill 23 74 29 23 74 29 minecraft:polished_andesite
+    [16:53:35 INFO]: Successfully filled 1 block(s)
+[15:53:38] > execute in minecraft:spawn2 run fill 21 65 21 21 65 27 minecraft:polished_andesite_slab[type=bottom]
+    execute in minecraft:spawn2 run fill 21 65 21 21 65 27 minecraft:polished_andesite_slab[type=bottom]
+    [16:53:36 INFO]: Successfully filled 7 block(s)
+    [16:53:37 INFO]: 7rtpqueueEU issued server command: /shop
+[15:53:40] > execute in minecraft:spawn2 run fill 21 70 19 21 70 19 minecraft:lantern[hanging=true]
+    execute in minecraft:spawn2 run fill 21 70 19 21 70 19 minecraft:lantern[hanging=true]
+    [16:53:38 INFO]: Successfully filled 1 block(s)
+[15:53:41] > execute in minecraft:spawn2 run fill 21 70 29 21 70 29 minecraft:lantern[hanging=true]
+    execute in minecraft:spawn2 run fill 21 70 29 21 70 29 minecraft:lantern[hanging=true]
+    [16:53:40 INFO]: Successfully filled 1 block(s)
+    [16:53:40 INFO]: Named entity Zombie['Frozen Ghoul'/1201630, uuid='3440eabc-4ddc-46ed-a6a7-ef10be86c321', l='ServerLevel[chickensmp_dungeons]', x=171.84, y=52.42, z=1520.70, cpos=[10, 95], tl=434, v=true] died: Frozen Ghoul was shot by xXHainoXx
+    [16:53:41 INFO]: Named entity Drowned['Lake Drowned'/1201632, uuid='e53d1578-e200-4fb5-80c1-28ec0a6932c0', l='ServerLevel[chickensmp_dungeons]', x=172.63, y=53.00, z=1523.70, cpos=[10, 95], tl=447, v=true] died: Lake Drowned was slain by CoGo3105
+    [16:53:41 INFO]: 7rtpqueueEU issued server command: /shop
+[15:53:43] > execute in minecraft:spawn2 run fill 20 71 20 20 71 28 minecraft:polished_deepslate_slab[type=top]
+    execute in minecraft:spawn2 run fill 20 71 20 20 71 28 minecraft:polished_deepslate_slab[type=top]
+    [16:53:41 INFO]: Successfully filled 9 block(s)
+    [16:53:42 INFO]: Named entity Drowned['Lake Drowned'/1201633, uuid='ff7ecac9-7860-4338-93b2-64f7db9fea26', l='ServerLevel[chickensmp_dungeons]', x=174.33, y=51.00, z=1517.80, cpos=[10, 94], tl=473, v=true] died: Lake Drowned was slain by CoGo3105
+    [16:53:43 INFO]: CarbonCPVP issued server command: /tp 7rtpqueueEU
+[15:53:45] > execute in minecraft:spawn2 run fill 25 71 20 25 71 28 minecraft:polished_deepslate_slab[type=top]
+    execute in minecraft:spawn2 run fill 25 71 20 25 71 28 minecraft:polished_deepslate_slab[type=top]
+    [16:53:43 INFO]: Successfully filled 9 block(s)
+    [16:53:44 INFO]: Named entity Drowned['Lake Drowned'/1201631, uuid='1e3e45b4-7520-49eb-b4e8-bd3ee2ddf58a', l='ServerLevel[chickensmp_dungeons]', x=174.54, y=54.19, z=1522.41, cpos=[10, 95], tl=515, v=true] died: Lake Drowned was slain by xXHainoXx
+    [16:53:44 INFO]: Named entity Zombie['Frozen Ghoul'/1201701, uuid='e32908b7-fcc2-4ca2-a400-760dc2d480eb', l='ServerLevel[chickensmp_dungeons]', x=174.22, y=54.30, z=1521.60, cpos=[10, 95], tl=495, v=true] died: Frozen Ghoul was slain by xXHainoXx
+[15:53:46] > execute in minecraft:spawn2 run fill 20 73 19 20 73 19 minecraft:polished_deepslate_slab[type=bottom]
+    execute in minecraft:spawn2 run fill 20 73 19 20 73 19 minecraft:polished_deepslate_slab[type=bottom]
+    [16:53:45 INFO]: Successfully filled 1 block(s)
+    [16:53:46 INFO]: Named entity Drowned['✦ ELITE Lake Drowned'/1201635, uuid='adf81771-779a-47d2-ab38-89c435be6f28', l='ServerLevel[chickensmp_dungeons]', x=170.37, y=54.92, z=1524.24, cpos=[10, 95], tl=558, v=true] died: ✦ ELITE Lake Drowned was slain by CoGo3105
+[15:53:48] > execute in minecraft:spawn2 run fill 20 73 29 20 73 29 minecraft:polished_deepslate_slab[type=bottom]
+    execute in minecraft:spawn2 run fill 20 73 29 20 73 29 minecraft:polished_deepslate_slab[type=bottom]
+    [16:53:46 INFO]: Successfully filled 1 block(s)
+[15:53:50] > execute in minecraft:spawn2 run fill 22 73 21 22 73 27 minecraft:polished_andesite_slab[type=bottom]
+    execute in minecraft:spawn2 run fill 22 73 21 22 73 27 minecraft:polished_andesite_slab[type=bottom]
+    [16:53:48 INFO]: Successfully filled 7 block(s)
+    [16:53:49 INFO]: Named entity Zombie['Frozen Ghoul'/1201700, uuid='832b130e-ec06-40b3-a356-e823b905e82b', l='ServerLevel[chickensmp_dungeons]', x=173.60, y=53.07, z=1520.78, cpos=[10, 95], tl=588, v=true] died: Frozen Ghoul was slain by CoGo3105
+    [16:53:49 INFO]: Named entity Zombie['✦ ELITE Frozen Ghoul'/1201634, uuid='b5052cec-44cd-474f-b6fa-7f0f41d44f28', l='ServerLevel[chickensmp_dungeons]', x=173.01, y=53.12, z=1521.03, cpos=[10, 95], tl=618, v=true] died: ✦ ELITE Frozen Ghoul was slain by CoGo3105
+    [16:53:49 INFO]: Named entity Zombie['Frozen Ghoul'/1201620, uuid='b958724d-4ecf-42f9-bafa-0718162f6427', l='ServerLevel[chickensmp_dungeons]', x=173.81, y=53.17, z=1520.99, cpos=[10, 95], tl=618, v=true] died: Frozen Ghoul was slain by CoGo3105
+[15:53:51] > execute in minecraft:spawn2 run fill 23 73 21 23 73 27 minecraft:polished_andesite_slab[type=bottom]
+    execute in minecraft:spawn2 run fill 23 73 21 23 73 27 minecraft:polished_andesite_slab[type=bottom]
+    [16:53:50 INFO]: Successfully filled 7 block(s)
+[15:53:53] > execute in minecraft:spawn2 run fill 25 73 29 25 73 29 minecraft:polished_deepslate_slab[type=bottom]
+    execute in minecraft:spawn2 run fill 25 73 29 25 73 29 minecraft:polished_deepslate_slab[type=bottom]
+    [16:53:51 INFO]: Successfully filled 1 block(s)
+[15:53:55] > execute in minecraft:spawn2 run gamerule send_command_feedback true
+    execute in minecraft:spawn2 run gamerule send_command_feedback true
+    [16:53:53 INFO]: Gamerule send_command_feedback is now set to: true
+    [16:53:53 INFO]: Named entity Zombie['Frozen Ghoul'/1201695, uuid='0ca80bec-37ec-4e64-8db1-8c084610ff6a', l='ServerLevel[chickensmp_dungeons]', x=171.03, y=53.45, z=1518.66, cpos=[10, 94], tl=678, v=true] died: Frozen Ghoul was slain by xXHainoXx
+[15:53:56] > execute in minecraft:spawn2 run forceload remove 20 19 25 29
+    execute in minecraft:spawn2 run forceload remove 20 19 25 29
+    [16:53:55 INFO]: Unmarked chunk [1, 1] in minecraft:spawn2 for force loading
+    [16:53:55 INFO]: Named entity Zombie['Frozen Ghoul'/1201650, uuid='b4c198d1-9ac3-4dc1-b85d-d31b437440d0', l='ServerLevel[chickensmp_dungeons]', x=169.40, y=55.00, z=1523.79, cpos=[10, 95], tl=736, v=true] died: Frozen Ghoul was slain by xXHainoXx
+    [16:53:55 INFO]: Named entity Drowned['Lake Drowned'/1201642, uuid='cff06c60-db85-4a0b-8572-d5c9bcbd5021', l='ServerLevel[chickensmp_dungeons]', x=168.61, y=55.34, z=1527.15, cpos=[10, 95], tl=738, v=true] died: Lake Drowned was slain by xXHainoXx
+[15:53:59] /plugins/PlaceholderAPI/expansions/ChickenRankExpansion.jar: 13375 bytes, arrived unchanged
+[15:53:59] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/dce820c693dcc3fefb4bf5f39e532d0e60387e44/ChickenRankExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenRankExpansion.jar
+[15:53:59] sha1 /plugins/PlaceholderAPI/expansions/ChickenRankExpansion.jar d307ae7865531e3e3fff589a74a200b395fe91c7 13375
