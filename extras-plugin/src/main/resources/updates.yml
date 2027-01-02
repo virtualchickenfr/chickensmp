@@ -2,6 +2,19 @@
 # id = has to be new for every update, so everyone sees it again. Reload: /updates reload
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
+  - id: "2027-01-02c"
+    title: "TOP TIERS"
+    date: "2 January 2027"
+    entries:
+      - icon: diamond_sword
+        name: "TIER LIST AT SPAWN"
+        text:
+          - "The ten best players of the server and your own place"
+          - "are on a new board next to the market gate."
+      - icon: hopper
+        name: "MORE HOPPERS"
+        text:
+          - "You can now place up to 1,000 hoppers in one chunk."
   - id: "2027-01-02b"
     title: "TIERS"
     date: "2 January 2027"

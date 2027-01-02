@@ -22,6 +22,7 @@ const ask=async x=>{const n=fs.readFileSync(LOG,'utf8').length;con('papi parse '
  con('moneymanager set Hop 1');con('shardmanager set Hop 1');await s(11500);let r=await show();ok('new player: '+r,/LT5 /.test(r));
  con('moneymanager set Hop 166610000');con('shardmanager set Hop 5160');await s(11500);r=await show();ok('money + shards: '+r,/money 8\d, shards 10\d/.test(r)&&/HT5 /.test(r));
  con('moneymanager set Hop 20000000000');con('shardmanager set Hop 90000');await s(11500);r=await show();ok('full money + shards: '+r,/money 200, shards 200/.test(r)&&/LT3 /.test(r));
+ con('papi reload');await s(9000);r=await ask('Hop %chickenrank_top_1_name% / %chickenrank_top_1_tier% / %chickenrank_top_1_points% / %chickenrank_position% / %chickenrank_top_2_name% / %chickenrank_top_900_name%');ok('board: '+r,/^Hop \/ .*LT3 \/ 40\d \/ 1 \/ \w{3,} \/ -$/.test(r));
  ok('nobody online: "'+await ask('Plain %chickenrank_name%')+'"',true);
  console.log(fs.readFileSync(PLUGINS+'/ChickenSMPStocks/payout.log','utf8'));
  const e=fs.readFileSync(LOG,'utf8').split('\n').filter(x=>/chickenrank|SharePayout|Exception/i.test(x)&&!/parse|PKIX|SSL|cert/i.test(x));console.log(e.slice(0,8).join('\n'));

@@ -6,7 +6,7 @@ import java.util.regex.Pattern;
 
 /** Up to 200 points each for kills, K/D, playtime, money and shards. Early steps are quick, later ones take longer (logarithm). */
 record Score(int kills, int kd, int playtime, int money, int shards) {
-    private static final String[] COLORS = {"&#AAAAAA", "&#00A4FC", "&#A303F9", "&#F97603", "&#FCE300"}; // tier 5 to 1
+    private static final String[] COLORS = {"&#655B79", "&#8F82A8", "&#655B79", "&#81749A", "&#C67B42", "&#F89F5A", "&#A0A7B2", "&#C4D3E7", "&#D5B355", "&#E8BA3A"}; // LT5, HT5 ... HT1, the colours of MCTiers
     private static final int STEP = 100; // LT5, HT5, LT4 ... HT1
 
     private static final Pattern TIME = Pattern.compile("(\\d+)\\s*([a-z]+)");
@@ -24,7 +24,7 @@ record Score(int kills, int kd, int playtime, int money, int shards) {
 
     int points() { return kills + kd + playtime + money + shards; }
     private int step() { return Math.min(9, points() / STEP); }
-    String color() { return COLORS[step() / 2]; }
+    String color() { return COLORS[step()]; }
     String name() { return (step() % 2 == 0 ? "LT" : "HT") + (5 - step() / 2); }
     String parts() { return "kills " + kills + ", kd " + kd + ", playtime " + playtime + ", money " + money + ", shards " + shards + " = " + points(); }
 

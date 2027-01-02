@@ -141,6 +141,9 @@ for bx, pair in ((-15, LB[:2]), (15, LB[2:])):
     fb = board(bx, -4, 0, 5, 2, 6, (0,))
     for lx, (k_, t_) in zip((-3, 3), pair):
         text('top_' + k_, fb, lx, 6.12, 0, t_, 2.1); text('top_' + k_ + '_list', fb, lx, 2.14, 0, lblines(k_, t_[:9]), 1.24, 5000)
+# tier list (2 Jan 2027, built live with tier.py) next to the market gate; its roof is one block shorter there
+TC = '&#00A4FC'; fb = board(22, 24, 1, 3, 2, 6, over=2); text('top_tier', fb, 0, 6.12, 0, TC + '&lTOP TIERS', 2.1)
+text('top_tier_list', fb, 0, 2.14, 0, [f"{['&f\\ueb10', '&f\\ueb11', '&f\\ueb12'][r - 1] if r < 4 else '&8#&7' + str(r)} {TC}%chickenrank_top_{r}_name% &8» %chickenrank_top_{r}_tier% &8┃ &f%chickenrank_top_{r}_points%" for r in range(1, 11)] + ['&f\\ueb13', f'&7You &8» {TC}#%chickenrank_position% &8┃ %chickenrank_name% &8┃ &f%chickenrank_points%'], 1.24, 5000)
 fb = board(-15, 33, 2, 7, 3, 6, (-4, 0, 4), True); text('ranks', fb, 0, 6.2, 0, '&7Your rank &8» %luckperms_meta_npcrank%&f%player_name%', 2.1, 5000)
 for lx, (nm, col, t_, cmd) in zip((-6, -2, 2, 6), (('rank_plus', '00A4FC', 'PLUS ✦', 'rankplus'), ('rank_core', '00FC00', 'TITAN ❖', 'rankelite'), ('rank_supreme', 'A303F9', 'MYTHIC ✺', 'ranksupreme'), ('rank_prestige', 'F97603', 'IMMORTAL ♛', 'rankprestige'))):
     label(nm, fb, lx, 3, 0, f'&#{col}&l{t_}', f'&#{col}&l▶ &fClick for perks', 1.6, .95, 3); npc(nm, fb, lx, 1, 2, cmd=cmd, like=nm)

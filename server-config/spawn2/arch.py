@@ -270,7 +270,7 @@ def label(name, fr, x, y, z, title, sub=None, s=3.2, s2=1.15, h_=2, every=-1):
     hh = .25 * s + (.25 * s2 + .12 if sub else 0); y0 = y + (h_ - hh) / 2 + (.02 if sub else .03 * s)
     if sub: text(name + '_sub', fr, x, y0, z, sub, s2, every)
     text(name, fr, x, y0 + (.25 * s2 + .12 if sub else 0), z, title, s, every)
-def board(x, z, r, w, y0, y1, div=(), head=False, y=0, post='dark_oak_log[axis=y]'):
+def board(x, z, r, w, y0, y1, div=(), head=False, y=0, post='dark_oak_log[axis=y]', over=3):
     """free standing notice board (kosatsu): panel -w..w, y0..y1 set back behind posts, tiled roof with lifted ends, garden wall as its back; div = divider columns"""
     fr = Fr(x, y, z, r); fr.occ(-w - 4, w + 4, -5, 5); B = 'polished_blackstone_bricks'
     for a in range(-w - 2, w + 3):
@@ -290,7 +290,7 @@ def board(x, z, r, w, y0, y1, div=(), head=False, y=0, post='dark_oak_log[axis=y
     for s in (-1, 1): fr.f(s * (w + 1), 1, 0, s * (w + 1), y1 + 1, 0, post); fr.f(s * (w + 1), 1, 1, s * (w + 1), y1, 1, post); fr.p(s * (w + 1), 1, 1, 'polished_andesite'); fr.p(s * (w + 1), 1, 0, 'polished_andesite')
     fr.f(-w - 1, y1 + 1, -1, w + 1, y1 + 1, 0, 'dark_oak_planks')
     for a in range(-w, w + 1): fr.p(a, y1 + 1, 1, 'dark_oak_stairs[facing=north,half=top]')
-    W2 = w + 3
+    W2 = w + over
     for a in range(-W2, W2 + 1):
         e = W2 - abs(a); q = 1 if e == 0 else 0; m = TILE.rim if e < 2 else TILE; y_ = y1 + 2 + q
         fr.p(a, y_ - 1 if not q else y_, 2, f'{TILE.rim.slab}[type=%s]' % ('top' if not q else 'bottom')); fr.p(a, y_, 1, f'{m.stairs}[facing=north,half=bottom]'); fr.p(a, y_, 0, m.full); fr.p(a, y_, -1, m.full); fr.p(a, y_, -2, f'{m.stairs}[facing=south,half=bottom]'); fr.p(a, y_ - 1 if not q else y_, -3, f'{TILE.rim.slab}[type=%s]' % ('top' if not q else 'bottom'))
