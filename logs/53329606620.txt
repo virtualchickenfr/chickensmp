@@ -1,0 +1,69 @@
+run 53329606620 – hopper sleep 1.1
+
+[17:08:38] server state: running, ram 4.5 GB, disk 66.0 GB
+[17:08:40] sha1 /plugins/ChickenSMPFarms.jar 20239042c3211316e35c184b52e8da8d09f558c6 26703
+[17:08:41] > chickenfarms
+    chickenfarms
+    [18:08:40 INFO]: FARMS » Plants grow 10x faster.
+    [18:08:40 INFO]:   world: 186378 plants
+    [18:08:40 INFO]:   world_nether: 4895 plants
+    [18:08:40 INFO]:   Extra growth ticks: 425/s, 144467 since start
+    [18:08:40 INFO]:   Hoppers: 404 fast hoppers (20 ticks per stack), 0 in item sorters, 209 stack moves in the last second
+    [18:08:41 INFO]: TOKEN ✹ Linus3103: gg
+[17:08:43] > mspt
+    mspt
+    [18:08:42 INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
+    [18:08:42 INFO]: ◴ 26.9/16.6/81.2, 30.3/16.6/81.2, 28.2/15.3/379.4
+[17:08:45] not seen within 2s: ~never~
+[17:08:48] /plugins/PlaceholderAPI/expansions/ChickenHopperSleepExpansion.jar: 11347 bytes, arrived unchanged
+[17:08:48] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/84370df77cd8a89a158d6070fb4cc69cfb39cf0c/ChickenHopperSleepExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenHopperSleepExpansion.jar
+[17:08:49] sha1 /plugins/PlaceholderAPI/expansions/ChickenHopperSleepExpansion.jar f0457be02f82899b488d5e89ed6862acf20bd29a 11347
+[17:08:50] > papi reload
+    papi reload
+    [18:08:49 INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+    [18:08:49 INFO]: [PlaceholderAPI] Fetching available expansion information...
+    [18:08:49 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenfishsell [1.0.0]
+    [18:08:49 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenordersell [1.0.0]
+    [18:08:49 INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+    [18:08:49 WARN]: [PlaceholderAPI] Failed to load external expansion chickenpeak. Identifier is already in use.
+    [18:08:49 WARN]: [PlaceholderAPI] Cannot load expansion chickenpeak due to an unknown issue.
+    [18:08:49 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickensharepayout [1.0.0]
+    [18:08:49 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenhoppersleep [1.1.0]
+    [18:08:49 WARN]: [PlaceholderAPI] Failed to load external expansion chickenstats. Identifier is already in use.
+    [18:08:49 WARN]: [PlaceholderAPI] Cannot load expansion chickenstats due to an unknown issue.
+    [18:08:49 INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
+    [18:08:49 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenkillguard [1.0.0]
+    [18:08:49 INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+    [18:08:49 INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
+    [18:08:49 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenbuywave [1.0.0]
+    [18:08:49 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickennoadv [1.0.0]
+    [18:08:49 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenwestyle [1.0.0]
+    [18:08:49 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenrank [1.3.0-limit2]
+    [18:08:49 INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenoldspawn [1.1.0]
+    [18:08:49 INFO]: 14 placeholder hook(s) registered!
+    [18:08:49 INFO]: [KillGuard] listeners: ChickenSMPAC:dev.chickensmpac.module.RefundModule@LOWEST ChickenSMPDuels:net.chickensmp.duels.Guard@LOWEST ChickenSMPCPvP:net.chickensmp.cpvp.Guard@LOWEST ChickenSMPDungeons:net.chickensmp.dungeons.Relics@LOWEST WorldGuard:com.sk89q.worldguard.bukkit.listener.EventAbstractionListener@NORMAL ChickenSMPBoss:net.chickensmp.boss.Boss@NORMAL ChickenSMPDungeons:net.chickensmp.dungeons.Guard@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL EconomyCore:~@NORMAL WorldGuard:com.sk89q.worldguard.bukkit.listener.WorldGuardEntityListener@HIGH ChickenSMPBoss:net.chickensmp.boss.Boss@HIGH ChickenSMPDungeons:net.chickensmp.dungeons.Guard@HIGH EconomyCore:~@HIGH ChickenSMPEvents:net.chickensmp.events.Guard@HIGHEST ChickenSMPDuels:net.chickensmp.duels.Guard@HIGHEST ChickenSMPNick:net.chickensmp.nick.NickPlugin@HIGHEST ChickenSMPAC:dev.chickensmpac.module.TeleportModule@MONITOR Multiverse-Inventories:org.mvplugins.multiverse.inventories.listeners.ShareHandleListener@MONITOR ChickenSMPDuels:net.chickensmp.duels.Guard@MONITOR ChickenSMPKillEffects:dev.killeffects.KillEffects@MONITOR ChickenSMPBoards:net.chickensmp.boards.BoardsPlugin@MONITOR ChickenSMPStatues:net.chickensmp.statues.Statues@MONITOR ChickenSMPExtras:net.chickensmp.extras.DeathDrops@MONITOR ChickenSMPBloodMoon:net.chickensmp.bloodmoon.BloodMoon@MONITOR CoreProtect:net.coreprotect.listener.entity.EntityDeathListener@MONITOR CoreProtect:net.coreprotect.listener.player.PlayerDeathListener@MONITOR EconomyCore:~@MONITOR ChickenQuests:net.chickensmp.quests.ChickenQuests@MONITOR ChickenSMPExtras:net.chickensmp.extras.Rewards@MONITOR
+    [18:08:49 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [18:08:49 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [18:08:49 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [18:08:49 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [18:08:49 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [18:08:49 INFO]: [KillGuard] counts kills: EconomyCore ~
+    [18:08:49 INFO]: [KillGuard] counts kills: ChickenQuests net.chickensmp.quests.ChickenQuests
+    [18:08:49 INFO]: [KillGuard] counts kills: ChickenSMPExtras net.chickensmp.extras.Rewards
+    [18:08:49 INFO]: Named entity Stray['Drift Archer'/35122, uuid='62fc8ab4-e7cf-48b2-8661-ca46130d138d', l='ServerLevel[chickensmp_dungeons]', x=66.69, y=87.19, z=1110.60, cpos=[4, 69], tl=158, v=true] died: Drift Archer was slain by DuckWhitAKnife
+[17:09:30] not seen within 40s: ~never~
+[17:09:32] > papi parse DuckWhitAKnife slp: %chickenhoppersleep_state%
+    papi parse DuckWhitAKnife slp: %chickenhoppersleep_state%
+    [18:09:31 INFO]: slp: afk: 0 asleep, 0 woken, 1 ticking; world: 14510 asleep, 3647 woken, 1758 ticking; chickensmp_cpvp: 0 asleep, 0 woken, 10 ticking; world_nether: 0 asleep, 0 woken, 0 ticking; world_the_end: 0 asleep, 0 woken, 0 ticking; event_lobby: 0 asleep, 0 woken, 0 ticking; Spawn2: 0 asleep, 0 woken, 18 ticking; chickensmp_event_smyeo3k1p: 0 asleep, 0 woken, 7 ticking; chickensmp_dungeons: 0 asleep, 0 woken, 5 ticking;
+[17:09:34] > spark tps
+    spark tps
+    [18:09:33 INFO]: [⚡] TPS from last 5s, 10s, 1m, 5m, 15m:
+    [18:09:33 INFO]: [⚡]  *20.0, 20.0, 20.0, 19.89, 19.93
+    [18:09:33 INFO]: [⚡] 
+    [18:09:33 INFO]: [⚡] Tick durations (min/med/95%ile/max ms) from last 10s, 1m:
+    [18:09:33 INFO]: [⚡]  16.9/25.6/54.6/102.0;  15.6/28.8/56.1/150.4
+    [18:09:33 INFO]: [⚡] 
+    [18:09:33 INFO]: [⚡] CPU usage from last 10s, 1m, 15m:
+    [18:09:33 INFO]: [⚡]  11%, 13%, 13%  (system)
+    [18:09:33 INFO]: [⚡]  11%, 13%, 13%  (process)
+[17:09:37] not seen within 3s: ~never~
