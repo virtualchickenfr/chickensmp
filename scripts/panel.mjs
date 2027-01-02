@@ -31,7 +31,9 @@ const KEY = process.env.PANEL_KEY;
 const out = [];
 // the log is public: no player addresses (our own server's address may stay)
 const noIp = (s) => String(s).replace(/\b(?!212\.87\.214\.90|167\.233\.141\.33|127\.0\.0\.1|0\.0\.0\.0)\d{1,3}(?:\.\d{1,3}){3}(?=[:"'\s,\]/)]|$)/g, 'x.x.x.x').replace(/\b(?:[0-9a-f]{1,4}:){4,7}[0-9a-f]{0,4}\b/gi, 'x:x').replace(/\b[0-9a-f]{1,4}(?::[0-9a-f]{1,4}){1,5}::(?:[0-9a-f]{1,4}(?::[0-9a-f]{1,4})*)?/gi, 'x:x');
-const log = (s) => { const l = noIp(`[${new Date().toISOString().slice(11, 19)}] ${s}`); out.push(l); console.log(l); };
+// other tools build in the overworld from the console: their coordinates must not end up in the public log
+const noPos = (s) => String(s).split('\n').map((l) => /minecraft:overworld/.test(l) ? l.replace(/-?\d+(?:\.\d+)?(?:[ ,]+-?\d+(?:\.\d+)?)+/g, 'x') : l).join('\n');
+const log = (s) => { const l = noPos(noIp(`[${new Date().toISOString().slice(11, 19)}] ${s}`)); out.push(l); console.log(l); };
 const console_ = [];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const strip = (s) => s.replace(/\x1b\[[0-9;]*[A-Za-z]/g, '').replace(/§./g, '');
@@ -379,5 +381,5 @@ try {
   }
 }
 try { ws && ws.terminate(); } catch {}
-fs.writeFileSync('panel-out.txt', out.map(noIp).join('\n') + '\n');
+fs.writeFileSync('panel-out.txt', out.map(noIp).map(noPos).join('\n') + '\n');
 process.exit(failed ? 1 : 0);
