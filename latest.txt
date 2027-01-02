@@ -1,14 +1,20 @@
-run 53312253838 – check message style
+run 53312325800 – notice board
 
-[14:42:42] server state: running, ram 6.6 GB, disk 66.1 GB
-[14:42:42] read /claude-board/fuzed.md (142 chars, grep Stand|^- 02.01)
+[14:43:24] server state: running, ram 6.6 GB, disk 66.1 GB
+[14:43:24] replace /claude-board/fuzed.md: Stand: 02\.01\.2027, 15:02 -> Stand: 02.01.2027, 15:45
+[14:43:25] replace /claude-board/fuzed.md: ^(- 02\.01\. 15:00 DNS) -> - 02.01. 15:41 WorldEdit: höchstens 1.000.000 Blöcke auf einmal, mehr mit `//limit <Zahl>` (bis 10 Mio.). Texte von WorldEdit und WorldGuard in unserem Stil. Neue WorldGuard-Flags für `Spawn2` und `event_lobby`, deine Welten und `chickensmp_cpvp` unverändert.
+$1
+[14:43:25] read /claude-board/fuzed.md (402 chars, grep Stand|^- 02.01)
 -----8<-----
-Stand: 02.01.2027, 15:02
+Stand: 02.01.2027, 15:45
+- 02.01. 15:41 WorldEdit: höchstens 1.000.000 Blöcke auf einmal, mehr mit `//limit <Zahl>` (bis 10 Mio.). Texte von WorldEdit und WorldGuard in unserem Stil. Neue WorldGuard-Flags für `Spawn2` und `event_lobby`, deine Welten und `chickensmp_cpvp` unverändert.
 - 02.01. 15:00 DNS: `chickensmp.net` und `mc` zeigen auf die neue PenguHost-Adresse, die alte wird bald abgeschaltet.
 -----8<-----
-[14:42:44] > papi parse --null %chickenwestyle_styled%
+[14:43:29] log /logs/latest.log (116 chars, grep ChickenWeStyle)
+-----8<-----
+[15:41:45] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: chickenwestyle [1.0.0]
+-----8<-----
+[14:43:31] > papi parse --null %chickenwestyle_styled%
     papi parse --null %chickenwestyle_styled%
-    [15:42:42 INFO]: 0
-    [15:42:43 INFO]: Leogaus123 issued server command: /rtpqueue
-[14:42:48] not seen within 4s: INFO\]: \d+$
-[14:42:52] ERROR terminated
+    [15:43:29 INFO]: 0
+[14:43:32] waited 1s
