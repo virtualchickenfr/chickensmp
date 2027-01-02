@@ -1,4 +1,14 @@
-run 53323424282 – sealed slow ticks
+run 53323572432 – sealed
 
-[16:17:33] server state: running, ram 6.8 GB, disk 66.1 GB
-[16:17:39] sealed 2 files -> files/spk2.bin
+[16:18:47] server state: running, ram 6.8 GB, disk 66.1 GB
+[16:18:49] > save-all
+    save-all
+    [17:18:47 INFO]: Saving the game (this may take a moment!)
+    help bounty
+    help season
+    [17:18:49 INFO]: Saved the game
+    [17:18:49 INFO]: Only players can open menus.
+    [17:18:49 INFO]: Only players can open menus.
+    [17:18:49 WARN]: 7rtpqueueEU moved too quickly! -3.1576834784855596,-0.7531999805212024,-11.367254998471761
+[16:19:14] not seen within 25s: Saved the game
+[16:19:25] sealed 4 files -> files/hop.bin
