@@ -1,0 +1,8 @@
+run 53321028066 – why lb empty
+
+[15:57:53] server state: running, ram 6.7 GB, disk 66.1 GB
+[15:57:58] log /logs/latest.log (227 chars, grep profilemanager|shardmanager (set|add|remove|take)|playtime (add|set)|papi reload|economy reload)
+-----8<-----
+[16:56:07] [Server thread/INFO]: Chicken_PVP issued server command: /profilemanager edit Chicken_PVP deaths set 0
+[16:56:13] [Server thread/INFO]: Chicken_PVP issued server command: /profilemanager edit Chicken_PVP deaths set 1
+-----8<-----

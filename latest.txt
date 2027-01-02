@@ -1,14 +1,8 @@
-run 53320936750 – leaderboards check
+run 53321028066 – why lb empty
 
-[15:57:06] server state: running, ram 6.7 GB, disk 66.1 GB
-[15:57:07] > list
-    list
-    [16:57:06 INFO]: There are 13 of a max of 500 players online: ninja6752, Z4QO, .VentedOx8995, Linus3103, DuckWhitAKnife, xXHainoXx, THE_DARK_LORD_, CarbonCPVP, CoGo3105, ItzNezy, 7rtpqueueEU, .BenskiWave, Chicken_PVP
-    [16:57:06 INFO]: CoGo3105 issued server command: /spawn
-[15:57:11] not seen within 4s: players online
-[15:57:13] > papi parse DuckWhitAKnife lbnow: %economy_lb_kills_1_name% %economy_lb_kills_1_value% ; %economy_lb_balance_1_name% %economy_lb_balance_1_value% ; %economy_lb_playtime_1_name% ; %economy_lb_shards_1_name% ; %economy_lb_kills_position% ; %chickenrank_top_1_name% ; %economy_kills%
-    papi parse DuckWhitAKnife lbnow: %economy_lb_kills_1_name% %economy_lb_kills_1_value% ; %economy_lb_balance_1_name% %economy_lb_balance_1_value% ; %economy_lb_playtime_1_name% ; %economy_lb_shards_1_name% ; %economy_lb_kills_position% ; %chickenrank_top_1_name% ; %economy_kills%
-    [16:57:12 INFO]: lbnow: N/A N/A ; Z4QO $1.35B ; N/A ; N/A ; N/A ; Chicken_PVP ; 50
-    [16:57:12 INFO]: DuckWhitAKnife issued server command: /ah
-[15:57:16] not seen within 3s: ~never~
-[15:57:21] ERROR terminated
+[15:57:53] server state: running, ram 6.7 GB, disk 66.1 GB
+[15:57:58] log /logs/latest.log (227 chars, grep profilemanager|shardmanager (set|add|remove|take)|playtime (add|set)|papi reload|economy reload)
+-----8<-----
+[16:56:07] [Server thread/INFO]: Chicken_PVP issued server command: /profilemanager edit Chicken_PVP deaths set 0
+[16:56:13] [Server thread/INFO]: Chicken_PVP issued server command: /profilemanager edit Chicken_PVP deaths set 1
+-----8<-----
