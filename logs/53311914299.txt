@@ -1,0 +1,7 @@
+run 53311914299 – fix worldedit limit
+
+[14:39:44] server state: running, ram 6.6 GB, disk 66.1 GB
+[14:39:45] replace /plugins/WorldEdit/config.yml: ^ *\$11000000\$210000000 ->     max-blocks-changed:
+        default: 1000000
+        maximum: 10000000
+[14:39:45] sealed 2 files -> files/wg.bin

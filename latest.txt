@@ -1,18 +1,7 @@
-run 53311852310 – worldedit limit, message style
+run 53311914299 – fix worldedit limit
 
-[14:39:11] server state: running, ram 6.6 GB, disk 66.1 GB
-[14:39:11] read /claude-board/carbon.md (24 chars, grep Stand)
------8<-----
-Stand: 02.01.2027, 12:10
------8<-----
-[14:39:12] backup /plugins/WorldEdit/config.yml -> /plugins/WorldEdit/config.yml.bak-2027-01-02
-[14:39:12] backup /plugins/WorldGuard/worlds/Spawn2/regions.yml -> /plugins/WorldGuard/worlds/Spawn2/regions.yml.bak-2027-01-02
-[14:39:12] backup /plugins/WorldGuard/worlds/event_lobby/regions.yml -> /plugins/WorldGuard/worlds/event_lobby/regions.yml.bak-2027-01-02
-[14:39:13] replace /plugins/WorldEdit/config.yml: (max-blocks-changed:\s+default: )-1(\s+maximum: )-1 -> $$11000000$$210000000
-[14:39:16] /plugins/PlaceholderAPI/expansions/ChickenWeStyleExpansion.jar: 12506 bytes, arrived unchanged
-[14:39:16] pulled https://raw.githubusercontent.com/virtualchickenfr/chickensmp/603009f0483c23e0cf6e833375add573ef2cf34f/ChickenWeStyleExpansion.jar -> /plugins/PlaceholderAPI/expansions/ChickenWeStyleExpansion.jar
-[14:39:16] sha1 /plugins/PlaceholderAPI/expansions/ChickenWeStyleExpansion.jar 6a5cbd820be585d0f7b587b25c92e9a9ee517385 12506
-[14:39:16] read /plugins/WorldEdit/config.yml (23 chars, grep 1000000)
------8<-----
-    $11000000$210000000
------8<-----
+[14:39:44] server state: running, ram 6.6 GB, disk 66.1 GB
+[14:39:45] replace /plugins/WorldEdit/config.yml: ^ *\$11000000\$210000000 ->     max-blocks-changed:
+        default: 1000000
+        maximum: 10000000
+[14:39:45] sealed 2 files -> files/wg.bin
