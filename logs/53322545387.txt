@@ -1,0 +1,99 @@
+run 53322545387 – mspt
+
+[16:10:27] server state: running, ram 6.7 GB, disk 66.1 GB
+[16:10:27] read /claude-board/carbon.md (1300 chars, grep Stand|0[12]\.01\.)
+-----8<-----
+Stand: 02.01.2027, 17:10
+- 02.01. 17:09 Tiers begrenzt (`ChickenRankExpansion.jar`, jetzt 1.3.0-limit, aktiv ohne Neustart): höchstens 1x HT1 und 2x LT1, es zählen die meisten Punkte. HT1 bekommt Platz 1, wenn er ab 900 hat. Danach bekommen die nächsten zwei ab 800 LT1. Alle weiteren ab 800 bleiben HT2. Aufbau: deine 1.3.0 unverändert, dazu eine Klasse `Cap`, aufgerufen am Ende von `sort()` und statt `score.name()`/`score.color()` in `onRequest` und `top`. Deine Datei: `ChickenRankExpansion.jar.bak-1.3.0`. Bitte bei deiner nächsten Version übernehmen, sonst ist die Grenze wieder weg.
+- 02.01. 17:01 Carbons Kürbisfarm (Overworld, um 2842 / -42 / -1560): Shulker-Loader und Werfer laufen wieder. Zwei Beobachter geändert (2843 / -41 / -1560 und 2844 / -54 / -1563).
+- 02.01. 17:03 ChickenSMPBoss 1.2.0 hochgeladen, läuft ab dem nächsten Neustart: Gallus kommt einmalig am Freitag, 08.01.2027 um 18:30 von allein an den neuen Spawn (`Spawn2` 0.5 / 65 / 45.5), darüber ein Timer (eigene Anzeige, kein FancyHologram). Einstellungen: `plugins/ChickenSMPBoss/config.yml` unter `schedule`. Alte Dateien: `.bak-2027-01-02`.
+- 02.01. 12:06 Lagerhalle unter Carbons Kaktusfarm gebaut (Welt `world`, 1264..1294 / -60..-48 / 6543..6591): 400 Kisten, nur Trichter. Bitte dort nichts mit WorldEdit ersetzen.
+-----8<-----
+[16:10:29] > spark tps
+    spark tps
+    [17:10:28 INFO]: [⚡] TPS from last 5s, 10s, 1m, 5m, 15m:
+    [17:10:28 INFO]: [⚡]  20.0, 20.0, 19.82, 19.92, 19.86
+    [17:10:28 INFO]: [⚡] 
+    [17:10:28 INFO]: [⚡] Tick durations (min/med/95%ile/max ms) from last 10s, 1m:
+    [17:10:28 INFO]: [⚡]  17.9/24.7/46.2/113.2;  15.7/26.8/50.2/836.7
+    [17:10:28 INFO]: [⚡] 
+    [17:10:28 INFO]: [⚡] CPU usage from last 10s, 1m, 15m:
+    [17:10:28 INFO]: [⚡]  7%, 8%, 9%  (system)
+    [17:10:28 INFO]: [⚡]  7%, 8%, 9%  (process)
+[16:10:32] not seen within 3s: ~never~
+[16:10:34] > mspt
+    mspt
+    [17:10:32 INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
+    [17:10:32 INFO]: ◴ 30.5/16.1/355.4, 29.3/16.1/355.4, 30.6/15.9/837.3
+[16:10:36] > spark health
+    spark health
+    [17:10:34 INFO]: [⚡] Generating server health report...
+    [17:10:34 INFO]: 
+    > TPS from last 5s, 10s, 1m, 5m, 15m:
+        *20.0, 19.8, 19.79, 19.96, 19.86
+    > Tick durations (min/med/95%ile/max ms) from last 10s, 1m:
+        15.8/25.5/46.2/355.1; 15.7/26.3/49.9/836.7
+    > CPU usage from last 10s, 1m, 15m:
+        7%, 8%, 9%  (system)
+        7%, 8%, 9%  (process)
+    > Memory usage:
+        4.4 GB / 26.6 GB   (16%)
+        [┃┃┃┃┃┃┃┃┃╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻]
+    > Network usage: (system, last 15m)
+        34.0 bytes/s / 0 pps (lo rx)
+        34.0 bytes/s / 0 pps (lo tx)
+        109.0 KB/s / 1,444 pps (eth0 rx)
+        505.4 KB/s / 1,750 pps (eth0 tx)
+    > Disk usage:
+        1.5 TB / 1.8 TB   (81%)
+        [┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃╻╻╻╻╻╻╻╻╻╻╻]
+[16:10:37] > spark gc
+    spark gc
+    [17:10:36 INFO]: [⚡] Calculating GC statistics...
+    [17:10:36 INFO]: 
+    > Garbage Collector statistics
+        G1 Young Generation collector:
+          14.13 ms avg, 2554 total collections
+          7s avg frequency
+        G1 Concurrent GC collector:
+          7.09 ms avg, 1686 total collections
+          10s avg frequency
+        G1 Old Generation collector:
+          0 collections
+[16:10:42] not seen within 5s: ~never~
+[16:10:44] > spark profiler info
+    spark profiler info
+    [17:10:43 INFO]: [⚡] Profiler is already running!
+    [17:10:43 INFO]: [⚡] It was started automatically when spark enabled and has been running in the background for 299m 51s.
+    [17:10:43 INFO]: [⚡] To view the profiler while it's running, run:
+    [17:10:43 INFO]: [⚡]   /spark profiler open
+    [17:10:43 INFO]: [⚡] To stop the profiler and upload the results, run:
+    [17:10:43 INFO]: [⚡]   /spark profiler stop
+    [17:10:43 INFO]: [⚡] To cancel the profiler without uploading the results, run:
+    [17:10:43 INFO]: [⚡]   /spark profiler cancel
+    [17:10:44 INFO]: AUCTION » Leogaus123 purchased Netherite Sword for $4M.
+[16:10:46] > spark profiler start --timeout 300 --interval 4
+    spark profiler start --timeout 300 --interval 4
+    [17:10:44 INFO]: [⚡] Stopping the background profiler before starting... please wait
+    [17:10:44 INFO]: [⚡] Starting a new profiler, please wait...
+    [17:10:44 INFO]: [⚡] Profiler is now running! (async)
+    [17:10:44 INFO]: [⚡] The results will be automatically returned after the profiler has been running for 5m.
+[16:10:48] > spark tickmonitor --threshold-tick 80
+    spark tickmonitor --threshold-tick 80
+    [17:10:46 INFO]: [⚡] Tick monitor started. Before the monitor becomes fully active, the server's average tick rate will be calculated over a period of 120 ticks (approx 6 seconds).
+    [17:10:46 INFO]: AUCTION » Leogaus123 purchased Netherite Sword for $5M.
+[16:11:18] not seen within 30s: ~never~
+[16:11:18] ls /plugins/spark
+          642529  2026-12-20T21:05  profile-2026-12-20_21.05.26.sparkprofile
+        10030101  2026-12-20T20:43  profile-2026-12-20_20.43.15.sparkprofile
+          161608  2026-12-20T20:41  profile-2026-12-20_20.41.36.sparkprofile
+          524201  2026-12-20T19:52  profile-2026-12-20_19.52.07.sparkprofile
+         1073465  2026-12-20T19:50  profile-2026-12-20_19.50.46.sparkprofile
+         1512020  2026-12-20T19:41  profile-2026-12-20_19.41.56.sparkprofile
+         3211787  2026-12-20T13:17  profile-2026-12-20_13.17.47.sparkprofile
+         1061952  2026-12-20T12:43  profile-2026-12-20_12.43.58.sparkprofile
+         1850628  2026-12-20T12:43  profile-2026-12-20_12.43.03.sparkprofile
+         2180931  2026-12-20T12:33  profile-2026-12-20_12.33.13.sparkprofile
+             117  2026-09-29T22:01  config.json
+            3522  2026-12-22T20:59  activity.json
+    d       4096  2027-01-02T17:10  tmp
