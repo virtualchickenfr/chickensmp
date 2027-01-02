@@ -1,0 +1,124 @@
+run 53319440715 – hopper limit
+
+[15:44:20] server state: running, ram 7.0 GB, disk 66.1 GB
+[15:44:20] ls /plugins/ChickenSMPLagGuard
+           32111  2027-01-02T16:43  data.yml
+            2783  2026-12-28T16:57  config.yml.bak-2026-12-28-spawn2
+            2774  2026-12-25T01:22  config.yml.bak-2026-12-25b
+            2772  2026-12-25T00:55  config.yml.bak-2026-12-25
+            2770  2026-12-24T18:17  config.yml.bak-2026-12-24-piston
+            2756  2026-12-22T22:38  config.yml.bak-2026-12-22-style
+            2791  2026-12-28T16:57  config.yml
+[15:44:20] read /plugins/ChickenSMPLagGuard/config.yml (2790 chars)
+-----8<-----
+# ChickenSMPLagGuard - stops players from BUILDING lag machines.
+# ChickenSMPAntiLag freezes a machine in one chunk; this plugin limits the parts,
+# also counts the chunks around it and blocks further building where a machine was found.
+
+# No checks in these worlds
+ignored-worlds: [Spawn1, Spawn2]
+
+# How many parts may stand in one chunk / in the 3x3 chunks around it.
+# Only placing is stopped, nothing that already stands is removed. 0 = no limit.
+# "*_COPPER_BULB" = every block that ends like this
+groups:
+  pistons:
+    name: "pistons"
+    chunk: 1024
+    area: 4000
+    blocks: [PISTON, STICKY_PISTON]
+  observers:
+    name: "observers"
+    chunk: 512
+    area: 2000
+    blocks: [OBSERVER]
+  dust:
+    name: "redstone dust"
+    chunk: 1600
+    area: 6400
+    blocks: [REDSTONE_WIRE]
+  repeaters:
+    name: "repeaters/comparators"
+    chunk: 800
+    area: 3200
+    blocks: [REPEATER, COMPARATOR]
+  torches:
+    name: "redstone torches"
+    chunk: 400
+    area: 1600
+    blocks: [REDSTONE_TORCH, REDSTONE_WALL_TORCH]
+  lamps:
+    name: "redstone lamps/bulbs"
+    chunk: 128
+    area: 512
+    blocks: [REDSTONE_LAMP, COPPER_BULB, "*_COPPER_BULB"]
+  noteblocks:
+    name: "note blocks"
+    chunk: 128
+    area: 512
+    blocks: [NOTE_BLOCK]
+  sculk:
+    name: "sculk sensors"
+    chunk: 32
+    area: 96
+    blocks: [SCULK_SENSOR, CALIBRATED_SCULK_SENSOR, SCULK_SHRIEKER]
+  rails:
+    name: "powered rails"
+    chunk: 800
+    area: 3200
+    blocks: [POWERED_RAIL, ACTIVATOR_RAIL, DETECTOR_RAIL]
+  hoppers:
+    name: "hoppers"
+    chunk: 384
+    area: 1600
+    blocks: [HOPPER]
+  dispensers:
+    name: "dispensers/droppers/crafters"
+    chunk: 512
+    area: 1600
+    blocks: [DISPENSER, DROPPER, CRAFTER]
+
+# Item frames and paintings
+hangings:
+  chunk: 64
+
+# Running machines, counted over window-seconds. 0 = off
+activity:
+  window-seconds: 5
+  freeze-seconds: 60
+  # 3x3 chunks together (a machine spread over several chunks)
+  area:
+    redstone: 20000
+    pistons: 4800
+  # one chunk
+  chunk:
+    fluids: 4000
+    dispensers: 1500
+  # One chunk above this: ChickenSMPAntiLag freezes it, LagGuard locks building and reports who built it
+  lock-chunk-from:
+    redstone: 9600
+    pistons: 2300
+  # After a machine was found, nobody can place machine parts there for this long
+  lock-minutes: 10
+
+messages:
+  prefix: "&#00A4FC&lLAGGUARD &r&7» &f"
+  limit-chunk: "&cToo many {name} in this chunk (max {limit})."
+  limit-area: "&cToo many {name} in this area (max {limit})."
+  limit-hanging: "&cToo many item frames/paintings in this chunk (max {limit})."
+  locked: "&cA lag machine was found here. You can place machine parts again in {minutes} min."
+  alert: "&cLag machine &7({type}, {rate}/s) at &f{world} {x}, {z}&7 - {action}. Built by: &f{builders}&7, near: &f{near}&7 &#00A4FC[TP]"
+
+-----8<-----
+[15:44:21] ls /plugins/ChickenSMPAntiLag
+             126  2026-12-25T00:21  lagbar.yml
+           12370  2026-12-25T01:22  config.yml.bak-2026-12-25c
+           12370  2026-12-25T00:57  config.yml.bak-2026-12-25b
+           12368  2026-12-25T00:55  config.yml.bak-2026-12-25
+           12368  2026-12-24T18:17  config.yml.bak-2026-12-24-piston
+           12034  2026-12-22T22:39  config.yml.bak-2026-12-22-style
+           11890  2026-11-22T14:23  config.yml.bak-2026-11-22
+           11726  2026-11-20T17:34  config.yml.bak-2026-11-20
+           12374  2026-12-25T01:22  config.yml
+              87  2026-12-25T23:42  chunks.yml
+[15:44:21] ERROR Invalid regular expression: /(?i)hopper|limit|max/i: Invalid group
