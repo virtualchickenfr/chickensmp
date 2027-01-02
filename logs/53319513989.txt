@@ -1,0 +1,35 @@
+run 53319513989 – hopper limit 1000
+
+[15:44:58] server state: running, ram 6.9 GB, disk 66.1 GB
+[15:44:59] read /plugins/ChickenSMPAntiLag/config.yml (710 chars, grep hopper)
+-----8<-----
+# gets that kind of machine FROZEN (redstone doesn't change, pistons don't move, hoppers don't move items).
+  hoppers:
+    # item transfers (hoppers, droppers, hopper minecarts) per chunk in the window
+    HOPPER: 384
+  hoppers: "Hoppers"
+  stats-top-entry: "  &#FCE300#{rank} &f{world} {x}, {z} &8| &7score &f{score} &8| &7rs {redstone}/s, pistons {pistons}/s, hoppers {hoppers}/s, entities {entities}"
+    toggle: "/antilag toggle [all|redstone|pistons|hoppers|entities|blocks]"
+      - "&fHopper moves: &#FCE300{hoppers}/s"
+      - "&fHopper moves: &#FCE300{hoppers}/s"
+      hoppers:
+        - "&fFreezes huge hopper chains."
+        - "&fMax hoppers, droppers and"
+      - "&7hoppers here for {seconds}s."
+-----8<-----
+[15:44:59] backup /plugins/ChickenSMPLagGuard/config.yml -> /plugins/ChickenSMPLagGuard/config.yml.bak-2027-01-02
+[15:44:59] replace /plugins/ChickenSMPLagGuard/config.yml: (name: "hoppers"\r?\n    chunk: )384(\r?\n    area: )1600 -> $11000$24000
+[15:45:00] read /plugins/ChickenSMPLagGuard/config.yml (97 chars, grep chunk: 1000|area: 4000|hopper)
+-----8<-----
+    area: 4000
+  hoppers:
+    name: "hoppers"
+    chunk: 1000
+    area: 4000
+    blocks: [HOPPER]
+-----8<-----
+[15:45:01] > lagguard reload
+    lagguard reload
+    [16:45:00 INFO]: LagGuard reloaded.
+    [16:45:00 INFO]: Named entity Stray['Mine Archer'/1158250, uuid='1ace1325-d9bb-4fef-8143-4592b0097acb', l='ServerLevel[chickensmp_dungeons]', x=180.56, y=85.00, z=1235.10, cpos=[11, 77], tl=2860, v=true] died: Mine Archer was smashed by CoGo3105 with [CRIMSON MACE]
+[15:45:05] not seen within 4s: ~never~
