@@ -3,7 +3,7 @@ const m=require('mineflayer'),fs=require('fs'),c=require('crypto');const s=t=>ne
 const {IN,EXP,LOG,PLUGINS,PORT=25597}=process.env;const con=x=>fs.appendFileSync(IN,x+'\n');
 const id=n=>{const h=c.createHash('md5').update('OfflinePlayer:'+n).digest();h[6]=h[6]&15|48;h[8]=h[8]&63|128;return h.toString('hex').replace(/(.{8})(.{4})(.{4})(.{4})(.{12})/,'$1-$2-$3-$4-$5')};
 const bot=n=>new Promise(r=>{const b=m.createBot({host:'127.0.0.1',port:+PORT,username:n,auth:'offline',version:'1.21.11'});b.chatlog=[];b.on('messagestr',t=>b.chatlog.push(t));b.once('spawn',()=>r(b))});
-const ask=async x=>{const n=fs.readFileSync(LOG,'utf8').length;con('papi parse '+x);await s(700);return fs.readFileSync(LOG,'utf8').slice(n).trim().split('INFO]: ').pop()};
+let qn=0;const ask=async x=>{const k='Q'+(++qn)+':',i=x.indexOf(' ');con('papi parse '+x.slice(0,i)+' '+k+x.slice(i));for(let w=0;w<20;w++){await s(200);const l=fs.readFileSync(LOG,'utf8').split('\n').filter(y=>y.includes(']: '+k)).pop();if(l)return l.split(k).pop().trim()}return 'no answer'};
 (async()=>{let fail=0;const ok=(n,v)=>{console.log(v?'ok  ':'FAIL',n);if(!v)fail++};
  const a=await bot('Hop');await s(4000);con('moneymanager set Hop 1');con('shardmanager set Hop 1');await s(500);
  // payout: one player online, one offline, one without shares
@@ -23,6 +23,9 @@ const ask=async x=>{const n=fs.readFileSync(LOG,'utf8').length;con('papi parse '
  con('moneymanager set Hop 166610000');con('shardmanager set Hop 5160');await s(11500);r=await show();ok('money + shards: '+r,/money 8\d, shards 10\d/.test(r)&&/HT5 /.test(r));
  con('moneymanager set Hop 20000000000');con('shardmanager set Hop 90000');await s(11500);r=await show();ok('full money + shards: '+r,/money 200, shards 200/.test(r)&&/LT3 /.test(r));
  con('papi reload');await s(9000);r=await ask('Hop %chickenrank_top_1_name% / %chickenrank_top_1_tier% / %chickenrank_top_1_points% / %chickenrank_position% / %chickenrank_top_2_name% / %chickenrank_top_900_name%');ok('board: '+r,/^Hop \/ .*LT3 \/ 40\d \/ 1 \/ \w{3,} \/ -$/.test(r));
+ const lb='Hop lb %chickenrank_lb_balance_1_name% %chickenrank_lb_balance_1_value% #%chickenrank_lb_balance_position% %chickenrank_lb_shards_1_name% %chickenrank_lb_shards_900_name% | %economy_lb_balance_1_name%';
+ const b1=await ask(lb);con('profilemanager edit Hop deaths set 3');await s(1500);const b2=await ask(lb);await s(62000);const b3=await ask(lb);
+ ok('boards before/after an edit: '+b1+' // '+b2+' // '+b3,[b1,b2,b3].every(x=>/^lb Hop \$?20\S* #1 Hop - /.test(x)));
  ok('nobody online: "'+await ask('Plain %chickenrank_name%')+'"',true);
  console.log(fs.readFileSync(PLUGINS+'/ChickenSMPStocks/payout.log','utf8'));
  const e=fs.readFileSync(LOG,'utf8').split('\n').filter(x=>/chickenrank|SharePayout|Exception/i.test(x)&&!/parse|PKIX|SSL|cert/i.test(x));console.log(e.slice(0,8).join('\n'));

@@ -130,8 +130,8 @@ for i in range(12):
     an = math.radians(i * 30 + 15); toro(round(math.cos(an) * 21.5), 1, 14 + round(math.sin(an) * 21.5), True)
 ft = Fr(0, 1, -8); torii(ft, 6, 12, 2, plaque=False); plate(ft, 4, 9, 11, 1); plate(ft, 4, 9, 11, 0); label('main', ft, 0, 9, 1, '&#0B1E4B&lCHICKENSMP', '&#0B1E4Bchickensmp.net', 4.1, 1.7, 3)
 def lblines(k, c):
-    """straight from EconomyCore: the clickable boards of ChickenSMPBoards have no kills board and change their category per player"""
-    ph = '%economy_lb_' + k; medal = ['&f\ueb10', '&f\ueb11', '&f\ueb12']; own = {'balance': '%economy_money%'}.get(k, f'%economy_{k}%')
+    """from ChickenRankExpansion, which keeps the last state while EconomyCore collects its lists again: the clickable boards of ChickenSMPBoards have no kills board and change their category per player"""
+    ph = '%chickenrank_lb_' + k; medal = ['&f\ueb10', '&f\ueb11', '&f\ueb12']; own = {'balance': '%economy_money%'}.get(k, f'%economy_{k}%')
     return [f"{medal[r - 1] if r < 4 else '&8#&7' + str(r)} {c}{ph}_{r}_name% &8» &f{ph}_{r}_value%" for r in range(1, 11)] + ['&f\ueb13', f'&7You &8» {c}#{ph}_position% &8┃ &f{own}']
 
 

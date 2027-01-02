@@ -27,6 +27,8 @@ import org.bukkit.scheduler.BukkitTask;
  * (TAB below-name) and on the scoreboard. Loaded with /papi reload, settings in plugins/PlaceholderAPI/config.yml, expansions.chickenrank.
  * %chickenrank_name% (with colour), _plain, _color, _points, _parts
  * Board at spawn: %chickenrank_top_<n>_name|tier|points%, %chickenrank_position%. Everybody, offline too: read from EconomyCore's leaderboards.
+ * %chickenrank_lb_<kills|deaths|playtime|balance|shards>_<n>_name|value%, %chickenrank_lb_<board>_position%: EconomyCore's leaderboards, but
+ * with the last good state. EconomyCore empties them for up to 5 minutes after every /profilemanager edit.
  */
 public final class ChickenRank extends PlaceholderExpansion implements Listener, Taskable, Configurable {
     private final Map<UUID, Score> scores = new ConcurrentHashMap<>();
@@ -34,11 +36,13 @@ public final class ChickenRank extends PlaceholderExpansion implements Listener,
     private record Entry(String name, Score score) {}
     private volatile List<Entry> top = List.of();
     private volatile Map<String, Integer> places = Map.of();
+    private record Board(List<String[]> rows, Map<String, Integer> places) {}
+    private volatile Map<String, Board> boards = Map.of();
     private BukkitTask timer, reader;
 
     @Override public String getIdentifier() { return "chickenrank"; }
     @Override public String getAuthor() { return "ChickenSMP"; }
-    @Override public String getVersion() { return "1.2.0"; }
+    @Override public String getVersion() { return "1.3.0"; }
 
     /** Value that gives all 200 points of a category. */
     @Override public Map<String, Object> getDefaults() {
@@ -49,12 +53,13 @@ public final class ChickenRank extends PlaceholderExpansion implements Listener,
         m.put("full-money-millions", 10000);
         m.put("full-shards", 50000);
         m.put("update-seconds", 10);
-        m.put("board-seconds", 120);
+        m.put("board-seconds", 60);
         return m;
     }
 
     @Override public String onRequest(OfflinePlayer p, String params) {
         if (params.startsWith("top_")) return top(params.split("_"));
+        if (params.startsWith("lb_")) return board(p, params.split("_"));
         if (p == null) return "";
         if (params.equals("position")) {
             Integer place = p.getName() == null ? null : places.get(p.getName().toLowerCase(Locale.ROOT));
@@ -70,6 +75,20 @@ public final class ChickenRank extends PlaceholderExpansion implements Listener,
             case "parts" -> s.parts();
             default -> null;
         };
+    }
+
+    /** lb, board, number, what - or lb, board, position */
+    private String board(OfflinePlayer p, String[] a) {
+        if (a.length < 3 || !List.of(BOARDS).contains(a[1])) return null;
+        Board b = boards.get(a[1]);
+        if (a.length == 3) {
+            if (!a[2].equals("position")) return null;
+            Integer place = b == null || p == null || p.getName() == null ? null : b.places.get(p.getName().toLowerCase(Locale.ROOT));
+            return place == null ? "-" : String.valueOf(place);
+        }
+        if (a.length != 4 || !a[2].matches("\\d{1,4}")) return null;
+        int n = Integer.parseInt(a[2]), what = a[3].equals("name") ? 0 : a[3].equals("value") ? 1 : -1;
+        return what < 0 ? null : b == null || n < 1 || n > b.rows.size() ? "-" : b.rows.get(n - 1)[what];
     }
 
     /** top, number, what */
@@ -89,7 +108,7 @@ public final class ChickenRank extends PlaceholderExpansion implements Listener,
     @Override public void start() {
         int every = Math.max(2, getInt("update-seconds", 10)) * 20;
         timer = Bukkit.getScheduler().runTaskTimer(getPlaceholderAPI(), () -> Bukkit.getOnlinePlayers().forEach(this::update), 20, every);
-        reader = Bukkit.getScheduler().runTaskTimer(getPlaceholderAPI(), this::read, 60, Math.max(30, getInt("board-seconds", 120)) * 20L);
+        reader = Bukkit.getScheduler().runTaskTimer(getPlaceholderAPI(), this::read, 60, Math.max(30, getInt("board-seconds", 60)) * 20L);
     }
 
     @Override public void stop() {
@@ -125,6 +144,8 @@ public final class ChickenRank extends PlaceholderExpansion implements Listener,
         Map<String, String> names = new HashMap<>();
         new org.bukkit.scheduler.BukkitRunnable() {
             int board = 0, place = 1;
+            List<String[]> rows = new ArrayList<>();
+            final Map<String, Board> now = new HashMap<>();
             @Override public void run() {
                 Player any = Bukkit.getOnlinePlayers().stream().findFirst().orElse(null);
                 if (timer == null || any == null) { cancel(); return; }
@@ -132,13 +153,19 @@ public final class ChickenRank extends PlaceholderExpansion implements Listener,
                     String b = "%economy_lb_" + BOARDS[board] + "_" + place, k = b + "_name%", v = b + "_value%";
                     String name = PlaceholderAPI.setPlaceholders(any, k).trim();
                     if (place > 5000 || !name.matches("[.\\w]{2,20}") || name.equals(k)) { // "N/A" and the like: end of this board
+                        if (rows.isEmpty()) { cancel(); return; } // EconomyCore is just collecting its lists again: keep what we have
+                        Map<String, Integer> at = new HashMap<>();
+                        for (int q = 0; q < rows.size(); q++) at.putIfAbsent(rows.get(q)[0].toLowerCase(Locale.ROOT), q + 1);
+                        now.put(BOARDS[board], new Board(rows, at));
+                        rows = new ArrayList<>();
                         place = 1;
-                        if (++board == BOARDS.length) { cancel(); sort(all, names); }
+                        if (++board == BOARDS.length) { cancel(); boards = now; sort(all, names); }
                         return;
                     }
                     String value = PlaceholderAPI.setPlaceholders(any, v);
                     String key = name.toLowerCase(Locale.ROOT);
                     names.put(key, name);
+                    rows.add(new String[] {name, value});
                     all.computeIfAbsent(key, x -> new double[BOARDS.length])[board] = board == 2 ? Math.max(0, Score.hours(value)) : Score.number(value);
                 }
             }
