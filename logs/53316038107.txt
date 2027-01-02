@@ -1,0 +1,21 @@
+run 53316038107 – leaderboard values
+
+[15:15:29] server state: running, ram 6.3 GB, disk 66.1 GB
+[15:15:31] > papi parse Fuzed_d kills: %economy_lb_kills_1_value% ; %economy_lb_kills_2_value% ; %economy_lb_kills_3_value% ; %economy_lb_kills_5_value% ; %economy_lb_kills_8_value% ; %economy_lb_kills_10_value% ; %economy_lb_kills_15_value% ; %economy_lb_kills_20_value% ; %economy_lb_kills_30_value%
+    papi parse Fuzed_d kills: %economy_lb_kills_1_value% ; %economy_lb_kills_2_value% ; %economy_lb_kills_3_value% ; %economy_lb_kills_5_value% ; %economy_lb_kills_8_value% ; %economy_lb_kills_10_value% ; %economy_lb_kills_15_value% ; %economy_lb_kills_20_value% ; %economy_lb_kills_30_value%
+    [16:15:30 INFO]: Failed to find player: Fuzed_d
+[15:15:33] > papi parse Fuzed_d balance: %economy_lb_balance_1_value% ; %economy_lb_balance_2_value% ; %economy_lb_balance_3_value% ; %economy_lb_balance_5_value% ; %economy_lb_balance_8_value% ; %economy_lb_balance_10_value% ; %economy_lb_balance_15_value% ; %economy_lb_balance_20_value% ; %economy_lb_balance_30_value%
+    papi parse Fuzed_d balance: %economy_lb_balance_1_value% ; %economy_lb_balance_2_value% ; %economy_lb_balance_3_value% ; %economy_lb_balance_5_value% ; %economy_lb_balance_8_value% ; %economy_lb_balance_10_value% ; %economy_lb_balance_15_value% ; %economy_lb_balance_20_value% ; %economy_lb_balance_30_value%
+    [16:15:31 INFO]: Failed to find player: Fuzed_d
+[15:15:35] > papi parse Fuzed_d playtime: %economy_lb_playtime_1_value% ; %economy_lb_playtime_2_value% ; %economy_lb_playtime_3_value% ; %economy_lb_playtime_5_value% ; %economy_lb_playtime_8_value% ; %economy_lb_playtime_10_value% ; %economy_lb_playtime_15_value% ; %economy_lb_playtime_20_value% ; %economy_lb_playtime_30_value%
+    papi parse Fuzed_d playtime: %economy_lb_playtime_1_value% ; %economy_lb_playtime_2_value% ; %economy_lb_playtime_3_value% ; %economy_lb_playtime_5_value% ; %economy_lb_playtime_8_value% ; %economy_lb_playtime_10_value% ; %economy_lb_playtime_15_value% ; %economy_lb_playtime_20_value% ; %economy_lb_playtime_30_value%
+    [16:15:33 INFO]: Failed to find player: Fuzed_d
+[15:15:36] > papi parse Fuzed_d shards: %economy_lb_shards_1_value% ; %economy_lb_shards_2_value% ; %economy_lb_shards_3_value% ; %economy_lb_shards_5_value% ; %economy_lb_shards_8_value% ; %economy_lb_shards_10_value% ; %economy_lb_shards_15_value% ; %economy_lb_shards_20_value% ; %economy_lb_shards_30_value%
+    papi parse Fuzed_d shards: %economy_lb_shards_1_value% ; %economy_lb_shards_2_value% ; %economy_lb_shards_3_value% ; %economy_lb_shards_5_value% ; %economy_lb_shards_8_value% ; %economy_lb_shards_10_value% ; %economy_lb_shards_15_value% ; %economy_lb_shards_20_value% ; %economy_lb_shards_30_value%
+    [16:15:35 INFO]: Failed to find player: Fuzed_d
+[15:15:38] > papi parse Fuzed_d deaths: %economy_lb_deaths_1_value% ; %economy_lb_deaths_2_value% ; %economy_lb_deaths_3_value% ; %economy_lb_deaths_5_value% ; %economy_lb_deaths_8_value% ; %economy_lb_deaths_10_value% ; %economy_lb_deaths_15_value% ; %economy_lb_deaths_20_value% ; %economy_lb_deaths_30_value%
+    papi parse Fuzed_d deaths: %economy_lb_deaths_1_value% ; %economy_lb_deaths_2_value% ; %economy_lb_deaths_3_value% ; %economy_lb_deaths_5_value% ; %economy_lb_deaths_8_value% ; %economy_lb_deaths_10_value% ; %economy_lb_deaths_15_value% ; %economy_lb_deaths_20_value% ; %economy_lb_deaths_30_value%
+    [16:15:37 INFO]: Failed to find player: Fuzed_d
+    [16:15:38 INFO]: Named entity Skeleton['Purpur Archer'/1012832, uuid='d413a726-7615-4e29-b7b6-512cea57f5cd', l='ServerLevel[chickensmp_dungeons]', x=62.48, y=54.30, z=2477.10, cpos=[3, 154], tl=714, v=true] died: Purpur Archer was slain by CoGo3105
+    [16:15:38 INFO]: Named entity WitherSkeleton['Spire Guard'/1012837, uuid='595a1407-d0f4-48b0-8a7f-672e3f9e5f81', l='ServerLevel[chickensmp_dungeons]', x=62.25, y=53.86, z=2477.77, cpos=[3, 154], tl=714, v=true] died: Spire Guard was slain by CoGo3105
+[15:15:44] not seen within 6s: deaths: [^%]*$
