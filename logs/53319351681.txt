@@ -1,0 +1,4 @@
+run 53319351681 – sealed spawn
+
+[15:43:36] server state: running, ram 7.1 GB, disk 66.1 GB
+[15:43:44] sealed 7 files -> files/sp2.bin
