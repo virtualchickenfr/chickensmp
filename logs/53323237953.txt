@@ -33,11 +33,11 @@ run 53323237953 – slow ticks
     [17:16:07 INFO]:   184 entities removed, 14 spawns stopped
     [17:16:07 INFO]:                                         
     [17:16:07 INFO]:   Laggiest chunks:
-    [17:16:07 INFO]:   #1 world 3480, -3928 | score 243 | rs 178/s, pistons 3.4/s, hoppers 427/s, entities 9
-    [17:16:07 INFO]:   #2 world 3496, -3912 | score 204 | rs 153/s, pistons 17.2/s, hoppers 0.0/s, entities 0
-    [17:16:07 INFO]:   #3 world 3464, -3928 | score 148 | rs 126/s, pistons 0.0/s, hoppers 166/s, entities 4
-    [17:16:07 INFO]:   #4 world 3496, -3928 | score 142 | rs 53.0/s, pistons 17.4/s, hoppers 254/s, entities 20
-    [17:16:07 INFO]:   #5 world 3480, -3912 | score 125 | rs 114/s, pistons 3.4/s, hoppers 0.0/s, entities 1
+    [17:16:07 INFO]:   #1 world (removed) | score 243 | rs 178/s, pistons 3.4/s, hoppers 427/s, entities 9
+    [17:16:07 INFO]:   #2 world (removed) | score 204 | rs 153/s, pistons 17.2/s, hoppers 0.0/s, entities 0
+    [17:16:07 INFO]:   #3 world (removed) | score 148 | rs 126/s, pistons 0.0/s, hoppers 166/s, entities 4
+    [17:16:07 INFO]:   #4 world (removed) | score 142 | rs 53.0/s, pistons 17.4/s, hoppers 254/s, entities 20
+    [17:16:07 INFO]:   #5 world (removed) | score 125 | rs 114/s, pistons 3.4/s, hoppers 0.0/s, entities 1
 [16:16:12] not seen within 3s: ~never~
 [16:16:14] > spark profiler stop --save-to-file
     spark profiler stop --save-to-file

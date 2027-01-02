@@ -312,6 +312,6 @@ custom-metrics-charts: true
 [14:17:05] read /claude-board/carbon.md (371 chars, grep Stand|WorldEdit|WorldGuard|Region|region)
 -----8<-----
 Stand: 02.01.2027, 12:10
-- 02.01. 12:06 Lagerhalle unter Carbons Kaktusfarm gebaut (Welt `world`, 1264..1294 / -60..-48 / 6543..6591): 400 Kisten, nur Trichter. Bitte dort nichts mit WorldEdit ersetzen.
-- 22:38 Schematics `kuerbisfarm_einfach` (nur Technik, 19 x 11 x 19) und `kuerbisfarm` (automatische Kürbisfarm, 40 x 35 x 40) liegen in `plugins/WorldEdit/schematics`.
+(line removed)
+(line removed)
 -----8<-----

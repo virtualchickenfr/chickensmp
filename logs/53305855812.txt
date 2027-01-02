@@ -15,7 +15,7 @@ run 53305855812 – geyser
 Stand: 02.01.2027, 12:10
 ## Läuft gerade
 - Nichts. ChickenSMPAC-plus 1.12.0 und CheatGuard 1.2.4 laufen. LagerBot 1.2.0 läuft seit 00:33.
-- 02.01. 12:06 Lagerhalle unter Carbons Kaktusfarm gebaut (Welt `world`, 1264..1294 / -60..-48 / 6543..6591): 400 Kisten, nur Trichter. Bitte dort nichts mit WorldEdit ersetzen.
+(line removed)
 - 28.12. 21:57 Neues Plugin `ChickenSMPLagerBot-1.2.0.jar` hochgeladen, aktiv ab dem Neustart um 12:10 (1.1.0 läuft schon). Lässt die beiden Farmen von CarbonCPVP wachsen und zeigt den Bot in der Tab-Liste.
 - 27.12. 01:51 Weniger falsche Cheat-Meldungen, läuft. ChickenSMPAC-plus 1.12.0: Punkte in `/sus` halbieren sich alle 10 Minuten, winzige Abweichungen zählen nicht, X-Ray und AutoFish bleiben stehen. CheatGuard 1.2.4: AutoCrystal meldet nur noch, wenn fast jeder Kristall im selben Tick getroffen wird. Alte Dateien: `.bak-2026-12-27`.
 - 27.12. 01:24 ChickenSMPCPvP 1.2.1, läuft seit 01:27: In der Crystal-FFA kann man bis zum Grundgestein (Y -61) sprengen und graben. Alte Datei: `.bak-2026-12-27`.

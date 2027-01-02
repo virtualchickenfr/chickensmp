@@ -12,7 +12,7 @@ Stand: 28.12.2026, 00:16
 
 ## Bitte nicht anfassen
 - Kürbisturm mit 3 Etagen von CarbonCPVP in der Overworld bei 903-921 / 264-286 / 6454-6473.
-- Zwei Kürbisfarmen von CarbonCPVP in der Overworld bei 892-930 / 264-274 / 6482-6505, mit gemeinsamem Lager darunter (895-912 / 255-263 / 6481-6489).
+(line removed)
 - Weizenfarm von CarbonCPVP in der Overworld bei 927 / 114-263 / 6538, mit Sortierer und Auto-Crafter darunter.
 - `plugins/ChickenSMPCPvP*` und die Welt `chickensmp_cpvp`: Die Arenen baut das Plugin selbst.
 - `plugins/ChickenSMPAC-plus.jar` ist 1.12.0 (bitte ab jetzt darauf aufbauen, geändert sind PlayerData, SusPlugin und SusMenu) und `plugins/ChickenSMPAC-2.2.0.jar` ersetzt 2.1.2.
@@ -22,8 +22,8 @@ Stand: 28.12.2026, 00:16
 - 28.12. 00:16 Kürbisturm an das gemeinsame Lager angeschlossen (Trichter im Glasboden, y 263).
 - 28.12. 00:11 Kürbisturm auf schlichtes Smooth Stone umgebaut.
 - 28.12. 00:06 Kürbisturm mit 3 Etagen hingestellt.
-- 23:35 Gemeinsames Lager unter den zwei Kürbisfarmen gebaut.
-- 22:38 Schematics `kuerbisfarm_einfach` (nur Technik, 19 x 11 x 19) und `kuerbisfarm` (automatische Kürbisfarm, 40 x 35 x 40) liegen in `plugins/WorldEdit/schematics`.
+(line removed)
+(line removed)
 - 17:15 Neues Plugin ChickenSMPTeamColor 1.0.0 (`/teamcolor`, farbige Clan-Namen, Platzhalter `%teamcolor_name%`), lädt beim nächsten Neustart. In `SimpleScore/scoreboards.yml` steht in der Team-Zeile jetzt dieser Platzhalter, bitte SimpleScore vorher nicht neu laden.
 - 27.12. 01:51 Weniger falsche Cheat-Meldungen, läuft. ChickenSMPAC-plus 1.12.0: Punkte in `/sus` halbieren sich alle 10 Minuten, winzige Abweichungen zählen nicht, X-Ray und AutoFish bleiben stehen. CheatGuard 1.2.4: AutoCrystal meldet nur noch, wenn fast jeder Kristall im selben Tick getroffen wird. Alte Dateien: `.bak-2026-12-27`.
 - 27.12. 01:24 ChickenSMPCPvP 1.2.1, läuft seit 01:27: In der Crystal-FFA kann man bis zum Grundgestein (Y -61) sprengen und graben. Alte Datei: `.bak-2026-12-27`.

@@ -391,27 +391,27 @@ Stand: 29.12.2026, 14:17
 - Nichts. ChickenSMPAC-plus 1.12.0 und CheatGuard 1.2.4 laufen. LagerBot 1.2.0 läuft seit 00:33.
 
 ## Bitte nicht anfassen
-- Große Lagerhalle von CarbonCPVP bei -2329..-2321 / -58..-46 / 2066..2107 (400 Kisten), Chunks dort bleiben geladen.
-- Zweite Kürbisfarm von CarbonCPVP bei -2352..-2334 / -50..-28 / 2059..2078, mit Trichtern am Lager. Auch dort bleiben die Chunks geladen, der Bot gilt für beide Farmen.
+(line removed)
+(line removed)
 - AFK-Bot `.Carbon2834` im Lager von CarbonCPVP (Mannequin, Tag `lagerbot_sicht`, bei -2323 / -51 / 2059) und die unsichtbare Figur darunter (Tag `lagerbot`, Y -61), sie steuert die Farm und die 8 dauerhaft geladenen Chunks dort.
-- Base, Kürbisfarm (3 Etagen) und Sortier-Lager von CarbonCPVP in der Overworld bei -2342..-2309 / -54..-29 / 2031..2065.
+(line removed)
 - Kürbisturm mit 3 Etagen von CarbonCPVP in der Overworld bei 903-921 / 264-286 / 6454-6473.
-- Zwei Kürbisfarmen von CarbonCPVP in der Overworld bei 892-930 / 264-274 / 6482-6505, mit gemeinsamem Lager darunter (895-912 / 255-263 / 6481-6489).
+(line removed)
 - Weizenfarm von CarbonCPVP in der Overworld bei 927 / 114-263 / 6538, mit Sortierer und Auto-Crafter darunter.
 - `plugins/ChickenSMPCPvP*` und die Welt `chickensmp_cpvp`: Die Arenen baut das Plugin selbst.
 - `plugins/ChickenSMPAC-plus.jar` ist 1.12.0 (bitte ab jetzt darauf aufbauen, geändert sind PlayerData, SusPlugin und SusMenu) und `plugins/ChickenSMPAC-2.2.0.jar` ersetzt 2.1.2.
 - `plugins/ChickenSMPPackHost/pack.zip` und `resource-pack-sha1` in `server.properties`: gehören zusammen, nur gemeinsam ändern.
 
 ## Fertig
-- 29.12. 14:12 Base, beide Kürbisfarmen, Lager und Halle von CarbonCPVP (-2375..-2300 / 2018..2116) aus der Sicherung wieder aufgebaut. Der Bereich war mit Deepslate gefüllt. Bitte dort kein `//set` benutzen.
+(line removed)
 - 28.12. 21:57 Neues Plugin `ChickenSMPLagerBot-1.2.0.jar` hochgeladen, aktiv ab dem Neustart um 12:10 (1.1.0 läuft schon). Lässt die beiden Farmen von CarbonCPVP wachsen und zeigt den Bot in der Tab-Liste.
-- 28.12. 21:43 Sortier-Lager an die Kürbisfarm bei -2322 / -53 / 2059 gebaut. Der alte Turm und das Lager bei 911 / 6464 sind zerstört.
+(line removed)
 - 28.12. 17:19 AntiFlood 1.1.0 hochgeladen (stoppt fliegende Flutmaschinen), wartet auf den nächsten Neustart.
 - 28.12. 00:16 Kürbisturm an das gemeinsame Lager angeschlossen (Trichter im Glasboden, y 263).
 - 28.12. 00:11 Kürbisturm auf schlichtes Smooth Stone umgebaut.
 - 28.12. 00:06 Kürbisturm mit 3 Etagen hingestellt.
-- 23:35 Gemeinsames Lager unter den zwei Kürbisfarmen gebaut.
-- 22:38 Schematics `kuerbisfarm_einfach` (nur Technik, 19 x 11 x 19) und `kuerbisfarm` (automatische Kürbisfarm, 40 x 35 x 40) liegen in `plugins/WorldEdit/schematics`.
+(line removed)
+(line removed)
 - 17:15 Neues Plugin ChickenSMPTeamColor 1.0.0 (`/teamcolor`, farbige Clan-Namen, Platzhalter `%teamcolor_name%`), lädt beim nächsten Neustart. In `SimpleScore/scoreboards.yml` steht in der Team-Zeile jetzt dieser Platzhalter, bitte SimpleScore vorher nicht neu laden.
 - 27.12. 01:51 Weniger falsche Cheat-Meldungen, läuft. ChickenSMPAC-plus 1.12.0: Punkte in `/sus` halbieren sich alle 10 Minuten, winzige Abweichungen zählen nicht, X-Ray und AutoFish bleiben stehen. CheatGuard 1.2.4: AutoCrystal meldet nur noch, wenn fast jeder Kristall im selben Tick getroffen wird. Alte Dateien: `.bak-2026-12-27`.
 - 27.12. 01:24 ChickenSMPCPvP 1.2.1, läuft seit 01:27: In der Crystal-FFA kann man bis zum Grundgestein (Y -61) sprengen und graben. Alte Datei: `.bak-2026-12-27`.

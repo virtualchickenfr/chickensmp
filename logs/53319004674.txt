@@ -5,7 +5,7 @@ run 53319004674 – leaderboard look
 -----8<-----
 Stand: 02.01.2027, 15:55
 - 02.01. 15:55 ChickenSMPBoss 1.1.0 hochgeladen, läuft ab dem nächsten Neustart: Gallus kommt jeden Tag um 20:00 von allein an den neuen Spawn (`Spawn2` 0.5 / 65 / 45.5), darüber ein Timer (eigene Anzeige, kein FancyHologram). Einstellungen: `plugins/ChickenSMPBoss/config.yml` unter `schedule`. Alte Dateien: `.bak-2027-01-02`.
-- 02.01. 12:06 Lagerhalle unter Carbons Kaktusfarm gebaut (Welt `world`, 1264..1294 / -60..-48 / 6543..6591): 400 Kisten, nur Trichter. Bitte dort nichts mit WorldEdit ersetzen.
+(line removed)
 -----8<-----
 [15:40:36] read /plugins/FancyHolograms/holograms.yml (5186 chars, grep ^  s2_|economy_lb)
 -----8<-----
