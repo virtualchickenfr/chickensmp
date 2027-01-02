@@ -1,108 +1,182 @@
-run 53333450820 – partner rank: look
+run 53333542129 – partner rank: formats
 
-[17:40:18] server state: running, ram 5.7 GB, disk 66.1 GB
-[17:40:18] read /plugins/EconomyCore/economy/chat/chat.yml (63 chars, grep (famous|builder|designer|servermedia))
+[17:41:03] server state: running, ram 5.7 GB, disk 66.1 GB
+[17:41:03] read /plugins/EconomyCore/economy/chat/chat.yml (3035 chars, grep (^ {2,8}["A-Za-z._-]+:|FORMAT))
 -----8<-----
+  JOIN-LEAVE:
+    ENABLE-JOIN-MESSAGES: true
+    JOIN-MESSAGE: "&8[&a+&8] &7%player%"
+    LEAVE-MESSAGE: "&8[&4-&8] &7%player%"
+  FIRST-JOIN-MESSAGE:
+    ENABLED: true
+    LINES:
+  # Format of a chat message, per LuckPerms primary group. The section named like the
+  #   %tag%      the tag the player has equipped in /tags, wrapped in placeholder.format
+  GROUPS:
+    chickensmp:
+      FORMAT: "&#00A4FC&lC&#16ABFC&lH&#2CB2FC&lI&#42B9FD&lC&#58C0FD&lK&#6EC7FD&lE&#84CEFD&lN&#8FD3FE&lS&#98D8FE&lM&#A0DCFE&lP &r%name% &8» &f%message%"
+    owner:
+      FORMAT: "&#1EB8E9&lᴏᴡɴᴇʀ &#1EB8E9&l☬ &r%name% &8» &d%message%"
+    admin:
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "manager":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "dev":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "socialmedia":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "sr.mod":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "mod":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "jr.mod":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "sr.helper":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "helper":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "jr.helper":
+      FORMAT: "%prefix%%name% &8» &7%message%"
     "famous":
+      FORMAT: "%prefix%%name% &8» &7%message%"
     "builder":
+      FORMAT: "%prefix%%name% &8» &7%message%"
     "designer":
+      FORMAT: "%prefix%%name% &8» &7%message%"
     "servermedia":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "media":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "token":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "booster":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "prestige":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "titan":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "elite":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "hero":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "supreme":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "core":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    default:
+      FORMAT: "%prefix%&7%name% &8» &7%message%"
+  LANGUAGE-FILTER:
+    ENABLED: true
+    ALLOWED-ALPHABETS:
+    BLOCK-MESSAGE: "&cYour message contains characters that are not allowed on this server."
+  ANTI-REPEAT:
+    ENABLED: true
+    BLOCK-MESSAGE: "&cDon't send the same message twice in a row."
+  PING:
+    ENABLED: true
+    HIGHLIGHT: "&#FCE300@%player%"
+    SOUND: "minecraft:entity.experience_orb.pickup|1.0|1.0"
+  IGNORE:
+    ENABLED: true
+    MESSAGES:
+      USAGE-IGNORE:   "&#FC0000Usage: /ignore <player>"
+      USAGE-UNIGNORE: "&#FC0000Usage: /unignore <player>"
+      SELF:           "&#FC0000You cannot ignore yourself."
+      NOT-FOUND:      "&#FC0000Player not found."
+      NOW-IGNORING:   "&#00A4FC&lIGNORE &r&7» &fYou are now ignoring &#FCE300%player%&f."
+      NO-LONGER:      "&#00A4FC&lIGNORE &r&7» &fYou are no longer ignoring &#FCE300%player%&f."
+      NOT-IGNORING:   "&#FC0000You are not ignoring &#FCE300%player%&#FC0000."
 -----8<-----
-[17:40:19] read /plugins/ChickenSMPAdmin/config.yml (362 chars, grep (famous|builder|designer|socialmedia))
+[17:41:03] read /plugins/ChickenSMPAdmin/config.yml (1776 chars, grep symbol:)
 -----8<-----
+    hero:     { name: "Plus",     colors: "1EB8E9:00A4FC", symbol: "✦", item: DIAMOND }
+    elite:    { name: "Titan",    colors: "00FC99:00FC00", symbol: "❖", item: EMERALD }
+    titan:    { name: "Mythic",   colors: "FC00E3:A303F9", symbol: "✺", item: NETHERITE_INGOT }
+    prestige: { name: "Immortal", colors: "FCE300:FC0000", symbol: "♛", item: NETHER_STAR }
+    jr-helper: { group: jr.helper, name: "Jr. Helper", colors: "00FC00", symbol: "✚", item: WOODEN_SWORD }
+    helper:    { name: "Helper",     colors: "00FC00", symbol: "✚", item: STONE_SWORD }
+    sr-helper: { group: sr.helper, name: "Sr. Helper", colors: "00FC00", symbol: "✚", item: GOLDEN_SWORD }
+    jr-mod:    { group: jr.mod, name: "Jr. Mod",    colors: "00A4FC", symbol: "⚔", item: COPPER_SWORD }
+    mod:       { name: "Mod",        colors: "00A4FC", symbol: "⚔", item: IRON_SWORD }
+    sr-mod:    { group: sr.mod, name: "Sr. Mod",    colors: "00A4FC", symbol: "⚔", item: DIAMOND_SWORD }
+    admin:     { name: "Admin",      colors: "FC0000", symbol: "⚡", item: NETHERITE_SWORD }
+    manager:   { name: "Manager",    colors: "A303F9", symbol: "✪", item: MACE }
+    booster:      { name: "Booster",      colors: "FC00E3", symbol: "❤", item: PINK_DYE }
+    media:        { name: "Media",        colors: "FC00E3", symbol: "▶", item: PAINTING }
     famous:       { name: "Famous",       colors: "FC00E3", symbol: "★", item: NETHER_STAR }
     builder:      { name: "Builder",      colors: "00FC99", symbol: "⚒", item: BRICKS }
     designer:     { name: "Designer",     colors: "FCE300", symbol: "✿", item: BRUSH }
+    servermedia:  { name: "Server Media", colors: "FF6ED8:8A5CFF", symbol: "✦", item: ITEM_FRAME }
     socialmedia:  { name: "Social Media", colors: "FC00E3", symbol: "✎", item: WRITABLE_BOOK }
 -----8<-----
-[17:40:19] read /plugins/ChickenSMPSign/config.yml (119 chars, grep (famous|builder|designer))
+[17:41:04] read /plugins/ChickenSMPTabGroups/config.yml (895 chars, grep .)
 -----8<-----
-  - {group: famous, colors: "#FC00E3"}
-  - {group: builder, colors: "#00FC99"}
-  - {group: designer, colors: "#FCE300"}
------8<-----
-[17:40:19] read /plugins/ChickenSMPTabGroups/config.yml (59 chars, grep (famous|builder|designer|servermedia))
------8<-----
+# Tab list categories. One header per rank, shown only while at least one
+# player of that rank is online (and visible to the viewer).
+refresh-ticks: 20
+# Text of a header. %prefix% = the LuckPerms prefix of the group (or the text below), %count% = players.
+header-format: '%prefix%&7(%count%)'
+# Ranks from top to bottom. Value = header text, '' = use the group's LuckPerms prefix.
+ranks:
+  chickensmp: ''
+  owner: ''
+  manager: ''
+  dev: ''
+  admin: ''
+  sr.mod: ''
+  socialmedia: ''
+  mod: ''
+  jr.mod: ''
+  sr.helper: ''
+  helper: ''
+  jr.helper: ''
   famous: ''
   builder: ''
   designer: ''
   servermedia: ''
+  media: ''
+  token: ''
+  booster: ''
+  prestige: ''
+  titan: ''
+  elite: ''
+  hero: ''
+  default: '&#AAAAAA&lMEMBER '
+# Old groups that count as another rank
+aliases:
+  supreme: titan
+  core: elite
+  '+': hero
+# Ping bars shown next to a header
+header-latency: 0
+empty-latency: -1
 -----8<-----
-[17:40:21] > lp group famous info
-    lp group famous info
-    [18:40:19 INFO]: [LP] > Group Info: famous
-    [18:40:19 INFO]: [LP] - Display Name: Famous
-    [18:40:19 INFO]: [LP] - Weight: 12
-    [18:40:19 INFO]: [LP] - Parent Groups:
-    [18:40:19 INFO]: [LP]     > servermedia 
-    [18:40:19 INFO]: [LP] - Contextual Data: (mode: server)
-    [18:40:19 INFO]: [LP]     Prefix: "FAMOUS ★ "
-    [18:40:19 INFO]: [LP]     Suffix: "%economy_tag%"
-    [18:40:19 INFO]: [LP]     Meta: (default=true) (npcrank=FAMOUS ★ ) (npcrank=MEDIA+ ✸ ) (npcrank=IMMORTAL ♛ ) (npcrank=MYTHIC ✺ ) (npcrank=TITAN ❖ ) (npcrank=PLUS ✦ ) (npcrank=MEMBER ) (weight=12) (scorerank=FAMOUS ★) (scorerank=MEDIA+ ✸) (scorerank=IMMORTAL ♛) (scorerank=MYTHIC ✺) (scorerank=TITAN ❖) (scorerank=PLUS ✦) (scorerank=MEMBER)
-[17:40:22] > lp group famous permission info
-    lp group famous permission info
-    [18:40:21 INFO]: [LP] famous (Famous)'s Permissions:  (page 1 of 1 - 2 entries)
-    [18:40:21 INFO]: > displayname.Famous 
-    [18:40:21 INFO]: > weight.12 
-[17:40:24] > lp group famous meta info
-    lp group famous meta info
-    [18:40:23 INFO]: [LP] famous (Famous)'s Prefixes
-    [18:40:23 INFO]: [LP] -> 12 - 'FAMOUS ★ ' (inherited from self) 
-    [18:40:23 INFO]: [LP] -> 9 - 'MEDIA+ ✸ ' (inherited from servermedia) 
-    [18:40:23 INFO]: [LP] -> 5 - 'IMMORTAL ♛ ' (inherited from prestige) 
-    [18:40:23 INFO]: [LP] -> 4 - 'MYTHIC ✺ ' (inherited from titan) 
-    [18:40:23 INFO]: [LP] -> 3 - 'TITAN ❖ ' (inherited from elite) 
-    [18:40:23 INFO]: [LP] -> 2 - 'PLUS ✦ ' (inherited from hero) 
-    [18:40:23 INFO]: [LP] -> 1 - 'MEMBER ' (inherited from default) 
-    [18:40:23 INFO]: [LP] famous (Famous)'s Suffixes
-    [18:40:23 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from default) 
-    [18:40:23 INFO]: [LP] famous (Famous)'s Meta
-    [18:40:23 INFO]: [LP] -> npcrank = 'FAMOUS ★ ' (inherited from self) 
-    [18:40:23 INFO]: [LP] -> scorerank = 'FAMOUS ★' (inherited from self) 
-    [18:40:23 INFO]: [LP] -> npcrank = 'MEDIA+ ✸ ' (inherited from servermedia) 
-    [18:40:23 INFO]: [LP] -> scorerank = 'MEDIA+ ✸' (inherited from servermedia) 
-    [18:40:23 INFO]: [LP] -> npcrank = 'IMMORTAL ♛ ' (inherited from prestige) 
-    [18:40:23 INFO]: [LP] -> scorerank = 'IMMORTAL ♛' (inherited from prestige) 
-    [18:40:23 INFO]: [LP] -> npcrank = 'MYTHIC ✺ ' (inherited from titan) 
-    [18:40:23 INFO]: [LP] -> scorerank = 'MYTHIC ✺' (inherited from titan) 
-    [18:40:23 INFO]: [LP] -> npcrank = 'TITAN ❖ ' (inherited from elite) 
-    [18:40:23 INFO]: [LP] -> scorerank = 'TITAN ❖' (inherited from elite) 
-    [18:40:23 INFO]: [LP] -> npcrank = 'PLUS ✦ ' (inherited from hero) 
-    [18:40:23 INFO]: [LP] -> scorerank = 'PLUS ✦' (inherited from hero) 
-    [18:40:23 INFO]: [LP] -> default = 'true' (inherited from default) 
-    [18:40:23 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from default) 
-    [18:40:23 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from default) 
-    [18:40:24 INFO]: [ChickenSMPDungeons] Run #3: hollow_depths nightmare slot 0 for [SaviPavi, LuxFyl, oJosel, DuckWhitAKnife]
-[17:40:26] > lp group builder meta info
-    lp group builder meta info
-    [18:40:24 INFO]: [LP] builder (Builder)'s Prefixes
-    [18:40:24 INFO]: [LP] -> 11 - 'BUILDER ⚒ ' (inherited from self) 
-    [18:40:24 INFO]: [LP] -> 3 - 'TITAN ❖ ' (inherited from elite) 
-    [18:40:24 INFO]: [LP] -> 2 - 'PLUS ✦ ' (inherited from hero) 
-    [18:40:24 INFO]: [LP] -> 1 - 'MEMBER ' (inherited from default) 
-    [18:40:24 INFO]: [LP] builder (Builder)'s Suffixes
-    [18:40:24 INFO]: [LP] -> 99 - '%economy_tag%' (inherited from default) 
-    [18:40:24 INFO]: [LP] builder (Builder)'s Meta
-    [18:40:24 INFO]: [LP] -> npcrank = 'BUILDER ⚒ ' (inherited from self) 
-    [18:40:24 INFO]: [LP] -> scorerank = 'BUILDER ⚒' (inherited from self) 
-    [18:40:24 INFO]: [LP] -> npcrank = 'TITAN ❖ ' (inherited from elite) 
-    [18:40:24 INFO]: [LP] -> scorerank = 'TITAN ❖' (inherited from elite) 
-    [18:40:24 INFO]: [LP] -> npcrank = 'PLUS ✦ ' (inherited from hero) 
-    [18:40:24 INFO]: [LP] -> scorerank = 'PLUS ✦' (inherited from hero) 
-    [18:40:24 INFO]: [LP] -> default = 'true' (inherited from default) 
-    [18:40:24 INFO]: [LP] -> npcrank = 'MEMBER ' (inherited from default) 
-    [18:40:24 INFO]: [LP] -> scorerank = 'MEMBER' (inherited from default) 
-[17:40:27] > lp listgroups
-    lp listgroups
-    [18:40:26 INFO]: [LP] Showing group entries:    (page 1 of 3 - 24 entries)
-    [18:40:26 INFO]: [LP] Groups: (name, weight, tracks)
-    [18:40:26 INFO]: [LP] -  owner - 200 - staff
-    [18:40:26 INFO]: [LP] -  chickensmp - 199
-    [18:40:26 INFO]: [LP] -  manager - 24 - staff
-    [18:40:26 INFO]: [LP] -  dev - 23
-    [18:40:26 INFO]: [LP] -  admin - 22 - staff
-    [18:40:26 INFO]: [LP] -  socialmedia (SocialMediaManager) - 21
-    [18:40:26 INFO]: [LP] -  sr.mod - 21 - staff
-    [18:40:26 INFO]: [LP] -  mod - 20 - staff
-    [18:40:27 INFO]: 7rtpqueueEU issued server command: /tpaccept ninja6752
-[17:40:33] not seen within 6s: ~never~
+[17:41:04] read /plugins/ChickenSMPSign/config.yml (1013 chars, grep group:)
+-----8<-----
+  - {group: owner, colors: "#1EB8E9"}
+  - {group: manager, colors: "#A303F9"}
+  - {group: dev, colors: "#00A4FC"}
+  - {group: admin, colors: "#FC0000"}
+  - {group: socialmedia, colors: "#FC00E3"}
+  - {group: sr.mod, colors: "#00A4FC"}
+  - {group: mod, colors: "#00A4FC"}
+  - {group: jr.mod, colors: "#00A4FC"}
+  - {group: sr.helper, colors: "#00FC00"}
+  - {group: helper, colors: "#00FC00"}
+  - {group: jr.helper, colors: "#00FC00"}
+  - {group: famous, colors: "#FC00E3"}
+  - {group: builder, colors: "#00FC99"}
+  - {group: designer, colors: "#FCE300"}
+  - {group: servermedia, colors: "#FC0000"}
+  - {group: media, colors: "#FC0000"}
+  - {group: booster, colors: "#FC00E3"}
+  - {group: prestige, colors: "#F97603"}
+  - {group: titan, colors: "#A303F9"}
+  - {group: elite, colors: "#00FC00"}
+  - {group: hero, colors: "#00A4FC"}
+  - {group: supreme, colors: "#ffffff:#ffc31c:#ff9900"}
+  - {group: core, colors: "#ffffff:#8c8c8c"}
+  - {group: "+", colors: "#ffffff:#99daed"}
+  - {group: default, colors: "#aaaaaa"}
+-----8<-----

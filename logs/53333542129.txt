@@ -1,0 +1,182 @@
+run 53333542129 – partner rank: formats
+
+[17:41:03] server state: running, ram 5.7 GB, disk 66.1 GB
+[17:41:03] read /plugins/EconomyCore/economy/chat/chat.yml (3035 chars, grep (^ {2,8}["A-Za-z._-]+:|FORMAT))
+-----8<-----
+  JOIN-LEAVE:
+    ENABLE-JOIN-MESSAGES: true
+    JOIN-MESSAGE: "&8[&a+&8] &7%player%"
+    LEAVE-MESSAGE: "&8[&4-&8] &7%player%"
+  FIRST-JOIN-MESSAGE:
+    ENABLED: true
+    LINES:
+  # Format of a chat message, per LuckPerms primary group. The section named like the
+  #   %tag%      the tag the player has equipped in /tags, wrapped in placeholder.format
+  GROUPS:
+    chickensmp:
+      FORMAT: "&#00A4FC&lC&#16ABFC&lH&#2CB2FC&lI&#42B9FD&lC&#58C0FD&lK&#6EC7FD&lE&#84CEFD&lN&#8FD3FE&lS&#98D8FE&lM&#A0DCFE&lP &r%name% &8» &f%message%"
+    owner:
+      FORMAT: "&#1EB8E9&lᴏᴡɴᴇʀ &#1EB8E9&l☬ &r%name% &8» &d%message%"
+    admin:
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "manager":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "dev":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "socialmedia":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "sr.mod":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "mod":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "jr.mod":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "sr.helper":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "helper":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "jr.helper":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "famous":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "builder":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "designer":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "servermedia":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "media":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "token":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "booster":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "prestige":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "titan":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "elite":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "hero":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "supreme":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    "core":
+      FORMAT: "%prefix%%name% &8» &7%message%"
+      FORMAT: "%prefix%%name% &8» &7%message%"
+    default:
+      FORMAT: "%prefix%&7%name% &8» &7%message%"
+  LANGUAGE-FILTER:
+    ENABLED: true
+    ALLOWED-ALPHABETS:
+    BLOCK-MESSAGE: "&cYour message contains characters that are not allowed on this server."
+  ANTI-REPEAT:
+    ENABLED: true
+    BLOCK-MESSAGE: "&cDon't send the same message twice in a row."
+  PING:
+    ENABLED: true
+    HIGHLIGHT: "&#FCE300@%player%"
+    SOUND: "minecraft:entity.experience_orb.pickup|1.0|1.0"
+  IGNORE:
+    ENABLED: true
+    MESSAGES:
+      USAGE-IGNORE:   "&#FC0000Usage: /ignore <player>"
+      USAGE-UNIGNORE: "&#FC0000Usage: /unignore <player>"
+      SELF:           "&#FC0000You cannot ignore yourself."
+      NOT-FOUND:      "&#FC0000Player not found."
+      NOW-IGNORING:   "&#00A4FC&lIGNORE &r&7» &fYou are now ignoring &#FCE300%player%&f."
+      NO-LONGER:      "&#00A4FC&lIGNORE &r&7» &fYou are no longer ignoring &#FCE300%player%&f."
+      NOT-IGNORING:   "&#FC0000You are not ignoring &#FCE300%player%&#FC0000."
+-----8<-----
+[17:41:03] read /plugins/ChickenSMPAdmin/config.yml (1776 chars, grep symbol:)
+-----8<-----
+    hero:     { name: "Plus",     colors: "1EB8E9:00A4FC", symbol: "✦", item: DIAMOND }
+    elite:    { name: "Titan",    colors: "00FC99:00FC00", symbol: "❖", item: EMERALD }
+    titan:    { name: "Mythic",   colors: "FC00E3:A303F9", symbol: "✺", item: NETHERITE_INGOT }
+    prestige: { name: "Immortal", colors: "FCE300:FC0000", symbol: "♛", item: NETHER_STAR }
+    jr-helper: { group: jr.helper, name: "Jr. Helper", colors: "00FC00", symbol: "✚", item: WOODEN_SWORD }
+    helper:    { name: "Helper",     colors: "00FC00", symbol: "✚", item: STONE_SWORD }
+    sr-helper: { group: sr.helper, name: "Sr. Helper", colors: "00FC00", symbol: "✚", item: GOLDEN_SWORD }
+    jr-mod:    { group: jr.mod, name: "Jr. Mod",    colors: "00A4FC", symbol: "⚔", item: COPPER_SWORD }
+    mod:       { name: "Mod",        colors: "00A4FC", symbol: "⚔", item: IRON_SWORD }
+    sr-mod:    { group: sr.mod, name: "Sr. Mod",    colors: "00A4FC", symbol: "⚔", item: DIAMOND_SWORD }
+    admin:     { name: "Admin",      colors: "FC0000", symbol: "⚡", item: NETHERITE_SWORD }
+    manager:   { name: "Manager",    colors: "A303F9", symbol: "✪", item: MACE }
+    booster:      { name: "Booster",      colors: "FC00E3", symbol: "❤", item: PINK_DYE }
+    media:        { name: "Media",        colors: "FC00E3", symbol: "▶", item: PAINTING }
+    famous:       { name: "Famous",       colors: "FC00E3", symbol: "★", item: NETHER_STAR }
+    builder:      { name: "Builder",      colors: "00FC99", symbol: "⚒", item: BRICKS }
+    designer:     { name: "Designer",     colors: "FCE300", symbol: "✿", item: BRUSH }
+    servermedia:  { name: "Server Media", colors: "FF6ED8:8A5CFF", symbol: "✦", item: ITEM_FRAME }
+    socialmedia:  { name: "Social Media", colors: "FC00E3", symbol: "✎", item: WRITABLE_BOOK }
+-----8<-----
+[17:41:04] read /plugins/ChickenSMPTabGroups/config.yml (895 chars, grep .)
+-----8<-----
+# Tab list categories. One header per rank, shown only while at least one
+# player of that rank is online (and visible to the viewer).
+refresh-ticks: 20
+# Text of a header. %prefix% = the LuckPerms prefix of the group (or the text below), %count% = players.
+header-format: '%prefix%&7(%count%)'
+# Ranks from top to bottom. Value = header text, '' = use the group's LuckPerms prefix.
+ranks:
+  chickensmp: ''
+  owner: ''
+  manager: ''
+  dev: ''
+  admin: ''
+  sr.mod: ''
+  socialmedia: ''
+  mod: ''
+  jr.mod: ''
+  sr.helper: ''
+  helper: ''
+  jr.helper: ''
+  famous: ''
+  builder: ''
+  designer: ''
+  servermedia: ''
+  media: ''
+  token: ''
+  booster: ''
+  prestige: ''
+  titan: ''
+  elite: ''
+  hero: ''
+  default: '&#AAAAAA&lMEMBER '
+# Old groups that count as another rank
+aliases:
+  supreme: titan
+  core: elite
+  '+': hero
+# Ping bars shown next to a header
+header-latency: 0
+empty-latency: -1
+-----8<-----
+[17:41:04] read /plugins/ChickenSMPSign/config.yml (1013 chars, grep group:)
+-----8<-----
+  - {group: owner, colors: "#1EB8E9"}
+  - {group: manager, colors: "#A303F9"}
+  - {group: dev, colors: "#00A4FC"}
+  - {group: admin, colors: "#FC0000"}
+  - {group: socialmedia, colors: "#FC00E3"}
+  - {group: sr.mod, colors: "#00A4FC"}
+  - {group: mod, colors: "#00A4FC"}
+  - {group: jr.mod, colors: "#00A4FC"}
+  - {group: sr.helper, colors: "#00FC00"}
+  - {group: helper, colors: "#00FC00"}
+  - {group: jr.helper, colors: "#00FC00"}
+  - {group: famous, colors: "#FC00E3"}
+  - {group: builder, colors: "#00FC99"}
+  - {group: designer, colors: "#FCE300"}
+  - {group: servermedia, colors: "#FC0000"}
+  - {group: media, colors: "#FC0000"}
+  - {group: booster, colors: "#FC00E3"}
+  - {group: prestige, colors: "#F97603"}
+  - {group: titan, colors: "#A303F9"}
+  - {group: elite, colors: "#00FC00"}
+  - {group: hero, colors: "#00A4FC"}
+  - {group: supreme, colors: "#ffffff:#ffc31c:#ff9900"}
+  - {group: core, colors: "#ffffff:#8c8c8c"}
+  - {group: "+", colors: "#ffffff:#99daed"}
+  - {group: default, colors: "#aaaaaa"}
+-----8<-----
