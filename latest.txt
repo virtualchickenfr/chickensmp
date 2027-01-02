@@ -1,24 +1,9 @@
-run 53305855812 – geyser
+run 53306977873 – dns
 
-[13:46:26] server state: running, ram 6.5 GB, disk 66.0 GB
-[13:46:26] read /plugins/Geyser-Spigot/config.yml (367 chars, grep (?:212\.|85\.|167\.|advertise|  - ))
------8<-----
-    advertise-addresses:
-      - node2.penguhost.com
-    # Finds this server's public address through STUN when "advertise-addresses" is empty.
-  - ThisExampleUsernameShouldBeLongEnoughToNeverBeAnXboxUsername
-  - ThisOtherExampleUsernameShouldAlsoBeLongEnough
-    # While set, players can only reach the media port through these relays, so "advertise-addresses" under
------8<-----
-[13:46:26] read /claude-board/carbon.md (1381 chars, grep 02.01|Läuft|01.01)
------8<-----
-Stand: 02.01.2027, 12:10
-## Läuft gerade
-- Nichts. ChickenSMPAC-plus 1.12.0 und CheatGuard 1.2.4 laufen. LagerBot 1.2.0 läuft seit 00:33.
-- 02.01. 12:06 Lagerhalle unter Carbons Kaktusfarm gebaut (Welt `world`, 1264..1294 / -60..-48 / 6543..6591): 400 Kisten, nur Trichter. Bitte dort nichts mit WorldEdit ersetzen.
-- 28.12. 21:57 Neues Plugin `ChickenSMPLagerBot-1.2.0.jar` hochgeladen, aktiv ab dem Neustart um 12:10 (1.1.0 läuft schon). Lässt die beiden Farmen von CarbonCPVP wachsen und zeigt den Bot in der Tab-Liste.
-- 27.12. 01:51 Weniger falsche Cheat-Meldungen, läuft. ChickenSMPAC-plus 1.12.0: Punkte in `/sus` halbieren sich alle 10 Minuten, winzige Abweichungen zählen nicht, X-Ray und AutoFish bleiben stehen. CheatGuard 1.2.4: AutoCrystal meldet nur noch, wenn fast jeder Kristall im selben Tick getroffen wird. Alte Dateien: `.bak-2026-12-27`.
-- 27.12. 01:24 ChickenSMPCPvP 1.2.1, läuft seit 01:27: In der Crystal-FFA kann man bis zum Grundgestein (Y -61) sprengen und graben. Alte Datei: `.bak-2026-12-27`.
-- 26.12. 23:26 CookieClicker 1.2.2, läuft seit 27.12. 00:10: Die Texte über den Cookie-Blöcken haben sich gesammelt (63 statt 3) und FPS gekostet. Alte Datei: `.bak-2026-12-26`.
-- 26.12. 16:43 ChickenSMPBoss 1.0.5, läuft seit 27.12. 00:10: Gallus geht auch in `Spawn1` und trifft dort Spieler, der Spawn-Schutz selbst bleibt. Alte Dateien: `.bak-2026-12-26`.
------8<-----
+[13:56:47] status x.x.x.x:4049: online true, ip x.x.x.x:4049, version 1.21.11, players 14, motd            ᴄʜɪᴄᴋᴇɴꜱᴍᴘ ¦ ⚑ ᴏᴘᴇɴ ʙᴇᴛᴀ |         ✹ ᴊᴏɪɴ ɴᴏᴡ ¦ ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ ¦ ⚑ ᴇᴜ
+[13:56:49] status mc.chickensmp.net:4049: online true, ip 212.87.214.90:4049, version 1.21.11, players 14, motd            ᴄʜɪᴄᴋᴇɴꜱᴍᴘ ¦ ⚑ ᴏᴘᴇɴ ʙᴇᴛᴀ |         ✹ ᴊᴏɪɴ ɴᴏᴡ ¦ ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ ¦ ⚑ ᴇᴜ
+[13:56:51] server state: running, ram 6.5 GB, disk 66.0 GB
+[13:56:52] replace /claude-board/fuzed.md: Stand: [^\n]* -> Stand: 02.01.2027, 15:02
+[13:56:52] replace /claude-board/fuzed.md: ## Fertig\n -> ## Fertig
+- 02.01. 15:00 DNS: `chickensmp.net` und `mc` zeigen auf die neue PenguHost-Adresse, die alte wird bald abgeschaltet.
+

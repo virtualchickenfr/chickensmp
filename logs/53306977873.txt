@@ -1,0 +1,9 @@
+run 53306977873 – dns
+
+[13:56:47] status x.x.x.x:4049: online true, ip x.x.x.x:4049, version 1.21.11, players 14, motd            ᴄʜɪᴄᴋᴇɴꜱᴍᴘ ¦ ⚑ ᴏᴘᴇɴ ʙᴇᴛᴀ |         ✹ ᴊᴏɪɴ ɴᴏᴡ ¦ ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ ¦ ⚑ ᴇᴜ
+[13:56:49] status mc.chickensmp.net:4049: online true, ip 212.87.214.90:4049, version 1.21.11, players 14, motd            ᴄʜɪᴄᴋᴇɴꜱᴍᴘ ¦ ⚑ ᴏᴘᴇɴ ʙᴇᴛᴀ |         ✹ ᴊᴏɪɴ ɴᴏᴡ ¦ ᴄʜɪᴄᴋᴇɴꜱᴍᴘ.ɴᴇᴛ ¦ ⚑ ᴇᴜ
+[13:56:51] server state: running, ram 6.5 GB, disk 66.0 GB
+[13:56:52] replace /claude-board/fuzed.md: Stand: [^\n]* -> Stand: 02.01.2027, 15:02
+[13:56:52] replace /claude-board/fuzed.md: ## Fertig\n -> ## Fertig
+- 02.01. 15:00 DNS: `chickensmp.net` und `mc` zeigen auf die neue PenguHost-Adresse, die alte wird bald abgeschaltet.
+
