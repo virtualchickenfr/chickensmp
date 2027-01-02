@@ -18,7 +18,7 @@ import org.bukkit.event.player.PlayerQuitEvent;
 import org.bukkit.scheduler.BukkitTask;
 
 /**
- * The skill rank: made of everything the leaderboards count (kills, deaths, playtime, money, shards). Shown only under the player
+ * The tier (LT5 to HT1): made of everything the leaderboards count (kills, deaths, playtime, money, shards). Shown only under the player
  * (TAB below-name) and on the scoreboard. Loaded with /papi reload, settings in plugins/PlaceholderAPI/config.yml, expansions.chickenrank.
  * %chickenrank_name% (with colour), _plain, _color, _points, _parts
  */
@@ -28,7 +28,7 @@ public final class ChickenRank extends PlaceholderExpansion implements Listener,
 
     @Override public String getIdentifier() { return "chickenrank"; }
     @Override public String getAuthor() { return "ChickenSMP"; }
-    @Override public String getVersion() { return "1.0.0"; }
+    @Override public String getVersion() { return "1.1.0"; }
 
     /** Value that gives all 200 points of a category. */
     @Override public Map<String, Object> getDefaults() {

@@ -3,20 +3,15 @@
 # icon = item name or a model of the resource pack (relic/voidreaper)
 updates:
   - id: "2027-01-02b"
-    title: "RANKS"
+    title: "TIERS"
     date: "2 January 2027"
     entries:
       - icon: diamond_sword
-        name: "EVERYONE HAS A RANK"
+        name: "EVERYONE HAS A TIER"
         text:
-          - "Made from your kills, K/D, playtime, money and shards."
-          - "Copper, Iron, Gold, Emerald, Diamond, Netherite, Champion."
+          - "From LT5 up to HT1, made from your kills, K/D,"
+          - "playtime, money and shards."
           - "You see it on the scoreboard and under every player."
-      - icon: gold_ingot
-        name: "STOCKS AND QUESTS ARE GONE"
-        text:
-          - "All open shares were sold and the money is yours,"
-          - "never less than what you paid for them."
       - icon: name_tag
         name: "MEMBER"
         text:

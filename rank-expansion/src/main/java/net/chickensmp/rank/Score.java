@@ -6,9 +6,9 @@ import java.util.regex.Pattern;
 
 /** Up to 200 points each for kills, K/D, playtime, money and shards. Early steps are quick, later ones take longer (logarithm). */
 record Score(int kills, int kd, int playtime, int money, int shards) {
-    private static final String[] TIERS = {"COPPER", "IRON", "GOLD", "EMERALD", "DIAMOND", "NETHERITE", "CHAMPION"};
-    private static final String[] COLORS = {"&#F97603", "&#AAAAAA", "&#FCE300", "&#00FC00", "&#00A4FC", "&#A303F9", "&#FC0000"};
-    private static final int TIER = 150, STEP = 50;
+    private static final String[] COLORS = {"&#AAAAAA", "&#00A4FC", "&#A303F9", "&#F97603", "&#FCE300"}; // tier 5 to 1
+    private static final int STEP = 100; // LT5, HT5, LT4 ... HT1
+
     private static final Pattern TIME = Pattern.compile("(\\d+)\\s*([a-z]+)");
 
     static Score of(double kills, double deaths, double hours, double money, double shards, double fullKills, double fullKd, double fullHours, double fullMoney, double fullShards) {
@@ -23,12 +23,9 @@ record Score(int kills, int kd, int playtime, int money, int shards) {
     }
 
     int points() { return kills + kd + playtime + money + shards; }
-    private int tier() { return Math.min(TIERS.length - 1, points() / TIER); }
-    String color() { return COLORS[tier()]; }
-    String name() {
-        int t = tier();
-        return t == TIERS.length - 1 ? TIERS[t] : TIERS[t] + " " + "I".repeat(3 - points() % TIER / STEP);
-    }
+    private int step() { return Math.min(9, points() / STEP); }
+    String color() { return COLORS[step() / 2]; }
+    String name() { return (step() % 2 == 0 ? "LT" : "HT") + (5 - step() / 2); }
     String parts() { return "kills " + kills + ", kd " + kd + ", playtime " + playtime + ", money " + money + ", shards " + shards + " = " + points(); }
 
     /** EconomyCore's short numbers: 1.23M, 4.32K, $1.35B, 1,234 */

@@ -19,9 +19,9 @@ const ask=async x=>{const n=fs.readFileSync(LOG,'utf8').length;con('papi parse '
  a.chatlog=[];con('papi reload');await s(13000);ok('not paid twice '+await ask('Hop %chickensharepayout_state%')+' '+await ask('Hop %economy_money%'),/700K/i.test(await ask('Hop %economy_money%'))&&!a.chatlog.some(t=>/STOCKS/.test(t)));
  // rank
  const show=async()=>await ask('Hop %chickenrank_name% / %chickenrank_parts%');
- con('moneymanager set Hop 1');con('shardmanager set Hop 1');await s(11500);let r=await show();ok('new player: '+r,/COPPER III/.test(r));
- con('moneymanager set Hop 166610000');con('shardmanager set Hop 5160');await s(11500);r=await show();ok('money + shards: '+r,/money 8\d, shards 10\d/.test(r));
- con('moneymanager set Hop 20000000000');con('shardmanager set Hop 90000');await s(11500);r=await show();ok('full money + shards: '+r,/money 200, shards 200/.test(r)&&/(GOLD|EMERALD)/.test(r));
+ con('moneymanager set Hop 1');con('shardmanager set Hop 1');await s(11500);let r=await show();ok('new player: '+r,/LT5 /.test(r));
+ con('moneymanager set Hop 166610000');con('shardmanager set Hop 5160');await s(11500);r=await show();ok('money + shards: '+r,/money 8\d, shards 10\d/.test(r)&&/HT5 /.test(r));
+ con('moneymanager set Hop 20000000000');con('shardmanager set Hop 90000');await s(11500);r=await show();ok('full money + shards: '+r,/money 200, shards 200/.test(r)&&/LT3 /.test(r));
  ok('nobody online: "'+await ask('Plain %chickenrank_name%')+'"',true);
  console.log(fs.readFileSync(PLUGINS+'/ChickenSMPStocks/payout.log','utf8'));
  const e=fs.readFileSync(LOG,'utf8').split('\n').filter(x=>/chickenrank|SharePayout|Exception/i.test(x)&&!/parse|PKIX|SSL|cert/i.test(x));console.log(e.slice(0,8).join('\n'));
