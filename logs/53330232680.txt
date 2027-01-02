@@ -1,0 +1,4 @@
+run 53330232680 – sealed
+
+[17:13:40] server state: running, ram 5.3 GB, disk 66.1 GB
+[17:13:42] sealed 1 files -> files/spk5.bin
