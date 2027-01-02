@@ -1,0 +1,189 @@
+run 53315871576 – leaderboard values
+
+[15:13:59] server state: running, ram 6.3 GB, disk 66.1 GB
+[15:14:01] > papi parse --null kills: %economy_lb_kills_1_value% | %economy_lb_kills_2_value% | %economy_lb_kills_3_value% | %economy_lb_kills_5_value% | %economy_lb_kills_8_value% | %economy_lb_kills_10_value% | %economy_lb_kills_15_value% | %economy_lb_kills_20_value% | %economy_lb_kills_30_value%
+    papi parse --null kills: %economy_lb_kills_1_value% | %economy_lb_kills_2_value% | %economy_lb_kills_3_value% | %economy_lb_kills_5_value% | %economy_lb_kills_8_value% | %economy_lb_kills_10_value% | %economy_lb_kills_15_value% | %economy_lb_kills_20_value% | %economy_lb_kills_30_value%
+    [16:14:00 ERROR]: Command exception: /papi parse --null kills: %economy_lb_kills_1_value% | %economy_lb_kills_2_value% | %economy_lb_kills_3_value% | %economy_lb_kills_5_value% | %economy_lb_kills_8_value% | %economy_lb_kills_10_value% | %economy_lb_kills_15_value% | %economy_lb_kills_20_value% | %economy_lb_kills_30_value%
+    org.bukkit.command.CommandException: Unhandled exception executing command 'papi' in plugin PlaceholderAPI v2.12.3
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:47) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	at io.papermc.paper.command.brigadier.bukkit.BukkitCommandNode$BukkitBrigCommand.run(BukkitCommandNode.java:83) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73) ~[brigadier-1.3.10.jar:?]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:104) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.executeCommandInContext(Commands.java:469) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:374) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:362) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:353) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.handleConsoleInputs(DedicatedServer.java:594) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:550) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1833) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1611) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+    Caused by: java.lang.NullPointerException: Cannot invoke "org.bukkit.OfflinePlayer.getUniqueId()" because "<parameter1>" is null
+    	at EconomyCore-1.0.9.jar//l11l1Il11lIIlIIllIIllIlI11lIlIIlII1I1II1lI1I1I1ll1l1lI11111Il1l1l11lll.onRequest(Unknown Source) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.replacer.CharsReplacer.apply(CharsReplacer.java:127) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.PlaceholderAPI.setPlaceholders(PlaceholderAPI.java:68) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluateParseSingular(CommandParse.java:119) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluate(CommandParse.java:58) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.PlaceholderCommandRouter.onCommand(PlaceholderCommandRouter.java:117) ~[?:?]
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	... 20 more
+    [16:14:00 INFO]: An unexpected error occurred trying to execute that command
+[15:14:03] > papi parse --null balance: %economy_lb_balance_1_value% | %economy_lb_balance_2_value% | %economy_lb_balance_3_value% | %economy_lb_balance_5_value% | %economy_lb_balance_8_value% | %economy_lb_balance_10_value% | %economy_lb_balance_15_value% | %economy_lb_balance_20_value% | %economy_lb_balance_30_value%
+    papi parse --null balance: %economy_lb_balance_1_value% | %economy_lb_balance_2_value% | %economy_lb_balance_3_value% | %economy_lb_balance_5_value% | %economy_lb_balance_8_value% | %economy_lb_balance_10_value% | %economy_lb_balance_15_value% | %economy_lb_balance_20_value% | %economy_lb_balance_30_value%
+    [16:14:01 ERROR]: Command exception: /papi parse --null balance: %economy_lb_balance_1_value% | %economy_lb_balance_2_value% | %economy_lb_balance_3_value% | %economy_lb_balance_5_value% | %economy_lb_balance_8_value% | %economy_lb_balance_10_value% | %economy_lb_balance_15_value% | %economy_lb_balance_20_value% | %economy_lb_balance_30_value%
+    org.bukkit.command.CommandException: Unhandled exception executing command 'papi' in plugin PlaceholderAPI v2.12.3
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:47) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	at io.papermc.paper.command.brigadier.bukkit.BukkitCommandNode$BukkitBrigCommand.run(BukkitCommandNode.java:83) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73) ~[brigadier-1.3.10.jar:?]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:104) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.executeCommandInContext(Commands.java:469) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:374) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:362) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:353) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.handleConsoleInputs(DedicatedServer.java:594) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:550) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1833) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1611) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+    Caused by: java.lang.NullPointerException: Cannot invoke "org.bukkit.OfflinePlayer.getUniqueId()" because "<parameter1>" is null
+    	at EconomyCore-1.0.9.jar//l11l1Il11lIIlIIllIIllIlI11lIlIIlII1I1II1lI1I1I1ll1l1lI11111Il1l1l11lll.onRequest(Unknown Source) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.replacer.CharsReplacer.apply(CharsReplacer.java:127) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.PlaceholderAPI.setPlaceholders(PlaceholderAPI.java:68) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluateParseSingular(CommandParse.java:119) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluate(CommandParse.java:58) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.PlaceholderCommandRouter.onCommand(PlaceholderCommandRouter.java:117) ~[?:?]
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	... 20 more
+    [16:14:01 INFO]: An unexpected error occurred trying to execute that command
+[15:14:05] > papi parse --null playtime: %economy_lb_playtime_1_value% | %economy_lb_playtime_2_value% | %economy_lb_playtime_3_value% | %economy_lb_playtime_5_value% | %economy_lb_playtime_8_value% | %economy_lb_playtime_10_value% | %economy_lb_playtime_15_value% | %economy_lb_playtime_20_value% | %economy_lb_playtime_30_value%
+    papi parse --null playtime: %economy_lb_playtime_1_value% | %economy_lb_playtime_2_value% | %economy_lb_playtime_3_value% | %economy_lb_playtime_5_value% | %economy_lb_playtime_8_value% | %economy_lb_playtime_10_value% | %economy_lb_playtime_15_value% | %economy_lb_playtime_20_value% | %economy_lb_playtime_30_value%
+    [16:14:03 ERROR]: Command exception: /papi parse --null playtime: %economy_lb_playtime_1_value% | %economy_lb_playtime_2_value% | %economy_lb_playtime_3_value% | %economy_lb_playtime_5_value% | %economy_lb_playtime_8_value% | %economy_lb_playtime_10_value% | %economy_lb_playtime_15_value% | %economy_lb_playtime_20_value% | %economy_lb_playtime_30_value%
+    org.bukkit.command.CommandException: Unhandled exception executing command 'papi' in plugin PlaceholderAPI v2.12.3
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:47) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	at io.papermc.paper.command.brigadier.bukkit.BukkitCommandNode$BukkitBrigCommand.run(BukkitCommandNode.java:83) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73) ~[brigadier-1.3.10.jar:?]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:104) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.executeCommandInContext(Commands.java:469) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:374) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:362) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:353) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.handleConsoleInputs(DedicatedServer.java:594) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:550) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1833) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1611) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+    Caused by: java.lang.NullPointerException: Cannot invoke "org.bukkit.OfflinePlayer.getUniqueId()" because "<parameter1>" is null
+    	at EconomyCore-1.0.9.jar//l11l1Il11lIIlIIllIIllIlI11lIlIIlII1I1II1lI1I1I1ll1l1lI11111Il1l1l11lll.onRequest(Unknown Source) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.replacer.CharsReplacer.apply(CharsReplacer.java:127) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.PlaceholderAPI.setPlaceholders(PlaceholderAPI.java:68) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluateParseSingular(CommandParse.java:119) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluate(CommandParse.java:58) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.PlaceholderCommandRouter.onCommand(PlaceholderCommandRouter.java:117) ~[?:?]
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	... 20 more
+    [16:14:03 INFO]: An unexpected error occurred trying to execute that command
+[15:14:06] > papi parse --null shards: %economy_lb_shards_1_value% | %economy_lb_shards_2_value% | %economy_lb_shards_3_value% | %economy_lb_shards_5_value% | %economy_lb_shards_8_value% | %economy_lb_shards_10_value% | %economy_lb_shards_15_value% | %economy_lb_shards_20_value% | %economy_lb_shards_30_value%
+    papi parse --null shards: %economy_lb_shards_1_value% | %economy_lb_shards_2_value% | %economy_lb_shards_3_value% | %economy_lb_shards_5_value% | %economy_lb_shards_8_value% | %economy_lb_shards_10_value% | %economy_lb_shards_15_value% | %economy_lb_shards_20_value% | %economy_lb_shards_30_value%
+    [16:14:05 ERROR]: Command exception: /papi parse --null shards: %economy_lb_shards_1_value% | %economy_lb_shards_2_value% | %economy_lb_shards_3_value% | %economy_lb_shards_5_value% | %economy_lb_shards_8_value% | %economy_lb_shards_10_value% | %economy_lb_shards_15_value% | %economy_lb_shards_20_value% | %economy_lb_shards_30_value%
+    org.bukkit.command.CommandException: Unhandled exception executing command 'papi' in plugin PlaceholderAPI v2.12.3
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:47) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	at io.papermc.paper.command.brigadier.bukkit.BukkitCommandNode$BukkitBrigCommand.run(BukkitCommandNode.java:83) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73) ~[brigadier-1.3.10.jar:?]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:104) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.executeCommandInContext(Commands.java:469) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:374) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:362) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:353) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.handleConsoleInputs(DedicatedServer.java:594) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:550) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1833) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1611) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+    Caused by: java.lang.NullPointerException: Cannot invoke "org.bukkit.OfflinePlayer.getUniqueId()" because "<parameter1>" is null
+    	at EconomyCore-1.0.9.jar//l11l1Il11lIIlIIllIIllIlI11lIlIIlII1I1II1lI1I1I1ll1l1lI11111Il1l1l11lll.onRequest(Unknown Source) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.replacer.CharsReplacer.apply(CharsReplacer.java:127) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.PlaceholderAPI.setPlaceholders(PlaceholderAPI.java:68) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluateParseSingular(CommandParse.java:119) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluate(CommandParse.java:58) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.PlaceholderCommandRouter.onCommand(PlaceholderCommandRouter.java:117) ~[?:?]
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	... 20 more
+    [16:14:05 INFO]: An unexpected error occurred trying to execute that command
+    [16:14:05 INFO]: Named entity Zombie['Rift Ghoul'/1006639, uuid='7d15008c-2085-40d7-b3c0-062817a59215', l='ServerLevel[chickensmp_dungeons]', x=115.11, y=87.24, z=1342.25, cpos=[7, 83], tl=599, v=true] died: Rift Ghoul was slain by DuckWhitAKnife
+    [16:14:05 INFO]: [CheatGuard] DuckWhitAKnife failed Speed x1 (0.036 blocks too far per tick)
+    [16:14:06 INFO]: Named entity Stray['Rift Sentry'/1006632, uuid='13d869ca-b096-4727-aa7f-dc7cea34f02f', l='ServerLevel[chickensmp_dungeons]', x=115.21, y=87.05, z=1342.17, cpos=[7, 83], tl=624, v=true] died: Rift Sentry was slain by DuckWhitAKnife
+    [16:14:06 INFO]: Named entity Zombie['✦ ELITE Rift Ghoul'/1006631, uuid='c3df790a-292d-4ff3-94a9-a53e83ee999d', l='ServerLevel[chickensmp_dungeons]', x=115.26, y=87.33, z=1342.55, cpos=[7, 83], tl=624, v=true] died: ✦ ELITE Rift Ghoul was slain by DuckWhitAKnife
+[15:14:08] > papi parse --null deaths: %economy_lb_deaths_1_value% | %economy_lb_deaths_2_value% | %economy_lb_deaths_3_value% | %economy_lb_deaths_5_value% | %economy_lb_deaths_8_value% | %economy_lb_deaths_10_value% | %economy_lb_deaths_15_value% | %economy_lb_deaths_20_value% | %economy_lb_deaths_30_value%
+    [16:14:06 INFO]: Named entity Zombie['Rift Ghoul'/1006638, uuid='2308d2cd-bf92-4443-94af-37fbab25b5bb', l='ServerLevel[chickensmp_dungeons]', x=115.23, y=87.36, z=1342.39, cpos=[7, 83], tl=629, v=true] died: Rift Ghoul was slain by DuckWhitAKnife
+    [16:14:06 INFO]: Named entity Zombie['Rift Ghoul'/1006637, uuid='a5abb715-1a9f-4986-b4c8-eff1839b79c6', l='ServerLevel[chickensmp_dungeons]', x=114.75, y=87.25, z=1342.60, cpos=[7, 83], tl=629, v=true] died: Rift Ghoul was slain by DuckWhitAKnife
+    papi parse --null deaths: %economy_lb_deaths_1_value% | %economy_lb_deaths_2_value% | %economy_lb_deaths_3_value% | %economy_lb_deaths_5_value% | %economy_lb_deaths_8_value% | %economy_lb_deaths_10_value% | %economy_lb_deaths_15_value% | %economy_lb_deaths_20_value% | %economy_lb_deaths_30_value%
+    [16:14:06 ERROR]: Command exception: /papi parse --null deaths: %economy_lb_deaths_1_value% | %economy_lb_deaths_2_value% | %economy_lb_deaths_3_value% | %economy_lb_deaths_5_value% | %economy_lb_deaths_8_value% | %economy_lb_deaths_10_value% | %economy_lb_deaths_15_value% | %economy_lb_deaths_20_value% | %economy_lb_deaths_30_value%
+    org.bukkit.command.CommandException: Unhandled exception executing command 'papi' in plugin PlaceholderAPI v2.12.3
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:47) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	at io.papermc.paper.command.brigadier.bukkit.BukkitCommandNode$BukkitBrigCommand.run(BukkitCommandNode.java:83) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java:73) ~[brigadier-1.3.10.jar:?]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:30) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.tasks.ExecuteCommand.execute(ExecuteCommand.java:13) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.UnboundEntryAction.lambda$bind$0(UnboundEntryAction.java:8) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.CommandQueueEntry.execute(CommandQueueEntry.java:5) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.execution.ExecutionContext.runCommandQueue(ExecutionContext.java:104) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.executeCommandInContext(Commands.java:469) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:374) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performCommand(Commands.java:362) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:353) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.handleConsoleInputs(DedicatedServer.java:594) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:550) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1833) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1611) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:427) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1667) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1335) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+    	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+    Caused by: java.lang.NullPointerException: Cannot invoke "org.bukkit.OfflinePlayer.getUniqueId()" because "<parameter1>" is null
+    	at EconomyCore-1.0.9.jar//l11l1Il11lIIlIIllIIllIlI11lIlIIlII1I1II1lI1I1I1ll1l1lI11111Il1l1l11lll.onRequest(Unknown Source) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.replacer.CharsReplacer.apply(CharsReplacer.java:127) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.PlaceholderAPI.setPlaceholders(PlaceholderAPI.java:68) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluateParseSingular(CommandParse.java:119) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.impl.local.CommandParse.evaluate(CommandParse.java:58) ~[?:?]
+    	at PlaceholderAPI-2.12.3.jar//me.clip.placeholderapi.commands.PlaceholderCommandRouter.onCommand(PlaceholderCommandRouter.java:117) ~[?:?]
+    	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+    	... 20 more
+    [16:14:06 INFO]: An unexpected error occurred trying to execute that command
+    [16:14:06 INFO]: Named entity Stray['Rift Sentry'/1006630, uuid='c09e077f-3ad0-41e1-b259-8a343484e289', l='ServerLevel[chickensmp_dungeons]', x=112.09, y=87.30, z=1341.37, cpos=[7, 83], tl=632, v=true] died: Rift Sentry was slain by DuckWhitAKnife
+    [16:14:06 INFO]: Named entity Stray['Rift Sentry'/1006640, uuid='c49a78dd-1031-4dc0-b420-a8273f89bf36', l='ServerLevel[chickensmp_dungeons]', x=113.62, y=87.91, z=1343.64, cpos=[7, 83], tl=632, v=true] died: Rift Sentry was slain by DuckWhitAKnife
+    [16:14:06 INFO]: Named entity Stray['Rift Sentry'/1006636, uuid='9b497113-8de5-49fd-800f-3a3c10e9fe97', l='ServerLevel[chickensmp_dungeons]', x=114.18, y=88.40, z=1342.17, cpos=[7, 83], tl=632, v=true] died: Rift Sentry was slain by DuckWhitAKnife
+    [16:14:08 INFO]: Named entity Endermite['Void Mite'/1006363, uuid='022e8027-d7bd-41a6-8488-3f45fcd01214', l='ServerLevel[chickensmp_dungeons]', x=134.63, y=57.91, z=2362.74, cpos=[8, 147], tl=745, v=true] died: Void Mite was slain by CoGo3105
+    [16:14:08 INFO]: Named entity Skeleton['Rift Archer'/1006342, uuid='c787476c-fa14-44c4-ab16-255b3572c6ce', l='ServerLevel[chickensmp_dungeons]', x=134.84, y=55.56, z=2365.63, cpos=[8, 147], tl=745, v=true] died: Rift Archer was slain by CoGo3105
