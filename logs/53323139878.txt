@@ -1,0 +1,4 @@
+run 53323139878 – sealed profile
+
+[16:15:22] server state: running, ram 6.8 GB, disk 66.1 GB
+[16:15:25] sealed 1 files -> files/spk1.bin
