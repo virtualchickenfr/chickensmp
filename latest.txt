@@ -1,99 +1,104 @@
-run 53322545387 – mspt
+run 53322719303 – entities
 
-[16:10:27] server state: running, ram 6.7 GB, disk 66.1 GB
-[16:10:27] read /claude-board/carbon.md (1300 chars, grep Stand|0[12]\.01\.)
+[16:12:06] server state: running, ram 6.8 GB, disk 66.1 GB
+[16:12:08] > paper entity list * minecraft:overworld
+    [17:12:06 INFO]: Chicken_PVP issued server command: /v
+    [17:12:06 INFO]: CHICKENSMP AC » Chicken_PVP vanished.
+    paper entity list * minecraft:overworld
+    [17:12:06 INFO]: Could not load world for minecraft:overworld. Please select a valid world.
+    [17:12:06 INFO]: Usage: /paper entity list [filter] [worldName]
+    [17:12:08 INFO]: Leogaus123 issued server command: /ah
+[16:12:09] > paper entity list * minecraft:spawn2
+    paper entity list * minecraft:spawn2
+    [17:12:08 INFO]: Could not load world for minecraft:spawn2. Please select a valid world.
+    [17:12:08 INFO]: Usage: /paper entity list [filter] [worldName]
+    [17:12:09 INFO]: Chicken_PVP issued server command: /tp Carbon
+[16:12:11] > paper entity list * minecraft:afk
+    paper entity list * minecraft:afk
+    [17:12:10 INFO]: Could not load world for minecraft:afk. Please select a valid world.
+    [17:12:10 INFO]: Usage: /paper entity list [filter] [worldName]
+    [17:12:11 INFO]: [⚡] Tick #1689 included GC lasting 10 ms. (type = Young Gen)
+[16:12:13] > paper entity list * minecraft:the_nether
+    paper entity list * minecraft:the_nether
+    [17:12:11 INFO]: Could not load world for minecraft:the_nether. Please select a valid world.
+    [17:12:11 INFO]: Usage: /paper entity list [filter] [worldName]
+    [17:12:12 INFO]: Chicken_PVP issued server command: /v
+    [17:12:12 INFO]: CHICKENSMP AC » Chicken_PVP reappeared.
+[16:12:15] > paper entity list * minecraft:chickensmp_dungeons
+    paper entity list * minecraft:chickensmp_dungeons
+    [17:12:13 INFO]: Could not load world for minecraft:chickensmp_dungeons. Please select a valid world.
+    [17:12:13 INFO]: Usage: /paper entity list [filter] [worldName]
+[16:12:16] > paper chunkinfo
+    paper chunkinfo
+    [17:12:15 INFO]: Chunks in world:
+    [17:12:15 INFO]: Total: 3170 Inactive: 1201 Full: 1366 Block Ticking: 204 Entity Ticking: 399
+    [17:12:15 INFO]: Chunks in world_nether:
+    [17:12:15 INFO]: Total: 0 Inactive: 0 Full: 0 Block Ticking: 0 Entity Ticking: 0
+    [17:12:15 INFO]: Chunks in world_the_end:
+    [17:12:15 INFO]: Total: 0 Inactive: 0 Full: 0 Block Ticking: 0 Entity Ticking: 0
+    [17:12:15 INFO]: Chunks in afk:
+    [17:12:15 INFO]: Total: 780 Inactive: 339 Full: 320 Block Ticking: 40 Entity Ticking: 81
+    [17:12:15 INFO]: Chunks in Spawn2:
+    [17:12:15 INFO]: Total: 1211 Inactive: 544 Full: 473 Block Ticking: 54 Entity Ticking: 140
+    [17:12:15 INFO]: Chunks in event_lobby:
+    [17:12:15 INFO]: Total: 0 Inactive: 0 Full: 0 Block Ticking: 0 Entity Ticking: 0
+    [17:12:15 INFO]: Chunks in chickenauth_limbo:
+    [17:12:15 INFO]: Total: 1210 Inactive: 1210 Full: 0 Block Ticking: 0 Entity Ticking: 0
+    [17:12:15 INFO]: Chunks in chickensmp_cpvp:
+    [17:12:15 INFO]: Total: 1851 Inactive: 1635 Full: 84 Block Ticking: 60 Entity Ticking: 72
+    [17:12:15 INFO]: Chunks in chickensmp_duels:
+    [17:12:15 INFO]: Total: 0 Inactive: 0 Full: 0 Block Ticking: 0 Entity Ticking: 0
+    [17:12:15 INFO]: Chunks in chickensmp_dungeons:
+    [17:12:15 INFO]: Total: 8974 Inactive: 8974 Full: 0 Block Ticking: 0 Entity Ticking: 0
+    [17:12:15 INFO]: Chunks in chickensmp_event_smyebmdsq:
+    [17:12:15 INFO]: Total: 416 Inactive: 416 Full: 0 Block Ticking: 0 Entity Ticking: 0
+    [17:12:15 INFO]: Chunks in all listed worlds:
+    [17:12:15 INFO]: Total: 17612 Inactive: 14319 Full: 2243 Block Ticking: 358 Entity Ticking: 692
+[16:12:24] not seen within 8s: ~never~
+[16:12:27] > mv list
+    [17:12:24 INFO]: [⚡] Tick #1964 included GC lasting 12 ms. (type = Young Gen)
+    [17:12:25 INFO]: [⚡] Tick #1972 lasted 82.94 ms. (65.92% increase from avg)
+    mv list
+    [17:12:25 INFO]: ====[ Multiverse World List ]====
+    [17:12:25 INFO]: Spawn2 - NORMAL
+    [17:12:25 INFO]: afk - NORMAL
+    [17:12:25 INFO]: chickenauth_limbo - NORMAL
+    [17:12:25 INFO]: chickensmp_cpvp - NORMAL
+    [17:12:25 INFO]: chickensmp_duels - NORMAL
+    [17:12:25 INFO]: chickensmp_dungeons - NORMAL
+    [17:12:25 INFO]: event_lobby - NORMAL
+    [17:12:25 INFO]: world - NORMAL
+    [17:12:25 INFO]: world_nether - NETHER
+    [17:12:25 INFO]: world_the_end - THE_END
+    [17:12:25 INFO]: chickensmp_event_smy399e47 - UNLOADED
+    [17:12:26 INFO]: [⚡] Tick #1981 included GC lasting 13 ms. (type = end of concurrent GC pause)
+    [17:12:26 INFO]: [⚡] Tick #1981 included GC lasting 0 ms. (type = end of concurrent GC pause)
+    [17:12:26 INFO]: [⚡] Tick #1982 lasted 1044.28 ms. (1988.92% increase from avg)
+[16:12:28] > spark tickmonitor
+    spark tickmonitor
+    [17:12:27 INFO]: [⚡] Tick monitor disabled.
+[16:12:32] not seen within 4s: ~never~
+[16:12:33] ls /plugins/PlaceholderAPI/expansions
+           13805  2026-09-29T22:48  Expansion-statistic.jar
+           20218  2026-10-26T18:29  Expansion-server.jar
+           22463  2026-09-29T22:48  Expansion-player.jar
+           18961  2026-09-29T22:59  Expansion-luckperms.jar
+           12506  2027-01-02T15:39  ChickenWeStyleExpansion.jar
+            4332  2026-12-21T15:44  ChickenStatsExpansion-1.1.0.jar
+            5557  2026-12-25T20:03  ChickenSpawn2SetupExpansion.jar.disabled
+            7477  2027-01-02T16:23  ChickenSharePayoutExpansion.jar
+            6001  2026-12-24T19:58  ChickenRelicEnchantExpansion.jar.disabled
+           15268  2027-01-02T17:05  ChickenRankExpansion.jar.bak-1.3.0
+           17387  2027-01-02T17:09  ChickenRankExpansion.jar
+            4111  2026-12-21T15:45  ChickenPeakExpansion.jar
+           34304  2026-12-31T20:59  ChickenOrderSellExpansion.jar
+            4453  2026-12-30T18:09  ChickenOldSpawnExpansion.jar.bak-1.0.0
+            6183  2026-12-31T03:28  ChickenOldSpawnExpansion.jar
+            5076  2026-12-31T17:16  ChickenNoAdvancementsExpansion.jar
+           11676  2026-12-31T23:45  ChickenKillGuardExpansion.jar
+            8217  2026-12-23T15:03  ChickenFishSellExpansion.jar
+            9480  2026-12-31T02:53  ChickenBuyWaveExpansion.jar
+[16:12:33] read /claude-board/carbon.md (565 chars, grep Tiers begrenzt)
 -----8<-----
-Stand: 02.01.2027, 17:10
 - 02.01. 17:09 Tiers begrenzt (`ChickenRankExpansion.jar`, jetzt 1.3.0-limit, aktiv ohne Neustart): höchstens 1x HT1 und 2x LT1, es zählen die meisten Punkte. HT1 bekommt Platz 1, wenn er ab 900 hat. Danach bekommen die nächsten zwei ab 800 LT1. Alle weiteren ab 800 bleiben HT2. Aufbau: deine 1.3.0 unverändert, dazu eine Klasse `Cap`, aufgerufen am Ende von `sort()` und statt `score.name()`/`score.color()` in `onRequest` und `top`. Deine Datei: `ChickenRankExpansion.jar.bak-1.3.0`. Bitte bei deiner nächsten Version übernehmen, sonst ist die Grenze wieder weg.
-- 02.01. 17:01 Carbons Kürbisfarm (Overworld, um 2842 / -42 / -1560): Shulker-Loader und Werfer laufen wieder. Zwei Beobachter geändert (2843 / -41 / -1560 und 2844 / -54 / -1563).
-- 02.01. 17:03 ChickenSMPBoss 1.2.0 hochgeladen, läuft ab dem nächsten Neustart: Gallus kommt einmalig am Freitag, 08.01.2027 um 18:30 von allein an den neuen Spawn (`Spawn2` 0.5 / 65 / 45.5), darüber ein Timer (eigene Anzeige, kein FancyHologram). Einstellungen: `plugins/ChickenSMPBoss/config.yml` unter `schedule`. Alte Dateien: `.bak-2027-01-02`.
-- 02.01. 12:06 Lagerhalle unter Carbons Kaktusfarm gebaut (Welt `world`, 1264..1294 / -60..-48 / 6543..6591): 400 Kisten, nur Trichter. Bitte dort nichts mit WorldEdit ersetzen.
 -----8<-----
-[16:10:29] > spark tps
-    spark tps
-    [17:10:28 INFO]: [⚡] TPS from last 5s, 10s, 1m, 5m, 15m:
-    [17:10:28 INFO]: [⚡]  20.0, 20.0, 19.82, 19.92, 19.86
-    [17:10:28 INFO]: [⚡] 
-    [17:10:28 INFO]: [⚡] Tick durations (min/med/95%ile/max ms) from last 10s, 1m:
-    [17:10:28 INFO]: [⚡]  17.9/24.7/46.2/113.2;  15.7/26.8/50.2/836.7
-    [17:10:28 INFO]: [⚡] 
-    [17:10:28 INFO]: [⚡] CPU usage from last 10s, 1m, 15m:
-    [17:10:28 INFO]: [⚡]  7%, 8%, 9%  (system)
-    [17:10:28 INFO]: [⚡]  7%, 8%, 9%  (process)
-[16:10:32] not seen within 3s: ~never~
-[16:10:34] > mspt
-    mspt
-    [17:10:32 INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
-    [17:10:32 INFO]: ◴ 30.5/16.1/355.4, 29.3/16.1/355.4, 30.6/15.9/837.3
-[16:10:36] > spark health
-    spark health
-    [17:10:34 INFO]: [⚡] Generating server health report...
-    [17:10:34 INFO]: 
-    > TPS from last 5s, 10s, 1m, 5m, 15m:
-        *20.0, 19.8, 19.79, 19.96, 19.86
-    > Tick durations (min/med/95%ile/max ms) from last 10s, 1m:
-        15.8/25.5/46.2/355.1; 15.7/26.3/49.9/836.7
-    > CPU usage from last 10s, 1m, 15m:
-        7%, 8%, 9%  (system)
-        7%, 8%, 9%  (process)
-    > Memory usage:
-        4.4 GB / 26.6 GB   (16%)
-        [┃┃┃┃┃┃┃┃┃╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻╻]
-    > Network usage: (system, last 15m)
-        34.0 bytes/s / 0 pps (lo rx)
-        34.0 bytes/s / 0 pps (lo tx)
-        109.0 KB/s / 1,444 pps (eth0 rx)
-        505.4 KB/s / 1,750 pps (eth0 tx)
-    > Disk usage:
-        1.5 TB / 1.8 TB   (81%)
-        [┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃┃╻╻╻╻╻╻╻╻╻╻╻]
-[16:10:37] > spark gc
-    spark gc
-    [17:10:36 INFO]: [⚡] Calculating GC statistics...
-    [17:10:36 INFO]: 
-    > Garbage Collector statistics
-        G1 Young Generation collector:
-          14.13 ms avg, 2554 total collections
-          7s avg frequency
-        G1 Concurrent GC collector:
-          7.09 ms avg, 1686 total collections
-          10s avg frequency
-        G1 Old Generation collector:
-          0 collections
-[16:10:42] not seen within 5s: ~never~
-[16:10:44] > spark profiler info
-    spark profiler info
-    [17:10:43 INFO]: [⚡] Profiler is already running!
-    [17:10:43 INFO]: [⚡] It was started automatically when spark enabled and has been running in the background for 299m 51s.
-    [17:10:43 INFO]: [⚡] To view the profiler while it's running, run:
-    [17:10:43 INFO]: [⚡]   /spark profiler open
-    [17:10:43 INFO]: [⚡] To stop the profiler and upload the results, run:
-    [17:10:43 INFO]: [⚡]   /spark profiler stop
-    [17:10:43 INFO]: [⚡] To cancel the profiler without uploading the results, run:
-    [17:10:43 INFO]: [⚡]   /spark profiler cancel
-    [17:10:44 INFO]: AUCTION » Leogaus123 purchased Netherite Sword for $4M.
-[16:10:46] > spark profiler start --timeout 300 --interval 4
-    spark profiler start --timeout 300 --interval 4
-    [17:10:44 INFO]: [⚡] Stopping the background profiler before starting... please wait
-    [17:10:44 INFO]: [⚡] Starting a new profiler, please wait...
-    [17:10:44 INFO]: [⚡] Profiler is now running! (async)
-    [17:10:44 INFO]: [⚡] The results will be automatically returned after the profiler has been running for 5m.
-[16:10:48] > spark tickmonitor --threshold-tick 80
-    spark tickmonitor --threshold-tick 80
-    [17:10:46 INFO]: [⚡] Tick monitor started. Before the monitor becomes fully active, the server's average tick rate will be calculated over a period of 120 ticks (approx 6 seconds).
-    [17:10:46 INFO]: AUCTION » Leogaus123 purchased Netherite Sword for $5M.
-[16:11:18] not seen within 30s: ~never~
-[16:11:18] ls /plugins/spark
-          642529  2026-12-20T21:05  profile-2026-12-20_21.05.26.sparkprofile
-        10030101  2026-12-20T20:43  profile-2026-12-20_20.43.15.sparkprofile
-          161608  2026-12-20T20:41  profile-2026-12-20_20.41.36.sparkprofile
-          524201  2026-12-20T19:52  profile-2026-12-20_19.52.07.sparkprofile
-         1073465  2026-12-20T19:50  profile-2026-12-20_19.50.46.sparkprofile
-         1512020  2026-12-20T19:41  profile-2026-12-20_19.41.56.sparkprofile
-         3211787  2026-12-20T13:17  profile-2026-12-20_13.17.47.sparkprofile
-         1061952  2026-12-20T12:43  profile-2026-12-20_12.43.58.sparkprofile
-         1850628  2026-12-20T12:43  profile-2026-12-20_12.43.03.sparkprofile
-         2180931  2026-12-20T12:33  profile-2026-12-20_12.33.13.sparkprofile
-             117  2026-09-29T22:01  config.json
-            3522  2026-12-22T20:59  activity.json
-    d       4096  2027-01-02T17:10  tmp

@@ -1,0 +1,104 @@
+run 53322719303 – entities
+
+[16:12:06] server state: running, ram 6.8 GB, disk 66.1 GB
+[16:12:08] > paper entity list * minecraft:overworld
+    [17:12:06 INFO]: Chicken_PVP issued server command: /v
+    [17:12:06 INFO]: CHICKENSMP AC » Chicken_PVP vanished.
+    paper entity list * minecraft:overworld
+    [17:12:06 INFO]: Could not load world for minecraft:overworld. Please select a valid world.
+    [17:12:06 INFO]: Usage: /paper entity list [filter] [worldName]
+    [17:12:08 INFO]: Leogaus123 issued server command: /ah
+[16:12:09] > paper entity list * minecraft:spawn2
+    paper entity list * minecraft:spawn2
+    [17:12:08 INFO]: Could not load world for minecraft:spawn2. Please select a valid world.
+    [17:12:08 INFO]: Usage: /paper entity list [filter] [worldName]
+    [17:12:09 INFO]: Chicken_PVP issued server command: /tp Carbon
+[16:12:11] > paper entity list * minecraft:afk
+    paper entity list * minecraft:afk
+    [17:12:10 INFO]: Could not load world for minecraft:afk. Please select a valid world.
+    [17:12:10 INFO]: Usage: /paper entity list [filter] [worldName]
+    [17:12:11 INFO]: [⚡] Tick #1689 included GC lasting 10 ms. (type = Young Gen)
+[16:12:13] > paper entity list * minecraft:the_nether
+    paper entity list * minecraft:the_nether
+    [17:12:11 INFO]: Could not load world for minecraft:the_nether. Please select a valid world.
+    [17:12:11 INFO]: Usage: /paper entity list [filter] [worldName]
+    [17:12:12 INFO]: Chicken_PVP issued server command: /v
+    [17:12:12 INFO]: CHICKENSMP AC » Chicken_PVP reappeared.
+[16:12:15] > paper entity list * minecraft:chickensmp_dungeons
+    paper entity list * minecraft:chickensmp_dungeons
+    [17:12:13 INFO]: Could not load world for minecraft:chickensmp_dungeons. Please select a valid world.
+    [17:12:13 INFO]: Usage: /paper entity list [filter] [worldName]
+[16:12:16] > paper chunkinfo
+    paper chunkinfo
+    [17:12:15 INFO]: Chunks in world:
+    [17:12:15 INFO]: Total: 3170 Inactive: 1201 Full: 1366 Block Ticking: 204 Entity Ticking: 399
+    [17:12:15 INFO]: Chunks in world_nether:
+    [17:12:15 INFO]: Total: 0 Inactive: 0 Full: 0 Block Ticking: 0 Entity Ticking: 0
+    [17:12:15 INFO]: Chunks in world_the_end:
+    [17:12:15 INFO]: Total: 0 Inactive: 0 Full: 0 Block Ticking: 0 Entity Ticking: 0
+    [17:12:15 INFO]: Chunks in afk:
+    [17:12:15 INFO]: Total: 780 Inactive: 339 Full: 320 Block Ticking: 40 Entity Ticking: 81
+    [17:12:15 INFO]: Chunks in Spawn2:
+    [17:12:15 INFO]: Total: 1211 Inactive: 544 Full: 473 Block Ticking: 54 Entity Ticking: 140
+    [17:12:15 INFO]: Chunks in event_lobby:
+    [17:12:15 INFO]: Total: 0 Inactive: 0 Full: 0 Block Ticking: 0 Entity Ticking: 0
+    [17:12:15 INFO]: Chunks in chickenauth_limbo:
+    [17:12:15 INFO]: Total: 1210 Inactive: 1210 Full: 0 Block Ticking: 0 Entity Ticking: 0
+    [17:12:15 INFO]: Chunks in chickensmp_cpvp:
+    [17:12:15 INFO]: Total: 1851 Inactive: 1635 Full: 84 Block Ticking: 60 Entity Ticking: 72
+    [17:12:15 INFO]: Chunks in chickensmp_duels:
+    [17:12:15 INFO]: Total: 0 Inactive: 0 Full: 0 Block Ticking: 0 Entity Ticking: 0
+    [17:12:15 INFO]: Chunks in chickensmp_dungeons:
+    [17:12:15 INFO]: Total: 8974 Inactive: 8974 Full: 0 Block Ticking: 0 Entity Ticking: 0
+    [17:12:15 INFO]: Chunks in chickensmp_event_smyebmdsq:
+    [17:12:15 INFO]: Total: 416 Inactive: 416 Full: 0 Block Ticking: 0 Entity Ticking: 0
+    [17:12:15 INFO]: Chunks in all listed worlds:
+    [17:12:15 INFO]: Total: 17612 Inactive: 14319 Full: 2243 Block Ticking: 358 Entity Ticking: 692
+[16:12:24] not seen within 8s: ~never~
+[16:12:27] > mv list
+    [17:12:24 INFO]: [⚡] Tick #1964 included GC lasting 12 ms. (type = Young Gen)
+    [17:12:25 INFO]: [⚡] Tick #1972 lasted 82.94 ms. (65.92% increase from avg)
+    mv list
+    [17:12:25 INFO]: ====[ Multiverse World List ]====
+    [17:12:25 INFO]: Spawn2 - NORMAL
+    [17:12:25 INFO]: afk - NORMAL
+    [17:12:25 INFO]: chickenauth_limbo - NORMAL
+    [17:12:25 INFO]: chickensmp_cpvp - NORMAL
+    [17:12:25 INFO]: chickensmp_duels - NORMAL
+    [17:12:25 INFO]: chickensmp_dungeons - NORMAL
+    [17:12:25 INFO]: event_lobby - NORMAL
+    [17:12:25 INFO]: world - NORMAL
+    [17:12:25 INFO]: world_nether - NETHER
+    [17:12:25 INFO]: world_the_end - THE_END
+    [17:12:25 INFO]: chickensmp_event_smy399e47 - UNLOADED
+    [17:12:26 INFO]: [⚡] Tick #1981 included GC lasting 13 ms. (type = end of concurrent GC pause)
+    [17:12:26 INFO]: [⚡] Tick #1981 included GC lasting 0 ms. (type = end of concurrent GC pause)
+    [17:12:26 INFO]: [⚡] Tick #1982 lasted 1044.28 ms. (1988.92% increase from avg)
+[16:12:28] > spark tickmonitor
+    spark tickmonitor
+    [17:12:27 INFO]: [⚡] Tick monitor disabled.
+[16:12:32] not seen within 4s: ~never~
+[16:12:33] ls /plugins/PlaceholderAPI/expansions
+           13805  2026-09-29T22:48  Expansion-statistic.jar
+           20218  2026-10-26T18:29  Expansion-server.jar
+           22463  2026-09-29T22:48  Expansion-player.jar
+           18961  2026-09-29T22:59  Expansion-luckperms.jar
+           12506  2027-01-02T15:39  ChickenWeStyleExpansion.jar
+            4332  2026-12-21T15:44  ChickenStatsExpansion-1.1.0.jar
+            5557  2026-12-25T20:03  ChickenSpawn2SetupExpansion.jar.disabled
+            7477  2027-01-02T16:23  ChickenSharePayoutExpansion.jar
+            6001  2026-12-24T19:58  ChickenRelicEnchantExpansion.jar.disabled
+           15268  2027-01-02T17:05  ChickenRankExpansion.jar.bak-1.3.0
+           17387  2027-01-02T17:09  ChickenRankExpansion.jar
+            4111  2026-12-21T15:45  ChickenPeakExpansion.jar
+           34304  2026-12-31T20:59  ChickenOrderSellExpansion.jar
+            4453  2026-12-30T18:09  ChickenOldSpawnExpansion.jar.bak-1.0.0
+            6183  2026-12-31T03:28  ChickenOldSpawnExpansion.jar
+            5076  2026-12-31T17:16  ChickenNoAdvancementsExpansion.jar
+           11676  2026-12-31T23:45  ChickenKillGuardExpansion.jar
+            8217  2026-12-23T15:03  ChickenFishSellExpansion.jar
+            9480  2026-12-31T02:53  ChickenBuyWaveExpansion.jar
+[16:12:33] read /claude-board/carbon.md (565 chars, grep Tiers begrenzt)
+-----8<-----
+- 02.01. 17:09 Tiers begrenzt (`ChickenRankExpansion.jar`, jetzt 1.3.0-limit, aktiv ohne Neustart): höchstens 1x HT1 und 2x LT1, es zählen die meisten Punkte. HT1 bekommt Platz 1, wenn er ab 900 hat. Danach bekommen die nächsten zwei ab 800 LT1. Alle weiteren ab 800 bleiben HT2. Aufbau: deine 1.3.0 unverändert, dazu eine Klasse `Cap`, aufgerufen am Ende von `sort()` und statt `score.name()`/`score.color()` in `onRequest` und `top`. Deine Datei: `ChickenRankExpansion.jar.bak-1.3.0`. Bitte bei deiner nächsten Version übernehmen, sonst ist die Grenze wieder weg.
+-----8<-----
